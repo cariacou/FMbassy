@@ -1,0 +1,497 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+bo-dkdns,,,,87500,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-ekjah,,,,87500,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-1an1w,,,,87700,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-7w6se,,,,87700,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-vf38c,,,,87900,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-ptxsx,,,,88000,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-rxmct,,,,88300,,,BO-N,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-rxmct,,,,88300,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-rxmct,,,,88300,,,BO-B,Guayaramerin,town,-10.83,-65.36,,,,,1,bo-wikipedia,2026-12-28
+bo-t39n9,,,,88300,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-rxmct,,,,88300,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-rxmct,,,,88300,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-ybkgk,,,,88300,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-rxmct,,,,88300,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-rxmct,,,,88300,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-rxmct,,,,88300,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-snt16,,,,88500,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-953tk,,,,88500,,,BO-L,Patacamaya,town,-17.24,-67.91,,,,,1,bo-wikipedia,2026-12-28
+bo-825rp,,,,88500,,,BO-S,Warnes,town,-17.52,-63.17,,,,,1,bo-wikipedia,2026-12-28
+bo-92nry,,,,88600,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-swxt1,,,,88600,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-6ac8p,,,,88600,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-a12mw,,,,88700,,,BO-P,Uyuni,town,-20.46,-66.83,,,,,1,bo-wikipedia,2026-12-28
+bo-tc9ah,,,,88800,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-d7evm,,,,88900,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-wg9g8,,,,88900,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,88900,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,88900,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-8fnbc,,,,88900,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-n1y24,,,,88900,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,88900,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-0s9tr,,,,89100,,,BO-C,,,,,,,,,3,bo-station-pages,2026-12-28
+bo-6szrt,,,,89100,,,BO-S,Montero,town,-17.34,-63.25,,,,,1,bo-wikipedia,2026-12-28
+bo-6t5a0,,,,89100,,,BO-L,Viacha,town,-16.65,-68.30,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,89100,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-nyv4r,,,,89200,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-a12qf,,,,89200,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-hswxy,,,,89200,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-schkn,,,,89200,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-atxnk,,,,89500,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-ybkgk,,,,89500,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-rq8dk,,,,89500,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-yg9y1,,,,89500,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-est5x,,,,89500,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-t8b6v,,,,89500,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-btz7z,,,,89500,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-7s7ks,,,,89700,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-1kh4q,,,,89800,,,,,,,,,,,,3,bo-station-pages,2026-12-28
+bo-fqx1t,,,,89800,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-aevm5,,,,89800,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-najdc,,,,89800,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-cjw1v,,,,89800,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-710xx,,,,90100,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-6h9sg,,,,90100,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-begcp,,,,90100,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-f3f0g,,,,90100,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-y82gz,,,,90100,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-jze8x,,,,90100,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,90100,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-xs6gt,,,,90100,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-zzkzj,,,,90300,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-hbjq9,,,,90400,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-3sp9z,,,,90400,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-6ac8p,,,,90400,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-a2k29,,,,90400,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-6ac8p,,,,90400,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-4aphb,,,,90700,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-6h71n,,,,90700,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-hfjpf,,,,90700,,,BO-S,Montero,town,-17.34,-63.25,,,,,1,bo-wikipedia,2026-12-28
+bo-v79wh,,,,90700,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-yg9y1,,,,90700,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-wb1wz,,,,90700,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,90900,,,BO-L,Patacamaya,town,-17.24,-67.91,,,,,1,bo-wikipedia,2026-12-28
+bo-qw82e,,,,91000,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-3tymt,,,,91000,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-wrjem,,,,91000,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-tk2a9,,,,91000,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-ktqew,,,,91000,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-qw82e,,,,91000,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-qw82e,,,,91100,,,BO-S,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-adt23,,,,91100,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-02zk3,,,,91300,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-81s3t,,,,91300,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-za7ay,,,,91300,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-e84tj,,,,91300,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-0q2nh,,,,91300,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-e7fet,,,,91300,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-xct8d,,,,91500,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-xct8d,,,,91500,,,BO-S,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-z2jdd,,,,91600,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-d17hq,,,,91600,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-5fppj,,,,91600,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-yvp16,,,,91600,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-6ac8p,,,,91900,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-xvqtf,,,,91900,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-6wnmb,,,,91900,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-pq2g2,,,,91900,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,91900,,,BO-B,Riberalta,town,-11.01,-66.05,,,,,1,bo-wikipedia,2026-12-28
+bo-tabaf,,,,91900,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-nvrkk,,,,91900,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-qw82e,,,,91900,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-j7t2q,,,,92100,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,92100,,,BO-S,Warnes,town,-17.52,-63.17,,,,,1,bo-wikipedia,2026-12-28
+bo-whx4y,,,,92200,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-sc9ht,,,,92200,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-2zkvg,,,,92200,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-66wqm,,,,92200,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-xjbty,,,,92200,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-fx7b7,,,,92200,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-c1ckn,,,,92200,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-nyv4r,,,,92300,,,BO-B,Riberalta,town,-11.01,-66.05,,,,,1,bo-wikipedia,2026-12-28
+bo-nyv4r,,,,92500,,,BO-N,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-rw2c4,,,,92500,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,3,bo-station-pages,2026-12-28
+bo-nyv4r,,,,92500,,,BO-B,Guayaramerin,town,-10.83,-65.36,,,,,1,bo-wikipedia,2026-12-28
+bo-mm8ks,,,,92500,,,BO-L,La Paz,town,-16.50,-68.15,,,,,2,bo-wikipedia,2026-12-28
+bo-nyv4r,,,,92500,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-begcp,,,,92500,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-6x17g,,,,92500,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-d3pch,,,,92500,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-nyv4r,,,,92500,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,92700,,,BO-S,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-7xttd,,,,92700,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-6szrt,,,,92800,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-y8t9q,,,,92800,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-qw82e,,,,92800,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-qw82e,,,,92800,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-qw82e,,,,92800,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-qw82e,,,,93100,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-zp06d,,,,93100,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-swxt1,,,,93100,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-zgm3m,,,,93100,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-y82gz,,,,93100,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-6vxr4,,,,93100,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-zy67h,,,,93100,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-kkjtm,,,,93100,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-hakh3,,,,93100,,,BO-P,Uyuni,town,-20.46,-66.83,,,,,1,bo-wikipedia,2026-12-28
+bo-qw82e,,,,93300,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-ywc1w,,,,93300,,,BO-L,Patacamaya,town,-17.24,-67.91,,,,,1,bo-wikipedia,2026-12-28
+bo-adt23,,,,93400,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-81nn1,,,,93400,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-bd5e8,,,,93400,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-7mfta,,,,93400,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-mr4ne,,,,93400,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,93700,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-01hhy,,,,93700,,,BO-L,La Paz,town,-16.50,-68.15,,,,,3,bo-station-pages,2026-12-28
+bo-k4hn2,,,,93700,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-nyv4r,,,,93700,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-cpfe5,,,,93700,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-nyv4r,,,,93700,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-nyv4r,,,,93700,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,94000,,,BO-N,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-qzagr,,,,94000,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-k4hn2,,,,94000,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-tgayf,,,,94000,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-vcxyq,,,,94000,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-28xcr,,,,94000,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94200,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-L,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-N,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-S,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-C,Aiquile,town,-18.20,-65.18,,,,,1,bo-wikipedia,2026-12-28
+bo-jb0bd,,,,94300,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-L,Copacabana,town,-16.17,-69.08,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-B,Guayaramerin,town,-10.83,-65.36,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-S,Montero,town,-17.34,-63.25,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-L,Patacamaya,town,-17.24,-67.91,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-B,Riberalta,town,-11.01,-66.05,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-P,Uyuni,town,-20.46,-66.83,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-L,Viacha,town,-16.65,-68.30,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-S,Warnes,town,-17.52,-63.17,,,,,1,bo-wikipedia,2026-12-28
+bo-2q41e,,,,94300,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-6ac8p,,,,94600,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-rxmct,,,,94600,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-62qf1,,,,94600,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-pq75d,,,,94600,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,94900,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,2,bo-wikipedia,2026-12-28
+bo-02zk3,,,,94900,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,94900,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-ybkgk,,,,94900,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,94900,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-yg9y1,,,,94900,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-rg0q4,,,,94900,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,95100,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-exr8y,,,,95100,,,BO-B,Guayaramerin,town,-10.83,-65.36,,,,,1,bo-wikipedia,2026-12-28
+bo-xct8d,,,,95100,,,BO-S,Montero,town,-17.34,-63.25,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,95100,,,BO-L,Viacha,town,-16.65,-68.30,,,,,1,bo-wikipedia,2026-12-28
+bo-xzyhg,,,,95100,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-tpvyf,,,,95200,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,2,bo-wikipedia,2026-12-28
+bo-qw82e,,,,95200,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-vm730,,,,95200,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-3y5z2,,,,95200,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-2qtny,,,,95400,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-2qtny,,,,95500,,,BO-N,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-xct8d,,,,95500,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,95500,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-v79wh,,,,95500,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-2qtny,,,,95500,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-2qtny,,,,95500,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-4zdx5,,,,95500,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-jq2m2,,,,95500,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-2qtny,,,,95500,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-2qtny,,,,95500,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-xct8d,,,,95500,,,BO-P,Uyuni,town,-20.46,-66.83,,,,,1,bo-wikipedia,2026-12-28
+bo-2qtny,,,,95500,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-00v51,,,,95700,,,BO-L,Copacabana,town,-16.17,-69.08,,,,,1,bo-wikipedia,2026-12-28
+bo-ekc10,,,,95800,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-nzdjg,,,,95800,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-m05te,,,,95800,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-a12qf,,,,95800,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-2qtny,,,,95900,,,BO-S,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-xct8d,,,,95900,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-2qtny,,,,95900,,,BO-B,Riberalta,town,-11.01,-66.05,,,,,1,bo-wikipedia,2026-12-28
+bo-yvp16,,,,96000,,,BO-L,Viacha,town,-16.65,-68.30,,,,,1,bo-wikipedia,2026-12-28
+bo-kdtvh,,,,96100,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,2,bo-wikipedia,2026-12-28
+bo-7z27h,,,,96100,,,BO-L,La Paz,town,-16.50,-68.15,,,,,3,bo-station-pages,2026-12-28
+bo-44gr4,,,,96100,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-p6b95,,,,96100,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-xndfa,,,,96100,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-yg9y1,,,,96100,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,96300,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-gp8mz,,,,96300,,,BO-P,Uyuni,town,-20.46,-66.83,,,,,1,bo-wikipedia,2026-12-28
+bo-c3ynx,,,,96400,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-mzwct,,,,96400,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-zenyz,,,,96400,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-zends,,,,96400,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-rwezj,,,,96700,,,BO-O,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-syxp1,,,,96700,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-d32de,,,,96700,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-yyn9z,,,,96700,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-aevm5,,,,96700,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-7s7ks,,,,96700,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-tjrpv,,,,96700,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-anc42,,,,96700,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,96900,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-mr4ne,,,,97000,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-v65ev,,,,97000,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-mmfk9,,,,97000,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-5eg0s,,,,97000,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,97000,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-2v1y7,,,,97200,,,BO-S,Warnes,town,-17.52,-63.17,,,,,1,bo-wikipedia,2026-12-28
+bo-p4f7e,,,,97300,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,3,bo-station-pages,2026-12-28
+bo-0krgw,,,,97300,,,BO-L,La Paz,town,-16.50,-68.15,,,,,3,bo-station-pages,2026-12-28
+bo-ynckn,,,,97300,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-vtxbp,,,,97300,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-cjw1v,,,,97300,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-28xcr,,,,97300,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-6ac8p,,,,97500,,,BO-S,Montero,town,-17.34,-63.25,,,,,1,bo-wikipedia,2026-12-28
+bo-atxnk,,,,97500,,,BO-L,Viacha,town,-16.65,-68.30,,,,,1,bo-wikipedia,2026-12-28
+bo-d8agv,,,,97600,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-2qtny,,,,97600,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-rxmct,,,,97700,,,BO-L,Patacamaya,town,-17.24,-67.91,,,,,1,bo-wikipedia,2026-12-28
+bo-vcxyq,,,,97900,,,BO-N,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-w877q,,,,97900,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-syxp1,,,,97900,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-6afmr,,,,97900,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-sg8qh,,,,97900,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-exr8y,,,,97900,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-1f5pm,,,,98200,,,BO-L,La Paz,town,-16.50,-68.15,,,,,3,bo-station-pages,2026-12-28
+bo-50pzn,,,,98200,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-zp06d,,,,98200,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,98300,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-z02zr,,,,98300,,,BO-L,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,98300,,,BO-S,Montero,town,-17.34,-63.25,,,,,1,bo-wikipedia,2026-12-28
+bo-tabaf,,,,98300,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-pdqpf,,,,98400,,,BO-L,Viacha,town,-16.65,-68.30,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,98500,,,,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-t39n9,,,,98500,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,2,bo-wikipedia,2026-12-28
+bo-mjgc3,,,,98500,,,BO-L,La Paz,town,-16.50,-68.15,,,,,3,bo-station-pages,2026-12-28
+bo-zx8a5,,,,98500,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-6wp5k,,,,98500,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,98500,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-ybkgk,,,,98500,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,98500,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-hxzmt,,,,98700,,,BO-L,Viacha,town,-16.65,-68.30,,,,,1,bo-wikipedia,2026-12-28
+bo-rxmct,,,,98700,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-xct8d,,,,98800,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-ysnte,,,,98800,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-z4p78,,,,98800,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-xzyhg,,,,98800,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-4aphb,,,,98800,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-585y5,,,,98900,,,BO-L,Copacabana,town,-16.17,-69.08,,,,,1,bo-wikipedia,2026-12-28
+bo-adt23,,,,99100,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,99100,,,BO-N,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-6x8vj,,,,99100,,,BO-L,La Paz,town,-16.50,-68.15,,,,,3,bo-station-pages,2026-12-28
+bo-jagnd,,,,99100,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-81nn1,,,,99100,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-e84tj,,,,99100,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-6d633,,,,99100,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-rq8dk,,,,99100,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-xct8d,,,,99300,,,,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-cqppr,,,,99300,,,BO-S,Warnes,town,-17.52,-63.17,,,,,1,bo-wikipedia,2026-12-28
+bo-pednd,,,,99400,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-02zk3,,,,99400,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-rmp21,,,,99400,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-9gm7z,,,,99400,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-swxt1,,,,99500,,,BO-P,Uyuni,town,-20.46,-66.83,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,99500,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-81nn1,,,,99700,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-p0n1s,,,,99700,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-w877q,,,,99700,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-ywc1w,,,,99700,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-hnk3p,,,,99700,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-4aphb,,,,100000,,,BO-N,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-yrkzn,,,,100000,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,3,bo-station-pages,2026-12-28
+bo-x6rsc,,,,100000,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-8s14p,,,,100000,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-6ac8p,,,,100000,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-930xb,,,,100300,,,BO-C,Aiquile,town,-18.20,-65.18,,,,,1,bo-wikipedia,2026-12-28
+bo-begcp,,,,100300,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,2,bo-wikipedia,2026-12-28
+bo-g0fqy,,,,100300,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-kdg6v,,,,100300,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-cpb55,,,,100300,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-tts4a,,,,100300,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-4aphb,,,,100300,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,100300,,,BO-P,Uyuni,town,-20.46,-66.83,,,,,1,bo-wikipedia,2026-12-28
+bo-def0y,,,,100300,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,3,bo-station-pages,2026-12-28
+bo-xvdng,,,,100500,,,,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-qcsq3,,,,100500,,,BO-L,Copacabana,town,-16.17,-69.08,,,,,1,bo-wikipedia,2026-12-28
+bo-pfzzp,,,,100600,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-4aphb,,,,100600,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-yg9y1,,,,100600,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-bh5gp,,,,100600,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-6szrt,,,,100600,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-7qvhh,,,,100600,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-a12qf,,,,100900,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-31xz8,,,,100900,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-zg6qc,,,,100900,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-ys6ry,,,,100900,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-bme6v,,,,100900,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-ybkgk,,,,100900,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-6wp5k,,,,100900,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-2xr7j,,,,100900,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-pgmny,,,,101100,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-r73tb,,,,101200,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-9shr4,,,,101200,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-pmked,,,,101200,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-4aphb,,,,101200,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-exr8y,,,,101200,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-930xb,,,,101400,,,BO-S,Warnes,town,-17.52,-63.17,,,,,1,bo-wikipedia,2026-12-28
+bo-ywc1w,,,,101500,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-ysafz,,,,101500,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-jjme6,,,,101500,,,BO-S,Montero,town,-17.34,-63.25,,,,,1,bo-wikipedia,2026-12-28
+bo-4aphb,,,,101500,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-atxnk,,,,101500,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-43qc8,,,,101500,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-ty6eq,,,,101500,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-r6y01,,,,101500,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-63f4k,,,,101700,,,BO-L,Viacha,town,-16.65,-68.30,,,,,1,bo-wikipedia,2026-12-28
+bo-2qtny,,,,101800,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-80gbd,,,,101800,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-pdqpf,,,,101800,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-6szrt,,,,101800,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-nzdjg,,,,101800,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-xct8d,,,,101900,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-q306x,,,,102100,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-yg9y1,,,,102100,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-ybkgk,,,,102100,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-a905n,,,,102100,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-ys6ry,,,,102100,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-fbf5x,,,,102100,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-qredj,,,,102300,,,BO-L,Viacha,town,-16.65,-68.30,,,,,2,bo-wikipedia,2026-12-28
+bo-e9f53,,,,102300,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-k4rby,,,,102400,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-p4dmg,,,,102400,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-6szrt,,,,102400,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-syxp1,,,,102400,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-nzdjg,,,,102400,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-vqy7v,,,,102600,,,BO-S,Warnes,town,-17.52,-63.17,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,102700,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-g2mpv,,,,102700,,,BO-C,Aiquile,town,-18.20,-65.18,,,,,1,bo-wikipedia,2026-12-28
+bo-amx1z,,,,102700,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,3,bo-station-pages,2026-12-28
+bo-6wp5k,,,,102700,,,BO-L,La Paz,town,-16.50,-68.15,,,,,3,bo-station-pages,2026-12-28
+bo-vytb2,,,,102700,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-4aphb,,,,102700,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-4aphb,,,,102700,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-6jt55,,,,102700,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-pyx9v,,,,102700,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-md82k,,,,103000,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-qtyrc,,,,103000,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-rnp5p,,,,103000,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-f1n6n,,,,103000,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-8s14p,,,,103100,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-exr8y,,,,103300,,,BO-N,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-p4dmg,,,,103300,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-k1bg7,,,,103300,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-rwezj,,,,103300,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-hmkp5,,,,103300,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-vm730,,,,103300,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-exr8y,,,,103300,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-amycf,,,,103500,,,BO-B,Guayaramerin,town,-10.83,-65.36,,,,,1,bo-wikipedia,2026-12-28
+bo-syxp1,,,,103500,,,BO-S,Montero,town,-17.34,-63.25,,,,,1,bo-wikipedia,2026-12-28
+bo-6h9sg,,,,103600,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-28xcr,,,,103600,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-6szrt,,,,103600,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-6pt2a,,,,103900,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-v3v9g,,,,103900,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-r8mtn,,,,103900,,,BO-S,Montero,town,-17.34,-63.25,,,,,1,bo-wikipedia,2026-12-28
+bo-sbe0f,,,,103900,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-exr8y,,,,103900,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-pmez7,,,,103900,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-p1qe0,,,,104200,,,BO-N,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-hd2xa,,,,104200,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-79vcx,,,,104200,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-rtkzg,,,,104200,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-zce3a,,,,104200,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-f2txt,,,,104200,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-jpsmk,,,,104200,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-hmkp5,,,,104300,,,BO-S,Montero,town,-17.34,-63.25,,,,,1,bo-wikipedia,2026-12-28
+bo-a396g,,,,104500,,,BO-N,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-a396g,,,,104500,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-a396g,,,,104500,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-a396g,,,,104500,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-a396g,,,,104500,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-a396g,,,,104500,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-a396g,,,,104500,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-a396g,,,,104500,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-a396g,,,,104500,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-a396g,,,,104700,,,BO-B,Guayaramerin,town,-10.83,-65.36,,,,,1,bo-wikipedia,2026-12-28
+bo-a396g,,,,104700,,,BO-B,Riberalta,town,-11.01,-66.05,,,,,1,bo-wikipedia,2026-12-28
+bo-hswxy,,,,104700,,,BO-L,Viacha,town,-16.65,-68.30,,,,,1,bo-wikipedia,2026-12-28
+bo-a396g,,,,104700,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-m55v9,,,,104800,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-tjrpv,,,,104800,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-9j69c,,,,104800,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-v1r9q,,,,105000,,,BO-S,Warnes,town,-17.52,-63.17,,,,,1,bo-wikipedia,2026-12-28
+bo-x11cj,,,,105100,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-yrkzn,,,,105100,,,BO-L,La Paz,town,-16.50,-68.15,,,,,3,bo-station-pages,2026-12-28
+bo-rbsdw,,,,105100,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-b6k5x,,,,105100,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-ynckn,,,,105100,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-h8w3q,,,,105100,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-81s3t,,,,105100,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-yg9y1,,,,105400,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-ghn5z,,,,105400,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-exr8y,,,,105400,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-exr8y,,,,105400,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-zx8a5,,,,105500,,,BO-T,Yacuiba,town,-22.02,-63.68,,,,,1,bo-wikipedia,2026-12-28
+bo-e84tj,,,,105700,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-s2wxz,,,,105700,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-jf7jd,,,,105700,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-n05mb,,,,105700,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-0fak4,,,,105700,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-35sqb,,,,105700,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-g0fqy,,,,106000,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-02zk3,,,,106000,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-swxt1,,,,106000,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-2m6wj,,,,106000,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-ck1mj,,,,106000,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-swxt1,,,,106000,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-7z27h,,,,106300,,,BO-N,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-7z27h,,,,106300,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-6szrt,,,,106300,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-7z27h,,,,106300,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-7z27h,,,,106300,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-7z27h,,,,106300,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-7z27h,,,,106300,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-7z27h,,,,106300,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-7z27h,,,,106300,,,BO-B,Trinidad,town,-14.83,-64.90,,,,,1,bo-wikipedia,2026-12-28
+bo-1zgcf,,,,106500,,,BO-C,,,,,,,,,1,bo-wikipedia,2026-12-28
+bo-2yf7q,,,,106500,,,BO-S,Warnes,town,-17.52,-63.17,,,,,1,bo-wikipedia,2026-12-28
+bo-2qtny,,,,106600,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-d3pch,,,,106600,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-43qc8,,,,106600,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-1ehx1,,,,106600,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-swxt1,,,,106600,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-hd2xa,,,,106600,,,BO-T,Tarija,town,-21.54,-64.73,,,,,1,bo-wikipedia,2026-12-28
+bo-5hh8y,,,,106800,,,BO-L,Viacha,town,-16.65,-68.30,,,,,1,bo-wikipedia,2026-12-28
+bo-mpz2v,,,,106900,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,2,bo-wikipedia,2026-12-28
+bo-rwezj,,,,106900,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-4ck7a,,,,106900,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-mr4ne,,,,106900,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-0z1y8,,,,106900,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,3,bo-station-pages,2026-12-28
+bo-35sqb,,,,106900,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-wa87j,,,,107200,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-nyv4r,,,,107200,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-k47nb,,,,107200,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-xa6n5,,,,107200,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-gkh5d,,,,107200,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-343bj,,,,107500,,,BO-C,Cochabamba,town,-17.38,-66.16,,,,,1,bo-wikipedia,2026-12-28
+bo-hn6ny,,,,107500,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-pfp7f,,,,107500,,,BO-O,Oruro,town,-17.97,-67.09,,,,,1,bo-wikipedia,2026-12-28
+bo-rxmct,,,,107500,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-s729c,,,,107500,,,BO-H,Sucre,town,-19.03,-65.26,,,,,1,bo-wikipedia,2026-12-28
+bo-tenw8,,,,107700,,,BO-S,Warnes,town,-17.52,-63.17,,,,,1,bo-wikipedia,2026-12-28
+bo-6ac8p,,,,107800,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28
+bo-swxt1,,,,107800,,,BO-S,Santa Cruz de la Sierra,town,-17.79,-63.18,,,,,1,bo-wikipedia,2026-12-28
+bo-a5rpv,,,,107900,,,BO-P,Potosí,town,-19.58,-65.75,,,,,1,bo-wikipedia,2026-12-28
+bo-nrh6f,,,,108000,,,BO-L,La Paz,town,-16.50,-68.15,,,,,1,bo-wikipedia,2026-12-28

@@ -1,0 +1,21 @@
+code: HR
+name: Croatia
+rds: yes
+fm_total: 606
+fm_total_unit: transmitters
+fm_total_year: 2025
+fm_total_kind: official
+fm_total_source: https://www.sabor.hr/sites/default/files/uploads/sabor/2026-05-29/161102/IZVJ_HAKOM_2025.pdf
+fm_total_note: FM transmitters in operation at the end of 2025, by the regulator's yearly report
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: national
+fm_as_of: 2026-12-28
+fm_basis: All frequencies of the public national and regional programmes, Otvoreni radio and Hrvatski katolički radio from their own pages; local stations only from Wikipedia (confidence 1)
+am_level: none
+dab_level: major
+dab_as_of: 2026-12-28
+dab_basis: Two of the regional ensembles as decoded by an open receiver in Slovenia
+notes: The PI codes of the regional programmes and most private stations are not published. The ensembles of Dalmatia and Slavonia are missing. The regulator's site did not answer.

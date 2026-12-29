@@ -1,0 +1,21 @@
+code: PH
+name: Philippines
+rds: partial
+fm_total: 1187
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://ntc.gov.ph/wp-content/uploads/2026/BSD/FM_102026.pdf
+fm_total_note: All FM stations of the regulator's nationwide list of October 2026, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-10-31
+fm_basis: Every row of the regulator's FM list of October 2026; places are towns, not transmitters; many stations have no known name
+am_level: complete
+am_as_of: 2026-10-31
+am_basis: Every row of the regulator's AM list of October 2026
+dab_level: n/a
+notes: RDS is sent by some stations (Wikipedia's Metro Manila list has a column for the RDS name); no source gives a PI.

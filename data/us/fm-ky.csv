@@ -1,0 +1,445 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-15zg7,,,,88100,WAYD,93017,US-KY,Auburn,tx,36.96,-86.55,1,,,,3,us-fcc-lms,2026-12-28
+us-c7v24,,,,88100,WTRT,88122,US-KY,Benton,tx,36.81,-88.36,2.3,,,,3,us-fcc-lms,2026-12-28
+us-15zg7,,,,88100,W201DD,147296,US-KY,Central City,tx,37.29,-87.11,0.027,,,,3,us-fcc-lms,2026-12-28
+us-wf29q,,,,88100,WDFB-FM,1199,US-KY,Danville,tx,37.60,-84.84,0.17,,,,3,us-fcc-lms,2026-12-28
+us-c80dj,,,,88100,WUIC,762690,US-KY,Harlan,tx,36.80,-83.38,2.5,,,,3,us-fcc-lms,2026-12-28
+us-vmpxh,,,,88100,WTRL,767558,US-KY,Hodgenville,tx,37.48,-85.69,0.75,,,,3,us-fcc-lms,2026-12-28
+us-0h382,,,,88100,WRFL,54586,US-KY,Lexington,tx,38.04,-84.50,7.9,,,,3,us-fcc-lms,2026-12-28
+us-vq2mh,,,,88100,WEKM-FM,763940,US-KY,Maysville,tx,38.69,-83.81,2.95,,,,3,us-fcc-lms,2026-12-28
+us-ep1w3,,,,88100,WAXG,82988,US-KY,Mount Sterling,tx,38.06,-83.96,0.3,,,,3,us-fcc-lms,2026-12-28
+us-ftnkh,,,,88100,WKVY,93774,US-KY,Somerset,tx,37.08,-84.81,4,,,,3,us-fcc-lms,2026-12-28
+us-9whre,,,,88300,W202AZ,82908,US-KY,Frankfort,tx,38.21,-84.89,0.038,,,,3,us-fcc-lms,2026-12-28
+us-hcb9v,,,,88300,WSGP,91596,US-KY,Glasgow,tx,36.82,-85.69,13,,,,3,us-fcc-lms,2026-12-28
+us-te55s,,,,88300,WEBF,90101,US-KY,Lerose,tx,37.61,-83.67,7.8,,,,3,us-fcc-lms,2026-12-28
+us-re67z,,,,88500,W203BI,64266,US-KY,Bowling Green,tx,36.96,-86.55,0.013,,,,3,us-fcc-lms,2026-12-28
+us-b17q9,,,,88500,WEKC,92574,US-KY,Corbin,tx,37.02,-84.39,21,,,,3,us-fcc-lms,2026-12-28
+us-mhe58,,,,88500,WBMK,91590,US-KY,Morehead,tx,38.18,-83.41,0.6,,,,3,us-fcc-lms,2026-12-28
+us-pdqrd,,,,88500,WJIE-FM,19880,US-KY,Okolona,tx,38.03,-85.75,24.5,,,,3,us-fcc-lms,2026-12-28
+us-8mhhz,,,,88500,WNUA,768624,US-KY,Williamstown,tx,38.62,-84.57,0.4,,,,3,us-fcc-lms,2026-12-28
+us-jq3fa,,,,88700,WLHE,765780,US-KY,Cadiz,tx,36.81,-87.94,2.5,,,,3,us-fcc-lms,2026-12-28
+us-sjgnn,,,,88700,WLCU,176645,US-KY,Campbellsville,tx,37.34,-85.36,0.8,,,,3,us-fcc-lms,2026-12-28
+us-1a754,,,,88700,WEUC,122810,US-KY,Morganfield,tx,37.74,-88.00,3,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88700,W204CP,106487,US-KY,Westport,tx,38.46,-85.42,0.01,,,,3,us-fcc-lms,2026-12-28
+us-xkvrj,,,,88700,WMMT,2476,US-KY,Whitesburg,tx,37.11,-82.74,15,,,,3,us-fcc-lms,2026-12-28
+us-69115,,,,88900,WKYU-FM,71856,US-KY,Bowling Green,tx,37.09,-86.63,0.98,,,,3,us-fcc-lms,2026-12-28
+us-aw58w,,,,88900,WEKU,18307,US-KY,Richmond,tx,38.05,-84.50,0.4,,,,3,us-fcc-lms,2026-12-28
+us-3v0gp,,,,89100,WKCX,175299,US-KY,Crittenden,tx,38.79,-84.70,10,,,,3,us-fcc-lms,2026-12-28
+us-s8kzw,,,,89100,W206BB,93979,US-KY,Madisonville,tx,37.36,-87.52,0.019,,,,3,us-fcc-lms,2026-12-28
+us-read6,,,,89100,WKYG,765784,US-KY,Murray,tx,36.65,-88.48,0.5,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89300,W207CG,140701,US-KY,Bowling Green,tx,37.05,-86.36,0.027,,,,3,us-fcc-lms,2026-12-28
+us-1y055,,,,89300,WZVK,172311,US-KY,Glasgow,tx,36.95,-85.88,0.8,,,,3,us-fcc-lms,2026-12-28
+us-8wx1j,,,,89300,WNKJ,52223,US-KY,Hopkinsville,tx,36.81,-87.41,12,,,,3,us-fcc-lms,2026-12-28
+us-ydc9s,,,,89300,WFPL,4258,US-KY,Louisville,tx,38.37,-85.84,21,,,,3,us-fcc-lms,2026-12-28
+us-xkb70,,,,89300,KYAI,92949,US-KY,Mckee,tx,37.08,-83.82,50,,,,3,us-fcc-lms,2026-12-28
+us-bx3qb,,,,89300,WIMV,161760,US-KY,Owingsville,tx,38.19,-83.77,2,,,,3,us-fcc-lms,2026-12-28
+us-qvekn,,,,89300,WGCF,10961,US-KY,Paducah,tx,37.19,-88.98,12,,,,3,us-fcc-lms,2026-12-28
+us-xkvrj,,,,89300,W207AO,2471,US-KY,Paintsville-Van Lear,tx,37.79,-82.80,0.01,,,,3,us-fcc-lms,2026-12-28
+us-xkvrj,,,,89300,W207BV,2479,US-KY,Pikeville,tx,37.49,-82.52,0.01,,,,3,us-fcc-lms,2026-12-28
+us-13x0g,,,,89500,WKMT,174018,US-KY,Fulton,tx,36.57,-88.84,4.5,,,,3,us-fcc-lms,2026-12-28
+us-0aqtn,,,,89500,WKPB,71864,US-KY,Henderson,tx,37.85,-87.33,43,,,,3,us-fcc-lms,2026-12-28
+us-xkvrj,,,,89500,W208BG,2473,US-KY,Prestonsburg,tx,37.89,-82.31,0.09,,,,3,us-fcc-lms,2026-12-28
+us-jcwnh,,,,89700,WVHM,78270,US-KY,Benton,tx,36.81,-88.22,6,,,,3,us-fcc-lms,2026-12-28
+us-bj62f,,,,89700,WYHH,4280,US-KY,Highland Heights,tx,39.04,-84.47,12,,,,3,us-fcc-lms,2026-12-28
+us-7t3xr,,,,89700,WJCE,767245,US-KY,Paintsville,tx,37.82,-82.82,0.1,,,,3,us-fcc-lms,2026-12-28
+us-8jx75,,,,89700,WDCL-FM,71857,US-KY,Somerset,tx,37.16,-85.16,100,,,,3,us-fcc-lms,2026-12-28
+us-yr6wj,,,,89900,WKVO,23901,US-KY,Georgetown,tx,38.20,-84.55,50,,,,3,us-fcc-lms,2026-12-28
+us-4vnfr,,,,89900,WHCV,768396,US-KY,Hazard,tx,37.28,-83.23,0.5,,,,3,us-fcc-lms,2026-12-28
+us-pkpvb,,,,89900,WSOF,39596,US-KY,Madisonville,tx,37.36,-87.48,39,,,,3,us-fcc-lms,2026-12-28
+us-yywp7,,,,90100,WKYP,93703,US-KY,Ledbetter,tx,37.05,-88.61,1.2,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,90100,WJSO,43693,US-KY,Pikeville,tx,37.46,-82.54,2.4,,,,3,us-fcc-lms,2026-12-28
+us-6pfjm,,,,90100,WEKP,173819,US-KY,Pineville,tx,36.75,-83.71,5.2,,,,3,us-fcc-lms,2026-12-28
+us-qyby1,,,,90100,WJCR-FM,21837,US-KY,Upton,tx,37.43,-86.03,100,,,,3,us-fcc-lms,2026-12-28
+us-xskae,,,,90300,W212BZ,140468,US-KY,Brentwood,tx,37.38,-87.47,0.019,,,,3,us-fcc-lms,2026-12-28
+us-sxd7r,,,,90300,WMKY,43765,US-KY,Morehead,tx,38.18,-83.41,4.8,,,,3,us-fcc-lms,2026-12-28
+us-vw44t,,,,90300,WKWC,34259,US-KY,Owensboro,tx,37.74,-87.12,5,,,,3,us-fcc-lms,2026-12-28
+us-s8kzw,,,,90500,WAAJ,26646,US-KY,Benton,tx,36.81,-88.22,16.5,,,,3,us-fcc-lms,2026-12-28
+us-rxt0x,,,,90500,WUOL-FM,69113,US-KY,Louisville,tx,38.37,-85.84,21,,,,3,us-fcc-lms,2026-12-28
+us-dkzv8,,,,90500,WTHL,60782,US-KY,Somerset,tx,37.13,-84.55,50,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90500,W213BP,89379,US-KY,South Portsmouth,tx,38.72,-83.00,0.01,,,,3,us-fcc-lms,2026-12-28
+us-s4z31,,,,90700,WCVK,6569,US-KY,Bowling Green,tx,37.01,-86.52,14,,,,3,us-fcc-lms,2026-12-28
+us-sg17p,,,,90700,WPTJ,93789,US-KY,Paris,tx,38.33,-84.13,15,,,,3,us-fcc-lms,2026-12-28
+us-yz3p4,,,,90900,WKUE,71860,US-KY,Elizabethtown,tx,37.75,-85.89,5.2,,,,3,us-fcc-lms,2026-12-28
+us-37d85,,,,90900,WEKH,18306,US-KY,Hazard,tx,37.19,-83.19,31,,,,3,us-fcc-lms,2026-12-28
+us-wnvk0,,,,90900,WKMD,81313,US-KY,Madisonville,tx,37.36,-87.52,20.5,,,,3,us-fcc-lms,2026-12-28
+us-pr1jw,,,,91100,WKAO,81315,US-KY,Ashland,tx,38.42,-82.40,7,,,,3,us-fcc-lms,2026-12-28
+us-tkbzh,,,,91100,WBFK,176881,US-KY,Hiseville,tx,37.11,-85.85,10,,,,3,us-fcc-lms,2026-12-28
+us-yj0wx,,,,91300,WUKY,4303,US-KY,Lexington,tx,38.10,-84.52,8,,,,3,us-fcc-lms,2026-12-28
+us-qncax,,,,91300,WKMS-FM,47080,US-KY,Murray,tx,36.92,-88.10,9,,,,3,us-fcc-lms,2026-12-28
+us-4qhv4,,,,91300,W217BP,140460,US-KY,Owensboro,tx,37.76,-87.08,0.015,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91500,W218CM,92761,US-KY,Glasgow,tx,36.96,-86.00,0.013,,,,3,us-fcc-lms,2026-12-28
+us-fd9gp,,,,91500,WVCT,70115,US-KY,Keavy,tx,36.98,-84.13,2.4,,,,3,us-fcc-lms,2026-12-28
+us-pqkph,,,,91500,WBFI,4989,US-KY,Mcdaniels,tx,37.61,-86.38,4.5,,,,3,us-fcc-lms,2026-12-28
+us-nb0fs,,,,91700,WWHR,71863,US-KY,Bowling Green,tx,37.01,-86.52,1.3,,,,3,us-fcc-lms,2026-12-28
+us-e8zvr,,,,91700,WAPD,1642,US-KY,Campbellsville,tx,37.33,-85.33,2.323,,,,3,us-fcc-lms,2026-12-28
+us-89ztw,,,,91700,W219DM,144206,US-KY,Lexington,tx,38.04,-84.40,0.01,,,,3,us-fcc-lms,2026-12-28
+us-y9r8y,,,,91700,WNLJ,92339,US-KY,Madisonville,tx,37.39,-87.49,6,,,,3,us-fcc-lms,2026-12-28
+us-re67z,,,,91700,W219DI,143879,US-KY,Morehead,tx,38.18,-83.41,0.01,,,,3,us-fcc-lms,2026-12-28
+us-ra53c,,,,91700,WYNX,765473,US-KY,Olive Hill,tx,38.28,-83.20,0.023,,,,3,us-fcc-lms,2026-12-28
+us-875zc,,,,91700,WJVK,81648,US-KY,Owensboro,tx,37.75,-87.12,0.1,,,,3,us-fcc-lms,2026-12-28
+us-57sdb,,,,91700,WNFC,175623,US-KY,Paducah,tx,37.06,-88.84,15,,,,3,us-fcc-lms,2026-12-28
+us-qgbkx,,,,91700,WWJD,56225,US-KY,Pippa Passes,tx,37.33,-82.87,7.3,,,,3,us-fcc-lms,2026-12-28
+us-5pk66,,,,91900,WFPK,38621,US-KY,Louisville,tx,38.37,-85.84,6.8,,,,3,us-fcc-lms,2026-12-28
+us-xbjwz,,,,92100,WSGJ-LP,192729,US-KY,Bowling Green,tx,37.00,-86.45,0.1,,,,3,us-fcc-lms,2026-12-28
+us-y2cyr,,,,92100,WBVX,30191,US-KY,Carlisle,tx,38.23,-83.87,32,,,,3,us-fcc-lms,2026-12-28
+us-x2b4r,,,,92100,WNKU-LP,135044,US-KY,Covington,tx,39.11,-84.56,0.006,,,,3,us-fcc-lms,2026-12-28
+us-htetg,,,,92100,W221EU,141101,US-KY,Elkton,tx,36.81,-87.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6g54f,,,,92100,WKYF,164226,US-KY,Fredonia,tx,37.26,-88.03,4.6,,,,3,us-fcc-lms,2026-12-28
+us-s9qj9,,,,92100,W221EG,202058,US-KY,Hawesville,tx,37.93,-86.72,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8wx1j,,,,92100,W221AA,141597,US-KY,Murray,tx,36.61,-88.32,0.055,,,,3,us-fcc-lms,2026-12-28
+us-5hayk,,,,92100,WWZG,72293,US-KY,Park City,tx,37.18,-85.92,4.9,,,,3,us-fcc-lms,2026-12-28
+us-twgq6,,,,92300,W222CZ,156061,US-KY,Franklin,tx,36.74,-86.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1ryfy,,,,92300,WYGE,19794,US-KY,London,tx,37.15,-84.12,23.5,,,,3,us-fcc-lms,2026-12-28
+us-n6dy6,,,,92300,WHKQ,38568,US-KY,Louisa,tx,38.18,-82.63,4.5,,,,3,us-fcc-lms,2026-12-28
+us-xn2be,,,,92300,W222CD,144748,US-KY,Louisville,tx,38.08,-85.79,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yar7j,,,,92500,W223CV,148567,US-KY,Lexington,tx,38.05,-84.50,0.063,,,,3,us-fcc-lms,2026-12-28
+us-fj5dn,,,,92500,W223DK,203138,US-KY,Louisville,tx,38.48,-85.63,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c5k8z,,,,92500,WBKR,67778,US-KY,Owensboro,tx,37.61,-87.05,100,,,,3,us-fcc-lms,2026-12-28
+us-qncax,,,,92500,W223BO,81527,US-KY,Paducah,tx,37.09,-88.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8x8f3,,,,92500,W223CU,155988,US-KY,Richmond,tx,37.66,-84.15,0.225,,,,3,us-fcc-lms,2026-12-28
+us-sdv80,,,,92500,WEIM-LP,194595,US-KY,West Liberty,tx,37.94,-83.23,0.018,,,,3,us-fcc-lms,2026-12-28
+us-nsnjr,,,,92700,WDMZ-LP,191651,US-KY,Benton,tx,36.82,-88.38,0.028,,,,3,us-fcc-lms,2026-12-28
+us-gvfvj,,,,92700,WCMI-FM,21589,US-KY,Catlettsburg,tx,38.47,-82.59,0.45,,,,3,us-fcc-lms,2026-12-28
+us-sxd7r,,,,92700,W224CV,141971,US-KY,Hazard,tx,37.17,-83.13,0.01,,,,3,us-fcc-lms,2026-12-28
+us-x0yjg,,,,92700,WMIK-FM,14731,US-KY,Middlesboro,tx,36.60,-83.80,0.35,,,,3,us-fcc-lms,2026-12-28
+us-g9h9h,,,,92700,WHVE,26639,US-KY,Russell Springs,tx,37.03,-85.13,6,,,,3,us-fcc-lms,2026-12-28
+us-me1g5,,,,92900,W225BS,157649,US-KY,Elizabethtown,tx,37.75,-85.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qzqra,,,,92900,WVLK-FM,27417,US-KY,Lexington,tx,38.04,-84.40,7,,,,3,us-fcc-lms,2026-12-28
+us-28mxx,,,,92900,W225CL,147373,US-KY,Owensboro,tx,37.78,-87.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7fgaf,,,,93100,WMKZ,43654,US-KY,Monticello,tx,36.83,-84.85,1.45,,,,3,us-fcc-lms,2026-12-28
+us-vn9pb,,,,93100,WDHR,18224,US-KY,Pikeville,tx,37.47,-82.55,22,,,,3,us-fcc-lms,2026-12-28
+us-wbpz1,,,,93300,WDNS,15258,US-KY,Bowling Green,tx,36.94,-86.25,12,,,,3,us-fcc-lms,2026-12-28
+us-n2fp8,,,,93300,W227CI,141051,US-KY,Catlettsburg,tx,38.47,-82.60,0.13,,,,3,us-fcc-lms,2026-12-28
+us-d2jn8,,,,93300,W227CW,145363,US-KY,Lexington-Fayette,tx,38.07,-84.49,0.099,,,,3,us-fcc-lms,2026-12-28
+us-yr6wj,,,,93300,W227AX,145364,US-KY,Morehead,tx,38.18,-83.41,0.142,,,,3,us-fcc-lms,2026-12-28
+us-3f7q2,,,,93300,WOPW-LP,192353,US-KY,Mount Vernon,tx,37.35,-84.33,0.01,,,,3,us-fcc-lms,2026-12-28
+us-gcnqt,,,,93300,WKYQ,6877,US-KY,Paducah,tx,37.01,-88.61,100,,,,3,us-fcc-lms,2026-12-28
+us-q7vqx,,,,93300,WXLN-LP,135254,US-KY,Shelbyville,tx,38.21,-85.20,0.1,,,,3,us-fcc-lms,2026-12-28
+us-2vk5t,,,,93500,WMMG-FM,40928,US-KY,Brandenburg,tx,37.98,-86.16,3.4,,,,3,us-fcc-lms,2026-12-28
+us-5t5f6,,,,93500,WAIN-FM,67714,US-KY,Columbia,tx,37.11,-85.28,4.6,,,,3,us-fcc-lms,2026-12-28
+us-9e897,,,,93500,WDPJ-LP,193814,US-KY,Danville,tx,37.63,-84.75,0.1,,,,3,us-fcc-lms,2026-12-28
+us-msf7a,,,,93500,W228CL,145358,US-KY,Frankfort,tx,38.22,-84.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r9bck,,,,93500,WSPP-LP,135680,US-KY,Hopkinsville,tx,36.87,-87.51,0.1,,,,3,us-fcc-lms,2026-12-28
+us-h7me7,,,,93500,W228EO,203047,US-KY,Louisville,tx,38.27,-85.71,0.05,,,,3,us-fcc-lms,2026-12-28
+us-7rzve,,,,93500,W228DV,200108,US-KY,Madisonville,tx,37.41,-87.57,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9dmaz,,,,93700,WDGG,21436,US-KY,Ashland,tx,38.39,-82.66,0.45,,,,3,us-fcc-lms,2026-12-28
+us-bdhgt,,,,93700,W229DB,200106,US-KY,Buffalo,tx,37.55,-85.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1e0rq,,,,93700,WRVG-LP,134608,US-KY,Georgetown,tx,38.21,-84.55,0.1,,,,3,us-fcc-lms,2026-12-28
+us-k85we,,,,93700,W229CP,157721,US-KY,Richmond,tx,37.75,-84.21,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7htr2,,,,93900,WSEK-FM,37027,US-KY,Burnside,tx,37.14,-84.50,50,,,,3,us-fcc-lms,2026-12-28
+us-59zvp,,,,93900,WLXU-LP,194135,US-KY,Lexington,tx,38.07,-84.49,0.049,,,,3,us-fcc-lms,2026-12-28
+us-81kh0,,,,93900,WKTG,60877,US-KY,Madisonville,tx,37.35,-87.49,35,,,,3,us-fcc-lms,2026-12-28
+us-x0e7v,,,,93900,W230BN,145366,US-KY,Mayfield,tx,36.76,-88.66,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mhedz,,,,94100,WLYE-FM,57897,US-KY,Glasgow,tx,36.98,-85.87,4.5,,,,3,us-fcc-lms,2026-12-28
+us-48czn,,,,94100,W231DX,203240,US-KY,Jackson,tx,37.67,-83.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-57jft,,,,94100,W231DB,156171,US-KY,Lagrange,tx,38.35,-85.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mwbaa,,,,94100,W231DM,155931,US-KY,Lancaster,tx,37.91,-84.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-61803,,,,94300,WULF,25799,US-KY,Hardinsburg,tx,37.87,-86.23,40,,,,3,us-fcc-lms,2026-12-28
+us-937yr,,,,94300,WIFX-FM,37155,US-KY,Jenkins,tx,37.15,-82.77,6.3,,,,3,us-fcc-lms,2026-12-28
+us-p10v0,,,,94300,WRND,14915,US-KY,Oak Grove,tx,36.64,-87.43,6,,,,3,us-fcc-lms,2026-12-28
+us-b58pg,,,,94300,WIJS-LP,195839,US-KY,Somerset,tx,37.13,-84.63,0.085,,,,3,us-fcc-lms,2026-12-28
+us-q6s10,,,,94500,W233CZ,145215,US-KY,Bowling Green,tx,37.01,-86.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-f6xqd,,,,94500,WMXL,68208,US-KY,Lexington,tx,38.12,-84.45,85,,,,3,us-fcc-lms,2026-12-28
+us-avyc9,,,,94500,WBFW,184596,US-KY,Smith Mills,tx,37.74,-88.02,5.4,,,,3,us-fcc-lms,2026-12-28
+us-s16jh,,,,94700,WZYK,71613,US-KY,Clinton,tx,36.76,-88.66,50,,,,3,us-fcc-lms,2026-12-28
+us-2nvfa,,,,94700,WKLW-FM,3432,US-KY,Paintsville,tx,37.81,-82.80,4.9,,,,3,us-fcc-lms,2026-12-28
+us-s43by,,,,94700,WBIO,65577,US-KY,Philpot,tx,37.70,-86.99,3,,,,3,us-fcc-lms,2026-12-28
+us-1a94j,,,,94900,W235DB,202245,US-KY,Lebanon,tx,37.55,-85.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-59c46,,,,94900,W235AK,150275,US-KY,Lexington,tx,38.07,-84.49,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4c9p7,,,,94900,W235AC,26647,US-KY,Madisonville,tx,37.36,-87.50,0.17,,,,3,us-fcc-lms,2026-12-28
+us-61gf8,,,,95100,WGGC,27007,US-KY,Bowling Green,tx,36.91,-86.19,100,,,,3,us-fcc-lms,2026-12-28
+us-hp3js,,,,95100,WFLE-FM,21719,US-KY,Flemingsburg,tx,38.41,-83.58,2.35,,,,3,us-fcc-lms,2026-12-28
+us-satkr,,,,95100,W236AN,140963,US-KY,Louisville,tx,38.36,-85.85,0.235,,,,3,us-fcc-lms,2026-12-28
+us-ab83t,,,,95100,WWZB-LP,191697,US-KY,Manchester,tx,37.15,-83.75,0.004,,,,3,us-fcc-lms,2026-12-28
+us-37d85,,,,95100,W236AY,141596,US-KY,Pikeville,tx,37.49,-82.52,0.01,,,,3,us-fcc-lms,2026-12-28
+us-0cqpw,,,,95100,WIOP-LP,196989,US-KY,Shepherdsville,tx,38.01,-85.69,0.034,,,,3,us-fcc-lms,2026-12-28
+us-r661a,,,,95100,W236CS,142215,US-KY,Whitesburg,tx,37.11,-82.74,0.215,,,,3,us-fcc-lms,2026-12-28
+us-c98qz,,,,95100,WNLW-LP,134917,US-KY,Williamsburg,tx,36.74,-84.17,0.1,,,,3,us-fcc-lms,2026-12-28
+us-81fps,,,,95300,WLHN-LP,192730,US-KY,Brandenburg,tx,37.99,-86.18,0.047,,,,3,us-fcc-lms,2026-12-28
+us-tryn2,,,,95300,WIKI,72388,US-KY,Carrollton,tx,38.64,-85.21,1.8,,,,3,us-fcc-lms,2026-12-28
+us-qm9vg,,,,95300,WRHR-LP,133957,US-KY,Corbin,tx,36.93,-84.09,0.1,,,,3,us-fcc-lms,2026-12-28
+us-62ndp,,,,95300,WKVN,68810,US-KY,Corydon,tx,37.59,-87.98,25,,,,3,us-fcc-lms,2026-12-28
+us-pj9ss,,,,95300,W237BV,145325,US-KY,Hopkinsville,tx,36.93,-87.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hr5v1,,,,95300,WVRB,69991,US-KY,Wilmore,tx,37.96,-84.55,4.1,,,,3,us-fcc-lms,2026-12-28
+us-epzk4,,,,95500,WCXE-LP,135059,US-KY,Erlanger,tx,39.01,-84.64,0.055,,,,3,us-fcc-lms,2026-12-28
+us-mwbaa,,,,95500,W238CN,155751,US-KY,Lancaster,tx,37.54,-84.45,0.23,,,,3,us-fcc-lms,2026-12-28
+us-xmbyg,,,,95500,W238AN,145533,US-KY,Mayfield,tx,36.77,-88.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-50hbp,,,,95500,WYJR-LP,192103,US-KY,Middlesboro,tx,36.61,-83.75,0.1,,,,3,us-fcc-lms,2026-12-28
+us-q1q31,,,,95500,WQHY,71347,US-KY,Prestonsburg,tx,37.70,-82.78,100,,,,3,us-fcc-lms,2026-12-28
+us-asnws,,,,95500,WJOR-LP,192733,US-KY,Whitesville,tx,37.68,-86.87,0.1,,,,3,us-fcc-lms,2026-12-28
+us-895h8,,,,95700,WCCK,63436,US-KY,Calvert City,tx,37.11,-88.36,3.5,,,,3,us-fcc-lms,2026-12-28
+us-e41c7,,,,95700,WLXL-LP,194665,US-KY,Lexington,tx,38.07,-84.54,0.06,,,,3,us-fcc-lms,2026-12-28
+us-62zb4,,,,95700,W239CP,200339,US-KY,Monticello,tx,36.81,-84.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1njtz,,,,95700,W239DC,200234,US-KY,Stanton,tx,37.91,-83.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v207s,,,,95900,W240CP,139196,US-KY,Bowling Green,tx,36.96,-86.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x61hx,,,,95900,WFTM-FM,62216,US-KY,Maysville,tx,38.63,-83.78,3,,,,3,us-fcc-lms,2026-12-28
+us-dz7t6,,,,95900,W240CL,140614,US-KY,Pikeville,tx,37.47,-82.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-q7y2x,,,,95900,WKRI-LP,196114,US-KY,Richmond,tx,37.72,-84.31,0.1,,,,3,us-fcc-lms,2026-12-28
+us-j1wjp,,,,95900,W240DV,200262,US-KY,Russell Springs,tx,37.09,-85.08,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fhf44,,,,95900,WGKY,53945,US-KY,Wickliffe,tx,36.94,-88.97,4.9,,,,3,us-fcc-lms,2026-12-28
+us-ayzd1,,,,96100,WKKQ,3954,US-KY,North Corbin,tx,36.87,-83.89,25,,,,3,us-fcc-lms,2026-12-28
+us-mex7y,,,,96100,WSTO,51072,US-KY,Owensboro,tx,37.77,-87.36,100,,,,3,us-fcc-lms,2026-12-28
+us-6s1mb,,,,96100,WZNN,59387,US-KY,Paris,tx,38.19,-84.37,2.3,,,,3,us-fcc-lms,2026-12-28
+us-8n8t7,,,,96300,W242BR,158297,US-KY,Harlan,tx,36.90,-83.30,0.03,,,,3,us-fcc-lms,2026-12-28
+us-yysaa,,,,96300,WIVY,23344,US-KY,Morehead,tx,38.19,-83.40,2.9,,,,3,us-fcc-lms,2026-12-28
+us-3jncr,,,,96300,W242CX,201098,US-KY,Paducah,tx,37.05,-88.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jcbg2,,,,96300,WXKY,37560,US-KY,Stanford,tx,37.52,-84.87,4.5,,,,3,us-fcc-lms,2026-12-28
+us-rwjks,,,,96500,W243CU,90883,US-KY,Henderson,tx,37.89,-87.54,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3wdka,,,,96500,W243CH,21839,US-KY,Hopkinsville,tx,36.86,-87.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hbbz6,,,,96500,W243DG,143040,US-KY,Winchester,tx,38.03,-84.45,0.082,,,,3,us-fcc-lms,2026-12-28
+us-59rb8,,,,96700,WANV,162367,US-KY,Annville,tx,37.22,-84.03,1.85,,,,3,us-fcc-lms,2026-12-28
+us-tjswn,,,,96700,WOVO,71244,US-KY,Auburn,tx,36.84,-86.26,45,,,,3,us-fcc-lms,2026-12-28
+us-b17q9,,,,96900,W245AS,146303,US-KY,Barbourville,tx,36.86,-83.87,0.055,,,,3,us-fcc-lms,2026-12-28
+us-4ks9z,,,,96900,W245CP,141976,US-KY,Hazard,tx,37.19,-83.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qxahs,,,,96900,WDDJ,54719,US-KY,Paducah,tx,37.10,-88.62,100,,,,3,us-fcc-lms,2026-12-28
+us-z67qe,,,,96900,WGKS,36140,US-KY,Stamping Ground,tx,38.13,-84.35,50,,,,3,us-fcc-lms,2026-12-28
+us-1a94j,,,,97100,W246AT,145097,US-KY,Bardstown,tx,37.82,-85.49,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5j1mp,,,,97100,WXOX-LP,194204,US-KY,Louisville,tx,38.25,-85.73,0.084,,,,3,us-fcc-lms,2026-12-28
+us-0ewbg,,,,97100,WJQQ,21624,US-KY,Somerset,tx,36.97,-84.57,27.5,,,,3,us-fcc-lms,2026-12-28
+us-pvd95,,,,97100,WXCM,73214,US-KY,Whitesville,tx,37.70,-86.99,4,,,,3,us-fcc-lms,2026-12-28
+us-gcjwt,,,,97300,WYGY,40915,US-KY,Fort Thomas,tx,39.20,-84.52,2.55,,,,3,us-fcc-lms,2026-12-28
+us-rxwgx,,,,97300,W247DM,139195,US-KY,Glasgow,tx,36.96,-86.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-275d3,,,,97300,WJSN-FM,28905,US-KY,Jackson,tx,37.67,-83.41,19,,,,3,us-fcc-lms,2026-12-28
+us-r5t7s,,,,97300,W247CT,153203,US-KY,Lexington,tx,38.04,-84.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-a68ep,,,,97500,W248CF,142552,US-KY,Bowling Green,tx,36.96,-86.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tfm0r,,,,97500,WZZP,83979,US-KY,Hopkinsville,tx,36.77,-87.47,6,,,,3,us-fcc-lms,2026-12-28
+us-pwaaz,,,,97500,WAMZ,11921,US-KY,Louisville,tx,38.06,-85.73,100,,,,3,us-fcc-lms,2026-12-28
+us-pfj4z,,,,97500,W248CP,152882,US-KY,Paducah,tx,37.14,-88.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3af0h,,,,97700,W249DJ,158396,US-KY,Lexington,tx,38.03,-84.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8htwr,,,,97700,W249DT,200077,US-KY,Mount Vernon,tx,37.40,-84.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9p705,,,,97700,WKCA,56222,US-KY,Salt Lick,tx,38.18,-83.41,3.7,,,,3,us-fcc-lms,2026-12-28
+us-hshbn,,,,97700,WREF,67479,US-KY,Sebree,tx,37.71,-87.53,11.5,,,,3,us-fcc-lms,2026-12-28
+us-hcn8z,,,,97700,W249DF,155331,US-KY,Somerset,tx,37.08,-84.66,0.21,,,,3,us-fcc-lms,2026-12-28
+us-c9we1,,,,97900,W250CL,200797,US-KY,Corbin,tx,36.98,-84.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-trkqy,,,,97900,WZQQ,37110,US-KY,Hyden,tx,37.27,-83.13,2,,,,3,us-fcc-lms,2026-12-28
+us-cdz33,,,,97900,W250BD,141367,US-KY,Louisville,tx,38.25,-85.76,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7nptg,,,,97900,W250CK,201124,US-KY,Murray,tx,36.63,-88.30,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s9qj9,,,,97900,W250BW,139308,US-KY,Whitesville,tx,37.80,-86.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zvk54,,,,98100,W251BT,141107,US-KY,Glasgow,tx,36.96,-86.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3nqeq,,,,98100,WBUL-FM,70192,US-KY,Lexington,tx,38.04,-84.45,100,,,,3,us-fcc-lms,2026-12-28
+us-cas7y,,,,98100,W251AI,34003,US-KY,Pikeville,tx,37.47,-82.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0qrg0,,,,98100,W251CV,200270,US-KY,Pineville,tx,36.77,-83.72,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4sv61,,,,98300,W252CV,139193,US-KY,Bowling Green,tx,37.01,-86.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-92smr,,,,98300,WQXE,26017,US-KY,Elizabethtown,tx,37.67,-86.02,8.5,,,,3,us-fcc-lms,2026-12-28
+us-1fss2,,,,98300,WKSG,53102,US-KY,Garrison,tx,38.61,-83.04,5.2,,,,3,us-fcc-lms,2026-12-28
+us-xe6x1,,,,98300,W252EE,200271,US-KY,Middlesboro,tx,36.61,-83.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pqkph,,,,98300,W252CW,145264,US-KY,Owensboro,tx,37.76,-87.11,0.055,,,,3,us-fcc-lms,2026-12-28
+us-ft3yh,,,,98300,WGWD-LP,195095,US-KY,Paintsville,tx,37.80,-82.80,0.003,,,,3,us-fcc-lms,2026-12-28
+us-fc317,,,,98300,WHAY,67124,US-KY,Whitley City,tx,36.80,-84.49,3.1,,,,3,us-fcc-lms,2026-12-28
+us-dyead,,,,98500,WJTE-LP,133924,US-KY,East Bernstadt,tx,37.21,-84.15,0.009,,,,3,us-fcc-lms,2026-12-28
+us-4qhv4,,,,98500,W253BK,148885,US-KY,Winchester,tx,38.04,-84.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-erm48,,,,98700,WHOP-FM,27633,US-KY,Hopkinsville,tx,36.93,-87.55,1,,,,3,us-fcc-lms,2026-12-28
+us-270pb,,,,98700,WKDO-FM,8890,US-KY,Liberty,tx,37.31,-84.92,25,,,,3,us-fcc-lms,2026-12-28
+us-crzbc,,,,98700,W254CC,138392,US-KY,Owensboro,tx,37.78,-87.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0hj9s,,,,98900,W255CX,157967,US-KY,Berea,tx,37.59,-84.30,0.038,,,,3,us-fcc-lms,2026-12-28
+us-8h15g,,,,98900,W255DT,143295,US-KY,Glasgow,tx,37.04,-86.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g4mrg,,,,98900,WSIP-FM,60502,US-KY,Paintsville,tx,37.80,-82.80,100,,,,3,us-fcc-lms,2026-12-28
+us-peq5m,,,,98900,WNRW,60706,US-KY,Prospect,tx,38.40,-85.62,43,,,,3,us-fcc-lms,2026-12-28
+us-z3gcx,,,,99100,WKYY,170956,US-KY,Beaver Dam,tx,37.36,-86.80,1,,,,3,us-fcc-lms,2026-12-28
+us-we6td,,,,99100,WHSX,48707,US-KY,Edmonton,tx,37.01,-85.54,6,,,,3,us-fcc-lms,2026-12-28
+us-endg7,,,,99100,WCBL-FM,53944,US-KY,Grand Rivers,tx,37.11,-88.36,16,,,,3,us-fcc-lms,2026-12-28
+us-11mqd,,,,99100,WJMM-FM,22085,US-KY,Keene,tx,38.07,-84.49,2.1,,,,3,us-fcc-lms,2026-12-28
+us-6earq,,,,99100,W256BM,153434,US-KY,North Corbin,tx,37.02,-84.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pb9rn,,,,99100,W256CF,140464,US-KY,Owensboro,tx,37.74,-87.12,0.185,,,,3,us-fcc-lms,2026-12-28
+us-6335n,,,,99300,WWGY,71506,US-KY,Fulton,tx,36.47,-88.95,3,,,,3,us-fcc-lms,2026-12-28
+us-f21v4,,,,99300,W257EV,202114,US-KY,Hopkinsville,tx,36.93,-87.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t284x,,,,99300,W257DP,155944,US-KY,Irvine,tx,37.67,-83.96,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cz3js,,,,99300,WLEZ,48245,US-KY,Lebanon Junction,tx,37.74,-85.81,6,,,,3,us-fcc-lms,2026-12-28
+us-yg6yx,,,,99300,W257EE,200105,US-KY,Paintsville,tx,37.86,-82.79,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jqwkg,,,,99300,WVLE,60148,US-KY,Scottsville,tx,36.74,-86.17,6,,,,3,us-fcc-lms,2026-12-28
+us-s2zr6,,,,99500,WKDP-FM,19816,US-KY,Corbin,tx,36.95,-83.98,25,,,,3,us-fcc-lms,2026-12-28
+us-3e90t,,,,99500,W258DH,201184,US-KY,Harrodsburg,tx,37.73,-84.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zj8z3,,,,99500,WKDQ,6871,US-KY,Henderson,tx,37.88,-87.54,13,,,,3,us-fcc-lms,2026-12-28
+us-zxx73,,,,99500,W258AJ,85723,US-KY,Murray,tx,36.61,-88.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ptxfn,,,,99500,W258AN,145480,US-KY,Paducah,tx,37.05,-88.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zdp8a,,,,99500,WMKK-LP,193025,US-KY,Richmond,tx,37.75,-84.21,0.024,,,,3,us-fcc-lms,2026-12-28
+us-vwtwk,,,,99700,WUGO,9212,US-KY,Grayson,tx,38.33,-82.98,4.8,,,,3,us-fcc-lms,2026-12-28
+us-87vyr,,,,99700,WXCN-LP,194212,US-KY,Lexington,tx,38.03,-84.45,0.075,,,,3,us-fcc-lms,2026-12-28
+us-0rnwz,,,,99700,WDJX,55498,US-KY,Louisville,tx,38.36,-85.84,24,,,,3,us-fcc-lms,2026-12-28
+us-13rqg,,,,99700,W256EB,201031,US-KY,Mt. Sterling,tx,38.06,-83.94,0.005,,,,3,us-fcc-lms,2026-12-28
+us-e0nay,,,,99900,W260DH,200007,US-KY,Fort Campbell,tx,36.54,-87.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vtkny,,,,99900,WXMZ,26494,US-KY,Hartford,tx,37.36,-86.80,6,,,,3,us-fcc-lms,2026-12-28
+us-p25an,,,,99900,WVLC,51805,US-KY,Mannsville,tx,37.18,-85.14,11,,,,3,us-fcc-lms,2026-12-28
+us-hz023,,,,99900,WMTC-FM,34241,US-KY,Vancleve,tx,37.62,-83.49,6,,,,3,us-fcc-lms,2026-12-28
+us-qzepk,,,,100100,WMDJ-FM,21815,US-KY,Allen,tx,37.59,-82.72,2.6,,,,3,us-fcc-lms,2026-12-28
+us-krkb0,,,,100100,W261CO,156300,US-KY,Louisville,tx,38.27,-85.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7093d,,,,100100,W261DO,201579,US-KY,Scottsville,tx,36.74,-86.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h2vcq,,,,100100,WKQQ,68206,US-KY,Winchester,tx,38.13,-84.49,20,,,,3,us-fcc-lms,2026-12-28
+us-6z8v4,,,,100300,WVVR,73970,US-KY,Hopkinsville,tx,36.95,-87.67,100,,,,3,us-fcc-lms,2026-12-28
+us-tkna7,,,,100500,WSDF,53593,US-KY,Louisville,tx,38.19,-85.52,37,,,,3,us-fcc-lms,2026-12-28
+us-q69zj,,,,100500,W263BG,138372,US-KY,Owensboro,tx,37.78,-87.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r015s,,,,100700,WKLX,10515,US-KY,Brownsville,tx,37.16,-86.33,8,,,,3,us-fcc-lms,2026-12-28
+us-t050b,,,,100700,WCYO,34247,US-KY,Irvine,tx,37.72,-84.04,11,,,,3,us-fcc-lms,2026-12-28
+us-075qd,,,,100700,WPJP-LP,192731,US-KY,Madisonville,tx,37.36,-87.50,0.023,,,,3,us-fcc-lms,2026-12-28
+us-zbxxs,,,,100900,WANY-FM,834,US-KY,Albany,tx,36.72,-85.13,2.1,,,,3,us-fcc-lms,2026-12-28
+us-24ryt,,,,100900,W265BW,145580,US-KY,Cadiz,tx,36.88,-87.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ncb5y,,,,100900,W265CH,153981,US-KY,Grayson,tx,38.33,-82.98,0.25,,,,3,us-fcc-lms,2026-12-28
+us-py2g8,,,,100900,WLSK,36886,US-KY,Lebanon,tx,37.67,-85.19,3.9,,,,3,us-fcc-lms,2026-12-28
+us-p366y,,,,100900,WXND-LP,192887,US-KY,Louisville,tx,38.25,-85.66,0.1,,,,3,us-fcc-lms,2026-12-28
+us-yrks9,,,,100900,W265DZ,202802,US-KY,Mayfield,tx,36.77,-88.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-afth4,,,,100900,W265DT,200263,US-KY,Paris,tx,38.23,-84.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0n2vx,,,,101100,WIZF,5893,US-KY,Erlanger,tx,39.11,-84.49,1.5,,,,3,us-fcc-lms,2026-12-28
+us-z3wz5,,,,101100,WSGS,43964,US-KY,Hazard,tx,37.19,-83.18,100,,,,3,us-fcc-lms,2026-12-28
+us-z7rp3,,,,101100,W266CO,151071,US-KY,Paducah,tx,37.10,-88.62,0.1,,,,3,us-fcc-lms,2026-12-28
+us-5eq83,,,,101100,WUBT,34387,US-KY,Russellville,tx,36.53,-86.69,47,,,,3,us-fcc-lms,2026-12-28
+us-5twd4,,,,101300,W267CW,200776,US-KY,Cynthiana,tx,38.40,-84.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9dmab,,,,101300,W267BM,144738,US-KY,Hawesville,tx,37.78,-87.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x5hyr,,,,101300,WMJM,10322,US-KY,Jeffersontown,tx,38.23,-85.51,2,,,,3,us-fcc-lms,2026-12-28
+us-0amf9,,,,101300,WIHE-LP,192439,US-KY,Liberty,tx,37.32,-84.92,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wy1xs,,,,101300,WMSK-FM,162349,US-KY,Sturgis,tx,37.55,-87.99,5.4,,,,3,us-fcc-lms,2026-12-28
+us-b9ez6,,,,101500,W268CE,145164,US-KY,Morgantown,tx,37.23,-86.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y8cy5,,,,101500,WLXX,71249,US-KY,Richmond,tx,37.88,-84.33,9,,,,3,us-fcc-lms,2026-12-28
+us-bp2e7,,,,101500,WKMO-FM,36632,US-KY,Vine Grove,tx,37.72,-86.02,6,,,,3,us-fcc-lms,2026-12-28
+us-ptxfn,,,,101700,W269DO,201099,US-KY,Mayfield,tx,36.77,-88.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jpz0r,,,,101700,WKYM,63323,US-KY,Monticello,tx,36.81,-84.85,1.75,,,,3,us-fcc-lms,2026-12-28
+us-h1mc9,,,,101700,W269DD,26648,US-KY,Munfordville,tx,37.18,-85.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8wx1j,,,,101700,W269CD,52224,US-KY,Providence,tx,37.41,-87.76,0.038,,,,3,us-fcc-lms,2026-12-28
+us-ns027,,,,101700,WVKY,60081,US-KY,Shelbyville,tx,38.21,-85.15,6,,,,3,us-fcc-lms,2026-12-28
+us-c2x0z,,,,101900,WEKV,46945,US-KY,Central City,tx,37.58,-86.99,100,,,,3,us-fcc-lms,2026-12-28
+us-q7bv1,,,,101900,W270DI,200104,US-KY,Columbia,tx,37.11,-85.28,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xkvrj,,,,101900,W270BS,2477,US-KY,Harlan,tx,36.90,-83.30,0.01,,,,3,us-fcc-lms,2026-12-28
+us-6earq,,,,101900,WKFC,164241,US-KY,Hustonville,tx,37.43,-84.66,3.5,,,,3,us-fcc-lms,2026-12-28
+us-a63ap,,,,101900,W270DE,200913,US-KY,Lexington,tx,38.07,-84.49,0.045,,,,3,us-fcc-lms,2026-12-28
+us-431x4,,,,101900,W270CR,91679,US-KY,Louisville,tx,38.23,-85.82,0.114,,,,3,us-fcc-lms,2026-12-28
+us-7aqxw,,,,102100,WLJC,27695,US-KY,Beattyville,tx,37.61,-83.69,1.5,,,,3,us-fcc-lms,2026-12-28
+us-wpcmp,,,,102100,WKYL,22938,US-KY,Lawrenceburg,tx,38.03,-84.88,6,,,,3,us-fcc-lms,2026-12-28
+us-vmk1b,,,,102100,WLLE,56556,US-KY,Mayfield,tx,36.77,-88.65,50,,,,3,us-fcc-lms,2026-12-28
+us-es2rx,,,,102300,WXMA,37236,US-KY,Louisville,tx,38.24,-85.76,6,,,,3,us-fcc-lms,2026-12-28
+us-rxmmg,,,,102300,WBGN,61047,US-KY,Munfordville,tx,37.18,-85.92,4.9,,,,3,us-fcc-lms,2026-12-28
+us-srs3f,,,,102300,WLLK-FM,72780,US-KY,Somerset,tx,37.06,-84.65,6,,,,3,us-fcc-lms,2026-12-28
+us-b1tb0,,,,102300,WWQB,166078,US-KY,Westwood,tx,38.42,-82.54,15,,,,3,us-fcc-lms,2026-12-28
+us-z6dmq,,,,102500,WWBZ-LP,194619,US-KY,Hyden,tx,37.22,-83.41,0.1,,,,3,us-fcc-lms,2026-12-28
+us-b17q9,,,,102500,W273AY,146280,US-KY,Middlesboro,tx,36.64,-83.77,0.01,,,,3,us-fcc-lms,2026-12-28
+us-ddxsx,,,,102500,WLTO,11673,US-KY,Nicholasville,tx,37.86,-84.52,4.6,,,,3,us-fcc-lms,2026-12-28
+us-3jncr,,,,102500,W273CH,142669,US-KY,Paducah,tx,37.05,-88.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hvkpp,,,,102700,WLME,25962,US-KY,Lewisport,tx,37.80,-86.85,2.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,102700,W274AM,157478,US-KY,Louisville,tx,38.17,-85.68,0.055,,,,3,us-fcc-lms,2026-12-28
+us-1kcbt,,,,102700,WMJL-FM,31436,US-KY,Marion,tx,37.34,-88.07,6,,,,3,us-fcc-lms,2026-12-28
+us-ya35p,,,,102700,WOKH,71010,US-KY,Springfield,tx,37.69,-85.22,4,,,,3,us-fcc-lms,2026-12-28
+us-1jgn2,,,,102700,WTKY-FM,78223,US-KY,Tompkinsville,tx,36.72,-85.68,6,,,,3,us-fcc-lms,2026-12-28
+us-1spsp,,,,102900,WPBK,164242,US-KY,Crab Orchard,tx,37.43,-84.66,2.75,,,,3,us-fcc-lms,2026-12-28
+us-yz3p4,,,,102900,W275BT,153212,US-KY,Frankfort,tx,38.26,-84.86,0.027,,,,3,us-fcc-lms,2026-12-28
+us-vm3cz,,,,102900,W275CF,155938,US-KY,Madisonville,tx,37.36,-87.52,0.225,,,,3,us-fcc-lms,2026-12-28
+us-2vnn1,,,,102900,WLKS-FM,43776,US-KY,West Liberty,tx,37.92,-83.26,6,,,,3,us-fcc-lms,2026-12-28
+us-yc1w6,,,,102900,W275CO,200197,US-KY,Winchester,tx,38.01,-84.15,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w540f,,,,103100,WPKE-FM,32973,US-KY,Coal Run,tx,37.47,-82.55,1.2,,,,3,us-fcc-lms,2026-12-28
+us-4kcbg,,,,103100,W276DO,201239,US-KY,Glasgow,tx,36.98,-85.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tenhq,,,,103100,WGBF-FM,659,US-KY,Henderson,tx,37.78,-87.62,3.5,,,,3,us-fcc-lms,2026-12-28
+us-kdfmn,,,,103100,WQNU,20332,US-KY,Lyndon,tx,38.27,-85.70,6,,,,3,us-fcc-lms,2026-12-28
+us-zxka1,,,,103100,WWLT,72442,US-KY,Manchester,tx,37.15,-83.78,2.1,,,,3,us-fcc-lms,2026-12-28
+us-jv8q2,,,,103300,WXZZ,34245,US-KY,Georgetown,tx,38.12,-84.52,6,,,,3,us-fcc-lms,2026-12-28
+us-pfj4z,,,,103300,W277CH,149577,US-KY,Paducah,tx,37.14,-88.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0171p,,,,103300,W277CK,142591,US-KY,Princeton,tx,37.14,-87.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8jx75,,,,103300,W277AA,71859,US-KY,Somerset,tx,37.12,-84.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tgnsw,,,,103500,W278CC,156048,US-KY,Berea,tx,37.51,-84.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b9ez6,,,,103500,W278DA,200578,US-KY,Caneyville,tx,37.32,-86.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7rzve,,,,103500,W278CK,147301,US-KY,Madisonville,tx,37.34,-87.54,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ndfnw,,,,103500,WAKY-FM,70495,US-KY,Radcliff,tx,37.88,-85.72,3.5,,,,3,us-fcc-lms,2026-12-28
+us-awfzn,,,,103700,WCBJ,82447,US-KY,Campton,tx,37.74,-83.55,4.1,,,,3,us-fcc-lms,2026-12-28
+us-kemqm,,,,103700,WHHT,48704,US-KY,Cave City,tx,36.99,-86.03,13.5,,,,3,us-fcc-lms,2026-12-28
+us-4hc67,,,,103700,WFRT-FM,1037,US-KY,Frankfort,tx,38.21,-84.90,2.5,,,,3,us-fcc-lms,2026-12-28
+us-xyxn7,,,,103700,W279DT,202159,US-KY,Liberty,tx,37.31,-84.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e7v92,,,,103700,WFGS,73269,US-KY,Murray,tx,36.55,-88.33,100,,,,3,us-fcc-lms,2026-12-28
+us-mkza4,,,,103900,W280FW,203241,US-KY,Covington,tx,39.12,-84.50,0.099,,,,3,us-fcc-lms,2026-12-28
+us-a5vwv,,,,103900,W280FM,201167,US-KY,Danville,tx,37.67,-84.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2t25a,,,,103900,WRFM,85772,US-KY,Drakesboro,tx,37.11,-87.06,1.95,,,,3,us-fcc-lms,2026-12-28
+us-6s1kh,,,,103900,W280FH,200086,US-KY,Leitchfield,tx,37.51,-86.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wkwfz,,,,103900,W280DO,147882,US-KY,Lexington,tx,38.02,-84.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yndn3,,,,103900,WWEL,20413,US-KY,London,tx,37.14,-84.08,5.4,,,,3,us-fcc-lms,2026-12-28
+us-e3950,,,,103900,WRKA,48290,US-KY,Louisville,tx,38.27,-85.70,1.15,,,,3,us-fcc-lms,2026-12-28
+us-t01fy,,,,103900,WXKQ-FM,64430,US-KY,Whitesburg,tx,37.07,-82.81,0.28,,,,3,us-fcc-lms,2026-12-28
+us-6ec1n,,,,104100,W281BV,141263,US-KY,Bowling Green,tx,36.96,-86.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1j8bv,,,,104100,WCKQ,26644,US-KY,Campbellsville,tx,37.47,-85.27,17,,,,3,us-fcc-lms,2026-12-28
+us-mf7d7,,,,104100,WYDX-LP,195375,US-KY,Frankfort,tx,38.21,-84.88,0.064,,,,3,us-fcc-lms,2026-12-28
+us-6y47s,,,,104300,W282BZ,140602,US-KY,Elkhorn City,tx,37.31,-82.33,0.2,,,,3,us-fcc-lms,2026-12-28
+us-77432,,,,104300,WXBC,6700,US-KY,Hardinsburg,tx,37.78,-86.43,2.3,,,,3,us-fcc-lms,2026-12-28
+us-q3qnh,,,,104300,WRJJ,164199,US-KY,La Center,tx,37.07,-88.87,4,,,,3,us-fcc-lms,2026-12-28
+us-swkag,,,,104300,WEZJ-FM,72289,US-KY,Williamsburg,tx,36.73,-84.37,6.2,,,,3,us-fcc-lms,2026-12-28
+us-355a6,,,,104500,W283AK,157964,US-KY,Elizabethtown,tx,37.75,-85.89,0.16,,,,3,us-fcc-lms,2026-12-28
+us-1yv3p,,,,104500,WLKT,29575,US-KY,Lexington-Fayette,tx,38.07,-84.31,50,,,,3,us-fcc-lms,2026-12-28
+us-hsec1,,,,104500,W283AH,155902,US-KY,Manchester,tx,37.15,-83.75,0.01,,,,3,us-fcc-lms,2026-12-28
+us-h2v21,,,,104500,WXYR-LP,134825,US-KY,Monticello,tx,36.81,-84.85,0.002,,,,3,us-fcc-lms,2026-12-28
+us-rrecy,,,,104500,W283CP,150142,US-KY,Murray,tx,36.64,-88.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vmkh0,,,,104500,W283AP,140607,US-KY,Prestonsburg,tx,37.67,-82.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-98jej,,,,104700,W284AO,84113,US-KY,Central City,tx,37.27,-87.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c7k5e,,,,104700,W284DH,200107,US-KY,Glasgow,tx,36.96,-86.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ex9xb,,,,104700,WJMD,26496,US-KY,Hazard,tx,37.22,-83.21,0.48,,,,3,us-fcc-lms,2026-12-28
+us-ns1qm,,,,104700,W284AD,38462,US-KY,Louisville,tx,38.23,-85.82,0.099,,,,3,us-fcc-lms,2026-12-28
+us-16tmv,,,,104700,W284CG,151102,US-KY,Paducah,tx,37.10,-88.62,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ng45v,,,,104900,WFKY,54567,US-KY,Frankfort,tx,38.22,-84.92,3.4,,,,3,us-fcc-lms,2026-12-28
+us-dktnz,,,,104900,WXLR,440,US-KY,Harold,tx,37.53,-82.51,0.37,,,,3,us-fcc-lms,2026-12-28
+us-22qya,,,,104900,WJRS,36305,US-KY,Jamestown,tx,37.03,-85.07,5,,,,3,us-fcc-lms,2026-12-28
+us-krkb0,,,,104900,W285ER,86302,US-KY,La Grange,tx,38.46,-85.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-84xfw,,,,104900,WKHG,27025,US-KY,Leitchfield,tx,37.51,-86.29,3.5,,,,3,us-fcc-lms,2026-12-28
+us-t7hpy,,,,104900,W285DT,139980,US-KY,London,tx,37.11,-84.05,0.017,,,,3,us-fcc-lms,2026-12-28
+us-x09e1,,,,104900,WWKY-FM,15527,US-KY,Providence,tx,37.39,-87.61,5.3,,,,3,us-fcc-lms,2026-12-28
+us-sv6bp,,,,104900,W285GB,201335,US-KY,Russellville,tx,36.84,-86.92,0.235,,,,3,us-fcc-lms,2026-12-28
+us-8ma8x,,,,104900,WSKV-FM,51694,US-KY,Stanton,tx,37.76,-83.84,0.72,,,,3,us-fcc-lms,2026-12-28
+us-4b7v3,,,,104900,WKKS-FM,7317,US-KY,Vanceburg,tx,38.61,-83.33,3,,,,3,us-fcc-lms,2026-12-28
+us-5vw6v,,,,105100,WTUK,18281,US-KY,Harlan,tx,36.90,-83.30,0.53,,,,3,us-fcc-lms,2026-12-28
+us-5aset,,,,105100,WRNZ,27548,US-KY,Lancaster,tx,37.62,-84.57,3,,,,3,us-fcc-lms,2026-12-28
+us-41wnr,,,,105100,W286AM,149023,US-KY,Madisonville,tx,37.36,-87.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jh7f2,,,,105100,WGHL,51074,US-KY,Shepherdsville,tx,38.08,-85.78,1.9,,,,3,us-fcc-lms,2026-12-28
+us-7yggx,,,,105300,W287DL,202120,US-KY,Corbin,tx,36.98,-84.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4sv61,,,,105300,WPTQ,70870,US-KY,Glasgow,tx,36.89,-85.75,15,,,,3,us-fcc-lms,2026-12-28
+us-ejwgy,,,,105300,WXKZ-FM,18549,US-KY,Prestonsburg,tx,37.67,-82.80,1.55,,,,3,us-fcc-lms,2026-12-28
+us-zrt8z,,,,105500,WLVK,70496,US-KY,Fort Knox,tx,37.85,-85.95,3.2,,,,3,us-fcc-lms,2026-12-28
+us-e3h5m,,,,105500,WKYA,26491,US-KY,Greenville,tx,37.27,-87.14,4.5,,,,3,us-fcc-lms,2026-12-28
+us-egk64,,,,105500,WLXO,46744,US-KY,Mount Sterling,tx,38.13,-83.99,25,,,,3,us-fcc-lms,2026-12-28
+us-2y0r0,,,,105700,WHBE-FM,42126,US-KY,Eminence,tx,38.37,-85.18,3,,,,3,us-fcc-lms,2026-12-28
+us-m8128,,,,105700,WGRK-FM,69852,US-KY,Greensburg,tx,37.26,-85.52,5.1,,,,3,us-fcc-lms,2026-12-28
+us-kasx9,,,,105700,WLGC-FM,25224,US-KY,Greenup,tx,38.60,-82.86,12.5,,,,3,us-fcc-lms,2026-12-28
+us-p8de5,,,,105700,WTBK,39774,US-KY,Manchester,tx,37.24,-83.82,5,,,,3,us-fcc-lms,2026-12-28
+us-dgpp0,,,,105900,WNJK,170979,US-KY,Burgin,tx,37.81,-84.66,3,,,,3,us-fcc-lms,2026-12-28
+us-x0b6n,,,,105900,W290CR,149091,US-KY,Madisonville,tx,37.36,-87.50,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5vhsf,,,,105900,W290DF,201095,US-KY,Mayfield,tx,36.77,-88.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8rc22,,,,105900,W290DT,200875,US-KY,Neon,tx,37.17,-82.62,0.141,,,,3,us-fcc-lms,2026-12-28
+us-pvwng,,,,105900,WAYK,50764,US-KY,Valley Station,tx,38.17,-85.91,0.5,,,,3,us-fcc-lms,2026-12-28
+us-xn2be,,,,106100,W291CU,147308,US-KY,Elizabethtown,tx,37.74,-85.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gfeex,,,,106100,WLZD-LP,135664,US-KY,Hazard,tx,37.28,-83.22,0.002,,,,3,us-fcc-lms,2026-12-28
+us-7k50m,,,,106100,WMOR-FM,73279,US-KY,Morehead,tx,38.19,-83.48,19.5,,,,3,us-fcc-lms,2026-12-28
+us-ym9ne,,,,106100,W291BZ,142671,US-KY,Murray,tx,36.62,-88.30,0.027,,,,3,us-fcc-lms,2026-12-28
+us-v3jfy,,,,106100,WYKY,170490,US-KY,Science Hill,tx,37.13,-84.54,1.95,,,,3,us-fcc-lms,2026-12-28
+us-knk6b,,,,106300,WBVR-FM,48702,US-KY,Horse Cave,tx,37.04,-86.18,50,,,,3,us-fcc-lms,2026-12-28
+us-krkb0,,,,106300,W292FS,202013,US-KY,Louisville,tx,38.21,-85.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-33ycf,,,,106300,WRIL,52625,US-KY,Pineville,tx,36.75,-83.71,1.15,,,,3,us-fcc-lms,2026-12-28
+us-29qk0,,,,106300,WCDA,43861,US-KY,Versailles,tx,38.05,-84.66,3.7,,,,3,us-fcc-lms,2026-12-28
+us-kg63k,,,,106500,WKDZ-FM,25886,US-KY,Cadiz,tx,36.81,-87.64,13.4,,,,3,us-fcc-lms,2026-12-28
+us-3sevx,,,,106500,W293DK,200322,US-KY,Jamestown,tx,37.03,-85.07,0.25,,,,3,us-fcc-lms,2026-12-28
+us-trhcb,,,,106500,W293DG,200712,US-KY,Lebanon,tx,37.59,-85.20,0.22,,,,3,us-fcc-lms,2026-12-28
+us-59r74,,,,106500,WFMP-LP,192511,US-KY,Louisville,tx,38.25,-85.76,0.02,,,,3,us-fcc-lms,2026-12-28
+us-djm7f,,,,106500,W293AT,138529,US-KY,Owensboro,tx,37.76,-87.08,0.038,,,,3,us-fcc-lms,2026-12-28
+us-7kxnd,,,,106500,WRLV-FM,37255,US-KY,Salyersville,tx,37.82,-83.28,5.9,,,,3,us-fcc-lms,2026-12-28
+us-82wfh,,,,106700,WLFX,4809,US-KY,Berea,tx,37.44,-84.25,14.5,,,,3,us-fcc-lms,2026-12-28
+us-dy1xz,,,,106700,W294CO,200103,US-KY,Campbellsville,tx,37.34,-85.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g3h03,,,,106700,W294BG,144169,US-KY,Frankfort,tx,38.20,-84.86,0.12,,,,3,us-fcc-lms,2026-12-28
+us-hf47e,,,,106700,W294DB,141800,US-KY,Glasgow,tx,36.98,-85.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-14ekd,,,,106700,W294BF,138343,US-KY,Harlan,tx,36.80,-83.38,0.01,,,,3,us-fcc-lms,2026-12-28
+us-yvart,,,,106700,WZZL,73276,US-KY,Reidland,tx,37.10,-88.62,4.7,,,,3,us-fcc-lms,2026-12-28
+us-easyt,,,,106700,WNKR,24817,US-KY,Williamstown,tx,38.69,-84.59,1.8,,,,3,us-fcc-lms,2026-12-28
+us-0ec60,,,,106900,W295CC,144025,US-KY,London,tx,37.14,-84.08,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k82xm,,,,106900,WTTL-FM,13800,US-KY,Madisonville,tx,37.38,-87.47,2.35,,,,3,us-fcc-lms,2026-12-28
+us-13rqg,,,,106900,W295BD,153992,US-KY,Mount Sterling,tx,38.10,-83.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r13hy,,,,106900,WVEZ,53595,US-KY,St. Matthews,tx,38.37,-85.83,24.5,,,,3,us-fcc-lms,2026-12-28
+us-8m9w3,,,,107100,WITB-LP,134179,US-KY,Benton,tx,36.82,-88.35,0.059,,,,3,us-fcc-lms,2026-12-28
+us-xc7p7,,,,107100,WKCB-FM,27249,US-KY,Hindman,tx,37.33,-82.95,1.55,,,,3,us-fcc-lms,2026-12-28
+us-9s2t7,,,,107100,WUHU,27242,US-KY,Smiths Grove,tx,36.84,-86.28,50,,,,3,us-fcc-lms,2026-12-28
+us-2r64r,,,,107100,WLAI,52309,US-KY,Wilmore,tx,37.96,-84.55,3.6,,,,3,us-fcc-lms,2026-12-28
+us-kpmap,,,,107300,W297CC,199999,US-KY,Central City,tx,37.29,-87.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2gdwt,,,,107300,WCTT-FM,14360,US-KY,Corbin,tx,36.90,-84.08,50,,,,3,us-fcc-lms,2026-12-28
+us-dwshk,,,,107300,WRZI,19354,US-KY,Hodgenville,tx,37.67,-85.74,3.8,,,,3,us-fcc-lms,2026-12-28
+us-nvxwm,,,,107300,W297BV,142519,US-KY,Louisville,tx,38.27,-85.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jmr49,,,,107500,WIOK,1298,US-KY,Falmouth,tx,38.72,-84.37,1.35,,,,3,us-fcc-lms,2026-12-28
+us-r8aey,,,,107500,WKYB,198726,US-KY,Perryville,tx,37.59,-84.85,2.55,,,,3,us-fcc-lms,2026-12-28
+us-hyhy4,,,,107500,WZLK,34002,US-KY,Virgie,tx,37.47,-82.55,1.45,,,,3,us-fcc-lms,2026-12-28
+us-8n1ed,,,,107700,W299AS,141611,US-KY,Hazard,tx,37.26,-83.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-f6jja,,,,107700,W299CN,200069,US-KY,Madisonville,tx,37.36,-87.50,0.185,,,,3,us-fcc-lms,2026-12-28
+us-w98xz,,,,107700,W299CH,145129,US-KY,Morganfield,tx,37.67,-87.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t9qm3,,,,107700,WKYN,23345,US-KY,Mount Sterling,tx,38.10,-83.84,6,,,,3,us-fcc-lms,2026-12-28
+us-fred0,,,,107700,WVPK-LP,192732,US-KY,Paducah,tx,36.98,-88.69,0.035,,,,3,us-fcc-lms,2026-12-28
+us-06s6z,,,,107900,WKYR-FM,73199,US-KY,Burkesville,tx,36.79,-85.38,6,,,,3,us-fcc-lms,2026-12-28
+us-v076s,,,,107900,WCVQ,61253,US-KY,Fort Campbell,tx,36.54,-87.66,100,,,,3,us-fcc-lms,2026-12-28
+us-s80pa,,,,107900,W300ED,202850,US-KY,Henderson,tx,37.85,-87.54,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nws9f,,,,107900,WWAG,15508,US-KY,Mckee,tx,37.40,-83.96,3.9,,,,3,us-fcc-lms,2026-12-28
+us-j6ac8,,,,107900,WBTF,4592,US-KY,Midway,tx,38.15,-84.68,6,,,,3,us-fcc-lms,2026-12-28
+us-2p7zs,,,,107900,WIMM-LP,135195,US-KY,Owensboro,tx,37.75,-87.09,0.1,,,,3,us-fcc-lms,2026-12-28

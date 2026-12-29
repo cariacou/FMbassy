@@ -1,0 +1,492 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+br-y9nt5,,,,87100,ZYD776,80927,BR-SC,Florianópolis,,,,14.0278,,,,3,br-mcom,2026-12-28
+br-aq0xv,,,,87500,ZYV258,rc2743071,BR-SC,Agronômica,tx,-27.29,-49.72,0.025,,,,3,br-mcom,2026-12-28
+br-e3jky,,,,87500,ZYM515,rc47468,BR-SC,Alfredo Wagner,tx,-27.7,-49.33,0.025,,,,3,br-mcom,2026-12-28
+br-e2zb5,,,,87500,ZYW527,rc1820429,BR-SC,Anitápolis,tx,-27.9,-49.13,0.025,,,,3,br-mcom,2026-12-28
+br-tmsr7,,,,87500,ZYU545,rc1716773,BR-SC,Apiúna,tx,-27.04,-49.39,0.025,,,,3,br-mcom,2026-12-28
+br-phqr3,,,,87500,ZYM543,rc47478,BR-SC,Capivari de Baixo,tx,-28.45,-48.96,0.025,,,,3,br-mcom,2026-12-28
+br-p1rg7,,,,87500,ZYV201,rc1910563,BR-SC,Grão Pará,tx,-28.19,-49.22,0.025,,,,3,br-mcom,2026-12-28
+br-r9qxc,,,,87500,ZYV231,rc2533811,BR-SC,Guabiruba,tx,-27.09,-48.98,0.025,,,,3,br-mcom,2026-12-28
+br-c5jst,,,,87500,ZYW537,rc1876380,BR-SC,Itapiranga,tx,-27.13,-53.7,0.025,,,,3,br-mcom,2026-12-28
+br-8w9tg,,,,87500,ZYM593,rc1087890,BR-SC,José Boiteux,tx,-26.96,-49.63,0.025,,,,3,br-mcom,2026-12-28
+br-39n94,,,,87500,ZYU514,rc1547900,BR-SC,Lontras,tx,-27.17,-49.53,0.025,,,,3,br-mcom,2026-12-28
+br-v4b4x,,,,87500,ZYV215,rc2408138,BR-SC,Orleans,tx,-28.35,-49.3,0.025,,,,3,br-mcom,2026-12-28
+br-gqvaa,,,,87500,ZYW517,rc1798642,BR-SC,Rio Fortuna,tx,-28.14,-49.11,0.025,,,,3,br-mcom,2026-12-28
+br-jyrzd,,,,87500,ZYW522,rc1802783,BR-SC,Rio do Oeste,tx,-27.18,-49.8,0.025,,,,3,br-mcom,2026-12-28
+br-p9gxs,,,,87500,ZYW509,rc1780759,BR-SC,Santa Rosa de Lima,tx,-28.04,-49.12,0.025,,,,3,br-mcom,2026-12-28
+br-qgtmf,,,,87500,ZYW510,rc1785552,BR-SC,Schroeder,tx,-26.4,-49.08,0.025,,,,3,br-mcom,2026-12-28
+br-4v96v,,,,87500,ZYM597,rc1161236,BR-SC,São Bento do Sul,tx,-26.26,-49.38,0.025,,,,3,br-mcom,2026-12-28
+br-7f1y0,,,,87500,ZYU516,rc1544561,BR-SC,São Joaquim,tx,-28.29,-49.94,0.025,,,,3,br-mcom,2026-12-28
+br-2wm6g,,,,87500,ZYV257,rc2743066,BR-SC,Trombudo Central,tx,-27.31,-49.8,0.025,,,,3,br-mcom,2026-12-28
+br-nbmwv,,,,87500,ZYW540,rc1879949,BR-SC,Witmarsum,tx,-26.92,-49.79,0.025,,,,3,br-mcom,2026-12-28
+br-efh2a,,,,87700,ZYE254,rc3538038,BR-SC,Barra Velha,tx,-26.64,-48.69,0.025,,,,3,br-mcom,2026-12-28
+br-akab2,,,,87700,ZYM542,rc47472,BR-SC,Biguaçu,tx,-27.51,-48.64,0.025,,,,3,br-mcom,2026-12-28
+br-3trmk,,,,87700,ZYV230,rc2533790,BR-SC,Florianópolis,tx,-27.58,-48.54,0.025,,,,3,br-mcom,2026-12-28
+br-7emd2,,,,87700,ZYV225,rc2516594,BR-SC,Florianópolis,tx,-27.59,-48.59,0.025,,,,3,br-mcom,2026-12-28
+br-a112r,,,,87700,ZYM100,rc3666715,BR-SC,Florianópolis,tx,-27.48,-48.42,0.025,,,,3,br-mcom,2026-12-28
+br-hm8t4,,,,87700,ZYV325,rc3405649,BR-SC,Florianópolis,tx,-27.44,-48.42,0.025,,,,3,br-mcom,2026-12-28
+br-kj9gd,,,,87700,ZYM587,rc1063686,BR-SC,Florianópolis,tx,-27.69,-48.49,0.025,,,,3,br-mcom,2026-12-28
+br-sskvg,,,,87700,ZYM105,rc3669699,BR-SC,Florianópolis,tx,-27.43,-48.46,0.025,,,,3,br-mcom,2026-12-28
+br-hn8jr,,,,87700,ZYM540,rc47498,BR-SC,Massaranduba,tx,-26.61,-49.01,0.025,,,,3,br-mcom,2026-12-28
+br-j5a2m,,,,87700,ZYM602,rc1244581,BR-SC,Monte Castelo,tx,-26.47,-50.23,0.025,,,,3,br-mcom,2026-12-28
+br-8kxz8,,,,87700,ZYM583,rc47502,BR-SC,Palhoça,tx,-27.67,-48.68,0.025,,,,3,br-mcom,2026-12-28
+br-mpz3h,,,,87700,ZYV235,rc2535555,BR-SC,Palhoça,tx,-27.89,-48.59,0.025,,,,3,br-mcom,2026-12-28
+br-ypj5r,,,,87700,ZYM595,rc1114511,BR-SC,Penha,tx,-26.77,-48.64,0.025,,,,3,br-mcom,2026-12-28
+br-vcr79,,,,87700,ZYM612,rc1396283,BR-SC,Porto Belo,tx,-27.16,-48.54,0.025,,,,3,br-mcom,2026-12-28
+br-e61gv,,,,87700,ZYM580,rc48746,BR-SC,Santo Amaro da Imperatriz,tx,-27.69,-48.78,0.025,,,,3,br-mcom,2026-12-28
+br-xg08y,,,,87700,ZYM539,rc47508,BR-SC,São José,tx,-27.57,-48.64,0.025,,,,3,br-mcom,2026-12-28
+br-da131,,,,87900,ZYM552,rc47467,BR-SC,Agrolândia,tx,-27.4,-49.83,0.025,,,,3,br-mcom,2026-12-28
+br-0yeqk,,,,87900,ZYU524,rc1614663,BR-SC,Anita Garibaldi,tx,-27.69,-51.13,0.025,,,,3,br-mcom,2026-12-28
+br-y9s2n,,,,87900,ZYU543,rc1701649,BR-SC,Antônio Carlos,tx,-27.52,-48.77,0.025,,,,3,br-mcom,2026-12-28
+br-9zb10,,,,87900,ZYM567,rc47469,BR-SC,Araquari,tx,-26.38,-48.72,0.025,,,,3,br-mcom,2026-12-28
+br-ck13b,,,,87900,ZYM547,rc47470,BR-SC,Armazém,tx,-28.26,-49.02,0.025,,,,3,br-mcom,2026-12-28
+br-dt2e4,,,,87900,ZYW549,rc1898223,BR-SC,Balneário Arroio do Silva,tx,-28.98,-49.42,0.025,,,,3,br-mcom,2026-12-28
+br-xr6cg,,,,87900,ZYV289,rc2992584,BR-SC,Balneário Barra do Sul,tx,-26.46,-48.61,0.025,,,,3,br-mcom,2026-12-28
+br-mr0v0,,,,87900,ZYW545,rc1887511,BR-SC,Balneário Gaivota,tx,-29.16,-49.59,0.025,,,,3,br-mcom,2026-12-28
+br-ddv04,,,,87900,ZYV229,rc2531013,BR-SC,Bela Vista do Toldo,tx,-26.26,-50.47,0.025,,,,3,br-mcom,2026-12-28
+br-pkzdx,,,,87900,ZYU540,rc1701239,BR-SC,Bocaina do Sul,tx,-27.74,-49.94,0.025,,,,3,br-mcom,2026-12-28
+br-x7j87,,,,87900,ZYV284,rc2954817,BR-SC,Bom Jesus do Oeste,tx,-26.69,-53.1,0.025,,,,3,br-mcom,2026-12-28
+br-g8hck,,,,87900,ZYM530,rc47473,BR-SC,Bom Retiro,tx,-27.8,-49.5,0.025,,,,3,br-mcom,2026-12-28
+br-7zt76,,,,87900,ZYM519,rc47475,BR-SC,Braço do Norte,tx,-28.27,-49.16,0.025,,,,3,br-mcom,2026-12-28
+br-xvqcm,,,,87900,ZYV202,rc1951457,BR-SC,Brunópolis,tx,-27.33,-50.81,0.025,,,,3,br-mcom,2026-12-28
+br-s7f9w,,,,87900,ZYU541,rc1701247,BR-SC,Caibi,tx,-27.08,-53.25,0.025,,,,3,br-mcom,2026-12-28
+br-k42x0,,,,87900,ZYM585,rc47477,BR-SC,Campo Alegre,tx,-26.19,-49.26,0.025,,,,3,br-mcom,2026-12-28
+br-xx2hy,,,,87900,ZYW520,rc1799594,BR-SC,Campo Belo do Sul,tx,-27.9,-50.76,0.025,,,,3,br-mcom,2026-12-28
+br-3f41x,,,,87900,ZYM575,rc48741,BR-SC,Canoinhas,tx,-26.16,-50.4,0.025,,,,3,br-mcom,2026-12-28
+br-r6vh1,,,,87900,ZYW504,rc1758448,BR-SC,Cerro Negro,tx,-27.79,-50.87,0.025,,,,3,br-mcom,2026-12-28
+br-s7ekx,,,,87900,ZYV244,rc2565707,BR-SC,Chapadão do Lageado,tx,-27.58,-49.54,0.025,,,,3,br-mcom,2026-12-28
+br-fq6b9,,,,87900,ZYV270,rc2828043,BR-SC,Cocal do Sul,tx,-28.6,-49.33,0.025,,,,3,br-mcom,2026-12-28
+br-320tm,,,,87900,ZYD775,rc47480,BR-SC,Correia Pinto,tx,-27.59,-50.36,0.025,,,,3,br-mcom,2026-12-28
+br-y3b25,,,,87900,ZYV218,rc2495235,BR-SC,Correia Pinto,tx,-27.63,-50.32,0.025,,,,3,br-mcom,2026-12-28
+br-1qd62,,,,87900,ZYW514,rc1785446,BR-SC,Corupá,tx,-26.42,-49.24,0.025,,,,3,br-mcom,2026-12-28
+br-2d99f,,,,87900,ZYW513,rc1787528,BR-SC,Criciúma,tx,-28.72,-49.37,0.025,,,,3,br-mcom,2026-12-28
+br-vsmbf,,,,87900,ZYW546,rc1887598,BR-SC,Criciúma,tx,-28.69,-49.42,0.025,,,,3,br-mcom,2026-12-28
+br-x0b8z,,,,87900,ZYW525,rc1813222,BR-SC,Criciúma,tx,-28.68,-49.32,0.025,,,,3,br-mcom,2026-12-28
+br-4kbmt,,,,87900,ZYW502,rc1747983,BR-SC,Dona Emma,tx,-26.99,-49.73,0.025,,,,3,br-mcom,2026-12-28
+br-0t3s9,,,,87900,ZYM536,rc47483,BR-SC,Garuva,tx,-26.04,-48.86,0.025,,,,3,br-mcom,2026-12-28
+br-n5m78,,,,87900,ZYM523,rc47484,BR-SC,Guaramirim,tx,-26.47,-49,0.025,,,,3,br-mcom,2026-12-28
+br-nfxgv,,,,87900,ZYW532,rc1802873,BR-SC,Ibirama,tx,-27.06,-49.5,0.025,,,,3,br-mcom,2026-12-28
+br-kt64d,,,,87900,ZYV269,rc2813342,BR-SC,Imaruí,tx,-28.35,-48.82,0.025,,,,3,br-mcom,2026-12-28
+br-e231n,,,,87900,ZYM607,rc1301073,BR-SC,Imbuia,tx,-27.5,-49.41,0.025,,,,3,br-mcom,2026-12-28
+br-mez0j,,,,87900,ZYV264,rc2775815,BR-SC,Iporã do Oeste,tx,-26.99,-53.53,0.025,,,,3,br-mcom,2026-12-28
+br-1m4wc,,,,87900,ZYM554,rc47487,BR-SC,Ipumirim,tx,-27.07,-52.13,0.025,,,,3,br-mcom,2026-12-28
+br-60bap,,,,87900,ZYM596,rc1124246,BR-SC,Irineópolis,tx,-26.24,-50.8,0.025,,,,3,br-mcom,2026-12-28
+br-799b6,,,,87900,ZYM600,rc1235196,BR-SC,Itaiópolis,tx,-26.35,-49.91,0.025,,,,3,br-mcom,2026-12-28
+br-5qztv,,,,87900,ZYM112,rc3671350,BR-SC,Itapema,tx,-27.08,-48.61,0.025,,,,3,br-mcom,2026-12-28
+br-k9mfx,,,,87900,ZYU517,rc1575400,BR-SC,Itapema,tx,-27.13,-48.6,0.025,,,,3,br-mcom,2026-12-28
+br-r33y4,,,,87900,ZYD773,rc47491,BR-SC,Itapoá,tx,-26.07,-48.61,0.025,,,,3,br-mcom,2026-12-28
+br-y2d9z,,,,87900,ZYU505,rc1442177,BR-SC,Içara,tx,-28.72,-49.3,0.025,,,,3,br-mcom,2026-12-28
+br-2287f,,,,87900,ZYM589,rc1077518,BR-SC,Jacinto Machado,tx,-29,-49.76,0.025,,,,3,br-mcom,2026-12-28
+br-xen08,,,,87900,ZYV219,rc2510067,BR-SC,Jaguaruna,tx,-28.65,-49.01,0.025,,,,3,br-mcom,2026-12-28
+br-zte7a,,,,87900,ZYM577,rc48743,BR-SC,Jaguaruna,tx,-28.61,-49.02,0.025,,,,3,br-mcom,2026-12-28
+br-xhr11,,,,87900,ZYM605,rc1285553,BR-SC,Jaraguá do Sul,tx,-26.49,-49.11,0.025,,,,3,br-mcom,2026-12-28
+br-3bm88,,,,87900,ZYU512,rc1549681,BR-SC,Joinville,tx,-26.33,-48.87,0.025,,,,3,br-mcom,2026-12-28
+br-pey51,,,,87900,ZYM537,rc47494,BR-SC,Joinville,tx,-26.21,-48.91,0.025,,,,3,br-mcom,2026-12-28
+br-q4k30,,,,87900,ZYM604,rc1271096,BR-SC,Joinville,tx,-26.27,-48.82,0.025,,,,3,br-mcom,2026-12-28
+br-ywk4g,,,,87900,ZYM529,rc47493,BR-SC,Joinville,tx,-26.36,-48.83,0.025,,,,3,br-mcom,2026-12-28
+br-5tgbe,,,,87900,ZYM538,rc47495,BR-SC,Lages,tx,-27.83,-50.36,0.025,,,,3,br-mcom,2026-12-28
+br-kqjta,,,,87900,ZYM578,rc48744,BR-SC,Lages,tx,-27.81,-50.3,0.025,,,,3,br-mcom,2026-12-28
+br-1ep57,,,,87900,ZYU520,rc1608615,BR-SC,Laguna,tx,-28.49,-48.78,0.025,,,,3,br-mcom,2026-12-28
+br-d6a5p,,,,87900,ZYW501,rc1747803,BR-SC,Laurentino,tx,-27.22,-49.73,0.025,,,,3,br-mcom,2026-12-28
+br-w4022,,,,87900,ZYU547,rc1712851,BR-SC,Lindóia do Sul,tx,-27.06,-52.09,0.025,,,,3,br-mcom,2026-12-28
+br-akj5q,,,,87900,ZYW500,rc1747859,BR-SC,Mafra,tx,-26.12,-49.81,0.025,,,,3,br-mcom,2026-12-28
+br-zqsrq,,,,87900,ZYV234,rc2539512,BR-SC,Maravilha,tx,-26.76,-53.18,0.025,,,,3,br-mcom,2026-12-28
+br-0a3fv,,,,87900,ZYV285,rc2954813,BR-SC,Matos Costa,tx,-26.47,-51.15,0.025,,,,3,br-mcom,2026-12-28
+br-3475z,,,,87900,ZYM608,rc1304837,BR-SC,Meleiro,tx,-28.83,-49.63,0.025,,,,3,br-mcom,2026-12-28
+br-7fve4,,,,87900,ZYM569,rc47499,BR-SC,Mirim Doce,tx,-27.2,-50.06,0.025,,,,3,br-mcom,2026-12-28
+br-p2vdn,,,,87900,ZYM601,rc1239620,BR-SC,Monte Carlo,tx,-27.22,-50.98,0.025,,,,3,br-mcom,2026-12-28
+br-35ghw,,,,87900,ZYW533,rc1858564,BR-SC,Morro da Fumaça,tx,-28.65,-49.21,0.025,,,,3,br-mcom,2026-12-28
+br-asncm,,,,87900,ZYW518,rc1798945,BR-SC,Morro da Fumaça,tx,-28.6,-49.25,0.025,,,,3,br-mcom,2026-12-28
+br-av007,,,,87900,ZYE248,rc3585120,BR-SC,Nova Trento,tx,-27.29,-48.94,0.025,,,,3,br-mcom,2026-12-28
+br-gss76,,,,87900,ZYV222,rc2507244,BR-SC,Nova Veneza,tx,-28.67,-49.46,0.025,,,,3,br-mcom,2026-12-28
+br-a532g,,,,87900,ZYM525,rc47501,BR-SC,Otacílio Costa,tx,-27.51,-50.11,0.025,,,,3,br-mcom,2026-12-28
+br-rm87w,,,,87900,ZYW519,rc1799539,BR-SC,Palmeira,tx,-27.58,-50.16,0.025,,,,3,br-mcom,2026-12-28
+br-cn35g,,,,87900,ZYM591,rc1077507,BR-SC,Paulo Lopes,tx,-27.96,-48.68,0.025,,,,3,br-mcom,2026-12-28
+br-saan5,,,,87900,ZYW524,rc1816664,BR-SC,Pedras Grandes,tx,-28.44,-49.18,0.025,,,,3,br-mcom,2026-12-28
+br-521ss,,,,87900,ZYV243,rc2556079,BR-SC,Petrolândia,tx,-27.54,-49.7,0.025,,,,3,br-mcom,2026-12-28
+br-ab78h,,,,87900,ZYU515,rc1549601,BR-SC,Ponte Alta,tx,-27.49,-50.38,0.025,,,,3,br-mcom,2026-12-28
+br-e73n9,,,,87900,ZYM594,rc1096702,BR-SC,Porto União,tx,-26.23,-51.08,0.025,,,,3,br-mcom,2026-12-28
+br-cactq,,,,87900,ZYU549,rc1739273,BR-SC,Pouso Redondo,tx,-27.26,-49.93,0.025,,,,3,br-mcom,2026-12-28
+br-emcpk,,,,87900,ZYU507,rc1450709,BR-SC,Quilombo,tx,-26.72,-52.7,0.025,,,,3,br-mcom,2026-12-28
+br-jaknr,,,,87900,ZYV213,rc2365111,BR-SC,Rio Negrinho,tx,-26.28,-49.52,0.025,,,,3,br-mcom,2026-12-28
+br-fvt94,,,,87900,ZYM104,rc3668191,BR-SC,Rio Rufino,tx,-27.86,-49.78,0.025,,,,3,br-mcom,2026-12-28
+br-8yj14,,,,87900,ZYW543,rc1890281,BR-SC,Rio do Sul,tx,-27.2,-49.62,0.025,,,,3,br-mcom,2026-12-28
+br-xz5a6,,,,87900,ZYV212,rc2326661,BR-SC,Sangão,tx,-28.64,-49.12,0.025,,,,3,br-mcom,2026-12-28
+br-f9j2n,,,,87900,ZYV232,rc2531232,BR-SC,Santa Rosa do Sul,tx,-29.13,-49.71,0.025,,,,3,br-mcom,2026-12-28
+br-aj433,,,,87900,ZYV214,rc2369318,BR-SC,Santa Terezinha,tx,-26.78,-50,0.025,,,,3,br-mcom,2026-12-28
+br-85hy5,,,,87900,ZYM573,rc47509,BR-SC,Sombrio,tx,-29.12,-49.63,0.025,,,,3,br-mcom,2026-12-28
+br-dqcb9,,,,87900,ZYM549,rc47507,BR-SC,São Francisco do Sul,tx,-26.25,-48.63,0.025,,,,3,br-mcom,2026-12-28
+br-nvwg5,,,,87900,ZYM584,rc48747,BR-SC,São José do Cerrito,tx,-27.66,-50.58,0.025,,,,3,br-mcom,2026-12-28
+br-028za,,,,87900,ZYV238,rc2541848,BR-SC,São João do Oeste,tx,-27.1,-53.6,0.025,,,,3,br-mcom,2026-12-28
+br-5jp4b,,,,87900,ZYV245,rc2612556,BR-SC,São João do Sul,tx,-29.2,-49.84,0.025,,,,3,br-mcom,2026-12-28
+br-pzzre,,,,87900,ZYW547,rc1886841,BR-SC,São João do Sul,tx,-29.22,-49.81,0.025,,,,3,br-mcom,2026-12-28
+br-y9nt5,,,,87900,ZYD776,rc47510,BR-SC,Taió,tx,-27.12,-49.99,0.025,,,,3,br-mcom,2026-12-28
+br-dhjp4,,,,87900,ZYM548,rc47511,BR-SC,Tijucas,tx,-27.24,-48.64,0.025,,,,3,br-mcom,2026-12-28
+br-sfw94,,,,87900,ZYU534,rc1679133,BR-SC,Timbé do Sul,tx,-28.83,-49.85,0.025,,,,3,br-mcom,2026-12-28
+br-j3x2w,,,,87900,ZYV216,rc2426575,BR-SC,Treviso,tx,-28.52,-49.46,0.025,,,,3,br-mcom,2026-12-28
+br-q8gv3,,,,87900,ZYM516,rc47514,BR-SC,Tubarão,tx,-28.49,-49.02,0.025,,,,3,br-mcom,2026-12-28
+br-mjf3w,,,,87900,ZYW529,rc1819062,BR-SC,Tunápolis,tx,-26.97,-53.65,0.025,,,,3,br-mcom,2026-12-28
+br-wn48z,,,,87900,ZYU503,rc1431531,BR-SC,Urubici,tx,-27.99,-49.58,0.025,,,,3,br-mcom,2026-12-28
+br-j65ek,,,,87900,ZYM517,rc47515,BR-SC,Urussanga,tx,-28.52,-49.32,0.025,,,,3,br-mcom,2026-12-28
+br-021s7,,,,87900,ZYV239,rc2547509,BR-SC,Vidal Ramos,tx,-27.38,-49.37,0.025,,,,3,br-mcom,2026-12-28
+br-yjn5m,,,,87900,ZYU535,rc1680229,BR-SC,Witmarsum,tx,-26.92,-49.79,0.025,,,,3,br-mcom,2026-12-28
+br-dhybg,,,,88100,ZYE260,78284,BR-SC,Blumenau,,,,1.8665,,,,3,br-mcom,2026-12-28
+br-yp3t9,,,,88300,ZYM109,74214,BR-SC,Florianópolis,,,,2.1599,,,,3,br-mcom,2026-12-28
+br-h1xk0,,,,88300,ZYR993,74218,BR-SC,Joinville,,,,11.2613,,,,3,br-mcom,2026-12-28
+br-v1q99,,,,88500,ZYR950,68303,BR-SC,São João Batista,,,,5.0234,,,,3,br-mcom,2026-12-28
+br-1ysyd,,,,88500,ZYR952,68832,BR-SC,Tubarão,,,,1.7535,,,,3,br-mcom,2026-12-28
+br-gg5vw,,,,88500,ZYE265,79822,BR-SC,Videira,,,,8.3048,,,,3,br-mcom,2026-12-28
+br-6p4cy,,,,88700,ZYR953,73538,BR-SC,Blumenau,,,,23.1827,,,,3,br-mcom,2026-12-28
+br-3xz9r,,,,88900,ZYR985,34433,BR-SC,Cunha Porã,tx,-26.86,-53.21,0.2878,,,,3,br-mcom,2026-12-28
+br-zn0ze,,,,88900,ZYD760,34624,BR-SC,São Bento do Sul,tx,-26.26,-49.37,2.447,,,,3,br-mcom,2026-12-28
+br-2g7h1,,,,88900,ZYV297,62985,BR-SC,Urubici,tx,-28.02,-49.59,1.6158,,,,3,br-mcom,2026-12-28
+br-gq3gj,,,,89100,ZYR990,65647,BR-SC,Abelardo Luz,tx,-26.57,-52.32,0.3995,,,,3,br-mcom,2026-12-28
+br-kfvab,,,,89100,ZYM553,34353,BR-SC,Araranguá,tx,-28.84,-49.4,14.843,,,,3,br-mcom,2026-12-28
+br-0m9pa,,,,89100,ZYR999,78285,BR-SC,Blumenau,,,,6.2068,,,,3,br-mcom,2026-12-28
+br-b0a6p,,,,89100,ZYV241,34446,BR-SC,Florianópolis,tx,-27.59,-48.53,1.2219,,,,3,br-mcom,2026-12-28
+br-3t13x,,,,89100,ZYV279,34569,BR-SC,Papanduva,tx,-26.4,-50.13,1.5173,,,,3,br-mcom,2026-12-28
+br-q2pwm,,,,89300,ZYU527,34477,BR-SC,Imbituba,tx,-28.25,-48.69,1.268,,,,3,br-mcom,2026-12-28
+br-h967k,,,,89500,ZYE251,74068,BR-SC,Descanso,,,,0.2228,,,,3,br-mcom,2026-12-28
+br-1fag6,,,,89500,ZYD731,34511,BR-SC,Joinville,tx,-26.29,-48.83,21.1379,,,,3,br-mcom,2026-12-28
+br-tew2v,,,,89500,ZYV242,34652,BR-SC,Siderópolis,tx,-28.63,-49.44,17.2543,,,,3,br-mcom,2026-12-28
+br-kgtfj,,,,89700,ZYD771,34462,BR-SC,Gaspar,tx,-26.96,-48.91,,,,,3,br-mcom,2026-12-28
+br-rdkfx,,,,89900,ZYR980,62969,BR-SC,Ibirama,tx,-27.05,-49.56,9.0705,,,,3,br-mcom,2026-12-28
+br-j1f78,,,,89900,ZYV295,65659,BR-SC,Lages,tx,-27.82,-50.33,0.3293,,,,3,br-mcom,2026-12-28
+br-hjg9c,,,,89900,ZYV322,62975,BR-SC,Lauro Muller,tx,-28.39,-49.4,0.4066,,,,3,br-mcom,2026-12-28
+br-ttghz,,,,90100,ZYR966,68841,BR-SC,Balneário Camboriú,,,,5.1413,,,,3,br-mcom,2026-12-28
+br-7htee,,,,90300,ZYV248,34430,BR-SC,Criciúma,tx,-28.66,-49.36,0.5179,,,,3,br-mcom,2026-12-28
+br-prtfx,,,,90300,ZYE252,74215,BR-SC,Florianópolis,,,,8.7329,,,,3,br-mcom,2026-12-28
+br-hrqkn,,,,90300,ZYE263,74219,BR-SC,Joinville,,,,0.1559,,,,3,br-mcom,2026-12-28
+br-p7f6s,,,,90300,ZYR976,65663,BR-SC,Maravilha,tx,-26.76,-53.17,2.4715,,,,3,br-mcom,2026-12-28
+br-0ypmr,,,,90300,ZYV317,62979,BR-SC,São Bento do Sul,tx,-26.25,-49.38,1.2459,,,,3,br-mcom,2026-12-28
+br-3jvg2,,,,90300,ZYV319,62983,BR-SC,Taió,tx,-27.12,-50,1.7624,,,,3,br-mcom,2026-12-28
+br-ye2gv,,,,90500,ZYD753,34375,BR-SC,Blumenau,tx,-26.9,-49.06,16.1362,,,,3,br-mcom,2026-12-28
+br-37xk3,,,,90700,ZYV300,34637,BR-SC,São José,tx,-27.59,-48.53,15.477,,,,3,br-mcom,2026-12-28
+br-1azvn,,,,90700,ZYV209,34639,BR-SC,São José do Cedro,tx,-26.46,-53.5,17.556,,,,3,br-mcom,2026-12-28
+br-aescb,,,,90900,ZYV312,62965,BR-SC,Balneário Camboriú,tx,-26.99,-48.64,1.2273,,,,3,br-mcom,2026-12-28
+br-9rwjy,,,,90900,ZYE273,62970,BR-SC,Imaruí,tx,-28.34,-48.81,1.2573,,,,3,br-mcom,2026-12-28
+br-pq4vf,,,,91100,ZYV249,34438,BR-SC,Dionísio Cerqueira,tx,-26.25,-53.64,0.048,,,,3,br-mcom,2026-12-28
+br-mr37d,,,,91100,ZYV246,34474,BR-SC,Içara,tx,-28.68,-49.32,0.5573,,,,3,br-mcom,2026-12-28
+br-7eh1v,,,,91100,ZYD715,34512,BR-SC,Joinville,tx,-26.29,-48.83,15.4419,,,,3,br-mcom,2026-12-28
+br-vamsn,,,,91300,ZYU533,34659,BR-SC,Tijucas,tx,-27.33,-48.56,27.7875,,,,3,br-mcom,2026-12-28
+br-vbbb9,,,,91500,ZYV259,34397,BR-SC,Campo Alegre,tx,-26.22,-49.3,0.0227,,,,3,br-mcom,2026-12-28
+br-kv8gz,,,,91500,ZYV292,65866,BR-SC,Laguna,tx,-28.48,-48.78,0.4916,,,,3,br-mcom,2026-12-28
+br-3wt40,,,,91500,ZYR995,65664,BR-SC,Modelo,tx,-26.77,-53.04,0.0663,,,,3,br-mcom,2026-12-28
+br-pnqqx,,,,91500,ZYV261,34605,BR-SC,Rio dos Cedros,tx,-26.77,-49.28,17.4634,,,,3,br-mcom,2026-12-28
+br-fd67x,,,,91700,ZYD749,34502,BR-SC,Jacinto Machado,tx,-29.03,-49.77,45.309,,,,3,br-mcom,2026-12-28
+br-19br5,,,,91700,ZYV274,34553,BR-SC,Navegantes,tx,-26.92,-48.66,2.681,,,,3,br-mcom,2026-12-28
+br-qwyny,,,,91900,ZYR948,62966,BR-SC,Braço do Norte,tx,-28.27,-49.17,7.2511,,,,3,br-mcom,2026-12-28
+br-3xhsy,,,,91900,ZYD772,34513,BR-SC,Joinville,tx,-26.29,-48.83,1.6982,,,,3,br-mcom,2026-12-28
+br-w9xtp,,,,92100,ZYD710,34447,BR-SC,Florianópolis,tx,-27.59,-48.53,13.2554,,,,3,br-mcom,2026-12-28
+br-84w72,,,,92100,ZYV294,65660,BR-SC,Lages,tx,-27.81,-50.37,9.5153,,,,3,br-mcom,2026-12-28
+br-5zwkq,,,,92100,ZYV323,65668,BR-SC,Seara,tx,-27.16,-52.3,1.3,,,,3,br-mcom,2026-12-28
+br-bnqb1,,,,92100,ZYV309,62984,BR-SC,Timbó,tx,-26.76,-49.21,0.053,,,,3,br-mcom,2026-12-28
+br-h28k0,,,,92300,ZYE259,78288,BR-SC,Brusque,,,,2.6526,,,,3,br-mcom,2026-12-28
+br-mhktf,,,,92300,ZYD724,34508,BR-SC,Joaçaba,tx,-27.18,-51.51,48.7101,,,,3,br-mcom,2026-12-28
+br-qn1c3,,,,92300,ZYD767,34541,BR-SC,Maravilha,tx,-26.76,-53.16,2.2606,,,,3,br-mcom,2026-12-28
+br-5q16g,,,,92300,ZYR996,74223,BR-SC,Rio do Sul,,,,9.8178,,,,3,br-mcom,2026-12-28
+br-3aq54,,,,92500,ZYD750,34354,BR-SC,Araranguá,tx,-28.84,-49.4,11.223,,,,3,br-mcom,2026-12-28
+br-ymzcs,,,,92500,ZYV273,34587,BR-SC,Porto Belo,tx,-27.17,-48.54,11.7009,,,,3,br-mcom,2026-12-28
+br-e9h13,,,,92700,ZYV321,65666,BR-SC,Ponte Serrada,tx,-26.87,-52.01,4.3235,,,,3,br-mcom,2026-12-28
+br-0bkbf,,,,92700,ZYM532,34661,BR-SC,Timbó,tx,-26.76,-49.21,0.1666,,,,3,br-mcom,2026-12-28
+br-n6gp7,,,,92900,ZYD759,34393,BR-SC,Caçador,tx,-26.77,-51.06,0.8266,,,,3,br-mcom,2026-12-28
+br-550vd,,,,92900,ZYD732,34492,BR-SC,Itajaí,tx,-26.92,-48.66,1.3323,,,,3,br-mcom,2026-12-28
+br-7gs6t,,,,92900,ZYR983,68350,BR-SC,Orleans,,,,31.8377,,,,3,br-mcom,2026-12-28
+br-cfhvv,,,,93100,ZYR982,34451,BR-SC,Florianópolis,tx,-27.6,-48.57,9.1006,,,,3,br-mcom,2026-12-28
+br-zzh3k,,,,93300,ZYV251,34366,BR-SC,Balneário Gaivota,tx,-29.12,-49.6,6.2128,,,,3,br-mcom,2026-12-28
+br-gwryc,,,,93300,ZYD738,34414,BR-SC,Chapecó,tx,-27.09,-52.6,18.3746,,,,3,br-mcom,2026-12-28
+br-8bra8,,,,93300,ZYD714,34601,BR-SC,Rio do Sul,tx,-27.23,-49.63,27.5512,,,,3,br-mcom,2026-12-28
+br-ns9m8,,,,93500,ZYV327,34475,BR-SC,Ilhota,tx,-26.9,-48.83,0.1659,,,,3,br-mcom,2026-12-28
+br-nhb2d,,,,93500,ZYM609,34676,BR-SC,Urussanga,tx,-28.51,-49.39,1.356,,,,3,br-mcom,2026-12-28
+br-28kwm,,,,93700,ZYR977,70327,BR-SC,Concórdia,,,,29.3047,,,,3,br-mcom,2026-12-28
+br-x5krv,,,,93700,ZYD711,34448,BR-SC,Florianópolis,tx,-27.59,-48.53,52.9743,,,,3,br-mcom,2026-12-28
+br-bhqzh,,,,93900,ZYV311,65651,BR-SC,Campos Novos,tx,-27.38,-51.21,4.5119,,,,3,br-mcom,2026-12-28
+br-8sakg,,,,93900,ZYE256,74220,BR-SC,Joinville,,,,0.3591,,,,3,br-mcom,2026-12-28
+br-s7zjx,,,,93900,ZYV320,65867,BR-SC,Laguna,tx,-28.48,-48.78,8.6531,,,,3,br-mcom,2026-12-28
+br-2bk3w,,,,93900,ZYR905,34533,BR-SC,Lontras,tx,-27.17,-49.54,0.804,,,,3,br-mcom,2026-12-28
+br-n9th3,,,,93900,ZYU548,34596,BR-SC,Quilombo,tx,-26.7,-52.76,9.8956,,,,3,br-mcom,2026-12-28
+br-cngfb,,,,94100,ZYD733,34493,BR-SC,Itajaí,tx,-27.08,-48.77,24.3416,,,,3,br-mcom,2026-12-28
+br-89wjj,,,,94100,ZYV314,65670,BR-SC,Turvo,tx,-28.89,-49.68,0.9365,,,,3,br-mcom,2026-12-28
+br-z86x7,,,,94300,ZYV291,62974,BR-SC,Jaraguá do Sul,tx,-26.52,-49.05,0.0293,,,,3,br-mcom,2026-12-28
+br-y996c,,,,94300,ZYD713,34522,BR-SC,Lages,tx,-27.81,-50.37,8.1984,,,,3,br-mcom,2026-12-28
+br-c77yk,,,,94500,ZYM557,34369,BR-SC,Barra Velha,tx,-26.64,-48.69,3.9974,,,,3,br-mcom,2026-12-28
+br-qhqd8,,,,94500,ZYV267,34483,BR-SC,Iporã do Oeste,tx,-27.01,-53.54,0.36,,,,3,br-mcom,2026-12-28
+br-fehd8,,,,94500,ZYR949,65655,BR-SC,Içara,,,,27.3708,,,,3,br-mcom,2026-12-28
+br-5qws5,,,,94500,ZYR925,65667,BR-SC,Santa Cecília,tx,-26.96,-50.43,4.5764,,,,3,br-mcom,2026-12-28
+br-snma8,,,,94700,ZYR946,66889,BR-SC,Coronel Freitas,,,,14.707,,,,3,br-mcom,2026-12-28
+br-k3y3e,,,,94700,ZYE264,62968,BR-SC,Garopaba,tx,-28.02,-48.62,0.0823,,,,3,br-mcom,2026-12-28
+br-3nysg,,,,94700,ZYV326,65656,BR-SC,Ituporanga,tx,-27.44,-49.47,7.4377,,,,3,br-mcom,2026-12-28
+br-81h36,,,,94900,ZYV299,65652,BR-SC,Canoinhas,tx,-26.17,-50.39,12.1241,,,,3,br-mcom,2026-12-28
+br-nx9px,,,,94900,ZYE278,79159,BR-SC,Dionísio Cerqueira,,,,0.3993,,,,3,br-mcom,2026-12-28
+br-kbz66,,,,94900,ZYM545,34494,BR-SC,Itajaí,tx,-26.92,-48.66,12.0979,,,,3,br-mcom,2026-12-28
+br-ch6h3,,,,94900,ZYR974,68833,BR-SC,Tubarão,,,,25.0094,,,,3,br-mcom,2026-12-28
+br-hsvea,,,,95100,ZYE255,74216,BR-SC,Florianópolis,,,,2.8397,,,,3,br-mcom,2026-12-28
+br-e3fgr,,,,95100,ZYV301,62967,BR-SC,Fraiburgo,tx,-27.02,-50.92,16.3276,,,,3,br-mcom,2026-12-28
+br-scz06,,,,95100,ZYV310,59343,BR-SC,Pomerode,tx,-26.74,-49.18,0.194,,,,3,br-mcom,2026-12-28
+br-h1het,,,,95300,ZYM563,34514,BR-SC,Joinville,tx,-26.29,-48.83,8.1012,,,,3,br-mcom,2026-12-28
+br-1s0px,,,,95500,ZYE270,62964,BR-SC,Araranguá,tx,-28.94,-49.49,8.7007,,,,3,br-mcom,2026-12-28
+br-zzrqt,,,,95500,ZYV210,34387,BR-SC,Bombinhas,tx,-27.16,-48.53,26.7055,,,,3,br-mcom,2026-12-28
+br-ac1ww,,,,95500,ZYV303,62977,BR-SC,Major Vieira,tx,-26.37,-50.33,1.685,,,,3,br-mcom,2026-12-28
+br-dwbws,,,,95500,ZYD754,34687,BR-SC,Xaxim,tx,-26.95,-52.54,2.8913,,,,3,br-mcom,2026-12-28
+br-460wj,,,,95700,ZYR997,34352,BR-SC,Araquari,tx,-26.37,-48.72,0.6914,,,,3,br-mcom,2026-12-28
+br-p93cq,,,,95700,ZYV282,34491,BR-SC,Itaiópolis,tx,-26.33,-49.91,2.973,,,,3,br-mcom,2026-12-28
+br-tc4t0,,,,95700,ZYD730,34523,BR-SC,Lages,tx,-27.81,-50.37,1.876,,,,3,br-mcom,2026-12-28
+br-2t7dz,,,,95700,ZYR970,67557,BR-SC,São Miguel do Oeste,,,,0.0365,,,,3,br-mcom,2026-12-28
+br-710c8,,,,95900,ZYD734,34376,BR-SC,Blumenau,tx,-26.94,-49.04,5.0935,,,,3,br-mcom,2026-12-28
+br-4h13v,,,,95900,ZYV254,34476,BR-SC,Imaruí,tx,-28.34,-48.8,9.6853,,,,3,br-mcom,2026-12-28
+br-9ewb0,,,,95900,ZYR984,74018,BR-SC,São José do Cedro,,,,0.2814,,,,3,br-mcom,2026-12-28
+br-fkf56,,,,96100,ZYV266,34425,BR-SC,Coronel Freitas,tx,-26.95,-52.71,3.8211,,,,3,br-mcom,2026-12-28
+br-betth,,,,96100,ZYD717,34449,BR-SC,Florianópolis,tx,-27.59,-48.53,36.4678,,,,3,br-mcom,2026-12-28
+br-v0pbr,,,,96300,ZYD739,34420,BR-SC,Concórdia,tx,-27.21,-52.04,9.4107,,,,3,br-mcom,2026-12-28
+br-9bqg4,,,,96300,ZYD765,34551,BR-SC,Morro da Fumaça,tx,-28.66,-49.36,15.5426,,,,3,br-mcom,2026-12-28
+br-fsz5b,,,,96500,ZYD727,34377,BR-SC,Blumenau,tx,-26.76,-49.2,12.3668,,,,3,br-mcom,2026-12-28
+br-w72vm,,,,96700,ZYW531,34389,BR-SC,Braço do Norte,tx,-28.28,-49.1,0.24,,,,3,br-mcom,2026-12-28
+br-hv20v,,,,96700,ZYV304,65650,BR-SC,Caibi,tx,-27.07,-53.25,1.0701,,,,3,br-mcom,2026-12-28
+br-gdrxp,,,,96900,ZYD712,34450,BR-SC,Florianópolis,tx,-27.59,-48.53,45.7446,,,,3,br-mcom,2026-12-28
+br-6qr68,,,,96900,ZYV207,34461,BR-SC,Garuva,tx,-26.03,-48.84,0.982,,,,3,br-mcom,2026-12-28
+br-wqhbg,,,,96900,ZYV305,62976,BR-SC,Mafra,tx,-26.13,-49.82,12.2656,,,,3,br-mcom,2026-12-28
+br-x3nmh,,,,96900,ZYE250,73539,BR-SC,Xaxim,,,,0.8269,,,,3,br-mcom,2026-12-28
+br-gj97x,,,,97100,ZYV277,34578,BR-SC,Balneário Piçarras,tx,-26.77,-48.69,1.6222,,,,3,br-mcom,2026-12-28
+br-9af6q,,,,97300,ZYD716,34431,BR-SC,Criciúma,tx,-28.66,-49.36,12.591,,,,3,br-mcom,2026-12-28
+br-qtbcx,,,,97300,ZYD740,34509,BR-SC,Joaçaba,tx,-27.13,-51.61,29.68,,,,3,br-mcom,2026-12-28
+br-ywkad,,,,97300,ZYV206,34607,BR-SC,Rio Negrinho,tx,-26.27,-49.52,0.7959,,,,3,br-mcom,2026-12-28
+br-jhcg3,,,,97500,ZYD719,34378,BR-SC,Blumenau,tx,-26.94,-49.04,13.6466,,,,3,br-mcom,2026-12-28
+br-1k5bm,,,,97700,ZYW541,34627,BR-SC,São Carlos,tx,-27.09,-52.97,5.7156,,,,3,br-mcom,2026-12-28
+br-df9sm,,,,97700,ZYV318,62982,BR-SC,São José,tx,-27.61,-48.64,12.8817,,,,3,br-mcom,2026-12-28
+br-8b24q,,,,97700,ZYW536,34672,BR-SC,Turvo,tx,-28.89,-49.68,7.3288,,,,3,br-mcom,2026-12-28
+br-w75qq,,,,97900,ZYE272,78290,BR-SC,Gaspar,,,,1.4459,,,,3,br-mcom,2026-12-28
+br-mxjjf,,,,97900,ZYV315,62978,BR-SC,Rio Negrinho,tx,-26.26,-49.52,7.0293,,,,3,br-mcom,2026-12-28
+br-8kb6r,,,,97900,ZYU536,34684,BR-SC,Xanxerê,tx,-26.88,-52.38,6.057,,,,3,br-mcom,2026-12-28
+br-qmerm,,,,98100,ZYM528,34404,BR-SC,Canoinhas,tx,-26.16,-50.4,2.8807,,,,3,br-mcom,2026-12-28
+br-0zk5k,,,,98100,ZYM534,rc47485,BR-SC,Herval d'Oeste,tx,-27.17,-51.49,0.025,,,,3,br-mcom,2026-12-28
+br-fv3hd,,,,98100,ZYE280,34518,BR-SC,Joinville,tx,-26.21,-48.91,0.0845,,,,3,br-mcom,2026-12-28
+br-yj0f8,,,,98300,ZYM520,rc47471,BR-SC,Balneário Camboriú,tx,-26.99,-48.64,0.025,,,,3,br-mcom,2026-12-28
+br-9n8x1,,,,98300,ZYV265,rc2781560,BR-SC,Benedito Novo,tx,-26.79,-49.37,0.025,,,,3,br-mcom,2026-12-28
+br-bnw7y,,,,98300,ZYM111,rc3670404,BR-SC,Blumenau,tx,-26.92,-49.05,0.025,,,,3,br-mcom,2026-12-28
+br-fd9sn,,,,98300,ZYV236,rc2541970,BR-SC,Blumenau,tx,-26.87,-49.11,0.025,,,,3,br-mcom,2026-12-28
+br-nabps,,,,98300,ZYV233,rc2538445,BR-SC,Blumenau,tx,-26.82,-49.09,0.025,,,,3,br-mcom,2026-12-28
+br-ww4wq,,,,98300,ZYV268,rc2819725,BR-SC,Blumenau,tx,-26.96,-49.07,0.025,,,,3,br-mcom,2026-12-28
+br-xftak,,,,98300,ZYU500,rc1417916,BR-SC,Blumenau,tx,-26.88,-49.07,0.025,,,,3,br-mcom,2026-12-28
+br-gg0v8,,,,98300,ZYM521,rc47474,BR-SC,Bombinhas,tx,-27.17,-48.5,0.025,,,,3,br-mcom,2026-12-28
+br-8bq7f,,,,98300,ZYW535,rc1860270,BR-SC,Brusque,tx,-27.11,-48.93,0.025,,,,3,br-mcom,2026-12-28
+br-x27rv,,,,98300,ZYM524,rc47476,BR-SC,Camboriú,tx,-27.03,-48.65,0.025,,,,3,br-mcom,2026-12-28
+br-zbwzg,,,,98300,ZYW507,rc1783062,BR-SC,Canelinha,tx,-27.27,-48.77,0.025,,,,3,br-mcom,2026-12-28
+br-6a3s7,,,,98300,ZYR988,74217,BR-SC,Florianópolis,,,,0.2566,,,,3,br-mcom,2026-12-28
+br-gc3eg,,,,98300,ZYD778,rc47482,BR-SC,Garopaba,tx,-28.02,-48.61,0.025,,,,3,br-mcom,2026-12-28
+br-ved49,,,,98300,ZYM103,rc3667723,BR-SC,Garopaba,tx,-28.05,-48.66,0.025,,,,3,br-mcom,2026-12-28
+br-n6b6x,,,,98300,ZYU531,rc1666056,BR-SC,Gaspar,tx,-26.93,-48.94,0.025,,,,3,br-mcom,2026-12-28
+br-cpjmq,,,,98300,ZYV240,rc2542800,BR-SC,Governador Celso Ramos,tx,-27.32,-48.55,0.025,,,,3,br-mcom,2026-12-28
+br-1yjn1,,,,98300,ZYV204,rc1976854,BR-SC,Gravatal,tx,-28.33,-49.04,0.025,,,,3,br-mcom,2026-12-28
+br-azhsv,,,,98300,ZYM613,rc1404043,BR-SC,Ilhota,tx,-26.9,-48.83,0.025,,,,3,br-mcom,2026-12-28
+br-4gj63,,,,98300,ZYW508,rc1780751,BR-SC,Imbituba,tx,-28.22,-48.71,0.025,,,,3,br-mcom,2026-12-28
+br-8cn0t,,,,98300,ZYM544,rc47486,BR-SC,Indaial,tx,-26.9,-49.24,0.025,,,,3,br-mcom,2026-12-28
+br-d5vtj,,,,98300,ZYM107,rc3668985,BR-SC,Indaial,tx,-26.87,-49.2,0.025,,,,3,br-mcom,2026-12-28
+br-c1ear,,,,98300,ZYM533,rc47490,BR-SC,Itajaí,tx,-26.89,-48.69,0.025,,,,3,br-mcom,2026-12-28
+br-p5qkg,,,,98300,ZYD777,rc47489,BR-SC,Itajaí,tx,-26.91,-48.66,0.025,,,,3,br-mcom,2026-12-28
+br-3dqk0,,,,98300,ZYV298,65661,BR-SC,Lages,tx,-27.81,-50.37,20.616,,,,3,br-mcom,2026-12-28
+br-pb7sq,,,,98300,ZYM522,rc47496,BR-SC,Lauro Muller,tx,-28.39,-49.39,0.025,,,,3,br-mcom,2026-12-28
+br-gxeke,,,,98300,ZYU528,rc1652707,BR-SC,Major Gercino,tx,-27.42,-48.95,0.025,,,,3,br-mcom,2026-12-28
+br-g6k05,,,,98300,ZYU522,rc1611534,BR-SC,Pomerode,tx,-26.74,-49.18,0.025,,,,3,br-mcom,2026-12-28
+br-njq3m,,,,98300,ZYV290,rc2949032,BR-SC,Rio dos Cedros,tx,-26.73,-49.26,0.025,,,,3,br-mcom,2026-12-28
+br-c5p0w,,,,98300,ZYM614,rc1411275,BR-SC,Rodeio,tx,-26.92,-49.37,0.025,,,,3,br-mcom,2026-12-28
+br-2ahn3,,,,98300,ZYV203,rc1970140,BR-SC,São João Batista,tx,-27.27,-48.84,0.025,,,,3,br-mcom,2026-12-28
+br-4t77k,,,,98300,ZYW511,rc1792077,BR-SC,São Ludgero,tx,-28.33,-49.18,0.025,,,,3,br-mcom,2026-12-28
+br-dwc1w,,,,98300,ZYW538,rc1876625,BR-SC,São Martinho,tx,-28.17,-48.97,0.025,,,,3,br-mcom,2026-12-28
+br-wkppb,,,,98300,ZYM590,rc1077068,BR-SC,Timbó,tx,-26.83,-49.27,0.025,,,,3,br-mcom,2026-12-28
+br-gq1st,,,,98500,ZYE283,74212,BR-SC,Criciúma,,,,58.7247,,,,3,br-mcom,2026-12-28
+br-qstsm,,,,98500,ZYM108,rc3670289,BR-SC,Luiz Alves,tx,-26.71,-48.91,0.025,,,,3,br-mcom,2026-12-28
+br-r5nsf,,,,98500,ZYU538,rc1700823,BR-SC,Navegantes,tx,-26.89,-48.65,0.025,,,,3,br-mcom,2026-12-28
+br-gmzks,,,,98500,ZYE253,74224,BR-SC,Rio do Sul,,,,9.4133,,,,3,br-mcom,2026-12-28
+br-54b2a,,,,98500,ZYE281,74228,BR-SC,São Francisco do Sul,,,,16.2553,,,,3,br-mcom,2026-12-28
+br-r33y4,,,,98500,ZYD773,78062,BR-SC,Xanxerê,,,,10.2799,,,,3,br-mcom,2026-12-28
+br-kes40,,,,98700,ZYE257,78286,BR-SC,Blumenau,,,,4.6455,,,,3,br-mcom,2026-12-28
+br-9jfp4,,,,98700,ZYW503,rc1758568,BR-SC,Capinzal,tx,-27.38,-51.58,0.025,,,,3,br-mcom,2026-12-28
+br-vg8w3,,,,98700,ZYM531,rc47500,BR-SC,Nova Erechim,tx,-26.9,-52.91,0.025,,,,3,br-mcom,2026-12-28
+br-x4ym6,,,,98700,ZYU506,rc1440304,BR-SC,Palmitos,tx,-27.06,-53.17,0.025,,,,3,br-mcom,2026-12-28
+br-3hn71,,,,98700,ZYV256,rc2742585,BR-SC,Águas de Chapecó,tx,-27.07,-52.99,0.025,,,,3,br-mcom,2026-12-28
+br-shky7,,,,98900,ZYR968,73709,BR-SC,Chapecó,,,,5.3121,,,,3,br-mcom,2026-12-28
+br-5s36t,,,,98900,ZYD757,34435,BR-SC,Curitibanos,tx,-27.3,-50.57,28.8527,,,,3,br-mcom,2026-12-28
+br-2f74g,,,,98900,ZYM565,34588,BR-SC,Porto Belo,tx,-27.16,-48.53,35.6098,,,,3,br-mcom,2026-12-28
+br-jekj0,,,,98900,ZYD747,34668,BR-SC,Tubarão,tx,-28.52,-48.99,21.1093,,,,3,br-mcom,2026-12-28
+br-qdwjb,,,,99100,ZYD741,34504,BR-SC,Jaraguá do Sul,tx,-26.52,-49.05,2.919,,,,3,br-mcom,2026-12-28
+br-c4zhv,,,,99100,ZYV288,34666,BR-SC,Treze Tílias,tx,-26.99,-51.42,5.3239,,,,3,br-mcom,2026-12-28
+br-gc4vt,,,,99300,ZYD737,34415,BR-SC,Chapecó,tx,-27.1,-52.62,15.5991,,,,3,br-mcom,2026-12-28
+br-366bn,,,,99300,ZYD752,34638,BR-SC,São José,tx,-27.59,-48.53,14.6286,,,,3,br-mcom,2026-12-28
+br-wbncy,,,,99500,ZYE266,74032,BR-SC,Mondaí,,,,0.9999,,,,3,br-mcom,2026-12-28
+br-wrxrn,,,,99500,ZYD769,34653,BR-SC,Sombrio,tx,-29.03,-49.77,11.942,,,,3,br-mcom,2026-12-28
+br-jpcpq,,,,99700,ZYD761,34363,BR-SC,Balneário Camboriú,tx,-27.02,-48.59,29.718,,,,3,br-mcom,2026-12-28
+br-3t8kd,,,,99700,ZYR978,68946,BR-SC,Capinzal,,,,9.3751,,,,3,br-mcom,2026-12-28
+br-kc1jk,,,,99900,ZYU537,34428,BR-SC,Corupá,tx,-26.38,-49.31,0.3134,,,,3,br-mcom,2026-12-28
+br-q3rc0,,,,99900,ZYV331,34632,BR-SC,São João Batista,tx,-27.28,-48.85,0.4255,,,,3,br-mcom,2026-12-28
+br-nqkw8,,,,99900,ZYR972,67556,BR-SC,São Miguel do Oeste,,,,1.8134,,,,3,br-mcom,2026-12-28
+br-f104n,,,,99900,ZYV324,65671,BR-SC,Urussanga,tx,-28.52,-49.4,7.0277,,,,3,br-mcom,2026-12-28
+br-xtsyc,,,,100100,ZYE262,78287,BR-SC,Blumenau,,,,2.4909,,,,3,br-mcom,2026-12-28
+br-qhbj7,,,,100100,ZYR986,73710,BR-SC,Chapecó,,,,0.1767,,,,3,br-mcom,2026-12-28
+br-jrpqm,,,,100100,ZYD774,34452,BR-SC,Florianópolis,tx,-27.59,-48.53,2.1704,,,,3,br-mcom,2026-12-28
+br-de390,,,,100300,ZYR947,62971,BR-SC,Imbituba,tx,-28.23,-48.67,0.1499,,,,3,br-mcom,2026-12-28
+br-6nzqw,,,,100500,ZYD756,34364,BR-SC,Balneário Camboriú,tx,-27,-48.6,17.9535,,,,3,br-mcom,2026-12-28
+br-rbh4t,,,,100500,ZYM560,34403,BR-SC,Canoinhas,tx,-26.14,-50.39,4.3196,,,,3,br-mcom,2026-12-28
+br-5h1kc,,,,100500,ZYD755,34466,BR-SC,Guaraciaba,tx,-26.59,-53.52,6.298,,,,3,br-mcom,2026-12-28
+br-g37ds,,,,100500,ZYV302,65658,BR-SC,Joaçaba,tx,-27.17,-51.51,10.2815,,,,3,br-mcom,2026-12-28
+br-200z0,,,,100700,ZYD748,34432,BR-SC,Criciúma,tx,-28.66,-49.36,14.735,,,,3,br-mcom,2026-12-28
+br-tj0z5,,,,100700,ZYE249,74221,BR-SC,Joinville,,,,4.7683,,,,3,br-mcom,2026-12-28
+br-dst6x,,,,100700,ZYM564,34572,BR-SC,Passos Maia,tx,-26.8,-52.06,1.3427,,,,3,br-mcom,2026-12-28
+br-hb9q8,,,,100900,ZYD722,34453,BR-SC,Florianópolis,tx,-27.59,-48.53,48.0635,,,,3,br-mcom,2026-12-28
+br-gwbgn,,,,100900,ZYV296,65665,BR-SC,Pinhalzinho,tx,-26.85,-52.99,1.037,,,,3,br-mcom,2026-12-28
+br-90nmd,,,,101100,ZYV308,62972,BR-SC,Indaial,tx,-26.9,-49.24,0.3568,,,,3,br-mcom,2026-12-28
+br-tm1k9,,,,101100,ZYV306,62973,BR-SC,Itaiópolis,tx,-26.34,-49.91,2.3427,,,,3,br-mcom,2026-12-28
+br-rdxmb,,,,101100,ZYW465,34571,BR-SC,Passo de Torres,tx,-29.35,-49.73,40.9856,,,,3,br-mcom,2026-12-28
+br-3r3yy,,,,101100,ZYC001,34641,BR-SC,São Lourenço do Oeste,tx,-26.35,-52.84,1.9832,,,,3,br-mcom,2026-12-28
+br-yrzn9,,,,101300,ZYV329,34505,BR-SC,Jaraguá do Sul,tx,-26.49,-49.07,0.2643,,,,3,br-mcom,2026-12-28
+br-hqtft,,,,101300,,34597,BR-SC,Rancho Queimado,tx,-27.68,-49.01,83.4941,,,,3,br-mcom,2026-12-28
+br-n32yw,,,,101300,ZYD743,34685,BR-SC,Xanxerê,tx,-26.87,-52.42,10.4515,,,,3,br-mcom,2026-12-28
+br-j795x,,,,101500,ZYE279,53927,BR-SC,Balneário Camboriú,tx,-27.04,-48.61,0.3145,,,,3,br-mcom,2026-12-28
+br-gk1q9,,,,101500,ZYR998,74213,BR-SC,Criciúma,,,,1.5748,,,,3,br-mcom,2026-12-28
+br-2qg6f,,,,101500,ZYU519,34568,BR-SC,Palmitos,tx,-27.03,-53.17,1.574,,,,3,br-mcom,2026-12-28
+br-t6j80,,,,101500,ZYD728,34602,BR-SC,Rio do Sul,tx,-27.19,-49.66,10.8862,,,,3,br-mcom,2026-12-28
+br-11wrn,,,,101700,ZYR992,70326,BR-SC,Concórdia,,,,27.344,,,,3,br-mcom,2026-12-28
+br-cmt1d,,,,101700,ZYD723,34454,BR-SC,Florianópolis,tx,-27.59,-48.53,274.0817,,,,3,br-mcom,2026-12-28
+br-50yaz,,,,101900,ZYD726,34524,BR-SC,Lages,tx,-27.81,-50.37,23.919,,,,3,br-mcom,2026-12-28
+br-93jry,,,,101900,ZYV211,34543,BR-SC,Massaranduba,tx,-26.52,-49.05,0.4296,,,,3,br-mcom,2026-12-28
+br-3y2fn,,,,102100,ZYU508,34463,BR-SC,Grão Pará,tx,-28.17,-49.19,6.753,,,,3,br-mcom,2026-12-28
+br-a5yah,,,,102100,ZYM551,34495,BR-SC,Itajaí,tx,-26.92,-48.66,0.6127,,,,3,br-mcom,2026-12-28
+br-w6qks,,,,102300,ZYR989,68945,BR-SC,Capinzal,,,,3.0227,,,,3,br-mcom,2026-12-28
+br-0djn2,,,,102300,ZYE277,59023,BR-SC,Joinville,tx,-26.3,-48.85,0.2215,,,,3,br-mcom,2026-12-28
+br-bbp0k,,,,102300,ZYW530,34556,BR-SC,Nova Trento,tx,-27.27,-48.91,5.9872,,,,3,br-mcom,2026-12-28
+br-egpch,,,,102500,ZYD744,34408,BR-SC,Capivari de Baixo,tx,-28.52,-48.99,9.2591,,,,3,br-mcom,2026-12-28
+br-1a3nm,,,,102500,ZYM582,34604,BR-SC,Rio do Sul,tx,-27.23,-49.63,1.2453,,,,3,br-mcom,2026-12-28
+br-qe7cc,,,,102700,ZYD718,34379,BR-SC,Blumenau,tx,-26.78,-49.03,3.1443,,,,3,br-mcom,2026-12-28
+br-wqqa8,,,,102700,ZYM561,34444,BR-SC,Faxinal dos Guedes,tx,-26.85,-52.25,8.598,,,,3,br-mcom,2026-12-28
+br-w85mc,,,,102900,ZYD770,34654,BR-SC,Sombrio,tx,-29.12,-49.7,11.7566,,,,3,br-mcom,2026-12-28
+br-67j2j,,,,102900,ZYR979,69251,BR-SC,Tijucas,,,,3.7224,,,,3,br-mcom,2026-12-28
+br-ddge0,,,,102900,ZYD725,34681,BR-SC,Videira,tx,-27,-51.19,30.7585,,,,3,br-mcom,2026-12-28
+br-mkrfp,,,,103100,ZYD720,34515,BR-SC,Joinville,tx,-26.29,-48.83,11.0025,,,,3,br-mcom,2026-12-28
+br-dncwg,,,,103100,ZYV332,65662,BR-SC,Lages,tx,-27.82,-50.33,7.8465,,,,3,br-mcom,2026-12-28
+br-dbzgp,,,,103100,ZYU530,34526,BR-SC,Laguna,tx,-28.45,-48.86,0.4722,,,,3,br-mcom,2026-12-28
+br-4qxae,,,,103100,ZYW534,34579,BR-SC,Pinhalzinho,tx,-26.82,-53,3.3701,,,,3,br-mcom,2026-12-28
+br-p04q5,,,,103100,ZYE261,68835,BR-SC,Porto União,,,,1.7154,,,,3,br-mcom,2026-12-28
+br-5w2sy,,,,103300,ZYR951,34365,BR-SC,Balneário Camboriú,tx,-26.99,-48.65,0.0654,,,,3,br-mcom,2026-12-28
+br-4vyeb,,,,103500,ZYM558,34380,BR-SC,Blumenau,tx,-26.94,-49.04,11.2549,,,,3,br-mcom,2026-12-28
+br-0p4ew,,,,103500,ZYD768,34421,BR-SC,Concórdia,tx,-27.21,-52.04,12.4707,,,,3,br-mcom,2026-12-28
+br-xs48s,,,,103700,ZYD745,34437,BR-SC,Descanso,tx,-26.73,-53.51,16.2742,,,,3,br-mcom,2026-12-28
+br-xej4m,,,,103700,ZYD742,34670,BR-SC,Tubarão,tx,-28.52,-48.99,9.7673,,,,3,br-mcom,2026-12-28
+br-qa0z3,,,,103900,ZYW539,34358,BR-SC,Ascurra,tx,-26.98,-49.34,4.607,,,,3,br-mcom,2026-12-28
+br-mxr12,,,,103900,ZYV208,34470,BR-SC,Herval d Oeste,tx,-27.18,-51.51,1.15,,,,3,br-mcom,2026-12-28
+br-x2s7m,,,,104100,ZYV278,34497,BR-SC,Itapema,tx,-27.08,-48.65,15,,,,3,br-mcom,2026-12-28
+br-th42k,,,,104100,ZYD758,34589,BR-SC,Porto União,tx,-26.27,-51.08,9.4291,,,,3,br-mcom,2026-12-28
+br-9182y,,,,104100,ZYV307,65868,BR-SC,São Carlos,tx,-27,-53.05,5.9328,,,,3,br-mcom,2026-12-28
+br-7qxt6,,,,104100,ZYU509,34636,BR-SC,São Joaquim,tx,-28.27,-49.93,6.9287,,,,3,br-mcom,2026-12-28
+br-m0rre,,,,104300,ZYD751,34516,BR-SC,Joinville,tx,-26.29,-48.83,14.5127,,,,3,br-mcom,2026-12-28
+br-szph5,,,,104300,ZYV280,34557,BR-SC,Nova Veneza,tx,-28.65,-49.47,8.4452,,,,3,br-mcom,2026-12-28
+br-ypkd1,,,,104300,ZYR981,67555,BR-SC,São Domingos,,,,36.5053,,,,3,br-mcom,2026-12-28
+br-3hjmf,,,,104300,ZYE269,69252,BR-SC,Tangará,,,,0.019,,,,3,br-mcom,2026-12-28
+br-yx8bs,,,,104500,ZYE258,78289,BR-SC,Brusque,tx,-27.09,-48.93,0.7617,,,,3,br-mcom,2026-12-28
+br-w3ee8,,,,104500,ZYV281,34416,BR-SC,Chapecó,tx,-27.09,-52.6,2.2048,,,,3,br-mcom,2026-12-28
+br-jd9q1,,,,104500,ZYD735,34537,BR-SC,Mafra,tx,-26.13,-49.82,33.783,,,,3,br-mcom,2026-12-28
+br-epnn5,,,,104700,ZYD729,34656,BR-SC,Taió,tx,-27.12,-50.04,18.9694,,,,3,br-mcom,2026-12-28
+br-n9acx,,,,104900,ZYW515,rc1787048,BR-SC,Abelardo Luz,tx,-26.57,-52.33,0.025,,,,3,br-mcom,2026-12-28
+br-eagz9,,,,104900,ZYM110,rc3668196,BR-SC,Alto Bela Vista,tx,-27.43,-51.91,0.025,,,,3,br-mcom,2026-12-28
+br-p5qkg,,,,104900,ZYD777,rc3657739,BR-SC,Campo Erê,tx,-26.4,-53.09,0.025,,,,3,br-mcom,2026-12-28
+br-4bt8f,,,,104900,ZYM599,rc1235193,BR-SC,Campos Novos,tx,-27.4,-51.24,0.025,,,,3,br-mcom,2026-12-28
+br-3tt5w,,,,104900,ZYM576,rc48742,BR-SC,Catanduvas,tx,-27.07,-51.66,0.025,,,,3,br-mcom,2026-12-28
+br-d9m2g,,,,104900,ZYE276,rc3644357,BR-SC,Caxambu do Sul,tx,-27.16,-52.88,0.025,,,,3,br-mcom,2026-12-28
+br-gww62,,,,104900,ZYM568,rc47479,BR-SC,Celso Ramos,tx,-27.63,-51.34,0.025,,,,3,br-mcom,2026-12-28
+br-zybdy,,,,104900,ZYW523,rc1815315,BR-SC,Concórdia,tx,-27.25,-52.02,0.025,,,,3,br-mcom,2026-12-28
+br-dv603,,,,104900,ZYD779,rc3665261,BR-SC,Coronel Freitas,tx,-26.9,-52.7,0.025,,,,3,br-mcom,2026-12-28
+br-vwykz,,,,104900,ZYU521,rc1611562,BR-SC,Coronel Martins,tx,-26.51,-52.67,0.025,,,,3,br-mcom,2026-12-28
+br-xbvrv,,,,104900,ZYM546,rc47481,BR-SC,Curitibanos,tx,-27.31,-50.57,0.025,,,,3,br-mcom,2026-12-28
+br-dz5es,,,,104900,ZYU526,rc1633324,BR-SC,Entre Rios,tx,-26.72,-52.56,0.025,,,,3,br-mcom,2026-12-28
+br-32jy8,,,,104900,ZYM598,rc1235989,BR-SC,Erval Velho,tx,-27.28,-51.44,0.025,,,,3,br-mcom,2026-12-28
+br-qskbe,,,,104900,ZYV217,rc2451495,BR-SC,Faxinal dos Guedes,tx,-26.86,-52.26,0.025,,,,3,br-mcom,2026-12-28
+br-cd2qw,,,,104900,ZYW521,rc1802676,BR-SC,Fraiburgo,tx,-27.02,-50.92,0.025,,,,3,br-mcom,2026-12-28
+br-4fct2,,,,104900,ZYV263,rc2775833,BR-SC,Frei Rogério,tx,-27.17,-50.8,0.025,,,,3,br-mcom,2026-12-28
+br-96dp8,,,,104900,ZYU510,rc1545733,BR-SC,Galvão,tx,-26.45,-52.69,0.025,,,,3,br-mcom,2026-12-28
+br-xp8bv,,,,104900,ZYW506,rc1754842,BR-SC,Iomerê,tx,-27,-51.24,0.025,,,,3,br-mcom,2026-12-28
+br-tf619,,,,104900,ZYW544,rc1890218,BR-SC,Ipuaçu,tx,-26.73,-52.46,0.025,,,,3,br-mcom,2026-12-28
+br-jka22,,,,104900,ZYM527,rc47488,BR-SC,Irani,tx,-27.02,-51.9,0.025,,,,3,br-mcom,2026-12-28
+br-88eqe,,,,104900,ZYU546,rc1712794,BR-SC,Itá,tx,-27.27,-52.35,0.025,,,,3,br-mcom,2026-12-28
+br-0r57g,,,,104900,ZYM550,rc47497,BR-SC,Lebon Régis,tx,-26.94,-50.69,0.025,,,,3,br-mcom,2026-12-28
+br-rfy9k,,,,104900,ZYU542,rc1701135,BR-SC,Luzerna,tx,-27.13,-51.47,0.025,,,,3,br-mcom,2026-12-28
+br-ea18k,,,,104900,ZYU513,rc1544424,BR-SC,Nova Itaberaba,tx,-26.93,-52.81,0.025,,,,3,br-mcom,2026-12-28
+br-3eep5,,,,104900,ZYV226,rc2516595,BR-SC,Novo Horizonte,tx,-26.45,-52.83,0.025,,,,3,br-mcom,2026-12-28
+br-n7xzh,,,,104900,ZYM579,rc48745,BR-SC,Ouro,tx,-27.34,-51.61,0.025,,,,3,br-mcom,2026-12-28
+br-6ff4w,,,,104900,ZYM555,rc47503,BR-SC,Pinhalzinho,tx,-26.85,-52.99,0.025,,,,3,br-mcom,2026-12-28
+br-5ad0x,,,,104900,ZYM610,rc1318453,BR-SC,Piratuba,tx,-27.42,-51.77,0.025,,,,3,br-mcom,2026-12-28
+br-ajjd2,,,,104900,ZYV262,34583,BR-SC,Pomerode,tx,-26.75,-49.15,0.1619,,,,3,br-mcom,2026-12-28
+br-8bmq8,,,,104900,ZYM106,rc3669514,BR-SC,Ponte Alta do Norte,tx,-27.17,-50.47,0.025,,,,3,br-mcom,2026-12-28
+br-16j1r,,,,104900,ZYM571,rc47504,BR-SC,Ponte Serrada,tx,-26.87,-52.02,0.025,,,,3,br-mcom,2026-12-28
+br-c34q1,,,,104900,ZYE274,rc3637580,BR-SC,Praia Grande,tx,-29.2,-49.93,0.025,,,,3,br-mcom,2026-12-28
+br-se45q,,,,104900,ZYM535,rc47506,BR-SC,Salto Veloso,tx,-26.91,-51.41,0.025,,,,3,br-mcom,2026-12-28
+br-ncgm0,,,,104900,ZYU523,rc1611512,BR-SC,Santa Cecília,tx,-26.97,-50.42,0.025,,,,3,br-mcom,2026-12-28
+br-pt5zz,,,,104900,ZYW526,rc1813223,BR-SC,Santiago do Sul,tx,-26.64,-52.68,0.025,,,,3,br-mcom,2026-12-28
+br-zj4k1,,,,104900,ZYM603,rc1258020,BR-SC,Saudades,tx,-26.92,-53,0.025,,,,3,br-mcom,2026-12-28
+br-hxaba,,,,104900,ZYV220,rc2507152,BR-SC,Seara,tx,-27.15,-52.32,0.025,,,,3,br-mcom,2026-12-28
+br-spks1,,,,104900,ZYV223,rc2517398,BR-SC,São Domingos,tx,-26.56,-52.53,0.025,,,,3,br-mcom,2026-12-28
+br-cpdhf,,,,104900,ZYV227,rc2516619,BR-SC,São Lourenço do Oeste,tx,-26.36,-52.85,0.025,,,,3,br-mcom,2026-12-28
+br-9nbp8,,,,104900,ZYD746,34645,BR-SC,São Miguel do Oeste,tx,-26.73,-53.51,6.3697,,,,3,br-mcom,2026-12-28
+br-mgn2j,,,,104900,ZYU532,rc1668076,BR-SC,Tangará,tx,-27.1,-51.25,0.025,,,,3,br-mcom,2026-12-28
+br-rkhyg,,,,104900,ZYM574,rc47512,BR-SC,Timbó Grande,tx,-26.62,-50.68,0.025,,,,3,br-mcom,2026-12-28
+br-dv603,,,,104900,ZYD779,rc47513,BR-SC,Treze Tílias,tx,-26.99,-51.4,0.025,,,,3,br-mcom,2026-12-28
+br-ve8v8,,,,104900,ZYR969,68834,BR-SC,Tubarão,,,,24.5345,,,,3,br-mcom,2026-12-28
+br-5b1vz,,,,104900,ZYU525,rc1625276,BR-SC,Videira,tx,-27.01,-51.17,0.025,,,,3,br-mcom,2026-12-28
+br-jr96k,,,,104900,ZYW542,rc1885288,BR-SC,Xanxerê,tx,-26.88,-52.42,0.025,,,,3,br-mcom,2026-12-28
+br-fpqav,,,,104900,ZYV221,rc2510128,BR-SC,Xavantina,tx,-27.07,-52.35,0.025,,,,3,br-mcom,2026-12-28
+br-kg7h2,,,,104900,ZYV200,rc1912588,BR-SC,Xaxim,tx,-26.95,-52.54,0.025,,,,3,br-mcom,2026-12-28
+br-132ef,,,,104900,ZYM586,rc743135,BR-SC,Zortéa,tx,-27.45,-51.55,0.025,,,,3,br-mcom,2026-12-28
+br-knvfr,,,,104900,ZYW548,rc1892491,BR-SC,Água Doce,tx,-27,-51.55,0.025,,,,3,br-mcom,2026-12-28
+br-1pgcx,,,,104900,ZYU501,rc1417896,BR-SC,Águas Frias,tx,-26.88,-52.86,0.025,,,,3,br-mcom,2026-12-28
+br-69550,,,,105100,ZYD763,34405,BR-SC,Canoinhas,tx,-26.2,-50.44,1.1389,,,,3,br-mcom,2026-12-28
+br-4gqs1,,,,105100,ZYV224,rc2517478,BR-SC,Chapecó,tx,-27.1,-52.61,0.025,,,,3,br-mcom,2026-12-28
+br-6tagh,,,,105100,ZYM588,rc1069245,BR-SC,Chapecó,tx,-27.1,-52.67,0.025,,,,3,br-mcom,2026-12-28
+br-ra4q7,,,,105100,ZYV316,rc3301501,BR-SC,Chapecó,tx,-27.07,-52.62,0.025,,,,3,br-mcom,2026-12-28
+br-m3bqq,,,,105100,ZYR973,74019,BR-SC,Itapiranga,tx,-27.16,-53.7,0.65,,,,3,br-mcom,2026-12-28
+br-tny27,,,,105100,ZYV275,34517,BR-SC,Joinville,tx,-26.29,-48.83,1.5904,,,,3,br-mcom,2026-12-28
+br-90fww,,,,105300,ZYD762,34391,BR-SC,Brusque,tx,-27.09,-48.94,200.5501,,,,3,br-mcom,2026-12-28
+br-7xdya,,,,105500,ZYV250,34400,BR-SC,Campos Novos,tx,-27.4,-51.24,5.5025,,,,3,br-mcom,2026-12-28
+br-3yetg,,,,105500,ZYE267,59021,BR-SC,Florianópolis,,,,0.023,,,,3,br-mcom,2026-12-28
+br-zsjd6,,,,105500,ZYD766,34529,BR-SC,Lauro Muller,tx,-28.51,-49.39,8.183,,,,3,br-mcom,2026-12-28
+br-kmb2a,,,,105500,ZYR967,73768,BR-SC,Palmitos,,,,0.4308,,,,3,br-mcom,2026-12-28
+br-qqydv,,,,105700,ZYV247,34394,BR-SC,Caçador,tx,-26.77,-51.06,0.8388,,,,3,br-mcom,2026-12-28
+br-fnkvh,,,,105700,ZYU502,34467,BR-SC,Guaramirim,tx,-26.52,-49.05,2.9373,,,,3,br-mcom,2026-12-28
+br-q4r6e,,,,105700,ZYE284,78291,BR-SC,Xanxerê,,,,4.9335,,,,3,br-mcom,2026-12-28
+br-mw0wj,,,,105900,ZYM606,rc1300133,BR-SC,Dionísio Cerqueira,tx,-26.26,-53.63,0.025,,,,3,br-mcom,2026-12-28
+br-gq9a4,,,,105900,ZYM592,rc1085824,BR-SC,Guaraciaba,tx,-26.62,-53.57,0.025,,,,3,br-mcom,2026-12-28
+br-rvpzz,,,,105900,ZYV271,rc2822640,BR-SC,Guarujá do Sul,tx,-26.39,-53.52,0.025,,,,3,br-mcom,2026-12-28
+br-qvtak,,,,105900,ZYV252,34489,BR-SC,Irineópolis,tx,-26.26,-50.8,7.7476,,,,3,br-mcom,2026-12-28
+br-mnxst,,,,105900,ZYV255,rc2743044,BR-SC,Modelo,tx,-26.77,-53.05,0.025,,,,3,br-mcom,2026-12-28
+br-gc3eg,,,,105900,ZYD778,34565,BR-SC,Palhoça,tx,-27.65,-48.67,19.2267,,,,3,br-mcom,2026-12-28
+br-8fhsd,,,,105900,ZYW516,rc1794606,BR-SC,Palma Sola,tx,-26.35,-53.28,0.025,,,,3,br-mcom,2026-12-28
+br-sjncm,,,,105900,ZYW528,rc1819276,BR-SC,Paraíso,tx,-26.62,-53.67,0.025,,,,3,br-mcom,2026-12-28
+br-pcgne,,,,105900,ZYE268,rc3632346,BR-SC,Peritiba,tx,-27.38,-51.89,0.025,,,,3,br-mcom,2026-12-28
+br-jcn28,,,,105900,ZYM101,rc3665092,BR-SC,Rio do Campo,tx,-26.95,-50.14,0.025,,,,3,br-mcom,2026-12-28
+br-vamzs,,,,105900,ZYV228,rc2516628,BR-SC,Serra Alta,tx,-26.73,-53.04,0.025,,,,3,br-mcom,2026-12-28
+br-2330t,,,,105900,ZYU504,rc1437006,BR-SC,São Lourenço do Oeste,tx,-26.73,-53.51,0.025,,,,3,br-mcom,2026-12-28
+br-czra2,,,,105900,ZYR975,65669,BR-SC,Tunápolis,tx,-26.97,-53.64,0.0454,,,,3,br-mcom,2026-12-28
+br-d36sp,,,,106100,ZYE275,80971,BR-SC,Campo Erê,,,,0.1617,,,,3,br-mcom,2026-12-28
+br-mzm1p,,,,106100,ZYV313,65653,BR-SC,Curitibanos,tx,-27.31,-50.57,7.8908,,,,3,br-mcom,2026-12-28
+br-epjms,,,,106100,ZYR991,34575,BR-SC,Penha,tx,-26.77,-48.65,1.4123,,,,3,br-mcom,2026-12-28
+br-fbh8d,,,,106300,ZYR994,34422,BR-SC,Concórdia,tx,-27.22,-51.99,2.2362,,,,3,br-mcom,2026-12-28
+br-zxjyc,,,,106300,ZYU518,34480,BR-SC,Indaial,tx,-26.95,-49.23,4.053,,,,3,br-mcom,2026-12-28
+br-3yf5v,,,,106300,ZYD764,34559,BR-SC,Orleans,tx,-28.35,-49.21,15.0667,,,,3,br-mcom,2026-12-28
+br-06w54,,,,106500,ZYU544,34623,BR-SC,Santo Amaro da Imperatriz,tx,-27.59,-48.53,43.98,,,,3,br-mcom,2026-12-28
+br-nnzny,,,,106700,ZYM562,34496,BR-SC,Itajaí,tx,-26.92,-48.66,2.1351,,,,3,br-mcom,2026-12-28
+br-7j6bc,,,,106700,ZYM611,34510,BR-SC,Joaçaba,tx,-27.16,-51.52,1.1873,,,,3,br-mcom,2026-12-28
+br-hrx5j,,,,106700,ZYR987,34648,BR-SC,Saudades,tx,-26.92,-53,0.736,,,,3,br-mcom,2026-12-28
+br-p8bz3,,,,106700,ZYV293,62980,BR-SC,São Joaquim,tx,-28.29,-49.95,1.1098,,,,3,br-mcom,2026-12-28
+br-y8hdr,,,,106700,ZYV253,34663,BR-SC,Três Barras,tx,-26.15,-50.37,4.6336,,,,3,br-mcom,2026-12-28
+br-rzv5m,,,,106900,ZYE282,65657,BR-SC,Jaraguá do Sul,tx,-26.48,-49.07,0.2558,,,,3,br-mcom,2026-12-28
+br-s25g6,,,,106900,ZYM541,34525,BR-SC,Lages,tx,-27.81,-50.37,0.8257,,,,3,br-mcom,2026-12-28
+br-d9hzd,,,,106900,ZYU511,34665,BR-SC,Treze de Maio,tx,-28.58,-49.12,2.0965,,,,3,br-mcom,2026-12-28
+br-0m4rj,,,,107100,ZYM559,34381,BR-SC,Blumenau,tx,-26.9,-49.06,0.703,,,,3,br-mcom,2026-12-28
+br-a0f9g,,,,107100,ZYD736,34418,BR-SC,Chapecó,tx,-27.12,-52.6,6.61,,,,3,br-mcom,2026-12-28
+br-618tq,,,,107300,ZYV330,65649,BR-SC,Caçador,tx,-26.77,-51.06,9.8617,,,,3,br-mcom,2026-12-28
+br-v4rym,,,,107300,ZYM102,73769,BR-SC,Cunha Porã,,,,0.3402,,,,3,br-mcom,2026-12-28
+br-xavfs,,,,107300,ZYV328,62981,BR-SC,São José,tx,-27.61,-48.64,9.2757,,,,3,br-mcom,2026-12-28
+br-vyycz,,,,107500,ZYU529,34456,BR-SC,Forquilhinha,tx,-28.78,-49.43,28.6537,,,,3,br-mcom,2026-12-28
+br-1r2t2,,,,107500,ZYR971,65654,BR-SC,Herval d'Oeste,tx,-27.17,-51.49,11.3665,,,,3,br-mcom,2026-12-28
+br-j8h4b,,,,107500,ZYV260,49538,BR-SC,Joinville,tx,-26.29,-48.83,1.6303,,,,3,br-mcom,2026-12-28
+br-7g45k,,,,107500,ZYV272,34610,BR-SC,Rodeio,tx,-26.93,-49.36,0.0429,,,,3,br-mcom,2026-12-28
+br-4xqbh,,,,107500,ZYE271,68944,BR-SC,São Lourenço do Oeste,,,,0.6627,,,,3,br-mcom,2026-12-28
+br-v76zq,,,,107700,ZYD721,34392,BR-SC,Brusque,tx,-27.08,-48.77,8.2644,,,,3,br-mcom,2026-12-28
+br-5dtra,,,,107900,ZYV276,34464,BR-SC,Gravatal,tx,-28.33,-48.99,1.1007,,,,3,br-mcom,2026-12-28
+br-gzwtf,,,,107900,ZYU539,34593,BR-SC,Presidente Getúlio,tx,-27.08,-49.6,2.5182,,,,3,br-mcom,2026-12-28

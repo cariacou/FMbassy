@@ -1,0 +1,747 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-p845n,,,,88100,WDIY,36992,US-PA,Allentown,tx,40.56,-75.44,0.3,,,,3,us-fcc-lms,2026-12-28
+us-5je81,,,,88100,WMLD,177289,US-PA,Dushore,tx,41.53,-76.41,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wp22d,,,,88100,WEFR,20975,US-PA,Erie,tx,41.97,-80.11,0.63,,,,3,us-fcc-lms,2026-12-28
+us-mjqaf,,,,88100,WXTC,172901,US-PA,Greenville,tx,41.41,-80.38,1.6,,,,3,us-fcc-lms,2026-12-28
+us-0jah4,,,,88100,WZXM,66520,US-PA,Harrisburg,tx,40.26,-76.89,0.54,,,,3,us-fcc-lms,2026-12-28
+us-0gq58,,,,88100,WHHN,91685,US-PA,Hollidaysburg,tx,40.49,-78.36,0.85,,,,3,us-fcc-lms,2026-12-28
+us-gq4bs,,,,88100,W201DO,156320,US-PA,Milford,tx,41.34,-74.80,0.055,,,,3,us-fcc-lms,2026-12-28
+us-nc5p1,,,,88100,WKGO,26527,US-PA,Murrysville,tx,40.52,-79.66,1,,,,3,us-fcc-lms,2026-12-28
+us-ppz1m,,,,88100,WBGM,43663,US-PA,New Berlin,tx,40.89,-77.00,0.55,,,,3,us-fcc-lms,2026-12-28
+us-vyd74,,,,88100,WPEB,71637,US-PA,Philadelphia,tx,39.95,-75.22,0.01,,,,3,us-fcc-lms,2026-12-28
+us-cgcjt,,,,88100,WFCP,763335,US-PA,Pine Grove,tx,40.51,-76.38,0.2,,,,3,us-fcc-lms,2026-12-28
+us-pf6p9,,,,88100,WRQV,175421,US-PA,Ridgway,tx,41.25,-78.65,2.1,,,,3,us-fcc-lms,2026-12-28
+us-vt645,,,,88100,WSRU,60619,US-PA,Slippery Rock,tx,41.06,-80.04,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ez37x,,,,88100,WRGN,24681,US-PA,Sweet Valley,tx,41.30,-76.12,0.5,,,,3,us-fcc-lms,2026-12-28
+us-g79bj,,,,88100,WZZD,91617,US-PA,Warwick,tx,40.13,-75.88,0.43,,,,3,us-fcc-lms,2026-12-28
+us-tv7ag,,,,88100,WKWP,52188,US-PA,Williamsport,tx,41.26,-77.03,0.55,,,,3,us-fcc-lms,2026-12-28
+us-k9xeg,,,,88100,WVYC,74381,US-PA,York,tx,39.95,-76.73,0.036,,,,3,us-fcc-lms,2026-12-28
+us-d1673,,,,88300,WDCV-FM,68238,US-PA,Carlisle,tx,40.20,-77.20,0.45,,,,3,us-fcc-lms,2026-12-28
+us-7822f,,,,88300,WZXQ,93044,US-PA,Chambersburg,tx,39.96,-77.48,0.11,,,,3,us-fcc-lms,2026-12-28
+us-2bc55,,,,88300,WZXE,174592,US-PA,East Nottingham,tx,39.73,-75.97,0.48,,,,3,us-fcc-lms,2026-12-28
+us-ax6mm,,,,88300,WWEC,19356,US-PA,Elizabethtown,tx,40.15,-76.59,0.1,,,,3,us-fcc-lms,2026-12-28
+us-djtgx,,,,88300,WTWH,766931,US-PA,Hazleton,tx,40.85,-76.12,0.4,,,,3,us-fcc-lms,2026-12-28
+us-qhq2h,,,,88300,WYBQ,175920,US-PA,Leesport,tx,40.47,-76.06,0.67,,,,3,us-fcc-lms,2026-12-28
+us-qna0c,,,,88300,WTIO,177089,US-PA,Mainesburg,tx,41.76,-76.92,0.048,,,,3,us-fcc-lms,2026-12-28
+us-f0b13,,,,88300,WQHE,172337,US-PA,Oil City,tx,41.54,-79.69,3.6,,,,3,us-fcc-lms,2026-12-28
+us-fvxs8,,,,88300,WRCT,1,US-PA,Pittsburgh,tx,40.44,-79.94,1.75,,,,3,us-fcc-lms,2026-12-28
+us-zy04f,,,,88300,WCOB,91930,US-PA,State College,tx,40.91,-77.84,1.6,,,,3,us-fcc-lms,2026-12-28
+us-s3a5r,,,,88300,WLKA,41202,US-PA,Tafton,tx,41.54,-75.46,1.1,,,,3,us-fcc-lms,2026-12-28
+us-5n2f3,,,,88500,WMCE-FM,41215,US-PA,Erie,tx,42.09,-79.94,0.75,,,,3,us-fcc-lms,2026-12-28
+us-yz608,,,,88500,WKHW,91925,US-PA,Halifax,tx,40.46,-76.90,1.4,,,,3,us-fcc-lms,2026-12-28
+us-f4w5h,,,,88500,WYFU,81152,US-PA,Masontown,tx,39.79,-79.99,16,,,,3,us-fcc-lms,2026-12-28
+us-0ma1e,,,,88500,WXPN,68229,US-PA,Philadelphia,tx,40.04,-75.24,2.65,,,,3,us-fcc-lms,2026-12-28
+us-4kw7s,,,,88500,WRKC,34899,US-PA,Wilkes-Barre,tx,41.25,-75.88,1.5,,,,3,us-fcc-lms,2026-12-28
+us-w007h,,,,88500,WYVL,89403,US-PA,Youngsville,tx,41.90,-79.26,2.5,,,,3,us-fcc-lms,2026-12-28
+us-z96bz,,,,88700,WPME,762537,US-PA,Bedford,tx,40.04,-78.50,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wp9d4,,,,88700,W202CK,147791,US-PA,Butler,tx,40.87,-79.90,0.013,,,,3,us-fcc-lms,2026-12-28
+us-9w0d1,,,,88700,WYSP,768431,US-PA,Colley,tx,41.54,-76.26,0.0093,,,,3,us-fcc-lms,2026-12-28
+us-qahj9,,,,88700,WKGQ,768606,US-PA,Connellsville,tx,40.01,-79.52,0.036,,,,3,us-fcc-lms,2026-12-28
+us-qbf1s,,,,88700,WWLU,37557,US-PA,Lincoln University,tx,39.81,-75.93,0.003,,,,3,us-fcc-lms,2026-12-28
+us-gr9n2,,,,88700,WWCF,85292,US-PA,Mcconnellsburg,tx,39.93,-77.96,0.007,,,,3,us-fcc-lms,2026-12-28
+us-x15qb,,,,88700,WXPH,87834,US-PA,Middletown,tx,40.04,-76.62,7,,,,3,us-fcc-lms,2026-12-28
+us-fnxce,,,,88700,WRYV,172732,US-PA,Milroy,tx,40.59,-77.69,2.2,,,,3,us-fcc-lms,2026-12-28
+us-k6xy8,,,,88700,W204CT,148415,US-PA,Pittsburgh,tx,40.47,-79.99,0.13,,,,3,us-fcc-lms,2026-12-28
+us-qjjj0,,,,88700,WSYC-FM,60203,US-PA,Shippensburg,tx,40.06,-77.52,0.13,,,,3,us-fcc-lms,2026-12-28
+us-0gjkv,,,,88700,WBYX,22181,US-PA,Stroudsburg,tx,41.04,-75.38,4,,,,3,us-fcc-lms,2026-12-28
+us-wbry6,,,,88900,W205AG,24680,US-PA,"Clarks Summit, Etc.",tx,41.44,-75.73,0.007,,,,3,us-fcc-lms,2026-12-28
+us-ypvbq,,,,88900,WFSE,18665,US-PA,Edinboro,tx,41.88,-80.18,3,,,,3,us-fcc-lms,2026-12-28
+us-j6n56,,,,88900,WCOA-FM,20682,US-PA,Johnstown,tx,40.60,-79.04,10,,,,3,us-fcc-lms,2026-12-28
+us-x9k4h,,,,88900,W205CL,24687,US-PA,Meshoppen,tx,41.52,-76.07,0.01,,,,3,us-fcc-lms,2026-12-28
+us-9m6wh,,,,88900,WWNW,72031,US-PA,New Wilmington,tx,41.11,-80.34,4,,,,3,us-fcc-lms,2026-12-28
+us-phwp9,,,,88900,WQSU,64184,US-PA,Selinsgrove,tx,40.95,-76.75,10.5,,,,3,us-fcc-lms,2026-12-28
+us-fftcs,,,,88900,WBYO,7922,US-PA,Sellersville,tx,40.38,-75.35,0.9,,,,3,us-fcc-lms,2026-12-28
+us-egc76,,,,88900,WCOI,766727,US-PA,St. Marys,tx,41.43,-78.70,3,,,,3,us-fcc-lms,2026-12-28
+us-0qm0v,,,,88900,W205CW,154681,US-PA,Tyrone,tx,40.73,-78.33,0.01,,,,3,us-fcc-lms,2026-12-28
+us-wp9d4,,,,89100,WCGT,172665,US-PA,Clintonville,tx,41.32,-79.95,2.9,,,,3,us-fcc-lms,2026-12-28
+us-qbcmz,,,,89100,WBYH,78759,US-PA,Hawley,tx,41.41,-75.16,0.7,,,,3,us-fcc-lms,2026-12-28
+us-7xpxc,,,,89100,WFNM,22306,US-PA,Lancaster,tx,40.05,-76.32,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1rgf9,,,,89100,WDFS,767635,US-PA,Mainesburg,tx,41.78,-76.93,0.145,,,,3,us-fcc-lms,2026-12-28
+us-djp6k,,,,89100,WHYU-FM,763299,US-PA,Meyersdale,tx,39.78,-79.10,1.3,,,,3,us-fcc-lms,2026-12-28
+us-zgq8m,,,,89100,WZMV,173919,US-PA,Mohrsville,tx,40.47,-76.06,7.5,,,,3,us-fcc-lms,2026-12-28
+us-mqe52,,,,89100,WSFX,39261,US-PA,Nanticoke,tx,41.20,-75.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-easdk,,,,89100,WRXV,91941,US-PA,State College,tx,40.92,-77.97,0.6,,,,3,us-fcc-lms,2026-12-28
+us-x3dht,,,,89100,WXVU,70229,US-PA,Villanova,tx,40.03,-75.34,0.1,,,,3,us-fcc-lms,2026-12-28
+us-we5h3,,,,89300,WJCS,4370,US-PA,Allentown,tx,40.56,-75.44,0.12,,,,3,us-fcc-lms,2026-12-28
+us-p0hy9,,,,89300,WRTJ,90653,US-PA,Coatesville,tx,40.02,-75.81,0.46,,,,3,us-fcc-lms,2026-12-28
+us-tg2b6,,,,89300,WCGM,767010,US-PA,Columbus,tx,41.85,-79.63,4,,,,3,us-fcc-lms,2026-12-28
+us-f7e1z,,,,89300,W207AG,20819,US-PA,"Freeland, Etc.",tx,41.02,-75.91,0.013,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,89300,W207BM,106572,US-PA,Lock Haven,tx,41.13,-77.47,0.055,,,,3,us-fcc-lms,2026-12-28
+us-jj257,,,,89300,WQED-FM,54002,US-PA,Pittsburgh,tx,40.45,-79.96,28,,,,3,us-fcc-lms,2026-12-28
+us-fw303,,,,89300,WPMN,762512,US-PA,Saxton,tx,40.29,-78.26,1.4,,,,3,us-fcc-lms,2026-12-28
+us-bxyyj,,,,89300,WRDV,7931,US-PA,Warminster,tx,40.21,-75.11,1.6,,,,3,us-fcc-lms,2026-12-28
+us-j3a83,,,,89300,W207AA,49418,US-PA,Williamsport,tx,41.21,-76.96,0.01,,,,3,us-fcc-lms,2026-12-28
+us-z53jf,,,,89500,WPMU,762559,US-PA,Dubois,tx,41.05,-78.70,6,,,,3,us-fcc-lms,2026-12-28
+us-7438s,,,,89500,WAWN,84440,US-PA,Franklin,tx,41.39,-79.77,2,,,,3,us-fcc-lms,2026-12-28
+us-dw6et,,,,89500,WITF-FM,73084,US-PA,Harrisburg,tx,40.35,-76.87,5.9,,,,3,us-fcc-lms,2026-12-28
+us-bfnwt,,,,89500,WNTE,39817,US-PA,Mansfield,tx,41.81,-77.07,0.115,,,,3,us-fcc-lms,2026-12-28
+us-6d2d0,,,,89500,W208AF,20962,US-PA,"Nanticoke, Etc.",tx,41.18,-75.87,0.016,,,,3,us-fcc-lms,2026-12-28
+us-ev0yd,,,,89500,WWPJ,78699,US-PA,Pen Argyl,tx,40.86,-75.30,0.225,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,89700,W209BN,106565,US-PA,Chambersburg,tx,39.91,-77.64,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89700,W209CS,89658,US-PA,Erie,tx,42.08,-79.95,0.01,,,,3,us-fcc-lms,2026-12-28
+us-fyhr5,,,,89700,WQEJ,54003,US-PA,Johnstown,tx,40.37,-78.98,8.4,,,,3,us-fcc-lms,2026-12-28
+us-yk0dt,,,,89700,W209CQ,74437,US-PA,New Wilmington,tx,41.09,-80.34,0.027,,,,3,us-fcc-lms,2026-12-28
+us-6d2d0,,,,89700,W209CV,20705,US-PA,Reading,tx,40.35,-75.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-8f4e3,,,,89700,WVYA,92638,US-PA,Williamsport,tx,41.25,-77.03,3.3,,,,3,us-fcc-lms,2026-12-28
+us-x2v62,,,,89900,WCGV,176354,US-PA,Cambridge Springs,tx,41.82,-80.17,25,,,,3,us-fcc-lms,2026-12-28
+us-bddqq,,,,89900,WVIA-FM,49436,US-PA,Scranton,tx,41.18,-75.87,7.4,,,,3,us-fcc-lms,2026-12-28
+us-g2m72,,,,89900,WTLR,9944,US-PA,State College,tx,40.72,-77.89,12,,,,3,us-fcc-lms,2026-12-28
+us-gepb6,,,,90100,W211AA,67128,US-PA,"Harrisburg, Etc.",tx,40.34,-76.88,0.006,,,,3,us-fcc-lms,2026-12-28
+us-98rwn,,,,90100,WIUP-FM,28604,US-PA,Indiana,tx,40.61,-79.17,1.5,,,,3,us-fcc-lms,2026-12-28
+us-c0kgt,,,,90100,WPSX,66240,US-PA,Kane,tx,41.62,-78.80,17,,,,3,us-fcc-lms,2026-12-28
+us-xwfx5,,,,90100,WVMN,43698,US-PA,New Castle,tx,41.01,-80.29,2,,,,3,us-fcc-lms,2026-12-28
+us-skbkh,,,,90100,WZXN,173888,US-PA,Newburg,tx,40.18,-77.52,6.3,,,,3,us-fcc-lms,2026-12-28
+us-rg045,,,,90100,WRTI,65190,US-PA,Philadelphia,tx,40.04,-75.24,11,,,,3,us-fcc-lms,2026-12-28
+us-wwpq7,,,,90100,WLWS,768778,US-PA,Scottdale,tx,40.14,-79.58,0.72,,,,3,us-fcc-lms,2026-12-28
+us-6d2kf,,,,90100,WFBV,175641,US-PA,Selinsgrove,tx,40.84,-76.90,1.45,,,,3,us-fcc-lms,2026-12-28
+us-j8wva,,,,90100,WCDV-FM,106476,US-PA,Trout Run,tx,41.46,-77.11,0.35,,,,3,us-fcc-lms,2026-12-28
+us-30k6r,,,,90300,WJVM,172335,US-PA,Bellefonte,tx,41.05,-77.38,1.95,,,,3,us-fcc-lms,2026-12-28
+us-0nmhq,,,,90300,W212AT,49461,US-PA,Clarks Summit,tx,41.47,-75.69,0.002,,,,3,us-fcc-lms,2026-12-28
+us-cqzx9,,,,90300,WESS,18247,US-PA,East Stroudsburg,tx,41.00,-75.17,1,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,90300,W212BK,106553,US-PA,Franklin,tx,41.39,-79.77,0.01,,,,3,us-fcc-lms,2026-12-28
+us-n2gsq,,,,90300,WJTL,14467,US-PA,Lancaster,tx,40.06,-76.46,12,,,,3,us-fcc-lms,2026-12-28
+us-458ez,,,,90300,WARC,1055,US-PA,Meadville,tx,41.65,-80.14,0.4,,,,3,us-fcc-lms,2026-12-28
+us-byp2q,,,,90300,WCDN-FM,20641,US-PA,Ridgebury,tx,41.89,-76.86,4,,,,3,us-fcc-lms,2026-12-28
+us-1czdh,,,,90500,WRVI,175137,US-PA,Allport,tx,41.08,-78.55,1.6,,,,3,us-fcc-lms,2026-12-28
+us-99zna,,,,90500,WFBM,174681,US-PA,Beaver Springs,tx,40.71,-77.16,0.07,,,,3,us-fcc-lms,2026-12-28
+us-w6tkg,,,,90500,WZXB,174572,US-PA,Bechtelsville,tx,40.41,-75.84,1.1,,,,3,us-fcc-lms,2026-12-28
+us-c9442,,,,90500,WERG,23087,US-PA,Erie,tx,42.04,-80.07,2.75,,,,3,us-fcc-lms,2026-12-28
+us-ffk1x,,,,90500,W213BU,81931,US-PA,Hazleton,tx,40.97,-75.95,0.002,,,,3,us-fcc-lms,2026-12-28
+us-5vpyv,,,,90500,WVAM-FM,768946,US-PA,Huntersville,tx,41.34,-76.78,0.005,,,,3,us-fcc-lms,2026-12-28
+us-ggr3m,,,,90500,WFBA,171604,US-PA,Kulpmont,tx,40.79,-76.38,1,,,,3,us-fcc-lms,2026-12-28
+us-v3v44,,,,90500,WQOR,177314,US-PA,Laceyville,tx,41.68,-76.17,0.32,,,,3,us-fcc-lms,2026-12-28
+us-qv0j0,,,,90500,WVBU-FM,7722,US-PA,Lewisburg,tx,40.96,-76.88,0.225,,,,3,us-fcc-lms,2026-12-28
+us-2q5ca,,,,90500,WESA,17747,US-PA,Pittsburgh,tx,40.43,-80.01,25,,,,3,us-fcc-lms,2026-12-28
+us-6hs9z,,,,90500,WLHI,36983,US-PA,Schnecksville,tx,40.56,-75.44,0.18,,,,3,us-fcc-lms,2026-12-28
+us-rg045,,,,90700,W214AL,65193,US-PA,"Denver, Etc.",tx,40.32,-76.20,0.005,,,,3,us-fcc-lms,2026-12-28
+us-q9q0k,,,,90700,WRTL,65177,US-PA,Ephrata,tx,40.32,-76.20,0.65,,,,3,us-fcc-lms,2026-12-28
+us-vj5r6,,,,90700,WVMM,41312,US-PA,Grantham,tx,40.16,-76.98,0.1,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,90700,W214CF,89607,US-PA,Mansfield,tx,41.83,-77.02,0.01,,,,3,us-fcc-lms,2026-12-28
+us-6wn51,,,,90700,WPAI,90689,US-PA,Nanty Glo,tx,40.51,-78.80,2.1,,,,3,us-fcc-lms,2026-12-28
+us-dj324,,,,90700,WZXY,173893,US-PA,Spring Grove,tx,39.86,-76.95,0.16,,,,3,us-fcc-lms,2026-12-28
+us-5bp7s,,,,90700,WKPS,65471,US-PA,State College,tx,40.80,-77.87,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gy1m2,,,,90700,WCLH,72459,US-PA,Wilkes-Barre,tx,41.19,-75.86,0.205,,,,3,us-fcc-lms,2026-12-28
+us-gbamk,,,,90700,WCRG,93885,US-PA,Williamsport,tx,41.23,-77.15,1.4,,,,3,us-fcc-lms,2026-12-28
+us-m7100,,,,90900,WEVW,174767,US-PA,Elysburg,tx,40.96,-76.71,0.23,,,,3,us-fcc-lms,2026-12-28
+us-axp5d,,,,90900,WZZH,91954,US-PA,Honesdale,tx,41.55,-75.46,0.11,,,,3,us-fcc-lms,2026-12-28
+us-khzan,,,,90900,WCDR,176743,US-PA,Laporte,tx,41.50,-76.39,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6e3ty,,,,90900,WJRC,58716,US-PA,Lewistown,tx,40.57,-77.51,0.094,,,,3,us-fcc-lms,2026-12-28
+us-6awmc,,,,90900,W215BG,92758,US-PA,Milford,tx,41.37,-74.73,0.01,,,,3,us-fcc-lms,2026-12-28
+us-gepb6,,,,90900,W215AA,67126,US-PA,"Millersburg, Etc.",tx,40.52,-77.00,0.006,,,,3,us-fcc-lms,2026-12-28
+us-9hw9d,,,,90900,WHYY-FM,72336,US-PA,Philadelphia,tx,40.04,-75.24,6.82,,,,3,us-fcc-lms,2026-12-28
+us-y7wf4,,,,90900,WCGN,20653,US-PA,Tidioute,tx,42.00,-79.06,12,,,,3,us-fcc-lms,2026-12-28
+us-xhdaq,,,,91100,WCOX,91927,US-PA,Bedford,tx,40.29,-78.56,1.9,,,,3,us-fcc-lms,2026-12-28
+us-d6f32,,,,91100,WHSK,5881,US-PA,Bloomsburg,tx,41.01,-76.45,0.6,,,,3,us-fcc-lms,2026-12-28
+us-ja3e2,,,,91100,WZBT,24132,US-PA,Gettysburg,tx,39.84,-77.22,0.35,,,,3,us-fcc-lms,2026-12-28
+us-pwwbc,,,,91100,WSAJ-FM,25463,US-PA,Grove City,tx,41.25,-79.90,2.7,,,,3,us-fcc-lms,2026-12-28
+us-cdhdt,,,,91100,WRTY,65178,US-PA,Jackson Township,tx,41.04,-75.38,3.5,,,,3,us-fcc-lms,2026-12-28
+us-ge5x2,,,,91100,WPMY,763648,US-PA,Lock Haven,tx,41.23,-77.37,0.3,,,,3,us-fcc-lms,2026-12-28
+us-022vx,,,,91100,WMSS,42004,US-PA,Middletown,tx,40.21,-76.75,5.5,,,,3,us-fcc-lms,2026-12-28
+us-ksaym,,,,91100,WRPV,176200,US-PA,Ridgway,tx,41.40,-78.70,0.24,,,,3,us-fcc-lms,2026-12-28
+us-zkt73,,,,91300,WLVR-FM,36984,US-PA,Bethlehem,tx,40.60,-75.36,0.2,,,,3,us-fcc-lms,2026-12-28
+us-qktaa,,,,91300,WPFG,175197,US-PA,Carlisle,tx,40.28,-77.28,2.15,,,,3,us-fcc-lms,2026-12-28
+us-wv379,,,,91300,WQLN-FM,53720,US-PA,Erie,tx,42.04,-80.07,35,,,,3,us-fcc-lms,2026-12-28
+us-dggak,,,,91300,WLCH-FM,61632,US-PA,Lancaster,tx,40.07,-76.29,0.16,,,,3,us-fcc-lms,2026-12-28
+us-tp6c8,,,,91300,WGRC,58717,US-PA,Lewisburg,tx,40.94,-76.88,3,,,,3,us-fcc-lms,2026-12-28
+us-gnfyg,,,,91300,WYEP-FM,52745,US-PA,Pittsburgh,tx,40.41,-79.93,18,,,,3,us-fcc-lms,2026-12-28
+us-r08kr,,,,91300,WXAC,880,US-PA,Reading,tx,40.37,-75.91,0.21,,,,3,us-fcc-lms,2026-12-28
+us-6tyja,,,,91300,WCDJ,91944,US-PA,Tunkhannock,tx,41.52,-76.07,0.25,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,91500,W218BN,106481,US-PA,Mansfield,tx,41.83,-77.02,0.01,,,,3,us-fcc-lms,2026-12-28
+us-5z6bd,,,,91500,WPAU,173824,US-PA,Palmyra Township,tx,41.41,-75.16,0.4,,,,3,us-fcc-lms,2026-12-28
+us-pf4p0,,,,91500,W269EC,85937,US-PA,Saint Mary's,tx,41.05,-78.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-34tvj,,,,91500,WCDH,90214,US-PA,Shenandoah,tx,40.85,-76.11,1.2,,,,3,us-fcc-lms,2026-12-28
+us-x4qnh,,,,91500,WPSU,66239,US-PA,State College,tx,40.92,-77.97,1.7,,,,3,us-fcc-lms,2026-12-28
+us-bgaf8,,,,91500,WSRN-FM,64289,US-PA,Swarthmore,tx,39.91,-75.35,0.11,,,,3,us-fcc-lms,2026-12-28
+us-wv379,,,,91500,W218AP,53721,US-PA,Titusville,tx,41.60,-79.66,0.013,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91500,W220BX,88126,US-PA,York,tx,40.01,-76.68,0.01,,,,3,us-fcc-lms,2026-12-28
+us-bgxnm,,,,91700,WMUH,46947,US-PA,Allentown,tx,40.60,-75.51,0.44,,,,3,us-fcc-lms,2026-12-28
+us-smnb1,,,,91700,WLBS,7923,US-PA,Bristol,tx,40.16,-74.86,0.1,,,,3,us-fcc-lms,2026-12-28
+us-jg7xd,,,,91700,WCUC-FM,11663,US-PA,Clarion,tx,41.21,-79.38,3.2,,,,3,us-fcc-lms,2026-12-28
+us-9whre,,,,91700,W219DB,26524,US-PA,Johnstown,tx,40.37,-78.98,0.022,,,,3,us-fcc-lms,2026-12-28
+us-3dtpd,,,,91700,WIXQ,42651,US-PA,Millersville,tx,40.00,-76.36,0.1,,,,3,us-fcc-lms,2026-12-28
+us-2emx9,,,,91700,WLWG,763776,US-PA,Mount Pleasant,tx,40.16,-79.43,0.8,,,,3,us-fcc-lms,2026-12-28
+us-x33b2,,,,91700,WCOZ,177311,US-PA,New Albany,tx,41.50,-76.39,1.8,,,,3,us-fcc-lms,2026-12-28
+us-dz8p0,,,,91700,WKDU,17596,US-PA,Philadelphia,tx,39.96,-75.19,0.033,,,,3,us-fcc-lms,2026-12-28
+us-vyshj,,,,91700,WVMW-FM,40634,US-PA,Scranton,tx,41.43,-75.63,1.8,,,,3,us-fcc-lms,2026-12-28
+us-b7r4x,,,,91700,WJAZ,65184,US-PA,Summerdale,tx,40.31,-77.01,0.135,,,,3,us-fcc-lms,2026-12-28
+us-zj0p3,,,,91700,WBMR,68857,US-PA,Telford,tx,40.31,-75.29,0.11,,,,3,us-fcc-lms,2026-12-28
+us-sg92n,,,,91700,WNJR,70942,US-PA,Washington,tx,40.13,-80.24,0.4,,,,3,us-fcc-lms,2026-12-28
+us-0pav7,,,,91700,WCUR,63564,US-PA,West Chester,tx,39.95,-75.60,0.1,,,,3,us-fcc-lms,2026-12-28
+us-nej2t,,,,91700,WRLC,39273,US-PA,Williamsport,tx,41.25,-77.00,0.74,,,,3,us-fcc-lms,2026-12-28
+us-qpkez,,,,91900,WCAL,63559,US-PA,California,tx,40.05,-79.90,2.5,,,,3,us-fcc-lms,2026-12-28
+us-m8y45,,,,91900,W220CO,91847,US-PA,Carbondale,tx,41.54,-75.46,0.01,,,,3,us-fcc-lms,2026-12-28
+us-r6jdk,,,,91900,WMMH,172334,US-PA,Houtzdale,tx,40.73,-78.32,0.61,,,,3,us-fcc-lms,2026-12-28
+us-nj354,,,,91900,WZRG,174790,US-PA,Kulpmont,tx,40.79,-76.38,1.45,,,,3,us-fcc-lms,2026-12-28
+us-4k661,,,,91900,WVME,88021,US-PA,Meadville,tx,41.63,-80.18,4.4,,,,3,us-fcc-lms,2026-12-28
+us-wv379,,,,91900,W220BA,53732,US-PA,Oil City,tx,41.43,-79.68,0.01,,,,3,us-fcc-lms,2026-12-28
+us-0z1w7,,,,91900,WYTL,91726,US-PA,Wyomissing,tx,40.19,-75.95,0.45,,,,3,us-fcc-lms,2026-12-28
+us-kk5xq,,,,92100,W221CU,139244,US-PA,Allentown,tx,40.56,-75.44,0.01,,,,3,us-fcc-lms,2026-12-28
+us-c0kgt,,,,92100,W221BD,85865,US-PA,Dubois,tx,41.10,-78.76,0.027,,,,3,us-fcc-lms,2026-12-28
+us-grgr7,,,,92100,WESD,24999,US-PA,Ellwood City,tx,40.77,-80.28,2.5,,,,3,us-fcc-lms,2026-12-28
+us-nbk4d,,,,92100,W221DI,139247,US-PA,Erie,tx,42.13,-80.08,0.045,,,,3,us-fcc-lms,2026-12-28
+us-yegt5,,,,92100,WJHT,64848,US-PA,Johnstown,tx,40.37,-78.98,0.58,,,,3,us-fcc-lms,2026-12-28
+us-twcgm,,,,92100,WSQV,37741,US-PA,Lock Haven,tx,41.15,-77.49,6,,,,3,us-fcc-lms,2026-12-28
+us-54jhx,,,,92100,WBHB,39495,US-PA,Mercersburg,tx,39.81,-77.81,4,,,,3,us-fcc-lms,2026-12-28
+us-dcv9n,,,,92100,WQFM,66366,US-PA,Nanticoke,tx,41.26,-75.97,0.66,,,,3,us-fcc-lms,2026-12-28
+us-xgt9x,,,,92100,WKHL,12050,US-PA,Palmyra,tx,40.33,-76.61,1.5,,,,3,us-fcc-lms,2026-12-28
+us-b1bf4,,,,92100,WPTS-FM,68946,US-PA,Pittsburgh,tx,40.44,-79.95,0.014,,,,3,us-fcc-lms,2026-12-28
+us-29bh8,,,,92100,W221AS,5200,US-PA,Sayre,tx,42.02,-76.56,0.008,,,,3,us-fcc-lms,2026-12-28
+us-drqcg,,,,92300,WKTQ,49936,US-PA,Chalkhill,tx,39.78,-79.70,0.36,,,,3,us-fcc-lms,2026-12-28
+us-zvgqa,,,,92300,W222CB,156023,US-PA,Irwin,tx,40.29,-79.70,0.1,,,,3,us-fcc-lms,2026-12-28
+us-nr7dr,,,,92300,W222BY,138520,US-PA,Laureldale,tx,40.32,-75.89,0.09,,,,3,us-fcc-lms,2026-12-28
+us-xfjta,,,,92300,WOGA,78437,US-PA,Mansfield,tx,41.90,-77.09,1.6,,,,3,us-fcc-lms,2026-12-28
+us-2q5ca,,,,92300,W222AP,140904,US-PA,New Baltimore,tx,39.96,-78.83,0.01,,,,3,us-fcc-lms,2026-12-28
+us-kmt5a,,,,92300,WHNA,8552,US-PA,Riverside,tx,40.96,-76.71,0.93,,,,3,us-fcc-lms,2026-12-28
+us-p48rg,,,,92300,W222BV,142659,US-PA,Stroudsburg,tx,40.86,-75.30,0.072,,,,3,us-fcc-lms,2026-12-28
+us-39cde,,,,92300,WRRN,34927,US-PA,Warren,tx,41.81,-79.17,50,,,,3,us-fcc-lms,2026-12-28
+us-whxdb,,,,92500,W223BY,148636,US-PA,Connellsville,tx,39.91,-79.63,0.006,,,,3,us-fcc-lms,2026-12-28
+us-0y6pa,,,,92500,WQMU,56644,US-PA,Indiana,tx,40.64,-79.15,3,,,,3,us-fcc-lms,2026-12-28
+us-r6jzp,,,,92500,W223CH,155427,US-PA,Lancaster,tx,40.04,-76.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mk08h,,,,92500,WIBF,62367,US-PA,Mexico,tx,40.54,-77.34,0.31,,,,3,us-fcc-lms,2026-12-28
+us-kfcep,,,,92500,WXTU,74213,US-PA,Philadelphia,tx,40.04,-75.24,2.9,,,,3,us-fcc-lms,2026-12-28
+us-9k6eb,,,,92500,W223CS,145973,US-PA,Pittsburgh,tx,40.40,-79.96,0.11,,,,3,us-fcc-lms,2026-12-28
+us-xf0ty,,,,92500,W223CC,139590,US-PA,Wilkes-Barre,tx,41.18,-75.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gk4yq,,,,92700,W224AU,41200,US-PA,Allentown,tx,40.57,-75.43,0.007,,,,3,us-fcc-lms,2026-12-28
+us-5fgy2,,,,92700,WEMR-LP,195520,US-PA,Chambersburg,tx,39.91,-77.63,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bd5pm,,,,92700,WCCR-FM,11661,US-PA,Clarion,tx,41.24,-79.26,3,,,,3,us-fcc-lms,2026-12-28
+us-y5xnj,,,,92700,W224DW,201585,US-PA,Greenville,tx,41.38,-80.41,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ynh1m,,,,92700,WICU-FM,189528,US-PA,Lawrence Park,tx,42.12,-80.12,6,,,,3,us-fcc-lms,2026-12-28
+us-1dbhb,,,,92700,W224AI,36238,US-PA,Loyalsock,tx,41.22,-76.96,0.01,,,,3,us-fcc-lms,2026-12-28
+us-bfv1v,,,,92700,WJSM-FM,40503,US-PA,Martinsburg,tx,40.29,-78.26,1.9,,,,3,us-fcc-lms,2026-12-28
+us-8m121,,,,92700,WENI-FM,77925,US-PA,South Waverly,tx,42.03,-76.78,1.25,,,,3,us-fcc-lms,2026-12-28
+us-fmxeb,,,,92700,WKYJ,62368,US-PA,Starview,tx,40.08,-76.80,0.7,,,,3,us-fcc-lms,2026-12-28
+us-c8ks5,,,,92900,WZML-LP,193177,US-PA,Bryn Mawr,tx,40.09,-75.48,0.005,,,,3,us-fcc-lms,2026-12-28
+us-c7cx9,,,,92900,WXCS-LP,133366,US-PA,Cambridge Springs,tx,41.79,-80.06,0.09,,,,3,us-fcc-lms,2026-12-28
+us-ypc8f,,,,92900,WNUZ-LP,135143,US-PA,Gap,tx,40.01,-76.11,0.1,,,,3,us-fcc-lms,2026-12-28
+us-r1f8d,,,,92900,W225CK,151391,US-PA,Lewistown,tx,40.57,-77.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-60997,,,,92900,WRGU-LP,195118,US-PA,Philadelphia,tx,40.04,-75.17,0.015,,,,3,us-fcc-lms,2026-12-28
+us-85pbh,,,,92900,WOOM-LP,196383,US-PA,Philadelphia,tx,39.93,-75.17,0.1,,,,3,us-fcc-lms,2026-12-28
+us-9fv2r,,,,92900,WRLG-LP,195802,US-PA,Philadelphia,tx,40.04,-75.17,0.015,,,,3,us-fcc-lms,2026-12-28
+us-xm4ap,,,,92900,WGGT-LP,192746,US-PA,Philadelphia,tx,40.04,-75.17,0.015,,,,3,us-fcc-lms,2026-12-28
+us-q5n08,,,,92900,WLTJ,73889,US-PA,Pittsburgh,tx,40.49,-80.02,43,,,,3,us-fcc-lms,2026-12-28
+us-5qpsw,,,,92900,W225CF,155464,US-PA,Reading,tx,40.35,-75.90,0.099,,,,3,us-fcc-lms,2026-12-28
+us-63ysb,,,,92900,WMGS,70880,US-PA,Wilkes-Barre,tx,41.18,-75.87,6.2,,,,3,us-fcc-lms,2026-12-28
+us-64dv0,,,,93100,WPQP,11981,US-PA,Clearfield,tx,40.98,-78.33,3,,,,3,us-fcc-lms,2026-12-28
+us-n776e,,,,93100,W226AA,41189,US-PA,Easton,tx,40.70,-75.21,0.15,,,,3,us-fcc-lms,2026-12-28
+us-e6wj2,,,,93100,W226BQ,141643,US-PA,Girard,tx,42.00,-80.32,0.038,,,,3,us-fcc-lms,2026-12-28
+us-hc8t0,,,,93100,WLEB-LP,134395,US-PA,Lebanon,tx,40.35,-76.41,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1y5qx,,,,93100,W226AS,141613,US-PA,Shermans Dale,tx,40.36,-77.17,0.055,,,,3,us-fcc-lms,2026-12-28
+us-5fy13,,,,93100,W226CG,141466,US-PA,Wellsboro,tx,41.74,-77.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0gjkv,,,,93300,W227BA,157103,US-PA,Bear Creek,tx,41.18,-75.87,0.01,,,,3,us-fcc-lms,2026-12-28
+us-m7fdw,,,,93300,WYPM,49384,US-PA,Chambersburg,tx,40.05,-77.75,0.35,,,,3,us-fcc-lms,2026-12-28
+us-rhcrr,,,,93300,W227DB,156094,US-PA,Mckeesport,tx,40.36,-79.81,0.05,,,,3,us-fcc-lms,2026-12-28
+us-xwmx8,,,,93300,WBZD-FM,72793,US-PA,Muncy,tx,41.22,-76.96,1.4,,,,3,us-fcc-lms,2026-12-28
+us-gzmbr,,,,93300,WMMR,25438,US-PA,Philadelphia,tx,39.95,-75.16,16.5,,,,3,us-fcc-lms,2026-12-28
+us-zgwrh,,,,93300,W227DV,202433,US-PA,State College,tx,40.81,-77.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-esfbv,,,,93300,WJOB-FM,185048,US-PA,Susquehanna,tx,41.99,-75.68,1.9,,,,3,us-fcc-lms,2026-12-28
+us-gf4b4,,,,93500,WLKE,82271,US-PA,Gallitzin,tx,40.49,-78.54,1.25,,,,3,us-fcc-lms,2026-12-28
+us-5fy13,,,,93500,W228DM,140887,US-PA,Mansfield,tx,41.83,-77.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-18k2h,,,,93500,WTPA-FM,54021,US-PA,Mechanicsburg,tx,40.18,-76.88,1.25,,,,3,us-fcc-lms,2026-12-28
+us-wtb0m,,,,93500,WSBG,47424,US-PA,Stroudsburg,tx,40.95,-75.16,0.43,,,,3,us-fcc-lms,2026-12-28
+us-6tyja,,,,93500,W228CH,141461,US-PA,Towanda,tx,41.78,-76.43,0.01,,,,3,us-fcc-lms,2026-12-28
+us-kkww0,,,,93700,WZWW,6025,US-PA,Boalsburg,tx,40.75,-77.75,0.33,,,,3,us-fcc-lms,2026-12-28
+us-hxn0j,,,,93700,WSJR,43969,US-PA,Dallas,tx,41.34,-75.96,1.45,,,,3,us-fcc-lms,2026-12-28
+us-t812y,,,,93700,W229AO,88255,US-PA,Fogelsville,tx,40.56,-75.44,0.021,,,,3,us-fcc-lms,2026-12-28
+us-djzda,,,,93700,W229DK,202436,US-PA,Gettysburg,tx,39.84,-77.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gqsb1,,,,93700,WRGG-LP,197436,US-PA,Greencastle,tx,39.79,-77.67,0.009,,,,3,us-fcc-lms,2026-12-28
+us-evvkn,,,,93700,W229BY,157268,US-PA,Hummels Wharf,tx,40.84,-76.90,0.013,,,,3,us-fcc-lms,2026-12-28
+us-hrqxw,,,,93700,KDKA-FM,20350,US-PA,Pittsburgh,tx,40.44,-80.03,41,,,,3,us-fcc-lms,2026-12-28
+us-g2m72,,,,93900,W230CC,140078,US-PA,Altoona,tx,40.49,-78.35,0.01,,,,3,us-fcc-lms,2026-12-28
+us-ez37x,,,,93900,W230AE,24685,US-PA,"Bethlehem, Etc.",tx,40.78,-75.64,0.01,,,,3,us-fcc-lms,2026-12-28
+us-7zsv1,,,,93900,W230DI,87048,US-PA,Clarks Summit,tx,41.47,-75.69,0.223,,,,3,us-fcc-lms,2026-12-28
+us-jya3d,,,,93900,W230AG,36994,US-PA,Easton,tx,40.70,-75.21,0.105,,,,3,us-fcc-lms,2026-12-28
+us-ds2wd,,,,93900,WTWF,76244,US-PA,Fairview,tx,42.03,-80.12,6,,,,3,us-fcc-lms,2026-12-28
+us-5386v,,,,93900,W230BK,64846,US-PA,Johnstown,tx,40.33,-78.90,0.175,,,,3,us-fcc-lms,2026-12-28
+us-naf47,,,,93900,W230AX,141635,US-PA,Shippensburg,tx,40.08,-77.54,0.145,,,,3,us-fcc-lms,2026-12-28
+us-axpgb,,,,93900,WKBI-FM,65604,US-PA,St. Marys,tx,41.42,-78.57,2.35,,,,3,us-fcc-lms,2026-12-28
+us-3qee5,,,,93900,W230BM,139304,US-PA,Wellsboro,tx,41.76,-77.29,0.04,,,,3,us-fcc-lms,2026-12-28
+us-jbz6d,,,,93900,W230CQ,39873,US-PA,York,tx,40.00,-76.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-983gr,,,,94100,W231DR,201497,US-PA,Clarion,tx,41.19,-79.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1hmp1,,,,94100,W231DW,202535,US-PA,Corry,tx,41.94,-79.66,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9xbz2,,,,94100,WQKX,63890,US-PA,Elizabethville,tx,40.79,-76.70,16,,,,3,us-fcc-lms,2026-12-28
+us-by7km,,,,94100,W231EB,141258,US-PA,Kingston,tx,41.31,-75.89,0.127,,,,3,us-fcc-lms,2026-12-28
+us-9gx4h,,,,94100,WIP-FM,28628,US-PA,Philadelphia,tx,40.04,-75.24,15,,,,3,us-fcc-lms,2026-12-28
+us-zvgqa,,,,94100,W231BM,148552,US-PA,Pittsburgh,tx,40.36,-79.81,0.2,,,,3,us-fcc-lms,2026-12-28
+us-b5mze,,,,94300,WBXQ-FM1,33972,US-PA,Altoona,tx,40.57,-78.44,0.005,,,,3,us-fcc-lms,2026-12-28
+us-g5k22,,,,94300,WTRW,58314,US-PA,Carbondale,tx,41.54,-75.46,0.97,,,,3,us-fcc-lms,2026-12-28
+us-t7xa7,,,,94300,WCDI,25128,US-PA,Greencastle,tx,39.79,-77.67,3.5,,,,3,us-fcc-lms,2026-12-28
+us-b5mze,,,,94300,WBXQ,33971,US-PA,Patton,tx,40.65,-78.68,2.1,,,,3,us-fcc-lms,2026-12-28
+us-rgx0s,,,,94300,WRQI,12918,US-PA,Saegertown,tx,41.71,-80.17,2.15,,,,3,us-fcc-lms,2026-12-28
+us-bddqq,,,,94300,W232AM,49448,US-PA,Stroudsburg,tx,41.00,-75.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wvf51,,,,94500,W233BC,157311,US-PA,Ashland,tx,40.77,-76.35,0.01,,,,3,us-fcc-lms,2026-12-28
+us-j098w,,,,94500,WTUU-LP,788514,US-PA,Hazleton,tx,40.97,-75.95,0.003,,,,3,us-fcc-lms,2026-12-28
+us-e00wg,,,,94500,WDAC,71309,US-PA,Lancaster,tx,39.90,-76.24,13.5,,,,3,us-fcc-lms,2026-12-28
+us-zbcef,,,,94500,W233CP,200818,US-PA,Milton,tx,40.95,-76.75,0.24,,,,3,us-fcc-lms,2026-12-28
+us-4h2d4,,,,94500,WVHO-LP,133888,US-PA,Nanticoke,tx,41.20,-76.00,0.1,,,,3,us-fcc-lms,2026-12-28
+us-r521d,,,,94500,WWSW-FM,59968,US-PA,Pittsburgh,tx,40.46,-80.00,18,,,,3,us-fcc-lms,2026-12-28
+us-7mskb,,,,94500,W233BS,141204,US-PA,St. Marys,tx,41.39,-78.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bk6wh,,,,94500,WNLI,38271,US-PA,State College,tx,40.90,-77.84,1.9,,,,3,us-fcc-lms,2026-12-28
+us-tq7tf,,,,94700,W234AX,157407,US-PA,Allentown,tx,40.60,-75.42,0.01,,,,3,us-fcc-lms,2026-12-28
+us-hjra2,,,,94700,W234BH,141502,US-PA,Berwick,tx,41.11,-76.24,0.23,,,,3,us-fcc-lms,2026-12-28
+us-pzhs4,,,,94700,WBRX,60909,US-PA,Cresson,tx,40.40,-78.53,0.97,,,,3,us-fcc-lms,2026-12-28
+us-kpjhg,,,,94700,WXBB,52144,US-PA,Erie,tx,42.04,-80.07,1.7,,,,3,us-fcc-lms,2026-12-28
+us-2632s,,,,94700,W234CY,147323,US-PA,Pittston,tx,41.35,-75.78,0.2,,,,3,us-fcc-lms,2026-12-28
+us-e2t3f,,,,94700,WMTT-FM,19858,US-PA,Tioga,tx,41.85,-77.23,12,,,,3,us-fcc-lms,2026-12-28
+us-c1d72,,,,94900,W235AT,144043,US-PA,Coatesville,tx,40.05,-75.89,0.004,,,,3,us-fcc-lms,2026-12-28
+us-xf0ty,,,,94900,W235DC,157890,US-PA,Dickson City,tx,41.43,-75.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-17kch,,,,94900,WRSD,56368,US-PA,Folsom,tx,39.89,-75.33,0.014,,,,3,us-fcc-lms,2026-12-28
+us-gjvnz,,,,94900,WRBT,54019,US-PA,Harrisburg,tx,40.32,-76.95,25,,,,3,us-fcc-lms,2026-12-28
+us-e6wma,,,,94900,WOGG,65709,US-PA,Oliver,tx,39.85,-79.66,0.14,,,,3,us-fcc-lms,2026-12-28
+us-c1d72,,,,94900,W235CE,141475,US-PA,Philadelphia,tx,40.02,-75.11,0.074,,,,3,us-fcc-lms,2026-12-28
+us-z2h66,,,,94900,WHKS,36093,US-PA,Port Allegany,tx,41.81,-78.28,1.15,,,,3,us-fcc-lms,2026-12-28
+us-bddqq,,,,94900,W235AD,84035,US-PA,Pottsville,tx,40.68,-76.20,0.12,,,,3,us-fcc-lms,2026-12-28
+us-5j8hv,,,,94900,W235AP,141458,US-PA,Radnor,tx,40.05,-75.39,0.002,,,,3,us-fcc-lms,2026-12-28
+us-cdhdt,,,,94900,W235AA,65185,US-PA,Wilkes-Barre,tx,41.19,-75.86,0.01,,,,3,us-fcc-lms,2026-12-28
+us-h5nr9,,,,95100,WZZO,14375,US-PA,Bethlehem,tx,40.62,-75.29,4.5,,,,3,us-fcc-lms,2026-12-28
+us-0et6n,,,,95100,WIKZ,10108,US-PA,Chambersburg,tx,39.93,-77.70,50,,,,3,us-fcc-lms,2026-12-28
+us-nssy7,,,,95100,WYLE,74469,US-PA,Grove City,tx,41.25,-80.36,19,,,,3,us-fcc-lms,2026-12-28
+us-y8xdx,,,,95100,W236CL,157852,US-PA,Philadelphia,tx,39.95,-75.22,0.007,,,,3,us-fcc-lms,2026-12-28
+us-vmaz9,,,,95100,W236EC,149112,US-PA,Williamsport,tx,41.28,-76.83,0.2,,,,3,us-fcc-lms,2026-12-28
+us-v71bk,,,,95300,WRSC-FM,64572,US-PA,Bellefonte,tx,40.92,-77.97,0.51,,,,3,us-fcc-lms,2026-12-28
+us-fngpn,,,,95300,W237EN,20755,US-PA,Hanover,tx,39.82,-77.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0x2vx,,,,95300,W237DE,158598,US-PA,Harrisburg,tx,40.32,-76.95,0.25,,,,3,us-fcc-lms,2026-12-28
+us-70hwc,,,,95300,WDNH-FM,71346,US-PA,Honesdale,tx,41.57,-75.19,1.65,,,,3,us-fcc-lms,2026-12-28
+us-xf0ty,,,,95300,W237DP,145747,US-PA,Mountain Top,tx,41.18,-75.87,0.099,,,,3,us-fcc-lms,2026-12-28
+us-3hpdm,,,,95300,W237DC,144115,US-PA,New Holland,tx,40.08,-76.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wf2dr,,,,95300,WBLJ-FM,47286,US-PA,Shamokin,tx,40.76,-76.54,1.25,,,,3,us-fcc-lms,2026-12-28
+us-k3ejm,,,,95300,WTTC-FM,68614,US-PA,Towanda,tx,41.77,-76.49,5.4,,,,3,us-fcc-lms,2026-12-28
+us-rny2y,,,,95300,WJPA-FM,70944,US-PA,Washington,tx,40.19,-80.23,2.15,,,,3,us-fcc-lms,2026-12-28
+us-9c5at,,,,95300,W237EW,200394,US-PA,West Chester,tx,39.97,-75.63,0.24,,,,3,us-fcc-lms,2026-12-28
+us-9acv4,,,,95500,WUTT-LP,192991,US-PA,Erie,tx,42.05,-80.12,0.055,,,,3,us-fcc-lms,2026-12-28
+us-0fe12,,,,95500,WFGI-FM,72965,US-PA,Johnstown,tx,40.37,-78.98,57,,,,3,us-fcc-lms,2026-12-28
+us-67r82,,,,95500,WBYL,49267,US-PA,Salladasburg,tx,41.28,-77.22,3.9,,,,3,us-fcc-lms,2026-12-28
+us-x2v62,,,,95500,W238BD,138505,US-PA,Titusville,tx,41.63,-79.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cdz04,,,,95700,W239CR,202203,US-PA,Ambridge,tx,40.59,-80.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e8skq,,,,95700,WMRF-FM,42131,US-PA,Lewistown,tx,40.58,-77.56,0.31,,,,3,us-fcc-lms,2026-12-28
+us-fgwn3,,,,95700,WBHD,43521,US-PA,Olyphant,tx,41.50,-75.57,0.6,,,,3,us-fcc-lms,2026-12-28
+us-5jxn0,,,,95700,WBEN-FM,22308,US-PA,Philadelphia,tx,40.06,-75.24,11,,,,3,us-fcc-lms,2026-12-28
+us-bddqq,,,,95700,W239CE,141555,US-PA,Selinsgrove,tx,40.84,-76.90,0.019,,,,3,us-fcc-lms,2026-12-28
+us-pz05a,,,,95900,WKBP,19543,US-PA,Benton,tx,41.16,-76.40,4.2,,,,3,us-fcc-lms,2026-12-28
+us-4694e,,,,95900,WAKZ,74468,US-PA,Sharpsville,tx,41.22,-80.56,6,,,,3,us-fcc-lms,2026-12-28
+us-qdtdf,,,,95900,WQQP,170958,US-PA,Sykesville,tx,41.05,-78.70,1.5,,,,3,us-fcc-lms,2026-12-28
+us-mr30p,,,,96100,W241CQ,200352,US-PA,Altoona,tx,40.57,-78.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1ezaj,,,,96100,WCTO,36997,US-PA,Easton,tx,40.60,-75.42,4.7,,,,3,us-fcc-lms,2026-12-28
+us-x8hh1,,,,96100,W241CH,138914,US-PA,Philadelphia,tx,40.00,-75.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s7xdn,,,,96100,WKST-FM,65678,US-PA,Pittsburgh,tx,40.40,-79.96,44,,,,3,us-fcc-lms,2026-12-28
+us-3hpdm,,,,96100,WSOX,55351,US-PA,Red Lion,tx,39.90,-76.58,4.5,,,,3,us-fcc-lms,2026-12-28
+us-4sk98,,,,96100,W241AZ,145790,US-PA,Scranton,tx,41.41,-75.67,0.08,,,,3,us-fcc-lms,2026-12-28
+us-055fn,,,,96100,W241BB,143060,US-PA,Wilkes-Barre,tx,41.19,-75.86,0.034,,,,3,us-fcc-lms,2026-12-28
+us-bdxnm,,,,96300,W242CY,200948,US-PA,Berwick,tx,41.02,-76.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s5f2q,,,,96300,W242BY,145587,US-PA,Chambersburg,tx,39.93,-77.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-d4awc,,,,96300,W242CU,146827,US-PA,Erie,tx,42.10,-80.07,0.173,,,,3,us-fcc-lms,2026-12-28
+us-w7msz,,,,96300,WJSA-FM,33085,US-PA,Jersey Shore,tx,41.13,-77.37,2.65,,,,3,us-fcc-lms,2026-12-28
+us-2e53w,,,,96300,WLOQ,63289,US-PA,Oil City,tx,41.40,-79.66,6,,,,3,us-fcc-lms,2026-12-28
+us-vgbab,,,,96500,W243DS,144165,US-PA,Columbia,tx,40.05,-76.46,0.05,,,,3,us-fcc-lms,2026-12-28
+us-y80h1,,,,96500,W243EB,201645,US-PA,Coudersport,tx,41.75,-78.00,0.03,,,,3,us-fcc-lms,2026-12-28
+us-160xe,,,,96500,W243BR,144131,US-PA,Harrisburg,tx,40.18,-76.88,0.2,,,,3,us-fcc-lms,2026-12-28
+us-fmzk0,,,,96500,WKYE,15328,US-PA,Johnstown,tx,40.33,-78.90,50,,,,3,us-fcc-lms,2026-12-28
+us-29bh8,,,,96500,WPEL-FM,65965,US-PA,Montrose,tx,41.85,-75.86,57,,,,3,us-fcc-lms,2026-12-28
+us-yqgdf,,,,96500,WCUS,51434,US-PA,Philadelphia,tx,40.04,-75.24,9.6,,,,3,us-fcc-lms,2026-12-28
+us-2byf5,,,,96500,W243BW,151082,US-PA,Pittsburgh,tx,40.48,-79.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-arb5q,,,,96700,WVNW,74172,US-PA,Burnham,tx,40.59,-77.69,0.45,,,,3,us-fcc-lms,2026-12-28
+us-8mq4w,,,,96700,WPGM-FM,43659,US-PA,Danville,tx,40.99,-76.55,0.57,,,,3,us-fcc-lms,2026-12-28
+us-g646m,,,,96700,W244DX,201344,US-PA,Erie,tx,42.12,-80.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wg6gd,,,,96700,WVPO,53036,US-PA,Lehman Township,tx,41.10,-74.94,5,,,,3,us-fcc-lms,2026-12-28
+us-m3v8t,,,,96700,WCGK,6653,US-PA,Mercer,tx,41.31,-80.28,1.4,,,,3,us-fcc-lms,2026-12-28
+us-8hzt6,,,,96700,W244CH,158514,US-PA,Rockton,tx,41.14,-78.88,0.18,,,,3,us-fcc-lms,2026-12-28
+us-8g2vm,,,,96700,WWUC-LP,195972,US-PA,Union City,tx,41.90,-79.85,0.09,,,,3,us-fcc-lms,2026-12-28
+us-99skv,,,,96700,W244DY,200153,US-PA,Warren,tx,41.81,-79.17,0.22,,,,3,us-fcc-lms,2026-12-28
+us-w7bb0,,,,96900,W245CZ,200883,US-PA,Altoona,tx,40.49,-78.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gx23e,,,,96900,WRRK,72333,US-PA,Braddock,tx,40.41,-79.93,45,,,,3,us-fcc-lms,2026-12-28
+us-dsytx,,,,96900,W245AG,86419,US-PA,Glenside,tx,40.07,-75.19,0.019,,,,3,us-fcc-lms,2026-12-28
+us-t1qp1,,,,96900,WLAN-FM,52259,US-PA,Lancaster,tx,40.05,-76.46,20,,,,3,us-fcc-lms,2026-12-28
+us-gqkp1,,,,96900,W245DB,200523,US-PA,Lock Haven,tx,41.13,-77.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jkr95,,,,96900,WZBF-FM2,185614,US-PA,Towanda,tx,41.79,-76.43,1.2,,,,3,us-fcc-lms,2026-12-28
+us-rg045,,,,97100,W246AA,65183,US-PA,"Allentown, Etc.",tx,40.60,-75.42,0.01,,,,3,us-fcc-lms,2026-12-28
+us-wjx15,,,,97100,W246AR,7927,US-PA,Bensalem,tx,40.11,-74.93,0.074,,,,3,us-fcc-lms,2026-12-28
+us-c1d72,,,,97100,W246CS,140819,US-PA,Chester Springs,tx,40.06,-75.60,0.01,,,,3,us-fcc-lms,2026-12-28
+us-fjnp9,,,,97100,W246CN,141452,US-PA,Colmar,tx,40.24,-75.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2h1wv,,,,97100,WBHT,20465,US-PA,Mountain Top,tx,41.17,-75.88,0.5,,,,3,us-fcc-lms,2026-12-28
+us-b86qd,,,,97100,WGJC,64850,US-PA,University Park,tx,40.81,-77.94,2,,,,3,us-fcc-lms,2026-12-28
+us-rq17s,,,,97100,W246AL,84385,US-PA,Wellsboro,tx,41.76,-77.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x1m86,,,,97300,W247DF,202564,US-PA,Butler,tx,40.90,-79.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wkd1a,,,,97300,W247AE,21066,US-PA,East Stroudsburg,tx,40.98,-75.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7sx6s,,,,97300,WRVV,15324,US-PA,Harrisburg,tx,40.35,-76.87,5.3,,,,3,us-fcc-lms,2026-12-28
+us-y4spc,,,,97300,WPCL,73197,US-PA,Northern Cambria,tx,40.64,-78.77,1.75,,,,3,us-fcc-lms,2026-12-28
+us-588gg,,,,97500,W248DK,156228,US-PA,Bloomsburg,tx,40.94,-76.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1tw3z,,,,97500,W248AR,140980,US-PA,Monroeville,tx,40.29,-79.70,0.21,,,,3,us-fcc-lms,2026-12-28
+us-w2kmd,,,,97500,W248DJ,202431,US-PA,New Castle,tx,40.95,-80.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-q98wd,,,,97500,W248BP,157620,US-PA,Scranton,tx,41.43,-75.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9dv2f,,,,97500,WDDH,6683,US-PA,St. Marys,tx,41.60,-78.58,19.5,,,,3,us-fcc-lms,2026-12-28
+us-3jxnq,,,,97500,WRRF-LP,788304,US-PA,Tobyhanna,tx,41.18,-75.42,0.022,,,,3,us-fcc-lms,2026-12-28
+us-c1yb6,,,,97500,WBWE-LP,194885,US-PA,Wilkes Barre,tx,41.16,-76.01,0.006,,,,3,us-fcc-lms,2026-12-28
+us-q5re3,,,,97700,WLER-FM,71242,US-PA,Butler,tx,40.90,-79.89,4.6,,,,3,us-fcc-lms,2026-12-28
+us-de29n,,,,97700,W249DD,139876,US-PA,Huntingdon,tx,40.41,-77.90,0.108,,,,3,us-fcc-lms,2026-12-28
+us-m8a7s,,,,97700,W249AA,48498,US-PA,"Lebanon, Etc.",tx,40.24,-76.37,0.145,,,,3,us-fcc-lms,2026-12-28
+us-msmn4,,,,97700,WVRT,58313,US-PA,Mill Hall,tx,41.13,-77.47,6,,,,3,us-fcc-lms,2026-12-28
+us-rg045,,,,97700,W249AT,65182,US-PA,Reading,tx,40.35,-75.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-r3fe8,,,,97700,WLKH,56363,US-PA,Somerset,tx,40.03,-79.09,3.5,,,,3,us-fcc-lms,2026-12-28
+us-47xpf,,,,97900,W250AP,141619,US-PA,Carlisle,tx,40.16,-77.20,0.15,,,,3,us-fcc-lms,2026-12-28
+us-z7qek,,,,97900,WXTA,72892,US-PA,Edinboro,tx,41.97,-80.11,10,,,,3,us-fcc-lms,2026-12-28
+us-3dqw0,,,,97900,WBSX,133,US-PA,Hazleton,tx,41.08,-75.95,6.3,,,,3,us-fcc-lms,2026-12-28
+us-yk5f9,,,,97900,W250CP,201280,US-PA,Latrobe,tx,40.30,-79.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k2mys,,,,97900,W250BI,156729,US-PA,Mansfield,tx,41.83,-77.02,0.068,,,,3,us-fcc-lms,2026-12-28
+us-331b5,,,,97900,W250CW,202432,US-PA,New Castle,tx,40.95,-80.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rvhmg,,,,97900,W250CY,20782,US-PA,Pittsburgh,tx,40.40,-79.96,0.12,,,,3,us-fcc-lms,2026-12-28
+us-889py,,,,98100,WFGY,38265,US-PA,Altoona,tx,40.57,-78.44,30,,,,3,us-fcc-lms,2026-12-28
+us-6r186,,,,98100,W251CL,201149,US-PA,Franklin,tx,41.42,-79.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5n400,,,,98100,WOGL,9622,US-PA,Philadelphia,tx,40.04,-75.24,10,,,,3,us-fcc-lms,2026-12-28
+us-wv1z0,,,,98100,W251CE,143237,US-PA,York,tx,40.03,-76.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-whxdb,,,,98300,WPKV,21214,US-PA,Duquesne,tx,40.47,-79.99,3.7,,,,3,us-fcc-lms,2026-12-28
+us-33qrb,,,,98300,WRBG,40424,US-PA,Mifflinburg,tx,40.89,-77.00,1.4,,,,3,us-fcc-lms,2026-12-28
+us-45jhp,,,,98500,W253CJ,200353,US-PA,Altoona,tx,40.57,-78.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e2rwd,,,,98500,WNUW-LP,192952,US-PA,Aston,tx,39.88,-75.46,0.018,,,,3,us-fcc-lms,2026-12-28
+us-m81ey,,,,98500,W253CC,21198,US-PA,Bethlehem,tx,40.62,-75.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pf4p0,,,,98500,W253CU,202178,US-PA,Clearfield,tx,41.07,-78.52,0.2,,,,3,us-fcc-lms,2026-12-28
+us-p3n8c,,,,98500,WYRA,170184,US-PA,Confluence,tx,39.81,-79.17,0.75,,,,3,us-fcc-lms,2026-12-28
+us-xczn8,,,,98500,WKRZ,34379,US-PA,Freeland,tx,41.20,-75.82,9,,,,3,us-fcc-lms,2026-12-28
+us-z6p5p,,,,98500,W253CA,151896,US-PA,Lansdale,tx,40.24,-75.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5nf0m,,,,98500,WJYN-LP,196013,US-PA,North Philadelphia,tx,39.99,-75.16,0.1,,,,3,us-fcc-lms,2026-12-28
+us-sfqs9,,,,98500,WGYI,21421,US-PA,Oil City,tx,41.42,-79.71,20,,,,3,us-fcc-lms,2026-12-28
+us-44cr1,,,,98500,WQEW-LP,196846,US-PA,Philadelphia,tx,39.99,-75.16,0.077,,,,3,us-fcc-lms,2026-12-28
+us-rqw71,,,,98500,WXPM-LP,197140,US-PA,Phoenixville,tx,40.19,-75.57,0.1,,,,3,us-fcc-lms,2026-12-28
+us-h61y9,,,,98500,W253CK,200867,US-PA,Reading,tx,40.32,-75.94,0.1,,,,3,us-fcc-lms,2026-12-28
+us-v480b,,,,98500,WYCR,54608,US-PA,York-Hanover,tx,39.86,-76.95,10.5,,,,3,us-fcc-lms,2026-12-28
+us-xqqbv,,,,98700,W254DF,200481,US-PA,Bedford,tx,40.01,-78.55,0.07,,,,3,us-fcc-lms,2026-12-28
+us-2xx0w,,,,98700,W254BU,158401,US-PA,Brookville,tx,41.18,-79.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cdt3b,,,,98700,W254DD,144129,US-PA,Ephrata,tx,40.32,-76.20,0.009,,,,3,us-fcc-lms,2026-12-28
+us-82jar,,,,98700,W254AJ,78069,US-PA,Erie,tx,42.04,-80.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9d2tr,,,,98700,W254CR,153162,US-PA,Latrobe,tx,40.39,-79.46,0.18,,,,3,us-fcc-lms,2026-12-28
+us-n9s1v,,,,98700,WFXS,30445,US-PA,Pleasant Gap,tx,40.93,-77.76,2.2,,,,3,us-fcc-lms,2026-12-28
+us-cxxd1,,,,98900,W255BL,154675,US-PA,Bloomsburg,tx,40.99,-76.55,0.24,,,,3,us-fcc-lms,2026-12-28
+us-kvvx2,,,,98900,WHYP-LP,195580,US-PA,Corry,tx,41.91,-79.65,0.1,,,,3,us-fcc-lms,2026-12-28
+us-zmfrh,,,,98900,WQKY,53582,US-PA,Emporium,tx,41.49,-78.25,2,,,,3,us-fcc-lms,2026-12-28
+us-sy9b0,,,,98900,W255DM,202742,US-PA,Mckeesport,tx,40.31,-79.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5ahhj,,,,98900,WCDF,26975,US-PA,Millersburg,tx,40.51,-77.12,0.87,,,,3,us-fcc-lms,2026-12-28
+us-bt6j0,,,,98900,WUSL,20349,US-PA,Philadelphia,tx,40.04,-75.24,32,,,,3,us-fcc-lms,2026-12-28
+us-4ttb8,,,,98900,W255BO,144931,US-PA,Scranton,tx,41.43,-75.75,0.154,,,,3,us-fcc-lms,2026-12-28
+us-wv379,,,,98900,W255AE,53719,US-PA,Warren,tx,41.86,-79.14,0.05,,,,3,us-fcc-lms,2026-12-28
+us-0edgs,,,,98900,WOLR-LP,194951,US-PA,Williamsport,tx,41.22,-77.06,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wysfr,,,,98900,W255DJ,202184,US-PA,York,tx,39.94,-76.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0t0v2,,,,99100,WRKW,64845,US-PA,Ebensburg,tx,40.41,-78.77,50,,,,3,us-fcc-lms,2026-12-28
+us-czbp4,,,,99100,WEVB-LP,191675,US-PA,Hazleton,tx,40.95,-75.98,0.012,,,,3,us-fcc-lms,2026-12-28
+us-4wvb1,,,,99100,W256AL,141622,US-PA,North East,tx,42.12,-79.97,0.025,,,,3,us-fcc-lms,2026-12-28
+us-7n6jc,,,,99100,W256DE,139106,US-PA,Pittsburgh,tx,40.45,-79.96,0.099,,,,3,us-fcc-lms,2026-12-28
+us-cdhdt,,,,99100,W256AB,65179,US-PA,Pottsville,tx,40.68,-76.20,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bddqq,,,,99300,W257AI,49456,US-PA,Allentown,tx,40.57,-75.44,0.004,,,,3,us-fcc-lms,2026-12-28
+us-9qhra,,,,99300,W257EA,200243,US-PA,Beaver Falls,tx,40.74,-80.30,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6v6wy,,,,99300,WHMJ,49789,US-PA,Franklin,tx,41.42,-79.92,3,,,,3,us-fcc-lms,2026-12-28
+us-nvx3p,,,,99300,WHKF,23464,US-PA,Harrisburg,tx,40.26,-76.91,1.35,,,,3,us-fcc-lms,2026-12-28
+us-m4wcg,,,,99300,WZXR,61180,US-PA,South Williamsport,tx,41.22,-76.96,0.42,,,,3,us-fcc-lms,2026-12-28
+us-ecjp7,,,,99300,WPKL,33828,US-PA,Uniontown,tx,39.78,-79.70,0.36,,,,3,us-fcc-lms,2026-12-28
+us-xvy3q,,,,99500,WBUS,3956,US-PA,Centre Hall,tx,40.38,-77.89,0.85,,,,3,us-fcc-lms,2026-12-28
+us-5jzsg,,,,99500,W258DV,201440,US-PA,Easton,tx,40.62,-75.29,0.09,,,,3,us-fcc-lms,2026-12-28
+us-xf0ty,,,,99500,W258DJ,201543,US-PA,Hazleton,tx,40.97,-75.96,0.055,,,,3,us-fcc-lms,2026-12-28
+us-0tnvh,,,,99500,WUSR,69198,US-PA,Scranton,tx,41.43,-75.75,0.41,,,,3,us-fcc-lms,2026-12-28
+us-e488k,,,,99500,WCYJ-FM,66648,US-PA,Waynesburg,tx,39.90,-80.19,0.007,,,,3,us-fcc-lms,2026-12-28
+us-nf9yw,,,,99700,W259DG,202434,US-PA,Altoona,tx,40.50,-78.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8hzt6,,,,99700,W259DC,201320,US-PA,Dubois,tx,41.08,-78.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x15qb,,,,99700,W259AU,153367,US-PA,Harrisburg,tx,40.31,-77.01,0.01,,,,3,us-fcc-lms,2026-12-28
+us-9f0te,,,,99700,W259DM,143437,US-PA,Lebanon,tx,40.36,-76.46,0.14,,,,3,us-fcc-lms,2026-12-28
+us-q641w,,,,99700,WVRZ,25751,US-PA,Mount Carmel,tx,40.80,-76.45,0.4,,,,3,us-fcc-lms,2026-12-28
+us-67rka,,,,99700,WSHH,55709,US-PA,Pittsburgh,tx,40.46,-80.00,17,,,,3,us-fcc-lms,2026-12-28
+us-33kmr,,,,99700,W259CB,141462,US-PA,Reading,tx,40.35,-75.90,0.023,,,,3,us-fcc-lms,2026-12-28
+us-b7r4x,,,,99700,W259BU,65187,US-PA,York,tx,39.94,-76.70,0.019,,,,3,us-fcc-lms,2026-12-28
+us-ey4pe,,,,99900,WQBR,40766,US-PA,Avis,tx,41.19,-77.32,0.57,,,,3,us-fcc-lms,2026-12-28
+us-5epzp,,,,99900,WODE-FM,8595,US-PA,Easton,tx,40.71,-75.22,50,,,,3,us-fcc-lms,2026-12-28
+us-3w3er,,,,99900,WXKC,32984,US-PA,Erie,tx,42.09,-79.95,50,,,,3,us-fcc-lms,2026-12-28
+us-dna67,,,,99900,WHHS,59344,US-PA,Havertown,tx,39.98,-75.30,0.0095,,,,3,us-fcc-lms,2026-12-28
+us-dw6et,,,,99900,W260CC,73082,US-PA,Lancaster,tx,40.04,-76.31,0.038,,,,3,us-fcc-lms,2026-12-28
+us-b7paq,,,,99900,W260CZ,151789,US-PA,Philadelphia,tx,40.02,-75.11,0.05,,,,3,us-fcc-lms,2026-12-28
+us-s2xct,,,,99900,W260AN,141556,US-PA,Troy,tx,41.78,-76.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-az8kt,,,,99900,W260DV,141457,US-PA,Wilkes-Barre,tx,41.18,-75.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2nwqg,,,,100100,WALY,47090,US-PA,Altoona,tx,40.57,-78.44,0.36,,,,3,us-fcc-lms,2026-12-28
+us-ar5zy,,,,100100,WBRR,54826,US-PA,Bradford,tx,41.96,-78.63,1.65,,,,3,us-fcc-lms,2026-12-28
+us-smarf,,,,100100,WQFN,87530,US-PA,Forest City,tx,41.72,-75.38,6,,,,3,us-fcc-lms,2026-12-28
+us-az8kt,,,,100100,W261DQ,200831,US-PA,Hazleton,tx,40.94,-75.97,0.055,,,,3,us-fcc-lms,2026-12-28
+us-ae4ms,,,,100100,WFVY,36878,US-PA,Lebanon,tx,40.40,-76.68,1.8,,,,3,us-fcc-lms,2026-12-28
+us-snn79,,,,100100,W261ED,141632,US-PA,Lees Crossroads,tx,40.09,-77.32,0.12,,,,3,us-fcc-lms,2026-12-28
+us-bddqq,,,,100100,W261CA,49424,US-PA,Lewisburg,tx,40.97,-76.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pjfsv,,,,100100,W261AX,150026,US-PA,Pittsburgh,tx,40.40,-79.96,0.099,,,,3,us-fcc-lms,2026-12-28
+us-m534g,,,,100300,WBBY-LP,134940,US-PA,Berwick,tx,41.05,-76.25,0.1,,,,3,us-fcc-lms,2026-12-28
+us-11vbh,,,,100300,WHGL-FM,8553,US-PA,Canton,tx,41.67,-76.89,3.6,,,,3,us-fcc-lms,2026-12-28
+us-fprcc,,,,100300,W262AI,24679,US-PA,"Forty Fort, Etc.",tx,41.18,-75.87,0.01,,,,3,us-fcc-lms,2026-12-28
+us-e84d0,,,,100300,W262CU,139435,US-PA,Indiana,tx,40.64,-79.15,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yxnrc,,,,100300,W262DO,203231,US-PA,Lewistown,tx,40.60,-77.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w22ze,,,,100300,WGYY,24940,US-PA,Meadville,tx,41.63,-80.18,20,,,,3,us-fcc-lms,2026-12-28
+us-dknfh,,,,100300,WRNB,25079,US-PA,Media,tx,40.04,-75.24,12.5,,,,3,us-fcc-lms,2026-12-28
+us-naf47,,,,100300,W262DL,200357,US-PA,Shippensburg,tx,39.96,-77.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fbb10,,,,100300,W262AQ,143365,US-PA,York,tx,40.03,-76.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t8qf3,,,,100500,WSVY,63837,US-PA,Elizabethville,tx,40.62,-76.83,1.2,,,,3,us-fcc-lms,2026-12-28
+us-17f82,,,,100500,WJNG,15173,US-PA,Johnsonburg,tx,41.49,-78.68,1.3,,,,3,us-fcc-lms,2026-12-28
+us-2q5ca,,,,100500,W263AW,140931,US-PA,Johnstown,tx,40.37,-78.98,0.01,,,,3,us-fcc-lms,2026-12-28
+us-b012r,,,,100500,W263DB,144779,US-PA,Lancaster,tx,40.04,-76.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h64zf,,,,100500,W263AL,86523,US-PA,Scranton,tx,41.41,-75.67,0.099,,,,3,us-fcc-lms,2026-12-28
+us-8j975,,,,100500,WWRO-LP,788403,US-PA,State College,tx,40.77,-77.77,0.1,,,,3,us-fcc-lms,2026-12-28
+us-309n9,,,,100500,WVIP,19668,US-PA,Susquehanna,tx,42.05,-75.70,1.6,,,,3,us-fcc-lms,2026-12-28
+us-0zvr9,,,,100500,W263AG,36237,US-PA,Williamsport,tx,41.22,-76.96,0.016,,,,3,us-fcc-lms,2026-12-28
+us-5qpsw,,,,100700,WLEV,39875,US-PA,Allentown,tx,40.60,-75.42,4.7,,,,3,us-fcc-lms,2026-12-28
+us-tp2b6,,,,100700,WCOG-FM,73196,US-PA,Galeton,tx,41.66,-77.63,7.7,,,,3,us-fcc-lms,2026-12-28
+us-e3acb,,,,100700,W264DK,201206,US-PA,Meadville,tx,41.63,-80.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9mrmt,,,,100700,WBZZ,20351,US-PA,New Kensington,tx,40.59,-79.85,12.5,,,,3,us-fcc-lms,2026-12-28
+us-w7bb0,,,,100700,W264BZ,1058,US-PA,Tyrone,tx,40.73,-78.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cgtr3,,,,100700,W264AT,141630,US-PA,Warren,tx,41.86,-79.18,0.21,,,,3,us-fcc-lms,2026-12-28
+us-bzrge,,,,100700,W264CG,141530,US-PA,Wilkes-Barre,tx,41.25,-75.83,0.099,,,,3,us-fcc-lms,2026-12-28
+us-w0wz5,,,,100900,WAYC,10070,US-PA,Bedford,tx,40.01,-78.55,0.19,,,,3,us-fcc-lms,2026-12-28
+us-7x9ba,,,,100900,W265BB,86704,US-PA,Bradford,tx,41.96,-78.65,0.05,,,,3,us-fcc-lms,2026-12-28
+us-3hpdm,,,,100900,W265EM,155485,US-PA,Harrisburg,tx,40.35,-76.87,0.075,,,,3,us-fcc-lms,2026-12-28
+us-pej5d,,,,100900,WVLY-FM,73272,US-PA,Milton,tx,40.95,-76.75,1.3,,,,3,us-fcc-lms,2026-12-28
+us-eepy2,,,,100900,WCGE,762230,US-PA,North East Township,tx,42.20,-79.75,4.6,,,,3,us-fcc-lms,2026-12-28
+us-7za0w,,,,100900,W265DI,139998,US-PA,Punxsutawney,tx,40.96,-79.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qbcmz,,,,100900,W265CU,141467,US-PA,Scranton,tx,41.41,-75.67,0.025,,,,3,us-fcc-lms,2026-12-28
+us-pe5z4,,,,100900,W265EK,202934,US-PA,Tunkhannock,tx,41.51,-76.07,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wqfck,,,,100900,W265DU,200604,US-PA,Waynesboro,tx,39.63,-77.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6bwzt,,,,101100,W266CV,138895,US-PA,Braddock,tx,40.47,-79.99,0.099,,,,3,us-fcc-lms,2026-12-28
+us-0467e,,,,101100,W266CZ,146386,US-PA,Homer City,tx,40.64,-79.15,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rcjbw,,,,101100,WBEB,71382,US-PA,Philadelphia,tx,40.04,-75.24,12,,,,3,us-fcc-lms,2026-12-28
+us-vfzgf,,,,101100,WFGE,1057,US-PA,State College,tx,40.92,-77.97,8.5,,,,3,us-fcc-lms,2026-12-28
+us-4yqxb,,,,101100,W266DB,147302,US-PA,Uniontown,tx,39.86,-79.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w50gw,,,,101300,WGGY-FM2,190777,US-PA,East Stroudsburg,tx,41.04,-75.38,0.002,,,,3,us-fcc-lms,2026-12-28
+us-w50gw,,,,101300,WGGY-FM3,203403,US-PA,Hazleton,tx,40.97,-75.96,0.014,,,,3,us-fcc-lms,2026-12-28
+us-kew5y,,,,101300,WGGY-FM1,91317,US-PA,Honesdale,tx,41.57,-75.26,0.02,,,,3,us-fcc-lms,2026-12-28
+us-ch9zn,,,,101300,W267CM,142127,US-PA,Johnstown,tx,40.37,-78.98,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vw5m8,,,,101300,WROZ,25865,US-PA,Lancaster,tx,40.03,-76.62,7.4,,,,3,us-fcc-lms,2026-12-28
+us-w50gw,,,,101300,WGGY,36202,US-PA,Scranton,tx,41.43,-75.75,7,,,,3,us-fcc-lms,2026-12-28
+us-zax9s,,,,101300,WKFT,165990,US-PA,Strattanville,tx,41.33,-79.26,4.3,,,,3,us-fcc-lms,2026-12-28
+us-3hfp2,,,,101500,W268CJ,90744,US-PA,Corry,tx,41.85,-79.63,0.25,,,,3,us-fcc-lms,2026-12-28
+us-f13ea,,,,101500,WDKC,36240,US-PA,Covington,tx,41.74,-77.08,1.9,,,,3,us-fcc-lms,2026-12-28
+us-ez37x,,,,101500,W268BL,24684,US-PA,"Mifflinville, Etc.",tx,40.94,-76.43,0.001,,,,3,us-fcc-lms,2026-12-28
+us-2qy9m,,,,101500,WORD-FM,58627,US-PA,Pittsburgh,tx,40.48,-79.99,28,,,,3,us-fcc-lms,2026-12-28
+us-xvy3q,,,,101500,W268BB,155828,US-PA,State College,tx,40.90,-77.84,0.069,,,,3,us-fcc-lms,2026-12-28
+us-c60ea,,,,101500,WAYZ,27401,US-PA,Waynesboro,tx,39.83,-77.55,3.2,,,,3,us-fcc-lms,2026-12-28
+us-5jzsg,,,,101700,W269DY,141564,US-PA,Allentown,tx,40.60,-75.42,0.004,,,,3,us-fcc-lms,2026-12-28
+us-536av,,,,101700,W269AS,20863,US-PA,"Carlisle, Etc.",tx,40.35,-76.87,0.16,,,,3,us-fcc-lms,2026-12-28
+us-g5cqj,,,,101700,WOWQ,49026,US-PA,Central City,tx,40.11,-78.86,0.72,,,,3,us-fcc-lms,2026-12-28
+us-4t95c,,,,101700,W269BL,153313,US-PA,Coatesville,tx,39.98,-75.81,0.003,,,,3,us-fcc-lms,2026-12-28
+us-f6y3p,,,,101700,W269BX,156305,US-PA,Hillsville,tx,41.03,-75.07,0.01,,,,3,us-fcc-lms,2026-12-28
+us-tk2c8,,,,101700,WXZY-LP,193116,US-PA,Kane,tx,41.66,-78.81,0.01,,,,3,us-fcc-lms,2026-12-28
+us-vped9,,,,101700,WMVL,2900,US-PA,Linesville,tx,41.68,-80.45,1.4,,,,3,us-fcc-lms,2026-12-28
+us-w094j,,,,101700,WSOV-LP,195740,US-PA,Millheim,tx,40.89,-77.49,0.1,,,,3,us-fcc-lms,2026-12-28
+us-c1d72,,,,101700,W269BT,141515,US-PA,Pottstown,tx,40.26,-75.66,0.015,,,,3,us-fcc-lms,2026-12-28
+us-xf0ty,,,,101700,W269CF,157680,US-PA,Scranton,tx,41.43,-75.75,0.057,,,,3,us-fcc-lms,2026-12-28
+us-8g4rj,,,,101700,W269DX,106674,US-PA,Williamsport,tx,41.22,-76.96,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5vycj,,,,101900,W270CC,147293,US-PA,Hamlin,tx,41.54,-75.46,0.19,,,,3,us-fcc-lms,2026-12-28
+us-skmcb,,,,101900,WAVT-FM,53133,US-PA,Pottsville,tx,40.83,-76.21,29,,,,3,us-fcc-lms,2026-12-28
+us-jr6pw,,,,102100,WIFT,67696,US-PA,Du Bois,tx,41.05,-78.70,28,,,,3,us-fcc-lms,2026-12-28
+us-kn799,,,,102100,W271DA,201338,US-PA,Elizabethtown,tx,40.16,-76.58,0.14,,,,3,us-fcc-lms,2026-12-28
+us-jyy0z,,,,102100,WIOQ,20348,US-PA,Philadelphia,tx,40.04,-75.24,32,,,,3,us-fcc-lms,2026-12-28
+us-zvgqa,,,,102100,W271CW,158245,US-PA,Pittsburgh,tx,40.45,-79.96,0.025,,,,3,us-fcc-lms,2026-12-28
+us-8mq4w,,,,102100,W271BP,47008,US-PA,Williamsport,tx,41.28,-76.83,0.2,,,,3,us-fcc-lms,2026-12-28
+us-41whf,,,,102300,WCAT-FM,74557,US-PA,Carlisle,tx,40.29,-77.14,0.4,,,,3,us-fcc-lms,2026-12-28
+us-jk0x5,,,,102300,W272BO,139263,US-PA,Coudersport,tx,41.75,-78.00,0.01,,,,3,us-fcc-lms,2026-12-28
+us-340cs,,,,102300,WQHZ,65748,US-PA,Erie,tx,42.04,-80.07,0.8,,,,3,us-fcc-lms,2026-12-28
+us-1dbhb,,,,102300,W272ED,200488,US-PA,Lewisburg,tx,41.06,-76.96,0.242,,,,3,us-fcc-lms,2026-12-28
+us-hce8e,,,,102300,W272DV,94016,US-PA,Lock Haven,tx,41.12,-77.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-48ya1,,,,102300,WLMZ-FM,22925,US-PA,Pittston,tx,41.31,-75.76,5.8,,,,3,us-fcc-lms,2026-12-28
+us-5wh90,,,,102300,W272EN,76831,US-PA,State College,tx,40.72,-77.89,0.025,,,,3,us-fcc-lms,2026-12-28
+us-5vycj,,,,102500,W273DM,200950,US-PA,Hawley,tx,41.41,-75.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x4qnh,,,,102500,W273BE,157398,US-PA,Huntingdon,tx,40.49,-77.99,0.055,,,,3,us-fcc-lms,2026-12-28
+us-pwgd9,,,,102500,W273BP,141639,US-PA,Newville,tx,40.12,-77.46,0.055,,,,3,us-fcc-lms,2026-12-28
+us-es446,,,,102500,W273DO,138663,US-PA,Philadelphia,tx,39.95,-75.16,0.084,,,,3,us-fcc-lms,2026-12-28
+us-pzfpn,,,,102500,WDVE,59588,US-PA,Pittsburgh,tx,40.49,-80.02,55,,,,3,us-fcc-lms,2026-12-28
+us-b012r,,,,102500,WRFY-FM,69562,US-PA,Reading,tx,40.32,-75.89,16.5,,,,3,us-fcc-lms,2026-12-28
+us-easdk,,,,102700,W274BE,10960,US-PA,"Altoona, Etc.",tx,40.49,-78.36,0.009,,,,3,us-fcc-lms,2026-12-28
+us-02spz,,,,102700,W274AO,143052,US-PA,Carbondale,tx,41.54,-75.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-edd6a,,,,102700,W274CL,142925,US-PA,Scranton,tx,41.41,-75.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hjgk8,,,,102700,WERI,164188,US-PA,Wattsburg,tx,42.00,-79.70,3.5,,,,3,us-fcc-lms,2026-12-28
+us-38cae,,,,102700,WKSB,15326,US-PA,Williamsport,tx,41.19,-76.98,8,,,,3,us-fcc-lms,2026-12-28
+us-89p0j,,,,102900,W275CU,201044,US-PA,Avonia,tx,42.02,-80.26,0.16,,,,3,us-fcc-lms,2026-12-28
+us-adcfv,,,,102900,W275CJ,141661,US-PA,Carlisle,tx,40.29,-77.14,0.16,,,,3,us-fcc-lms,2026-12-28
+us-3gbmq,,,,102900,WRZO-LP,135294,US-PA,Chambersburg,tx,39.91,-77.63,0.1,,,,3,us-fcc-lms,2026-12-28
+us-jph1f,,,,102900,WOKW,55251,US-PA,Curwensville,tx,41.02,-78.55,0.35,,,,3,us-fcc-lms,2026-12-28
+us-cc1fh,,,,102900,W275CV,200537,US-PA,Johnstown,tx,40.37,-78.98,0.099,,,,3,us-fcc-lms,2026-12-28
+us-bp4pn,,,,102900,WMGK,25094,US-PA,Philadelphia,tx,40.04,-75.24,12,,,,3,us-fcc-lms,2026-12-28
+us-x3dwp,,,,102900,WYFM,60006,US-PA,Sharon,tx,41.22,-80.47,33,,,,3,us-fcc-lms,2026-12-28
+us-v8b11,,,,103100,WILK-FM,22666,US-PA,Avoca,tx,41.31,-75.76,6,,,,3,us-fcc-lms,2026-12-28
+us-mr30p,,,,103100,W276AS,38511,US-PA,"Martinsburg, Etc.",tx,40.35,-78.42,0.145,,,,3,us-fcc-lms,2026-12-28
+us-gzgr3,,,,103100,WKVE,32210,US-PA,Mount Pleasant,tx,39.91,-79.63,4.4,,,,3,us-fcc-lms,2026-12-28
+us-vhk6x,,,,103100,WQFX-FM,39622,US-PA,Russell,tx,41.96,-79.16,2.5,,,,3,us-fcc-lms,2026-12-28
+us-wwcdb,,,,103100,WOWY,48926,US-PA,State College,tx,40.81,-77.84,0.37,,,,3,us-fcc-lms,2026-12-28
+us-grdsa,,,,103100,W276DG,201348,US-PA,Stroudsburg,tx,40.95,-75.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nj02b,,,,103300,WKQL,81912,US-PA,Brookville,tx,41.04,-79.10,10.5,,,,3,us-fcc-lms,2026-12-28
+us-5kt2j,,,,103300,W277DL,200328,US-PA,Chester,tx,40.06,-75.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xm2nj,,,,103300,W277DS,200813,US-PA,Erie,tx,42.00,-79.88,0.2,,,,3,us-fcc-lms,2026-12-28
+us-d8zxt,,,,103300,W277BJ,156045,US-PA,Williamsport,tx,41.22,-76.96,0.19,,,,3,us-fcc-lms,2026-12-28
+us-679qr,,,,103300,WARM-FM,73980,US-PA,York,tx,40.03,-76.60,6.4,,,,3,us-fcc-lms,2026-12-28
+us-87sbs,,,,103500,WMMZ,141,US-PA,Berwick,tx,41.07,-76.27,1.05,,,,3,us-fcc-lms,2026-12-28
+us-jz9t5,,,,103500,WNKV,65408,US-PA,Burgettstown,tx,40.34,-80.62,19.5,,,,3,us-fcc-lms,2026-12-28
+us-yh1p8,,,,103500,W278AI,7930,US-PA,Center Valley,tx,40.56,-75.44,0.01,,,,3,us-fcc-lms,2026-12-28
+us-z7ts7,,,,103500,WHUN-FM,42135,US-PA,Huntingdon,tx,40.50,-78.13,0.15,,,,3,us-fcc-lms,2026-12-28
+us-71403,,,,103500,WKCV-LP,133966,US-PA,La Plume,tx,41.56,-75.78,0.1,,,,3,us-fcc-lms,2026-12-28
+us-fjnp9,,,,103500,W278BR,141446,US-PA,Pottstown,tx,40.28,-75.63,0.2,,,,3,us-fcc-lms,2026-12-28
+us-skx3b,,,,103500,W278CR,201226,US-PA,Somerset,tx,40.03,-79.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-swntx,,,,103500,W278AK,85656,US-PA,Village Green,tx,39.84,-75.42,0.08,,,,3,us-fcc-lms,2026-12-28
+us-3qdzk,,,,103500,W278AO,141552,US-PA,Wellsboro,tx,41.74,-77.29,0.055,,,,3,us-fcc-lms,2026-12-28
+us-gyy3b,,,,103700,W279AB,17614,US-PA,Clearfield,tx,40.96,-78.47,0.175,,,,3,us-fcc-lms,2026-12-28
+us-5g4kw,,,,103700,WRTS,55028,US-PA,Erie,tx,42.09,-79.94,50,,,,3,us-fcc-lms,2026-12-28
+us-fftcs,,,,103700,W279BS,141463,US-PA,Hamburg,tx,40.60,-75.93,0.2,,,,3,us-fcc-lms,2026-12-28
+us-r8x3x,,,,103700,W279EC,202574,US-PA,Harrisburg,tx,40.19,-76.87,0.13,,,,3,us-fcc-lms,2026-12-28
+us-epkcm,,,,103700,WFSJ-LP,133192,US-PA,Indiana,tx,40.62,-79.15,0.052,,,,3,us-fcc-lms,2026-12-28
+us-cmdx4,,,,103700,W279DN,201303,US-PA,Kittanning,tx,40.79,-79.53,0.23,,,,3,us-fcc-lms,2026-12-28
+us-1mw1p,,,,103700,WCXR,15187,US-PA,Lewisburg,tx,40.94,-77.02,0.95,,,,3,us-fcc-lms,2026-12-28
+us-avrv8,,,,103700,WEEO-FM,76438,US-PA,Mcconnellsburg,tx,39.92,-77.96,0.135,,,,3,us-fcc-lms,2026-12-28
+us-m6ejz,,,,103700,W279CB,71313,US-PA,Reading,tx,40.35,-75.90,0.006,,,,3,us-fcc-lms,2026-12-28
+us-fjnp9,,,,103700,W279DC,141465,US-PA,Red Hill,tx,40.34,-75.46,0.03,,,,3,us-fcc-lms,2026-12-28
+us-4ttb8,,,,103700,W279EM,20846,US-PA,Scranton,tx,41.44,-75.73,0.138,,,,3,us-fcc-lms,2026-12-28
+us-sst1c,,,,103700,W279DK,201293,US-PA,State College,tx,40.81,-77.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mp3w0,,,,103900,WQWY,58312,US-PA,Bellwood,tx,40.57,-78.44,0.38,,,,3,us-fcc-lms,2026-12-28
+us-tp2bv,,,,103900,W280FJ,141527,US-PA,Bloomsburg,tx,41.01,-76.37,0.115,,,,3,us-fcc-lms,2026-12-28
+us-1ebp8,,,,103900,WCOP-FM1,198709,US-PA,Bradford,tx,41.96,-78.65,0.9,,,,3,us-fcc-lms,2026-12-28
+us-g0pxm,,,,103900,WPAL,66715,US-PA,Dushore,tx,41.54,-76.26,0.89,,,,3,us-fcc-lms,2026-12-28
+us-1ebp8,,,,103900,WCOP,4586,US-PA,Eldred,tx,41.81,-78.39,1.2,,,,3,us-fcc-lms,2026-12-28
+us-5z60x,,,,103900,WPHI-FM,30572,US-PA,Jenkintown,tx,40.04,-75.24,0.27,,,,3,us-fcc-lms,2026-12-28
+us-6s8cd,,,,103900,W280FG,200045,US-PA,Pittsburgh,tx,40.60,-79.96,0.008,,,,3,us-fcc-lms,2026-12-28
+us-0q2vr,,,,103900,WLSW,36116,US-PA,Scottdale,tx,39.91,-79.63,2.7,,,,3,us-fcc-lms,2026-12-28
+us-hycgh,,,,103900,W280CP,71312,US-PA,Wagontown,tx,40.01,-75.84,0.005,,,,3,us-fcc-lms,2026-12-28
+us-n1vkj,,,,103900,WWIZ,23437,US-PA,West Middlesex,tx,41.20,-80.36,6,,,,3,us-fcc-lms,2026-12-28
+us-aazmm,,,,104100,WAEB-FM,14372,US-PA,Allentown,tx,40.72,-75.60,19.5,,,,3,us-fcc-lms,2026-12-28
+us-71hrw,,,,104100,WNNK-FM,32945,US-PA,Harrisburg,tx,40.32,-76.95,0.55,,,,3,us-fcc-lms,2026-12-28
+us-82hxr,,,,104100,W281CO,203261,US-PA,Jersey Shore,tx,41.23,-77.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2q5ca,,,,104100,W281AI,140966,US-PA,Ligonier,tx,40.26,-79.25,0.013,,,,3,us-fcc-lms,2026-12-28
+us-yqhzy,,,,104100,W281CA,201498,US-PA,Oil City,tx,41.40,-79.66,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5f5gr,,,,104100,WPXZ-FM,55711,US-PA,Punxsutawney,tx,40.96,-79.00,3.3,,,,3,us-fcc-lms,2026-12-28
+us-pe5z4,,,,104100,W281CQ,156161,US-PA,Scranton,tx,41.44,-75.73,0.135,,,,3,us-fcc-lms,2026-12-28
+us-2q5ca,,,,104100,W281AH,140951,US-PA,Somerset,tx,40.02,-79.06,0.013,,,,3,us-fcc-lms,2026-12-28
+us-1dbhb,,,,104100,W281AR,141440,US-PA,Williamsport,tx,41.21,-76.96,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hjra2,,,,104300,W282CO,200944,US-PA,Bloomsburg,tx,41.02,-76.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z4nze,,,,104300,WNAE,34929,US-PA,Clarendon,tx,41.79,-79.14,4.7,,,,3,us-fcc-lms,2026-12-28
+us-r728e,,,,104300,W282BR,31606,US-PA,Erie,tx,42.10,-80.07,0.173,,,,3,us-fcc-lms,2026-12-28
+us-q1ecs,,,,104300,WSKE,54571,US-PA,Everett,tx,40.01,-78.37,0.82,,,,3,us-fcc-lms,2026-12-28
+us-5vycj,,,,104300,W282BF,158194,US-PA,Honesdale,tx,41.58,-75.18,0.11,,,,3,us-fcc-lms,2026-12-28
+us-j8hte,,,,104300,WCGF-FM,13711,US-PA,Moon Township,tx,40.59,-80.42,13,,,,3,us-fcc-lms,2026-12-28
+us-j9gjm,,,,104300,W282CV,201316,US-PA,State College,tx,40.92,-77.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w16mw,,,,104300,W287DS,152740,US-PA,Tunkhannock,tx,41.51,-76.07,0.051,,,,3,us-fcc-lms,2026-12-28
+us-fs9h7,,,,104500,W283DI,202435,US-PA,Altoona,tx,40.50,-78.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5g2hm,,,,104500,WXMJ,76254,US-PA,Cambridge Springs,tx,41.80,-80.06,2.55,,,,3,us-fcc-lms,2026-12-28
+us-pk1n3,,,,104500,W283DT,144130,US-PA,Hershey,tx,40.25,-76.66,0.01,,,,3,us-fcc-lms,2026-12-28
+us-113zf,,,,104500,W283CX,201233,US-PA,Johnstown,tx,40.33,-78.90,0.15,,,,3,us-fcc-lms,2026-12-28
+us-zdg5q,,,,104500,WRFF,53969,US-PA,Philadelphia,tx,40.04,-75.24,11,,,,3,us-fcc-lms,2026-12-28
+us-x1sdk,,,,104500,W283BE,156961,US-PA,Scranton,tx,41.43,-75.75,0.194,,,,3,us-fcc-lms,2026-12-28
+us-6v753,,,,104500,WNBT-FM,21200,US-PA,Wellsboro,tx,41.74,-77.36,50,,,,3,us-fcc-lms,2026-12-28
+us-x4qnh,,,,104700,W284AK,86099,US-PA,Clearfield,tx,41.03,-78.44,0.05,,,,3,us-fcc-lms,2026-12-28
+us-eyxq3,,,,104700,W284BF,144103,US-PA,Lancaster,tx,39.90,-76.24,0.2,,,,3,us-fcc-lms,2026-12-28
+us-jjnds,,,,104700,W284BG,150750,US-PA,Lewisburg,tx,40.94,-76.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kdce2,,,,104700,WPGB,18511,US-PA,Pittsburgh,tx,40.57,-79.78,8.5,,,,3,us-fcc-lms,2026-12-28
+us-tp6c8,,,,104700,W284CB,58714,US-PA,St. Clair,tx,40.76,-76.14,0.15,,,,3,us-fcc-lms,2026-12-28
+us-bfdt1,,,,104700,WEJO-LP,195792,US-PA,State College,tx,40.79,-77.79,0.1,,,,3,us-fcc-lms,2026-12-28
+us-zdr0y,,,,104700,WJJA-LP,787804,US-PA,Stroudsburg,tx,41.01,-75.29,0.058,,,,3,us-fcc-lms,2026-12-28
+us-bz405,,,,104900,WJRH,36224,US-PA,Easton,tx,40.70,-75.21,0.008,,,,3,us-fcc-lms,2026-12-28
+us-bzrge,,,,104900,W285FT,201573,US-PA,Hazleton,tx,40.97,-75.96,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qpt7y,,,,104900,WRKY-FM,72316,US-PA,Hollidaysburg,tx,40.49,-78.35,0.73,,,,3,us-fcc-lms,2026-12-28
+us-1wh8m,,,,104900,W285DH,69361,US-PA,N. Whitehall Townshi,tx,40.67,-75.58,0.013,,,,3,us-fcc-lms,2026-12-28
+us-fpvez,,,,104900,WRKT,55063,US-PA,North East,tx,42.15,-80.01,1.45,,,,3,us-fcc-lms,2026-12-28
+us-mx00p,,,,104900,WWRR,36508,US-PA,Scranton,tx,41.44,-75.73,0.31,,,,3,us-fcc-lms,2026-12-28
+us-n1asw,,,,104900,WCSD-LP,133431,US-PA,Shawnee-On-Delaware,tx,41.02,-75.11,0.1,,,,3,us-fcc-lms,2026-12-28
+us-acvjm,,,,105100,WIOV-FM,55308,US-PA,Ephrata,tx,40.17,-76.16,25,,,,3,us-fcc-lms,2026-12-28
+us-1tw3z,,,,105100,W286CZ,141826,US-PA,Greensburg,tx,40.29,-79.70,0.12,,,,3,us-fcc-lms,2026-12-28
+us-pf7tc,,,,105100,WMUG-LP,133191,US-PA,Indiana,tx,40.64,-79.15,0.012,,,,3,us-fcc-lms,2026-12-28
+us-cwk6h,,,,105100,WFSH-FM,190374,US-PA,Sheffield,tx,41.73,-78.93,6,,,,3,us-fcc-lms,2026-12-28
+us-gz1hj,,,,105100,W286AL,156102,US-PA,Waynesburg,tx,39.87,-80.13,0.13,,,,3,us-fcc-lms,2026-12-28
+us-cxxd1,,,,105100,WILQ,52192,US-PA,Williamsport,tx,41.20,-76.97,1.4,,,,3,us-fcc-lms,2026-12-28
+us-7r7dy,,,,105300,WYCY,3675,US-PA,Hawley,tx,41.51,-75.17,2.9,,,,3,us-fcc-lms,2026-12-28
+us-1e88q,,,,105300,WDAS-FM,71316,US-PA,Philadelphia,tx,40.04,-75.24,16.5,,,,3,us-fcc-lms,2026-12-28
+us-tyz57,,,,105300,W287DC,201301,US-PA,Titusville,tx,41.62,-79.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bynj5,,,,105500,WMKX,63524,US-PA,Brookville,tx,41.12,-79.06,16,,,,3,us-fcc-lms,2026-12-28
+us-vzc89,,,,105500,WCHX,42133,US-PA,Lewistown,tx,40.66,-77.57,0.47,,,,3,us-fcc-lms,2026-12-28
+us-3pk5f,,,,105500,W288EP,20911,US-PA,Montoursville,tx,41.28,-76.83,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hx6d5,,,,105500,W288DF,145873,US-PA,Mount Pocono,tx,41.05,-75.37,0.055,,,,3,us-fcc-lms,2026-12-28
+us-96gks,,,,105500,WLDJ-LP,192844,US-PA,New Castle,tx,41.06,-80.36,0.095,,,,3,us-fcc-lms,2026-12-28
+us-skcac,,,,105500,W288BO,148465,US-PA,Pittsburgh,tx,40.47,-79.99,0.04,,,,3,us-fcc-lms,2026-12-28
+us-q33qj,,,,105500,WMGH-FM,18231,US-PA,Tamaqua,tx,40.79,-76.03,1.4,,,,3,us-fcc-lms,2026-12-28
+us-6rxc0,,,,105500,W288BE,39263,US-PA,Wilkes-Barre,tx,41.18,-75.87,0.01,,,,3,us-fcc-lms,2026-12-28
+us-bddqq,,,,105700,W289AH,77210,US-PA,Bethlehem,tx,40.66,-75.42,0.099,,,,3,us-fcc-lms,2026-12-28
+us-mab6p,,,,105700,WUUK-LP,193671,US-PA,Canadohta Lake,tx,41.83,-79.83,0.085,,,,3,us-fcc-lms,2026-12-28
+us-8j4re,,,,105700,WLKJ-FM1,121825,US-PA,Johnstown,tx,40.32,-78.92,0.342,,,,3,us-fcc-lms,2026-12-28
+us-z6p5p,,,,105700,W289CZ,153106,US-PA,Lansdale,tx,40.24,-75.32,0.072,,,,3,us-fcc-lms,2026-12-28
+us-y9y09,,,,105700,WABT-LP,788212,US-PA,Matamoras,tx,41.38,-74.69,0.1,,,,3,us-fcc-lms,2026-12-28
+us-8j4re,,,,105700,WLKJ,25733,US-PA,Portage,tx,40.39,-78.67,3,,,,3,us-fcc-lms,2026-12-28
+us-bddqq,,,,105700,W289AI,49460,US-PA,Sunbury,tx,40.88,-76.77,0.011,,,,3,us-fcc-lms,2026-12-28
+us-m6413,,,,105700,WQXA-FM,52169,US-PA,York,tx,40.00,-76.69,2.7,,,,3,us-fcc-lms,2026-12-28
+us-s16j5,,,,105900,W290BI,141612,US-PA,Erie,tx,42.04,-80.06,0.18,,,,3,us-fcc-lms,2026-12-28
+us-ys1jh,,,,105900,WQWK,43880,US-PA,Philipsburg,tx,40.92,-78.14,0.71,,,,3,us-fcc-lms,2026-12-28
+us-wdae4,,,,105900,WXDX-FM,60153,US-PA,Pittsburgh,tx,40.49,-79.98,15.5,,,,3,us-fcc-lms,2026-12-28
+us-6k0qa,,,,105900,WPZX,88753,US-PA,Pocono Pines,tx,41.14,-75.56,5,,,,3,us-fcc-lms,2026-12-28
+us-da252,,,,105900,W290DP,202135,US-PA,Pottsville,tx,40.70,-76.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4mnh0,,,,106100,WNNA,40422,US-PA,Beaver Springs,tx,40.70,-77.21,0.175,,,,3,us-fcc-lms,2026-12-28
+us-05jd5,,,,106100,WCGH,165957,US-PA,Farmington Township,tx,41.44,-79.44,3.5,,,,3,us-fcc-lms,2026-12-28
+us-jes2j,,,,106100,W291BC,141674,US-PA,Five Forks,tx,39.80,-77.61,0.17,,,,3,us-fcc-lms,2026-12-28
+us-wv379,,,,106100,W291CK,53717,US-PA,Meadville,tx,41.63,-80.17,0.019,,,,3,us-fcc-lms,2026-12-28
+us-6gcjx,,,,106100,WUMR,53973,US-PA,Philadelphia,tx,40.08,-75.18,22.5,,,,3,us-fcc-lms,2026-12-28
+us-cdhdt,,,,106100,W291AP,65180,US-PA,Scranton,tx,41.43,-75.75,0.01,,,,3,us-fcc-lms,2026-12-28
+us-v683t,,,,106100,WYCO-LP,192835,US-PA,York,tx,39.99,-76.74,0.1,,,,3,us-fcc-lms,2026-12-28
+us-vgkh1,,,,106300,WLCY,38376,US-PA,Blairsville,tx,40.52,-79.22,2.4,,,,3,us-fcc-lms,2026-12-28
+us-qd2s8,,,,106300,WXMT-FM1,198832,US-PA,Bradford,tx,41.96,-78.65,0.81,,,,3,us-fcc-lms,2026-12-28
+us-bgx7h,,,,106300,WCTL,28774,US-PA,Erie,tx,42.04,-80.06,0.86,,,,3,us-fcc-lms,2026-12-28
+us-skys1,,,,106300,W292ET,143253,US-PA,Lancaster,tx,40.02,-76.34,0.08,,,,3,us-fcc-lms,2026-12-28
+us-bn50e,,,,106300,W292EQ,139237,US-PA,Lehigh Township,tx,40.77,-75.64,0.038,,,,3,us-fcc-lms,2026-12-28
+us-a4945,,,,106300,WDBF-FM,28132,US-PA,Mount Union,tx,40.41,-77.90,0.12,,,,3,us-fcc-lms,2026-12-28
+us-6kknn,,,,106300,W292DH,148658,US-PA,Pittsburgh,tx,40.46,-80.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hc8t0,,,,106300,W292FD,144032,US-PA,Reading,tx,40.35,-75.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-bzc33,,,,106300,WXMT,21195,US-PA,Smethport,tx,41.81,-78.64,1.03,,,,3,us-fcc-lms,2026-12-28
+us-gz1hj,,,,106300,W292FM,201281,US-PA,Uniontown,tx,39.78,-79.70,0.035,,,,3,us-fcc-lms,2026-12-28
+us-zhegj,,,,106500,W293BW,157515,US-PA,Allentown,tx,40.56,-75.44,0.009,,,,3,us-fcc-lms,2026-12-28
+us-8yz6t,,,,106500,W293DF,200480,US-PA,Bedford,tx,40.01,-78.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rv11e,,,,106500,W293DX,139745,US-PA,Bellefonte,tx,40.90,-77.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5h8m7,,,,106500,WCFT-FM,39605,US-PA,Bloomsburg,tx,41.00,-76.50,1.9,,,,3,us-fcc-lms,2026-12-28
+us-tf5py,,,,106500,W293CP,139920,US-PA,Kutztown,tx,40.53,-75.78,0.18,,,,3,us-fcc-lms,2026-12-28
+us-zd3bf,,,,106500,WPPM-LP,191989,US-PA,Philadelphia,tx,39.96,-75.14,0.09,,,,3,us-fcc-lms,2026-12-28
+us-2nsma,,,,106500,WDSN,53580,US-PA,Reynoldsville,tx,41.14,-78.88,6,,,,3,us-fcc-lms,2026-12-28
+us-eec7x,,,,106500,WHII-LP,196893,US-PA,Warminster,tx,40.17,-75.05,0.016,,,,3,us-fcc-lms,2026-12-28
+us-x4qnh,,,,106700,W294AE,66241,US-PA,Altoona,tx,40.49,-78.35,0.01,,,,3,us-fcc-lms,2026-12-28
+us-c8jqg,,,,106700,WAOB-FM,52747,US-PA,Beaver Falls,tx,40.74,-80.30,37,,,,3,us-fcc-lms,2026-12-28
+us-jzhk3,,,,106700,WVLH-LP,194231,US-PA,Coudersport,tx,41.76,-78.02,0.1,,,,3,us-fcc-lms,2026-12-28
+us-x5vh0,,,,106700,W294BQ,157147,US-PA,Easton,tx,40.67,-75.21,0.109,,,,3,us-fcc-lms,2026-12-28
+us-7mq0z,,,,106700,WCDM,64842,US-PA,Hershey,tx,40.17,-76.60,14,,,,3,us-fcc-lms,2026-12-28
+us-99scy,,,,106700,W294BJ,147264,US-PA,Honesdale,tx,41.55,-75.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t812y,,,,106900,W295CR,201551,US-PA,Allentown,tx,40.56,-75.44,0.099,,,,3,us-fcc-lms,2026-12-28
+us-hjra2,,,,106900,W295DN,157251,US-PA,Danville,tx,40.87,-76.81,0.09,,,,3,us-fcc-lms,2026-12-28
+us-055fn,,,,106900,W295CV,201537,US-PA,Hazleton,tx,40.94,-75.97,0.035,,,,3,us-fcc-lms,2026-12-28
+us-vtgt5,,,,106900,WUKL,26522,US-PA,Masontown,tx,39.79,-79.94,0.98,,,,3,us-fcc-lms,2026-12-28
+us-b3xrw,,,,106900,W295AQ,156279,US-PA,Milford,tx,41.34,-74.79,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e7g9z,,,,106900,WVSQ,49266,US-PA,Renovo,tx,41.31,-77.75,0.9,,,,3,us-fcc-lms,2026-12-28
+us-02zze,,,,106900,WEZX,66364,US-PA,Scranton,tx,41.43,-75.75,0.064,,,,3,us-fcc-lms,2026-12-28
+us-b8s2h,,,,107100,W296ED,200530,US-PA,Altoona,tx,40.40,-78.53,0.094,,,,3,us-fcc-lms,2026-12-28
+us-hv7z6,,,,107100,W296BW,142627,US-PA,Erie,tx,42.14,-80.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xd61c,,,,107100,WHJB,72296,US-PA,Greensburg,tx,40.32,-79.66,2.3,,,,3,us-fcc-lms,2026-12-28
+us-y32mz,,,,107100,WLRF,25225,US-PA,Greenville,tx,41.38,-80.41,2.1,,,,3,us-fcc-lms,2026-12-28
+us-bdxnm,,,,107100,W296CD,157218,US-PA,Jonestown,tx,41.08,-76.26,0.2,,,,3,us-fcc-lms,2026-12-28
+us-pb0cx,,,,107100,WKTW-LP,196565,US-PA,Lenhartsville,tx,40.57,-75.90,0.1,,,,3,us-fcc-lms,2026-12-28
+us-spjdv,,,,107100,W296EA,200873,US-PA,Manchester Township,tx,40.03,-76.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4k047,,,,107100,WQJU,9945,US-PA,Mifflintown,tx,40.62,-77.48,0.37,,,,3,us-fcc-lms,2026-12-28
+us-aazmm,,,,107100,W296CL,151079,US-PA,Reading,tx,40.35,-75.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-jkr95,,,,107100,WZBF,40383,US-PA,Ridgebury,tx,41.90,-76.72,3.2,,,,3,us-fcc-lms,2026-12-28
+us-x7ckm,,,,107100,WLIH,24576,US-PA,Whitneyville,tx,41.77,-77.20,3.3,,,,3,us-fcc-lms,2026-12-28
+us-z38xv,,,,107100,W296AP,58718,US-PA,Williamsport,tx,41.21,-76.95,0.01,,,,3,us-fcc-lms,2026-12-28
+us-47xpf,,,,107300,W297CO,200351,US-PA,Carlisle,tx,40.29,-77.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dnsdb,,,,107300,WCOH,17613,US-PA,Du Bois,tx,41.19,-78.69,18.5,,,,3,us-fcc-lms,2026-12-28
+us-83q7w,,,,107300,WXED-LP,192769,US-PA,Ellwood City,tx,40.86,-80.29,0.05,,,,3,us-fcc-lms,2026-12-28
+us-fwntg,,,,107300,W297CL,201592,US-PA,Levittown,tx,40.17,-74.84,0.15,,,,3,us-fcc-lms,2026-12-28
+us-ty78n,,,,107300,WEGH,63893,US-PA,Northumberland,tx,40.79,-76.70,0.9,,,,3,us-fcc-lms,2026-12-28
+us-y500e,,,,107300,W297AD,7929,US-PA,Philadelphia,tx,39.96,-75.19,0.02,,,,3,us-fcc-lms,2026-12-28
+us-frarw,,,,107300,W297BU,157117,US-PA,Pittsburgh,tx,40.45,-79.96,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0eb5g,,,,107300,WHMN-LP,135235,US-PA,Plymouth,tx,41.24,-75.98,0.01,,,,3,us-fcc-lms,2026-12-28
+us-82dbq,,,,107300,W297AF,87498,US-PA,Scranton,tx,41.41,-75.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jkgyp,,,,107300,W297BG,140305,US-PA,Ulster,tx,41.96,-76.55,0.235,,,,3,us-fcc-lms,2026-12-28
+us-0xp1c,,,,107500,WBVE,10069,US-PA,Bedford,tx,40.01,-78.55,0.37,,,,3,us-fcc-lms,2026-12-28
+us-3bgs6,,,,107500,WBYN-FM,71310,US-PA,Boyertown,tx,40.40,-75.65,30,,,,3,us-fcc-lms,2026-12-28
+us-8bft8,,,,107500,W298CM,200914,US-PA,Bradford,tx,41.97,-78.62,0.25,,,,3,us-fcc-lms,2026-12-28
+us-32jsd,,,,107500,W298CW,202563,US-PA,Butler,tx,40.87,-79.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ketnv,,,,107500,W298DH,139763,US-PA,Latrobe,tx,40.39,-79.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6depj,,,,107500,W298CR,200779,US-PA,Mexico,tx,40.57,-77.51,0.21,,,,3,us-fcc-lms,2026-12-28
+us-tp2b6,,,,107500,W298DJ,146389,US-PA,Muncy,tx,41.21,-76.96,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pw2gg,,,,107700,WMES-LP,133803,US-PA,Altoona,tx,40.52,-78.39,0.1,,,,3,us-fcc-lms,2026-12-28
+us-f0rnj,,,,107700,W299CM,200450,US-PA,Athens,tx,42.06,-76.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rrgpe,,,,107700,W299AF,58712,US-PA,Catawissa,tx,40.94,-76.42,0.005,,,,3,us-fcc-lms,2026-12-28
+us-nv416,,,,107700,WRQW,88380,US-PA,Cooperstown,tx,41.49,-79.74,4.5,,,,3,us-fcc-lms,2026-12-28
+us-e7vej,,,,107700,WLGD,19564,US-PA,Dallas,tx,41.32,-75.89,2.35,,,,3,us-fcc-lms,2026-12-28
+us-w5b4g,,,,107700,WGTY,67131,US-PA,Gettysburg,tx,39.86,-76.95,16,,,,3,us-fcc-lms,2026-12-28
+us-99scy,,,,107900,W300DQ,200942,US-PA,Carbondale,tx,41.56,-75.49,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8hzt6,,,,107900,W300BR,158483,US-PA,Du Bois,tx,41.10,-78.76,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c5dya,,,,107900,WBTB-LP,192324,US-PA,Erie,tx,42.08,-80.06,0.1,,,,3,us-fcc-lms,2026-12-28
+us-5qpsw,,,,107900,W300BT,156246,US-PA,Hazleton,tx,40.97,-75.96,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h15me,,,,107900,WDSY-FM,18525,US-PA,Pittsburgh,tx,40.47,-79.99,36,,,,3,us-fcc-lms,2026-12-28
+us-5adfs,,,,107900,WKPA,63546,US-PA,Port Matilda,tx,40.92,-77.97,0.45,,,,3,us-fcc-lms,2026-12-28
+us-e00wg,,,,107900,W300BZ,87062,US-PA,Reading,tx,40.35,-75.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kmb40,,,,107900,WKRF,14643,US-PA,Tobyhanna,tx,41.18,-75.42,0.83,,,,3,us-fcc-lms,2026-12-28
+us-46rd9,,,,107900,W300BX,140301,US-PA,Wellsboro,tx,41.74,-77.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-14jxk,,,,107900,WOTH,3633,US-PA,Williamsport,tx,41.22,-76.96,0.31,,,,3,us-fcc-lms,2026-12-28

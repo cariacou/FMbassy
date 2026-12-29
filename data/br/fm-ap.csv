@@ -1,0 +1,39 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+br-t0s85,,,,87500,ZYS449,rc1648265,BR-AP,Serra do Navio,tx,0.9,-52,0.025,,,,3,br-mcom,2026-12-28
+br-jbqmn,,,,87900,ZYC289,rc46115,BR-AP,Amapá,tx,2.05,-50.79,0.025,,,,3,br-mcom,2026-12-28
+br-em3cv,,,,87900,ZYS455,rc2517838,BR-AP,Calçoene,tx,2.34,-51.61,0.025,,,,3,br-mcom,2026-12-28
+br-6e03h,,,,87900,ZYS445,rc1309771,BR-AP,Cutias,tx,0.99,-50.8,0.025,,,,3,br-mcom,2026-12-28
+br-5mr3b,,,,87900,ZYS442,rc46117,BR-AP,Ferreira Gomes,tx,0.85,-51.18,0.025,,,,3,br-mcom,2026-12-28
+br-gr9zn,,,,87900,ZYS457,rc2698056,BR-AP,Itaubal,tx,0.6,-50.7,0.025,,,,3,br-mcom,2026-12-28
+br-kkeb4,,,,87900,ZYC293,rc46118,BR-AP,Laranjal do Jari,tx,-0.83,-52.51,0.025,,,,3,br-mcom,2026-12-28
+br-1ybvy,,,,87900,ZYS447,rc1504039,BR-AP,Pedra Branca do Amapari,tx,0.78,-51.94,0.025,,,,3,br-mcom,2026-12-28
+br-7vkpv,,,,87900,ZYS460,rc3431377,BR-AP,Porto Grande,tx,0.71,-51.42,0.025,,,,3,br-mcom,2026-12-28
+br-7kv09,,,,87900,ZYS443,rc46119,BR-AP,Pracuúba,tx,1.73,-50.78,0.025,,,,3,br-mcom,2026-12-28
+br-zb0bf,,,,87900,ZYS458,rc3065442,BR-AP,Tartarugalzinho,tx,1.38,-50.99,0.025,,,,3,br-mcom,2026-12-28
+br-znnhm,,,,87900,ZYS454,rc1879183,BR-AP,Tartarugalzinho,tx,1.5,-50.91,0.025,,,,3,br-mcom,2026-12-28
+br-1s8pc,,,,87900,ZYC292,rc46120,BR-AP,Vitória do Jari,tx,-0.93,-52.43,0.025,,,,3,br-mcom,2026-12-28
+br-b3m9x,,,,90900,ZYS453,53819,BR-AP,Macapá,tx,0.05,-51.1,7.222,,,,3,br-mcom,2026-12-28
+br-ynqs1,,,,91900,ZYT301,25640,BR-AP,Oiapoque,tx,3.84,-51.82,4.7086,,,,3,br-mcom,2026-12-28
+br-1mg3s,,,,92300,ZYC290,25646,BR-AP,Santana,tx,-0.02,-51.17,1.0879,,,,3,br-mcom,2026-12-28
+br-yvd77,,,,92700,ZYS461,25623,BR-AP,Amapá,tx,2.05,-50.8,4.5986,,,,3,br-mcom,2026-12-28
+br-8aga1,,,,93300,ZYC288,25629,BR-AP,Macapá,tx,0.03,-51.08,8.4799,,,,3,br-mcom,2026-12-28
+br-d8fv1,,,,93900,ZYS465,25630,BR-AP,Macapá,tx,0.04,-51.07,3.105,,,,3,br-mcom,2026-12-28
+br-e29rv,,,,94500,ZYC287,25631,BR-AP,Macapá,tx,0.05,-51.05,5.16,,,,3,br-mcom,2026-12-28
+br-z2jkp,,,,96900,ZYS464,53820,BR-AP,Macapá,tx,0.04,-51.07,9.8803,,,,3,br-mcom,2026-12-28
+br-72fqq,,,,97900,ZYS450,25628,BR-AP,Laranjal do Jari,tx,-0.84,-52.52,8.0984,,,,3,br-mcom,2026-12-28
+br-917zm,,,,99100,ZYC294,25632,BR-AP,Macapá,tx,0.03,-51.07,9.4439,,,,3,br-mcom,2026-12-28
+br-57w5b,,,,100100,ZYS456,49417,BR-AP,Porto Grande,tx,0.71,-51.41,0.521,,,,3,br-mcom,2026-12-28
+br-mmjkb,,,,100500,,55380,BR-AP,Macapá,tx,0.04,-51.07,5.15,,,,3,br-mcom,2026-12-28
+br-ydt7g,,,,100900,ZYS462,60575,BR-AP,Oiapoque,tx,3.84,-51.83,0.4487,,,,3,br-mcom,2026-12-28
+br-6yw9e,,,,101900,ZYC286,25635,BR-AP,Macapá,tx,0.02,-51.08,1.937,,,,3,br-mcom,2026-12-28
+br-4mxq8,,,,102900,ZYC285,25636,BR-AP,Macapá,tx,0.02,-51.08,4.887,,,,3,br-mcom,2026-12-28
+br-8733v,,,,104300,ZYS467,25645,BR-AP,Santana,tx,-0.06,-51.18,0.3115,,,,3,br-mcom,2026-12-28
+br-7bj1r,,,,104900,ZYC291,25638,BR-AP,Macapá,tx,0.05,-51.05,6.576,,,,3,br-mcom,2026-12-28
+br-6p28d,,,,104900,ZYS452,rc1806042,BR-AP,Oiapoque,tx,3.82,-51.86,0.025,,,,3,br-mcom,2026-12-28
+br-6vqfh,,,,104900,ZYS451,rc1800009,BR-AP,Oiapoque,tx,3.84,-51.83,0.025,,,,3,br-mcom,2026-12-28
+br-1thee,,,,105300,ZYS468,60576,BR-AP,Santana,tx,-0.05,-51.17,2.0143,,,,3,br-mcom,2026-12-28
+br-3mzha,,,,105900,ZYS444,rc1114939,BR-AP,Macapá,tx,-0.1,-51.04,0.025,,,,3,br-mcom,2026-12-28
+br-c9yya,,,,105900,ZYS466,rc3642522,BR-AP,Macapá,tx,0.04,-51.05,0.025,,,,3,br-mcom,2026-12-28
+br-n6nwz,,,,105900,ZYS446,rc1442809,BR-AP,Macapá,tx,0.88,-50.05,0.025,,,,3,br-mcom,2026-12-28
+br-jeqrp,,,,105900,ZYS448,rc1623103,BR-AP,Santana,tx,-0.04,-51.18,0.025,,,,3,br-mcom,2026-12-28
+br-5hw9c,,,,107900,ZYS459,60573,BR-AP,Macapá,tx,0.04,-51.07,10.2235,,,,3,br-mcom,2026-12-28

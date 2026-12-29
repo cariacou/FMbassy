@@ -1,0 +1,11 @@
+id: listed-wikidata
+title: Websites of stations, from Wikidata
+publisher: Wikidata contributors
+url: https://www.wikidata.org/wiki/Property:P856
+kind: open-data
+licence: CC0-1.0
+attribution: Wikidata contributors (CC0)
+terms: CC0. Only the address of the website. As a second source for a network page that was read; and for stations whose own site refuses programs or whose robots.txt gave no answer: those sites were not opened, nothing else was taken from them, confidence 1
+redistribute: yes
+fetched: 2026-12-28
+obtained: program

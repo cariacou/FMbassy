@@ -1,0 +1,437 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-bp3k1,,,,88100,K201AE,13479,US-UT,"Coalville, Etc.",tx,40.85,-111.48,0.115,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,88100,K201BY,69344,US-UT,"Delta, Etc.",tx,39.35,-112.35,0.05,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88100,K201CW,8431,US-UT,Moab,tx,38.53,-109.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xjgm0,,,,88100,KUHU,172928,US-UT,Monticello,tx,37.84,-109.46,0.252,,,,3,us-fcc-lms,2026-12-28
+us-vpc3n,,,,88100,KPGR,1170,US-UT,Pleasant Grove,tx,40.36,-111.73,0.115,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,88100,K201JD,77062,US-UT,Provo,tx,40.09,-111.82,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88100,K201DP,82787,US-UT,St. George,tx,37.06,-113.57,0.14,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,88100,K201CF,69087,US-UT,Ticaboo,tx,37.86,-110.71,0.008,,,,3,us-fcc-lms,2026-12-28
+us-znnzx,,,,88100,KNKL,71394,US-UT,Tremonton,tx,41.90,-112.08,8.6,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,88100,K201IZ,69976,US-UT,Vernal,tx,40.43,-109.50,0.205,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,88300,K202AW,69147,US-UT,Cedar City,tx,37.64,-113.03,0.009,,,,3,us-fcc-lms,2026-12-28
+us-3bbg1,,,,88300,KUXU,173050,US-UT,Monroe,tx,38.39,-112.33,2.5,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,88300,K202AD,69162,US-UT,"Orangeville, Etc.",tx,39.23,-111.15,0.019,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,88300,K202AF,69289,US-UT,"Randolph, Etc.",tx,41.63,-111.12,0.02,,,,3,us-fcc-lms,2026-12-28
+us-7eg4k,,,,88300,KUUB,13481,US-UT,Salt Lake City,tx,40.63,-112.13,3.3,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,88500,K203CA,76881,US-UT,Milford,tx,38.52,-113.29,0.01,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,88500,K203AB,69255,US-UT,Rural Summit County,tx,40.85,-111.48,0.026,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,88500,K203EY,94139,US-UT,St. George,tx,37.06,-113.57,0.18,,,,3,us-fcc-lms,2026-12-28
+us-sh4h8,,,,88500,KUSK,176247,US-UT,Vernal,tx,40.41,-109.59,9,,,,3,us-fcc-lms,2026-12-28
+us-1rcff,,,,88700,KCHG-FM1,759001,US-UT,Cedar City,tx,37.84,-112.85,0.099,,,,3,us-fcc-lms,2026-12-28
+us-806sv,,,,88700,KCHG,174281,US-UT,Cedar City,tx,37.54,-113.07,15,,,,3,us-fcc-lms,2026-12-28
+us-cmct4,,,,88700,KUST,176250,US-UT,Moab,tx,38.53,-109.31,2,,,,3,us-fcc-lms,2026-12-28
+us-bt25n,,,,88700,KUAO,122023,US-UT,North Ogden,tx,41.59,-112.25,73,,,,3,us-fcc-lms,2026-12-28
+us-180ww,,,,88700,K204CO,81415,US-UT,Panguitch,tx,37.82,-112.46,0.01,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,88700,K204BO,69601,US-UT,"Provo, Etc.",tx,40.09,-111.82,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88700,K203CQ,77061,US-UT,Tooele,tx,40.53,-112.30,0.006,,,,3,us-fcc-lms,2026-12-28
+us-w5rt3,,,,88900,KUCU,60705,US-UT,Ephraim,tx,39.32,-111.77,0.38,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,88900,K205FK,69236,US-UT,Price,tx,39.76,-110.99,0.01,,,,3,us-fcc-lms,2026-12-28
+us-806sv,,,,88900,K205GE,69320,US-UT,St. George,tx,37.06,-113.57,0.15,,,,3,us-fcc-lms,2026-12-28
+us-03wc8,,,,89100,KBYU-FM,6825,US-UT,Provo,tx,40.61,-112.16,32,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,89100,K206AM,69586,US-UT,Washington,tx,37.15,-113.88,0.01,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,89300,K207AH,69593,US-UT,"Laketown, Etc.",tx,41.88,-111.27,0.02,,,,3,us-fcc-lms,2026-12-28
+us-zpxfy,,,,89300,K207EM,12356,US-UT,Moab,tx,38.57,-109.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-03wc8,,,,89300,K207FL,6824,US-UT,Payson,tx,40.09,-111.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-180ww,,,,89300,KUSL,173336,US-UT,Richfield,tx,38.39,-112.33,2,,,,3,us-fcc-lms,2026-12-28
+us-ftydc,,,,89300,KUOU,173223,US-UT,Roosevelt,tx,40.54,-109.70,2.5,,,,3,us-fcc-lms,2026-12-28
+us-wdkjd,,,,89500,KADY,768616,US-UT,Beryl Junction,tx,37.69,-113.66,0.1,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,89500,K208AJ,69579,US-UT,Delta,tx,39.35,-112.34,0.009,,,,3,us-fcc-lms,2026-12-28
+us-ah10g,,,,89500,KUSR,85356,US-UT,Logan,tx,41.75,-111.81,0.82,,,,3,us-fcc-lms,2026-12-28
+us-1s13b,,,,89500,KYJM,767889,US-UT,Nephi,tx,39.72,-111.93,0.75,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,89500,K208CS,69595,US-UT,Ogden,tx,41.34,-112.01,0.14,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,89500,K208AG,68998,US-UT,Park City,tx,40.68,-111.52,0.009,,,,3,us-fcc-lms,2026-12-28
+us-180ww,,,,89500,K208CA,69585,US-UT,Parowan,tx,37.84,-112.97,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89700,K209FP,92963,US-UT,Ephraim,tx,39.35,-111.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,89700,K209BG,69095,US-UT,Huntsville,tx,41.34,-111.82,0.01,,,,3,us-fcc-lms,2026-12-28
+us-46c58,,,,89700,KCEU,172526,US-UT,Price,tx,39.61,-110.81,0.44,,,,3,us-fcc-lms,2026-12-28
+us-5g9h6,,,,89700,K209CJ,84118,US-UT,Tooele,tx,40.81,-111.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,89700,K209AJ,69577,US-UT,"Vernal, Etc.",tx,40.35,-109.16,0.019,,,,3,us-fcc-lms,2026-12-28
+us-whr5f,,,,89900,KSGU,768714,US-UT,St. George,tx,36.85,-113.49,6.5,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,89900,K210DU,20504,US-UT,"St. George, Etc.",tx,37.06,-113.57,0.06,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90100,KUER-FM1,124934,US-UT,Alta,tx,40.59,-111.64,0.01,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90100,K211DH,87430,US-UT,"Annabella, Etc.",tx,38.63,-112.06,0.01,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90100,K211CL,76876,US-UT,Beaver,tx,38.45,-112.65,0.01,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90100,K211CK,76878,US-UT,Fillmore,tx,39.04,-112.33,0.009,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90100,K211BB,69370,US-UT,Kanab,tx,37.06,-112.52,0.019,,,,3,us-fcc-lms,2026-12-28
+us-ddn17,,,,90100,KMAE,767771,US-UT,Maeser,tx,40.54,-109.70,0.017,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90100,K211CQ,69130,US-UT,Manila & Dutch John,tx,40.96,-109.42,0.01,,,,3,us-fcc-lms,2026-12-28
+us-pnshw,,,,90100,KZMU,43314,US-UT,Moab,tx,38.53,-109.31,0.4,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90100,KUER-FM2,170892,US-UT,Park City,tx,40.86,-111.48,1,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90100,K211BU,69377,US-UT,Parowan,tx,37.84,-112.97,0.01,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90100,KUER-FM,69171,US-UT,Salt Lake City,tx,40.66,-112.20,0.7,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90100,K211CV,69272,US-UT,"Vernal, Etc.",tx,40.35,-109.16,0.01,,,,3,us-fcc-lms,2026-12-28
+us-yxps0,,,,90300,KLGU,122306,US-UT,St. George,tx,37.06,-113.57,2,,,,3,us-fcc-lms,2026-12-28
+us-2ec6q,,,,90500,KFDJ,177220,US-UT,Glendale,tx,37.27,-112.65,0.45,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90500,K213AA,69364,US-UT,Laketown & Garden Ci,tx,41.88,-111.27,0.019,,,,3,us-fcc-lms,2026-12-28
+us-78j99,,,,90500,KUEU,89301,US-UT,Logan,tx,41.61,-111.95,1.4,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90500,K213EE,79105,US-UT,Rural Emery County,tx,39.17,-110.62,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90500,K213CQ,89166,US-UT,Salt Lake City,tx,40.71,-111.93,0.099,,,,3,us-fcc-lms,2026-12-28
+us-dcbeg,,,,90500,KBJF,174640,US-UT,Saratoga Springs,tx,40.09,-111.82,0.22,,,,3,us-fcc-lms,2026-12-28
+us-4ph8z,,,,90700,KEZB,175866,US-UT,Beaver,tx,38.46,-112.66,0.15,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,90700,K214AJ,69580,US-UT,"Milford, Etc.",tx,38.52,-113.29,0.044,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90700,K214EG,69197,US-UT,Monticello,tx,37.84,-109.46,0.031,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,90700,K214EH,69584,US-UT,"Rockville, Etc.",tx,37.15,-113.03,0.025,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,90900,K215BY,81414,US-UT,Emery County,tx,39.18,-110.61,0.01,,,,3,us-fcc-lms,2026-12-28
+us-1t8t6,,,,90900,KWOT,767052,US-UT,Kanab,tx,36.99,-112.50,1.2,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,90900,K215EL,69029,US-UT,North Moab,tx,38.55,-109.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nd6f2,,,,90900,KRCL-FM1,165237,US-UT,Park City,tx,40.86,-111.48,0.099,,,,3,us-fcc-lms,2026-12-28
+us-nd6f2,,,,90900,KRCL,37766,US-UT,Salt Lake City,tx,40.66,-112.20,25,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,90900,K215CF,82400,US-UT,St. George,tx,37.06,-113.57,0.01,,,,3,us-fcc-lms,2026-12-28
+us-7cfdm,,,,90900,KUKV,767353,US-UT,Vernal,tx,40.43,-109.50,0.86,,,,3,us-fcc-lms,2026-12-28
+us-dmtj5,,,,91100,KSUU,61381,US-UT,Cedar City,tx,37.84,-112.98,7.2,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,91100,K216AD,69599,US-UT,"Randolph, Etc.",tx,41.63,-111.12,0.021,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,91100,K216AC,69305,US-UT,"Tropic, Etc.",tx,37.76,-111.87,0.028,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91100,K202EJ,93021,US-UT,Wellsville,tx,41.61,-111.95,0.019,,,,3,us-fcc-lms,2026-12-28
+us-zyhwt,,,,91300,K217FQ,5177,US-UT,Centerville,tx,40.81,-111.89,0.215,,,,3,us-fcc-lms,2026-12-28
+us-rt7wp,,,,91300,K217CL,63467,US-UT,Provo,tx,40.30,-111.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sscyc,,,,91300,KUTU,173065,US-UT,Santa Clara,tx,37.06,-113.58,0.45,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,91500,K218EM,69392,US-UT,Heber City,tx,40.56,-111.48,0.036,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,91500,KUSU-FM,69597,US-UT,Logan,tx,41.89,-112.07,90,,,,3,us-fcc-lms,2026-12-28
+us-yc2fk,,,,91500,K218AJ,69591,US-UT,"Monroe, Etc.",tx,38.54,-112.07,0.012,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,91500,K218CB,81416,US-UT,Price,tx,39.76,-110.99,0.01,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,91500,K218CT,89883,US-UT,Vernal,tx,40.41,-109.59,0.092,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,91700,K219KR,69208,US-UT,Moab,tx,38.53,-109.33,0.053,,,,3,us-fcc-lms,2026-12-28
+us-44fs3,,,,91700,KOHS,1169,US-UT,Orem,tx,40.30,-111.64,1,,,,3,us-fcc-lms,2026-12-28
+us-v001e,,,,91700,KPCW,13482,US-UT,Park City,tx,40.68,-111.52,1.8,,,,3,us-fcc-lms,2026-12-28
+us-bq0j3,,,,91700,KEYR,176207,US-UT,Richfield,tx,38.39,-112.33,0.85,,,,3,us-fcc-lms,2026-12-28
+us-ybh20,,,,91700,K219LJ,152502,US-UT,Saint George,tx,37.06,-113.57,0.065,,,,3,us-fcc-lms,2026-12-28
+us-wkyd1,,,,91700,KUFR,20716,US-UT,Salt Lake City,tx,40.76,-111.89,0.13,,,,3,us-fcc-lms,2026-12-28
+us-6wy0w,,,,91700,KEYV,176208,US-UT,Vernal,tx,40.54,-109.70,0.91,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91900,K220HI,92437,US-UT,Clarkston,tx,41.90,-111.96,0.0155,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,91900,K220FC,69603,US-UT,Hanksville,tx,38.37,-110.70,0.01,,,,3,us-fcc-lms,2026-12-28
+us-x2h4x,,,,91900,K220AY,13480,US-UT,Heber City,tx,40.53,-111.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,91900,K220GE,69588,US-UT,"Levan, Etc.",tx,39.49,-111.83,0.01,,,,3,us-fcc-lms,2026-12-28
+us-wkyd1,,,,91900,K220EI,20790,US-UT,Ogden,tx,41.16,-112.03,0.17,,,,3,us-fcc-lms,2026-12-28
+us-0hqy4,,,,91900,KEYP,174150,US-UT,Price,tx,39.53,-111.05,2,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,92100,K221FA,83193,US-UT,Brigham City,tx,41.50,-112.00,0.085,,,,3,us-fcc-lms,2026-12-28
+us-ry0sb,,,,92100,KXBN,61386,US-UT,Cedar City,tx,37.65,-113.37,100,,,,3,us-fcc-lms,2026-12-28
+us-gha3n,,,,92100,K221AX,56116,US-UT,Laketown-Garden City,tx,41.88,-111.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,92100,K221AF,52753,US-UT,Marysvale,tx,38.50,-112.21,0.01,,,,3,us-fcc-lms,2026-12-28
+us-ae5vd,,,,92100,K221AH,19490,US-UT,Orangeville,tx,39.21,-111.14,0.022,,,,3,us-fcc-lms,2026-12-28
+us-0wy70,,,,92100,KTCE,43339,US-UT,Payson,tx,40.06,-111.83,0.125,,,,3,us-fcc-lms,2026-12-28
+us-tr6et,,,,92100,K221GK,139660,US-UT,Salt Lake City,tx,40.65,-112.20,0.099,,,,3,us-fcc-lms,2026-12-28
+us-ry0sb,,,,92100,KXBN-FM1,178302,US-UT,St. George,tx,37.06,-113.57,3.1,,,,3,us-fcc-lms,2026-12-28
+us-z72ya,,,,92100,K221DL,14175,US-UT,"Teasdale, Etc.",tx,38.28,-111.51,0.01,,,,3,us-fcc-lms,2026-12-28
+us-dbazw,,,,92300,K222CM,53498,US-UT,Heber City,tx,40.56,-111.48,0.05,,,,3,us-fcc-lms,2026-12-28
+us-fhjep,,,,92300,KBLU-LP,194269,US-UT,Logan,tx,41.75,-111.81,0.096,,,,3,us-fcc-lms,2026-12-28
+us-jxqne,,,,92500,KXQX,762488,US-UT,Big Water,tx,37.01,-111.68,3.2,,,,3,us-fcc-lms,2026-12-28
+us-3qn43,,,,92500,K223CN,40851,US-UT,Cedar City,tx,37.84,-112.98,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dvvnt,,,,92500,KCUA,13483,US-UT,Maeser,tx,40.54,-109.70,0.84,,,,3,us-fcc-lms,2026-12-28
+us-s2gy9,,,,92500,KUUU,37876,US-UT,South Jordan,tx,40.66,-112.20,3.7,,,,3,us-fcc-lms,2026-12-28
+us-mjzcz,,,,92700,K224ES,140907,US-UT,Beaver,tx,38.46,-112.66,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2h3xs,,,,92700,KBDX,89048,US-UT,Blanding,tx,37.80,-109.43,0.6,,,,3,us-fcc-lms,2026-12-28
+us-wq3gb,,,,92700,KKNB-LP,196641,US-UT,Kanab,tx,37.01,-112.53,0.089,,,,3,us-fcc-lms,2026-12-28
+us-hs7b7,,,,92700,K224BR,35625,US-UT,"Park City, Etc.",tx,40.68,-111.52,0.016,,,,3,us-fcc-lms,2026-12-28
+us-ybseg,,,,92700,K257AY,56110,US-UT,Randolph-Woodruff,tx,41.63,-111.13,0.01,,,,3,us-fcc-lms,2026-12-28
+us-79r0n,,,,92900,K225AP,154735,US-UT,Heber City,tx,40.50,-111.45,0.09,,,,3,us-fcc-lms,2026-12-28
+us-gha3n,,,,92900,KBLQ-FM,63832,US-UT,Logan,tx,41.87,-111.81,100,,,,3,us-fcc-lms,2026-12-28
+us-vv2w9,,,,92900,KPUT,190404,US-UT,Mona,tx,39.85,-111.71,1.5,,,,3,us-fcc-lms,2026-12-28
+us-qwgdz,,,,92900,KOUO-LP,196649,US-UT,Orderville,tx,37.28,-112.63,0.08,,,,3,us-fcc-lms,2026-12-28
+us-gha3n,,,,92900,KBLQ-FM1,123319,US-UT,Tremonton,tx,41.75,-112.23,11.4,,,,3,us-fcc-lms,2026-12-28
+us-jwxsp,,,,93100,K226CM,201596,US-UT,Cedar City,tx,37.64,-113.03,0.11,,,,3,us-fcc-lms,2026-12-28
+us-p9895,,,,93100,KXUT,36340,US-UT,Orderville,tx,37.30,-112.85,17,,,,3,us-fcc-lms,2026-12-28
+us-32nkd,,,,93100,K226BQ,86757,US-UT,St. George,tx,37.06,-113.57,0.099,,,,3,us-fcc-lms,2026-12-28
+us-xq6wr,,,,93300,K227CO,143532,US-UT,Logan,tx,41.81,-111.79,0.099,,,,3,us-fcc-lms,2026-12-28
+us-16jgd,,,,93300,K227DB,140409,US-UT,Manti,tx,39.32,-111.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kajka,,,,93300,KUBL-FM,11238,US-UT,Salt Lake City,tx,40.66,-112.20,21,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,93500,K228CS,19741,US-UT,Escalante,tx,37.79,-111.60,0.043,,,,3,us-fcc-lms,2026-12-28
+us-p189n,,,,93500,K228EP,144752,US-UT,Laketown,tx,41.88,-111.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bn8jy,,,,93500,K228FR,201468,US-UT,Roosevelt,tx,40.54,-109.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bxbnq,,,,93500,KADD-FM6,790675,US-UT,St George,tx,37.06,-113.57,2.5,,,,3,us-fcc-lms,2026-12-28
+us-c3ycp,,,,93500,KADD-FM8,791481,US-UT,St George,tx,37.08,-113.61,2.5,,,,3,us-fcc-lms,2026-12-28
+us-79r0n,,,,93700,KKUT-FM1,121230,US-UT,Heber City,tx,40.50,-111.45,1.05,,,,3,us-fcc-lms,2026-12-28
+us-kqdga,,,,93700,K229AT,144664,US-UT,Monticello,tx,37.87,-109.39,0.034,,,,3,us-fcc-lms,2026-12-28
+us-79r0n,,,,93700,KKUT,41895,US-UT,Mount Pleasant,tx,39.85,-111.71,48,,,,3,us-fcc-lms,2026-12-28
+us-54d34,,,,93900,KUQU,170181,US-UT,Enoch,tx,37.06,-113.57,0.05,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,93900,K230AY,61232,US-UT,Green River,tx,38.98,-110.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tjqs6,,,,93900,K288BU,56109,US-UT,Randolph-Woodruff,tx,41.63,-111.13,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ybseg,,,,94100,KODJ,48916,US-UT,Salt Lake City,tx,40.66,-112.20,21.5,,,,3,us-fcc-lms,2026-12-28
+us-zyhwt,,,,94100,K231CD,141358,US-UT,Smithfield,tx,41.81,-111.79,0.02,,,,3,us-fcc-lms,2026-12-28
+us-h8w57,,,,94100,K258DS,58260,US-UT,St. George,tx,36.85,-113.49,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qdpep,,,,94300,K232AR,59476,US-UT,Moab,tx,38.53,-109.33,0.0104,,,,3,us-fcc-lms,2026-12-28
+us-hh4am,,,,94300,K232AF,38365,US-UT,Orderville,tx,37.28,-112.63,0.003,,,,3,us-fcc-lms,2026-12-28
+us-vf155,,,,94300,KXRQ,83548,US-UT,Roosevelt,tx,40.52,-109.71,17.5,,,,3,us-fcc-lms,2026-12-28
+us-4k5me,,,,94500,K233DV,202892,US-UT,Draper,tx,40.64,-112.06,0.099,,,,3,us-fcc-lms,2026-12-28
+us-c0znz,,,,94500,K233DP,201520,US-UT,Heber City,tx,40.50,-111.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tjqs6,,,,94500,KVFX,55458,US-UT,Logan,tx,41.90,-111.96,94,,,,3,us-fcc-lms,2026-12-28
+us-t6nd3,,,,94500,KLGL-FM1,191042,US-UT,Nephi,tx,39.72,-111.93,0.5,,,,3,us-fcc-lms,2026-12-28
+us-q55m1,,,,94500,K233DI,59029,US-UT,Provo,tx,40.28,-111.94,0.15,,,,3,us-fcc-lms,2026-12-28
+us-t6nd3,,,,94500,KLGL,181075,US-UT,Salina,tx,39.32,-111.77,66,,,,3,us-fcc-lms,2026-12-28
+us-180ww,,,,94500,K233AF,69604,US-UT,Teasdale,tx,38.28,-111.51,0.01,,,,3,us-fcc-lms,2026-12-28
+us-tjqs6,,,,94500,KVFX-FM1,123318,US-UT,Tremonton,tx,41.75,-112.23,11.4,,,,3,us-fcc-lms,2026-12-28
+us-ddnjb,,,,94900,KCIN,35392,US-UT,Cedar City,tx,37.65,-113.37,100,,,,3,us-fcc-lms,2026-12-28
+us-x9x8m,,,,94900,KVWJ-LP,192651,US-UT,Hyrum,tx,41.63,-111.80,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rspr3,,,,94900,KENZ,6545,US-UT,Provo,tx,40.28,-111.94,48,,,,3,us-fcc-lms,2026-12-28
+us-00s21,,,,94900,KCIN-FM1,796989,US-UT,St. George,tx,37.06,-113.57,3.1,,,,3,us-fcc-lms,2026-12-28
+us-rspr3,,,,94900,KENZ-FM2,162065,US-UT,Tooele,tx,40.63,-112.57,4.6,,,,3,us-fcc-lms,2026-12-28
+us-bm8b3,,,,95100,K236BE,139681,US-UT,Manti,tx,39.32,-111.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-na3t3,,,,95100,K236CB,146450,US-UT,Tremonton,tx,41.75,-112.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hh4am,,,,95300,K237AD,19742,US-UT,Escalante,tx,37.94,-111.73,0.023,,,,3,us-fcc-lms,2026-12-28
+us-ybseg,,,,95300,K237HH,56108,US-UT,Laketown-Garden City,tx,41.88,-111.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ybseg,,,,95300,K237AG,52759,US-UT,Marysvale,tx,38.50,-112.21,0.01,,,,3,us-fcc-lms,2026-12-28
+us-dbazw,,,,95300,K237AL,53499,US-UT,"Park City, Etc.",tx,40.68,-111.52,0.016,,,,3,us-fcc-lms,2026-12-28
+us-c2c05,,,,95300,K237FG,88622,US-UT,Pleasant Grove,tx,40.46,-112.17,0.22,,,,3,us-fcc-lms,2026-12-28
+us-21774,,,,95300,K237GA,157333,US-UT,St. George,tx,37.06,-113.57,0.125,,,,3,us-fcc-lms,2026-12-28
+us-c81bm,,,,95300,K237AE,14160,US-UT,Teasdale-Torrey,tx,38.28,-111.51,0.036,,,,3,us-fcc-lms,2026-12-28
+us-qw504,,,,95300,KRPX,164148,US-UT,Wellington,tx,39.61,-110.81,6,,,,3,us-fcc-lms,2026-12-28
+us-fzers,,,,95500,KXEU,164261,US-UT,Ballard,tx,40.36,-109.85,0.89,,,,3,us-fcc-lms,2026-12-28
+us-h8w57,,,,95500,K238BO,155010,US-UT,Cedar City,tx,37.64,-113.03,0.099,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,95500,K238AS,70922,US-UT,Heber City,tx,40.56,-111.48,0.218,,,,3,us-fcc-lms,2026-12-28
+us-zyhwt,,,,95500,KYFO-FM,5176,US-UT,Ogden,tx,41.25,-112.24,100,,,,3,us-fcc-lms,2026-12-28
+us-rt7wp,,,,95500,K238CE,156665,US-UT,Payson,tx,40.09,-111.82,0.05,,,,3,us-fcc-lms,2026-12-28
+us-zyhwt,,,,95500,KYFO-FM1,171187,US-UT,Salt Lake City,tx,40.81,-111.89,0.007,,,,3,us-fcc-lms,2026-12-28
+us-c81bm,,,,95700,KUTC,65377,US-UT,Gunnison,tx,39.32,-111.77,3,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,95900,K240DQ,19496,US-UT,Orangeville,tx,39.21,-111.14,0.022,,,,3,us-fcc-lms,2026-12-28
+us-c6frg,,,,95900,K240EP,156427,US-UT,Provo,tx,40.28,-111.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yptkr,,,,95900,KZHK,40519,US-UT,St. George,tx,36.85,-113.49,70,,,,3,us-fcc-lms,2026-12-28
+us-3y8fg,,,,95900,KLZX-FM1,163417,US-UT,Tremonton,tx,41.75,-112.23,5,,,,3,us-fcc-lms,2026-12-28
+us-03wc8,,,,96100,K241BV,141931,US-UT,Milford,tx,38.52,-113.29,0.01,,,,3,us-fcc-lms,2026-12-28
+us-c6frg,,,,96300,KXRK-FM1,161761,US-UT,Park City,tx,40.85,-111.48,1.1,,,,3,us-fcc-lms,2026-12-28
+us-c6frg,,,,96300,KXRK,406,US-UT,Provo,tx,40.66,-112.20,0.6,,,,3,us-fcc-lms,2026-12-28
+us-nythj,,,,96300,K242BJ,23195,US-UT,"Rural Garfield, Etc.",tx,38.54,-112.06,0.01,,,,3,us-fcc-lms,2026-12-28
+us-81kw3,,,,96300,K242BV,158438,US-UT,St. George,tx,37.06,-113.57,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cqcd1,,,,96500,K243AG,29189,US-UT,Parowan,tx,37.84,-112.97,0.07,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,96700,K244AE,8756,US-UT,Helper,tx,39.68,-110.84,0.057,,,,3,us-fcc-lms,2026-12-28
+us-phg29,,,,96700,KUTN,89181,US-UT,Levan,tx,39.66,-111.85,7,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,96700,K244DD,38357,US-UT,"Orderville, Etc.",tx,37.28,-112.63,0.053,,,,3,us-fcc-lms,2026-12-28
+us-c81bm,,,,96700,K244DC,51444,US-UT,Panguitch,tx,37.82,-112.46,0.048,,,,3,us-fcc-lms,2026-12-28
+us-nd6f2,,,,96700,K244EN,37764,US-UT,Park City,tx,40.68,-111.52,0.099,,,,3,us-fcc-lms,2026-12-28
+us-hs7b7,,,,96700,K244AO,56114,US-UT,Randolph-Woodruff,tx,41.63,-111.12,0.012,,,,3,us-fcc-lms,2026-12-28
+us-ddnjb,,,,96700,K244CR,23199,US-UT,Rural Garfield Count,tx,37.76,-111.87,0.017,,,,3,us-fcc-lms,2026-12-28
+us-79r0n,,,,96700,K244DH,21617,US-UT,Saratoga Springs,tx,40.28,-111.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x96cf,,,,96700,KKEX-FM1,123317,US-UT,Tremonton,tx,41.75,-112.23,11.5,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,96700,K244BB,19488,US-UT,West Emery County,tx,39.21,-111.14,0.1,,,,3,us-fcc-lms,2026-12-28
+us-h8w57,,,,96900,K245BF,147973,US-UT,Cedar City,tx,37.64,-113.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wbkdt,,,,97100,KCYN,72729,US-UT,Moab,tx,38.53,-109.29,29,,,,3,us-fcc-lms,2026-12-28
+us-jqjy4,,,,97100,KZHT,63820,US-UT,Salt Lake City,tx,40.66,-112.20,20.5,,,,3,us-fcc-lms,2026-12-28
+us-g0bck,,,,97100,K246CX,201569,US-UT,St. George,tx,36.85,-113.49,0.25,,,,3,us-fcc-lms,2026-12-28
+us-msf1z,,,,97300,K247CG,144800,US-UT,Amalga,tx,41.87,-111.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-180ww,,,,97300,K247AG,85690,US-UT,Cedar City,tx,37.64,-113.03,0.01,,,,3,us-fcc-lms,2026-12-28
+us-ybseg,,,,97300,K247BD,23228,US-UT,"Rural Garfield, Etc.",tx,38.54,-112.07,0.01,,,,3,us-fcc-lms,2026-12-28
+us-grdpz,,,,97300,KTQZ-LP,787772,US-UT,Toquerville,tx,37.22,-113.28,0.1,,,,3,us-fcc-lms,2026-12-28
+us-7gyan,,,,97500,KZNS-FM5,164756,US-UT,Bountiful,tx,40.83,-111.87,2.2,,,,3,us-fcc-lms,2026-12-28
+us-7gyan,,,,97500,KZNS-FM,87974,US-UT,Coalville,tx,40.87,-111.00,89,,,,3,us-fcc-lms,2026-12-28
+us-pw0fg,,,,97500,K248AJ,53618,US-UT,Monticello,tx,37.87,-109.39,0.034,,,,3,us-fcc-lms,2026-12-28
+us-7gyan,,,,97500,KZNS-FM6,164755,US-UT,Ogden,tx,41.34,-112.01,0.5,,,,3,us-fcc-lms,2026-12-28
+us-7gyan,,,,97500,KZNS-FM3,164758,US-UT,Provo,tx,40.25,-111.63,1.75,,,,3,us-fcc-lms,2026-12-28
+us-7gyan,,,,97500,KZNS-FM4,164757,US-UT,Salt Lake City,tx,40.81,-111.89,2.1,,,,3,us-fcc-lms,2026-12-28
+us-hh4am,,,,97700,KWUT-FM2,137373,US-UT,Beaver,tx,38.26,-112.62,0.3,,,,3,us-fcc-lms,2026-12-28
+us-hh4am,,,,97700,KWUT,72224,US-UT,Elsinore,tx,38.39,-112.33,33,,,,3,us-fcc-lms,2026-12-28
+us-ae5vd,,,,97700,K249DA,19494,US-UT,Orangeville,tx,39.21,-111.14,0.048,,,,3,us-fcc-lms,2026-12-28
+us-3hnrk,,,,97700,K249EQ,61382,US-UT,St. George,tx,37.06,-113.57,0.075,,,,3,us-fcc-lms,2026-12-28
+us-4tbqj,,,,97900,KBZN,8690,US-UT,Ogden,tx,40.66,-112.20,21.5,,,,3,us-fcc-lms,2026-12-28
+us-4tbqj,,,,97900,KBZN-FM1,76793,US-UT,Park City,tx,40.85,-111.48,0.85,,,,3,us-fcc-lms,2026-12-28
+us-cqcd1,,,,98100,KREC,6784,US-UT,Brian Head,tx,37.65,-113.37,100,,,,3,us-fcc-lms,2026-12-28
+us-zvers,,,,98100,KREC-FM1,796990,US-UT,Brian Head,tx,37.06,-113.57,3.1,,,,3,us-fcc-lms,2026-12-28
+us-t6nd3,,,,98100,K251AQ,41896,US-UT,Elsinore,tx,38.63,-112.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-86yq9,,,,98100,K251BV,140453,US-UT,Nephi,tx,39.73,-111.94,0.015,,,,3,us-fcc-lms,2026-12-28
+us-znnzx,,,,98300,K252EH,155025,US-UT,Park City,tx,40.68,-111.52,0.034,,,,3,us-fcc-lms,2026-12-28
+us-qdpep,,,,98300,KARB,18390,US-UT,Price,tx,39.61,-110.81,7,,,,3,us-fcc-lms,2026-12-28
+us-g61se,,,,98300,K252DB,67255,US-UT,Provo,tx,40.06,-111.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xss6s,,,,98300,K252DI,78152,US-UT,Salt Lake City,tx,40.81,-111.89,0.16,,,,3,us-fcc-lms,2026-12-28
+us-6kbdn,,,,98300,K252EL,146355,US-UT,Tremonton,tx,41.75,-112.23,0.18,,,,3,us-fcc-lms,2026-12-28
+us-h8w57,,,,98500,K253BU,155015,US-UT,Cedar City,tx,37.64,-113.37,0.1,,,,3,us-fcc-lms,2026-12-28
+us-hh4am,,,,98500,K253BX,139668,US-UT,Fillmore,tx,38.87,-112.23,0.092,,,,3,us-fcc-lms,2026-12-28
+us-54205,,,,98500,KIFX,20023,US-UT,Naples,tx,40.54,-109.70,3.2,,,,3,us-fcc-lms,2026-12-28
+us-cqcd1,,,,98500,K253BB,6785,US-UT,St. George,tx,37.06,-113.58,0.09,,,,3,us-fcc-lms,2026-12-28
+us-37kw7,,,,98700,K254CT,140638,US-UT,Gunnison,tx,39.32,-111.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yptkr,,,,98700,K254BX,140889,US-UT,Milford,tx,38.52,-113.28,0.01,,,,3,us-fcc-lms,2026-12-28
+us-dbazw,,,,98700,KBEE,53497,US-UT,Salt Lake City,tx,40.61,-112.16,40,,,,3,us-fcc-lms,2026-12-28
+us-g7yvj,,,,98900,KRQX-FM,78999,US-UT,Hurricane,tx,36.85,-113.49,14.5,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,98900,K255CQ,156788,US-UT,Moab,tx,38.59,-109.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r8khe,,,,98900,K255AD,23184,US-UT,"Rural Garfield, Etc.",tx,38.54,-112.07,0.01,,,,3,us-fcc-lms,2026-12-28
+us-a371w,,,,98900,K255DO,146395,US-UT,Tremonton,tx,41.75,-112.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hh4am,,,,99100,K256CD,140872,US-UT,Cedar City,tx,37.64,-113.03,0.01,,,,3,us-fcc-lms,2026-12-28
+us-1wvmk,,,,99100,KMGR,72769,US-UT,Nephi,tx,39.73,-111.94,0.64,,,,3,us-fcc-lms,2026-12-28
+us-x96cf,,,,99100,K256BB,157646,US-UT,North Ogden,tx,41.34,-112.01,0.024,,,,3,us-fcc-lms,2026-12-28
+us-a7yzd,,,,99100,K256AE,6544,US-UT,Salt Lake City,tx,40.76,-111.85,0.235,,,,3,us-fcc-lms,2026-12-28
+us-ddnjb,,,,99300,K257AG,51452,US-UT,Panguitch,tx,38.00,-112.48,0.078,,,,3,us-fcc-lms,2026-12-28
+us-86yq9,,,,99300,K257AZ,59037,US-UT,Richfield,tx,38.63,-112.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ybseg,,,,99300,K257AC,14178,US-UT,Teasdale-Torrey,tx,38.28,-111.51,0.036,,,,3,us-fcc-lms,2026-12-28
+us-t6nd3,,,,99300,K257DL,23187,US-UT,Ticaboo,tx,37.86,-110.71,0.008,,,,3,us-fcc-lms,2026-12-28
+us-nfgzk,,,,99500,KJMY,6543,US-UT,Bountiful,tx,40.61,-112.16,5,,,,3,us-fcc-lms,2026-12-28
+us-fm4wa,,,,99500,KUNY,762385,US-UT,Paragonah,tx,37.84,-112.98,20.5,,,,3,us-fcc-lms,2026-12-28
+us-86yq9,,,,99700,K259AR,59031,US-UT,"Fillmore, Etc.",tx,38.87,-112.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tjqs6,,,,99700,K259DF,56111,US-UT,Laketown-Garden City,tx,41.88,-111.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kkrzr,,,,99900,KPVO,190393,US-UT,Fountain Green,tx,39.63,-111.66,0.11,,,,3,us-fcc-lms,2026-12-28
+us-ddpsw,,,,99900,K260DC,156605,US-UT,North Salt Lake,tx,41.26,-112.24,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gh8sr,,,,99900,K260DS,202665,US-UT,Provo,tx,40.28,-111.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8nb2y,,,,99900,KUAA-LP,195081,US-UT,Salt Lake City,tx,40.76,-111.89,0.1,,,,3,us-fcc-lms,2026-12-28
+us-119g7,,,,99900,KONY,18140,US-UT,St. George,tx,36.85,-113.49,89,,,,3,us-fcc-lms,2026-12-28
+us-56z6c,,,,100100,KWSA,15528,US-UT,Price,tx,39.54,-110.82,3,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,100100,K261CL,85724,US-UT,Roosevelt,tx,40.32,-110.16,0.091,,,,3,us-fcc-lms,2026-12-28
+us-t6nd3,,,,100100,K261BP,59041,US-UT,"Rural Piute, Etc.",tx,38.54,-112.07,0.076,,,,3,us-fcc-lms,2026-12-28
+us-03wc8,,,,100300,K262BM,141827,US-UT,Cedar City,tx,37.64,-113.03,0.01,,,,3,us-fcc-lms,2026-12-28
+us-qw504,,,,100300,K262BO,139963,US-UT,Moab,tx,38.53,-109.33,0.01,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,100300,KSFI-FM1,170405,US-UT,Park City,tx,40.68,-111.52,0.05,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,100300,KSFI,60452,US-UT,Salt Lake City,tx,40.66,-112.20,21.5,,,,3,us-fcc-lms,2026-12-28
+us-8egfr,,,,100300,KQUT-LP,124360,US-UT,St. George,tx,37.06,-113.57,0.02,,,,3,us-fcc-lms,2026-12-28
+us-86yq9,,,,100500,KMXD,164258,US-UT,Monroe,tx,38.38,-112.39,3.9,,,,3,us-fcc-lms,2026-12-28
+us-acr7y,,,,100700,KYMV-FM3,166357,US-UT,Bountiful,tx,40.83,-111.87,2.15,,,,3,us-fcc-lms,2026-12-28
+us-acr7y,,,,100700,KYMV-FM5,166358,US-UT,North Salt Lake,tx,40.84,-111.92,0.5,,,,3,us-fcc-lms,2026-12-28
+us-acr7y,,,,100700,KYMV-FM4,166356,US-UT,Ogden,tx,41.34,-112.01,0.425,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,100700,K264BK,38352,US-UT,"Orderville, Etc.",tx,37.27,-112.63,0.009,,,,3,us-fcc-lms,2026-12-28
+us-acr7y,,,,100700,KYMV-FM1,166363,US-UT,Provo,tx,40.25,-111.63,1.75,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,100700,K264DH,69275,US-UT,Saint George,tx,37.06,-113.57,0.25,,,,3,us-fcc-lms,2026-12-28
+us-acr7y,,,,100700,KYMV-FM2,166359,US-UT,Salt Lake City,tx,40.81,-111.89,2.05,,,,3,us-fcc-lms,2026-12-28
+us-70mef,,,,100700,K264CT,201450,US-UT,Santa Clara,tx,37.29,-113.28,0.25,,,,3,us-fcc-lms,2026-12-28
+us-acr7y,,,,100700,KYMV,81867,US-UT,Woodruff,tx,40.87,-111.00,88,,,,3,us-fcc-lms,2026-12-28
+us-bm8b3,,,,100900,K265FM,139646,US-UT,Nephi,tx,39.73,-111.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y47c9,,,,100900,K265FA,157245,US-UT,Richmond,tx,41.87,-111.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h8w57,,,,101100,K266BR,25894,US-UT,Cedar City,tx,37.64,-113.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cckkb,,,,101100,K266BF,138534,US-UT,Green River,tx,38.98,-110.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p2yfc,,,,101100,K266CN,202921,US-UT,Marysvale,tx,38.39,-112.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-38m70,,,,101100,KBER,10779,US-UT,Ogden,tx,40.66,-112.20,21,,,,3,us-fcc-lms,2026-12-28
+us-p6g5m,,,,101100,KFUR-LP,123829,US-UT,St. George,tx,37.06,-113.57,0.02,,,,3,us-fcc-lms,2026-12-28
+us-gz9e8,,,,101300,K267AU,157322,US-UT,Wellsville,tx,41.55,-111.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qk02q,,,,101500,KNAH-FM6,137910,US-UT,Bountiful,tx,40.83,-111.87,1.2,,,,3,us-fcc-lms,2026-12-28
+us-e8g4w,,,,101500,KCLS,55461,US-UT,Leeds,tx,36.85,-113.49,40,,,,3,us-fcc-lms,2026-12-28
+us-2h3xs,,,,101500,K268AV,156369,US-UT,Moab,tx,38.57,-109.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qk02q,,,,101500,KNAH-FM10,165020,US-UT,North Salt Lake,tx,40.84,-111.92,0.5,,,,3,us-fcc-lms,2026-12-28
+us-qk02q,,,,101500,KNAH,89255,US-UT,Oakley,tx,40.87,-111.00,89,,,,3,us-fcc-lms,2026-12-28
+us-qk02q,,,,101500,KNAH-FM1,137268,US-UT,Ogden,tx,41.34,-112.01,0.5,,,,3,us-fcc-lms,2026-12-28
+us-qk02q,,,,101500,KNAH-FM7,161762,US-UT,Park City,tx,40.85,-111.48,3,,,,3,us-fcc-lms,2026-12-28
+us-qk02q,,,,101500,KNAH-FM5,137741,US-UT,Provo,tx,40.25,-111.63,1.75,,,,3,us-fcc-lms,2026-12-28
+us-qk02q,,,,101500,KNAH-FM3,137538,US-UT,Salt Lake City,tx,40.81,-111.89,2.1,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,101700,K269BP,69310,US-UT,"Monroe, Etc.",tx,38.54,-112.07,0.012,,,,3,us-fcc-lms,2026-12-28
+us-hh4am,,,,101700,K269GH,140501,US-UT,Nephi,tx,39.73,-111.94,0.015,,,,3,us-fcc-lms,2026-12-28
+us-ybseg,,,,101700,K269AA,19495,US-UT,Orangeville,tx,39.21,-111.14,0.22,,,,3,us-fcc-lms,2026-12-28
+us-t6nd3,,,,101700,K269DQ,33314,US-UT,"Orderville, Etc.",tx,37.28,-112.63,0.026,,,,3,us-fcc-lms,2026-12-28
+us-hh4am,,,,101900,K270BX,140885,US-UT,Milford,tx,38.52,-113.28,0.01,,,,3,us-fcc-lms,2026-12-28
+us-djw1b,,,,101900,KHTB,2444,US-UT,Ogden,tx,40.66,-112.20,21,,,,3,us-fcc-lms,2026-12-28
+us-e8p03,,,,101900,K270BV,60456,US-UT,St. George,tx,36.85,-113.49,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t6nd3,,,,102100,K271DB,139649,US-UT,Fillmore,tx,38.87,-112.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cckkb,,,,102100,K271BG,72432,US-UT,Moab,tx,38.53,-109.33,0.089,,,,3,us-fcc-lms,2026-12-28
+us-p189n,,,,102100,K271BI,157293,US-UT,Wellsville,tx,41.55,-111.94,0.21,,,,3,us-fcc-lms,2026-12-28
+us-hgbv4,,,,102300,KDUT-FM1,122076,US-UT,Bountiful,tx,40.83,-111.87,0.099,,,,3,us-fcc-lms,2026-12-28
+us-peqmh,,,,102300,KUTQ,166049,US-UT,La Verkin,tx,37.15,-113.88,13.5,,,,3,us-fcc-lms,2026-12-28
+us-hgbv4,,,,102300,KDUT-FM3,123370,US-UT,Ogden,tx,41.34,-112.01,0.6,,,,3,us-fcc-lms,2026-12-28
+us-c81bm,,,,102300,K272BJ,33312,US-UT,Orderville,tx,37.28,-112.63,0.006,,,,3,us-fcc-lms,2026-12-28
+us-ry0sb,,,,102300,K272BA,51448,US-UT,Panguitch,tx,37.82,-112.46,0.057,,,,3,us-fcc-lms,2026-12-28
+us-hgbv4,,,,102300,KDUT-FM5,131424,US-UT,Provo,tx,40.30,-111.64,0.099,,,,3,us-fcc-lms,2026-12-28
+us-hgbv4,,,,102300,KDUT,88272,US-UT,Randolph,tx,40.87,-111.00,89,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,102300,K272EG,156498,US-UT,Rural San Juan Count,tx,37.27,-109.56,0.01,,,,3,us-fcc-lms,2026-12-28
+us-hgbv4,,,,102300,KDUT-FM2,122078,US-UT,Salt Lake City,tx,40.81,-111.89,0.099,,,,3,us-fcc-lms,2026-12-28
+us-t6nd3,,,,102300,K272CI,59036,US-UT,"Wayne County, Etc.",tx,38.28,-111.51,0.12,,,,3,us-fcc-lms,2026-12-28
+us-9gh35,,,,102500,K273CL,140509,US-UT,Beaver,tx,38.46,-112.66,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zpxfy,,,,102500,K273BT,12358,US-UT,Price,tx,39.18,-110.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p189n,,,,102500,K273CY,146317,US-UT,Smithfield,tx,41.90,-111.96,0.084,,,,3,us-fcc-lms,2026-12-28
+us-c9ze4,,,,102700,K274DI,145194,US-UT,Cedar City,tx,37.84,-112.98,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r637n,,,,102700,K274CZ,139685,US-UT,Ephraim,tx,39.32,-111.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qw504,,,,102700,K274BU,144972,US-UT,Green River,tx,38.98,-110.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nj3ph,,,,102700,K274AH,52767,US-UT,Junction,tx,38.21,-112.24,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rz0j4,,,,102700,KSL-FM,54156,US-UT,Midvale,tx,40.66,-112.20,21.5,,,,3,us-fcc-lms,2026-12-28
+us-70mef,,,,102700,K274CQ,143400,US-UT,St. George,tx,37.06,-113.57,0.099,,,,3,us-fcc-lms,2026-12-28
+us-hh4am,,,,102900,K275BZ,140883,US-UT,Milford,tx,38.52,-113.28,0.01,,,,3,us-fcc-lms,2026-12-28
+us-6k838,,,,102900,KCUT-LP,197158,US-UT,Moab,tx,38.57,-109.55,0.1,,,,3,us-fcc-lms,2026-12-28
+us-2w7pp,,,,102900,K275AV,157279,US-UT,Wellsville,tx,41.55,-111.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b09mw,,,,103100,KLO-FM9,161877,US-UT,Bountiful,tx,40.83,-111.87,2.5,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,103100,K276DK,23222,US-UT,"Bryce Canyon Area, E",tx,37.76,-111.87,0.017,,,,3,us-fcc-lms,2026-12-28
+us-b09mw,,,,103100,KLO-FM,88483,US-UT,Coalville,tx,40.87,-111.00,89,,,,3,us-fcc-lms,2026-12-28
+us-q36v2,,,,103100,KURR,164147,US-UT,Hildale,tx,36.85,-113.49,100,,,,3,us-fcc-lms,2026-12-28
+us-b09mw,,,,103100,KLO-FM2,161878,US-UT,Ogden,tx,41.34,-112.01,0.5,,,,3,us-fcc-lms,2026-12-28
+us-t6nd3,,,,103100,K276CU,59039,US-UT,Panguitch,tx,37.82,-112.46,0.071,,,,3,us-fcc-lms,2026-12-28
+us-b09mw,,,,103100,KLO-FM8,161876,US-UT,Park City,tx,40.85,-111.48,3,,,,3,us-fcc-lms,2026-12-28
+us-b09mw,,,,103100,KLO-FM6,161874,US-UT,Provo,tx,40.25,-111.63,1.75,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,103100,K276AT,59766,US-UT,Richfield & Monroe,tx,38.63,-112.06,0.054,,,,3,us-fcc-lms,2026-12-28
+us-b09mw,,,,103100,KLO-FM4,161875,US-UT,Salt Lake City,tx,40.81,-111.89,2.1,,,,3,us-fcc-lms,2026-12-28
+us-79r0n,,,,103300,K277CG,140665,US-UT,Parowan,tx,37.84,-112.97,0.0155,,,,3,us-fcc-lms,2026-12-28
+us-yvn8w,,,,103300,K277DF,8740,US-UT,Price,tx,39.61,-110.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bgtrg,,,,103500,K278BZ,145246,US-UT,Marysvale,tx,38.39,-112.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k9qab,,,,103500,KPGX,190470,US-UT,Navajo Mountain,tx,37.03,-110.87,0.6,,,,3,us-fcc-lms,2026-12-28
+us-ae5vd,,,,103500,KRSP-FM,27462,US-UT,Salt Lake City,tx,40.66,-112.20,21.5,,,,3,us-fcc-lms,2026-12-28
+us-ddnjb,,,,103700,K279BN,40852,US-UT,St. George,tx,37.06,-113.57,0.14,,,,3,us-fcc-lms,2026-12-28
+us-c2c05,,,,103900,K280GX,202843,US-UT,Freeport,tx,41.25,-112.24,0.25,,,,3,us-fcc-lms,2026-12-28
+us-73y46,,,,103900,K280EA,14179,US-UT,Hanksville,tx,38.37,-110.70,0.005,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,103900,K280AB,52761,US-UT,"Kingston, Etc.",tx,38.21,-112.24,0.005,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,103900,K280BT,69065,US-UT,"Milford, Etc.",tx,38.52,-113.29,0.026,,,,3,us-fcc-lms,2026-12-28
+us-a0fcd,,,,103900,KAAJ-LP,123728,US-UT,Monticello,tx,37.88,-109.34,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6dn3f,,,,103900,K280GJ,140617,US-UT,Provo,tx,40.28,-111.94,0.2,,,,3,us-fcc-lms,2026-12-28
+us-c81bm,,,,103900,K280CZ,23198,US-UT,Rural Garfield Count,tx,37.76,-111.87,0.017,,,,3,us-fcc-lms,2026-12-28
+us-7tyh4,,,,103900,KGNT,38274,US-UT,Smithfield,tx,41.81,-111.79,6,,,,3,us-fcc-lms,2026-12-28
+us-cckkb,,,,104100,K281AJ,83197,US-UT,Moab,tx,38.57,-109.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x4ef5,,,,104100,KZYN,198815,US-UT,Toquerville,tx,36.85,-113.49,14,,,,3,us-fcc-lms,2026-12-28
+us-t6nd3,,,,104300,K282BD,38360,US-UT,"Orderville, Etc.",tx,37.51,-112.51,0.05,,,,3,us-fcc-lms,2026-12-28
+us-ry0sb,,,,104300,K282AC,23192,US-UT,Rural Garfield Count,tx,37.76,-111.87,0.01,,,,3,us-fcc-lms,2026-12-28
+us-hs7b7,,,,104300,KSOP-FM,35629,US-UT,Salt Lake City,tx,40.66,-112.20,21.5,,,,3,us-fcc-lms,2026-12-28
+us-1rw82,,,,104500,KLEL-LP,196197,US-UT,Hurricane,tx,37.18,-113.30,0.1,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,104500,K283BS,69105,US-UT,Nephi,tx,39.73,-111.94,0.099,,,,3,us-fcc-lms,2026-12-28
+us-db765,,,,104500,K283AO,157776,US-UT,Smithfield,tx,41.87,-111.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b2dds,,,,104500,K223DI,203176,US-UT,St. George,tx,37.06,-113.57,0.099,,,,3,us-fcc-lms,2026-12-28
+us-b0qa3,,,,104500,K283BN,154762,US-UT,Vernal,tx,40.54,-109.70,0.17,,,,3,us-fcc-lms,2026-12-28
+us-zne11,,,,104700,KNIV-FM4,178845,US-UT,Bountiful,tx,40.83,-111.87,2.2,,,,3,us-fcc-lms,2026-12-28
+us-86yq9,,,,104700,K284CF,139661,US-UT,Fillmore,tx,38.87,-112.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zne11,,,,104700,KNIV-FM6,199468,US-UT,Heber City,tx,40.53,-111.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zne11,,,,104700,KNIV-FM1,178846,US-UT,Ogden,tx,41.34,-112.01,0.5,,,,3,us-fcc-lms,2026-12-28
+us-yptkr,,,,104700,K284BU,142303,US-UT,Parowan,tx,37.84,-112.97,0.0155,,,,3,us-fcc-lms,2026-12-28
+us-zne11,,,,104700,KNIV-FM2,178844,US-UT,Provo,tx,40.25,-111.63,1.75,,,,3,us-fcc-lms,2026-12-28
+us-zne11,,,,104700,KNIV-FM3,178843,US-UT,Salt Lake City,tx,40.81,-111.89,2.1,,,,3,us-fcc-lms,2026-12-28
+us-wms5n,,,,104700,K235CK,19621,US-UT,St. George,tx,37.06,-113.57,0.065,,,,3,us-fcc-lms,2026-12-28
+us-p3vwv,,,,104700,K284AY,156436,US-UT,Tooele,tx,40.66,-112.20,0.04,,,,3,us-fcc-lms,2026-12-28
+us-ybseg,,,,104900,K285BA,14186,US-UT,Hanksville,tx,38.37,-110.70,0.004,,,,3,us-fcc-lms,2026-12-28
+us-kd63k,,,,104900,K286CZ,22038,US-UT,Monticello-Blanding,tx,37.84,-109.47,0.052,,,,3,us-fcc-lms,2026-12-28
+us-prxf8,,,,104900,K285AB,2439,US-UT,Price,tx,39.76,-110.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vh0n1,,,,104900,K285BK,68990,US-UT,"Tabiona, Etc.",tx,40.36,-110.79,0.06,,,,3,us-fcc-lms,2026-12-28
+us-cx5vg,,,,104900,K285GC,144766,US-UT,Tremonton,tx,41.75,-112.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6dn3f,,,,105100,KUDD,59034,US-UT,American Fork,tx,40.66,-112.20,0.6,,,,3,us-fcc-lms,2026-12-28
+us-h8w57,,,,105100,KPLD-FM1,191244,US-UT,Cedar City,tx,37.64,-113.03,0.35,,,,3,us-fcc-lms,2026-12-28
+us-h8w57,,,,105100,KPLD,55399,US-UT,Kanab,tx,37.30,-112.85,1,,,,3,us-fcc-lms,2026-12-28
+us-h8w57,,,,105100,KPLD-FM2,203310,US-UT,St. George,tx,37.06,-113.57,2.05,,,,3,us-fcc-lms,2026-12-28
+us-1k7vv,,,,105300,KHUN,762535,US-UT,Huntington,tx,39.21,-111.14,0.5,,,,3,us-fcc-lms,2026-12-28
+us-03wc8,,,,105500,K288HM,141740,US-UT,Ivins,tx,37.16,-113.88,0.01,,,,3,us-fcc-lms,2026-12-28
+us-c81bm,,,,105500,K288AY,38368,US-UT,Long Valley,tx,37.51,-112.51,0.066,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,105500,K288AL,42388,US-UT,Milford,tx,38.52,-113.29,0.22,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,105500,K288AN,8757,US-UT,Price,tx,39.53,-111.05,0.218,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,105500,K288AF,14168,US-UT,Rural Wayne County,tx,38.47,-111.81,0.135,,,,3,us-fcc-lms,2026-12-28
+us-392hk,,,,105500,K288GY,13485,US-UT,Tooele,tx,40.66,-112.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x0fry,,,,105500,KLCY,2935,US-UT,Vernal,tx,40.54,-109.70,3.3,,,,3,us-fcc-lms,2026-12-28
+us-gzs18,,,,105700,KWBR-LP,123781,US-UT,St. George,tx,37.06,-113.57,0.005,,,,3,us-fcc-lms,2026-12-28
+us-w6hpj,,,,105900,KNRS-FM,69555,US-UT,Centerville,tx,40.66,-112.20,20.5,,,,3,us-fcc-lms,2026-12-28
+us-5gj7p,,,,105900,K290CS,202508,US-UT,Moab,tx,38.53,-109.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hh4am,,,,105900,K290BW,140686,US-UT,Parowan,tx,37.84,-112.97,0.0155,,,,3,us-fcc-lms,2026-12-28
+us-7a0c3,,,,106300,KBMG-FM1,161732,US-UT,Bountiful,tx,40.83,-111.87,1.2,,,,3,us-fcc-lms,2026-12-28
+us-t6nd3,,,,106300,K292EE,14174,US-UT,Hanksville,tx,38.37,-110.70,0.004,,,,3,us-fcc-lms,2026-12-28
+us-ybseg,,,,106300,K292AE,52766,US-UT,Kingston,tx,38.21,-112.24,0.006,,,,3,us-fcc-lms,2026-12-28
+us-79r0n,,,,106300,K292GM,140892,US-UT,Milford,tx,38.52,-113.28,0.01,,,,3,us-fcc-lms,2026-12-28
+us-7a0c3,,,,106300,KBMG-FM4,161733,US-UT,Ogden,tx,41.34,-112.01,0.5,,,,3,us-fcc-lms,2026-12-28
+us-hs7b7,,,,106300,K292AT,8739,US-UT,"Price, Etc.",tx,39.53,-111.05,0.157,,,,3,us-fcc-lms,2026-12-28
+us-7a0c3,,,,106300,KBMG-FM3,161809,US-UT,Provo,tx,40.30,-111.64,0.6,,,,3,us-fcc-lms,2026-12-28
+us-jqjy4,,,,106300,K292AQ,59791,US-UT,Richfield & Monroe,tx,38.63,-112.06,0.054,,,,3,us-fcc-lms,2026-12-28
+us-t6nd3,,,,106300,K292DO,59033,US-UT,"Rural Garfield, Etc.",tx,37.76,-110.87,0.064,,,,3,us-fcc-lms,2026-12-28
+us-7a0c3,,,,106300,KBMG-FM2,161730,US-UT,Salt Lake City,tx,40.81,-111.89,2.1,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,106300,K292DA,69578,US-UT,"Tabiona, Etc.",tx,40.36,-110.79,0.076,,,,3,us-fcc-lms,2026-12-28
+us-0dfa5,,,,106500,K293CU,157262,US-UT,St. George,tx,36.85,-113.49,0.099,,,,3,us-fcc-lms,2026-12-28
+us-bhng1,,,,106700,K294BL,86945,US-UT,Castle Valley,tx,38.55,-109.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bm8b3,,,,106700,K294DH,202920,US-UT,Joseph,tx,38.39,-112.33,0.19,,,,3,us-fcc-lms,2026-12-28
+us-yptkr,,,,106700,K258AA,51699,US-UT,Parowan,tx,37.84,-112.97,0.019,,,,3,us-fcc-lms,2026-12-28
+us-fqb10,,,,106700,KAAZ-FM,63536,US-UT,Spanish Fork,tx,40.66,-112.20,20.5,,,,3,us-fcc-lms,2026-12-28
+us-180ww,,,,106900,K295AY,145579,US-UT,Holden,tx,39.04,-112.33,0.099,,,,3,us-fcc-lms,2026-12-28
+us-03wc8,,,,106900,K295BW,141659,US-UT,Levan,tx,39.49,-111.83,0.006,,,,3,us-fcc-lms,2026-12-28
+us-t3nsy,,,,106900,K295CW,202565,US-UT,Logan,tx,41.87,-111.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e8g4w,,,,106900,K295CY,157980,US-UT,St. George,tx,37.15,-113.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t7ns0,,,,107100,KEGH-FM2,197794,US-UT,Bountiful,tx,40.83,-111.87,2.2,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,107100,K296DO,14180,US-UT,Fruita,tx,38.29,-111.25,0.005,,,,3,us-fcc-lms,2026-12-28
+us-hs7b7,,,,107100,K296AF,70920,US-UT,Heber,tx,40.56,-111.48,0.012,,,,3,us-fcc-lms,2026-12-28
+us-hh4am,,,,107100,K296AR,38370,US-UT,Long Valley Junction,tx,37.51,-112.51,0.033,,,,3,us-fcc-lms,2026-12-28
+us-t7ns0,,,,107100,KEGH-FM1,197795,US-UT,Ogden,tx,41.34,-112.01,0.5,,,,3,us-fcc-lms,2026-12-28
+us-ybseg,,,,107100,K296DN,51446,US-UT,Panguitch,tx,37.82,-112.46,0.048,,,,3,us-fcc-lms,2026-12-28
+us-t7ns0,,,,107100,KEGH-FM4,197792,US-UT,Provo,tx,40.25,-111.63,1.75,,,,3,us-fcc-lms,2026-12-28
+us-ybseg,,,,107100,K296AC,59787,US-UT,Richfield-Sevier,tx,38.63,-112.06,0.006,,,,3,us-fcc-lms,2026-12-28
+us-t7ns0,,,,107100,KEGH-FM3,197793,US-UT,Salt Lake City,tx,40.81,-111.89,2.1,,,,3,us-fcc-lms,2026-12-28
+us-z9wsp,,,,107100,K296AA,14172,US-UT,Wayne County,tx,38.47,-111.81,0.008,,,,3,us-fcc-lms,2026-12-28
+us-t7ns0,,,,107100,KEGH,21607,US-UT,Woodruff,tx,40.63,-111.52,0.2,,,,3,us-fcc-lms,2026-12-28
+us-0w1qn,,,,107300,K297CG,145467,US-UT,Cedar City,tx,37.65,-113.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6k7d7,,,,107300,K297BV,148255,US-UT,Price,tx,39.53,-111.05,0.06,,,,3,us-fcc-lms,2026-12-28
+us-smwzf,,,,107300,KIYK,60457,US-UT,St. George,tx,36.85,-113.49,2,,,,3,us-fcc-lms,2026-12-28
+us-mtqjx,,,,107300,K297AP,146532,US-UT,Tremonton,tx,41.75,-112.23,0.235,,,,3,us-fcc-lms,2026-12-28
+us-wzn5b,,,,107500,KKLV,69553,US-UT,Kaysville,tx,40.66,-112.20,1.4,,,,3,us-fcc-lms,2026-12-28
+us-8d7ba,,,,107500,K298AW,145327,US-UT,Sevier,tx,38.39,-112.33,0.185,,,,3,us-fcc-lms,2026-12-28
+us-zc0nm,,,,107700,KCAY,203590,US-UT,Enterprise,tx,37.51,-113.66,7.6,,,,3,us-fcc-lms,2026-12-28
+us-jed7b,,,,107700,K299BO,144783,US-UT,Hyde Park,tx,41.90,-111.96,0.19,,,,3,us-fcc-lms,2026-12-28
+us-m970p,,,,107900,KUMT-FM4,136266,US-UT,Bountiful,tx,40.83,-111.87,2.2,,,,3,us-fcc-lms,2026-12-28
+us-c81bm,,,,107900,K300AG,19738,US-UT,Escalante,tx,37.79,-111.60,0.01,,,,3,us-fcc-lms,2026-12-28
+us-m970p,,,,107900,KUMT-FM2,122080,US-UT,Ogden,tx,41.34,-112.01,0.5,,,,3,us-fcc-lms,2026-12-28
+us-m970p,,,,107900,KUMT-FM5,198318,US-UT,Provo,tx,40.25,-111.63,1.75,,,,3,us-fcc-lms,2026-12-28
+us-m970p,,,,107900,KUMT,33438,US-UT,Randolph,tx,40.87,-111.00,89,,,,3,us-fcc-lms,2026-12-28
+us-m970p,,,,107900,KUMT-FM1,106586,US-UT,Salt Lake City,tx,40.81,-111.89,2.1,,,,3,us-fcc-lms,2026-12-28

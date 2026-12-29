@@ -1,0 +1,7 @@
+code,name,name_latin,neighbours,anchors
+LB-AS,North Lebanon,,LB-BI LB-JL SY-HI SY-TA,"34.43,35.84 34.25,36.01 34.26,35.66"
+LB-BA,Beirut,,LB-JL,"33.89,35.50"
+LB-BI,Beqaa,,IL-Z LB-AS LB-JA LB-JL LB-NA SY-HI SY-RD,"33.85,35.90 34.18,36.42 34.01,36.22 33.56,35.67"
+LB-JA,South Lebanon,,IL-Z LB-BI LB-JL LB-NA,"33.56,35.37 33.27,35.19"
+LB-JL,Mount Lebanon,,LB-AS LB-BA LB-BI LB-JA,"33.81,35.60 34.12,35.65"
+LB-NA,An Nabatiyah,,IL-Z LB-BI LB-JA SY-RD,"33.38,35.48"

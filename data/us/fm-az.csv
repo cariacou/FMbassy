@@ -1,0 +1,460 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-qt57m,,,,88100,KTHO,768270,US-AZ,Dewey-Humboldt,tx,34.49,-112.53,3.3,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,88100,K201IB,146233,US-AZ,Heber-Overgaard,tx,34.42,-110.57,0.205,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,88100,K201ER,89665,US-AZ,Holbrook,tx,34.92,-110.14,0.05,,,,3,us-fcc-lms,2026-12-28
+us-h7mdr,,,,88100,KUYI,85622,US-AZ,Hotevilla,tx,35.81,-110.27,69,,,,3,us-fcc-lms,2026-12-28
+us-3238v,,,,88100,KLTU,79359,US-AZ,Mammoth,tx,32.25,-111.12,16,,,,3,us-fcc-lms,2026-12-28
+us-27j8e,,,,88100,KPJM,767421,US-AZ,Payson,tx,34.29,-111.19,0.1,,,,3,us-fcc-lms,2026-12-28
+us-qpanm,,,,88100,KREE,174148,US-AZ,Pirtleville,tx,31.35,-109.48,1.5,,,,3,us-fcc-lms,2026-12-28
+us-csj6p,,,,88100,KNNB,2406,US-AZ,Whiteriver,tx,33.76,-109.96,0.63,,,,3,us-fcc-lms,2026-12-28
+us-r86b5,,,,88100,KCFY,70454,US-AZ,Yuma,tx,32.64,-114.56,3,,,,3,us-fcc-lms,2026-12-28
+us-ts3ma,,,,88300,K202EM,3391,US-AZ,Bisbee-Douglas,tx,31.47,-109.95,0.07,,,,3,us-fcc-lms,2026-12-28
+us-vm2db,,,,88300,KMUR,173675,US-AZ,Bullhead City,tx,35.25,-114.74,0.7,,,,3,us-fcc-lms,2026-12-28
+us-1yp51,,,,88300,KVCP,47667,US-AZ,Phoenix,tx,33.60,-112.09,22.5,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,88300,K202BU,16763,US-AZ,Quartzsite,tx,33.67,-114.06,0.013,,,,3,us-fcc-lms,2026-12-28
+us-rtcr0,,,,88300,KRXS,766523,US-AZ,Tusayan,tx,35.98,-112.12,0.04,,,,3,us-fcc-lms,2026-12-28
+us-08wms,,,,88500,KLKA,82692,US-AZ,Globe,tx,33.30,-110.84,1.5,,,,3,us-fcc-lms,2026-12-28
+us-sag5r,,,,88500,KSNH,177228,US-AZ,Snowflake,tx,34.26,-110.04,11,,,,3,us-fcc-lms,2026-12-28
+us-vhqbt,,,,88500,KVCC,81952,US-AZ,Tucson,tx,32.00,-110.80,1.5,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,88500,K217AW,67807,US-AZ,Yuma,tx,32.68,-114.35,0.05,,,,3,us-fcc-lms,2026-12-28
+us-sdy7h,,,,88700,KVIT,173984,US-AZ,Chandler,tx,33.00,-111.98,15,,,,3,us-fcc-lms,2026-12-28
+us-mvb2h,,,,88700,KNAU,49490,US-AZ,Flagstaff,tx,34.97,-111.51,100,,,,3,us-fcc-lms,2026-12-28
+us-kzd9b,,,,88900,KAWP,174119,US-AZ,Parker,tx,34.12,-114.21,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rdg93,,,,88900,KUAS-FM,173449,US-AZ,Sierra Vista,tx,31.48,-109.96,1.7,,,,3,us-fcc-lms,2026-12-28
+us-md6t9,,,,88900,KAIC,78758,US-AZ,Tucson,tx,32.62,-110.64,1.8,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,88900,K205FQ,151270,US-AZ,Whiteriver,tx,33.79,-109.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-m18f7,,,,88900,KAWC-FM,2757,US-AZ,Yuma,tx,32.72,-114.62,1.5,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,89100,K206DK,50785,US-AZ,Bullhead City,tx,35.25,-114.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-etjaa,,,,89100,KLVK,76329,US-AZ,Fountain Hills,tx,33.33,-112.06,7.5,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89100,K206BT,1666,US-AZ,Fredonia,tx,36.99,-112.50,0.175,,,,3,us-fcc-lms,2026-12-28
+us-bpqqy,,,,89100,K206EX,3384,US-AZ,Safford,tx,32.65,-109.85,0.051,,,,3,us-fcc-lms,2026-12-28
+us-pjtgr,,,,89100,KUAZ-FM,3383,US-AZ,Tucson,tx,32.21,-111.01,1.6,,,,3,us-fcc-lms,2026-12-28
+us-aacxx,,,,89100,KUYI-LP,194771,US-AZ,Upper Moencopi,tx,36.12,-111.23,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ypt2m,,,,89100,K206EL,140383,US-AZ,Williams,tx,35.24,-111.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89100,K206DH,88571,US-AZ,Winslow,tx,35.02,-110.63,0.15,,,,3,us-fcc-lms,2026-12-28
+us-ynnz8,,,,89300,KZAO,763949,US-AZ,Ajo,tx,32.36,-112.88,0.82,,,,3,us-fcc-lms,2026-12-28
+us-mvb2h,,,,89300,K207DX,3379,US-AZ,Kingman,tx,35.10,-113.88,0.09,,,,3,us-fcc-lms,2026-12-28
+us-3zvds,,,,89300,KJPN,175859,US-AZ,Payson,tx,34.29,-111.19,0.1,,,,3,us-fcc-lms,2026-12-28
+us-n2xnn,,,,89300,KNAQ,49511,US-AZ,Prescott,tx,34.49,-112.53,0.1,,,,3,us-fcc-lms,2026-12-28
+us-0mjhm,,,,89500,KJZA,92985,US-AZ,Drake,tx,35.20,-112.21,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2qfnr,,,,89500,KDHH,768197,US-AZ,Kaibito,tx,36.36,-111.20,6.2,,,,3,us-fcc-lms,2026-12-28
+us-g4b1h,,,,89500,KAIH,93353,US-AZ,Lake Havasu City,tx,34.55,-114.19,5,,,,3,us-fcc-lms,2026-12-28
+us-a38p5,,,,89500,KBAQ,40096,US-AZ,Phoenix,tx,33.33,-112.07,12.5,,,,3,us-fcc-lms,2026-12-28
+us-avw74,,,,89500,KRCI,122119,US-AZ,Pinetop-Lakeside,tx,34.21,-109.98,1,,,,3,us-fcc-lms,2026-12-28
+us-w8yf2,,,,89700,KRMH,82109,US-AZ,Red Mesa,tx,36.96,-109.38,4.5,,,,3,us-fcc-lms,2026-12-28
+us-mnce2,,,,89700,KAZK,176305,US-AZ,San Manuel,tx,32.44,-110.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-a38p5,,,,89700,K209DV,91869,US-AZ,Scottsdale,tx,33.64,-111.81,0.01,,,,3,us-fcc-lms,2026-12-28
+us-bpqqy,,,,89700,K209AG,2730,US-AZ,Sierra Vista,tx,31.54,-110.40,0.038,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89900,K210DY,93402,US-AZ,Black Canyon City,tx,34.06,-112.15,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8edmy,,,,89900,KLKI,91952,US-AZ,Bullhead City,tx,35.25,-114.74,18,,,,3,us-fcc-lms,2026-12-28
+us-csj6p,,,,89900,K210AB,2405,US-AZ,Cebecue,tx,33.96,-110.37,0.042,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,89900,K210EF,151026,US-AZ,Clifton,tx,32.89,-109.31,0.01,,,,3,us-fcc-lms,2026-12-28
+us-zr0en,,,,89900,KJTA,32367,US-AZ,Flagstaff,tx,35.24,-111.60,1,,,,3,us-fcc-lms,2026-12-28
+us-hk3xv,,,,89900,KLVA,94226,US-AZ,Superior,tx,33.49,-111.64,6.5,,,,3,us-fcc-lms,2026-12-28
+us-yb5h1,,,,89900,K210EU,54004,US-AZ,Tucson,tx,32.44,-110.78,0.05,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,89900,K210FC,143311,US-AZ,Wickenburg,tx,33.92,-112.79,0.14,,,,3,us-fcc-lms,2026-12-28
+us-vb2zf,,,,90100,KRMB,73746,US-AZ,Bisbee,tx,31.48,-109.96,0.115,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90100,K211GH,86642,US-AZ,Camp Verde,tx,34.47,-111.88,0.01,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,90100,K211FC,146851,US-AZ,Eagar,tx,34.09,-109.33,0.14,,,,3,us-fcc-lms,2026-12-28
+us-zfqhj,,,,90100,KJZP,173032,US-AZ,Prescott,tx,34.49,-112.53,0.027,,,,3,us-fcc-lms,2026-12-28
+us-2zm4s,,,,90100,KAWQ,766433,US-AZ,Quartzsite,tx,33.57,-114.35,0.45,,,,3,us-fcc-lms,2026-12-28
+us-m1551,,,,90100,KCDS-LP,194416,US-AZ,Tucson,tx,32.20,-110.92,0.05,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90100,K211DD,76687,US-AZ,Yuma,tx,32.69,-114.61,0.04,,,,3,us-fcc-lms,2026-12-28
+us-2yqq3,,,,90300,KNAG,92569,US-AZ,Grand Canyon,tx,35.95,-112.17,3,,,,3,us-fcc-lms,2026-12-28
+us-6kar6,,,,90300,KBMH,90452,US-AZ,Holbrook,tx,34.92,-110.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bg80v,,,,90300,KWFH,16762,US-AZ,Parker,tx,34.49,-114.22,2.3,,,,3,us-fcc-lms,2026-12-28
+us-yrn8q,,,,90300,KFLR-FM,20638,US-AZ,Phoenix,tx,33.60,-112.09,23,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,90300,K212FP,145997,US-AZ,Seligman,tx,35.33,-112.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,90500,K213EC,20501,US-AZ,"Bullhead City, Etc.",tx,35.25,-114.74,0.105,,,,3,us-fcc-lms,2026-12-28
+us-rzaex,,,,90500,K213FL,122145,US-AZ,Flagstaff,tx,35.24,-111.60,0.1,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,90500,K213FF,144993,US-AZ,Prescott,tx,34.59,-112.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bpqqy,,,,90500,KUAT-FM,2732,US-AZ,Tucson,tx,32.42,-110.72,12,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,90500,K213ER,147095,US-AZ,Winslow,tx,35.03,-110.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cr5ep,,,,90700,KRDP,122359,US-AZ,Apache Junction,tx,33.46,-111.49,2,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,90700,K214FG,139206,US-AZ,Casa Grande,tx,32.83,-111.64,0.24,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,90700,K214EL,78529,US-AZ,Holbrook,tx,34.92,-110.13,0.04,,,,3,us-fcc-lms,2026-12-28
+us-5nncj,,,,90700,KJZK,173030,US-AZ,Kingman,tx,35.08,-113.90,0.03,,,,3,us-fcc-lms,2026-12-28
+us-c1f3k,,,,90700,KLPZ,766539,US-AZ,Salome,tx,33.76,-113.65,2.5,,,,3,us-fcc-lms,2026-12-28
+us-b23hg,,,,90700,KOHH,172573,US-AZ,San Lucy,tx,32.96,-112.72,6,,,,3,us-fcc-lms,2026-12-28
+us-17q73,,,,90700,KNAA,2737,US-AZ,Show Low,tx,34.06,-109.91,3,,,,3,us-fcc-lms,2026-12-28
+us-pxfm9,,,,90700,K214DN,93405,US-AZ,Sun City,tx,33.59,-112.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dv0fx,,,,90900,KWRB,73754,US-AZ,Bisbee,tx,31.48,-109.96,0.99,,,,3,us-fcc-lms,2026-12-28
+us-k2jt7,,,,90900,KODD,768265,US-AZ,Bullhead City,tx,35.25,-114.74,0.12,,,,3,us-fcc-lms,2026-12-28
+us-8cwq2,,,,90900,K215DJ,93672,US-AZ,Meadview,tx,36.00,-114.07,0.011,,,,3,us-fcc-lms,2026-12-28
+us-rzaex,,,,90900,KLPT,24752,US-AZ,Prescott,tx,34.69,-112.12,58,,,,3,us-fcc-lms,2026-12-28
+us-bz74b,,,,90900,KLTQ,176391,US-AZ,Thatcher,tx,32.89,-109.32,0.6,,,,3,us-fcc-lms,2026-12-28
+us-5fxvf,,,,90900,K215FW,2726,US-AZ,Tucson,tx,32.21,-111.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6zmx3,,,,91100,K220FM,21051,US-AZ,Carefree,tx,33.59,-112.09,0.052,,,,3,us-fcc-lms,2026-12-28
+us-0xe4k,,,,91100,KVNG,175820,US-AZ,Eloy,tx,32.72,-111.40,0.74,,,,3,us-fcc-lms,2026-12-28
+us-ez6y8,,,,91100,K216FO,92402,US-AZ,Guadalupe,tx,33.45,-112.07,0.075,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,91100,KNLB,48504,US-AZ,Lake Havasu City,tx,34.49,-114.22,5.1,,,,3,us-fcc-lms,2026-12-28
+us-pjtgr,,,,91100,K216GI,3392,US-AZ,Nogales,tx,31.34,-110.95,0.05,,,,3,us-fcc-lms,2026-12-28
+us-xse0g,,,,91100,KYAY,172840,US-AZ,San Carlos,tx,33.58,-110.38,1.9,,,,3,us-fcc-lms,2026-12-28
+us-etjaa,,,,91100,K216GP,142837,US-AZ,Wickenburg,tx,33.97,-112.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nyer3,,,,91300,KISJ-LP,194977,US-AZ,Bisbee,tx,31.41,-109.91,0.007,,,,3,us-fcc-lms,2026-12-28
+us-0mjhm,,,,91300,K217EP,122167,US-AZ,Flagstaff,tx,35.24,-111.60,0.01,,,,3,us-fcc-lms,2026-12-28
+us-0shhq,,,,91300,KHCK,177144,US-AZ,Houck,tx,35.28,-109.25,0.2,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,91300,K217BE,67647,US-AZ,Kingman,tx,35.09,-113.91,0.165,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91300,K217FX,87699,US-AZ,Prescott,tx,34.49,-112.53,0.01,,,,3,us-fcc-lms,2026-12-28
+us-ejhpx,,,,91300,KYLN,767962,US-AZ,Quartzsite,tx,33.57,-114.35,0.9,,,,3,us-fcc-lms,2026-12-28
+us-c2x74,,,,91300,KSHM,176956,US-AZ,Show Low,tx,34.34,-110.26,50,,,,3,us-fcc-lms,2026-12-28
+us-pjtgr,,,,91300,K217GI,2720,US-AZ,Sierra Vista,tx,31.54,-110.40,0.01,,,,3,us-fcc-lms,2026-12-28
+us-4wgem,,,,91300,KGHR,68308,US-AZ,Tuba City,tx,36.36,-111.20,100,,,,3,us-fcc-lms,2026-12-28
+us-ttgxx,,,,91300,KXCI,22167,US-AZ,Tucson,tx,32.25,-110.96,8.5,,,,3,us-fcc-lms,2026-12-28
+us-7969w,,,,91300,KAWN,122438,US-AZ,Winslow,tx,35.03,-110.70,0.3,,,,3,us-fcc-lms,2026-12-28
+us-33kmv,,,,91500,KIZY,768413,US-AZ,Fortuna Foothills,tx,32.65,-114.40,0.1,,,,3,us-fcc-lms,2026-12-28
+us-cx0c9,,,,91500,KJZZ,40095,US-AZ,Phoenix,tx,33.33,-112.07,60,,,,3,us-fcc-lms,2026-12-28
+us-9whre,,,,91500,K218CV,90644,US-AZ,Springerville,tx,34.16,-109.24,0.075,,,,3,us-fcc-lms,2026-12-28
+us-yhd0x,,,,91700,KRMC,73757,US-AZ,Douglas,tx,31.35,-109.56,6,,,,3,us-fcc-lms,2026-12-28
+us-9w4z2,,,,91700,KPUB,49510,US-AZ,Flagstaff,tx,35.24,-111.61,0.5,,,,3,us-fcc-lms,2026-12-28
+us-6pg9h,,,,91700,K219LM,48355,US-AZ,Lake Havasu City,tx,34.46,-114.35,0.09,,,,3,us-fcc-lms,2026-12-28
+us-2b3qb,,,,91700,KSNJ,768603,US-AZ,Mcnary,tx,34.07,-109.86,0.2,,,,3,us-fcc-lms,2026-12-28
+us-ez6y8,,,,91700,KNOG,73755,US-AZ,Nogales,tx,31.34,-110.94,50,,,,3,us-fcc-lms,2026-12-28
+us-0kztr,,,,91700,KNAD,82148,US-AZ,Page,tx,36.70,-111.63,1,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91700,K219KQ,91357,US-AZ,Payson,tx,34.29,-111.19,0.01,,,,3,us-fcc-lms,2026-12-28
+us-cx0c9,,,,91700,K219DZ,92006,US-AZ,Rio Verde,tx,33.64,-111.81,0.01,,,,3,us-fcc-lms,2026-12-28
+us-2xzvb,,,,91700,KUAE-FM,768297,US-AZ,Safford,tx,32.65,-109.85,0.125,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,91700,K219LB,147072,US-AZ,St. Johns,tx,34.50,-109.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xrjcm,,,,91700,KVAN-LP,192507,US-AZ,Tucson,tx,32.20,-110.95,0.05,,,,3,us-fcc-lms,2026-12-28
+us-dqdy5,,,,91900,KVIR,90917,US-AZ,Dolan Springs,tx,35.25,-114.74,30,,,,3,us-fcc-lms,2026-12-28
+us-cv1ga,,,,91900,KVAM,767298,US-AZ,Flower Pot,tx,34.23,-112.37,1,,,,3,us-fcc-lms,2026-12-28
+us-c191v,,,,91900,KVJC,91804,US-AZ,Globe,tx,33.29,-110.84,0.66,,,,3,us-fcc-lms,2026-12-28
+us-s4nq6,,,,91900,KDHP,768196,US-AZ,Pinon,tx,36.35,-109.83,16,,,,3,us-fcc-lms,2026-12-28
+us-g7391,,,,91900,KOHN,122603,US-AZ,Sells,tx,32.13,-112.16,10,,,,3,us-fcc-lms,2026-12-28
+us-2h12x,,,,91900,KYRM,73760,US-AZ,Yuma,tx,33.06,-114.83,6.3,,,,3,us-fcc-lms,2026-12-28
+us-42p5c,,,,92100,KCMT,2746,US-AZ,Green Valley,tx,31.93,-110.94,50,,,,3,us-fcc-lms,2026-12-28
+us-tt7f5,,,,92100,KZUA,47886,US-AZ,Holbrook,tx,34.92,-110.13,100,,,,3,us-fcc-lms,2026-12-28
+us-zkqwb,,,,92100,KUOS-LP,194120,US-AZ,Sedona,tx,34.86,-111.83,0.1,,,,3,us-fcc-lms,2026-12-28
+us-469av,,,,92100,KXWR-LP,195535,US-AZ,Tsaile,tx,36.29,-109.21,0.1,,,,3,us-fcc-lms,2026-12-28
+us-q78jf,,,,92100,KZBX-LP,191859,US-AZ,Williams,tx,35.25,-112.18,0.1,,,,3,us-fcc-lms,2026-12-28
+us-4qb7s,,,,92300,KWCD,22972,US-AZ,Bisbee,tx,31.48,-109.96,0.09,,,,3,us-fcc-lms,2026-12-28
+us-mwt3b,,,,92300,KWSF-LP,780729,US-AZ,Flagstaff,tx,35.24,-111.65,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bq72v,,,,92300,KTAR-FM,65479,US-AZ,Glendale,tx,33.33,-112.06,100,,,,3,us-fcc-lms,2026-12-28
+us-908f4,,,,92300,K222CZ,201680,US-AZ,Golden Valley,tx,35.11,-113.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-za3vc,,,,92300,K222AV,141866,US-AZ,Parker,tx,34.55,-114.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6zb1n,,,,92300,K222AY,144759,US-AZ,Window Rock,tx,35.56,-109.11,0.19,,,,3,us-fcc-lms,2026-12-28
+us-081jw,,,,92500,KFLX,171022,US-AZ,Chino Valley,tx,34.71,-112.53,1.5,,,,3,us-fcc-lms,2026-12-28
+us-74dcb,,,,92500,KTHQ,72730,US-AZ,Eagar,tx,34.25,-109.59,65,,,,3,us-fcc-lms,2026-12-28
+us-vtz3b,,,,92500,K223CI,141418,US-AZ,Tucson,tx,32.25,-111.12,0.15,,,,3,us-fcc-lms,2026-12-28
+us-ccsaa,,,,92500,KHTO,184846,US-AZ,Willcox,tx,32.27,-109.83,12,,,,3,us-fcc-lms,2026-12-28
+us-a8018,,,,92500,KYVD-LP,192698,US-AZ,Yuma,tx,32.69,-114.60,0.05,,,,3,us-fcc-lms,2026-12-28
+us-hvg4q,,,,92700,KPKX-LP,197253,US-AZ,Globe,tx,33.41,-110.81,0.1,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,92700,K224BV,967,US-AZ,Kingman,tx,35.09,-113.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-19hq0,,,,92700,K224EV,141316,US-AZ,Ligurta,tx,32.67,-114.34,0.01,,,,3,us-fcc-lms,2026-12-28
+us-sjt5t,,,,92700,KRIT,88674,US-AZ,Parker,tx,34.14,-114.30,7.6,,,,3,us-fcc-lms,2026-12-28
+us-3adnc,,,,92700,K224CJ,6445,US-AZ,Phoenix,tx,33.33,-112.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cb97k,,,,92900,KDWR-LP,195193,US-AZ,Desert Ridge,tx,33.66,-112.03,0.1,,,,3,us-fcc-lms,2026-12-28
+us-hc2ef,,,,92900,KAFF-FM,25693,US-AZ,Flagstaff,tx,34.97,-111.51,100,,,,3,us-fcc-lms,2026-12-28
+us-q71e6,,,,92900,K225CT,202643,US-AZ,Paradise Valley,tx,33.59,-112.09,0.003,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,92900,K225BX,141118,US-AZ,Quartzsite,tx,33.67,-114.21,0.05,,,,3,us-fcc-lms,2026-12-28
+us-jx842,,,,92900,KHUD,53594,US-AZ,Tucson,tx,32.25,-111.12,93,,,,3,us-fcc-lms,2026-12-28
+us-aj797,,,,93100,K227DV,201616,US-AZ,Bullhead City,tx,35.17,-114.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e890s,,,,93100,KNWG-LP,788045,US-AZ,Saint Michaels,tx,35.66,-109.11,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rzaex,,,,93100,K226DC,141164,US-AZ,Wickenburg,tx,34.49,-112.53,0.155,,,,3,us-fcc-lms,2026-12-28
+us-q9168,,,,93100,KLJZ,39617,US-AZ,Yuma,tx,32.65,-114.65,100,,,,3,us-fcc-lms,2026-12-28
+us-mvb2h,,,,93300,K227AP,138584,US-AZ,Cottonwood,tx,34.69,-112.12,0.01,,,,3,us-fcc-lms,2026-12-28
+us-grtdn,,,,93300,K227CS,152138,US-AZ,Kingman,tx,35.09,-113.91,0.01,,,,3,us-fcc-lms,2026-12-28
+us-4cwps,,,,93300,KDKB,41299,US-AZ,Mesa,tx,33.33,-112.06,100,,,,3,us-fcc-lms,2026-12-28
+us-m4ee4,,,,93300,K227DX,155925,US-AZ,Tucson,tx,32.25,-111.12,0.2,,,,3,us-fcc-lms,2026-12-28
+us-6c536,,,,93500,K228XO,30598,US-AZ,Flagstaff,tx,35.24,-111.61,0.01,,,,3,us-fcc-lms,2026-12-28
+us-mvb2h,,,,93500,K228EA,138788,US-AZ,Payson,tx,34.29,-111.19,0.01,,,,3,us-fcc-lms,2026-12-28
+us-9ysqs,,,,93500,K228DF,20633,US-AZ,Prescott,tx,34.49,-112.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nyhka,,,,93500,KZUZ,17337,US-AZ,Show Low,tx,34.21,-109.94,15,,,,3,us-fcc-lms,2026-12-28
+us-h4235,,,,93700,KXWX,164262,US-AZ,Mohave Valley,tx,35.03,-114.37,0.62,,,,3,us-fcc-lms,2026-12-28
+us-46fen,,,,93700,K229DB,151323,US-AZ,Phoenix,tx,33.33,-112.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dtfkz,,,,93700,KRQQ,53591,US-AZ,Tucson,tx,32.25,-111.12,7.5,,,,3,us-fcc-lms,2026-12-28
+us-9jnt5,,,,93900,KMGN,49688,US-AZ,Flagstaff,tx,34.97,-111.51,100,,,,3,us-fcc-lms,2026-12-28
+us-arrmk,,,,93900,KWSS-LP,134485,US-AZ,Scottsdale,tx,33.59,-112.09,0.002,,,,3,us-fcc-lms,2026-12-28
+us-aj797,,,,94100,K231CH,141787,US-AZ,Bullhead City,tx,35.25,-114.74,0.099,,,,3,us-fcc-lms,2026-12-28
+us-svn60,,,,94100,KSHC-LP,788564,US-AZ,Cochise,tx,31.99,-109.87,0.04,,,,3,us-fcc-lms,2026-12-28
+us-hcw68,,,,94100,KRDE,37577,US-AZ,San Carlos,tx,33.29,-110.84,4.7,,,,3,us-fcc-lms,2026-12-28
+us-azaj1,,,,94100,KJDB-LP,193868,US-AZ,Sierra Vista,tx,31.55,-110.26,0.05,,,,3,us-fcc-lms,2026-12-28
+us-3a4x8,,,,94300,KDDL,109,US-AZ,Chino Valley,tx,34.83,-112.57,4.1,,,,3,us-fcc-lms,2026-12-28
+us-qdw28,,,,94300,KJNN-LP,135598,US-AZ,Holbrook,tx,34.88,-110.19,0.1,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,94300,K232EY,149062,US-AZ,Kingman,tx,35.09,-113.91,0.19,,,,3,us-fcc-lms,2026-12-28
+us-7rcza,,,,94300,K232EI,150990,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z8mff,,,,94300,K232FD,142429,US-AZ,Tortolita,tx,32.25,-111.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s54ak,,,,94300,KHWX-LP,786628,US-AZ,Willcox,tx,32.25,-109.84,0.05,,,,3,us-fcc-lms,2026-12-28
+us-5ac7c,,,,94500,KOOL-FM,13506,US-AZ,Phoenix,tx,33.33,-112.06,100,,,,3,us-fcc-lms,2026-12-28
+us-eh7jc,,,,94500,KXKQ,40916,US-AZ,Safford,tx,32.89,-109.32,1.7,,,,3,us-fcc-lms,2026-12-28
+us-y7h2t,,,,94500,K233DG,156560,US-AZ,Sierra Vista,tx,31.55,-110.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5y8ht,,,,94700,KJXL-FM,762491,US-AZ,Blue Ridge,tx,34.97,-111.51,10,,,,3,us-fcc-lms,2026-12-28
+us-h2vbw,,,,94700,K234CZ,200876,US-AZ,Yuma,tx,32.68,-114.63,0.05,,,,3,us-fcc-lms,2026-12-28
+us-7vh7z,,,,94900,K235CB,144641,US-AZ,Chandler,tx,33.33,-112.06,0.22,,,,3,us-fcc-lms,2026-12-28
+us-yhe39,,,,94900,KMXZ-FM,2434,US-AZ,Tucson,tx,32.25,-111.12,100,,,,3,us-fcc-lms,2026-12-28
+us-hr5e6,,,,95100,K236BH,71156,US-AZ,Kingman,tx,35.11,-113.88,0.01,,,,3,us-fcc-lms,2026-12-28
+us-gy42a,,,,95100,K236AC,67362,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.099,,,,3,us-fcc-lms,2026-12-28
+us-56eth,,,,95100,KZON,16770,US-AZ,Sun City West,tx,33.57,-112.56,2.8,,,,3,us-fcc-lms,2026-12-28
+us-7thkd,,,,95100,KTTI,62234,US-AZ,Yuma,tx,32.64,-114.56,51,,,,3,us-fcc-lms,2026-12-28
+us-0d6yn,,,,95300,K237CK,965,US-AZ,Riviera,tx,35.25,-114.74,0.155,,,,3,us-fcc-lms,2026-12-28
+us-9jjnt,,,,95300,KCDQ,68769,US-AZ,Tombstone,tx,32.02,-110.09,16.5,,,,3,us-fcc-lms,2026-12-28
+us-3j0xd,,,,95300,K237GV,201311,US-AZ,Tuba City,tx,36.13,-111.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9tpmn,,,,95500,K238BL,146192,US-AZ,Flagstaff,tx,35.24,-111.60,0.235,,,,3,us-fcc-lms,2026-12-28
+us-f8zk7,,,,95500,KYOT,18648,US-AZ,Phoenix,tx,33.33,-112.06,29,,,,3,us-fcc-lms,2026-12-28
+us-tdmqa,,,,95500,K238CB,140798,US-AZ,Prescott,tx,34.69,-112.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-j26qr,,,,95700,KPKR,170952,US-AZ,Parker,tx,34.16,-114.31,6.3,,,,3,us-fcc-lms,2026-12-28
+us-eg57f,,,,95700,KWKM,78436,US-AZ,St. Johns,tx,34.25,-109.59,100,,,,3,us-fcc-lms,2026-12-28
+us-tchz6,,,,95700,K239CF,82314,US-AZ,Tucson,tx,32.25,-111.12,0.24,,,,3,us-fcc-lms,2026-12-28
+us-f8zk7,,,,95900,K240DC,146197,US-AZ,Buckeye,tx,33.57,-112.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gn4ga,,,,95900,K240CL,70255,US-AZ,Bullhead City,tx,35.17,-114.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cmz95,,,,95900,KKLD,51642,US-AZ,Cottonwood,tx,34.60,-112.04,21,,,,3,us-fcc-lms,2026-12-28
+us-0d6yn,,,,95900,K240BO,54319,US-AZ,Kingman,tx,35.09,-113.91,0.082,,,,3,us-fcc-lms,2026-12-28
+us-5re1j,,,,95900,K240EU,156059,US-AZ,Tempe,tx,33.59,-111.76,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pba37,,,,95900,KUKY,162388,US-AZ,Wellton,tx,32.67,-114.34,1.6,,,,3,us-fcc-lms,2026-12-28
+us-qf45k,,,,96100,KBRP-LP,132622,US-AZ,Bisbee,tx,31.44,-109.91,0.009,,,,3,us-fcc-lms,2026-12-28
+us-7vh7z,,,,96100,K241BQ,33804,US-AZ,Ft Mcdowell,tx,33.33,-112.06,0.095,,,,3,us-fcc-lms,2026-12-28
+us-5b9w2,,,,96100,K241CS,156046,US-AZ,Phoenix,tx,33.59,-112.09,0.21,,,,3,us-fcc-lms,2026-12-28
+us-3fn5x,,,,96100,KLPX,2745,US-AZ,Tucson,tx,32.29,-111.02,100,,,,3,us-fcc-lms,2026-12-28
+us-zb3em,,,,96100,KWRK,66147,US-AZ,Window Rock,tx,35.68,-109.05,100,,,,3,us-fcc-lms,2026-12-28
+us-r2pk5,,,,96300,K242AS,30447,US-AZ,"Bullhead City, Etc.",tx,35.25,-114.74,0.045,,,,3,us-fcc-lms,2026-12-28
+us-0jksr,,,,96300,K242BZ,38484,US-AZ,Cottonwood,tx,34.69,-112.12,0.093,,,,3,us-fcc-lms,2026-12-28
+us-h4235,,,,96300,K242AQ,30449,US-AZ,Kingman,tx,35.09,-113.91,0.038,,,,3,us-fcc-lms,2026-12-28
+us-191dk,,,,96300,K242AR,38307,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.01,,,,3,us-fcc-lms,2026-12-28
+us-b68v6,,,,96300,KRIM-LP,134059,US-AZ,Payson,tx,34.25,-111.31,0.004,,,,3,us-fcc-lms,2026-12-28
+us-btw0m,,,,96300,KSWG,11216,US-AZ,Wickenburg,tx,33.92,-112.79,5.8,,,,3,us-fcc-lms,2026-12-28
+us-v0sv8,,,,96500,KZOM,11894,US-AZ,Claypool,tx,33.29,-110.83,30,,,,3,us-fcc-lms,2026-12-28
+us-n55r6,,,,96500,KDAP-FM,33761,US-AZ,Douglas,tx,31.37,-109.53,6,,,,3,us-fcc-lms,2026-12-28
+us-6qeh3,,,,96500,K243BN,92373,US-AZ,Laveen,tx,33.59,-112.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w21t8,,,,96500,KBUX,7694,US-AZ,Quartzsite,tx,33.68,-114.23,3,,,,3,us-fcc-lms,2026-12-28
+us-1ejp5,,,,96500,K243CC,141435,US-AZ,Tucson,tx,32.25,-111.12,0.195,,,,3,us-fcc-lms,2026-12-28
+us-26c81,,,,96700,KWMX-FM1,83067,US-AZ,Flagstaff,tx,35.24,-111.61,0.29,,,,3,us-fcc-lms,2026-12-28
+us-gy42a,,,,96700,K244CV,8384,US-AZ,Kingman,tx,35.11,-113.89,0.15,,,,3,us-fcc-lms,2026-12-28
+us-19frr,,,,96700,KRCY-FM,77754,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.27,,,,3,us-fcc-lms,2026-12-28
+us-26c81,,,,96700,KWMX-FM2,124929,US-AZ,Sedona,tx,34.85,-111.78,0.099,,,,3,us-fcc-lms,2026-12-28
+us-26c81,,,,96700,KWMX,30433,US-AZ,Williams,tx,35.24,-112.17,10.5,,,,3,us-fcc-lms,2026-12-28
+us-2z3ve,,,,96700,K244FY,202948,US-AZ,Window Rock,tx,35.66,-109.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bs93a,,,,96900,K245CT,200156,US-AZ,Clifton,tx,32.89,-109.32,0.05,,,,3,us-fcc-lms,2026-12-28
+us-tnrwx,,,,96900,KMXP,6361,US-AZ,Phoenix,tx,33.33,-112.06,29,,,,3,us-fcc-lms,2026-12-28
+us-bg80v,,,,96900,K245AW,54323,US-AZ,"Riveria, Etc.",tx,35.25,-114.74,0.157,,,,3,us-fcc-lms,2026-12-28
+us-mre5y,,,,96900,K245DF,140120,US-AZ,Sierra Vista,tx,31.55,-110.25,0.05,,,,3,us-fcc-lms,2026-12-28
+us-yv9kq,,,,97100,KMMA,24583,US-AZ,Green Valley,tx,31.98,-111.10,1.75,,,,3,us-fcc-lms,2026-12-28
+us-h01he,,,,97100,KBTK,14938,US-AZ,Kachina Village,tx,34.97,-111.51,4.3,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,97100,K246CO,156483,US-AZ,Kingman,tx,35.11,-113.88,0.035,,,,3,us-fcc-lms,2026-12-28
+us-g9mgj,,,,97100,K246AE,9039,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.099,,,,3,us-fcc-lms,2026-12-28
+us-h01he,,,,97100,K300DZ,41610,US-AZ,Prescott,tx,34.54,-112.43,0.045,,,,3,us-fcc-lms,2026-12-28
+us-s5awx,,,,97300,KFMR,198760,US-AZ,Central Heights-Midl,tx,33.30,-110.84,0.21,,,,3,us-fcc-lms,2026-12-28
+us-f8zk7,,,,97300,K247BH,147044,US-AZ,Goodyear,tx,33.38,-112.55,0.04,,,,3,us-fcc-lms,2026-12-28
+us-j4m70,,,,97300,K247CF,144136,US-AZ,Payson,tx,33.49,-111.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-q2p0z,,,,97500,KGNN,68566,US-AZ,Dewey-Humboldt,tx,33.57,-112.56,2.8,,,,3,us-fcc-lms,2026-12-28
+us-w08rw,,,,97500,K248CO,145073,US-AZ,Kingman,tx,35.11,-113.89,0.05,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,97500,K248BJ,147059,US-AZ,Mohave Valley,tx,35.25,-114.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mnwqf,,,,97500,KSZR,39734,US-AZ,Oro Valley,tx,32.33,-111.06,5,,,,3,us-fcc-lms,2026-12-28
+us-ktbvx,,,,97700,KVAC-LP,788398,US-AZ,Arivaca,tx,31.59,-111.32,0.05,,,,3,us-fcc-lms,2026-12-28
+us-6fsx1,,,,97700,KCFL,63338,US-AZ,Benson,tx,31.99,-110.17,25,,,,3,us-fcc-lms,2026-12-28
+us-qzn69,,,,97700,KCNN-FM1,778313,US-AZ,Benson,tx,31.90,-110.64,0.23,,,,3,us-fcc-lms,2026-12-28
+us-w9h1y,,,,97700,KRXD,191519,US-AZ,Wagon Wheel,tx,34.21,-109.94,1,,,,3,us-fcc-lms,2026-12-28
+us-yvy5e,,,,97900,K250BI,156413,US-AZ,Flagstaff,tx,35.24,-111.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ype4g,,,,97900,KUPD,65166,US-AZ,Tempe,tx,33.33,-112.07,1.35,,,,3,us-fcc-lms,2026-12-28
+us-x20bz,,,,97900,K250AN,143516,US-AZ,Tucson,tx,32.25,-111.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k9qab,,,,98100,K251BC,143304,US-AZ,Kayenta,tx,36.67,-110.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zs8sj,,,,98100,K251CQ,203178,US-AZ,Sierra Vista,tx,31.55,-110.28,0.05,,,,3,us-fcc-lms,2026-12-28
+us-hxt6c,,,,98100,KTBX,171024,US-AZ,Tubac,tx,31.70,-110.92,0.27,,,,3,us-fcc-lms,2026-12-28
+us-nq6jc,,,,98100,K251CG,144678,US-AZ,Willcox,tx,32.27,-109.83,0.05,,,,3,us-fcc-lms,2026-12-28
+us-9gvnr,,,,98300,K252FW,201620,US-AZ,Kingman,tx,35.11,-113.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3zzq1,,,,98300,K252FF,156326,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.05,,,,3,us-fcc-lms,2026-12-28
+us-xzn1r,,,,98300,KOHT,8143,US-AZ,Marana,tx,32.45,-111.09,3.7,,,,3,us-fcc-lms,2026-12-28
+us-thn9b,,,,98300,KKFR,41462,US-AZ,Mayer,tx,33.57,-112.56,2.8,,,,3,us-fcc-lms,2026-12-28
+us-kvjvw,,,,98300,K252FG,141431,US-AZ,Page,tx,37.01,-111.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-evyry,,,,98500,KXGC-LP,193872,US-AZ,Flagstaff,tx,35.20,-111.63,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ytc4q,,,,98500,KPSA-FM,29027,US-AZ,Mescal,tx,31.99,-110.17,26,,,,3,us-fcc-lms,2026-12-28
+us-gjyk3,,,,98500,KRFM,33692,US-AZ,Show Low,tx,34.21,-109.94,100,,,,3,us-fcc-lms,2026-12-28
+us-hj3zb,,,,98700,KGPS-LP,134768,US-AZ,Kingman,tx,35.24,-114.04,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bfk8p,,,,98700,K254CE,156420,US-AZ,Lake Havasu City,tx,34.49,-114.22,0.1,,,,3,us-fcc-lms,2026-12-28
+us-hh614,,,,98700,KMVP-FM,52514,US-AZ,Phoenix,tx,33.33,-112.06,100,,,,3,us-fcc-lms,2026-12-28
+us-wsxf8,,,,98700,K254CB,156429,US-AZ,Prescott,tx,34.49,-112.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2rv11,,,,98700,KWXL-LP,133181,US-AZ,Tucson,tx,32.18,-110.98,0.05,,,,3,us-fcc-lms,2026-12-28
+us-y1xkj,,,,98900,KZXK,166050,US-AZ,Doney Park,tx,35.24,-111.60,0.56,,,,3,us-fcc-lms,2026-12-28
+us-n4vwn,,,,98900,KPIH-LP,194916,US-AZ,Payson,tx,34.25,-111.31,0.004,,,,3,us-fcc-lms,2026-12-28
+us-cx0c9,,,,98900,K255AC,40097,US-AZ,Tucson,tx,32.44,-110.78,0.01,,,,3,us-fcc-lms,2026-12-28
+us-k9qab,,,,99100,K256CA,141424,US-AZ,Bacavi,tx,35.92,-110.66,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wf2cx,,,,99100,K256AA,9038,US-AZ,Kingman,tx,35.08,-113.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-1amb8,,,,99100,KOFH,21291,US-AZ,Nogales,tx,31.39,-110.93,6,,,,3,us-fcc-lms,2026-12-28
+us-q8c5p,,,,99100,K256DK,155722,US-AZ,Phoenix,tx,33.49,-111.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yvy5e,,,,99100,KTMG,52001,US-AZ,Prescott,tx,34.57,-112.48,6,,,,3,us-fcc-lms,2026-12-28
+us-y7h2t,,,,99100,K256CJ,138161,US-AZ,Sierra Vista,tx,31.55,-110.25,0.05,,,,3,us-fcc-lms,2026-12-28
+us-2rqg2,,,,99100,KTDT-LP,192158,US-AZ,Tucson,tx,32.23,-110.97,0.05,,,,3,us-fcc-lms,2026-12-28
+us-j2789,,,,99300,K257FI,145956,US-AZ,Flagstaff,tx,35.24,-111.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5q1g9,,,,99300,KRWV-LP,191648,US-AZ,Gold Canyon,tx,33.34,-111.43,0.1,,,,3,us-fcc-lms,2026-12-28
+us-8gcz1,,,,99300,KEMP,164203,US-AZ,Payson,tx,34.26,-111.25,17,,,,3,us-fcc-lms,2026-12-28
+us-5re1j,,,,99300,K257CD,38482,US-AZ,Phoenix,tx,33.59,-112.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-j26qr,,,,99500,K258DW,157085,US-AZ,Kingman,tx,35.08,-113.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-fa3pm,,,,99500,K258DY,38312,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.16,,,,3,us-fcc-lms,2026-12-28
+us-0vj0t,,,,99500,KWSQ-LP,192016,US-AZ,Mesa,tx,33.49,-111.64,0.002,,,,3,us-fcc-lms,2026-12-28
+us-e4zpz,,,,99500,KRPH,166065,US-AZ,Morristown,tx,34.19,-112.75,7.9,,,,3,us-fcc-lms,2026-12-28
+us-kvjvw,,,,99500,K258DX,40853,US-AZ,Page,tx,37.01,-111.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8f0qe,,,,99500,KCAZ,191876,US-AZ,Rough Rock,tx,36.35,-109.83,3.9,,,,3,us-fcc-lms,2026-12-28
+us-e49t8,,,,99500,KIIM-FM,56052,US-AZ,Tucson,tx,32.25,-111.12,1.25,,,,3,us-fcc-lms,2026-12-28
+us-e4zpz,,,,99500,KRPH-FM1,189907,US-AZ,Wittman,tx,33.95,-112.48,0.625,,,,3,us-fcc-lms,2026-12-28
+us-ng87p,,,,99700,KAFZ,190399,US-AZ,Ash Fork,tx,35.22,-112.49,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rfd3g,,,,99700,KRSN-LP,196788,US-AZ,Show Low,tx,34.21,-109.94,0.002,,,,3,us-fcc-lms,2026-12-28
+us-h4235,,,,99900,K260BR,40555,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.034,,,,3,us-fcc-lms,2026-12-28
+us-4vyzk,,,,99900,KESZ,40992,US-AZ,Phoenix,tx,33.33,-112.06,29,,,,3,us-fcc-lms,2026-12-28
+us-g08ct,,,,99900,K260BL,142731,US-AZ,Prescott,tx,34.49,-112.53,0.082,,,,3,us-fcc-lms,2026-12-28
+us-a9555,,,,99900,KYMZ,184678,US-AZ,Somerton,tx,32.64,-114.56,25,,,,3,us-fcc-lms,2026-12-28
+us-wysd1,,,,99900,KMKR-LP,197567,US-AZ,Tucson,tx,32.23,-110.97,0.05,,,,3,us-fcc-lms,2026-12-28
+us-kjvvp,,,,100100,KGMN-FM1,162222,US-AZ,Bullhead City,tx,35.03,-114.37,0.003,,,,3,us-fcc-lms,2026-12-28
+us-g220y,,,,100100,KVNA-FM,21693,US-AZ,Flagstaff,tx,35.19,-111.65,5.3,,,,3,us-fcc-lms,2026-12-28
+us-kjvvp,,,,100100,KGMN,48680,US-AZ,Kingman,tx,35.11,-113.88,0.91,,,,3,us-fcc-lms,2026-12-28
+us-ez6y8,,,,100100,K261CK,84806,US-AZ,San Xavier,tx,31.88,-111.22,0.01,,,,3,us-fcc-lms,2026-12-28
+us-h7bkt,,,,100300,KCWG-LP,133424,US-AZ,Crown King,tx,34.23,-112.35,0.001,,,,3,us-fcc-lms,2026-12-28
+us-w7eqn,,,,100300,KQMR,22977,US-AZ,Globe,tx,33.29,-110.83,33,,,,3,us-fcc-lms,2026-12-28
+us-7bd8w,,,,100300,K234CF,145014,US-AZ,Prescott,tx,34.69,-112.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cmz95,,,,100300,K262DQ,56338,US-AZ,Prescott,tx,34.49,-112.53,0.24,,,,3,us-fcc-lms,2026-12-28
+us-w49e3,,,,100300,KPYT-LP,134640,US-AZ,Tucson,tx,32.13,-111.07,0.05,,,,3,us-fcc-lms,2026-12-28
+us-cnc7y,,,,100500,KZRJ-LP,191771,US-AZ,Jerome,tx,34.75,-112.11,0.1,,,,3,us-fcc-lms,2026-12-28
+us-zfjfx,,,,100500,KPUP-LP,134483,US-AZ,Patagonia,tx,31.56,-110.74,0.05,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,100500,K263BM,146554,US-AZ,Riviera,tx,35.25,-114.74,0.036,,,,3,us-fcc-lms,2026-12-28
+us-grtdn,,,,100700,KRRK,38314,US-AZ,Desert Hills,tx,34.55,-114.19,0.36,,,,3,us-fcc-lms,2026-12-28
+us-e083g,,,,100700,KJIK,78307,US-AZ,Duncan,tx,33.08,-109.16,10,,,,3,us-fcc-lms,2026-12-28
+us-7bd8w,,,,100700,K264BD,20642,US-AZ,Flagstaff,tx,35.24,-111.60,0.01,,,,3,us-fcc-lms,2026-12-28
+us-grtdn,,,,100700,K264AB,9035,US-AZ,Kingman,tx,35.09,-113.91,0.01,,,,3,us-fcc-lms,2026-12-28
+us-j616v,,,,100700,KPYU-LP,196476,US-AZ,Old Pascua Village,tx,32.25,-110.99,0.05,,,,3,us-fcc-lms,2026-12-28
+us-cvjx4,,,,100700,K264DE,142761,US-AZ,Rancho Vista,tx,34.54,-112.43,0.075,,,,3,us-fcc-lms,2026-12-28
+us-g841t,,,,100700,KSLX-FM,11282,US-AZ,Scottsdale,tx,33.33,-112.06,100,,,,3,us-fcc-lms,2026-12-28
+us-he1s6,,,,100900,K265DZ,155998,US-AZ,Indian Pine,tx,34.13,-109.95,0.25,,,,3,us-fcc-lms,2026-12-28
+us-21paa,,,,100900,KWLP,191061,US-AZ,Peach Springs,tx,35.55,-113.40,8.7,,,,3,us-fcc-lms,2026-12-28
+us-0xav1,,,,100900,KZMK,23445,US-AZ,Sierra Vista,tx,31.55,-110.28,3,,,,3,us-fcc-lms,2026-12-28
+us-70gf2,,,,100900,KXSL-FM,171004,US-AZ,Taylor,tx,34.21,-109.94,1.2,,,,3,us-fcc-lms,2026-12-28
+us-hw5k6,,,,100900,K265CW,64687,US-AZ,Tucson,tx,32.44,-110.78,0.047,,,,3,us-fcc-lms,2026-12-28
+us-mpbyc,,,,100900,KYLK,12660,US-AZ,Yuma,tx,32.64,-114.56,3,,,,3,us-fcc-lms,2026-12-28
+us-v6hq4,,,,101100,KZCE,55425,US-AZ,Cordes Lakes,tx,33.57,-112.56,2.8,,,,3,us-fcc-lms,2026-12-28
+us-d82tc,,,,101100,KOHF-LP,193241,US-AZ,Florence Community,tx,33.02,-111.41,0.05,,,,3,us-fcc-lms,2026-12-28
+us-bg80v,,,,101300,K267CK,156491,US-AZ,Kingman,tx,34.77,-113.62,0.09,,,,3,us-fcc-lms,2026-12-28
+us-xcjfh,,,,101300,KOWI,183358,US-AZ,Oatman,tx,35.03,-114.37,2.2,,,,3,us-fcc-lms,2026-12-28
+us-y7h2t,,,,101300,KXKR,2185,US-AZ,South Tucson,tx,32.19,-110.92,13.5,,,,3,us-fcc-lms,2026-12-28
+us-9tfgr,,,,101500,KSZN-LP,194399,US-AZ,Flagstaff,tx,35.20,-111.62,0.1,,,,3,us-fcc-lms,2026-12-28
+us-z8swe,,,,101500,K268DC,151312,US-AZ,Green Valley,tx,31.93,-111.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ckm2r,,,,101500,KALV-FM,63913,US-AZ,Phoenix,tx,33.33,-112.06,100,,,,3,us-fcc-lms,2026-12-28
+us-9jrs6,,,,101500,KRJY-LP,194426,US-AZ,Yuma,tx,32.72,-114.66,0.05,,,,3,us-fcc-lms,2026-12-28
+us-epw1w,,,,101700,KXBB,198736,US-AZ,Cienega Springs,tx,34.31,-114.17,1.65,,,,3,us-fcc-lms,2026-12-28
+us-4g7sx,,,,101700,KKYZ,171023,US-AZ,Huachuca City,tx,32.02,-110.09,17,,,,3,us-fcc-lms,2026-12-28
+us-ppte4,,,,101700,K269FV,23447,US-AZ,Oro Valley,tx,32.25,-111.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sbhss,,,,101700,K269EE,61511,US-AZ,Prescott,tx,34.54,-112.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-d2dnv,,,,101700,KQAZ,17391,US-AZ,Springerville,tx,34.11,-109.57,55,,,,3,us-fcc-lms,2026-12-28
+us-ay7y8,,,,101900,K270CI,145133,US-AZ,Kingman,tx,35.20,-114.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v4cev,,,,101900,KQSS,72510,US-AZ,Miami,tx,33.41,-110.80,6,,,,3,us-fcc-lms,2026-12-28
+us-yck3z,,,,101900,K270BZ,152717,US-AZ,Phoenix,tx,33.33,-112.06,0.22,,,,3,us-fcc-lms,2026-12-28
+us-8mxet,,,,101900,K270CV,146671,US-AZ,Santan,tx,33.25,-111.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yck3z,,,,102100,K270CW,202759,US-AZ,Buckeye,tx,33.57,-112.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k20b5,,,,102100,KFMA,87841,US-AZ,Oro Valley,tx,32.29,-111.02,100,,,,3,us-fcc-lms,2026-12-28
+us-6kar6,,,,102100,K271BH,8429,US-AZ,Pinetop,tx,34.20,-109.94,0.019,,,,3,us-fcc-lms,2026-12-28
+us-5baa6,,,,102100,KAHM,61510,US-AZ,Spring Valley,tx,34.23,-112.37,26,,,,3,us-fcc-lms,2026-12-28
+us-8cpe8,,,,102300,KWRQ,56341,US-AZ,Clifton,tx,33.37,-109.32,4.3,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,102300,KJJJ-FM2,181248,US-AZ,Kingman,tx,35.09,-113.91,0.5,,,,3,us-fcc-lms,2026-12-28
+us-mvb2h,,,,102500,K273AN,138603,US-AZ,Cottonwood,tx,34.69,-112.12,0.01,,,,3,us-fcc-lms,2026-12-28
+us-jt1hg,,,,102500,KUGO,183305,US-AZ,Grand Canyon Village,tx,35.95,-112.17,14,,,,3,us-fcc-lms,2026-12-28
+us-k2r86,,,,102500,KNIX-FM,7698,US-AZ,Phoenix,tx,33.33,-112.06,29,,,,3,us-fcc-lms,2026-12-28
+us-43ph4,,,,102500,KWAK-LP,191755,US-AZ,San Xavier,tx,32.10,-111.03,0.05,,,,3,us-fcc-lms,2026-12-28
+us-cyc53,,,,102500,K273BS,155953,US-AZ,Show Low,tx,34.13,-109.95,0.095,,,,3,us-fcc-lms,2026-12-28
+us-60vt7,,,,102700,K274DH,30450,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9w4z2,,,,102700,K274AY,138822,US-AZ,Page,tx,36.89,-111.46,0.14,,,,3,us-fcc-lms,2026-12-28
+us-ez6y8,,,,102700,K274AQ,86835,US-AZ,Tucson,tx,32.26,-110.97,0.05,,,,3,us-fcc-lms,2026-12-28
+us-dv0fx,,,,102700,K274CB,137744,US-AZ,Willcox,tx,32.27,-109.83,0.05,,,,3,us-fcc-lms,2026-12-28
+us-hw5k6,,,,102900,K275CN,156697,US-AZ,Oro Valley,tx,32.44,-110.78,0.02,,,,3,us-fcc-lms,2026-12-28
+us-55qgy,,,,102900,KDIF-LP,195405,US-AZ,Phoenix,tx,33.38,-112.05,0.1,,,,3,us-fcc-lms,2026-12-28
+us-vb3mz,,,,102900,K275CP,138167,US-AZ,Phoenix,tx,33.59,-112.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8b5dz,,,,102900,KQST,57293,US-AZ,Sedona,tx,34.87,-111.76,0.5,,,,3,us-fcc-lms,2026-12-28
+us-6718d,,,,103100,KCDX,16764,US-AZ,Florence,tx,32.78,-110.96,42,,,,3,us-fcc-lms,2026-12-28
+us-y7h2t,,,,103100,K276GI,156597,US-AZ,Huachuca City,tx,31.64,-110.34,0.0005,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,103100,K276BM,67805,US-AZ,Kingman,tx,35.09,-113.91,0.082,,,,3,us-fcc-lms,2026-12-28
+us-04p9f,,,,103100,KDMM,198737,US-AZ,Parker Strip,tx,34.31,-114.17,2.8,,,,3,us-fcc-lms,2026-12-28
+us-2bcrf,,,,103100,KSCW-LP,192683,US-AZ,Sun City West,tx,33.66,-112.36,0.1,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,103100,K276FG,48508,US-AZ,Yuma,tx,32.68,-114.62,0.05,,,,3,us-fcc-lms,2026-12-28
+us-ay7y8,,,,103300,K277DK,201367,US-AZ,Bullhead City,tx,35.25,-114.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kqdga,,,,103300,K277AY,144670,US-AZ,Chinle,tx,36.46,-109.10,0.01,,,,3,us-fcc-lms,2026-12-28
+us-ptwx6,,,,103300,K244EI,157329,US-AZ,Corona De Tucson,tx,31.93,-110.63,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9w4z2,,,,103300,K277AR,138607,US-AZ,Cottonwood,tx,34.69,-112.12,0.01,,,,3,us-fcc-lms,2026-12-28
+us-hr5e6,,,,103300,KZKE,56339,US-AZ,Seligman,tx,35.32,-112.77,7.7,,,,3,us-fcc-lms,2026-12-28
+us-c19y0,,,,103300,K277BX,144556,US-AZ,Star Valley,tx,34.27,-111.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fqd90,,,,103500,KLNZ,48738,US-AZ,Glendale,tx,33.60,-112.44,62,,,,3,us-fcc-lms,2026-12-28
+us-kjvvp,,,,103500,K278AA,67364,US-AZ,Lake Havasu City,tx,34.45,-114.37,0.049,,,,3,us-fcc-lms,2026-12-28
+us-nv7qp,,,,103500,K278CN,150097,US-AZ,Prescott,tx,34.54,-112.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jqpdb,,,,103500,K278DE,201056,US-AZ,Taylor,tx,34.21,-109.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z88j9,,,,103700,KRDX,36023,US-AZ,Corona De Tucson,tx,32.02,-110.70,0.019,,,,3,us-fcc-lms,2026-12-28
+us-95kak,,,,103700,KZGL,165966,US-AZ,Flagstaff,tx,35.24,-111.60,0.56,,,,3,us-fcc-lms,2026-12-28
+us-1pws6,,,,103900,KIDD,762221,US-AZ,Fort Mohave,tx,35.17,-114.64,4.2,,,,3,us-fcc-lms,2026-12-28
+us-7vh7z,,,,103900,KMVA,54944,US-AZ,Gilbert,tx,33.25,-111.53,100,,,,3,us-fcc-lms,2026-12-28
+us-19frr,,,,103900,K280EH,30448,US-AZ,Kingman,tx,35.11,-113.88,0.01,,,,3,us-fcc-lms,2026-12-28
+us-h1kdc,,,,103900,K280GH,41608,US-AZ,Prescott,tx,34.49,-112.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7ax8r,,,,104100,K281CC,138162,US-AZ,Benson,tx,31.99,-110.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c191v,,,,104100,K281BO,92863,US-AZ,Clifton,tx,32.89,-109.31,0.01,,,,3,us-fcc-lms,2026-12-28
+us-g396b,,,,104100,K281BE,64686,US-AZ,Flagstaff,tx,35.24,-111.60,0.01,,,,3,us-fcc-lms,2026-12-28
+us-w08rw,,,,104100,K281DK,67363,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rh9x5,,,,104100,KFLT-FM,20403,US-AZ,Tucson,tx,32.29,-111.02,1.6,,,,3,us-fcc-lms,2026-12-28
+us-py8cn,,,,104300,KZNY,52818,US-AZ,Camp Verde,tx,34.23,-112.35,40,,,,3,us-fcc-lms,2026-12-28
+us-a0h5a,,,,104500,K283DC,201630,US-AZ,Catalina,tx,32.48,-110.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0d6yn,,,,104500,KZUL-FM,39562,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.27,,,,3,us-fcc-lms,2026-12-28
+us-96ybs,,,,104500,KZXQ,78273,US-AZ,Lake Of The Woods,tx,34.21,-109.94,0.1,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,104500,K283BZ,152102,US-AZ,Peach Springs,tx,35.20,-114.03,0.03,,,,3,us-fcc-lms,2026-12-28
+us-s67z8,,,,104500,KXZK,164116,US-AZ,Vail,tx,31.93,-110.63,4.1,,,,3,us-fcc-lms,2026-12-28
+us-s2qxw,,,,104500,KCEC-FM,21207,US-AZ,Wellton,tx,32.67,-114.34,1.75,,,,3,us-fcc-lms,2026-12-28
+us-pm65r,,,,104700,K284BO,51645,US-AZ,Flagstaff,tx,35.24,-111.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y9asx,,,,104700,KZZP,47742,US-AZ,Mesa,tx,33.33,-112.06,29,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,104700,K284BJ,156864,US-AZ,Williams,tx,35.20,-112.21,0.01,,,,3,us-fcc-lms,2026-12-28
+us-xy4dp,,,,104900,K285HA,138591,US-AZ,Cottonwood,tx,34.69,-112.12,0.042,,,,3,us-fcc-lms,2026-12-28
+us-9zt0s,,,,104900,KWCX-FM,72659,US-AZ,Tanque Verde,tx,32.31,-110.72,3,,,,3,us-fcc-lms,2026-12-28
+us-yvgrm,,,,104900,K285DL,64688,US-AZ,Tucson,tx,32.29,-111.02,0.231,,,,3,us-fcc-lms,2026-12-28
+us-ka86r,,,,104900,KWIM,71795,US-AZ,Window Rock,tx,35.66,-109.03,30,,,,3,us-fcc-lms,2026-12-28
+us-1g4fj,,,,105100,KXAZ,762492,US-AZ,Kearny,tx,33.06,-111.05,1.55,,,,3,us-fcc-lms,2026-12-28
+us-q8c5p,,,,105100,K286BS,23314,US-AZ,Miami,tx,33.41,-110.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0pvcr,,,,105100,KQBU-FM,29021,US-AZ,Wickenburg,tx,34.19,-112.75,46,,,,3,us-fcc-lms,2026-12-28
+us-ryd2x,,,,105300,KZLZ,36022,US-AZ,Casas Adobes,tx,32.25,-111.12,0.58,,,,3,us-fcc-lms,2026-12-28
+us-7bd8w,,,,105300,K287BZ,144651,US-AZ,Cottonwood,tx,34.69,-112.12,0.01,,,,3,us-fcc-lms,2026-12-28
+us-gy42a,,,,105300,K287BL,141692,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.099,,,,3,us-fcc-lms,2026-12-28
+us-ashh2,,,,105300,K287BX,21071,US-AZ,Mesa,tx,33.59,-112.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,105300,K287BM,156382,US-AZ,Peach Springs,tx,35.20,-114.03,0.03,,,,3,us-fcc-lms,2026-12-28
+us-csj6p,,,,105300,K287AI,155929,US-AZ,Vernon,tx,34.25,-109.59,0.01,,,,3,us-fcc-lms,2026-12-28
+us-8mxet,,,,105500,KAIZ,2749,US-AZ,Avondale,tx,33.59,-112.09,5,,,,3,us-fcc-lms,2026-12-28
+us-sg6hr,,,,105500,KSNX,171019,US-AZ,Heber,tx,34.46,-110.40,100,,,,3,us-fcc-lms,2026-12-28
+us-hw5k6,,,,105700,K237FX,157257,US-AZ,Casas Adobes,tx,32.25,-111.12,0.1,,,,3,us-fcc-lms,2026-12-28
+us-pw0fg,,,,105700,K289AD,53616,US-AZ,Chinle,tx,36.46,-109.10,0.009,,,,3,us-fcc-lms,2026-12-28
+us-xg4sz,,,,105700,KVRD-FM,35865,US-AZ,Cottonwood,tx,34.69,-112.12,0.3,,,,3,us-fcc-lms,2026-12-28
+us-4vatg,,,,105700,KOAS,25692,US-AZ,Dolan Springs,tx,35.83,-114.32,0.078,,,,3,us-fcc-lms,2026-12-28
+us-bg80v,,,,105700,K289BY,156769,US-AZ,Havasu Heights,tx,34.87,-114.15,0.01,,,,3,us-fcc-lms,2026-12-28
+us-av6tb,,,,105700,K289CU,156808,US-AZ,Lake Havasu City,tx,34.49,-114.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-36qd3,,,,105900,KHOT-FM1,136351,US-AZ,Glendale,tx,33.45,-112.07,7,,,,3,us-fcc-lms,2026-12-28
+us-36qd3,,,,105900,KHOT-FM,59422,US-AZ,Paradise Valley,tx,33.59,-111.76,36,,,,3,us-fcc-lms,2026-12-28
+us-yvjas,,,,105900,KCNL,191555,US-AZ,Quartzsite,tx,33.57,-114.35,0.39,,,,3,us-fcc-lms,2026-12-28
+us-m5n39,,,,106100,KDXU-FM,69623,US-AZ,Colorado City,tx,37.09,-113.19,35,,,,3,us-fcc-lms,2026-12-28
+us-xq5qt,,,,106100,KURE-LP,192913,US-AZ,Eloy,tx,32.83,-111.59,0.062,,,,3,us-fcc-lms,2026-12-28
+us-nm2zh,,,,106100,K291CU,200566,US-AZ,Globe,tx,33.41,-110.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-me9xw,,,,106100,KFSZ,164209,US-AZ,Munds Park,tx,34.97,-111.51,4.3,,,,3,us-fcc-lms,2026-12-28
+us-mvb2h,,,,106100,K291AL,138786,US-AZ,Prescott,tx,34.49,-112.53,0.01,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,106100,K291BU,141878,US-AZ,Yucca,tx,35.03,-114.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,106300,K292ES,27981,US-AZ,Cane Springs,tx,35.09,-113.91,0.08,,,,3,us-fcc-lms,2026-12-28
+us-ckxyd,,,,106300,KVSU,762222,US-AZ,Desert Hills,tx,34.60,-114.37,0.9,,,,3,us-fcc-lms,2026-12-28
+us-avppr,,,,106300,KTGV,57504,US-AZ,Oracle,tx,32.44,-110.78,0.47,,,,3,us-fcc-lms,2026-12-28
+us-d57fs,,,,106300,KOMR,55913,US-AZ,Sun City,tx,33.98,-112.34,23,,,,3,us-fcc-lms,2026-12-28
+us-avppr,,,,106300,KTGV-FM1,178359,US-AZ,Tucson,tx,32.29,-111.02,10,,,,3,us-fcc-lms,2026-12-28
+us-brbn8,,,,106500,KKMR,2740,US-AZ,Arizona City,tx,32.76,-111.67,0.86,,,,3,us-fcc-lms,2026-12-28
+us-dm2jk,,,,106500,K293BR,156833,US-AZ,Parker,tx,34.14,-114.28,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cbmk4,,,,106500,K293CO,142604,US-AZ,Phoenix,tx,33.39,-112.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7bd8w,,,,106500,K293DD,156453,US-AZ,Prescott Valley,tx,34.69,-112.12,0.099,,,,3,us-fcc-lms,2026-12-28
+us-3x92c,,,,106700,KFUE,2750,US-AZ,Buckeye,tx,33.45,-112.60,6,,,,3,us-fcc-lms,2026-12-28
+us-gn4ga,,,,106700,K294BU,54322,US-AZ,Kingman,tx,35.11,-113.89,0.099,,,,3,us-fcc-lms,2026-12-28
+us-jjqgg,,,,106700,K294CQ,156889,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.132,,,,3,us-fcc-lms,2026-12-28
+us-y6edr,,,,106700,K294AN,20655,US-AZ,Payson,tx,34.29,-111.19,0.012,,,,3,us-fcc-lms,2026-12-28
+us-sy32g,,,,106700,KNKI,78413,US-AZ,Pinetop,tx,34.03,-109.79,65,,,,3,us-fcc-lms,2026-12-28
+us-wqktj,,,,106700,K294CR,152140,US-AZ,Tucson,tx,32.25,-111.12,0.067,,,,3,us-fcc-lms,2026-12-28
+us-cx0c9,,,,106900,K295AL,72511,US-AZ,Little Acres,tx,33.29,-110.84,0.015,,,,3,us-fcc-lms,2026-12-28
+us-cswgz,,,,106900,KLMN-LP,779170,US-AZ,Mount Lemmon,tx,32.44,-110.75,0.001,,,,3,us-fcc-lms,2026-12-28
+us-7bd8w,,,,106900,KPPV-FM2,190350,US-AZ,Prescott Valley,tx,34.70,-112.12,0.1,,,,3,us-fcc-lms,2026-12-28
+us-7bd8w,,,,106900,KPPV,53414,US-AZ,Prescott Valley,tx,34.49,-112.53,4,,,,3,us-fcc-lms,2026-12-28
+us-2ywby,,,,106900,K293DA,202336,US-AZ,Sedona,tx,34.86,-111.82,0.17,,,,3,us-fcc-lms,2026-12-28
+us-zdqe6,,,,107100,KLJX-LP,193094,US-AZ,Flagstaff,tx,35.19,-111.66,0.1,,,,3,us-fcc-lms,2026-12-28
+us-026nt,,,,107100,KVVA-FM,1331,US-AZ,Sun Lakes,tx,33.33,-112.07,2.85,,,,3,us-fcc-lms,2026-12-28
+us-qaa3j,,,,107100,K296GT,147206,US-AZ,Tucson,tx,32.25,-111.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xwmq3,,,,107300,KFXR-FM,66816,US-AZ,Chinle,tx,36.35,-109.83,3.6,,,,3,us-fcc-lms,2026-12-28
+us-w08rw,,,,107500,K298DI,9036,US-AZ,Kingman,tx,35.11,-113.89,0.099,,,,3,us-fcc-lms,2026-12-28
+us-14atr,,,,107500,K298BS,157424,US-AZ,Lake Havasu City,tx,34.49,-114.22,0.05,,,,3,us-fcc-lms,2026-12-28
+us-fqq6e,,,,107500,K298BU,156403,US-AZ,Peach Springs,tx,35.25,-114.75,0.05,,,,3,us-fcc-lms,2026-12-28
+us-y6v5n,,,,107500,K298CK,149325,US-AZ,Phoenix,tx,33.59,-112.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-77kph,,,,107500,KSED,55402,US-AZ,Sedona,tx,34.97,-111.51,100,,,,3,us-fcc-lms,2026-12-28
+us-d8p7s,,,,107500,KHYT,56053,US-AZ,Tucson,tx,32.25,-111.12,92,,,,3,us-fcc-lms,2026-12-28
+us-0p47m,,,,107900,KMLE,59965,US-AZ,Chandler,tx,33.33,-112.06,100,,,,3,us-fcc-lms,2026-12-28
+us-6c536,,,,107900,K300CI,149233,US-AZ,Flagstaff,tx,35.24,-111.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w08rw,,,,107900,K300CQ,147834,US-AZ,Lake Havasu City,tx,34.55,-114.19,0.115,,,,3,us-fcc-lms,2026-12-28
+us-gjggd,,,,107900,KVGS,25752,US-AZ,Meadview,tx,35.84,-114.32,100,,,,3,us-fcc-lms,2026-12-28
+us-3gbbv,,,,107900,KCKO,171003,US-AZ,Rio Rico,tx,31.39,-110.92,1.8,,,,3,us-fcc-lms,2026-12-28
+us-q6639,,,,107900,K300CL,151203,US-AZ,Show Low,tx,34.21,-109.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ez6y8,,,,107900,K300CV,138164,US-AZ,Tucson,tx,32.15,-110.93,0.05,,,,3,us-fcc-lms,2026-12-28

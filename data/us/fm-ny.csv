@@ -1,0 +1,842 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-34z64,,,,88100,WLHV,173238,US-NY,Annandale-On-Hudson,tx,42.10,-73.73,0.91,,,,3,us-fcc-lms,2026-12-28
+us-42qwp,,,,88100,WXBA,6726,US-NY,Brentwood,tx,40.77,-73.25,0.18,,,,3,us-fcc-lms,2026-12-28
+us-0m22q,,,,88100,WCWP,38332,US-NY,Brookville,tx,40.82,-73.60,0.1,,,,3,us-fcc-lms,2026-12-28
+us-3zhgs,,,,88100,W201BE,76995,US-NY,Buffalo,tx,42.93,-78.79,0.08,,,,3,us-fcc-lms,2026-12-28
+us-hc2n9,,,,88100,WSLZ,176912,US-NY,Cape Vincent,tx,44.12,-76.34,2,,,,3,us-fcc-lms,2026-12-28
+us-et4v6,,,,88100,WVVC-FM,171935,US-NY,Dolgeville,tx,43.10,-74.94,0.15,,,,3,us-fcc-lms,2026-12-28
+us-zgj4m,,,,88100,WMTQ,175837,US-NY,Elmira,tx,42.11,-76.87,0.09,,,,3,us-fcc-lms,2026-12-28
+us-b2xx3,,,,88100,WSQN,171732,US-NY,Greene,tx,42.44,-75.51,4.5,,,,3,us-fcc-lms,2026-12-28
+us-bq1qc,,,,88100,W201CD,88637,US-NY,Ithaca,tx,42.43,-76.45,0.053,,,,3,us-fcc-lms,2026-12-28
+us-287ga,,,,88100,WUBJ,63120,US-NY,Jamestown,tx,42.18,-79.34,2.7,,,,3,us-fcc-lms,2026-12-28
+us-ed7h5,,,,88100,WGWR,79020,US-NY,Liberty,tx,41.80,-74.78,0.038,,,,3,us-fcc-lms,2026-12-28
+us-2kns4,,,,88100,WJZZ,89510,US-NY,Montgomery,tx,41.46,-74.32,0.099,,,,3,us-fcc-lms,2026-12-28
+us-kmetd,,,,88100,WXLU,66428,US-NY,Peru,tx,44.57,-73.67,1,,,,3,us-fcc-lms,2026-12-28
+us-8krdh,,,,88100,W201DQ,139047,US-NY,Utica,tx,43.04,-75.20,0.01,,,,3,us-fcc-lms,2026-12-28
+us-fcf97,,,,88100,WARY,71709,US-NY,Valhalla,tx,41.07,-73.79,0.042,,,,3,us-fcc-lms,2026-12-28
+us-ndxgk,,,,88100,WKEL,20953,US-NY,Webster,tx,43.07,-77.09,0.099,,,,3,us-fcc-lms,2026-12-28
+us-9m818,,,,88300,WCOU,20634,US-NY,Attica,tx,42.83,-78.21,11,,,,3,us-fcc-lms,2026-12-28
+us-vdgcj,,,,88300,WCIN,768386,US-NY,Bath,tx,42.36,-77.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zbpgh,,,,88300,WVCR-FM,60295,US-NY,Loudonville,tx,42.64,-74.00,12.5,,,,3,us-fcc-lms,2026-12-28
+us-zrsrz,,,,88300,WFSO,11077,US-NY,Olivebridge,tx,41.91,-74.25,0.58,,,,3,us-fcc-lms,2026-12-28
+us-rdybm,,,,88300,W202CI,24619,US-NY,Richville,tx,44.35,-75.49,0.055,,,,3,us-fcc-lms,2026-12-28
+us-e81h9,,,,88300,WLIW-FM,38340,US-NY,Southampton,tx,40.89,-72.44,25,,,,3,us-fcc-lms,2026-12-28
+us-t8mwe,,,,88300,WSBU,62106,US-NY,St. Bonaventure,tx,42.08,-78.48,0.165,,,,3,us-fcc-lms,2026-12-28
+us-btz53,,,,88300,WAER,64354,US-NY,Syracuse,tx,43.03,-76.13,50,,,,3,us-fcc-lms,2026-12-28
+us-h31da,,,,88300,WXLS,175082,US-NY,Tupper Lake,tx,44.16,-74.48,0.11,,,,3,us-fcc-lms,2026-12-28
+us-qn80s,,,,88500,WANR,174780,US-NY,Brewster,tx,41.38,-73.53,0.235,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88500,W203AW,90461,US-NY,Fredonia,tx,42.45,-79.30,0.019,,,,3,us-fcc-lms,2026-12-28
+us-y2j4r,,,,88500,WPOB,52782,US-NY,Plainview,tx,40.80,-73.46,0.125,,,,3,us-fcc-lms,2026-12-28
+us-xqzhy,,,,88500,WAIB-LP,193947,US-NY,Redwood,tx,44.31,-75.75,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ezj6n,,,,88500,WMHY,174409,US-NY,Richfield Springs,tx,42.92,-74.95,0.61,,,,3,us-fcc-lms,2026-12-28
+us-3m1cw,,,,88500,WRUR-FM,69138,US-NY,Rochester,tx,43.14,-77.58,2.6,,,,3,us-fcc-lms,2026-12-28
+us-j2qqz,,,,88500,WCII,20635,US-NY,Spencer,tx,42.01,-76.26,17,,,,3,us-fcc-lms,2026-12-28
+us-88gzy,,,,88500,WKWZ,64351,US-NY,Syosset,tx,40.80,-73.46,0.125,,,,3,us-fcc-lms,2026-12-28
+us-s7axq,,,,88700,WBFO,63113,US-NY,Buffalo,tx,43.00,-78.76,50,,,,3,us-fcc-lms,2026-12-28
+us-z348n,,,,88700,WREM,175080,US-NY,Canton,tx,44.53,-75.10,2.6,,,,3,us-fcc-lms,2026-12-28
+us-cy043,,,,88700,WHCL-FM,68224,US-NY,Clinton,tx,43.05,-75.41,0.27,,,,3,us-fcc-lms,2026-12-28
+us-712fb,,,,88700,WTMI,172348,US-NY,Fleming,tx,42.80,-76.44,0.6,,,,3,us-fcc-lms,2026-12-28
+us-7k549,,,,88700,WRHU,27443,US-NY,Hempstead,tx,40.72,-73.60,0.47,,,,3,us-fcc-lms,2026-12-28
+us-7p2d1,,,,88700,WSQA,81145,US-NY,Hornell,tx,42.27,-77.63,4.5,,,,3,us-fcc-lms,2026-12-28
+us-ra2ak,,,,88700,W204CJ,66421,US-NY,Lake Placid,tx,44.29,-73.99,0.013,,,,3,us-fcc-lms,2026-12-28
+us-hckw6,,,,88700,WEER,91175,US-NY,Montauk,tx,41.03,-71.98,1.7,,,,3,us-fcc-lms,2026-12-28
+us-gq1xb,,,,88700,WSLH,767618,US-NY,Old Forge,tx,43.69,-74.96,0.11,,,,3,us-fcc-lms,2026-12-28
+us-5amma,,,,88700,WRHV,73265,US-NY,Poughkeepsie,tx,41.72,-74.00,0.23,,,,3,us-fcc-lms,2026-12-28
+us-r2spj,,,,88700,WFNP,63126,US-NY,Rosendale,tx,41.72,-74.00,0.23,,,,3,us-fcc-lms,2026-12-28
+us-jmah0,,,,88900,WCIY,20643,US-NY,Canandaigua,tx,42.75,-77.43,0.68,,,,3,us-fcc-lms,2026-12-28
+us-6m62d,,,,88900,W205CB,121884,US-NY,Cayuga Heights,tx,42.45,-76.54,0.168,,,,3,us-fcc-lms,2026-12-28
+us-2zcgz,,,,88900,WELN,767429,US-NY,Ellenburg,tx,44.85,-73.97,0.2,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88900,W205BR,88492,US-NY,Elmira,tx,42.03,-76.78,0.01,,,,3,us-fcc-lms,2026-12-28
+us-vaq8w,,,,88900,WCVF-FM,4302,US-NY,Fredonia,tx,42.45,-79.34,0.13,,,,3,us-fcc-lms,2026-12-28
+us-vtka9,,,,88900,WYRR,175899,US-NY,Lakewood,tx,42.18,-79.32,0.42,,,,3,us-fcc-lms,2026-12-28
+us-r38s6,,,,88900,WWES,176621,US-NY,Mount Kisco,tx,41.25,-73.68,0.4,,,,3,us-fcc-lms,2026-12-28
+us-jydw4,,,,88900,WNYO,63122,US-NY,Oswego,tx,43.45,-76.54,0.1,,,,3,us-fcc-lms,2026-12-28
+us-fktj3,,,,88900,W205BW,122754,US-NY,Paul Smiths,tx,44.44,-74.26,0.055,,,,3,us-fcc-lms,2026-12-28
+us-rjct0,,,,88900,WRPJ,60889,US-NY,Port Jervis,tx,41.43,-74.58,0.5,,,,3,us-fcc-lms,2026-12-28
+us-5ybmt,,,,88900,WFRS,20927,US-NY,Smithtown,tx,40.81,-73.18,1.5,,,,3,us-fcc-lms,2026-12-28
+us-jq80b,,,,88900,W258CU,139344,US-NY,Southampton,tx,40.97,-72.35,0.019,,,,3,us-fcc-lms,2026-12-28
+us-19d56,,,,88900,WSIA,65557,US-NY,Staten Island,tx,40.60,-74.11,0.011,,,,3,us-fcc-lms,2026-12-28
+us-64d1d,,,,88900,WCIJ,174290,US-NY,Unadilla,tx,42.39,-75.33,6.5,,,,3,us-fcc-lms,2026-12-28
+us-wahyy,,,,88900,WSLJ,66429,US-NY,Watertown,tx,43.96,-75.84,0.28,,,,3,us-fcc-lms,2026-12-28
+us-71qw5,,,,89100,WDWN,9426,US-NY,Auburn,tx,42.94,-76.54,3,,,,3,us-fcc-lms,2026-12-28
+us-vg7dg,,,,89100,WBSU,63118,US-NY,Brockport,tx,43.21,-77.95,7.3,,,,3,us-fcc-lms,2026-12-28
+us-6khja,,,,89100,WCOV-FM,20640,US-NY,Friendship,tx,42.12,-78.18,9.5,,,,3,us-fcc-lms,2026-12-28
+us-3zhgs,,,,89100,W206BZ,90134,US-NY,Lockport,tx,43.15,-78.67,0.027,,,,3,us-fcc-lms,2026-12-28
+us-4zv16,,,,89100,WNYU-FM1,133733,US-NY,New York,tx,40.73,-74.00,0.005,,,,3,us-fcc-lms,2026-12-28
+us-4zv16,,,,89100,WNYU-FM,48695,US-NY,New York,tx,40.86,-73.91,8.3,,,,3,us-fcc-lms,2026-12-28
+us-5jecw,,,,89100,W206AW,91575,US-NY,Pawling,tx,41.71,-73.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ephvv,,,,89100,WMHT-FM,73266,US-NY,Schenectady,tx,42.63,-74.01,6.1,,,,3,us-fcc-lms,2026-12-28
+us-6ajxe,,,,89100,WJPZ-FM,73148,US-NY,Syracuse,tx,43.03,-76.13,1,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,89100,W206CI,87055,US-NY,West Schuyler,tx,43.14,-75.18,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rp4g2,,,,89300,WSKG-FM,74039,US-NY,Binghamton,tx,42.06,-75.95,11.5,,,,3,us-fcc-lms,2026-12-28
+us-f82qw,,,,89300,WRVH,174526,US-NY,Clayton,tx,44.25,-76.03,7.9,,,,3,us-fcc-lms,2026-12-28
+us-vpxe4,,,,89300,WGSS,175776,US-NY,Copiague,tx,40.68,-73.38,0.11,,,,3,us-fcc-lms,2026-12-28
+us-f0vyb,,,,89300,WGSU,63124,US-NY,Geneseo,tx,42.80,-77.82,0.4,,,,3,us-fcc-lms,2026-12-28
+us-g1rab,,,,89300,WLJP,60900,US-NY,Monroe,tx,41.38,-74.14,1.6,,,,3,us-fcc-lms,2026-12-28
+us-c716r,,,,89300,WCGP,174382,US-NY,Silver Creek,tx,42.58,-78.96,5,,,,3,us-fcc-lms,2026-12-28
+us-b6dqa,,,,89300,WMHN,40430,US-NY,Webster,tx,43.23,-77.45,1,,,,3,us-fcc-lms,2026-12-28
+us-1wxw9,,,,89500,WCOF,122027,US-NY,Arcade,tx,42.46,-78.31,1,,,,3,us-fcc-lms,2026-12-28
+us-3hpev,,,,89500,WSLU,66433,US-NY,Canton,tx,44.53,-75.10,40,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,89500,W208BC,106548,US-NY,Corning,tx,42.14,-77.08,0.01,,,,3,us-fcc-lms,2026-12-28
+us-dsn64,,,,89500,WEOS,65559,US-NY,Geneva,tx,42.81,-77.09,6,,,,3,us-fcc-lms,2026-12-28
+us-ekh5z,,,,89500,WUUA,173565,US-NY,Glen Spey,tx,41.52,-74.87,0.11,,,,3,us-fcc-lms,2026-12-28
+us-0hang,,,,89500,WUNY,53735,US-NY,Utica,tx,43.14,-75.18,6.3,,,,3,us-fcc-lms,2026-12-28
+us-rc7s1,,,,89700,WALF,973,US-NY,Alfred,tx,42.25,-77.79,0.2,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,89700,W209CI,94040,US-NY,Binghamton,tx,42.06,-75.94,0.01,,,,3,us-fcc-lms,2026-12-28
+us-akgdc,,,,89700,WKVJ,91724,US-NY,Dannemora,tx,44.57,-73.67,5.2,,,,3,us-fcc-lms,2026-12-28
+us-6nt5p,,,,89700,WITR,57280,US-NY,Henrietta,tx,43.09,-77.67,3,,,,3,us-fcc-lms,2026-12-28
+us-hhf4y,,,,89700,WNJA,71913,US-NY,Jamestown,tx,42.05,-79.09,2.2,,,,3,us-fcc-lms,2026-12-28
+us-5jecw,,,,89700,WFGB,60896,US-NY,Kingston,tx,42.09,-74.10,0.6,,,,3,us-fcc-lms,2026-12-28
+us-2w2ab,,,,89700,WXLD,175083,US-NY,Lowville,tx,43.81,-75.51,0.22,,,,3,us-fcc-lms,2026-12-28
+us-yh672,,,,89700,W209CJ,90511,US-NY,Mount Kisco,tx,41.23,-73.72,0.008,,,,3,us-fcc-lms,2026-12-28
+us-mjzfv,,,,89700,WOBI,767292,US-NY,Oak Beach,tx,40.63,-73.33,0.15,,,,3,us-fcc-lms,2026-12-28
+us-vjgxt,,,,89700,WRFI,172825,US-NY,Odessa,tx,42.30,-76.63,3.2,,,,3,us-fcc-lms,2026-12-28
+us-6zdmt,,,,89700,WRHO,26330,US-NY,Oneonta,tx,42.46,-75.07,0.27,,,,3,us-fcc-lms,2026-12-28
+us-tjwx4,,,,89700,WRUC,68273,US-NY,Schenectady,tx,42.82,-73.93,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ew4nd,,,,89900,WBWA,20725,US-NY,Buffalo,tx,42.64,-78.72,3,,,,3,us-fcc-lms,2026-12-28
+us-7g58c,,,,89900,WOPG-FM,171661,US-NY,Esperance,tx,42.77,-74.68,1.4,,,,3,us-fcc-lms,2026-12-28
+us-w0293,,,,89900,WKCR-FM,68270,US-NY,New York,tx,40.76,-73.99,1.35,,,,3,us-fcc-lms,2026-12-28
+us-az5yt,,,,89900,WXLG,66425,US-NY,North Creek,tx,43.67,-74.05,0.2,,,,3,us-fcc-lms,2026-12-28
+us-6m62d,,,,89900,W210BL,92871,US-NY,Norwich,tx,42.51,-75.49,0.019,,,,3,us-fcc-lms,2026-12-28
+us-vg21r,,,,89900,WSUF,58516,US-NY,Noyack,tx,41.11,-72.37,12,,,,3,us-fcc-lms,2026-12-28
+us-6m62d,,,,89900,WRVO,63115,US-NY,Oswego,tx,43.42,-76.54,50,,,,3,us-fcc-lms,2026-12-28
+us-swjs1,,,,90100,WGMC,25113,US-NY,Greece,tx,43.24,-77.69,15,,,,3,us-fcc-lms,2026-12-28
+us-8xn8v,,,,90100,WRCU-FM,12241,US-NY,Hamilton,tx,42.81,-75.53,1.9,,,,3,us-fcc-lms,2026-12-28
+us-m25s7,,,,90100,WITH,86349,US-NY,Ithaca,tx,42.58,-76.56,2,,,,3,us-fcc-lms,2026-12-28
+us-cz1rc,,,,90100,W211BU,86890,US-NY,Keene,tx,44.25,-73.76,0.01,,,,3,us-fcc-lms,2026-12-28
+us-anzp4,,,,90100,W264DZ,20702,US-NY,Kingston,tx,42.09,-74.10,0.01,,,,3,us-fcc-lms,2026-12-28
+us-sddg2,,,,90100,WMHQ,89863,US-NY,Malone,tx,44.83,-74.38,2.7,,,,3,us-fcc-lms,2026-12-28
+us-wv379,,,,90100,W211AE,53718,US-NY,"Mayville, Etc.",tx,42.25,-79.51,0.003,,,,3,us-fcc-lms,2026-12-28
+us-4v1j5,,,,90100,WMFU,60031,US-NY,Mount Hope,tx,41.43,-74.58,1.1,,,,3,us-fcc-lms,2026-12-28
+us-6g8eh,,,,90100,WPUT,175564,US-NY,North Salem,tx,41.38,-73.58,0.66,,,,3,us-fcc-lms,2026-12-28
+us-ra2ak,,,,90100,W211CE,70845,US-NY,Oneonta,tx,42.46,-75.08,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yc08j,,,,90100,WANZ,176616,US-NY,Stamford,tx,42.37,-74.66,0.23,,,,3,us-fcc-lms,2026-12-28
+us-3p261,,,,90100,WUSB,63110,US-NY,Stony Brook,tx,40.84,-73.04,3.6,,,,3,us-fcc-lms,2026-12-28
+us-d52yp,,,,90100,WKWV,85461,US-NY,Watertown,tx,43.95,-75.73,0.4,,,,3,us-fcc-lms,2026-12-28
+us-f4yb8,,,,90100,WIFF,2868,US-NY,Windsor,tx,42.05,-75.70,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ra2ak,,,,90300,WAMC-FM,70849,US-NY,Albany,tx,42.64,-73.17,10,,,,3,us-fcc-lms,2026-12-28
+us-aystj,,,,90300,WKRB,34902,US-NY,Brooklyn,tx,40.58,-73.93,0.01,,,,3,us-fcc-lms,2026-12-28
+us-23tdq,,,,90300,WHPC,47429,US-NY,Garden City,tx,40.73,-73.59,0.5,,,,3,us-fcc-lms,2026-12-28
+us-7vjck,,,,90300,W212BA,86853,US-NY,Geneva,tx,42.86,-76.99,0.088,,,,3,us-fcc-lms,2026-12-28
+us-0jfs0,,,,90300,WXXY,27689,US-NY,Houghton,tx,42.38,-78.18,6,,,,3,us-fcc-lms,2026-12-28
+us-3hpev,,,,90300,W212BQ,122757,US-NY,Morristown,tx,44.59,-75.64,0.055,,,,3,us-fcc-lms,2026-12-28
+us-n0t3n,,,,90300,WHCR-FM,11412,US-NY,New York,tx,40.82,-73.95,0.008,,,,3,us-fcc-lms,2026-12-28
+us-yy19b,,,,90300,W212CC,20708,US-NY,Newburgh,tx,41.49,-73.95,0.01,,,,3,us-fcc-lms,2026-12-28
+us-25hxk,,,,90300,WQXW,71711,US-NY,Ossining,tx,41.15,-73.79,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90300,W214AR,78019,US-NY,Oswego,tx,43.41,-76.46,0.027,,,,3,us-fcc-lms,2026-12-28
+us-k0hrm,,,,90300,WRUN,87836,US-NY,Remsen,tx,43.35,-75.23,1.2,,,,3,us-fcc-lms,2026-12-28
+us-92a2f,,,,90300,WRVD,63131,US-NY,Syracuse,tx,43.04,-76.14,0.28,,,,3,us-fcc-lms,2026-12-28
+us-90syr,,,,90500,WBXL,3639,US-NY,Baldwinsville,tx,43.16,-76.31,0.175,,,,3,us-fcc-lms,2026-12-28
+us-p47bh,,,,90500,WHRW,63105,US-NY,Binghamton,tx,42.09,-75.97,1.45,,,,3,us-fcc-lms,2026-12-28
+us-v8378,,,,90500,WSUC-FM,63111,US-NY,Cortland,tx,42.60,-76.19,1.4,,,,3,us-fcc-lms,2026-12-28
+us-2h695,,,,90500,WMVQ,87460,US-NY,Fenner,tx,42.97,-75.78,0.049,,,,3,us-fcc-lms,2026-12-28
+us-5ggk3,,,,90500,WSLG,175081,US-NY,Gouverneur,tx,44.26,-75.58,2,,,,3,us-fcc-lms,2026-12-28
+us-yaxkv,,,,90500,WJFF,54516,US-NY,Jeffersonville,tx,41.80,-74.78,3.2,,,,3,us-fcc-lms,2026-12-28
+us-rdybm,,,,90500,W213AR,5523,US-NY,Lyons Falls,tx,43.64,-75.35,0.018,,,,3,us-fcc-lms,2026-12-28
+us-rdybm,,,,90500,W213BL,121969,US-NY,Oneonta,tx,42.42,-75.09,0.01,,,,3,us-fcc-lms,2026-12-28
+us-sxp3v,,,,90500,W213CH,88512,US-NY,Plattsburgh,tx,44.77,-73.61,0.01,,,,3,us-fcc-lms,2026-12-28
+us-e6p42,,,,90500,WTWT,172674,US-NY,Portville,tx,42.05,-78.46,2.5,,,,3,us-fcc-lms,2026-12-28
+us-xzk79,,,,90500,W213AC,20722,US-NY,Poughkeepsie,tx,41.72,-73.99,0.01,,,,3,us-fcc-lms,2026-12-28
+us-x9bje,,,,90500,WBER,43523,US-NY,Rochester,tx,43.03,-77.42,2.5,,,,3,us-fcc-lms,2026-12-28
+us-zd4hv,,,,90500,WSLL,66435,US-NY,Saranac Lake,tx,44.34,-74.13,0.6,,,,3,us-fcc-lms,2026-12-28
+us-rp4g2,,,,90500,W213BW,74033,US-NY,Watkins Glen,tx,42.31,-76.82,0.01,,,,3,us-fcc-lms,2026-12-28
+us-shewf,,,,90700,WGXC,171971,US-NY,Acra,tx,42.33,-73.97,3.3,,,,3,us-fcc-lms,2026-12-28
+us-2gnyn,,,,90700,W214AA,74038,US-NY,Corning,tx,42.14,-77.08,0.008,,,,3,us-fcc-lms,2026-12-28
+us-6m62d,,,,90700,W214BR,93939,US-NY,Geneva,tx,42.86,-77.02,0.01,,,,3,us-fcc-lms,2026-12-28
+us-gy4ax,,,,90700,WLJH,77582,US-NY,Glens Falls,tx,43.42,-73.76,0.65,,,,3,us-fcc-lms,2026-12-28
+us-2vtpd,,,,90700,WCOM-FM,23603,US-NY,Kendall,tx,43.19,-78.15,1.25,,,,3,us-fcc-lms,2026-12-28
+us-7hsc7,,,,90700,WLGU,83428,US-NY,Lancaster,tx,42.90,-78.67,1,,,,3,us-fcc-lms,2026-12-28
+us-teynb,,,,90700,WEGB,173215,US-NY,Napeague,tx,41.03,-71.97,4.6,,,,3,us-fcc-lms,2026-12-28
+us-z5jmw,,,,90700,WFUV-FM3,179841,US-NY,New York,tx,40.75,-73.99,2.5,,,,3,us-fcc-lms,2026-12-28
+us-z5jmw,,,,90700,WFUV,22033,US-NY,New York,tx,40.88,-73.88,47,,,,3,us-fcc-lms,2026-12-28
+us-y7asj,,,,90700,WPGL,60890,US-NY,Pattersonville,tx,42.85,-74.07,0.027,,,,3,us-fcc-lms,2026-12-28
+us-gtcb2,,,,90700,WPNR-FM,64355,US-NY,Utica,tx,43.10,-75.27,0.43,,,,3,us-fcc-lms,2026-12-28
+us-n70e4,,,,90900,WCDB,63125,US-NY,Albany,tx,42.69,-73.82,0.1,,,,3,us-fcc-lms,2026-12-28
+us-8krdh,,,,90900,WLGV,172195,US-NY,Gloversville,tx,43.10,-74.37,1.5,,,,3,us-fcc-lms,2026-12-28
+us-fenwk,,,,90900,WSQG-FM,74054,US-NY,Ithaca,tx,42.58,-76.56,5,,,,3,us-fcc-lms,2026-12-28
+us-4d6h6,,,,90900,WAMK,70502,US-NY,Kingston,tx,42.08,-74.11,0.94,,,,3,us-fcc-lms,2026-12-28
+us-ea92b,,,,90900,WSLO,66431,US-NY,Malone,tx,44.83,-74.37,0.2,,,,3,us-fcc-lms,2026-12-28
+us-yfcgz,,,,90900,WONY,63109,US-NY,Oneonta,tx,42.47,-75.06,0.18,,,,3,us-fcc-lms,2026-12-28
+us-w6nj6,,,,90900,WLNF,173583,US-NY,Rapids,tx,43.10,-78.64,1.8,,,,3,us-fcc-lms,2026-12-28
+us-rdybm,,,,90900,W215BT,92332,US-NY,Riverhead,tx,40.86,-72.77,0.01,,,,3,us-fcc-lms,2026-12-28
+us-e41nh,,,,90900,WIRQ,71611,US-NY,Rochester,tx,43.22,-77.60,0.019,,,,3,us-fcc-lms,2026-12-28
+us-nvq28,,,,90900,WOXR,78628,US-NY,Schuyler Falls,tx,44.57,-73.67,2.7,,,,3,us-fcc-lms,2026-12-28
+us-g92sg,,,,90900,WJNY,53729,US-NY,Watertown,tx,43.86,-75.73,7.1,,,,3,us-fcc-lms,2026-12-28
+us-9wdk3,,,,91100,WMHU,174468,US-NY,Cold Brook,tx,43.14,-75.04,0.38,,,,3,us-fcc-lms,2026-12-28
+us-te9ee,,,,91100,WSQE,74030,US-NY,Corning,tx,42.11,-76.87,3.6,,,,3,us-fcc-lms,2026-12-28
+us-d6ksr,,,,91100,WHVP,60899,US-NY,Hudson,tx,42.31,-73.49,0.22,,,,3,us-fcc-lms,2026-12-28
+us-d7tmw,,,,91100,WTSC-FM,11719,US-NY,Potsdam,tx,44.66,-75.00,0.7,,,,3,us-fcc-lms,2026-12-28
+us-9whre,,,,91100,W216CG,5071,US-NY,Pottersville,tx,43.73,-73.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pypjv,,,,91100,WSPN,60538,US-NY,Saratoga Springs,tx,43.10,-73.79,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2bzz7,,,,91100,W267DF,92880,US-NY,Wellsville,tx,42.12,-77.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wahyy,,,,91300,W217AE,66419,US-NY,Alexandria Bay,tx,44.34,-75.92,0.065,,,,3,us-fcc-lms,2026-12-28
+us-n94gy,,,,91300,WXLH,66427,US-NY,Blue Mountain Lake,tx,43.87,-74.40,0.078,,,,3,us-fcc-lms,2026-12-28
+us-x116t,,,,91300,WBNY,63117,US-NY,Buffalo,tx,42.93,-78.88,1.15,,,,3,us-fcc-lms,2026-12-28
+us-zd4hv,,,,91300,W217CC,153015,US-NY,Elizabethtown,tx,44.22,-73.61,0.08,,,,3,us-fcc-lms,2026-12-28
+us-c4p9k,,,,91300,W217AF,58505,US-NY,Huntington Station,tx,40.78,-73.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y1a69,,,,91300,WOLN,63116,US-NY,Olean,tx,42.04,-78.45,1,,,,3,us-fcc-lms,2026-12-28
+us-ksz9k,,,,91300,WVKR-FM,69833,US-NY,Poughkeepsie,tx,41.64,-74.02,3.7,,,,3,us-fcc-lms,2026-12-28
+us-wcaxy,,,,91300,WIOX,172638,US-NY,Roxbury,tx,42.36,-74.54,1.1,,,,3,us-fcc-lms,2026-12-28
+us-b7mxg,,,,91300,WRLI-FM,13598,US-NY,Southampton,tx,40.93,-72.39,10,,,,3,us-fcc-lms,2026-12-28
+us-8zgks,,,,91300,WCNY-FM,66284,US-NY,Syracuse,tx,42.94,-76.12,8.3,,,,3,us-fcc-lms,2026-12-28
+us-2gnyn,,,,91500,WSQX-FM,74064,US-NY,Binghamton,tx,42.13,-75.93,3.5,,,,3,us-fcc-lms,2026-12-28
+us-d9rkc,,,,91500,WVHC,27032,US-NY,Herkimer,tx,43.03,-75.01,0.35,,,,3,us-fcc-lms,2026-12-28
+us-hg6qa,,,,91500,WNYE,3539,US-NY,New York,tx,40.76,-73.99,2,,,,3,us-fcc-lms,2026-12-28
+us-k3065,,,,91500,WXXO,74218,US-NY,Rochester,tx,43.14,-77.58,4.4,,,,3,us-fcc-lms,2026-12-28
+us-ntg6n,,,,91500,W218DB,138843,US-NY,Rome,tx,43.22,-75.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t9sb3,,,,91500,WRPI,55742,US-NY,Troy,tx,42.69,-73.71,10,,,,3,us-fcc-lms,2026-12-28
+us-7r17d,,,,91700,WXLB,175085,US-NY,Boonville,tx,43.45,-75.35,0.1,,,,3,us-fcc-lms,2026-12-28
+us-29bh8,,,,91700,W219CE,89939,US-NY,Elmira,tx,42.07,-76.83,0.055,,,,3,us-fcc-lms,2026-12-28
+us-3bpp0,,,,91700,WICB,29274,US-NY,Ithaca,tx,42.42,-76.49,4.1,,,,3,us-fcc-lms,2026-12-28
+us-ee2b5,,,,91700,WKGW,20688,US-NY,Kingston,tx,41.99,-74.02,1.2,,,,3,us-fcc-lms,2026-12-28
+us-pq44k,,,,91700,WXLL,176270,US-NY,Lake Placid,tx,44.29,-73.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-3hpev,,,,91700,W219BG,66417,US-NY,"Long Lake, Etc.",tx,43.96,-74.42,0.009,,,,3,us-fcc-lms,2026-12-28
+us-9abeg,,,,91700,WOSR,70848,US-NY,Middletown,tx,41.60,-74.55,1.8,,,,3,us-fcc-lms,2026-12-28
+us-epw8q,,,,91700,WSQC-FM,74056,US-NY,Oneonta,tx,42.42,-75.04,2.3,,,,3,us-fcc-lms,2026-12-28
+us-jbrhn,,,,91700,WEGQ,173219,US-NY,Quogue,tx,40.89,-72.69,1.65,,,,3,us-fcc-lms,2026-12-28
+us-tr5ff,,,,91700,WCOT,768393,US-NY,Troupsburg,tx,42.03,-77.77,2.8,,,,3,us-fcc-lms,2026-12-28
+us-8ds95,,,,91700,WRVJ,63108,US-NY,Watertown,tx,43.86,-75.73,1.65,,,,3,us-fcc-lms,2026-12-28
+us-cjs37,,,,91900,WNGN,11120,US-NY,Argyle,tx,43.23,-73.44,2,,,,3,us-fcc-lms,2026-12-28
+us-cpkp6,,,,91900,WCGB-FM,768403,US-NY,Franklinville,tx,42.38,-78.52,3,,,,3,us-fcc-lms,2026-12-28
+us-9whre,,,,91900,W220EL,78174,US-NY,Jamestown,tx,42.13,-79.22,0.009,,,,3,us-fcc-lms,2026-12-28
+us-zbcjr,,,,91900,WSHR,4169,US-NY,Lake Ronkonkoma,tx,40.84,-73.10,6,,,,3,us-fcc-lms,2026-12-28
+us-rdybm,,,,91900,W220BO,5525,US-NY,Lowville,tx,43.81,-75.51,0.01,,,,3,us-fcc-lms,2026-12-28
+us-4v1j5,,,,91900,W220EG,41548,US-NY,New City,tx,41.22,-74.07,0.01,,,,3,us-fcc-lms,2026-12-28
+us-4sm98,,,,91900,WHVM,172325,US-NY,Owego,tx,42.09,-76.42,0.16,,,,3,us-fcc-lms,2026-12-28
+us-q5bve,,,,91900,W220CJ,90738,US-NY,Penn Yan,tx,42.67,-77.09,0.01,,,,3,us-fcc-lms,2026-12-28
+us-wfkj6,,,,91900,WCEL,44032,US-NY,Plattsburgh,tx,44.77,-73.61,0.38,,,,3,us-fcc-lms,2026-12-28
+us-cg0gc,,,,91900,WRVN,63130,US-NY,Utica,tx,43.14,-75.23,1.9,,,,3,us-fcc-lms,2026-12-28
+us-ah0sa,,,,91900,WINO,173670,US-NY,Watkins Glen,tx,42.39,-76.88,0.04,,,,3,us-fcc-lms,2026-12-28
+us-4yjb1,,,,92100,WZDV,185147,US-NY,Amherst,tx,43.00,-78.77,1.4,,,,3,us-fcc-lms,2026-12-28
+us-22ns4,,,,92100,WOLF-FM,7716,US-NY,Baldwinsville,tx,43.18,-76.34,25,,,,3,us-fcc-lms,2026-12-28
+us-zfvvh,,,,92100,W221EJ,202323,US-NY,Binghamton,tx,42.06,-75.95,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v6h4g,,,,92100,WLEA-FM,52842,US-NY,Hornell,tx,42.34,-77.63,2.55,,,,3,us-fcc-lms,2026-12-28
+us-7n0eq,,,,92100,W221CW,151614,US-NY,Ithaca,tx,42.58,-76.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mdfmr,,,,92100,WVTK,53613,US-NY,Port Henry,tx,44.03,-73.48,18,,,,3,us-fcc-lms,2026-12-28
+us-yssxf,,,,92100,WRNQ,17771,US-NY,Poughkeepsie,tx,41.68,-73.82,0.52,,,,3,us-fcc-lms,2026-12-28
+us-5a09y,,,,92100,W221CL,106682,US-NY,Rochester,tx,43.14,-77.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8x9se,,,,92100,WLNG,39640,US-NY,Sag Harbor,tx,40.97,-72.35,5.3,,,,3,us-fcc-lms,2026-12-28
+us-5dqkw,,,,92100,WDLA-FM,16444,US-NY,Walton,tx,42.14,-75.08,0.69,,,,3,us-fcc-lms,2026-12-28
+us-a4v7v,,,,92300,WINS-FM,58579,US-NY,New York,tx,40.75,-73.99,6,,,,3,us-fcc-lms,2026-12-28
+us-vttwf,,,,92300,W222CR,200890,US-NY,Norwich,tx,42.54,-75.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vj721,,,,92300,WFLY,832,US-NY,Troy,tx,42.64,-74.00,17,,,,3,us-fcc-lms,2026-12-28
+us-4802g,,,,92300,W222DA,202325,US-NY,Utica,tx,43.14,-75.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e4hsv,,,,92500,WBLH,164250,US-NY,Black River,tx,44.05,-75.95,6,,,,3,us-fcc-lms,2026-12-28
+us-wfmgb,,,,92500,WKGB-FM,34451,US-NY,Conklin,tx,42.11,-75.85,1.45,,,,3,us-fcc-lms,2026-12-28
+us-6m62d,,,,92500,W223BR,138904,US-NY,Ithaca,tx,42.44,-76.58,0.005,,,,3,us-fcc-lms,2026-12-28
+us-mr9hc,,,,92500,W223CR,138063,US-NY,Kingston,tx,41.89,-73.97,0.13,,,,3,us-fcc-lms,2026-12-28
+us-pv7gj,,,,92500,W223DB,200957,US-NY,Liberty,tx,41.80,-74.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g6frp,,,,92500,WBEE-FM,71206,US-NY,Rochester,tx,43.18,-77.48,50,,,,3,us-fcc-lms,2026-12-28
+us-ngqkd,,,,92500,W223CP,13910,US-NY,Syracuse,tx,43.06,-76.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hv74r,,,,92700,WRAQ-LP,192265,US-NY,Angelica,tx,42.32,-78.03,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6d2d0,,,,92700,WFME-FM,30573,US-NY,Garden City,tx,40.76,-73.71,2,,,,3,us-fcc-lms,2026-12-28
+us-d0mr8,,,,92700,WGFR,6682,US-NY,Glens Falls,tx,43.31,-73.65,0.013,,,,3,us-fcc-lms,2026-12-28
+us-pyet9,,,,92700,WXUR,2761,US-NY,Herkimer,tx,43.14,-75.18,6.4,,,,3,us-fcc-lms,2026-12-28
+us-bek31,,,,92700,WRRV,3136,US-NY,Middletown,tx,41.46,-74.44,6,,,,3,us-fcc-lms,2026-12-28
+us-pr5a0,,,,92700,WQTK,66661,US-NY,Ogdensburg,tx,44.71,-75.46,3,,,,3,us-fcc-lms,2026-12-28
+us-nyd0c,,,,92700,WOOG-LP,196489,US-NY,Troy,tx,42.70,-73.55,0.1,,,,3,us-fcc-lms,2026-12-28
+us-xgkrp,,,,92700,W224BI,148328,US-NY,Wells,tx,43.39,-74.31,0.01,,,,3,us-fcc-lms,2026-12-28
+us-89q20,,,,92900,WBUF,53699,US-NY,Buffalo,tx,42.64,-78.72,76,,,,3,us-fcc-lms,2026-12-28
+us-t5a0a,,,,92900,W225BC,156937,US-NY,Endicott,tx,42.06,-75.94,0.075,,,,3,us-fcc-lms,2026-12-28
+us-fs50s,,,,92900,WEHM,52059,US-NY,Manorville,tx,40.84,-72.66,3.1,,,,3,us-fcc-lms,2026-12-28
+us-9f97w,,,,92900,W225DE,199998,US-NY,Massena,tx,44.90,-74.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sjhtt,,,,92900,WQKA-LP,194152,US-NY,Pulteney,tx,42.52,-77.13,0.049,,,,3,us-fcc-lms,2026-12-28
+us-4zzex,,,,92900,W225AR,139663,US-NY,Rochester,tx,43.13,-77.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5sqcq,,,,92900,WBPM,43444,US-NY,Saugerties,tx,42.02,-73.99,6,,,,3,us-fcc-lms,2026-12-28
+us-ra2ak,,,,92900,W225BM,147781,US-NY,Scotia,tx,42.85,-74.07,0.01,,,,3,us-fcc-lms,2026-12-28
+us-yafaj,,,,93100,W226BA,156749,US-NY,Elmira,tx,42.13,-76.79,0.25,,,,3,us-fcc-lms,2026-12-28
+us-96y0c,,,,93100,W226CP,202883,US-NY,Glens Falls,tx,43.33,-73.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4kx1f,,,,93100,W226AP,140300,US-NY,Hornell,tx,42.29,-77.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y8k6x,,,,93100,WNTQ,50514,US-NY,Syracuse,tx,42.95,-76.03,41,,,,3,us-fcc-lms,2026-12-28
+us-ra2ak,,,,93100,W226AC,70843,US-NY,Troy,tx,42.79,-73.63,0.25,,,,3,us-fcc-lms,2026-12-28
+us-eayj5,,,,93300,W227BW,151267,US-NY,Amherst,tx,43.00,-78.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fk4fh,,,,93300,WJOB-FM1,191303,US-NY,Binghamton,tx,42.11,-75.86,0.26,,,,3,us-fcc-lms,2026-12-28
+us-bfhww,,,,93300,WCAN,70503,US-NY,Canajoharie,tx,42.90,-74.58,6,,,,3,us-fcc-lms,2026-12-28
+us-bz5wk,,,,93300,WFKL,37824,US-NY,Fairport,tx,43.18,-77.48,4.4,,,,3,us-fcc-lms,2026-12-28
+us-tv32q,,,,93300,WWSE,29919,US-NY,Jamestown,tx,42.09,-79.29,26.5,,,,3,us-fcc-lms,2026-12-28
+us-042qz,,,,93300,WBWZ,48615,US-NY,New Paltz,tx,41.70,-74.00,0.33,,,,3,us-fcc-lms,2026-12-28
+us-vwgkm,,,,93300,W227CL,142505,US-NY,Port Jefferson,tx,40.84,-73.04,0.19,,,,3,us-fcc-lms,2026-12-28
+us-rs3sw,,,,93300,W227EF,156327,US-NY,Port Jervis,tx,41.36,-74.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h5pf9,,,,93300,WSLP,166029,US-NY,Ray Brook,tx,44.26,-74.02,6.2,,,,3,us-fcc-lms,2026-12-28
+us-jhq8c,,,,93300,W227DW,203188,US-NY,Saratoga Springs,tx,43.07,-73.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0mwg1,,,,93300,W227AN,139392,US-NY,Southampton,tx,40.97,-72.35,0.019,,,,3,us-fcc-lms,2026-12-28
+us-8apcj,,,,93300,WCIZ-FM,153,US-NY,Watertown,tx,43.96,-75.85,6,,,,3,us-fcc-lms,2026-12-28
+us-gr0q1,,,,93500,W228DN,156918,US-NY,Corning,tx,42.14,-77.08,0.11,,,,3,us-fcc-lms,2026-12-28
+us-4rnpm,,,,93500,WZCR,63532,US-NY,Hudson,tx,42.25,-73.76,5.8,,,,3,us-fcc-lms,2026-12-28
+us-3qscj,,,,93500,WVBR-FM,13909,US-NY,Ithaca,tx,42.43,-76.45,3.8,,,,3,us-fcc-lms,2026-12-28
+us-6kk5m,,,,93500,WNVU,28023,US-NY,New Rochelle,tx,40.88,-73.88,1.75,,,,3,us-fcc-lms,2026-12-28
+us-0pt33,,,,93500,WAWR,465,US-NY,Remsen,tx,43.33,-75.17,2.1,,,,3,us-fcc-lms,2026-12-28
+us-5pen0,,,,93500,WLGR,165944,US-NY,Warrensburg,tx,43.42,-73.76,0.12,,,,3,us-fcc-lms,2026-12-28
+us-r5y0t,,,,93500,W228CG,156124,US-NY,Warwick,tx,41.28,-74.36,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yxf9q,,,,93500,WQRW,165995,US-NY,Wellsville,tx,42.19,-77.82,1.1,,,,3,us-fcc-lms,2026-12-28
+us-rjznm,,,,93700,WCIP,34561,US-NY,Clyde,tx,43.09,-76.87,3.8,,,,3,us-fcc-lms,2026-12-28
+us-twk0x,,,,93700,WBLK,71215,US-NY,Depew,tx,42.89,-78.87,47,,,,3,us-fcc-lms,2026-12-28
+us-5jecw,,,,93700,W229BH,81887,US-NY,Newburgh,tx,41.49,-73.98,0.01,,,,3,us-fcc-lms,2026-12-28
+us-anzp4,,,,93700,WYAI,64620,US-NY,Scotia,tx,42.86,-74.07,1.25,,,,3,us-fcc-lms,2026-12-28
+us-qxerk,,,,93700,W229CU,154184,US-NY,Syracuse,tx,43.04,-76.12,0.055,,,,3,us-fcc-lms,2026-12-28
+us-5xpbq,,,,93700,WQPU-LP,195452,US-NY,Westbrookville,tx,41.53,-74.55,0.1,,,,3,us-fcc-lms,2026-12-28
+us-4p3jq,,,,93900,W230DK,201714,US-NY,Albany,tx,42.71,-73.53,0.012,,,,3,us-fcc-lms,2026-12-28
+us-td78m,,,,93900,WDXT,15370,US-NY,Dansville,tx,42.51,-77.63,0.57,,,,3,us-fcc-lms,2026-12-28
+us-m8g1f,,,,93900,W230BB,148156,US-NY,Elmira,tx,42.03,-76.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vxshx,,,,93900,WNYC-FM,73355,US-NY,New York,tx,40.71,-74.01,6.2,,,,3,us-fcc-lms,2026-12-28
+us-q3r6y,,,,93900,WKXZ,13824,US-NY,Norwich,tx,42.55,-75.45,26,,,,3,us-fcc-lms,2026-12-28
+us-6ampb,,,,93900,W230CM,157070,US-NY,Poughkeepsie,tx,41.90,-73.99,0.15,,,,3,us-fcc-lms,2026-12-28
+us-vwzee,,,,94100,W230CZ,200771,US-NY,Bluff Point,tx,42.61,-77.13,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xpfsr,,,,94100,WZNE,6859,US-NY,Brighton,tx,43.14,-77.58,2.5,,,,3,us-fcc-lms,2026-12-28
+us-7bsqf,,,,94100,W231EA,202175,US-NY,Buffalo,tx,42.64,-78.77,0.15,,,,3,us-fcc-lms,2026-12-28
+us-tw34r,,,,94100,WOTT,166014,US-NY,Calcium,tx,43.97,-75.80,21.5,,,,3,us-fcc-lms,2026-12-28
+us-y4na1,,,,94100,W231BP,156189,US-NY,Chester,tx,41.38,-74.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wf8m0,,,,94100,W231CS,155848,US-NY,Elmwood,tx,43.06,-76.17,0.235,,,,3,us-fcc-lms,2026-12-28
+us-appsa,,,,94100,W231CF,138320,US-NY,Gloversville,tx,43.10,-74.37,0.206,,,,3,us-fcc-lms,2026-12-28
+us-40ta7,,,,94100,W231DK,148852,US-NY,Ithaca,tx,42.39,-76.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6cke6,,,,94100,WIHR-LP,132445,US-NY,Jamestown,tx,42.10,-79.24,0.1,,,,3,us-fcc-lms,2026-12-28
+us-y7wf4,,,,94100,W231AH,85146,US-NY,Olean,tx,42.05,-78.46,0.2,,,,3,us-fcc-lms,2026-12-28
+us-18j12,,,,94100,WXLJ,52637,US-NY,Whitehall,tx,43.48,-73.45,3,,,,3,us-fcc-lms,2026-12-28
+us-sgs2h,,,,94300,W232CE,138764,US-NY,Cobleskill,tx,42.65,-74.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-076v4,,,,94300,WCIH,52122,US-NY,Elmira,tx,42.03,-76.78,1.2,,,,3,us-fcc-lms,2026-12-28
+us-0v6mt,,,,94300,WKXP,27395,US-NY,Kingston,tx,41.90,-73.99,0.88,,,,3,us-fcc-lms,2026-12-28
+us-hn689,,,,94300,W232AT,13825,US-NY,Norwich,tx,42.51,-75.49,0.007,,,,3,us-fcc-lms,2026-12-28
+us-qtbq8,,,,94300,W232AS,13823,US-NY,Oneonta,tx,42.46,-75.08,0.008,,,,3,us-fcc-lms,2026-12-28
+us-qkyh1,,,,94300,W232DQ,202878,US-NY,Peekskill,tx,41.34,-73.89,0.001,,,,3,us-fcc-lms,2026-12-28
+us-zrrde,,,,94300,W232AL,24106,US-NY,Pomona,tx,40.85,-73.98,0.075,,,,3,us-fcc-lms,2026-12-28
+us-9pz0g,,,,94300,WQPJ-LP,195453,US-NY,Port Jervis,tx,41.41,-74.64,0.1,,,,3,us-fcc-lms,2026-12-28
+us-qxs2q,,,,94300,WWSK,29260,US-NY,Smithtown,tx,40.80,-73.28,2.6,,,,3,us-fcc-lms,2026-12-28
+us-4e71h,,,,94500,W233BM,155921,US-NY,Beacon,tx,41.49,-73.95,0.06,,,,3,us-fcc-lms,2026-12-28
+us-8m92d,,,,94500,WNED-FM,27669,US-NY,Buffalo,tx,42.64,-78.77,96,,,,3,us-fcc-lms,2026-12-28
+us-0nd0w,,,,94500,W235BI,46501,US-NY,Middletown,tx,41.45,-74.42,0.099,,,,3,us-fcc-lms,2026-12-28
+us-skahb,,,,94500,WYKV,73929,US-NY,Ravena,tx,42.47,-73.81,3,,,,3,us-fcc-lms,2026-12-28
+us-aq2m4,,,,94500,WLIE,762407,US-NY,Sagaponack,tx,40.97,-72.35,5.3,,,,3,us-fcc-lms,2026-12-28
+us-awwa4,,,,94500,W231CX,156311,US-NY,Shirley,tx,40.80,-72.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9jsrx,,,,94500,WYYY,48725,US-NY,Syracuse,tx,42.94,-76.12,25,,,,3,us-fcc-lms,2026-12-28
+us-34aq5,,,,94700,W234AZ,156288,US-NY,Brighton,tx,43.14,-77.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v6tm5,,,,94700,WMHI,40435,US-NY,Cape Vincent,tx,44.08,-76.26,5.8,,,,3,us-fcc-lms,2026-12-28
+us-9fqvz,,,,94700,WQLV,69847,US-NY,Chateaugay,tx,44.85,-73.97,11,,,,3,us-fcc-lms,2026-12-28
+us-dg41f,,,,94700,WCEB,16441,US-NY,Deposit,tx,42.03,-75.47,1.85,,,,3,us-fcc-lms,2026-12-28
+us-r9qdz,,,,94700,W234BT,43660,US-NY,Endicott,tx,42.12,-76.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yx67g,,,,94700,WXBK-FM1,792904,US-NY,Hempstead,tx,40.77,-73.96,4,,,,3,us-fcc-lms,2026-12-28
+us-w2x7f,,,,94700,WBAR-FM,8678,US-NY,Lake Luzerne,tx,43.31,-73.83,1.25,,,,3,us-fcc-lms,2026-12-28
+us-9fstp,,,,94700,WJVQ-LP,192814,US-NY,Poughkeepsie,tx,41.84,-73.99,0.003,,,,3,us-fcc-lms,2026-12-28
+us-wmv72,,,,94700,WLIX-LP,131740,US-NY,Ridge,tx,40.90,-72.92,0.021,,,,3,us-fcc-lms,2026-12-28
+us-c6k75,,,,94900,W235AY,60892,US-NY,Albany,tx,42.64,-74.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tznwp,,,,94900,WKLL,54959,US-NY,Frankfort,tx,43.14,-75.18,34,,,,3,us-fcc-lms,2026-12-28
+us-gr7ef,,,,94900,W235BB,142482,US-NY,Hauppauge,tx,40.81,-73.18,0.015,,,,3,us-fcc-lms,2026-12-28
+us-718g1,,,,94900,W235BR,144458,US-NY,Ithaca,tx,42.39,-76.47,0.125,,,,3,us-fcc-lms,2026-12-28
+us-qef3v,,,,94900,WJJF,189488,US-NY,Montauk,tx,41.03,-71.98,5.6,,,,3,us-fcc-lms,2026-12-28
+us-fx5sr,,,,94900,W235AW,152894,US-NY,Monticello,tx,41.66,-74.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bj2d6,,,,95100,W236AP,141559,US-NY,Binghamton,tx,42.06,-75.94,0.099,,,,3,us-fcc-lms,2026-12-28
+us-eayj5,,,,95100,W236EB,151215,US-NY,Buffalo,tx,42.88,-78.88,0.096,,,,3,us-fcc-lms,2026-12-28
+us-96cmn,,,,95100,W236AK,19859,US-NY,Corning,tx,42.14,-77.08,0.055,,,,3,us-fcc-lms,2026-12-28
+us-mg9dv,,,,95100,W236CH,139395,US-NY,Fort Greene,tx,40.75,-73.97,0.027,,,,3,us-fcc-lms,2026-12-28
+us-7gk5t,,,,95100,WAIO,24958,US-NY,Honeoye Falls,tx,43.03,-77.42,50,,,,3,us-fcc-lms,2026-12-28
+us-n462h,,,,95300,WLKW,189508,US-NY,Celoron,tx,41.96,-79.27,0.9,,,,3,us-fcc-lms,2026-12-28
+us-53r0z,,,,95300,W237AY,77734,US-NY,Dewitt,tx,43.01,-76.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3pese,,,,95300,WLFK,66658,US-NY,Gouverneur,tx,44.33,-75.46,6,,,,3,us-fcc-lms,2026-12-28
+us-ne23g,,,,95300,W237EV,201482,US-NY,Middletown,tx,41.45,-74.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xdtc8,,,,95300,WBKT,73139,US-NY,Norwich,tx,42.44,-75.51,0.47,,,,3,us-fcc-lms,2026-12-28
+us-fnw5q,,,,95300,W237EY,202111,US-NY,Saranac Lake,tx,44.34,-74.13,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5n0ce,,,,95300,W237BR,153091,US-NY,Schroon Lake,tx,43.85,-73.76,0.11,,,,3,us-fcc-lms,2026-12-28
+us-8gqxw,,,,95300,WHFM,72176,US-NY,Southampton,tx,40.93,-72.39,5,,,,3,us-fcc-lms,2026-12-28
+us-m14qk,,,,95500,WYJB,836,US-NY,Albany,tx,42.64,-74.00,12,,,,3,us-fcc-lms,2026-12-28
+us-j2h6c,,,,95500,W238CM,31836,US-NY,"Endicott, Etc.",tx,42.12,-76.06,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bn8cq,,,,95500,W238DD,201992,US-NY,Lancaster,tx,42.88,-78.63,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gr7ef,,,,95500,WPLJ,73887,US-NY,New York,tx,40.75,-73.99,7.6,,,,3,us-fcc-lms,2026-12-28
+us-0tfvm,,,,95500,WFIZ,36406,US-NY,Odessa,tx,42.39,-76.67,0.85,,,,3,us-fcc-lms,2026-12-28
+us-5a09y,,,,95500,W238DE,202540,US-NY,Spencerport,tx,43.16,-77.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3535f,,,,95500,W238CA,139048,US-NY,Utica,tx,43.14,-75.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9m818,,,,95700,W239BX,91358,US-NY,Albion,tx,43.26,-78.19,0.038,,,,3,us-fcc-lms,2026-12-28
+us-e2t3f,,,,95700,W239BK,154350,US-NY,Bath,tx,42.36,-77.32,0.05,,,,3,us-fcc-lms,2026-12-28
+us-z62zs,,,,95700,W239BQ,19861,US-NY,Elmira,tx,42.09,-76.80,0.08,,,,3,us-fcc-lms,2026-12-28
+us-r6mmm,,,,95700,WAQX-FM,52606,US-NY,Manlius,tx,43.01,-76.09,25,,,,3,us-fcc-lms,2026-12-28
+us-0nd0w,,,,95700,W239AC,84803,US-NY,Middletown,tx,41.46,-74.44,0.14,,,,3,us-fcc-lms,2026-12-28
+us-89q20,,,,95700,W239BA,151718,US-NY,Niagara Falls,tx,43.03,-78.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-abjm4,,,,95700,WPIG,2864,US-NY,Olean,tx,42.04,-78.45,43,,,,3,us-fcc-lms,2026-12-28
+us-qjfxx,,,,95700,W239CY,201345,US-NY,Patchogue,tx,40.75,-72.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dcq0d,,,,95700,W239BL,147219,US-NY,Poughkeepsie,tx,41.70,-74.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gn286,,,,95700,W239BF,157394,US-NY,Rochester,tx,43.18,-77.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8w0ze,,,,95900,W240EC,202301,US-NY,Albany,tx,42.66,-73.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-de7tt,,,,95900,W238DG,202662,US-NY,Canandaigua,tx,42.89,-77.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-q5gv8,,,,95900,W240DF,139350,US-NY,Freeport,tx,40.65,-73.58,0.19,,,,3,us-fcc-lms,2026-12-28
+us-pyjtc,,,,95900,W240DO,141061,US-NY,Geneva,tx,42.81,-76.85,0.04,,,,3,us-fcc-lms,2026-12-28
+us-25qe1,,,,95900,W240CB,18057,US-NY,Ithaca,tx,42.39,-76.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bm4hm,,,,95900,WVOS-FM,43970,US-NY,Liberty,tx,41.75,-74.72,6,,,,3,us-fcc-lms,2026-12-28
+us-4de6b,,,,95900,WEBG,191524,US-NY,Mina,tx,42.20,-79.75,0.82,,,,3,us-fcc-lms,2026-12-28
+us-s0tpc,,,,95900,WJIH-LP,131486,US-NY,Oneonta,tx,42.45,-75.04,0.1,,,,3,us-fcc-lms,2026-12-28
+us-9abeg,,,,95900,W240CR,147798,US-NY,Peekskill,tx,41.34,-73.89,0.01,,,,3,us-fcc-lms,2026-12-28
+us-6brfn,,,,95900,WCQL,36767,US-NY,Queensbury,tx,43.30,-73.75,0.38,,,,3,us-fcc-lms,2026-12-28
+us-7pg26,,,,95900,W240EA,202046,US-NY,Watertown,tx,43.96,-75.85,0.068,,,,3,us-fcc-lms,2026-12-28
+us-33313,,,,96100,WTSS,1915,US-NY,Buffalo,tx,42.89,-78.87,4.7,,,,3,us-fcc-lms,2026-12-28
+us-13jv7,,,,96100,WJVC,54519,US-NY,Center Moriches,tx,40.85,-72.76,0.45,,,,3,us-fcc-lms,2026-12-28
+us-rdybm,,,,96100,W241CM,13971,US-NY,Cortland,tx,42.57,-76.19,0.05,,,,3,us-fcc-lms,2026-12-28
+us-hnq18,,,,96100,WCBF,71509,US-NY,Elmira,tx,42.09,-76.81,1.3,,,,3,us-fcc-lms,2026-12-28
+us-8b313,,,,96100,WVLF,60470,US-NY,Norwood,tx,44.90,-74.88,25,,,,3,us-fcc-lms,2026-12-28
+us-f04dx,,,,96100,W241CN,138958,US-NY,Penn Yan,tx,42.56,-77.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-42hkf,,,,96100,WPKF,72380,US-NY,Poughkeepsie,tx,41.70,-73.89,0.85,,,,3,us-fcc-lms,2026-12-28
+us-a8fem,,,,96100,W241DG,202122,US-NY,Rochester,tx,43.13,-77.58,0.099,,,,3,us-fcc-lms,2026-12-28
+us-7wf1c,,,,96100,WODZ-FM,72068,US-NY,Rome,tx,43.14,-75.18,6.3,,,,3,us-fcc-lms,2026-12-28
+us-jhq8c,,,,96100,W241DM,158397,US-NY,Saratoga Springs,tx,43.02,-73.52,0.075,,,,3,us-fcc-lms,2026-12-28
+us-m7hre,,,,96300,W242DC,202115,US-NY,Auburn,tx,42.91,-76.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yyhgz,,,,96300,W242AB,20647,US-NY,Ithaca,tx,42.39,-76.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bkrby,,,,96300,W242AZ,152966,US-NY,Keene Valley,tx,44.19,-73.79,0.01,,,,3,us-fcc-lms,2026-12-28
+us-pxs6p,,,,96300,WXNY-FM,29022,US-NY,New York,tx,40.75,-73.99,6,,,,3,us-fcc-lms,2026-12-28
+us-scf63,,,,96300,W242CT,150701,US-NY,Olean,tx,42.05,-78.42,0.2,,,,3,us-fcc-lms,2026-12-28
+us-tpjts,,,,96300,WAJZ,35537,US-NY,Voorheesville,tx,42.64,-74.00,0.47,,,,3,us-fcc-lms,2026-12-28
+us-bhcjp,,,,96500,W243EM,202877,US-NY,Beacon,tx,41.49,-73.98,0.1,,,,3,us-fcc-lms,2026-12-28
+us-228at,,,,96500,W243DX,147327,US-NY,Buffalo,tx,42.89,-78.87,0.099,,,,3,us-fcc-lms,2026-12-28
+us-zb1r8,,,,96500,W243BZ,141863,US-NY,Ellenville,tx,41.68,-74.36,0.0065,,,,3,us-fcc-lms,2026-12-28
+us-026d2,,,,96500,WBKX,49207,US-NY,Fredonia,tx,42.39,-79.38,1.4,,,,3,us-fcc-lms,2026-12-28
+us-atbkm,,,,96500,W243EI,201475,US-NY,Hyde Park,tx,41.90,-73.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0j4a5,,,,96500,WMWA,36121,US-NY,Malone,tx,44.78,-74.22,23.5,,,,3,us-fcc-lms,2026-12-28
+us-r2xqj,,,,96500,WCMF-FM,1905,US-NY,Rochester,tx,43.14,-77.58,6.3,,,,3,us-fcc-lms,2026-12-28
+us-j3h91,,,,96500,W243DY,201219,US-NY,Rome,tx,43.14,-75.17,0.083,,,,3,us-fcc-lms,2026-12-28
+us-xhk9s,,,,96500,WYVS,189565,US-NY,Speculator,tx,43.52,-74.36,2.6,,,,3,us-fcc-lms,2026-12-28
+us-6fezx,,,,96500,W243AB,55700,US-NY,Westvale,tx,43.06,-76.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s5yks,,,,96700,WMHH,30571,US-NY,Clifton Park,tx,42.88,-73.86,4.7,,,,3,us-fcc-lms,2026-12-28
+us-sfcvq,,,,96700,W244EC,202644,US-NY,Corning,tx,42.14,-77.08,0.025,,,,3,us-fcc-lms,2026-12-28
+us-976rb,,,,96700,W244CZ,151643,US-NY,Ithaca,tx,42.39,-76.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8586k,,,,96700,WCOR-FM,21197,US-NY,Lewis Run,tx,41.95,-78.63,2.85,,,,3,us-fcc-lms,2026-12-28
+us-8xyka,,,,96700,WYSX,49708,US-NY,Morristown,tx,44.60,-75.50,17,,,,3,us-fcc-lms,2026-12-28
+us-dy0g2,,,,96700,WCIO,5344,US-NY,Oswego,tx,43.48,-76.38,3.4,,,,3,us-fcc-lms,2026-12-28
+us-ja242,,,,96700,WARW,10659,US-NY,Port Chester,tx,41.05,-73.53,3.1,,,,3,us-fcc-lms,2026-12-28
+us-rs3sw,,,,96700,W244EA,201478,US-NY,Warwick,tx,41.38,-74.14,0.135,,,,3,us-fcc-lms,2026-12-28
+us-ay851,,,,96700,WXZO,36422,US-NY,Willsboro,tx,44.32,-73.35,1,,,,3,us-fcc-lms,2026-12-28
+us-bqw4x,,,,96900,WRRB,10780,US-NY,Arlington,tx,41.69,-73.90,0.31,,,,3,us-fcc-lms,2026-12-28
+us-t83xx,,,,96900,WGRF,56102,US-NY,Buffalo,tx,42.72,-78.56,24,,,,3,us-fcc-lms,2026-12-28
+us-f04dx,,,,96900,W245BL,147188,US-NY,Dundee,tx,42.54,-76.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-964q3,,,,96900,WEHN,18218,US-NY,East Hampton,tx,41.03,-71.98,6,,,,3,us-fcc-lms,2026-12-28
+us-j8vs7,,,,96900,W245BV,33084,US-NY,Endwell,tx,42.14,-76.00,0.065,,,,3,us-fcc-lms,2026-12-28
+us-e81h9,,,,96900,W245BA,139341,US-NY,Manorville,tx,40.84,-73.04,0.01,,,,3,us-fcc-lms,2026-12-28
+us-33tmt,,,,96900,W245DI,202421,US-NY,Sodus,tx,43.15,-77.07,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bsmep,,,,96900,W245DA,200832,US-NY,South Glens Falls,tx,43.33,-73.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ykb53,,,,96900,WOUR,4681,US-NY,Utica,tx,43.14,-75.18,28,,,,3,us-fcc-lms,2026-12-28
+us-xcrty,,,,96900,WWTJ-LP,195286,US-NY,Watertown,tx,44.04,-75.90,0.071,,,,3,us-fcc-lms,2026-12-28
+us-ztz1t,,,,97100,W246DS,201716,US-NY,Ballston Spa,tx,42.97,-73.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7cajs,,,,97100,WZHD,165342,US-NY,Canaseraga,tx,42.40,-77.66,3.9,,,,3,us-fcc-lms,2026-12-28
+us-ra2ak,,,,97100,W246BJ,147822,US-NY,Hudson,tx,42.25,-73.78,0.2,,,,3,us-fcc-lms,2026-12-28
+us-0xrsd,,,,97100,WQHT,19615,US-NY,New York,tx,40.76,-73.99,13,,,,3,us-fcc-lms,2026-12-28
+us-3m3a0,,,,97100,W246EA,138910,US-NY,Rochester,tx,43.15,-77.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kz6rx,,,,97300,W247BM,140147,US-NY,Cooperstown,tx,42.68,-74.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-pftqa,,,,97300,WYXL,18051,US-NY,Ithaca,tx,42.47,-76.37,0.7,,,,3,us-fcc-lms,2026-12-28
+us-tbq0b,,,,97300,W247CW,156109,US-NY,Kingston / Red Hook,tx,41.90,-73.99,0.099,,,,3,us-fcc-lms,2026-12-28
+us-844h8,,,,97300,W247BB,148374,US-NY,Newcomb,tx,43.96,-74.17,0.01,,,,3,us-fcc-lms,2026-12-28
+us-7whcj,,,,97300,WMYY,8677,US-NY,Schoharie,tx,42.67,-74.31,0.8,,,,3,us-fcc-lms,2026-12-28
+us-r5f8f,,,,97300,WXTI-LP,784339,US-NY,Tivoli,tx,42.06,-73.91,0.1,,,,3,us-fcc-lms,2026-12-28
+us-pscgj,,,,97300,WHIH-LP,195037,US-NY,Whitesboro,tx,43.12,-75.30,0.1,,,,3,us-fcc-lms,2026-12-28
+us-vr2qk,,,,97300,WZAD,74285,US-NY,Wurtsboro,tx,41.61,-74.50,0.62,,,,3,us-fcc-lms,2026-12-28
+us-cjs37,,,,97500,W248AX,140544,US-NY,Albany,tx,42.68,-73.79,0.1,,,,3,us-fcc-lms,2026-12-28
+us-eayj5,,,,97500,W248AT,150935,US-NY,Corfu,tx,42.99,-78.39,0.01,,,,3,us-fcc-lms,2026-12-28
+us-eayj5,,,,97500,W248BC,86505,US-NY,Dansville,tx,42.51,-77.63,0.01,,,,3,us-fcc-lms,2026-12-28
+us-hxsny,,,,97500,WCER,164165,US-NY,Delhi,tx,42.24,-74.95,6,,,,3,us-fcc-lms,2026-12-28
+us-p3ewz,,,,97500,W248BG,151641,US-NY,Durham,tx,42.40,-74.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-entkf,,,,97500,WHAZ-FM,6765,US-NY,Hoosick Falls,tx,42.88,-73.30,0.42,,,,3,us-fcc-lms,2026-12-28
+us-2wsn9,,,,97500,WHMV-LP,193035,US-NY,Mohawk,tx,42.99,-75.02,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1q23w,,,,97500,W248CG,140791,US-NY,New York,tx,40.70,-74.01,0.099,,,,3,us-fcc-lms,2026-12-28
+us-k9ws8,,,,97500,WALK-FM,10137,US-NY,Patchogue,tx,40.84,-73.03,20.5,,,,3,us-fcc-lms,2026-12-28
+us-pf3sk,,,,97500,W248BH,150641,US-NY,Rochester,tx,43.15,-77.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vmeap,,,,97500,W248BL,122743,US-NY,Speculator,tx,43.52,-74.36,0.01,,,,3,us-fcc-lms,2026-12-28
+us-emb2j,,,,97500,WFRY-FM,71094,US-NY,Watertown,tx,43.96,-75.85,97,,,,3,us-fcc-lms,2026-12-28
+us-wmnt4,,,,97700,WEXT,23457,US-NY,Amsterdam,tx,42.98,-74.18,1.6,,,,3,us-fcc-lms,2026-12-28
+us-rr7jv,,,,97700,WCIG,14713,US-NY,Big Flats,tx,42.14,-77.08,0.61,,,,3,us-fcc-lms,2026-12-28
+us-5sqdh,,,,97700,W249EI,2869,US-NY,Binghamton,tx,42.06,-75.94,0.01,,,,3,us-fcc-lms,2026-12-28
+us-71qw5,,,,97700,W249CF,141116,US-NY,Fulton,tx,43.31,-76.39,0.2,,,,3,us-fcc-lms,2026-12-28
+us-q2n38,,,,97700,WCZX,4587,US-NY,Hyde Park,tx,41.72,-74.00,0.3,,,,3,us-fcc-lms,2026-12-28
+us-fm6p5,,,,97700,W249DW,201993,US-NY,Ithaca,tx,42.39,-76.47,0.175,,,,3,us-fcc-lms,2026-12-28
+us-gqxc3,,,,97700,W249BC,618,US-NY,Mattydale,tx,43.06,-76.14,0.12,,,,3,us-fcc-lms,2026-12-28
+us-rdybm,,,,97700,W249AS,8396,US-NY,Norwich,tx,42.50,-75.48,0.01,,,,3,us-fcc-lms,2026-12-28
+us-y7wf4,,,,97700,W249ED,154509,US-NY,Westfield,tx,42.35,-79.52,0.038,,,,3,us-fcc-lms,2026-12-28
+us-mtwxq,,,,97900,WSNO-FM,164249,US-NY,Au Sable,tx,44.57,-73.67,2.5,,,,3,us-fcc-lms,2026-12-28
+us-pzsb9,,,,97900,W250CC,140096,US-NY,Glens Falls,tx,43.33,-73.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k65tv,,,,97900,WRIP-FM1,136793,US-NY,Hunter,tx,42.20,-74.23,0.035,,,,3,us-fcc-lms,2026-12-28
+us-apnrm,,,,97900,WSKQ-FM,61641,US-NY,New York,tx,40.96,-73.92,20,,,,3,us-fcc-lms,2026-12-28
+us-ah5qv,,,,97900,W250BE,66455,US-NY,Oneonta,tx,42.42,-75.09,0.13,,,,3,us-fcc-lms,2026-12-28
+us-qbbs8,,,,97900,WPXY-FM,53966,US-NY,Rochester,tx,43.14,-77.58,15.5,,,,3,us-fcc-lms,2026-12-28
+us-nwrab,,,,97900,W250CX,202340,US-NY,Saint Johnsville,tx,43.00,-74.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sddg2,,,,97900,W250AD,24615,US-NY,Tupper Lake,tx,44.16,-74.48,0.12,,,,3,us-fcc-lms,2026-12-28
+us-6t4ke,,,,97900,W250CI,199997,US-NY,Watertown,tx,43.96,-75.85,0.068,,,,3,us-fcc-lms,2026-12-28
+us-qbrak,,,,97900,WSKS,53630,US-NY,Whitesboro,tx,43.04,-75.44,1.5,,,,3,us-fcc-lms,2026-12-28
+us-k65tv,,,,97900,WRIP,83204,US-NY,Windham,tx,42.28,-74.27,0.58,,,,3,us-fcc-lms,2026-12-28
+us-cd4kv,,,,98100,WHWK,72373,US-NY,Binghamton,tx,42.06,-75.95,6.7,,,,3,us-fcc-lms,2026-12-28
+us-cwszp,,,,98100,W251AJ,85677,US-NY,Melrose Park,tx,42.91,-76.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fgkmn,,,,98100,W251BY,139345,US-NY,Patchogue,tx,40.86,-72.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5fyyd,,,,98100,W253BZ,122758,US-NY,Scriba,tx,43.43,-76.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c97jc,,,,98300,WVIN-FM,52121,US-NY,Bath,tx,42.32,-77.36,4.5,,,,3,us-fcc-lms,2026-12-28
+us-5hfe5,,,,98300,WZNY-LP,194368,US-NY,Fairport,tx,43.10,-77.44,0.022,,,,3,us-fcc-lms,2026-12-28
+us-a88n3,,,,98300,WKJY,38338,US-NY,Hempstead,tx,40.75,-73.62,2.6,,,,3,us-fcc-lms,2026-12-28
+us-98bha,,,,98300,WCLP-LP,192810,US-NY,Lake Placid,tx,44.26,-73.97,0.1,,,,3,us-fcc-lms,2026-12-28
+us-nwaqj,,,,98300,W252CK,90956,US-NY,Lowville,tx,43.70,-75.32,0.16,,,,3,us-fcc-lms,2026-12-28
+us-7274r,,,,98300,WSUL,56075,US-NY,Monticello,tx,41.66,-74.69,1.8,,,,3,us-fcc-lms,2026-12-28
+us-et9pt,,,,98300,WTRY-FM,8563,US-NY,Rotterdam,tx,42.75,-74.07,6,,,,3,us-fcc-lms,2026-12-28
+us-j2yja,,,,98300,WQRS,9408,US-NY,Salamanca,tx,42.09,-78.69,3.2,,,,3,us-fcc-lms,2026-12-28
+us-csdf1,,,,98300,W252AC,25016,US-NY,Syracuse,tx,42.97,-76.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hg2qd,,,,98300,W252DO,60893,US-NY,Utica,tx,43.14,-75.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z6sax,,,,98500,WCTW,63527,US-NY,Catskill,tx,42.20,-73.84,4.7,,,,3,us-fcc-lms,2026-12-28
+us-k23ar,,,,98500,WCKM-FM,19650,US-NY,Lake George,tx,43.42,-73.76,0.37,,,,3,us-fcc-lms,2026-12-28
+us-7bg0y,,,,98500,WKSE,34384,US-NY,Niagara Falls,tx,43.01,-78.99,46,,,,3,us-fcc-lms,2026-12-28
+us-4w435,,,,98500,W253CH,200642,US-NY,Owego,tx,42.09,-76.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x0zbm,,,,98500,W253BV,138571,US-NY,Poughkeepsie,tx,41.70,-73.89,0.23,,,,3,us-fcc-lms,2026-12-28
+us-fcvaq,,,,98500,WEPL-LP,193382,US-NY,Rochester,tx,43.18,-77.62,0.047,,,,3,us-fcc-lms,2026-12-28
+us-j2we0,,,,98500,WNYR-FM,36288,US-NY,Waterloo,tx,42.89,-76.80,3.2,,,,3,us-fcc-lms,2026-12-28
+us-0xa21,,,,98500,WBZO,57672,US-NY,Westhampton,tx,40.86,-72.77,0.95,,,,3,us-fcc-lms,2026-12-28
+us-drt9c,,,,98700,W254DA,20922,US-NY,Albany,tx,42.79,-73.63,0.08,,,,3,us-fcc-lms,2026-12-28
+us-nss3e,,,,98700,WPHD,19651,US-NY,Corning,tx,42.15,-77.06,1.2,,,,3,us-fcc-lms,2026-12-28
+us-szwbe,,,,98700,W254BH,146159,US-NY,Endwell,tx,42.14,-75.99,0.13,,,,3,us-fcc-lms,2026-12-28
+us-e6p42,,,,98700,W254AQ,141663,US-NY,Jamestown,tx,42.13,-79.22,0.01,,,,3,us-fcc-lms,2026-12-28
+us-annve,,,,98700,W254BQ,146562,US-NY,Limestone,tx,41.96,-78.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1959y,,,,98700,WEPN-FM,63781,US-NY,New York,tx,40.75,-73.99,6,,,,3,us-fcc-lms,2026-12-28
+us-bfccw,,,,98700,WPAC,77827,US-NY,Ogdensburg,tx,44.58,-75.51,6,,,,3,us-fcc-lms,2026-12-28
+us-vet7z,,,,98700,WLZW,169,US-NY,Utica,tx,43.14,-75.18,25,,,,3,us-fcc-lms,2026-12-28
+us-ab71c,,,,98900,W255DH,200864,US-NY,Buffalo,tx,42.93,-78.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-d7thm,,,,98900,WBZA,71204,US-NY,Rochester,tx,43.17,-77.67,37,,,,3,us-fcc-lms,2026-12-28
+us-jsa9w,,,,98900,WGNY-FM,78943,US-NY,Rosendale,tx,41.84,-73.99,1.35,,,,3,us-fcc-lms,2026-12-28
+us-h5bq1,,,,98900,WOOS-LP,194922,US-NY,Schenectady,tx,42.79,-73.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ybj1n,,,,99100,W256BU,138552,US-NY,Albany,tx,42.79,-73.63,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tw1n9,,,,99100,WAAL,7920,US-NY,Binghamton,tx,42.06,-75.94,8.7,,,,3,us-fcc-lms,2026-12-28
+us-xb8ek,,,,99100,W255DC,86708,US-NY,Scriba,tx,43.43,-76.47,0.19,,,,3,us-fcc-lms,2026-12-28
+us-dr1nq,,,,99100,W256AC,22235,US-NY,Solvay,tx,43.06,-76.17,0.099,,,,3,us-fcc-lms,2026-12-28
+us-ned6z,,,,99100,W256AJ,22187,US-NY,Utica,tx,43.15,-75.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8586k,,,,99100,W256BS,85145,US-NY,Wellsville,tx,42.12,-78.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7f2qe,,,,99300,WRWB-FM,63525,US-NY,Ellenville,tx,41.69,-74.36,0.115,,,,3,us-fcc-lms,2026-12-28
+us-4zzex,,,,99300,W257ER,202250,US-NY,Greece,tx,43.16,-77.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mk6sb,,,,99300,W257BE,79260,US-NY,Hamilton,tx,42.81,-75.53,0.012,,,,3,us-fcc-lms,2026-12-28
+us-6bvhh,,,,99300,W257AX,20652,US-NY,Hornell,tx,42.35,-77.69,0.075,,,,3,us-fcc-lms,2026-12-28
+us-kcy49,,,,99300,WLLG,38934,US-NY,Lowville,tx,43.75,-75.56,2.25,,,,3,us-fcc-lms,2026-12-28
+us-bfhww,,,,99300,W257BL,157957,US-NY,Oneonta,tx,42.46,-75.08,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2vdxn,,,,99300,WSNN,62135,US-NY,Potsdam,tx,44.60,-74.77,2.8,,,,3,us-fcc-lms,2026-12-28
+us-k0ysv,,,,99300,WFLK,5392,US-NY,Seneca Falls,tx,42.92,-76.77,5,,,,3,us-fcc-lms,2026-12-28
+us-4w0pd,,,,99500,WBDY-LP,194370,US-NY,Binghamton,tx,42.12,-75.92,0.01,,,,3,us-fcc-lms,2026-12-28
+us-st7kg,,,,99500,WTKW,22234,US-NY,Bridgeport,tx,43.16,-75.93,3.2,,,,3,us-fcc-lms,2026-12-28
+us-dfvd2,,,,99500,WDCX-FM,34820,US-NY,Buffalo,tx,42.64,-78.77,110,,,,3,us-fcc-lms,2026-12-28
+us-8wgf1,,,,99500,WBAI,51249,US-NY,New York,tx,40.75,-73.99,10,,,,3,us-fcc-lms,2026-12-28
+us-v420w,,,,99500,WRVE,15330,US-NY,Schenectady,tx,42.64,-74.00,4,,,,3,us-fcc-lms,2026-12-28
+us-fqvtd,,,,99500,WOKN,47322,US-NY,Southport,tx,42.05,-76.82,1.7,,,,3,us-fcc-lms,2026-12-28
+us-th6h1,,,,99700,WBGK,110,US-NY,Newport Village,tx,43.26,-75.08,1.4,,,,3,us-fcc-lms,2026-12-28
+us-eayj5,,,,99700,WZXV,51353,US-NY,Palmyra,tx,43.03,-77.42,2.8,,,,3,us-fcc-lms,2026-12-28
+us-yx3bk,,,,99700,W259DJ,93092,US-NY,Scriba,tx,43.43,-76.47,0.099,,,,3,us-fcc-lms,2026-12-28
+us-5qe8f,,,,99700,WJUX,43653,US-NY,South Fallsburg,tx,41.80,-74.78,1.4,,,,3,us-fcc-lms,2026-12-28
+us-52g52,,,,99900,W260CH,140731,US-NY,Albany,tx,42.66,-73.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ptn87,,,,99900,WIII,9427,US-NY,Cortland,tx,42.56,-76.15,26,,,,3,us-fcc-lms,2026-12-28
+us-gbgka,,,,99900,WBTZ,52807,US-NY,Plattsburgh,tx,44.77,-73.61,100,,,,3,us-fcc-lms,2026-12-28
+us-wzdkw,,,,100100,W261CR,150987,US-NY,Batavia,tx,42.98,-78.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qpkgf,,,,100100,W289CX,200219,US-NY,Dansville,tx,42.51,-77.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sgs2h,,,,100100,W261DP,201554,US-NY,Duanesburg,tx,42.80,-74.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8sdsw,,,,100100,W237FI,153120,US-NY,Hornell,tx,42.29,-77.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ab71c,,,,100100,W261EB,154476,US-NY,Lancaster,tx,42.95,-78.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fzwxx,,,,100100,W261CP,56196,US-NY,Lowville,tx,43.80,-75.50,0.019,,,,3,us-fcc-lms,2026-12-28
+us-6rg5v,,,,100100,W261DY,200798,US-NY,Newburgh,tx,41.44,-74.07,0.005,,,,3,us-fcc-lms,2026-12-28
+us-1e5j5,,,,100100,W261AC,143124,US-NY,Oswego,tx,43.42,-76.46,0.21,,,,3,us-fcc-lms,2026-12-28
+us-7dc4q,,,,100100,W261CJ,24613,US-NY,Potsdam,tx,44.60,-74.77,0.04,,,,3,us-fcc-lms,2026-12-28
+us-ssmtz,,,,100100,W261DR,200207,US-NY,Victor,tx,43.03,-77.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sdbdq,,,,100100,WDST,10781,US-NY,Woodstock,tx,41.98,-74.05,3,,,,3,us-fcc-lms,2026-12-28
+us-05x0a,,,,100300,WNAR-LP,132453,US-NY,Arcade,tx,42.51,-78.43,0.014,,,,3,us-fcc-lms,2026-12-28
+us-y43ny,,,,100300,W262CX,157446,US-NY,Bath,tx,42.32,-77.36,0.15,,,,3,us-fcc-lms,2026-12-28
+us-yh672,,,,100300,W262AS,156152,US-NY,Bridgehampton,tx,40.97,-72.35,0.027,,,,3,us-fcc-lms,2026-12-28
+us-3hpev,,,,100300,W262BO,147500,US-NY,Clayton,tx,44.23,-76.08,0.08,,,,3,us-fcc-lms,2026-12-28
+us-hx5ca,,,,100300,WCEG,16442,US-NY,Delhi,tx,42.38,-74.84,1.6,,,,3,us-fcc-lms,2026-12-28
+us-2ctbw,,,,100300,W262AD,9429,US-NY,Ithaca,tx,42.39,-76.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wvsk4,,,,100300,W262BX,154503,US-NY,Jamestown,tx,42.10,-79.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hyr0q,,,,100300,W262AC,21520,US-NY,"Little Falls, Etc.",tx,43.02,-74.85,0.005,,,,3,us-fcc-lms,2026-12-28
+us-89q20,,,,100300,W262CQ,91099,US-NY,Lockport,tx,43.33,-78.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k2xah,,,,100300,WMVN,85534,US-NY,Sylvan Beach,tx,43.25,-75.77,6,,,,3,us-fcc-lms,2026-12-28
+us-g5gey,,,,100300,WFFG-FM,33396,US-NY,Warrensburg,tx,43.42,-73.76,1.45,,,,3,us-fcc-lms,2026-12-28
+us-0csk4,,,,100300,W262DJ,200912,US-NY,Wellsville,tx,42.08,-77.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p7aj9,,,,100500,W263CG,141687,US-NY,Albany,tx,42.73,-73.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k82ta,,,,100500,W263CN,139451,US-NY,Dunkirk,tx,42.49,-79.33,0.15,,,,3,us-fcc-lms,2026-12-28
+us-njg0t,,,,100500,WAVG-LP,786384,US-NY,Keeseville,tx,44.51,-73.48,0.1,,,,3,us-fcc-lms,2026-12-28
+us-sddg2,,,,100500,W263CE,150706,US-NY,Ogdensburg,tx,44.53,-75.10,0.013,,,,3,us-fcc-lms,2026-12-28
+us-h065c,,,,100500,W263CZ,141382,US-NY,Olean,tx,42.11,-78.39,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tjn5n,,,,100500,WDVI,37546,US-NY,Rochester,tx,43.03,-77.42,1.35,,,,3,us-fcc-lms,2026-12-28
+us-nadg5,,,,100500,W263DC,200327,US-NY,Tonawanda,tx,43.03,-78.92,0.22,,,,3,us-fcc-lms,2026-12-28
+us-v5c74,,,,100700,WDRX-LP,132148,US-NY,Cortland,tx,42.62,-76.19,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ewtm6,,,,100700,WEFX,30799,US-NY,Henderson,tx,43.82,-76.09,6,,,,3,us-fcc-lms,2026-12-28
+us-sxfp6,,,,100700,W264DG,144440,US-NY,Islip,tx,40.81,-73.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9xhpj,,,,100700,WHUD,54854,US-NY,Peekskill,tx,41.34,-73.89,50,,,,3,us-fcc-lms,2026-12-28
+us-q0t4f,,,,100700,W264AJ,78762,US-NY,Southampton,tx,40.89,-72.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mtvgy,,,,100700,WUTQ-FM,14532,US-NY,Utica,tx,43.11,-75.22,1.6,,,,3,us-fcc-lms,2026-12-28
+us-rwa1y,,,,100900,WKLI-FM,4682,US-NY,Albany,tx,42.73,-73.88,6,,,,3,us-fcc-lms,2026-12-28
+us-337dv,,,,100900,W265DQ,200641,US-NY,Alden,tx,42.78,-78.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zj7f2,,,,100900,WCID,10688,US-NY,Enfield,tx,42.44,-76.58,3.5,,,,3,us-fcc-lms,2026-12-28
+us-337dv,,,,100900,W265BX,148909,US-NY,Geneseo,tx,42.57,-77.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4pzxk,,,,100900,WKRL-FM,54547,US-NY,North Syracuse,tx,43.15,-76.13,6,,,,3,us-fcc-lms,2026-12-28
+us-ec99t,,,,100900,WXIR-LP,193859,US-NY,Rochester,tx,43.17,-77.61,0.021,,,,3,us-fcc-lms,2026-12-28
+us-h7atq,,,,100900,WCDO-FM,9686,US-NY,Sidney,tx,42.29,-75.37,1.9,,,,3,us-fcc-lms,2026-12-28
+us-eayj5,,,,101100,W266BE,138601,US-NY,Auburn,tx,42.93,-76.56,0.027,,,,3,us-fcc-lms,2026-12-28
+us-c7bjd,,,,101100,WCBS-FM2,793367,US-NY,Brentwood,tx,40.78,-73.44,0.3,,,,3,us-fcc-lms,2026-12-28
+us-rxvya,,,,101100,W266BK,153459,US-NY,Endwell,tx,42.09,-76.03,0.014,,,,3,us-fcc-lms,2026-12-28
+us-yay4b,,,,101100,WCBS-FM1,793366,US-NY,Farmingdale,tx,40.75,-73.64,2.5,,,,3,us-fcc-lms,2026-12-28
+us-bvxw3,,,,101100,WBUG-FM,72625,US-NY,Fort Plain,tx,42.94,-74.62,1.25,,,,3,us-fcc-lms,2026-12-28
+us-7pw5q,,,,101100,W266BX,11067,US-NY,"Jefferson Heights, E",tx,42.21,-73.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-e1mrg,,,,101100,WCBS-FM,9611,US-NY,New York,tx,40.75,-73.99,16.8,,,,3,us-fcc-lms,2026-12-28
+us-awk4a,,,,101100,W266BN,91876,US-NY,Olean,tx,42.05,-78.42,0.099,,,,3,us-fcc-lms,2026-12-28
+us-yyf22,,,,101100,W266DJ,201474,US-NY,Oneida,tx,43.08,-75.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sq1j4,,,,101300,WBRV-FM,65411,US-NY,Boonville,tx,43.45,-75.35,4.7,,,,3,us-fcc-lms,2026-12-28
+us-4w435,,,,101300,W267BQ,151600,US-NY,Candor,tx,42.24,-76.32,0.2,,,,3,us-fcc-lms,2026-12-28
+us-18jd5,,,,101300,WCPV,36269,US-NY,Essex,tx,44.51,-73.15,0.1,,,,3,us-fcc-lms,2026-12-28
+us-64038,,,,101300,W267CJ,85642,US-NY,Horseheads,tx,42.16,-77.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ryt95,,,,101300,W267CN,200320,US-NY,Jamestown,tx,42.09,-79.29,0.06,,,,3,us-fcc-lms,2026-12-28
+us-bdvd5,,,,101300,WRMM-FM,1907,US-NY,Rochester,tx,43.17,-77.67,16,,,,3,us-fcc-lms,2026-12-28
+us-xcb3g,,,,101300,WJKE,20467,US-NY,Stillwater,tx,43.02,-73.52,0.7,,,,3,us-fcc-lms,2026-12-28
+us-kcbx7,,,,101300,W267AL,85935,US-NY,Syracuse,tx,42.97,-76.20,0.13,,,,3,us-fcc-lms,2026-12-28
+us-0wj2n,,,,101500,WRCD,15821,US-NY,Canton,tx,44.60,-74.77,50,,,,3,us-fcc-lms,2026-12-28
+us-matkj,,,,101500,W268CX,200206,US-NY,Dunkirk,tx,42.46,-79.36,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hg4sd,,,,101500,WXHC,20318,US-NY,Homer,tx,42.64,-76.18,1.3,,,,3,us-fcc-lms,2026-12-28
+us-j3dya,,,,101500,WMXO,19710,US-NY,Olean,tx,42.11,-78.39,4,,,,3,us-fcc-lms,2026-12-28
+us-q5gv8,,,,101500,W268AN,151700,US-NY,Plainview,tx,40.80,-73.46,0.16,,,,3,us-fcc-lms,2026-12-28
+us-0nd0w,,,,101500,WPDH,71514,US-NY,Poughkeepsie,tx,41.72,-74.00,4.4,,,,3,us-fcc-lms,2026-12-28
+us-n586q,,,,101500,W268BY,147810,US-NY,Queens,tx,40.77,-73.96,0.099,,,,3,us-fcc-lms,2026-12-28
+us-3ng7h,,,,101500,W268AE,87504,US-NY,Wampsville,tx,43.07,-75.67,0.075,,,,3,us-fcc-lms,2026-12-28
+us-gj3cq,,,,101700,WLOF,31812,US-NY,Elma,tx,42.78,-78.46,2.8,,,,3,us-fcc-lms,2026-12-28
+us-rws88,,,,101700,W269BK,140269,US-NY,Elmira,tx,42.13,-76.79,0.099,,,,3,us-fcc-lms,2026-12-28
+us-sv8hh,,,,101700,WLLW,40804,US-NY,Geneva,tx,42.86,-77.01,5.4,,,,3,us-fcc-lms,2026-12-28
+us-xzjhr,,,,101700,WNYQ,3158,US-NY,Hudson Falls,tx,43.38,-73.67,4.6,,,,3,us-fcc-lms,2026-12-28
+us-rdybm,,,,101700,W269AW,22657,US-NY,Ithaca,tx,42.44,-76.58,0.01,,,,3,us-fcc-lms,2026-12-28
+us-bgy77,,,,101700,WLTB,71400,US-NY,Johnson City,tx,42.06,-75.94,0.58,,,,3,us-fcc-lms,2026-12-28
+us-fcqmy,,,,101700,WGKV,1047,US-NY,Pulaski,tx,43.61,-75.97,5,,,,3,us-fcc-lms,2026-12-28
+us-y595a,,,,101700,WBEA,52060,US-NY,Southold,tx,40.98,-72.32,6,,,,3,us-fcc-lms,2026-12-28
+us-ae9c2,,,,101700,W269DT,140439,US-NY,Syracuse,tx,43.05,-76.15,0.05,,,,3,us-fcc-lms,2026-12-28
+us-qf2k8,,,,101900,WCOQ,52126,US-NY,Alfred,tx,42.35,-77.69,6,,,,3,us-fcc-lms,2026-12-28
+us-dfpej,,,,101900,WJIV,73138,US-NY,Cherry Valley,tx,42.79,-74.69,11.5,,,,3,us-fcc-lms,2026-12-28
+us-g14ar,,,,101900,WHUG,65591,US-NY,Jamestown,tx,42.13,-79.22,6,,,,3,us-fcc-lms,2026-12-28
+us-3fbpz,,,,101900,WFAN-FM,67846,US-NY,New York,tx,40.71,-74.01,7.1,,,,3,us-fcc-lms,2026-12-28
+us-aepe1,,,,101900,W270BX,150636,US-NY,Rochester,tx,43.14,-77.58,0.013,,,,3,us-fcc-lms,2026-12-28
+us-f04dx,,,,101900,W270BY,86524,US-NY,Watkins Glen,tx,42.31,-76.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fgth1,,,,102100,WJCA,86922,US-NY,Albion,tx,43.25,-78.19,3.7,,,,3,us-fcc-lms,2026-12-28
+us-bfhww,,,,102100,W271BF,147233,US-NY,Highland,tx,41.72,-74.00,0.01,,,,3,us-fcc-lms,2026-12-28
+us-nqj1p,,,,102100,W271AW,153067,US-NY,Jay,tx,44.37,-73.72,0.01,,,,3,us-fcc-lms,2026-12-28
+us-7q6a3,,,,102100,WDNB,72626,US-NY,Jeffersonville,tx,41.74,-74.86,6,,,,3,us-fcc-lms,2026-12-28
+us-0prsa,,,,102100,W271DP,157065,US-NY,Lake George,tx,43.42,-73.76,0.01,,,,3,us-fcc-lms,2026-12-28
+us-cxhx5,,,,102100,WZUN-FM,60253,US-NY,Phoenix,tx,43.10,-76.28,6,,,,3,us-fcc-lms,2026-12-28
+us-p2bbp,,,,102100,WRGR,56078,US-NY,Tupper Lake,tx,44.16,-74.48,0.14,,,,3,us-fcc-lms,2026-12-28
+us-gdbjv,,,,102100,WAVR,71103,US-NY,Waverly,tx,42.06,-76.52,4.1,,,,3,us-fcc-lms,2026-12-28
+us-mcq3q,,,,102300,WBAB,71199,US-NY,Babylon,tx,40.80,-73.34,6,,,,3,us-fcc-lms,2026-12-28
+us-rzy0e,,,,102300,WKKF,17030,US-NY,Ballston Spa,tx,42.88,-73.86,4.1,,,,3,us-fcc-lms,2026-12-28
+us-5wcmy,,,,102300,WBQE-LP,195203,US-NY,Brooklyn,tx,40.60,-74.13,0.01,,,,3,us-fcc-lms,2026-12-28
+us-wp18a,,,,102300,WVOR,8505,US-NY,Canandaigua,tx,42.86,-77.32,3.4,,,,3,us-fcc-lms,2026-12-28
+us-ym5s9,,,,102300,W272BL,148449,US-NY,Carthage,tx,43.98,-75.61,0.043,,,,3,us-fcc-lms,2026-12-28
+us-eayj5,,,,102300,W272DY,151608,US-NY,East Ithaca,tx,42.43,-76.45,0.01,,,,3,us-fcc-lms,2026-12-28
+us-xagqk,,,,102300,W272DX,20656,US-NY,New York,tx,40.85,-74.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z5j21,,,,102300,WKBR-LP,195697,US-NY,Town Of Highlands,tx,41.33,-73.74,0.1,,,,3,us-fcc-lms,2026-12-28
+us-pc8xh,,,,102500,WBAZ,52061,US-NY,Bridgehampton,tx,40.87,-72.43,4.8,,,,3,us-fcc-lms,2026-12-28
+us-8vy6x,,,,102500,WBKV,34382,US-NY,Buffalo,tx,42.66,-78.63,8,,,,3,us-fcc-lms,2026-12-28
+us-5sbrk,,,,102500,W273AC,47323,US-NY,Corning,tx,42.14,-77.08,0.014,,,,3,us-fcc-lms,2026-12-28
+us-nb0gd,,,,102500,W273BI,139441,US-NY,Millport,tx,42.25,-76.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7pw5q,,,,102500,WHVC,184688,US-NY,Rhinebeck,tx,41.84,-73.99,1.35,,,,3,us-fcc-lms,2026-12-28
+us-wzkcb,,,,102500,WUMX,53656,US-NY,Rome,tx,43.04,-75.44,27,,,,3,us-fcc-lms,2026-12-28
+us-76smn,,,,102500,W273AB,71399,US-NY,Vestal,tx,42.09,-76.03,0.1,,,,3,us-fcc-lms,2026-12-28
+us-87hvm,,,,102700,WLYK,8567,US-NY,Cape Vincent,tx,44.07,-76.36,6,,,,3,us-fcc-lms,2026-12-28
+us-wzkcb,,,,102700,W274AT,140065,US-NY,Little Falls,tx,42.99,-74.91,0.065,,,,3,us-fcc-lms,2026-12-28
+us-nx1aa,,,,102700,W274BI,152891,US-NY,Malone,tx,44.83,-74.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sdavg,,,,102700,WNEW-FM,25442,US-NY,New York,tx,40.75,-73.99,50,,,,3,us-fcc-lms,2026-12-28
+us-77sdp,,,,102700,WLGZ-FM,34818,US-NY,Webster,tx,43.17,-77.67,6,,,,3,us-fcc-lms,2026-12-28
+us-eayj5,,,,102900,W275BL,150833,US-NY,Batavia,tx,42.99,-78.16,0.013,,,,3,us-fcc-lms,2026-12-28
+us-x5sh2,,,,102900,WNCQ-FM,3410,US-NY,Canton,tx,44.70,-75.13,23.5,,,,3,us-fcc-lms,2026-12-28
+us-nadg5,,,,102900,W275BB,151157,US-NY,Cheektowaga,tx,42.88,-78.88,0.22,,,,3,us-fcc-lms,2026-12-28
+us-wzhzc,,,,102900,W275BC,155934,US-NY,Chenango Bridge,tx,42.14,-75.88,0.057,,,,3,us-fcc-lms,2026-12-28
+us-e41x7,,,,102900,W275DD,91453,US-NY,Elmira,tx,42.03,-76.78,0.035,,,,3,us-fcc-lms,2026-12-28
+us-w8d95,,,,102900,W275BS,143357,US-NY,Johnstown,tx,43.00,-74.36,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k8jxz,,,,102900,WBMG,762176,US-NY,Narrowsburg,tx,41.58,-75.18,2.1,,,,3,us-fcc-lms,2026-12-28
+us-xbz7e,,,,102900,WLPP-LP,196064,US-NY,Palenville,tx,42.18,-74.02,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rdybm,,,,102900,WMHR,40432,US-NY,Syracuse,tx,42.97,-76.20,20,,,,3,us-fcc-lms,2026-12-28
+us-ky3be,,,,102900,WEXP,72034,US-NY,Westport,tx,44.22,-73.41,6,,,,3,us-fcc-lms,2026-12-28
+us-e3jv8,,,,103100,WGY-FM,55490,US-NY,Albany,tx,42.66,-73.68,5.6,,,,3,us-fcc-lms,2026-12-28
+us-zdx6v,,,,103100,WCIK,20631,US-NY,Avoca,tx,42.47,-77.53,1.4,,,,3,us-fcc-lms,2026-12-28
+us-vhcnv,,,,103100,WWWF-FM,60245,US-NY,Bay Shore,tx,40.75,-73.21,3,,,,3,us-fcc-lms,2026-12-28
+us-tr5bc,,,,103100,WTOJ,11625,US-NY,Carthage,tx,43.95,-75.73,1.8,,,,3,us-fcc-lms,2026-12-28
+us-w1vrn,,,,103100,WJGK,63943,US-NY,Newburgh,tx,41.47,-74.14,6,,,,3,us-fcc-lms,2026-12-28
+us-emf7x,,,,103100,WZOZ,66664,US-NY,Oneonta,tx,42.42,-75.08,2,,,,3,us-fcc-lms,2026-12-28
+us-yatx8,,,,103300,WEDG,56103,US-NY,Buffalo,tx,42.93,-78.84,49,,,,3,us-fcc-lms,2026-12-28
+us-e41x7,,,,103300,W277DG,141320,US-NY,Corning,tx,42.14,-77.08,0.025,,,,3,us-fcc-lms,2026-12-28
+us-96xr2,,,,103300,W277DW,8554,US-NY,Elmira,tx,42.13,-76.79,0.25,,,,3,us-fcc-lms,2026-12-28
+us-daq2h,,,,103300,W277BS,24216,US-NY,Ithaca,tx,42.39,-76.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-j1kyw,,,,103300,W277DR,201358,US-NY,Rome,tx,43.34,-75.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9wqjr,,,,103300,WPLF,762486,US-NY,Shelter Island,tx,40.97,-72.35,3,,,,3,us-fcc-lms,2026-12-28
+us-81pxq,,,,103300,WSPJ-LP,197053,US-NY,Syracuse,tx,43.12,-76.21,0.1,,,,3,us-fcc-lms,2026-12-28
+us-defd4,,,,103300,WMXW,19624,US-NY,Vestal,tx,42.00,-75.98,0.52,,,,3,us-fcc-lms,2026-12-28
+us-nx1aa,,,,103500,W278CS,200887,US-NY,Akwesasne,tx,44.97,-74.63,0.14,,,,3,us-fcc-lms,2026-12-28
+us-6ahc2,,,,103500,WQSH,40769,US-NY,Cobleskill,tx,42.97,-74.49,50,,,,3,us-fcc-lms,2026-12-28
+us-63mvm,,,,103500,WKTU,6595,US-NY,Lake Success,tx,40.71,-74.01,17,,,,3,us-fcc-lms,2026-12-28
+us-90wzt,,,,103500,WUUF,71153,US-NY,Sodus,tx,43.28,-77.08,6,,,,3,us-fcc-lms,2026-12-28
+us-eayj5,,,,103500,W278AH,81126,US-NY,Syracuse,tx,42.97,-76.20,0.01,,,,3,us-fcc-lms,2026-12-28
+us-pw8h1,,,,103500,WJQZ,19711,US-NY,Wellsville,tx,42.06,-78.01,1.75,,,,3,us-fcc-lms,2026-12-28
+us-mejew,,,,103700,W279AL,140583,US-NY,Catskill,tx,42.19,-73.81,0.01,,,,3,us-fcc-lms,2026-12-28
+us-dcenw,,,,103700,W279CK,143405,US-NY,Durhamville,tx,43.07,-75.67,0.1,,,,3,us-fcc-lms,2026-12-28
+us-84fd5,,,,103700,W279AJ,85931,US-NY,Highland,tx,41.70,-74.00,0.01,,,,3,us-fcc-lms,2026-12-28
+us-a5j0v,,,,103700,WQNY,32390,US-NY,Ithaca,tx,42.39,-76.67,2.8,,,,3,us-fcc-lms,2026-12-28
+us-gx8h5,,,,103700,W279DE,148772,US-NY,Plattsburgh,tx,44.50,-73.21,0.25,,,,3,us-fcc-lms,2026-12-28
+us-337dv,,,,103700,W279BO,151653,US-NY,Warsaw,tx,42.73,-78.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wjarx,,,,103900,W280EB,158291,US-NY,Alfred,tx,42.28,-77.77,0.034,,,,3,us-fcc-lms,2026-12-28
+us-bfhww,,,,103900,W280DJ,147411,US-NY,Beacon,tx,41.49,-73.95,0.01,,,,3,us-fcc-lms,2026-12-28
+us-zw32b,,,,103900,WVBN,14380,US-NY,Bronxville,tx,40.88,-73.88,0.98,,,,3,us-fcc-lms,2026-12-28
+us-brsge,,,,103900,WKHV-LP,132425,US-NY,Kingston,tx,41.92,-73.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-0e5k9,,,,103900,WSEN,67058,US-NY,Mexico,tx,43.48,-76.39,2.3,,,,3,us-fcc-lms,2026-12-28
+us-8tn1w,,,,103900,WSRK,68737,US-NY,Oneonta,tx,42.43,-75.05,1.4,,,,3,us-fcc-lms,2026-12-28
+us-sqy6h,,,,103900,WPBZ-FM,40767,US-NY,Rensselaer,tx,42.59,-73.77,6,,,,3,us-fcc-lms,2026-12-28
+us-4qdcv,,,,103900,WRCN-FM,18239,US-NY,Riverhead,tx,40.85,-72.76,1.4,,,,3,us-fcc-lms,2026-12-28
+us-0gw0w,,,,103900,WDKX,43540,US-NY,Rochester,tx,43.15,-77.60,0.8,,,,3,us-fcc-lms,2026-12-28
+us-nwaqj,,,,103900,W280FQ,200940,US-NY,Rome,tx,43.28,-75.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w64yy,,,,103900,WANC,70842,US-NY,Ticonderoga,tx,43.83,-73.41,1.55,,,,3,us-fcc-lms,2026-12-28
+us-skahb,,,,104100,W281AK,139447,US-NY,Amsterdam,tx,42.92,-74.21,0.027,,,,3,us-fcc-lms,2026-12-28
+us-je6f9,,,,104100,WHTT-FM,53968,US-NY,Buffalo,tx,42.83,-78.80,50,,,,3,us-fcc-lms,2026-12-28
+us-8p358,,,,104100,WWYL,7663,US-NY,Chenango Bridge,tx,42.17,-75.87,0.93,,,,3,us-fcc-lms,2026-12-28
+us-2x54e,,,,104100,W281BA,89941,US-NY,Corning,tx,42.14,-77.08,0.01,,,,3,us-fcc-lms,2026-12-28
+us-wyeds,,,,104100,WJNN-LP,197028,US-NY,Fallsburg,tx,41.71,-74.64,0.08,,,,3,us-fcc-lms,2026-12-28
+us-07fms,,,,104100,WGCC-LP,779794,US-NY,Geneva,tx,42.87,-76.94,0.1,,,,3,us-fcc-lms,2026-12-28
+us-eayj5,,,,104100,W281AT,151635,US-NY,Ithaca,tx,42.39,-76.67,0.01,,,,3,us-fcc-lms,2026-12-28
+us-84rcz,,,,104100,WIOF-LP,194206,US-NY,Woodstock,tx,42.06,-74.11,0.1,,,,3,us-fcc-lms,2026-12-28
+us-337dv,,,,104300,W282BQ,156153,US-NY,Avon,tx,42.94,-77.90,0.11,,,,3,us-fcc-lms,2026-12-28
+us-anzp4,,,,104300,W282AD,11068,US-NY,East Windham,tx,42.34,-74.15,0.002,,,,3,us-fcc-lms,2026-12-28
+us-p6y2a,,,,104300,WJKS,20606,US-NY,Keeseville,tx,44.53,-73.52,25,,,,3,us-fcc-lms,2026-12-28
+us-cpdfp,,,,104300,WAXQ,23004,US-NY,New York,tx,40.76,-73.99,17,,,,3,us-fcc-lms,2026-12-28
+us-xhvj1,,,,104300,W282AV,153111,US-NY,North Creek,tx,43.69,-73.98,0.01,,,,3,us-fcc-lms,2026-12-28
+us-w8d95,,,,104300,W282CU,202341,US-NY,Northville,tx,43.23,-74.17,0.05,,,,3,us-fcc-lms,2026-12-28
+us-mqypv,,,,104300,WAYO-LP,192365,US-NY,Rochester,tx,43.16,-77.58,0.039,,,,3,us-fcc-lms,2026-12-28
+us-xtt09,,,,104300,WFRG-FM,50362,US-NY,Utica,tx,43.06,-75.42,100,,,,3,us-fcc-lms,2026-12-28
+us-q0t4f,,,,104300,W282CW,83374,US-NY,Water Mill,tx,40.89,-72.40,0.12,,,,3,us-fcc-lms,2026-12-28
+us-fxygp,,,,104500,W283AG,141561,US-NY,Binghamton,tx,42.06,-75.94,0.075,,,,3,us-fcc-lms,2026-12-28
+us-ssmtz,,,,104500,W283BF,151647,US-NY,Canandaigua,tx,42.75,-77.43,0.24,,,,3,us-fcc-lms,2026-12-28
+us-eztj4,,,,104500,WHNB,165339,US-NY,Hancock,tx,41.96,-75.27,6,,,,3,us-fcc-lms,2026-12-28
+us-6m62d,,,,104500,W283BQ,157181,US-NY,Ithaca,tx,42.41,-76.57,0.019,,,,3,us-fcc-lms,2026-12-28
+us-6ewx7,,,,104500,WTMM-FM,22004,US-NY,Mechanicville,tx,42.92,-73.76,5,,,,3,us-fcc-lms,2026-12-28
+us-gr7ef,,,,104500,W283BA,142563,US-NY,Selden,tx,40.84,-73.04,0.01,,,,3,us-fcc-lms,2026-12-28
+us-hj77v,,,,104500,W283BP,26397,US-NY,Stamford,tx,42.40,-74.59,0.04,,,,3,us-fcc-lms,2026-12-28
+us-3pjvv,,,,104500,W283AT,147210,US-NY,Walton,tx,42.16,-75.12,0.07,,,,3,us-fcc-lms,2026-12-28
+us-f2d5z,,,,104500,W283CC,11623,US-NY,Watertown,tx,43.96,-75.84,0.065,,,,3,us-fcc-lms,2026-12-28
+us-e2t3f,,,,104700,W284BX,153045,US-NY,Alfred,tx,42.28,-77.77,0.0054,,,,3,us-fcc-lms,2026-12-28
+us-fb4zg,,,,104700,W284BZ,142713,US-NY,Amsterdam,tx,42.91,-74.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zfxkj,,,,104700,W284AP,9254,US-NY,Buffalo,tx,42.95,-78.83,0.25,,,,3,us-fcc-lms,2026-12-28
+us-70rd4,,,,104700,WBBS,48730,US-NY,Fulton,tx,43.21,-76.40,23.5,,,,3,us-fcc-lms,2026-12-28
+us-jw9v0,,,,104700,W284DG,201346,US-NY,Hempstead,tx,40.69,-73.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7vykj,,,,104700,WOGM-LP,131804,US-NY,Jamestown,tx,42.09,-79.21,0.048,,,,3,us-fcc-lms,2026-12-28
+us-2z25x,,,,104700,WELJ,7996,US-NY,Montauk,tx,41.03,-71.97,6,,,,3,us-fcc-lms,2026-12-28
+us-zhfdv,,,,104700,W284BW,143664,US-NY,New York,tx,40.71,-74.01,0.099,,,,3,us-fcc-lms,2026-12-28
+us-f0ket,,,,104700,WSPK,19630,US-NY,Poughkeepsie,tx,41.49,-73.95,7.4,,,,3,us-fcc-lms,2026-12-28
+us-g8ja0,,,,104900,WINU,27551,US-NY,Altamont,tx,42.64,-74.07,0.53,,,,3,us-fcc-lms,2026-12-28
+us-337dv,,,,104900,W285EZ,151698,US-NY,Arcade,tx,42.62,-78.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9vzer,,,,104900,WKDL,15834,US-NY,Brockport,tx,43.16,-77.78,6,,,,3,us-fcc-lms,2026-12-28
+us-whv3z,,,,104900,WBLN-LP,131698,US-NY,Glens Falls,tx,43.31,-73.64,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bspmz,,,,104900,WCIM,49449,US-NY,Montour Falls,tx,42.25,-76.88,1,,,,3,us-fcc-lms,2026-12-28
+us-46kjr,,,,104900,W285ES,139275,US-NY,Olean,tx,42.11,-78.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b74nc,,,,104900,W285FX,202078,US-NY,Riverhead,tx,40.84,-73.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tvfy5,,,,105100,W286DI,200332,US-NY,Cambridge,tx,43.04,-73.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6fezx,,,,105100,WCIS-FM,22134,US-NY,Deruyter,tx,42.78,-75.84,33,,,,3,us-fcc-lms,2026-12-28
+us-tnkej,,,,105100,W286CD,85658,US-NY,Gloversville,tx,43.03,-74.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1zx75,,,,105100,WWPR-FM,6373,US-NY,New York,tx,40.75,-73.99,13,,,,3,us-fcc-lms,2026-12-28
+us-zmkw6,,,,105100,WKOL,68692,US-NY,Plattsburgh,tx,44.53,-73.52,23.5,,,,3,us-fcc-lms,2026-12-28
+us-4w435,,,,105100,W286CS,157695,US-NY,Waverly,tx,42.02,-76.51,0.15,,,,3,us-fcc-lms,2026-12-28
+us-5wkh2,,,,105300,WPTY,31754,US-NY,Calverton-Roanoke,tx,40.86,-72.77,0.66,,,,3,us-fcc-lms,2026-12-28
+us-ky1gm,,,,105300,WGKR,60904,US-NY,Grand Gorge,tx,42.40,-74.59,0.06,,,,3,us-fcc-lms,2026-12-28
+us-2w9np,,,,105300,WKPQ,5309,US-NY,Hornell,tx,42.29,-77.67,43,,,,3,us-fcc-lms,2026-12-28
+us-q2b1v,,,,105300,W287CV,151592,US-NY,Lockport,tx,43.18,-78.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4e71h,,,,105300,W287CY,151906,US-NY,Newburgh,tx,41.47,-74.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7f4c8,,,,105300,W287BG,11073,US-NY,"Rhinebeck, Etc.",tx,41.90,-73.99,0.073,,,,3,us-fcc-lms,2026-12-28
+us-daw6a,,,,105300,WOOC-LP,194800,US-NY,Troy,tx,42.73,-73.65,0.1,,,,3,us-fcc-lms,2026-12-28
+us-337dv,,,,105500,W288BZ,151763,US-NY,Batavia,tx,42.99,-78.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-matkj,,,,105500,W288EJ,147989,US-NY,Dunkirk,tx,42.37,-79.39,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g2cyk,,,,105500,WDBA-LP,192931,US-NY,Farmingdale,tx,40.80,-73.46,0.006,,,,3,us-fcc-lms,2026-12-28
+us-kkhvc,,,,105500,WQEQ-LP,197021,US-NY,Flushing,tx,40.75,-73.73,0.019,,,,3,us-fcc-lms,2026-12-28
+us-02w68,,,,105500,WLPW,54653,US-NY,Lake Placid,tx,44.26,-74.02,7.1,,,,3,us-fcc-lms,2026-12-28
+us-n8xs4,,,,105500,WSKU,67460,US-NY,Little Falls,tx,43.04,-74.86,2.25,,,,3,us-fcc-lms,2026-12-28
+us-qsd6b,,,,105500,WTKV,24131,US-NY,Minetto,tx,43.42,-76.46,2.5,,,,3,us-fcc-lms,2026-12-28
+us-tzk4r,,,,105500,WDBY,67815,US-NY,Patterson,tx,41.52,-73.63,0.9,,,,3,us-fcc-lms,2026-12-28
+us-grvck,,,,105500,WDMB-LP,197220,US-NY,Queens,tx,40.75,-73.73,0.019,,,,3,us-fcc-lms,2026-12-28
+us-tj5pq,,,,105500,W288CS,78674,US-NY,Rochester,tx,43.15,-77.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0nd0w,,,,105700,W289BE,144608,US-NY,Ellenville,tx,41.61,-74.53,0.2,,,,3,us-fcc-lms,2026-12-28
+us-fga3m,,,,105700,WBNW-FM,19626,US-NY,Endicott,tx,42.14,-76.00,35,,,,3,us-fcc-lms,2026-12-28
+us-cb1nf,,,,105700,WHWS-LP,132126,US-NY,Geneva,tx,42.86,-76.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-vfnza,,,,105700,WQBK-FM,6613,US-NY,Malta,tx,42.79,-73.63,7.1,,,,3,us-fcc-lms,2026-12-28
+us-8krdh,,,,105700,W289CW,139012,US-NY,Rome,tx,43.19,-75.44,0.001,,,,3,us-fcc-lms,2026-12-28
+us-vg21r,,,,105700,W289AD,58508,US-NY,Selden,tx,40.84,-73.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nwaqj,,,,105900,W290BX,122744,US-NY,Boonville,tx,43.45,-75.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2gnyn,,,,105900,W290CI,158555,US-NY,Cooperstown,tx,42.68,-74.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-s8y0x,,,,105900,W290BE,147923,US-NY,Hudson,tx,42.21,-73.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6f95n,,,,105900,WXLE,183338,US-NY,Indian Lake,tx,43.76,-74.25,0.59,,,,3,us-fcc-lms,2026-12-28
+us-9w7bn,,,,105900,WCGS,166028,US-NY,Little Valley,tx,42.22,-78.81,5.3,,,,3,us-fcc-lms,2026-12-28
+us-v6tm5,,,,105900,W290AN,24614,US-NY,Ogdensburg,tx,44.59,-75.39,0.038,,,,3,us-fcc-lms,2026-12-28
+us-3sakm,,,,105900,W290AT,148182,US-NY,Plattsburgh,tx,44.71,-73.47,0.073,,,,3,us-fcc-lms,2026-12-28
+us-9mbwk,,,,105900,W290BZ,140121,US-NY,Red Hook,tx,41.99,-73.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mbj7f,,,,105900,WXXI-FM,49193,US-NY,Rochester,tx,43.14,-77.58,3.7,,,,3,us-fcc-lms,2026-12-28
+us-d6ygd,,,,105900,WKLZ,58719,US-NY,Syracuse,tx,43.06,-76.17,4,,,,3,us-fcc-lms,2026-12-28
+us-ehzbc,,,,106100,W291BY,139045,US-NY,Albany,tx,42.79,-73.63,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dygtn,,,,106100,W291CV,147996,US-NY,Auburn,tx,42.95,-76.58,0.21,,,,3,us-fcc-lms,2026-12-28
+us-wzdkw,,,,106100,W291DI,200172,US-NY,Batavia,tx,42.98,-77.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c9fkh,,,,106100,W291CQ,157787,US-NY,Beacon,tx,41.49,-73.95,0.025,,,,3,us-fcc-lms,2026-12-28
+us-cpynd,,,,106100,W291CN,86427,US-NY,Buffalo,tx,42.95,-78.83,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ef08y,,,,106100,WNKI,53611,US-NY,Corning,tx,42.16,-77.04,40,,,,3,us-fcc-lms,2026-12-28
+us-ewp1z,,,,106100,W291BU,143125,US-NY,Fulton,tx,43.42,-76.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-by3ar,,,,106100,WPDA,3655,US-NY,Jeffersonville,tx,41.78,-74.93,1.6,,,,3,us-fcc-lms,2026-12-28
+us-hq537,,,,106100,WBLI,37235,US-NY,Patchogue,tx,40.84,-73.03,23,,,,3,us-fcc-lms,2026-12-28
+us-r0rzq,,,,106300,W292DL,43661,US-NY,Binghamton,tx,42.11,-75.86,0.014,,,,3,us-fcc-lms,2026-12-28
+us-4d6h6,,,,106300,W292ES,147759,US-NY,Dover Plains,tx,41.71,-73.53,0.01,,,,3,us-fcc-lms,2026-12-28
+us-a42fk,,,,106300,W292FG,200205,US-NY,Geneva,tx,42.86,-77.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nnc53,,,,106300,W292DX,46502,US-NY,Middletown,tx,41.45,-74.42,0.099,,,,3,us-fcc-lms,2026-12-28
+us-bv1a3,,,,106300,WYMK,70274,US-NY,Mount Kisco,tx,41.20,-73.69,0.98,,,,3,us-fcc-lms,2026-12-28
+us-mz2mr,,,,106300,W292FV,202971,US-NY,New York,tx,40.93,-73.77,0.002,,,,3,us-fcc-lms,2026-12-28
+us-prqh2,,,,106300,WCIT-FM,58038,US-NY,Oneida,tx,43.05,-75.67,1.75,,,,3,us-fcc-lms,2026-12-28
+us-br4z2,,,,106300,W292CM,88017,US-NY,Poughkeepsie,tx,41.72,-73.99,0.099,,,,3,us-fcc-lms,2026-12-28
+us-p9kr1,,,,106300,WRFZ-LP,192286,US-NY,Rochester,tx,43.14,-77.60,0.019,,,,3,us-fcc-lms,2026-12-28
+us-krfk5,,,,106300,WNBZ-FM,73315,US-NY,Saranac,tx,44.70,-73.88,1.47,,,,3,us-fcc-lms,2026-12-28
+us-dn2cw,,,,106300,W292EY,138299,US-NY,Syracuse,tx,43.06,-76.17,0.099,,,,3,us-fcc-lms,2026-12-28
+us-s8y0x,,,,106500,WPYX,73911,US-NY,Albany,tx,42.64,-74.00,5,,,,3,us-fcc-lms,2026-12-28
+us-0rtvn,,,,106500,W293CE,151639,US-NY,Bath,tx,42.36,-77.32,0.09,,,,3,us-fcc-lms,2026-12-28
+us-pf3sk,,,,106500,W276DZ,202663,US-NY,Brockport,tx,43.20,-77.95,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w0xe2,,,,106500,WYRK,1908,US-NY,Buffalo,tx,42.89,-78.87,4.5,,,,3,us-fcc-lms,2026-12-28
+us-eayj5,,,,106500,W293CU,151672,US-NY,Cortland,tx,42.57,-76.19,0.036,,,,3,us-fcc-lms,2026-12-28
+us-0n59e,,,,106500,W293CZ,148214,US-NY,Elmira Heights - Horseheads,tx,42.03,-76.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pebzd,,,,106500,WKRH,56996,US-NY,Fair Haven,tx,43.29,-76.69,6,,,,3,us-fcc-lms,2026-12-28
+us-rs3sw,,,,106500,W233AH,81836,US-NY,Monticello,tx,41.43,-74.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fjjqz,,,,106500,W293AE,51925,US-NY,Newburgh,tx,41.49,-73.95,0.01,,,,3,us-fcc-lms,2026-12-28
+us-j2qqz,,,,106500,W293BE,138951,US-NY,Norwich,tx,42.49,-75.51,0.01,,,,3,us-fcc-lms,2026-12-28
+us-c4p9k,,,,106500,W293BT,58509,US-NY,Ridge,tx,40.86,-72.77,0.07,,,,3,us-fcc-lms,2026-12-28
+us-xdrvd,,,,106700,WBDR,43748,US-NY,Copenhagen,tx,43.88,-75.72,1.8,,,,3,us-fcc-lms,2026-12-28
+us-tra9h,,,,106700,W294BU,141451,US-NY,Corning,tx,42.14,-77.08,0.099,,,,3,us-fcc-lms,2026-12-28
+us-4meak,,,,106700,WKGS,3205,US-NY,Irondequoit,tx,43.24,-77.64,4.6,,,,3,us-fcc-lms,2026-12-28
+us-nmgtj,,,,106700,WLTW,56571,US-NY,New York,tx,40.75,-73.99,7.1,,,,3,us-fcc-lms,2026-12-28
+us-ntc1b,,,,106700,WCDW,165347,US-NY,Port Dickinson,tx,42.06,-75.94,1.2,,,,3,us-fcc-lms,2026-12-28
+us-hwk6g,,,,106900,WOOA-LP,194932,US-NY,Albany,tx,42.66,-73.76,0.1,,,,3,us-fcc-lms,2026-12-28
+us-m0agw,,,,106900,W295CZ,201729,US-NY,Amsterdam,tx,42.96,-74.17,0.019,,,,3,us-fcc-lms,2026-12-28
+us-bf1af,,,,106900,W295BN,37231,US-NY,Catskill,tx,42.20,-73.84,0.125,,,,3,us-fcc-lms,2026-12-28
+us-tra9h,,,,106900,W295BY,141410,US-NY,Elmira,tx,42.03,-76.78,0.09,,,,3,us-fcc-lms,2026-12-28
+us-q2b1v,,,,106900,W295BW,92807,US-NY,Grand Island,tx,43.03,-78.92,0.15,,,,3,us-fcc-lms,2026-12-28
+us-4m0jg,,,,106900,W295CW,200909,US-NY,Hornell,tx,42.29,-77.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-eabjr,,,,106900,WKZA,48736,US-NY,Lakewood,tx,41.96,-79.27,5.1,,,,3,us-fcc-lms,2026-12-28
+us-5qe8f,,,,106900,W295BK,155824,US-NY,Poughkeepsie,tx,41.70,-74.00,0.007,,,,3,us-fcc-lms,2026-12-28
+us-tmwfd,,,,106900,WSYR-FM,25018,US-NY,Solvay,tx,43.00,-76.20,9,,,,3,us-fcc-lms,2026-12-28
+us-qjfxx,,,,107100,W296EK,139264,US-NY,Brentwood,tx,40.81,-73.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8cbb9,,,,107100,WXPK,50056,US-NY,Briarcliff Manor,tx,41.04,-73.84,1.9,,,,3,us-fcc-lms,2026-12-28
+us-hj2r0,,,,107100,WKBE,49716,US-NY,Corinth,tx,43.24,-73.77,2.85,,,,3,us-fcc-lms,2026-12-28
+us-e5tbr,,,,107100,WLIR-FM,61089,US-NY,Hampton Bays,tx,40.87,-72.58,4.1,,,,3,us-fcc-lms,2026-12-28
+us-y5rdb,,,,107100,W296CP,151622,US-NY,Ithaca,tx,42.44,-76.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1q2yq,,,,107100,W296BS,141544,US-NY,Johnson City,tx,42.06,-75.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0n1j0,,,,107100,W296ER,142126,US-NY,Medford,tx,40.84,-73.04,0.007,,,,3,us-fcc-lms,2026-12-28
+us-46kjr,,,,107100,W296DB,49419,US-NY,Olean,tx,42.04,-78.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cbkx2,,,,107100,WWFK,164251,US-NY,Plattsburgh West,tx,44.72,-73.74,6,,,,3,us-fcc-lms,2026-12-28
+us-m0qq0,,,,107100,W296EF,202174,US-NY,Rochester,tx,43.17,-77.67,0.099,,,,3,us-fcc-lms,2026-12-28
+us-2v7p6,,,,107100,W296DI,138690,US-NY,Seneca Falls,tx,42.92,-76.77,0.2,,,,3,us-fcc-lms,2026-12-28
+us-waxg5,,,,107100,W296BD,156156,US-NY,Warwick,tx,41.28,-74.36,0.01,,,,3,us-fcc-lms,2026-12-28
+us-y5rdb,,,,107100,W296DH,154332,US-NY,Watkins Glen,tx,42.31,-76.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vnnmm,,,,107300,WCAA-LP,195623,US-NY,Albany,tx,42.65,-73.76,0.1,,,,3,us-fcc-lms,2026-12-28
+us-eayj5,,,,107300,W297BK,151657,US-NY,Attica,tx,42.84,-78.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zzs0a,,,,107300,W297AB,9253,US-NY,Buffalo,tx,42.90,-78.87,0.073,,,,3,us-fcc-lms,2026-12-28
+us-j29jv,,,,107300,WRWD-FM,70719,US-NY,Highland,tx,41.75,-73.97,0.33,,,,3,us-fcc-lms,2026-12-28
+us-8gr1f,,,,107300,WCLX-LP,132393,US-NY,Moriah,tx,44.05,-73.51,0.1,,,,3,us-fcc-lms,2026-12-28
+us-5t3sp,,,,107300,WNBL,27580,US-NY,South Bristol Townsh,tx,42.75,-77.43,0.65,,,,3,us-fcc-lms,2026-12-28
+us-8sh88,,,,107300,W297BM,143586,US-NY,Stony Brook,tx,40.92,-73.12,0.006,,,,3,us-fcc-lms,2026-12-28
+us-4x494,,,,107300,WKVU,54549,US-NY,Utica,tx,43.14,-75.17,50,,,,3,us-fcc-lms,2026-12-28
+us-q5b7n,,,,107500,WBBI,18899,US-NY,Endwell,tx,42.14,-76.00,2.2,,,,3,us-fcc-lms,2026-12-28
+us-sddg2,,,,107500,W254CY,150703,US-NY,Lake Placid,tx,44.26,-74.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gg553,,,,107500,W298DC,202588,US-NY,Liverpool,tx,43.13,-76.34,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dypxf,,,,107500,WBLS,28203,US-NY,New York,tx,40.76,-73.99,8.7,,,,3,us-fcc-lms,2026-12-28
+us-sf469,,,,107500,W298BN,58506,US-NY,Noyack,tx,40.97,-72.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-serr4,,,,107500,W298DL,150710,US-NY,Rochester,tx,43.17,-77.67,0.16,,,,3,us-fcc-lms,2026-12-28
+us-hz0za,,,,107700,WGNA-FM,72118,US-NY,Albany,tx,42.64,-74.00,12.5,,,,3,us-fcc-lms,2026-12-28
+us-va7gh,,,,107700,WECW,19446,US-NY,Elmira,tx,42.10,-76.82,0.009,,,,3,us-fcc-lms,2026-12-28
+us-y5z1a,,,,107700,W299BI,138598,US-NY,Ithaca,tx,42.42,-76.50,0.17,,,,3,us-fcc-lms,2026-12-28
+us-4d6h6,,,,107700,W299AG,70850,US-NY,Newburgh,tx,41.42,-74.01,0.01,,,,3,us-fcc-lms,2026-12-28
+us-ne23g,,,,107700,W299BA,156302,US-NY,Port Jervis,tx,41.36,-74.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zzs0a,,,,107700,WGR-FM,9250,US-NY,Wethersfield Twnshp,tx,42.62,-78.29,17,,,,3,us-fcc-lms,2026-12-28
+us-h39sq,,,,107900,W300DH,140304,US-NY,Corning,tx,42.14,-77.08,0.165,,,,3,us-fcc-lms,2026-12-28
+us-y1s3r,,,,107900,WELV-LP,131711,US-NY,Ellenville,tx,41.72,-74.39,0.1,,,,3,us-fcc-lms,2026-12-28
+us-4w435,,,,107900,W300BV,157572,US-NY,Endicott,tx,42.11,-76.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-scr0k,,,,107900,WRFA-LP,132401,US-NY,Jamestown,tx,42.10,-79.24,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wb54g,,,,107900,W300DU,201431,US-NY,Kingston,tx,41.94,-74.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3pp71,,,,107900,WQET-LP,195450,US-NY,Middletown,tx,41.47,-74.46,0.055,,,,3,us-fcc-lms,2026-12-28
+us-1q23w,,,,107900,W300EI,155888,US-NY,New York,tx,40.71,-74.01,0.099,,,,3,us-fcc-lms,2026-12-28
+us-vynag,,,,107900,WWHT,57842,US-NY,Syracuse,tx,42.96,-76.11,50,,,,3,us-fcc-lms,2026-12-28

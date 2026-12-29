@@ -1,0 +1,7 @@
+code,name,name_latin,neighbours,anchors
+IL-D,מחוז הדרום,Southern District,IL-M,"31.79,34.65 29.56,34.95 30.61,34.8 31.26,35.21 31.31,34.62 30.99,34.93 31.28,34.92"
+IL-HA,מחוז חיפה,Haifa District,IL-M IL-Z,"32.81,35 32.4,35.04"
+IL-JM,מחוז ירושלים,Jerusalem District,IL-M,"31.77,35.22"
+IL-M,מחוז המרכז,Central District,IL-D IL-HA IL-JM IL-TA,"32.09,34.89 31.79,34.71 32.36,35.04"
+IL-TA,מחוז תל אביב,Tel Aviv District,IL-M,"32.08,34.78"
+IL-Z,מחוז הצפון,Northern District,IL-HA JO-IR LB-JA LB-NA SY-QU,"32.7,35.3 33.27,35.77 33.07,35.15 32.98,35.54 32.5,35.5"

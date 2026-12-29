@@ -1,0 +1,7 @@
+code,name,name_latin,neighbours,anchors
+GM-B,Banjul,,GM-W,"13.44,-16.68"
+GM-L,Lower River,,GM-M GM-N GM-W SN-KD SN-SE,"13.43,-15.53"
+GM-M,Central River,,GM-L GM-N GM-U SN-KA SN-KD SN-KL SN-TC,"13.43,-14.65 13.60,-15.03"
+GM-N,North Bank,,GM-L GM-M SN-FK SN-KL,"13.57,-15.60 13.35,-16.43 13.49,-16.09"
+GM-U,Upper River,,GM-M SN-KD SN-TC,"13.40,-14.22 13.32,-13.95"
+GM-W,West Coast,,GM-B GM-L SN-SE SN-ZG,"13.27,-16.65 13.25,-15.88"

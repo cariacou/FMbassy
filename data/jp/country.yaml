@@ -1,0 +1,21 @@
+code: JP
+name: Japan
+rds: no
+fm_total: 1547
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.tele.soumu.go.jp/j/musen/webapi/
+fm_total_note: FM entries of the ministry's licence register of 27 December 2026 by holder, place and frequency, counted there; one temporary station left out
+fm_low_khz: 76000
+fm_high_khz: 95000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-27
+fm_basis: Every licence in the ministry's register on 2026-12-27, relays included; left out are one temporary station and the frequencies of village and valley relays whose station the register does not name
+am_level: complete
+am_as_of: 2026-12-27
+am_basis: Every licence in the ministry's register on 2026-12-27, relays included
+dab_level: n/a
+notes: No RDS: Japan's FM data system was DARC. NHK Radio 1 and 2 were merged into NHK AM on 2026-03-30. Commercial AM stations test switching their AM transmitters off; check before relying on a small AM relay. A licence does not say that the transmitter is on. Coordinates are the town's.

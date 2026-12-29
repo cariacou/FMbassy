@@ -1,0 +1,11 @@
+code: TH
+name: Thailand
+rds: partial
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 250
+am_step_khz: 9
+fm_level: some
+am_level: none
+dab_level: none
+notes: Only the member stations of one association (trial permissions, list of 2022, low power, by province) and a dozen main stations. The regulator's data catalogue and lists refuse programs; Radio Thailand's, MCOT's and the army's networks are missing. RDS is not settled: no source found says which stations send it or with which PI. No regular DAB+ service was found.

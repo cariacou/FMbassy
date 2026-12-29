@@ -1,0 +1,13 @@
+code: MK
+name: North Macedonia
+rds: yes
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: most
+fm_as_of: 2026-11-20
+fm_basis: The regulator's register: every private and non-profit station with site and frequency; the public broadcaster's frequencies are only linked there and are missing
+am_level: none
+dab_level: none
+notes: PI codes are not known.

@@ -1,0 +1,448 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+nz-afdc4,,,,88700,,,NZ-HKB,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,88700,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2ggx8,,,,88700,,,NZ-WGN,Masterton (Pariwhariki Trig),town,-40.96,175.66,,,,,1,nz-wikipedia,2026-12-28
+nz-bnt9z,,,,88800,,,NZ-MWT,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,88800,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,88800,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,88800,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-xnas0,,,,88900,,,NZ-MBH,Blenheim (Goulters Hill),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28
+nz-bnt9z,,,,88900,,,NZ-CAN,Sugarloaf,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,89100,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,89100,,,NZ-MBH,Kaikōura (Kaikōura Peninsula),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,89100,,,NZ-MBH,Picton (Picton),,,,,,,,3,nz-nzme,2026-12-28
+nz-2d4sz,,,,89100,,,NZ-CAN,Timaru (Cave Hill),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,89200,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,89200,,,NZ-STL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,89200,,,NZ-NTL,,,,,,,,,3,nz-nzme,2026-12-28
+nz-ac5aw,,,,89300,,,NZ-GIS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-jx86p,,,,89300,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
+nz-f17cz,,,,89300,,,NZ-CAN,Ashburton (Somerset House),town,-43.9,171.73,,,,,3,nz-nzme,2026-12-28
+nz-skrvz,,,,89300,,,NZ-WGN,Kaukau,,,,,,,,3,nz-nzme,2026-12-28
+nz-jx86p,,,,89300,,,NZ-CAN,Sumner,,,,,,,,3,nz-nzme,2026-12-28
+nz-f17cz,,,,89400,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,89400,,,NZ-BOP,,,,,,,,,3,nz-nzme,2026-12-28
+nz-skrvz,,,,89400,,,NZ-AUK,Sky Tower,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,89400,,,NZ-CAN,Twizel,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,89500,,,NZ-HKB,,,,,,,,,3,nz-nzme,2026-12-28
+nz-skrvz,,,,89500,,,NZ-WGN,Forest Heights,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,89500,,,NZ-WGN,Wairarapa Valley (Popoiti),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,89600,,,NZ-MWT,,,,,,,,,3,nz-nzme,2026-12-28
+nz-f17cz,,,,89600,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-nzme,2026-12-28
+nz-skrvz,,,,89600,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,89700,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,3,nz-mediaworks,2026-12-28
+nz-eqbnq,,,,89700,,,NZ-CAN,Sugarloaf,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-feawt,,,,89800,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,89800,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,89900,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,89900,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,89900,,,NZ-MBH,Kaikōura (Kaikōura Peninsula),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,89900,,,NZ-CAN,Timaru (Mt Horrible),town,-44.4,171.25,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,90000,,,NZ-TKI,,,,,,,,,3,nz-nzme,2026-12-28
+nz-feawt,,,,90000,,,NZ-NTL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,90100,,,NZ-GIS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,90100,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,90100,,,NZ-WGN,Kaukau Haywards Towai,,,,,,,,3,nz-nzme,2026-12-28
+nz-2tgz5,,,,90100,,,NZ-CAN,Southshore,,,,,,,,3,nz-nzme,2026-12-28
+nz-9znqs,,,,90200,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-skrvz,,,,90200,,,NZ-BOP,,,,,,,,,3,nz-nzme,2026-12-28
+nz-fv233,,,,90200,,,NZ-CAN,Fairlie,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-feawt,,,,90200,,,NZ-AUK,Sky Tower,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,90300,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,90300,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-skrvz,,,,90300,,,NZ-HKB,,,,,,,,,3,nz-nzme,2026-12-28
+nz-192zb,,,,90300,,,NZ-CAN,Akaroa,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,90300,,,NZ-WGN,Forest Heights,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,90300,,,NZ-WGN,Masterton (Otahoua),town,-40.96,175.66,,,,,3,nz-nzme,2026-12-28
+nz-f17cz,,,,90400,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-jx86p,,,,90400,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,90400,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-f17cz,,,,90500,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,90500,,,NZ-MBH,Blenheim (Cavalier House),town,-41.52,173.95,,,,,3,nz-nzme,2026-12-28
+nz-2d4sz,,,,90500,,,NZ-CAN,Sugarloaf,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,90600,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,90600,,,NZ-MWT,,,,,,,,,3,nz-nzme,2026-12-28
+nz-skrvz,,,,90600,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-qxfy9,,,,90600,,,NZ-AUK,Waiheke Island,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-f17cz,,,,90700,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,90700,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2d4sz,,,,90700,,,NZ-MBH,Kaikōura,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-9znqs,,,,90700,,,NZ-CAN,Timaru (Tower Corp Building),town,-44.4,171.25,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,90800,,,NZ-STL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-jx86p,,,,90800,,,NZ-TKI,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,90800,,,NZ-NTL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,90800,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,90900,,,NZ-GIS,,,,,,,,,3,nz-nzme,2026-12-28
+nz-f17cz,,,,90900,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,90900,,,NZ-WGN,Kaukau Towai,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,90900,,,NZ-CAN,Omarama (Cloud Hill),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,90900,,,NZ-CAN,Sumner,,,,,,,,3,nz-nzme,2026-12-28
+nz-jx86p,,,,91000,,,NZ-BOP,,,,,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,91000,,,NZ-AUK,Sky Tower,,,,,,,,3,nz-nzme,2026-12-28
+nz-feawt,,,,91000,,,NZ-CAN,Twizel (Mt Mary),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,91100,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,91100,,,NZ-WGN,Forest Heights,,,,,,,,3,nz-nzme,2026-12-28
+nz-1td6n,,,,91100,,,NZ-WGN,Masterton (Otahoua),town,-40.96,175.66,,,,,1,nz-wikipedia,2026-12-28
+nz-f17cz,,,,91200,,,NZ-TKI,,,,,,,,,3,nz-nzme,2026-12-28
+nz-feawt,,,,91300,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,91300,,,NZ-CAN,Sugarloaf,,,,,,,,3,nz-nzme,2026-12-28
+nz-f17cz,,,,91500,,,NZ-MBH,Kaikōura (Kaikōura Peninsula),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-2ggx8,,,,91500,,,NZ-MBH,Picton (Mt Freeth),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-feawt,,,,91500,,,NZ-CAN,Timaru (Mt Horrible),town,-44.4,171.25,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,91600,,,NZ-NTL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,91600,,,NZ-STL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,91700,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
+nz-2ggx8,,,,91700,,,NZ-CAN,Ashburton,town,-43.9,171.73,,,,,1,nz-wikipedia,2026-12-28
+nz-bnt9z,,,,91700,,,NZ-WGN,Kaukau Haywards,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-6yndy,,,,91700,,,NZ-CAN,Sumner (Tuawera Tce),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-bnt9z,,,,91800,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,91800,,,NZ-AUK,Sky Tower,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-3zdvr,,,,91800,,,NZ-CAN,Twizel (ECNZ),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-9znqs,,,,91900,,,NZ-HKB,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,91900,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,91900,,,NZ-WGN,Forest Heights,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2tgz5,,,,91900,,,NZ-WGN,Masterton (Otahoua),town,-40.96,175.66,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,92000,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,92000,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-skrvz,,,,92100,,,NZ-MBH,Blenheim (Cavalier House),town,-41.52,173.95,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,92100,,,NZ-CAN,Sugarloaf,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,92200,,,NZ-MWT,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,92200,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,92300,,,NZ-MBH,Picton (Mt Freeth),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,92300,,,NZ-CAN,Timaru (Tower Corp Building),town,-44.4,171.25,,,,,3,nz-mediaworks,2026-12-28
+nz-2tgz5,,,,92400,,,NZ-STL,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,92400,,,NZ-TKI,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-60t6z,,,,92500,,,NZ-CAN,Ashburton (Winchmore),town,-43.9,171.73,,,,,1,nz-wikipedia,2026-12-28
+nz-eqbnq,,,,92500,,,NZ-WGN,Kaukau,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-9znqs,,,,92600,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-eqbnq,,,,92600,,,NZ-AUK,Sky Tower,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-feawt,,,,92700,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,92700,,,NZ-WGN,Forest Heights,,,,,,,,3,nz-nzme,2026-12-28
+nz-xe2wp,,,,92700,,,NZ-WGN,Wairarapa Valley (Popoiti),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,92800,,,NZ-MWT,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,92800,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,92800,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,92800,,,NZ-TKI,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-jx86p,,,,92800,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,92900,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,92900,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,92900,,,NZ-AUK,Rodney Moirs Hill,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,92900,,,NZ-CAN,Sugarloaf,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,93000,,,NZ-MWT,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,93000,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,93100,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,93100,,,NZ-CAN,Timaru (Tower Corp Building) Waimate (Mt Ellen),town,-44.4,171.25,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,93200,,,NZ-TKI,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,93200,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-jx86p,,,,93200,,,NZ-NTL,,,,,,,,,3,nz-nzme,2026-12-28
+nz-jx86p,,,,93200,,,NZ-STL,,,,,,,,,3,nz-nzme,2026-12-28
+nz-bnt9z,,,,93300,,,NZ-CAN,Ashburton (Electricity Ashburton),town,-43.9,171.73,,,,,3,nz-mediaworks,2026-12-28
+nz-jx86p,,,,93300,,,NZ-WGN,Kaukau,,,,,,,,3,nz-nzme,2026-12-28
+nz-ene1v,,,,93300,,,NZ-CAN,Sumner (Tuawera Tce),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,93400,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,93400,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,93400,,,NZ-AUK,Sky Tower,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-3p0et,,,,93400,,,NZ-CAN,Tekapo (Mt John),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-9znqs,,,,93500,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-1td6n,,,,93500,,,NZ-WGN,Forest Heights,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-9znqs,,,,93500,,,NZ-WGN,Wairarapa Valley (Popoiti),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,93600,,,NZ-NTL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,93600,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,93700,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2ggx8,,,,93700,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28
+nz-feawt,,,,93700,,,NZ-CAN,Sugarloaf,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-ene1v,,,,93700,,,NZ-WGN,Towai,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-9znqs,,,,93800,,,NZ-MWT,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,93800,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,93800,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,93800,,,NZ-AUK,Sky Tower,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,93900,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-8n652,,,,93900,,,NZ-CAN,Timaru (Cave Hill),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,94000,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,94000,,,NZ-NTL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,94000,,,NZ-TKI,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,94100,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,94100,,,NZ-GIS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,94100,,,NZ-HKB,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,94100,,,NZ-WGN,Kaukau,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-7xdb2,,,,94100,,,NZ-CAN,Mt Hutt Ski Field,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-2ggx8,,,,94100,,,NZ-CAN,Sumner (Tuawera Tce),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-feawt,,,,94200,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,94200,,,NZ-AUK,Sky Tower,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,94200,,,NZ-CAN,Twizel (Mt Mary),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,94300,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-skrvz,,,,94300,,,NZ-BOP,,,,,,,,,3,nz-nzme,2026-12-28
+nz-9znqs,,,,94300,,,NZ-WGN,Forest Heights,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,94300,,,NZ-WGN,Masterton (Otahoua),town,-40.96,175.66,,,,,3,nz-nzme,2026-12-28
+nz-9znqs,,,,94400,,,NZ-MWT,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,94400,,,NZ-NTL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,94400,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,94400,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2tgz5,,,,94500,,,NZ-MBH,Blenheim (Cavalier House),town,-41.52,173.95,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,94500,,,NZ-CAN,Sugarloaf,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2tgz5,,,,94600,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-n29ns,,,,94600,,,NZ-AUK,Great Barrier Island Station Rock,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,94700,,,NZ-MBH,Picton (Mt Freeth),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,94700,,,NZ-CAN,Timaru (Rhodestown),town,-44.4,171.25,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,94800,,,NZ-NTL,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,94900,,,NZ-GIS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,94900,,,NZ-CAN,Ashburton (Surrey Hills),town,-43.9,171.73,,,,,3,nz-mediaworks,2026-12-28
+nz-hdg2c,,,,94900,,,NZ-WGN,Kaukau,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,94900,,,NZ-CAN,Southshore,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,95000,,,NZ-BOP,,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,95000,,,NZ-CAN,Fairlie (Mt Michael),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2tcag,,,,95000,,,NZ-AUK,Sky Tower,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-feawt,,,,95100,,,NZ-HKB,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-skrvz,,,,95100,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-c49qh,,,,95100,,,NZ-WGN,Forest Heights,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-eqbnq,,,,95100,,,NZ-CAN,Mt Pearce,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-feawt,,,,95100,,,NZ-WGN,Wairarapa Valley (Popoiti),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,95200,,,NZ-NTL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-b48f8,,,,95200,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,95200,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,95200,,,NZ-MWT,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-56jyd,,,,95300,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,95300,,,NZ-WGN,Fitzherbert,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-b48f8,,,,95300,,,NZ-CAN,Sugarloaf,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,95400,,,NZ-MWT,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,95400,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,95500,,,NZ-CAN,Timaru (Mt Horrible),town,-44.4,171.25,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,95600,,,NZ-TKI,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,95600,,,NZ-STL,,,,,,,,,3,nz-nzme,2026-12-28
+nz-skrvz,,,,95700,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
+nz-9znqs,,,,95700,,,NZ-CAN,Ashburton (Electricity Ashburton),town,-43.9,171.73,,,,,3,nz-mediaworks,2026-12-28
+nz-2tgz5,,,,95700,,,NZ-WGN,Kaukau,,,,,,,,3,nz-nzme,2026-12-28
+nz-jx86p,,,,95800,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,95800,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-ene1v,,,,95800,,,NZ-AUK,Sky Tower,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-fhg4z,,,,95800,,,NZ-CAN,Twizel,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,95900,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,95900,,,NZ-HKB,,,,,,,,,3,nz-nzme,2026-12-28
+nz-2tgz5,,,,95900,,,NZ-WGN,Forest Heights,,,,,,,,3,nz-nzme,2026-12-28
+nz-bnt9z,,,,95900,,,NZ-WGN,Wairarapa Valley (Popoiti),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-ac5aw,,,,96000,,,NZ-MWT,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,96000,,,NZ-STL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,96000,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-skrvz,,,,96000,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-9znqs,,,,96100,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,3,nz-mediaworks,2026-12-28
+nz-cyfy9,,,,96100,,,NZ-CAN,Sugarloaf,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-eqbnq,,,,96100,,,NZ-WGN,Towai,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-f17cz,,,,96200,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-jx86p,,,,96200,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,96300,,,NZ-CAN,Timaru (Cave Hill),town,-44.4,171.25,,,,,3,nz-nzme,2026-12-28
+nz-2tgz5,,,,96400,,,NZ-NTL,,,,,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,96400,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-skrvz,,,,96400,,,NZ-TKI,,,,,,,,,3,nz-nzme,2026-12-28
+nz-9znqs,,,,96500,,,NZ-GIS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-60t6z,,,,96500,,,NZ-CAN,Ashburton (Somerset House),town,-43.9,171.73,,,,,1,nz-wikipedia,2026-12-28
+nz-feawt,,,,96500,,,NZ-WGN,Kaukau Haywards,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,96500,,,NZ-CAN,Southshore,,,,,,,,3,nz-nzme,2026-12-28
+nz-ac5aw,,,,96600,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-b48f8,,,,96600,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-b48f8,,,,96600,,,NZ-AUK,Sky Tower,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2tgz5,,,,96700,,,NZ-BOP,,,,,,,,,3,nz-nzme,2026-12-28
+nz-jx86p,,,,96700,,,NZ-HKB,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,96700,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,96700,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2ggx8,,,,96700,,,NZ-WGN,Forest Heights,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,96800,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,96800,,,NZ-TKI,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-b48f8,,,,96800,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,96800,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,96800,,,NZ-MWT,,,,,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,96800,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-nzme,2026-12-28
+nz-f17cz,,,,96900,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,3,nz-nzme,2026-12-28
+nz-cjnve,,,,96900,,,NZ-CAN,Sugarloaf,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-ac5aw,,,,97000,,,NZ-MWT,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-jx86p,,,,97000,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-skrvz,,,,97000,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,97100,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,97100,,,NZ-MBH,Kaikōura (Kaikōura Peninsula),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-9znqs,,,,97100,,,NZ-CAN,Timaru (Mt Horrible),town,-44.4,171.25,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,97200,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,97200,,,NZ-STL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,97300,,,NZ-CAN,Ashburton (Electricity Ashburton),town,-43.9,171.73,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,97300,,,NZ-WGN,Kaukau Haywards,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-3p0et,,,,97300,,,NZ-CAN,Omarama (Cloud Hill),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-2tgz5,,,,97400,,,NZ-BOP,,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,97400,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-8n652,,,,97400,,,NZ-CAN,Fairlie,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-f17cz,,,,97400,,,NZ-AUK,Sky Tower,,,,,,,,3,nz-nzme,2026-12-28
+nz-f17cz,,,,97500,,,NZ-BOP,,,,,,,,,3,nz-nzme,2026-12-28
+nz-f17cz,,,,97500,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,97500,,,NZ-HKB,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,97500,,,NZ-WGN,Forest Heights,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-3zdvr,,,,97500,,,NZ-WGN,Masterton (Pariwhariki Trig),town,-40.96,175.66,,,,,1,nz-wikipedia,2026-12-28
+nz-9znqs,,,,97600,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,97600,,,NZ-MWT,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,97600,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,97600,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,97700,,,NZ-CAN,Sugarloaf,,,,,,,,3,nz-nzme,2026-12-28
+nz-bnt9z,,,,97800,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,97800,,,NZ-MWT,,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,97800,,,NZ-AUK,Rodney Lochamber,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2tgz5,,,,97900,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,97900,,,NZ-CAN,Timaru (Mt Horrible),town,-44.4,171.25,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,98000,,,NZ-NTL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,98000,,,NZ-STL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,98000,,,NZ-TKI,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,98000,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,98100,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-skrvz,,,,98100,,,NZ-CAN,Ashburton (Somerset House),town,-43.9,171.73,,,,,3,nz-nzme,2026-12-28
+nz-2ggx8,,,,98100,,,NZ-WGN,Kaukau,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-t8fdc,,,,98200,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2tgz5,,,,98200,,,NZ-AUK,Sky Tower,,,,,,,,3,nz-nzme,2026-12-28
+nz-bnt9z,,,,98300,,,NZ-HKB,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,98300,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,98300,,,NZ-BOP,,,,,,,,,3,nz-nzme,2026-12-28
+nz-eqbnq,,,,98300,,,NZ-WGN,Forest Heights,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-56jyd,,,,98300,,,NZ-WGN,Wairarapa Valley (Popoiti),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-2tgz5,,,,98400,,,NZ-MWT,,,,,,,,,3,nz-nzme,2026-12-28
+nz-9znqs,,,,98400,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,98400,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-jx86p,,,,98500,,,NZ-MBH,Blenheim (Cavalier House),town,-41.52,173.95,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,98500,,,NZ-WGN,Fitzherbert,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-aqqb1,,,,98500,,,NZ-CAN,"synchronous transmission Marleys Hill, Ilam (backup transmit",town,-43.52,172.57,,,,,1,nz-wikipedia,2026-12-28
+nz-bnt9z,,,,98600,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,98600,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,98600,,,NZ-MWT,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,98700,,,NZ-MBH,Picton (Mt Freeth),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,98700,,,NZ-CAN,Timaru (Mt Studholme),town,-44.4,171.25,,,,,3,nz-nzme,2026-12-28
+nz-f17cz,,,,98800,,,NZ-STL,,,,,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,98800,,,NZ-TKI,,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,98900,,,NZ-GIS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,98900,,,NZ-HKB,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,98900,,,NZ-CAN,Ashburton (Electricity Ashburton),town,-43.9,171.73,,,,,3,nz-mediaworks,2026-12-28
+nz-c49qh,,,,98900,,,NZ-WGN,Kaukau Haywards,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-t8fdc,,,,98900,,,NZ-CAN,Omarama (Cloud Hill),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-jx86p,,,,99000,,,NZ-AUK,Sky Tower,,,,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,99100,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-56jyd,,,,99100,,,NZ-WGN,Forest Heights,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-eqbnq,,,,99100,,,NZ-WGN,Masterton (Otahoua),town,-40.96,175.66,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,99100,,,NZ-CAN,Mt Pearce,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,99200,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,99200,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-eqbnq,,,,99300,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28
+nz-c49qh,,,,99300,,,NZ-CAN,Sugarloaf,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,99400,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-kpqgt,,,,99400,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,99400,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-nettp,,,,99400,,,NZ-AUK,Waiheke Island,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-t8fdc,,,,99500,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-eqbnq,,,,99500,,,NZ-CAN,Timaru (Mt Studholme),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
+nz-bnt9z,,,,99700,,,NZ-GIS,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,99700,,,NZ-HKB,,,,,,,,,3,nz-nzme,2026-12-28
+nz-8n652,,,,99700,,,NZ-CAN,Ashburton (Gawler Downs),town,-43.9,171.73,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,99700,,,NZ-WGN,Kaukau Haywards,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-eqbnq,,,,99700,,,NZ-CAN,Southshore,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-2ggx8,,,,99800,,,NZ-AUK,Sky Tower,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-t8fdc,,,,99800,,,NZ-CAN,Twizel (Mt Mary),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2tgz5,,,,99900,,,NZ-HKB,,,,,,,,,3,nz-nzme,2026-12-28
+nz-bnt9z,,,,99900,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-f17cz,,,,99900,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,99900,,,NZ-WGN,Wairarapa Valley (Popoiti),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,100000,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,100000,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-afdc4,,,,100000,,,NZ-TKI,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,100000,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-8n652,,,,100100,,,NZ-MBH,Havelock (Takorika),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-feawt,,,,100100,,,NZ-AUK,Rodney Moirs Hill,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-skrvz,,,,100100,,,NZ-CAN,Sugarloaf,,,,,,,,3,nz-nzme,2026-12-28
+nz-kpqgt,,,,100200,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-skrvz,,,,100200,,,NZ-MWT,,,,,,,,,3,nz-nzme,2026-12-28
+nz-f17cz,,,,100300,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-8n652,,,,100300,,,NZ-MBH,Kaikōura (Maui Street),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-wawn2,,,,100300,,,NZ-CAN,Timaru (Cave Hill),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
+nz-ac5aw,,,,100500,,,NZ-WGN,Kaukau,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,100500,,,NZ-CAN,Lyttelton,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-8n652,,,,100500,,,NZ-CAN,Sumner (Tuawera Tce),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-c49qh,,,,100600,,,NZ-AUK,Sky Tower,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-t8fdc,,,,100700,,,NZ-NTL,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-t8fdc,,,,100700,,,NZ-WGN,Forest Heights,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-wv4r8,,,,100700,,,NZ-WGN,Masterton (Pariwhariki Trig),town,-40.96,175.66,,,,,1,nz-wikipedia,2026-12-28
+nz-2tgz5,,,,100800,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,100800,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-8n652,,,,100900,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28
+nz-hdg2c,,,,100900,,,NZ-WGN,Fitzherbert,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-skddj,,,,100900,,,NZ-CAN,Huntsbury Hill,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-3p0et,,,,101100,,,NZ-CAN,Timaru (Mt Studholme),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
+nz-3p0et,,,,101300,,,NZ-CAN,Ashburton (Gawler Downs),town,-43.9,171.73,,,,,1,nz-wikipedia,2026-12-28
+nz-3p0et,,,,101300,,,NZ-WGN,Kaukau,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-3p0et,,,,101400,,,NZ-AUK,Sky Tower,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-3p0et,,,,101500,,,NZ-WGN,Forest Heights,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-3p0et,,,,101500,,,NZ-WGN,Masterton (Otahoua),town,-40.96,175.66,,,,,1,nz-wikipedia,2026-12-28
+nz-3p0et,,,,101700,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28
+nz-3p0et,,,,101700,,,NZ-CAN,Sugarloaf,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-3p0et,,,,101700,,,NZ-WGN,Towai,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-1x2my,,,,102200,,,NZ-AUK,Skytower,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-skrvz,,,,103500,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
+nz-3zdvr,,,,103500,,,NZ-MBH,Picton (Mt Freeth),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-c49qh,,,,103500,,,NZ-CAN,Timaru (Mt Horrible),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
+nz-c49qh,,,,103700,,,NZ-CAN,Ashburton (Electricity Ashburton),town,-43.9,171.73,,,,,1,nz-wikipedia,2026-12-28
+nz-4bnp7,,,,103700,,,NZ-CAN,Cheviot (Beltana),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-4bnp7,,,,103700,,,NZ-CAN,Hanmer (Wallace Peak),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-1x2my,,,,103700,,,NZ-WGN,Kaukau,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-e715y,,,,103800,,,NZ-AUK,Sky Tower,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-3zdvr,,,,103900,,,NZ-WGN,Forest Heights,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-skrvz,,,,103900,,,NZ-WGN,Masterton (Popoiti),town,-40.96,175.66,,,,,3,nz-nzme,2026-12-28
+nz-n29ns,,,,104000,,,NZ-AUK,Great Barrier Island Port Fitzroy,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-bnt9z,,,,104100,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-3zdvr,,,,104100,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28
+nz-1x2my,,,,104100,,,NZ-WGN,Fitzherbert,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-1x2my,,,,104100,,,NZ-CAN,Sugarloaf,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,104200,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-39fn1,,,,104200,,,NZ-AUK,Pukekohe Hill,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-8n652,,,,104300,,,NZ-MBH,Seddon/Awatere Valley (Stevens Hill),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-3zdvr,,,,104300,,,NZ-CAN,Timaru (Cave Hill),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
+nz-56jyd,,,,104500,,,NZ-WGN,Kaukau,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-afdc4,,,,104500,,,NZ-CAN,Lyttelton,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-8n652,,,,104500,,,NZ-CAN,Omarama,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-2tgz5,,,,104600,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-9znqs,,,,104600,,,NZ-CAN,Fairlie (Mt Michael),,,,,,,,3,nz-mediaworks,2026-12-28
+nz-sm8xr,,,,104600,,,NZ-AUK,Sky Tower,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-zgp8h,,,,104700,,,NZ-WGN,Forest Heights,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-8n652,,,,104700,,,NZ-WGN,Masterton (Popoiti),town,-40.96,175.66,,,,,1,nz-wikipedia,2026-12-28
+nz-feawt,,,,104800,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-bnt9z,,,,104900,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,3,nz-mediaworks,2026-12-28
+nz-4bnp7,,,,104900,,,NZ-CAN,Rangiora (Mt Grey),town,-43.3,172.58,,,,,1,nz-wikipedia,2026-12-28
+nz-t8fdc,,,,104900,,,NZ-AUK,Rodney Moirs Hill,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-2tgz5,,,,105000,,,NZ-WKO,,,,,,,,,3,nz-nzme,2026-12-28
+nz-jx86p,,,,105100,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
+nz-skrvz,,,,105100,,,NZ-NTL,,,,,,,,,3,nz-nzme,2026-12-28
+nz-3zdvr,,,,105100,,,NZ-MBH,Kaikōura (Kaikōura Peninsula),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-2ggx8,,,,105100,,,NZ-CAN,Timaru (Cave Hill),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
+nz-skrvz,,,,105200,,,NZ-STL,,,,,,,,,3,nz-nzme,2026-12-28
+nz-jx86p,,,,105300,,,NZ-GIS,,,,,,,,,3,nz-nzme,2026-12-28
+nz-42nwr,,,,105300,,,NZ-WGN,Kaukau,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-8n652,,,,105300,,,NZ-CAN,Mt Hutt,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-6yndy,,,,105400,,,NZ-AUK,Sky Tower,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-8n652,,,,105400,,,NZ-CAN,Twizel (Mt Mary),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-ac5aw,,,,105500,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-ac5aw,,,,105500,,,NZ-HKB,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-feawt,,,,105500,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-c49qh,,,,105500,,,NZ-WGN,Wairarapa Valley (Popoiti),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-9znqs,,,,105600,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-9znqs,,,,105700,,,NZ-BOP,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-c49qh,,,,105700,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28
+nz-2tgz5,,,,105700,,,NZ-CAN,Sugarloaf,,,,,,,,3,nz-nzme,2026-12-28
+nz-2tgz5,,,,105800,,,NZ-MWT,,,,,,,,,3,nz-nzme,2026-12-28
+nz-ac5aw,,,,105800,,,NZ-WKO,,,,,,,,,3,nz-mediaworks,2026-12-28
+nz-pcft7,,,,105800,,,NZ-AUK,Piha Seaview Rd,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-skrvz,,,,105900,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
+nz-afdc4,,,,105900,,,NZ-WGN,Castlepoint,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-8n652,,,,105900,,,NZ-MBH,Picton (Mt Freeth),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-56jyd,,,,105900,,,NZ-CAN,Timaru (Mt Horrible),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
+nz-8n652,,,,105900,,,NZ-MBH,Ward (Hollow Top),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-8n652,,,,105900,,,NZ-MBH,Ōkiwi Bay/French Pass (Croisilles Ridge),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-2tgz5,,,,106000,,,NZ-TKI,,,,,,,,,3,nz-nzme,2026-12-28
+nz-2tgz5,,,,106100,,,NZ-GIS,,,,,,,,,3,nz-nzme,2026-12-28
+nz-t8fdc,,,,106100,,,NZ-CAN,Ashburton (Electricity Ashburton),town,-43.9,171.73,,,,,3,nz-mediaworks,2026-12-28
+nz-8n652,,,,106100,,,NZ-CAN,Hanmer (Wallace Peak),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-p8py7,,,,106100,,,NZ-WGN,Kaukau,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-skrvz,,,,106200,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-82fh6,,,,106200,,,NZ-CAN,Fairlie,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-56jyd,,,,106200,,,NZ-AUK,Sky Tower,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-7vwab,,,,106300,,,NZ-WGN,Forest Heights,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-skrvz,,,,106400,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-nzme,2026-12-28
+nz-7pz8n,,,,106500,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28
+nz-jx86p,,,,106500,,,NZ-CAN,Sugarloaf,,,,,,,,3,nz-nzme,2026-12-28

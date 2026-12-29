@@ -1,0 +1,23 @@
+code: GB
+name: United Kingdom
+rds: yes
+fm_total: 2300
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+fm_total_note: Entries of the regulator's FM table, counted there; temporary and event services and places outside the British Isles left out
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-23
+fm_basis: Ofcom's TxParams VHF table, with PI
+am_level: complete
+am_as_of: 2026-12-23
+am_basis: Ofcom's TxParams MF table
+dab_level: complete
+dab_as_of: 2026-12-23
+dab_basis: Ofcom's TxParams DAB table
+notes: A brand with local stations (Heart, Greatest Hits Radio) is one station with all its PIs, as Ofcom names them. Channel Islands and Isle of Man included.

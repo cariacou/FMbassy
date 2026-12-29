@@ -1,0 +1,11 @@
+id: geonames
+title: GeoNames gazetteer
+publisher: GeoNames
+url: https://download.geonames.org/export/dump/
+kind: open-data
+licence: CC-BY-4.0
+attribution: Town coordinates: GeoNames, CC BY 4.0.
+terms: CC BY 4.0.
+redistribute: yes
+fetched: 2026-12-28
+obtained: program

@@ -1,0 +1,9 @@
+code,name,name_latin,neighbours,anchors
+QA-DA,الدوحة,Doha,,"25.29,51.53"
+QA-KH,الخور,Al Khor,QA-MS QA-SH QA-US QA-ZA,"25.68,51.51"
+QA-MS,بلدية الشمال,Al Shamal,QA-KH,"26.13,51.2"
+QA-RA,بلدية الريان,Al Rayyan Municipality,QA-SH QA-US SA-04,"25.29,51.42"
+QA-SH,الشحانية,Al-Shahaniya,QA-KH QA-RA QA-US,"25.59,51.15 25.42,50.78 25.37,51.22"
+QA-US,بلدية أم صلال,Umm Salal Municipality,QA-KH QA-RA QA-SH QA-ZA,"25.42,51.41"
+QA-WA,الوكرة,Al Wakrah,,"25.17,51.6"
+QA-ZA,بلدية الضعاين,Al Daayen,QA-KH QA-US,"25.42,51.51"

@@ -1,0 +1,13 @@
+code,name,name_latin,neighbours,anchors
+PA-1,Bocas del Toro,,CR-L CR-P PA-4 PA-NB,"9.43,-82.52 9.34,-82.24"
+PA-2,Coclé,,PA-3 PA-6 PA-8 PA-9,"8.52,-80.36 8.26,-80.55 8.38,-80.17"
+PA-3,Colón,,PA-2 PA-8 PA-9 PA-KY,"9.36,-79.90 9.19,-80.10"
+PA-4,Chiriquí,,CR-P PA-1 PA-9 PA-NB,"8.43,-82.43 8.28,-82.86 8.78,-82.64"
+PA-5,Darién,,CO-CHO PA-8 PA-EM PA-KY,"8.40,-78.14"
+PA-6,Herrera,,PA-2 PA-7 PA-9,"7.96,-80.42"
+PA-7,Los Santos,,PA-6 PA-9,"7.77,-80.28"
+PA-8,Panama,,PA-2 PA-3 PA-5 PA-KY,"8.99,-79.52 8.88,-79.78 9.17,-79.10"
+PA-9,Veraguas,,PA-2 PA-3 PA-4 PA-6 PA-7 PA-NB,"8.10,-80.98 8.01,-81.32"
+PA-EM,Emberá,,CO-CHO PA-5 PA-KY,"8.08,-77.54"
+PA-KY,Kuna Yala,,CO-CHO PA-3 PA-5 PA-8 PA-EM,"9.55,-78.95"
+PA-NB,Ngöbe Buglé,,PA-1 PA-4 PA-9,"8.48,-81.71"

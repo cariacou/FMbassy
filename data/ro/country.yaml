@@ -1,0 +1,21 @@
+code: RO
+name: Romania
+rds: yes
+fm_total: 1013
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://media.cna.ro/Radio_Licente_audiovizuale_47a6d297fb.pdf
+fm_total_note: FM entries of the audiovisual council's registers: private of August 2026, public of February 2025, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-08-17
+fm_basis: The audiovisual council's registers of all terrestrial radio licences (private 2026-08-17, public 2025-02-26); frequencies and names, no PI codes
+am_level: complete
+am_as_of: 2025-02-26
+am_basis: The council's lists of the public broadcaster's transmitters and of the private licences
+dab_level: none
+notes: PI codes are not known. Sites are town centres (GeoNames), not transmitters. A licence can be off the air.

@@ -1,0 +1,21 @@
+code: AR
+name: Argentina
+rds: partial
+fm_total: 2044
+fm_total_unit: transmitters
+fm_total_year: 2025
+fm_total_kind: official
+fm_total_source: https://www.argentina.gob.ar/dine/listado-de-servicios-de-comunicacion-audiovisual
+fm_total_note: FM services in the 24 provincial lists, counted there. Stations without a licence, which are many, are in no list
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 10
+fm_level: complete
+fm_as_of: 2025-08-31
+fm_basis: Every FM service with a frequency in its name in the 24 provincial lists of August 2025; stations without a licence, which are many, are not in them
+am_level: most
+am_as_of: 2025-08-31
+am_basis: The same lists
+dab_level: n/a
+notes: RDS is not settled: no source found says which stations send it or with which PI. Places are departments, not transmitters.

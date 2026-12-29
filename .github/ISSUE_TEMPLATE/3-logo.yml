@@ -1,0 +1,21 @@
+name: Logo
+description: A logo is missing, old or belongs to another station
+title: "Logo: "
+labels: [logo]
+body:
+  - type: input
+    id: station
+    attributes: {label: Station, description: "Name or id, and the frequency and town", placeholder: "Radio Example, 98.7MHz, Graz"}
+    validations: {required: true}
+  - type: dropdown
+    id: what
+    attributes:
+      label: What is wrong?
+      options: [It has none, It is an old one, It is another station's, It looks bad]
+    validations: {required: true}
+  - type: input
+    id: address
+    attributes: {label: Where is the right one?, description: "The address of the picture, or of the page of the station's own website that shows it. Please don't attach a picture", placeholder: "https://"}
+    validations: {required: true}
+  - type: markdown
+    attributes: {value: "You own the logo and want it removed? See docs/REMOVAL.md: an e-mail is enough."}

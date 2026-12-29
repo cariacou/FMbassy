@@ -1,0 +1,549 @@
+station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+br-37we7,540,ZYH894,23718,BR-MA,Barra do Corda,tx,-5.52,-45.27,,,,,3,br-mcom,2026-12-28
+br-4y4zs,540,ZYH610,23483,BR-CE,Canindé,tx,-4.35,-39.3,,,,,3,br-mcom,2026-12-28
+br-myskb,540,ZYK226,24732,BR-RS,Canoas,tx,-29.91,-51.21,,,,,3,br-mcom,2026-12-28
+br-ms02j,540,ZYH755,23657,BR-GO,Goiânia,tx,-16.72,-49.25,,,,,3,br-mcom,2026-12-28
+br-nmrja,540,ZYL331,23860,BR-MG,Ipanema,tx,-19.81,-41.73,,,,,3,br-mcom,2026-12-28
+br-ewc25,540,ZYH295,23293,BR-AM,Manaus,tx,-3.1,-60.03,,,,,3,br-mcom,2026-12-28
+br-maad9,540,ZYJ450,24597,BR-RJ,Niterói,tx,-22.78,-43.05,,,,,3,br-mcom,2026-12-28
+br-qm7d9,540,ZYK322,24862,BR-RS,Santo Ângelo,tx,-28.28,-54.27,,,,,3,br-mcom,2026-12-28
+br-my5nx,550,ZYH644,23463,BR-CE,Acopiara,tx,-6.09,-39.46,,,,,3,br-mcom,2026-12-28
+br-qzsy8,550,ZYK578,25125,BR-SP,Cruzeiro,tx,-22.56,-44.93,,,,,3,br-mcom,2026-12-28
+br-65nfc,550,ZYK287,24848,BR-RS,Santa Cruz do Sul,tx,-29.73,-52.45,,,,,3,br-mcom,2026-12-28
+br-m7e6v,550,ZYI902,24366,BR-PI,São Raimundo Nonato,tx,-8.99,-42.69,,,,,3,br-mcom,2026-12-28
+br-rj51k,560,ZYK231,24740,BR-RS,Caxias do Sul,tx,-29.13,-51.2,,,,,3,br-mcom,2026-12-28
+br-q6srt,560,ZYH456,23380,BR-BA,Itabuna,tx,-14.84,-39.33,,,,,3,br-mcom,2026-12-28
+br-gj4jr,560,ZYH604,23531,BR-CE,Limoeiro do Norte,tx,-5.12,-38.05,,,,,3,br-mcom,2026-12-28
+br-742bw,560,ZYJ214,24476,BR-PR,Londrina,tx,-23.44,-51.13,,,,,3,br-mcom,2026-12-28
+br-kz4rp,560,ZYL277,23938,BR-MG,Patrocínio,tx,-18.89,-47.08,,,,,3,br-mcom,2026-12-28
+br-ab6hd,560,ZYH769,23698,BR-GO,Quirinópolis,tx,-18.44,-50.45,,,,,3,br-mcom,2026-12-28
+br-dbxpw,570,ZYJ794,24945,BR-SC,Dionísio Cerqueira,tx,-26.26,-53.62,,,,,3,br-mcom,2026-12-28
+br-qdye1,570,ZYH614,23520,BR-CE,Itapipoca,tx,-3.5,-39.6,,,,,3,br-mcom,2026-12-28
+br-mcpr0,570,ZYH613,23527,BR-CE,Juazeiro do Norte,tx,-7.26,-39.27,,,,,3,br-mcom,2026-12-28
+br-67kb7,570,ZYK698,25214,BR-SP,Nhandeara,tx,-20.69,-50.05,,,,,3,br-mcom,2026-12-28
+br-7etpd,570,ZYN407,24148,BR-MT,São José dos Quatro Marcos,tx,-15.88,-58.2,,,,,3,br-mcom,2026-12-28
+br-0hkq7,580,ZYI776,24297,BR-PE,Recife,tx,-8.07,-34.88,,,,,3,br-mcom,2026-12-28
+br-hjjz4,580,ZYJ465,24608,BR-RJ,Rio de Janeiro,tx,-22.78,-42.98,,,,,3,br-mcom,2026-12-28
+br-yfe33,580,ZYJ330,24539,BR-PR,Santa Helena,tx,-24.88,-54.35,,,,,3,br-mcom,2026-12-28
+br-9jmnk,580,ZYK299,24869,BR-RS,São Gabriel,tx,-30.3,-54.37,,,,,3,br-mcom,2026-12-28
+br-jy9ej,590,ZYK210,24704,BR-RS,Alegrete,tx,-29.79,-55.77,,,,,3,br-mcom,2026-12-28
+br-3n5p1,590,ZYI692,24229,BR-PB,Araruna,tx,-6.52,-35.73,,,,,3,br-mcom,2026-12-28
+br-mejnq,590,ZYJ700,24698,BR-RR,Boa Vista,tx,2.82,-60.67,,,,,3,br-mcom,2026-12-28
+br-gwp38,590,ZYJ240,24427,BR-PR,Cruzeiro do Oeste,tx,-23.78,-53.83,,,,,3,br-mcom,2026-12-28
+br-j03tm,590,ZYH445,23423,BR-BA,Salvador,tx,-12.91,-38.64,,,,,3,br-mcom,2026-12-28
+br-d90vh,600,ZYH617,23466,BR-CE,Aracati,tx,-4.56,-37.75,,,,,3,br-mcom,2026-12-28
+br-53mje,600,ZYI789,24269,BR-PE,Arcoverde,tx,-8.43,-37.04,,,,,3,br-mcom,2026-12-28
+br-aa2kx,600,ZYH287,23317,BR-AM,São Gabriel da Cachoeira,tx,-0.13,-67.08,,,,,3,br-mcom,2026-12-28
+br-hgt4p,610,ZYH249,23253,BR-AL,Marechal Deodoro,tx,-9.74,-35.9,,,,,3,br-mcom,2026-12-28
+br-0jwwj,610,ZYL268,23920,BR-MG,Nova Lima,tx,-19.97,-43.94,,,,,3,br-mcom,2026-12-28
+br-rhttx,620,ZYI450,24096,BR-MT,Cáceres,tx,-16.07,-57.68,,,,,3,br-mcom,2026-12-28
+br-vhgpf,620,ZYH590,23500,BR-CE,Fortaleza,tx,-3.68,-38.51,,,,,3,br-mcom,2026-12-28
+br-czfsy,620,ZYJ332,24470,BR-PR,Jandaia do Sul,tx,-23.6,-51.66,,,,,3,br-mcom,2026-12-28
+br-rajrv,620,ZYK315,24900,BR-RS,Tenente Portela,tx,-27.33,-53.77,,,,,3,br-mcom,2026-12-28
+br-a0148,630,ZYJ920,25037,BR-SE,Aracaju,tx,-10.9,-37.05,,,,,3,br-mcom,2026-12-28
+br-qsk6p,630,ZYI904,24320,BR-PI,Barras,tx,-4.25,-42.3,,,,,3,br-mcom,2026-12-28
+br-cg213,630,ZYJ284,24430,BR-PR,Curitiba,tx,-25.41,-49.08,,,,,3,br-mcom,2026-12-28
+br-gnmkj,630,ZYH211,23235,BR-AC,Feijó,tx,-8.17,-70.35,,,,,3,br-mcom,2026-12-28
+br-9qc20,630,ZYJ300,24490,BR-PR,Marechal Cândido Rondon,tx,-24.55,-54.04,,,,,3,br-mcom,2026-12-28
+br-7r2sv,630,ZYK635,25256,BR-SP,Presidente Prudente,tx,-22.11,-51.4,,,,,3,br-mcom,2026-12-28
+br-3kbg2,630,ZYJ466,24609,BR-RJ,Rio de Janeiro,tx,-22.83,-43.25,,,,,3,br-mcom,2026-12-28
+br-mq1mv,630,ZYK289,24850,BR-RS,Santa Maria,tx,-29.69,-53.83,,,,,3,br-mcom,2026-12-28
+br-bkqh8,630,ZYH924,23768,BR-MA,Viana,tx,-3.2,-45.02,,,,,3,br-mcom,2026-12-28
+br-577nx,640,ZYH458,23381,BR-BA,Itabuna,tx,-14.78,-39.3,,,,,3,br-mcom,2026-12-28
+br-nk48q,640,ZYJ262,24477,BR-PR,Londrina,tx,-23.24,-51.16,,,,,3,br-mcom,2026-12-28
+br-5wyc4,640,ZYL320,23953,BR-MG,Porteirinha,tx,-15.75,-43.03,,,,,3,br-mcom,2026-12-28
+br-4wqj1,640,ZYK277,24828,BR-RS,Porto Alegre,tx,-30,-51.29,,,,,3,br-mcom,2026-12-28
+br-j2x3w,640,ZYH302,23315,BR-AM,Santo Antônio do Içá,tx,-3.08,-67.95,,,,,3,br-mcom,2026-12-28
+br-87abq,640,ZYI424,24153,BR-MT,Tangará da Serra,tx,-14.63,-57.48,,,,,3,br-mcom,2026-12-28
+br-7qsv6,650,ZYK508,25060,BR-SP,Andradina,tx,-20.87,-51.37,,,,,3,br-mcom,2026-12-28
+br-ykmh0,650,ZYI672,24233,BR-PB,Cajazeiras,tx,-6.91,-38.56,,,,,3,br-mcom,2026-12-28
+br-3jj1c,650,ZYJ202,24400,BR-PR,Cambará,tx,-23.04,-50.07,,,,,3,br-mcom,2026-12-28
+br-17sp8,650,ZYK238,24759,BR-RS,Erechim,tx,-27.62,-52.25,,,,,3,br-mcom,2026-12-28
+br-sk8jy,650,ZYH790,23679,BR-GO,Jussara,tx,-15.87,-50.85,,,,,3,br-mcom,2026-12-28
+br-6s5ps,650,ZYL200,23890,BR-MG,Lagoa Formosa,tx,-18.78,-46.42,,,,,3,br-mcom,2026-12-28
+br-a25v6,650,ZYI920,24344,BR-PI,Miguel Alves,tx,-4.15,-42.9,,,,,3,br-mcom,2026-12-28
+br-s5ba3,650,ZYH462,23455,BR-BA,Valença,tx,-13.37,-39.07,,,,,3,br-mcom,2026-12-28
+br-gkb3d,660,ZYH465,23387,BR-BA,Itapetinga,tx,-15.25,-40.25,,,,,3,br-mcom,2026-12-28
+br-cqf38,660,ZYH619,23521,BR-CE,Itarema,tx,-2.92,-39.93,,,,,3,br-mcom,2026-12-28
+br-s2ytw,660,ZYI401,24142,BR-MT,Rondonópolis,tx,-16.47,-54.63,,,,,3,br-mcom,2026-12-28
+br-km2ab,660,ZYK286,24844,BR-RS,Rosário do Sul,tx,-30.24,-54.92,,,,,3,br-mcom,2026-12-28
+br-dqyya,660,ZYI925,24364,BR-PI,São Miguel do Tapuio,tx,-5.5,-41.33,,,,,3,br-mcom,2026-12-28
+br-p8a6w,660,ZYI552,24228,BR-PA,Xinguara,tx,-7.1,-49.96,,,,,3,br-mcom,2026-12-28
+br-8thcq,670,ZYI927,24341,BR-PI,José de Freitas,tx,-4.77,-42.45,,,,,3,br-mcom,2026-12-28
+br-yscjg,670,,23341,BR-BA,Luís Eduardo Magalhães,tx,-12.15,-45,,,,,3,br-mcom,2026-12-28
+br-pw1vt,670,ZYH420,23328,BR-AP,Macapá,tx,0.05,-51.07,,,,,3,br-mcom,2026-12-28
+br-5qrwr,670,ZYJ231,24501,BR-PR,Nova Esperança,tx,-23.21,-52.19,,,,,3,br-mcom,2026-12-28
+br-h30rh,670,ZYI422,24138,BR-MT,Poconé,tx,-16.24,-56.63,,,,,3,br-mcom,2026-12-28
+br-1897n,670,ZYL347,23951,BR-MG,Ponte Nova,tx,-20.42,-42.92,,,,,3,br-mcom,2026-12-28
+br-h272x,670,ZYK296,24857,BR-RS,Santa Vitória do Palmar,tx,-33.51,-53.36,,,,,3,br-mcom,2026-12-28
+br-tf8vr,670,ZYH208,23242,BR-AC,Sena Madureira,tx,-9.06,-68.66,,,,,3,br-mcom,2026-12-28
+br-pmfyw,670,ZYH288,23320,BR-AM,Tabatinga,tx,-4.25,-69.94,,,,,3,br-mcom,2026-12-28
+br-tv7c7,680,ZYH765,23678,BR-GO,Jataí,tx,-17.87,-51.72,,,,,3,br-mcom,2026-12-28
+br-k40g2,680,ZYL326,23884,BR-MG,João Pinheiro,tx,-17.68,-46.2,,,,,3,br-mcom,2026-12-28
+br-tx00z,680,ZYI793,24294,BR-PE,Petrolina,tx,-9.37,-40.45,,,,,3,br-mcom,2026-12-28
+br-qqf7m,680,ZYJ452,24630,BR-RJ,São Gonçalo,tx,-22.78,-43.03,,,,,3,br-mcom,2026-12-28
+br-mv0nm,690,ZYL228,23792,BR-MG,Belo Horizonte,tx,-20.05,-44.08,,,,,3,br-mcom,2026-12-28
+br-3z8vy,690,ZYI201,23602,BR-ES,Cariacica,tx,-20.27,-40.42,,,,,3,br-mcom,2026-12-28
+br-0k9w0,690,ZYK588,25146,BR-SP,Guaratinguetá,tx,-22.8,-45.2,,,,,3,br-mcom,2026-12-28
+br-an9z3,690,ZYH453,23370,BR-BA,Ilhéus,tx,-14.77,-39.06,,,,,3,br-mcom,2026-12-28
+br-0dcrb,690,ZYJ229,24478,BR-PR,Londrina,tx,-23.34,-51.22,,,,,3,br-mcom,2026-12-28
+br-5da27,690,ZYK625,25239,BR-SP,Pereira Barreto,tx,-20.65,-51.12,,,,,3,br-mcom,2026-12-28
+br-92xn2,690,ZYK646,25279,BR-SP,Santa Bárbara d'Oeste,tx,-22.75,-47.43,,,,,3,br-mcom,2026-12-28
+br-6eszb,700,ZYJ507,24591,BR-RJ,Italva,tx,-21.42,-41.69,,,,,3,br-mcom,2026-12-28
+br-qhy5n,700,ZYH801,23690,BR-GO,Piracanjuba,tx,-17.32,-49.01,,,,,3,br-mcom,2026-12-28
+br-bz61e,700,ZYK356,24870,BR-RS,São Gabriel,tx,-30.32,-54.31,,,,,3,br-mcom,2026-12-28
+br-1s6t8,700,ZYK686,25316,BR-SP,São Paulo,tx,-23.65,-46.58,,,,,3,br-mcom,2026-12-28
+br-6pkf8,710,ZYI933,24321,BR-PI,Barras,tx,-4.25,-42.3,,,,,3,br-mcom,2026-12-28
+br-pgea7,710,ZYK559,25086,BR-SP,Bauru,tx,-22.32,-49.09,,,,,3,br-mcom,2026-12-28
+br-7k9hf,710,ZYI685,24241,BR-PB,Conceição,tx,-7.55,-38.5,,,,,3,br-mcom,2026-12-28
+br-vwx7n,710,ZYH910,23733,BR-MA,Grajaú,tx,-5.82,-46.16,,,,,3,br-mcom,2026-12-28
+br-3wgb8,710,ZYI436,24133,BR-MT,Nova Xavantina,tx,-14.64,-52.36,,,,,3,br-mcom,2026-12-28
+br-5hf5x,710,ZYJ451,24610,BR-RJ,Rio de Janeiro,tx,-22.79,-43.05,,,,,3,br-mcom,2026-12-28
+br-trgrg,710,ZYI901,24363,BR-PI,São João do Piauí,tx,-8.37,-42.27,,,,,3,br-mcom,2026-12-28
+br-xzdrr,720,ZYK718,25126,BR-SP,Cruzeiro,tx,-22.57,-44.97,,,,,3,br-mcom,2026-12-28
+br-z8em8,720,ZYI390,24052,BR-MS,Dourados,tx,-22.2,-54.88,,,,,3,br-mcom,2026-12-28
+br-qrv0a,720,ZYH281,23286,BR-AM,Itacoatiara,tx,-3.15,-58.45,,,,,3,br-mcom,2026-12-28
+br-xpkht,720,ZYK276,24830,BR-RS,Porto Alegre,tx,-30.05,-51.38,,,,,3,br-mcom,2026-12-28
+br-1z73j,720,ZYI770,24298,BR-PE,Recife,tx,-8.08,-34.03,,,,,3,br-mcom,2026-12-28
+br-6nscp,730,ZYJ208,24403,BR-PR,Campo Largo,tx,-25.43,-49.39,,,,,3,br-mcom,2026-12-28
+br-h7f8d,730,ZYH896,23725,BR-MA,Codó,tx,-4.44,-43.9,,,,,3,br-mcom,2026-12-28
+br-0z9y5,730,ZYJ353,24422,BR-PR,Corbélia,tx,-24.78,-53.3,,,,,3,br-mcom,2026-12-28
+br-p51zg,730,ZYI410,24097,BR-MT,Cáceres,tx,-16.08,-57.67,,,,,3,br-mcom,2026-12-28
+br-z5206,730,ZYH759,23659,BR-GO,Goiânia,tx,-16.64,-49.31,,,,,3,br-mcom,2026-12-28
+br-4zezm,730,ZYK523,25183,BR-SP,Jundiaí,tx,-23.19,-46.89,,,,,3,br-mcom,2026-12-28
+br-q59w2,730,ZYN668,25378,BR-TO,Miracema do Tocantins,tx,-9.57,-48.39,,,,,3,br-mcom,2026-12-28
+br-vnxfk,740,ZYK265,24812,BR-RS,Palmeira das Missões,tx,-27.91,-53.29,,,,,3,br-mcom,2026-12-28
+br-8448m,740,ZYH446,23424,BR-BA,Salvador,tx,-12.93,-38.52,,,,,3,br-mcom,2026-12-28
+br-9pgbq,740,ZYK650,25288,BR-SP,Santo André,tx,-23.45,-46.65,,,,,3,br-mcom,2026-12-28
+br-0rv9j,750,ZYH792,25388,BR-TO,Tocantinópolis,tx,-6.32,-47.43,,,,,3,br-mcom,2026-12-28
+br-p1s4v,770,ZYJ344,24401,BR-PR,Cambé,tx,-23.28,-51.29,,,,,3,br-mcom,2026-12-28
+br-0dhmn,770,ZYH922,23727,BR-MA,Coelho Neto,tx,-4.25,-43.02,,,,,3,br-mcom,2026-12-28
+br-tq7s2,770,ZYI412,24053,BR-MS,Dourados,tx,-22.2,-54.88,,,,,3,br-mcom,2026-12-28
+br-tzprn,780,ZYJ247,24416,BR-PR,Cianorte,tx,-23.66,-52.59,,,,,3,br-mcom,2026-12-28
+br-e85s5,780,ZYL259,23898,BR-MG,Manhumirim,tx,-20.35,-41.97,,,,,3,br-mcom,2026-12-28
+br-2dx5g,780,ZYK279,24831,BR-RS,Porto Alegre,tx,-29.95,-51.31,,,,,3,br-mcom,2026-12-28
+br-eyfz7,780,ZYH919,23771,BR-MA,Zé Doca,tx,-3.27,-45.64,,,,,3,br-mcom,2026-12-28
+br-9hbyj,790,ZYJ337,24488,BR-PR,Mandirituba,tx,-25.63,-49.32,,,,,3,br-mcom,2026-12-28
+br-w7td4,790,ZYI456,24130,BR-MT,Nortelândia,tx,-14.45,-56.8,,,,,3,br-mcom,2026-12-28
+br-h5a1w,790,ZYH505,23446,BR-BA,Serrinha,tx,-11.67,-38.99,,,,,3,br-mcom,2026-12-28
+br-0s018,790,ZYI931,24368,BR-PI,Simplício Mendes,tx,-7.84,-41.89,,,,,3,br-mcom,2026-12-28
+br-x6b0p,790,ZYK674,25343,BR-SP,Taubaté,tx,-23,-45.65,,,,,3,br-mcom,2026-12-28
+br-7hf58,790,ZYH911,23763,BR-MA,Tuntum,tx,-5.26,-44.63,,,,,3,br-mcom,2026-12-28
+br-z7vcn,800,ZYH705,23585,BR-DF,Brasília,tx,-15.79,-47.9,,,,,3,br-mcom,2026-12-28
+br-80y9x,800,ZYH210,23239,BR-AC,Rio Branco,tx,-9.97,-67.82,,,,,3,br-mcom,2026-12-28
+br-jwsj3,800,ZYJ457,24611,BR-RJ,Rio de Janeiro,tx,-22.8,-43.06,,,,,3,br-mcom,2026-12-28
+br-fqm7h,800,ZYK292,24851,BR-RS,Santa Maria,tx,-29.73,-53.76,,,,,3,br-mcom,2026-12-28
+br-0bxxt,800,ZYI921,24371,BR-PI,Teresina,tx,-5.08,-42.82,,,,,3,br-mcom,2026-12-28
+br-p5e6j,810,ZYJ261,24423,BR-PR,Cornélio Procópio,tx,-23.17,-50.65,,,,,3,br-mcom,2026-12-28
+br-g749n,810,ZYK604,25184,BR-SP,Jundiaí,tx,-23.15,-46.84,,,,,3,br-mcom,2026-12-28
+br-9b7c7,810,ZYL366,23939,BR-MG,Patrocínio,tx,-18.88,-47.07,,,,,3,br-mcom,2026-12-28
+br-ym4h4,810,ZYH767,23700,BR-GO,Rialma,tx,-15.31,-49.58,,,,,3,br-mcom,2026-12-28
+br-g0mhh,810,ZYK655,25292,BR-SP,Santos,tx,-23.91,-46.42,,,,,3,br-mcom,2026-12-28
+br-pqa0p,810,ZYK732,25303,BR-SP,São José do Rio Preto,tx,-20.83,-49.33,,,,,3,br-mcom,2026-12-28
+br-pap1y,810,ZYJ237,24559,BR-PR,Toledo,tx,-24.7,-53.77,,,,,3,br-mcom,2026-12-28
+br-m6wfd,820,ZYH624,23478,BR-CE,Camocim,tx,-2.91,-40.86,,,,,3,br-mcom,2026-12-28
+br-782qp,820,ZYK241,24766,BR-RS,Estrela,tx,-29.52,-51.98,,,,,3,br-mcom,2026-12-28
+br-kbtdy,820,ZYJ238,24444,BR-PR,Foz do Iguaçu,tx,-25.54,-54.52,,,,,3,br-mcom,2026-12-28
+br-ndd0s,820,ZYK602,25179,BR-SP,Jaú,tx,-22.3,-48.55,,,,,3,br-mcom,2026-12-28
+br-k22z9,820,ZYI775,24300,BR-PE,Recife,tx,-8.04,-34.94,,,,,3,br-mcom,2026-12-28
+br-jxakm,820,ZYI912,24361,BR-PI,Regeneração,tx,-6.25,-42.68,,,,,3,br-mcom,2026-12-28
+br-n80v1,820,ZYL291,23980,BR-MG,São Sebastião do Paraíso,tx,-20.92,-47,,,,,3,br-mcom,2026-12-28
+br-4vx3j,820,ZYH207,23243,BR-AC,Tarauacá,tx,-8.15,-70.78,,,,,3,br-mcom,2026-12-28
+br-j6qds,820,ZYH534,23454,BR-BA,Utinga,tx,-12.08,-41.11,,,,,3,br-mcom,2026-12-28
+br-3ghes,830,ZYJ224,24390,BR-PR,Araucária,tx,-25.59,-49.41,,,,,3,br-mcom,2026-12-28
+br-r9bdr,830,ZYL244,23793,BR-MG,Belo Horizonte,tx,-19.93,-43.95,,,,,3,br-mcom,2026-12-28
+br-nmkn8,830,ZYH925,23732,BR-MA,Esperantinópolis,tx,-4.88,-44.88,,,,,3,br-mcom,2026-12-28
+br-x3b3d,830,ZYH905,23736,BR-MA,Imperatriz,tx,-5.47,-47.48,,,,,3,br-mcom,2026-12-28
+br-nz339,830,ZYJ266,24479,BR-PR,Londrina,tx,-23.3,-51.13,,,,,3,br-mcom,2026-12-28
+br-46m9v,830,ZYJ488,24600,BR-RJ,Nova Iguaçu,tx,-22.76,-43.45,,,,,3,br-mcom,2026-12-28
+br-xn957,830,ZYK746,25216,BR-SP,Nova Odessa,tx,-22.82,-47.33,,,,,3,br-mcom,2026-12-28
+br-34d3j,830,ZYI906,24347,BR-PI,Oeiras,tx,-7,-42.14,,,,,3,br-mcom,2026-12-28
+br-y29pd,840,ZYI937,24322,BR-PI,Batalha,tx,-4.03,-42.08,,,,,3,br-mcom,2026-12-28
+br-m1bs1,840,ZYH713,23586,BR-DF,Brasília,tx,-15.78,-47.88,,,,,3,br-mcom,2026-12-28
+br-pepc7,840,ZYK248,24777,BR-RS,Gravataí,tx,-29.93,-51.04,,,,,3,br-mcom,2026-12-28
+br-9n7qc,840,ZYH298,23302,BR-AM,Manicoré,tx,-5.83,-61.28,,,,,3,br-mcom,2026-12-28
+br-aqqzh,840,ZYH648,23557,BR-CE,Quixeramobim,tx,-5.18,-39.29,,,,,3,br-mcom,2026-12-28
+br-4wsca,840,ZYK687,25318,BR-SP,São Paulo,tx,-23.65,-46.6,,,,,3,br-mcom,2026-12-28
+br-5h07x,840,ZYH253,23261,BR-AL,União dos Palmares,tx,-9.16,-36.04,,,,,3,br-mcom,2026-12-28
+br-8k87x,850,ZYI909,24355,BR-PI,Picos,tx,-7.08,-41.44,,,,,3,br-mcom,2026-12-28
+br-6w67d,850,ZYK644,25274,BR-SP,Rio Claro,tx,-22.44,-46.56,,,,,3,br-mcom,2026-12-28
+br-hqy7n,850,ZYK375,24894,BR-RS,Soledade,tx,-28.84,-52.5,,,,,3,br-mcom,2026-12-28
+br-4wyvb,850,ZYL295,23995,BR-MG,Tupaciguara,tx,-18.59,-48.7,,,,,3,br-mcom,2026-12-28
+br-ct7gd,860,ZYJ464,24624,BR-RJ,Rio de Janeiro,tx,-22.78,-43.05,,,,,3,br-mcom,2026-12-28
+br-gdzq0,860,ZYK288,24852,BR-RS,Santa Maria,tx,-29.71,-53.86,,,,,3,br-mcom,2026-12-28
+br-41tec,870,ZYI547,24178,BR-PA,Breves,tx,-1.7,-50.43,,,,,3,br-mcom,2026-12-28
+br-d02e8,870,ZYK705,25107,BR-SP,Campinas,tx,-22.96,-47.08,,,,,3,br-mcom,2026-12-28
+br-tqswy,870,ZYH906,23726,BR-MA,Codó,tx,-4.45,-43.86,,,,,3,br-mcom,2026-12-28
+br-gwrd6,870,ZYL318,23834,BR-MG,Diamantina,tx,-18.24,-43.61,,,,,3,br-mcom,2026-12-28
+br-er0wh,870,ZYH591,23514,BR-CE,Iguatu,tx,-6.33,-39.42,,,,,3,br-mcom,2026-12-28
+br-7t5h5,870,ZYH457,23382,BR-BA,Itabuna,tx,-14.84,-39.35,,,,,3,br-mcom,2026-12-28
+br-g9a1y,870,ZYJ243,24493,BR-PR,Maringá,tx,-23.47,-51.96,,,,,3,br-mcom,2026-12-28
+br-8mj8d,880,ZYL275,23794,BR-MG,Belo Horizonte,tx,-19.9,-44.05,,,,,3,br-mcom,2026-12-28
+br-yhsxq,880,ZYK249,24779,BR-RS,Guaíba,tx,-29.99,-51.32,,,,,3,br-mcom,2026-12-28
+br-bjp59,880,ZYI680,24256,BR-PB,Pombal,tx,-6.76,-37.82,,,,,3,br-mcom,2026-12-28
+br-6nkh1,880,ZYH301,23318,BR-AM,São Gabriel da Cachoeira,tx,-0.13,-67.08,,,,,3,br-mcom,2026-12-28
+br-1g6he,880,ZYK317,24907,BR-RS,Uruguaiana,tx,-29.76,-57.1,,,,,3,br-mcom,2026-12-28
+br-g8jca,890,ZYH706,23587,BR-DF,Brasília,tx,-15.93,-48.04,,,,,3,br-mcom,2026-12-28
+br-96q9v,890,ZYI772,24301,BR-PE,Recife,tx,-8.01,-34.88,,,,,3,br-mcom,2026-12-28
+br-dr5wb,890,ZYH642,23562,BR-CE,Santa Quitéria,tx,-4.83,-40.18,,,,,3,br-mcom,2026-12-28
+br-nne58,900,ZYI455,24090,BR-MT,Araputanga,tx,-15.44,-58.33,,,,,3,br-mcom,2026-12-28
+br-09z1k,900,ZYL341,23815,BR-MG,Carangola,tx,-20.7,-42.03,,,,,3,br-mcom,2026-12-28
+br-9jfc9,900,ZYJ454,24613,BR-RJ,Rio de Janeiro,tx,-22.77,-43.07,,,,,3,br-mcom,2026-12-28
+br-0a2qj,900,ZYK303,24882,BR-RS,São Pedro do Sul,tx,-29.6,-54.17,,,,,3,br-mcom,2026-12-28
+br-g3njf,910,ZYJ207,24385,BR-PR,Apucarana,tx,-23.62,-51.48,,,,,3,br-mcom,2026-12-28
+br-d508c,910,ZYN206,23886,BR-MG,Juiz de Fora,tx,-21.76,-43.34,,,,,3,br-mcom,2026-12-28
+br-5xz09,920,ZYK775,25124,BR-SP,Cotia,tx,-23.6,-46.82,,,,,3,br-mcom,2026-12-28
+br-1be3t,920,ZYI893,24352,BR-PI,Parnaíba,tx,-2.93,-41.7,,,,,3,br-mcom,2026-12-28
+br-mbfa3,920,ZYI895,24356,BR-PI,Picos,tx,-7.07,-41.47,,,,,3,br-mcom,2026-12-28
+br-ffhk4,920,ZYK348,24902,BR-RS,Tramandaí,tx,-29.98,-50.19,,,,,3,br-mcom,2026-12-28
+br-rrtqg,920,ZYL271,24022,BR-MG,Visconde do Rio Branco,tx,-21.03,-42.84,,,,,3,br-mcom,2026-12-28
+br-qbscm,930,ZYN663,25366,BR-TO,Araguatins,tx,-5.63,-48.13,,,,,3,br-mcom,2026-12-28
+br-j5fs8,930,ZYK230,24741,BR-RS,Caxias do Sul,tx,-29.14,-51.14,,,,,3,br-mcom,2026-12-28
+br-e5n9k,930,ZYJ232,24432,BR-PR,Curitiba,tx,-25.34,-49.3,,,,,3,br-mcom,2026-12-28
+br-7e1n9,930,ZYH296,23295,BR-AM,Manaus,tx,-3.1,-60.03,,,,,3,br-mcom,2026-12-28
+br-jnq0d,930,ZYN400,24139,BR-MT,Pontes e Lacerda,tx,-15.23,-59.34,,,,,3,br-mcom,2026-12-28
+br-99hmm,930,ZYK298,24863,BR-RS,Santo Ângelo,tx,-28.31,-54.26,,,,,3,br-mcom,2026-12-28
+br-hh0yd,940,ZYJ453,24614,BR-RJ,Rio de Janeiro,tx,-22.67,-43.03,,,,,3,br-mcom,2026-12-28
+br-cye0n,950,ZYL281,23805,BR-MG,Bueno Brandão,tx,-22.43,-46.35,,,,,3,br-mcom,2026-12-28
+br-gt48d,950,ZYI782,24276,BR-PE,Carpina,tx,-7.95,-35.12,,,,,3,br-mcom,2026-12-28
+br-7m6x6,950,ZYH916,23738,BR-MA,João Lisboa,tx,-5.45,-47.41,,,,,3,br-mcom,2026-12-28
+br-28cge,950,ZYI923,24350,BR-PI,Padre Marcos,tx,-7.37,-40.9,,,,,3,br-mcom,2026-12-28
+br-64wab,950,ZYH593,23569,BR-CE,Sobral,tx,-3.7,-40.34,,,,,3,br-mcom,2026-12-28
+br-zcdn2,950,ZYI681,24262,BR-PB,Sousa,tx,-6.79,-38.21,,,,,3,br-mcom,2026-12-28
+br-8qzev,950,ZYK510,25356,BR-SP,Vera Cruz,tx,-22.22,-49.86,,,,,3,br-mcom,2026-12-28
+br-nf13b,960,ZYH802,23637,BR-GO,Aparecida de Goiânia,tx,-16.82,-49.25,,,,,3,br-mcom,2026-12-28
+br-w97j0,960,ZYI551,24188,BR-PA,Itaituba,tx,-4.26,-55.92,,,,,3,br-mcom,2026-12-28
+br-0p3xv,960,ZYH241,23250,BR-AL,Maceió,tx,-9.68,-35.73,,,,,3,br-mcom,2026-12-28
+br-56wqj,960,ZYH618,23574,BR-CE,Tauá,tx,-6.01,-40.3,,,,,3,br-mcom,2026-12-28
+br-4sjy0,970,ZYL243,23817,BR-MG,Caratinga,tx,-19.79,-42.15,,,,,3,br-mcom,2026-12-28
+br-x2tz3,970,ZYJ277,24491,BR-PR,Marechal Cândido Rondon,tx,-24.54,-54.08,,,,,3,br-mcom,2026-12-28
+br-7k56e,970,ZYH612,23554,BR-CE,Quixadá,tx,-5,-39.05,,,,,3,br-mcom,2026-12-28
+br-e9694,970,ZYL285,23975,BR-MG,São João del Rei,tx,-21.11,-44.24,,,,,3,br-mcom,2026-12-28
+br-gmaa7,980,ZYH707,23588,BR-DF,Brasília,tx,-15.82,-47.96,,,,,3,br-mcom,2026-12-28
+br-xkk6q,990,ZYH483,23352,BR-BA,Caravelas,tx,-17.52,-39.74,,,,,3,br-mcom,2026-12-28
+br-77zfm,990,ZYK579,25127,BR-SP,Dois Córregos,tx,-22.37,-48.37,,,,,3,br-mcom,2026-12-28
+br-mv35h,990,ZYI922,24348,BR-PI,Oeiras,tx,-7.01,-42.14,,,,,3,br-mcom,2026-12-28
+br-aajnn,990,ZYK360,24819,BR-RS,Pedro Osório,tx,-31.85,-52.8,,,,,3,br-mcom,2026-12-28
+br-ysdh4,990,ZYJ461,24615,BR-RJ,Rio de Janeiro,tx,-22.76,-43.01,,,,,3,br-mcom,2026-12-28
+br-nmfc1,1000,ZYI698,24234,BR-PB,Cajazeiras,tx,-6.87,-38.56,,,,,3,br-mcom,2026-12-28
+br-3n486,1000,ZYI791,24312,BR-PE,Timbaúba,tx,-7.51,-35.32,,,,,3,br-mcom,2026-12-28
+br-m0nqp,1010,ZYK232,24742,BR-RS,Caxias do Sul,tx,-29.13,-51.15,,,,,3,br-mcom,2026-12-28
+br-hsk7v,1010,ZYK611,25197,BR-SP,Martinópolis,tx,-22.17,-51.25,,,,,3,br-mcom,2026-12-28
+br-xb87a,1010,ZYH772,23703,BR-GO,Santa Helena de Goiás,tx,-17.82,-50.59,,,,,3,br-mcom,2026-12-28
+br-7w02q,1020,ZYJ702,24699,BR-RR,Boa Vista,tx,2.72,-60.83,,,,,3,br-mcom,2026-12-28
+br-9k9wr,1020,ZYK202,24733,BR-RS,Canoas,tx,-29.99,-51.26,,,,,3,br-mcom,2026-12-28
+br-4b25v,1020,ZYH781,23653,BR-GO,Firminópolis,tx,-16.57,-50.31,,,,,3,br-mcom,2026-12-28
+br-x451f,1020,ZYH664,23517,BR-CE,Ipueiras,tx,-4.55,-40.73,,,,,3,br-mcom,2026-12-28
+br-ahs5a,1020,ZYK531,25189,BR-SP,Limeira,tx,-22.56,-47.42,,,,,3,br-mcom,2026-12-28
+br-57pjg,1020,ZYH247,23259,BR-AL,Rio Largo,tx,-9.48,-35.85,,,,,3,br-mcom,2026-12-28
+br-bpnaj,1020,ZYJ680,24694,BR-RO,Rolim de Moura,tx,-11.57,-61.78,,,,,3,br-mcom,2026-12-28
+br-8g0bv,1020,ZYH423,23333,BR-AP,Santana,tx,-0.02,-51.17,,,,,3,br-mcom,2026-12-28
+br-tdqsb,1030,ZYH746,23635,BR-GO,Anápolis,tx,-16.28,-49,,,,,3,br-mcom,2026-12-28
+br-pq6ry,1030,ZYJ683,24673,BR-RO,Ariquemes,tx,-9.92,-63.05,,,,,3,br-mcom,2026-12-28
+br-af72c,1030,ZYK554,25080,BR-SP,Barra Bonita,tx,-22.48,-48.54,,,,,3,br-mcom,2026-12-28
+br-vzz9x,1030,ZYK224,24730,BR-RS,Canguçu,tx,-31.41,-52.67,,,,,3,br-mcom,2026-12-28
+br-fm7tn,1030,ZYK525,25139,BR-SP,Franca,tx,-20.5,-47.4,,,,,3,br-mcom,2026-12-28
+br-p3nzz,1030,ZYJ467,24618,BR-RJ,Rio de Janeiro,tx,-22.78,-43.02,,,,,3,br-mcom,2026-12-28
+br-jar48,1040,ZYK537,25322,BR-SP,São Paulo,tx,-23.73,-46.63,,,,,3,br-mcom,2026-12-28
+br-d52f6,1050,ZYJ497,24569,BR-RJ,Angra dos Reis,tx,-22.98,-44.29,,,,,3,br-mcom,2026-12-28
+br-1cz1b,1050,ZYI938,24373,BR-PI,Teresina,tx,-5.06,-42.82,,,,,3,br-mcom,2026-12-28
+br-snp72,1050,ZYI203,23628,BR-ES,Vitória,tx,-20.39,-40.37,,,,,3,br-mcom,2026-12-28
+br-j6s56,1060,ZYH497,23338,BR-BA,Barra do Mendes,tx,-11.83,-42.08,,,,,3,br-mcom,2026-12-28
+br-ffjkk,1060,ZYK220,24725,BR-RS,Camaquã,tx,-30.86,-51.81,,,,,3,br-mcom,2026-12-28
+br-bbx12,1060,ZYK765,25142,BR-SP,Garça,tx,-22.23,-49.68,,,,,3,br-mcom,2026-12-28
+br-0q686,1060,ZYH807,23682,BR-GO,Minaçu,tx,-13.49,-48.21,,,,,3,br-mcom,2026-12-28
+br-dpk14,1060,ZYJ597,24655,BR-RN,Mossoró,tx,-5.21,-37.32,,,,,3,br-mcom,2026-12-28
+br-03bpx,1060,ZYL278,23942,BR-MG,Pedro Leopoldo,tx,-19.51,-43.99,,,,,3,br-mcom,2026-12-28
+br-naq2c,1060,ZYH460,23457,BR-BA,Vitória da Conquista,tx,-14.85,-40.84,,,,,3,br-mcom,2026-12-28
+br-tyqy7,1070,ZYI220,23596,BR-ES,Baixo Guandu,tx,-19.52,-41.02,,,,,3,br-mcom,2026-12-28
+br-45n2k,1070,ZYI673,24235,BR-PB,Cajazeiras,tx,-6.9,-38.57,,,,,3,br-mcom,2026-12-28
+br-v62x6,1070,ZYK218,24718,BR-RS,Caçapava do Sul,tx,-30.52,-53.48,,,,,3,br-mcom,2026-12-28
+br-fx5zc,1070,ZYK603,25180,BR-SP,Jaú,tx,-22.31,-48.54,,,,,3,br-mcom,2026-12-28
+br-j9s0c,1070,ZYK615,25205,BR-SP,Mogi das Cruzes,tx,-23.53,-46.22,,,,,3,br-mcom,2026-12-28
+br-wjt5f,1080,ZYK704,25063,BR-SP,Aparecida,tx,-22.95,-45.23,,,,,3,br-mcom,2026-12-28
+br-yqvzn,1080,ZYL232,23838,BR-MG,Dores do Indaiá,tx,-19.47,-45.6,,,,,3,br-mcom,2026-12-28
+br-hmcyz,1080,ZYH470,23363,BR-BA,Feira de Santana,tx,-12.27,-38.99,,,,,3,br-mcom,2026-12-28
+br-hn2tt,1080,ZYK254,24789,BR-RS,Iraí,tx,-27.21,-53.26,,,,,3,br-mcom,2026-12-28
+br-qhr7k,1080,ZYL251,23888,BR-MG,Juiz de Fora,tx,-21.72,-43.32,,,,,3,br-mcom,2026-12-28
+br-61h38,1080,ZYK280,24833,BR-RS,Porto Alegre,tx,-30.01,-51.34,,,,,3,br-mcom,2026-12-28
+br-p3tsg,1080,ZYH673,23579,BR-CE,Ubajara,tx,-3.85,-40.93,,,,,3,br-mcom,2026-12-28
+br-cdqqr,1090,ZYH893,23717,BR-MA,Balsas,tx,-7.5,-46.03,,,,,3,br-mcom,2026-12-28
+br-hx3av,1090,ZYH455,23371,BR-BA,Ilhéus,tx,-14.8,-39.07,,,,,3,br-mcom,2026-12-28
+br-n21qs,1090,ZYK768,25232,BR-SP,Paulínia,tx,-22.8,-47.14,,,,,3,br-mcom,2026-12-28
+br-9amh0,1100,ZYH668,23462,BR-CE,Acaraú,tx,-2.89,-40.12,,,,,3,br-mcom,2026-12-28
+br-s1d31,1100,ZYJ607,24645,BR-RN,Caicó,tx,-6.45,-37.1,,,,,3,br-mcom,2026-12-28
+br-mkvvd,1100,ZYH638,23575,BR-CE,Tauá,tx,-6,-40.28,,,,,3,br-mcom,2026-12-28
+br-m0axc,1110,ZYL205,23783,BR-MG,Araguari,tx,-18.63,-48.18,,,,,3,br-mcom,2026-12-28
+br-j16xf,1110,ZYH620,23488,BR-CE,Cascavel,tx,-4.13,-38.23,,,,,3,br-mcom,2026-12-28
+br-zqc83,1110,ZYK325,24791,BR-RS,Itaqui,tx,-29.15,-56.57,,,,,3,br-mcom,2026-12-28
+br-hgf7b,1110,ZYK257,24793,BR-RS,Jaguarão,tx,-32.55,-53.39,,,,,3,br-mcom,2026-12-28
+br-zn20p,1110,ZYK617,25208,BR-SP,Mogi Mirim,tx,-22.46,-46.98,,,,,3,br-mcom,2026-12-28
+br-63mfg,1110,ZYH782,23705,BR-GO,Santo Antônio do Descoberto,tx,-15.9,-48.06,,,,,3,br-mcom,2026-12-28
+br-4fs96,1110,ZYJ356,24561,BR-PR,Ubiratã,tx,-24.55,-52.99,,,,,3,br-mcom,2026-12-28
+br-6pjah,1120,ZYL272,23927,BR-MG,Ouro Preto,tx,-20.38,-43.48,,,,,3,br-mcom,2026-12-28
+br-nt5by,1120,ZYI778,24291,BR-PE,Paulista,tx,-8.01,-34.88,,,,,3,br-mcom,2026-12-28
+br-mn1et,1130,ZYJ333,24492,BR-PR,Marialva,tx,-23.49,-51.81,,,,,3,br-mcom,2026-12-28
+br-mp5wq,1130,ZYJ460,24620,BR-RJ,Rio de Janeiro,tx,-22.8,-43.06,,,,,3,br-mcom,2026-12-28
+br-gwm4c,1130,ZYH667,23566,BR-CE,Senador Pompeu,tx,-5.52,-39.49,,,,,3,br-mcom,2026-12-28
+br-ywynv,1140,ZYK228,24753,BR-RS,Cruz Alta,tx,-28.62,-53.63,,,,,3,br-mcom,2026-12-28
+br-18bs6,1140,ZYI398,24057,BR-MS,Fátima do Sul,tx,-22.39,-54.49,,,,,3,br-mcom,2026-12-28
+br-reytw,1150,ZYH250,23246,BR-AL,Arapiraca,tx,-9.76,-36.67,,,,,3,br-mcom,2026-12-28
+br-5snf7,1150,ZYJ617,24651,BR-RN,Jardim do Seridó,tx,-6.58,-36.77,,,,,3,br-mcom,2026-12-28
+br-wn34d,1150,ZYI891,24375,BR-PI,Teresina,tx,-5.12,-42.72,,,,,3,br-mcom,2026-12-28
+br-ytkj0,1150,ZYJ456,24635,BR-RJ,Três Rios,tx,-22.13,-43.23,,,,,3,br-mcom,2026-12-28
+br-v2g1x,1160,ZYH323,23270,BR-AM,Boca do Acre,tx,-8.75,-67.4,,,,,3,br-mcom,2026-12-28
+br-183w3,1160,ZYH660,23490,BR-CE,Cedro,tx,-6.61,-39.07,,,,,3,br-mcom,2026-12-28
+br-kx39b,1160,ZYH652,23507,BR-CE,Granja,tx,-3.12,-40.8,,,,,3,br-mcom,2026-12-28
+br-44ecp,1160,ZYK273,24821,BR-RS,Pelotas,tx,-31.77,-52.33,,,,,3,br-mcom,2026-12-28
+br-1svdx,1170,ZYL336,23786,BR-MG,Araxá,tx,-19.62,-46.9,,,,,3,br-mcom,2026-12-28
+br-zphgf,1170,ZYK569,25108,BR-SP,Campinas,tx,-22.88,-47.07,,,,,3,br-mcom,2026-12-28
+br-d7dsr,1170,ZYH205,23236,BR-AC,Feijó,tx,-8.17,-70.35,,,,,3,br-mcom,2026-12-28
+br-pbwzg,1170,ZYN666,25374,BR-TO,Guaraí,tx,-8.97,-48.22,,,,,3,br-mcom,2026-12-28
+br-1s6cz,1170,ZYK380,24792,BR-RS,Itaqui,tx,-29.14,-56.54,,,,,3,br-mcom,2026-12-28
+br-qngqa,1170,ZYJ598,24656,BR-RN,Mossoró,tx,-5.23,-37.32,,,,,3,br-mcom,2026-12-28
+br-ycaqd,1180,ZYL203,23775,BR-MG,Alfenas,tx,-21.45,-45.9,,,,,3,br-mcom,2026-12-28
+br-sxs46,1180,ZYK567,25100,BR-SP,Brotas,tx,-22.28,-48.12,,,,,3,br-mcom,2026-12-28
+br-prxp3,1180,ZYJ463,24621,BR-RJ,Rio de Janeiro,tx,-22.82,-43.09,,,,,3,br-mcom,2026-12-28
+br-mdj32,1180,ZYH248,23260,BR-AL,Santana do Ipanema,tx,-9.37,-37.25,,,,,3,br-mcom,2026-12-28
+br-rp0ft,1180,ZYH889,23757,BR-MA,São Luís,tx,-2.55,-44.26,,,,,3,br-mcom,2026-12-28
+br-gw2z3,1190,ZYI562,24167,BR-PA,Barcarena,tx,-1.51,-48.63,,,,,3,br-mcom,2026-12-28
+br-7eyrn,1190,ZYL221,23797,BR-MG,Belo Horizonte,tx,-19.85,-44.02,,,,,3,br-mcom,2026-12-28
+br-wa7m8,1190,ZYK234,24744,BR-RS,Cerro Largo,tx,-28.17,-54.74,,,,,3,br-mcom,2026-12-28
+br-3nvyz,1190,ZYJ835,24971,BR-SC,Jacinto Machado,tx,-29,-49.76,,,,,3,br-mcom,2026-12-28
+br-0s833,1190,ZYH459,23401,BR-BA,Juazeiro,tx,-9.45,-40.5,,,,,3,br-mcom,2026-12-28
+br-d68r5,1190,ZYJ594,24661,BR-RN,Natal,tx,-5.82,-35.25,,,,,3,br-mcom,2026-12-28
+br-4rhfb,1190,ZYK512,25228,BR-SP,Paraguaçu Paulista,tx,-22.4,-50.57,,,,,3,br-mcom,2026-12-28
+br-73k3s,1190,ZYK729,25281,BR-SP,Santa Cruz das Palmeiras,tx,-21.8,-47.27,,,,,3,br-mcom,2026-12-28
+br-m9qqw,1190,ZYK741,25340,BR-SP,Taquarituba,tx,-23.53,-49.25,,,,,3,br-mcom,2026-12-28
+br-0vq43,1200,ZYK239,24760,BR-RS,Erechim,tx,-27.63,-52.26,,,,,3,br-mcom,2026-12-28
+br-jgxe9,1200,ZYH585,23505,BR-CE,Fortaleza,tx,-3.85,-38.57,,,,,3,br-mcom,2026-12-28
+br-k0pct,1200,ZYH251,23258,BR-AL,Pilar,tx,-9.76,-35.85,,,,,3,br-mcom,2026-12-28
+br-feknr,1200,ZYK520,25324,BR-SP,São Paulo,tx,-23.68,-46.71,,,,,3,br-mcom,2026-12-28
+br-ak4ff,1210,ZYH637,23493,BR-CE,Crateús,tx,-5.19,-40.67,,,,,3,br-mcom,2026-12-28
+br-7xger,1210,ZYJ219,24435,BR-PR,Curitiba,tx,-25.45,-49.12,,,,,3,br-mcom,2026-12-28
+br-y5w7y,1210,ZYK240,24764,BR-RS,Esteio,tx,-29.9,-51.23,,,,,3,br-mcom,2026-12-28
+br-db6w1,1210,ZYJ620,24670,BR-RN,São Paulo do Potengi,tx,-5.89,-35.76,,,,,3,br-mcom,2026-12-28
+br-xm1cs,1230,ZYL208,23790,BR-MG,Barbacena,tx,-21.22,-43.78,,,,,3,br-mcom,2026-12-28
+br-t2qsm,1230,ZYK352,24758,BR-RS,Encruzilhada do Sul,tx,-30.55,-52.52,,,,,3,br-mcom,2026-12-28
+br-wjk53,1230,ZYK637,25263,BR-SP,Rancharia,tx,-22.25,-50.89,,,,,3,br-mcom,2026-12-28
+br-ter57,1230,ZYK699,49481,BR-SP,São Paulo,tx,-23.5,-46.68,,,,,3,br-mcom,2026-12-28
+br-w41kd,1240,ZYK200,24715,BR-RS,Bom Jesus,tx,-28.67,-50.44,,,,,3,br-mcom,2026-12-28
+br-t88aa,1240,ZYH654,23484,BR-CE,Canindé,tx,-4.37,-39.3,,,,,3,br-mcom,2026-12-28
+br-dttbm,1240,ZYJ810,24942,BR-SC,Cunha Porã,tx,-26.9,-53.19,,,,,3,br-mcom,2026-12-28
+br-q1dqq,1240,ZYK653,25293,BR-SP,Santos,tx,-23.92,-46.46,,,,,3,br-mcom,2026-12-28
+br-1ykqy,1240,ZYK355,24871,BR-RS,São Jerônimo,tx,-29.96,-51.71,,,,,3,br-mcom,2026-12-28
+br-pca2r,1240,ZYL294,23994,BR-MG,Três Pontas,tx,-21.37,-45.52,,,,,3,br-mcom,2026-12-28
+br-f7qaw,1250,ZYI932,24316,BR-PI,Altos,tx,-4.92,-42.42,,,,,3,br-mcom,2026-12-28
+br-xb1tg,1250,ZYK233,24743,BR-RS,Caxias do Sul,tx,-29.14,-51.17,,,,,3,br-mcom,2026-12-28
+br-czyrj,1250,ZYH748,23650,BR-GO,Ceres,tx,-15.3,-49.59,,,,,3,br-mcom,2026-12-28
+br-sxbyb,1250,ZYH669,23522,BR-CE,Itarema,tx,-2.94,-39.91,,,,,3,br-mcom,2026-12-28
+br-mzzc5,1250,ZYI701,24260,BR-PB,Soledade,tx,-7.07,-36.36,,,,,3,br-mcom,2026-12-28
+br-ftwnn,1250,ZYI394,24081,BR-MS,Três Lagoas,tx,-20.82,-51.72,,,,,3,br-mcom,2026-12-28
+br-hp4n9,1260,ZYK204,24867,BR-RS,São Borja,tx,-28.68,-56,,,,,3,br-mcom,2026-12-28
+br-txm6j,1270,ZYH753,23664,BR-GO,Goiânia,tx,-16.67,-49.25,,,,,3,br-mcom,2026-12-28
+br-1t567,1270,ZYK250,24782,BR-RS,Horizontina,tx,-27.64,-54.31,,,,,3,br-mcom,2026-12-28
+br-ffh6x,1270,ZYK206,24804,BR-RS,Montenegro,tx,-29.72,-51.45,,,,,3,br-mcom,2026-12-28
+br-b0p17,1270,ZYJ593,24662,BR-RN,Natal,tx,-5.78,-35.25,,,,,3,br-mcom,2026-12-28
+br-mts5k,1270,ZYK640,25270,BR-SP,Ribeirão Preto,tx,-21.2,-47.75,,,,,3,br-mcom,2026-12-28
+br-nfkm9,1270,ZYK678,25353,BR-SP,Valinhos,tx,-22.95,-47.02,,,,,3,br-mcom,2026-12-28
+br-qjy7t,1280,ZYI688,24232,BR-PB,Bayeux,tx,-7.12,-34.93,,,,,3,br-mcom,2026-12-28
+br-k5n8b,1280,ZYJ455,24623,BR-RJ,Rio de Janeiro,tx,-22.77,-43.07,,,,,3,br-mcom,2026-12-28
+br-5w7mq,1290,ZYJ619,24646,BR-RN,Caicó,tx,-6.44,-37.08,,,,,3,br-mcom,2026-12-28
+br-48vav,1290,ZYK663,25305,BR-SP,São José do Rio Preto,tx,-20.85,-49.33,,,,,3,br-mcom,2026-12-28
+br-39n3y,1290,ZYK745,25310,BR-SP,São José dos Campos,tx,-23.19,-45.91,,,,,3,br-mcom,2026-12-28
+br-8xwvp,1290,ZYH888,23758,BR-MA,São Luís,tx,-2.54,-44.31,,,,,3,br-mcom,2026-12-28
+br-6wxjk,1300,ZYK203,24765,BR-RS,Esteio,tx,-29.87,-51.1,,,,,3,br-mcom,2026-12-28
+br-a7ev3,1300,ZYH586,23506,BR-CE,Fortaleza,tx,-3.82,-38.61,,,,,3,br-mcom,2026-12-28
+br-qgea3,1300,ZYK337,24866,BR-RS,Santo Cristo,tx,-27.83,-54.66,,,,,3,br-mcom,2026-12-28
+br-45903,1300,ZYL339,23983,BR-MG,Sete Lagoas,tx,-19.47,-44.25,,,,,3,br-mcom,2026-12-28
+br-z30bz,1300,ZYK535,25295,BR-SP,São Bernardo do Campo,tx,-23.61,-46.44,,,,,3,br-mcom,2026-12-28
+br-trvdd,1310,ZYH656,23476,BR-CE,Boa Viagem,tx,-5.14,-39.74,,,,,3,br-mcom,2026-12-28
+br-h43tj,1310,ZYI691,24242,BR-PB,Esperança,tx,-7.02,-35.85,,,,,3,br-mcom,2026-12-28
+br-kvpy2,1310,ZYH454,23372,BR-BA,Ilhéus,tx,-14.78,-39.08,,,,,3,br-mcom,2026-12-28
+br-0w02v,1310,ZYK596,25166,BR-SP,Itápolis,tx,-21.59,-48.84,,,,,3,br-mcom,2026-12-28
+br-vm0e6,1310,ZYH426,23331,BR-AP,Mazagão,tx,-0.12,-51.29,,,,,3,br-mcom,2026-12-28
+br-rdey4,1310,ZYL351,23964,BR-MG,Salinas,tx,-16.17,-42.3,,,,,3,br-mcom,2026-12-28
+br-ybqkz,1310,ZYJ504,24628,BR-RJ,São Fidélis,tx,-21.62,-41.77,,,,,3,br-mcom,2026-12-28
+br-bvwdz,1320,ZYJ351,24446,BR-PR,Foz do Iguaçu,tx,-25.52,-54.54,,,,,3,br-mcom,2026-12-28
+br-064jf,1320,ZYK266,24815,BR-RS,Panambi,tx,-28.28,-53.49,,,,,3,br-mcom,2026-12-28
+br-n0r36,1320,ZYK271,24823,BR-RS,Pelotas,tx,-31.76,-52.35,,,,,3,br-mcom,2026-12-28
+br-he5ra,1320,ZYJ705,24702,BR-RR,SAO LUIZ DO ANAUA,tx,-0.9,-61.68,,,,,3,br-mcom,2026-12-28
+br-wjj4x,1320,ZYI823,24307,BR-PE,São José do Egito,tx,-7.5,-37.27,,,,,3,br-mcom,2026-12-28
+br-q6v3j,1320,ZYJ834,25032,BR-SC,Videira,tx,-27,-51.15,,,,,3,br-mcom,2026-12-28
+br-k6sr8,1330,ZYK236,24755,BR-RS,Dom Pedrito,tx,-30.96,-54.68,,,,,3,br-mcom,2026-12-28
+br-9epsa,1330,ZYH468,23447,BR-BA,Serrinha,tx,-11.65,-39,,,,,3,br-mcom,2026-12-28
+br-pv0yh,1340,ZYL241,23864,BR-MG,Itabirito,tx,-20.21,-43.77,,,,,3,br-mcom,2026-12-28
+br-terdt,1340,ZYH661,23534,BR-CE,Maracanaú,tx,-3.87,-38.59,,,,,3,br-mcom,2026-12-28
+br-6pk71,1350,ZYJ760,24967,BR-SC,Itajaí,tx,-26.91,-48.7,,,,,3,br-mcom,2026-12-28
+br-0ehkp,1350,ZYH662,23541,BR-CE,Morada Nova,tx,-5.05,-38.38,,,,,3,br-mcom,2026-12-28
+br-gafy9,1360,ZYJ268,24391,BR-PR,Assaí,tx,-23.38,-50.86,,,,,3,br-mcom,2026-12-28
+br-bb6ea,1360,ZYJ605,24650,BR-RN,Currais Novos,tx,-6.27,-36.52,,,,,3,br-mcom,2026-12-28
+br-tck6p,1360,ZYK739,25129,BR-SP,Dracena,tx,-21.48,-51.52,,,,,3,br-mcom,2026-12-28
+br-wtb27,1360,ZYH650,23515,BR-CE,Ipu,tx,-4.3,-40.69,,,,,3,br-mcom,2026-12-28
+br-4sjhm,1360,ZYH469,23411,BR-BA,Paulo Afonso,tx,-9.39,-38.24,,,,,3,br-mcom,2026-12-28
+br-bcpz7,1360,ZYK759,25280,BR-SP,Santa Bárbara d'Oeste,tx,-22.78,-47.41,,,,,3,br-mcom,2026-12-28
+br-em2ya,1370,ZYK334,24705,BR-RS,Alegrete,tx,-29.8,-55.79,,,,,3,br-mcom,2026-12-28
+br-3m0be,1370,,23486,BR-CE,Caridade,tx,-4.24,-39.2,,,,,3,br-mcom,2026-12-28
+br-caw64,1370,ZYK243,24770,BR-RS,Flores da Cunha,tx,-29.11,-51.18,,,,,3,br-mcom,2026-12-28
+br-9ydr7,1370,ZYH555,23406,BR-BA,Monte Santo,tx,-10.44,-39.33,,,,,3,br-mcom,2026-12-28
+br-z4hc7,1370,ZYJ618,24669,BR-RN,São Miguel,tx,-6.22,-38.5,,,,,3,br-mcom,2026-12-28
+br-8r16t,1370,ZYI892,24376,BR-PI,Teresina,tx,-5.09,-42.8,,,,,3,br-mcom,2026-12-28
+br-40bt3,1380,ZYL218,23803,BR-MG,Brazópolis,tx,-22.47,-45.62,,,,,3,br-mcom,2026-12-28
+br-cytt7,1380,ZYH909,23723,BR-MA,Caxias,tx,-4.89,-43.35,,,,,3,br-mcom,2026-12-28
+br-f7dpd,1380,ZYH495,23366,BR-BA,Gandu,tx,-13.76,-39.49,,,,,3,br-mcom,2026-12-28
+br-t51tj,1380,,23613,BR-ES,Iúna,tx,-20.35,-41.53,,,,,3,br-mcom,2026-12-28
+br-vex9h,1380,ZYL323,23878,BR-MG,Janaúba,tx,-15.83,-43.29,,,,,3,br-mcom,2026-12-28
+br-rz1vq,1380,ZYH283,23311,BR-AM,Parintins,tx,-2.62,-56.75,,,,,3,br-mcom,2026-12-28
+br-6aj9w,1380,ZYK751,25259,BR-SP,Presidente Prudente,tx,-22.13,-51.41,,,,,3,br-mcom,2026-12-28
+br-7wb8v,1380,ZYI773,24303,BR-PE,Recife,tx,-8.07,-34.88,,,,,3,br-mcom,2026-12-28
+br-aqb3a,1380,ZYL284,23961,BR-MG,Rio Paranaíba,tx,-19.18,-46.25,,,,,3,br-mcom,2026-12-28
+br-g5dzk,1380,ZYK293,24859,BR-RS,Sant Ana do Livramento,tx,-30.87,-55.51,,,,,3,br-mcom,2026-12-28
+br-v01q5,1390,ZYJ473,24573,BR-RJ,Barra Mansa,tx,-22.54,-44.15,,,,,3,br-mcom,2026-12-28
+br-73p8s,1390,ZYO701,24701,BR-RR,Caracaraí,tx,1.82,-61.13,,,,,3,br-mcom,2026-12-28
+br-nvbwz,1390,ZYJ242,24496,BR-PR,Maringá,tx,-23.46,-51.95,,,,,3,br-mcom,2026-12-28
+br-sva8a,1390,ZYK209,24835,BR-RS,Porto Alegre,tx,-29.99,-51.23,,,,,3,br-mcom,2026-12-28
+br-0py99,1390,ZYJ599,24671,BR-RN,Touros,tx,-5.2,-35.46,,,,,3,br-mcom,2026-12-28
+br-25cnz,1400,ZYJ339,24395,BR-PR,Balsa Nova,tx,-25.49,-49.47,,,,,3,br-mcom,2026-12-28
+br-j2z63,1400,ZYN660,25375,BR-TO,Guaraí,tx,-8.84,-48.51,,,,,3,br-mcom,2026-12-28
+br-gfzbp,1400,ZYI926,24340,BR-PI,Jaicós,tx,-7.37,-41.13,,,,,3,br-mcom,2026-12-28
+br-xddxb,1400,ZYH200,23241,BR-AC,Rio Branco,tx,-10.01,-67.83,,,,,3,br-mcom,2026-12-28
+br-bwjrv,1400,ZYJ462,24625,BR-RJ,Rio de Janeiro,tx,-22.72,-43.19,,,,,3,br-mcom,2026-12-28
+br-wwysc,1400,ZYK682,25306,BR-SP,São José do Rio Preto,tx,-20.86,-49.35,,,,,3,br-mcom,2026-12-28
+br-828hy,1400,ZYJ346,24550,BR-PR,São Miguel do Iguaçu,tx,-25.36,-54.21,,,,,3,br-mcom,2026-12-28
+br-yc2b0,1410,ZYI382,24048,BR-MS,Corumbá,tx,-19.02,-57.63,,,,,3,br-mcom,2026-12-28
+br-21xvd,1410,ZYK284,24841,BR-RS,Rio Grande,tx,-32.05,-52.12,,,,,3,br-mcom,2026-12-28
+br-xf340,1410,ZYK294,24856,BR-RS,Santa Rosa,tx,-27.87,-54.5,,,,,3,br-mcom,2026-12-28
+br-0ef2d,1410,ZYH467,23441,BR-BA,São Gonçalo dos Campos,tx,-12.43,-38.95,,,,,3,br-mcom,2026-12-28
+br-0jfbs,1420,ZYJ609,24640,BR-RN,Alexandria,tx,-6.41,-38.02,,,,,3,br-mcom,2026-12-28
+br-qjmrq,1420,ZYH634,23474,BR-CE,Bela Cruz,tx,-3.05,-40.2,,,,,3,br-mcom,2026-12-28
+br-24faf,1420,ZYK597,25169,BR-SP,Itatiba,tx,-22.98,-46.83,,,,,3,br-mcom,2026-12-28
+br-kyhy0,1420,ZYH258,23255,BR-AL,Palmeira dos Índios,tx,-9.4,-36.63,,,,,3,br-mcom,2026-12-28
+br-1vysn,1420,ZYL288,23984,BR-MG,Sete Lagoas,tx,-19.46,-44.25,,,,,3,br-mcom,2026-12-28
+br-m3s61,1420,ZYK733,25312,BR-SP,São Manuel,tx,-22.75,-48.56,,,,,3,br-mcom,2026-12-28
+br-6kvgg,1420,ZYK308,24897,BR-RS,Tapes,tx,-30.68,-51.41,,,,,3,br-mcom,2026-12-28
+br-hhayj,1420,ZYJ269,24564,BR-PR,Umuarama,tx,-23.86,-53.2,,,,,3,br-mcom,2026-12-28
+br-w5rc3,1430,ZYK379,24826,BR-RS,Portão,tx,-29.71,-51.26,,,,,3,br-mcom,2026-12-28
+br-tgmp8,1430,ZYK707,25328,BR-SP,São Roque,tx,-23.54,-47.07,,,,,3,br-mcom,2026-12-28
+br-t5tgt,1440,ZYK752,25058,BR-SP,Americana,tx,-22.73,-47.33,,,,,3,br-mcom,2026-12-28
+br-ej88m,1440,ZYK328,24776,BR-RS,Gramado,tx,-29.39,-50.88,,,,,3,br-mcom,2026-12-28
+br-rt1sn,1440,ZYK221,35773,BR-RS,Não-Me-Toque,tx,-28.44,-52.81,,,,,3,br-mcom,2026-12-28
+br-z675c,1440,ZYK634,25260,BR-SP,Presidente Prudente,tx,-22.13,-51.42,,,,,3,br-mcom,2026-12-28
+br-9zha1,1440,ZYJ469,24626,BR-RJ,Rio de Janeiro,tx,-22.83,-43.1,,,,,3,br-mcom,2026-12-28
+br-91y8w,1440,ZYL365,23969,BR-MG,Santa Vitória,tx,-18.85,-50.13,,,,,3,br-mcom,2026-12-28
+br-4sf4e,1450,ZYJ701,24697,BR-RR,Alto Alegre,tx,3.01,-61.28,,,,,3,br-mcom,2026-12-28
+br-78sy1,1450,ZYH623,23479,BR-CE,Camocim,tx,-2.93,-40.85,,,,,3,br-mcom,2026-12-28
+br-ry8n3,1450,ZYH901,23742,BR-MA,Pedreiras,tx,-4.57,-44.67,,,,,3,br-mcom,2026-12-28
+br-te7y0,1450,ZYH601,23558,BR-CE,Quixeramobim,tx,-5.2,-39.31,,,,,3,br-mcom,2026-12-28
+br-q0x7w,1450,ZYI559,24215,BR-PA,São Félix do Xingu,tx,-6.64,-52,,,,,3,br-mcom,2026-12-28
+br-z61y0,1450,ZYH900,23752,BR-MA,São João dos Patos,tx,-6.51,-43.7,,,,,3,br-mcom,2026-12-28
+br-9wpzk,1450,ZYI917,24379,BR-PI,Valença do Piauí,tx,-6.4,-41.72,,,,,3,br-mcom,2026-12-28
+br-qecht,1460,ZYI903,24318,BR-PI,Amarante,tx,-6.23,-42.86,,,,,3,br-mcom,2026-12-28
+br-94d6v,1460,ZYJ308,24382,BR-PR,Ampére,tx,-25.93,-53.45,,,,,3,br-mcom,2026-12-28
+br-rr3n2,1460,ZYK214,24711,BR-RS,Bagé,tx,-31.32,-54.12,,,,,3,br-mcom,2026-12-28
+br-8kv3c,1460,ZYL356,23806,BR-MG,Buritis,tx,-15.6,-46.43,,,,,3,br-mcom,2026-12-28
+br-d5gfj,1460,ZYI448,24125,BR-MT,Juscimeira,tx,-16.05,-54.88,,,,,3,br-mcom,2026-12-28
+br-6gz23,1460,ZYH523,23407,BR-BA,Morro do Chapéu,tx,-11.55,-41.15,,,,,3,br-mcom,2026-12-28
+br-3k1ep,1460,ZYL363,23959,BR-MG,Raul Soares,tx,-20.1,-42.47,,,,,3,br-mcom,2026-12-28
+br-sh4n7,1460,ZYJ615,24668,BR-RN,Santo Antônio,tx,-6.31,-35.48,,,,,3,br-mcom,2026-12-28
+br-z5a1g,1470,ZYH779,23666,BR-GO,Goiás,tx,-15.95,-50.13,,,,,3,br-mcom,2026-12-28
+br-y0mdw,1470,ZYK712,25156,BR-SP,Indaiatuba,tx,-23.07,-47.2,,,,,3,br-mcom,2026-12-28
+br-8mrs0,1470,ZYH665,23519,BR-CE,Itapajé,tx,-3.7,-39.57,,,,,3,br-mcom,2026-12-28
+br-5zfak,1470,ZYI413,24059,BR-MS,Itaporã,tx,-22.11,-54.8,,,,,3,br-mcom,2026-12-28
+br-0ev33,1470,ZYL247,23874,BR-MG,Ituiutaba,tx,-18.98,-49.47,,,,,3,br-mcom,2026-12-28
+br-r6ggp,1470,ZYH509,23404,BR-BA,Mairi,tx,-11.71,-40.17,,,,,3,br-mcom,2026-12-28
+br-90car,1470,ZYJ616,24665,BR-RN,Parelhas,tx,-6.68,-36.67,,,,,3,br-mcom,2026-12-28
+br-xqjgy,1470,ZYI913,24353,BR-PI,Paulistana,tx,-8.13,-41.15,,,,,3,br-mcom,2026-12-28
+br-a8nr0,1470,ZYH908,23747,BR-MA,Presidente Dutra,tx,-5.3,-44.45,,,,,3,br-mcom,2026-12-28
+br-hmppf,1470,ZYO181,24074,BR-MS,Ribas do Rio Pardo,tx,-20.45,-53.75,,,,,3,br-mcom,2026-12-28
+br-gjpd9,1470,ZYI563,24219,BR-PA,Senador José Porfírio,tx,-2.65,-51.93,,,,,3,br-mcom,2026-12-28
+br-2e7zn,1470,,23764,BR-MA,Turiaçu,tx,-1.68,-45.37,,,,,3,br-mcom,2026-12-28
+br-r0re7,1470,,23766,BR-MA,Urbano Santos,tx,-3.2,-43.38,,,,,3,br-mcom,2026-12-28
+br-4c464,1470,ZYI900,24378,BR-PI,Uruçuí,tx,-7.27,-44.55,,,,,3,br-mcom,2026-12-28
+br-wb3d1,1480,ZYN616,24032,BR-MS,Bonito,tx,-21.07,-56.4,,,,,3,br-mcom,2026-12-28
+br-51fc0,1480,ZYJ485,24588,BR-RJ,Duque de Caxias,tx,-22.78,-43.32,,,,,3,br-mcom,2026-12-28
+br-tzk09,1480,ZYH795,25379,BR-TO,Miracema do Tocantins,tx,-9.57,-48.42,,,,,3,br-mcom,2026-12-28
+br-795tt,1480,ZYL265,23918,BR-MG,Nanuque,tx,-17.83,-40.35,,,,,3,br-mcom,2026-12-28
+br-3ehjv,1480,ZYL307,23990,BR-MG,Tiradentes,tx,-21.12,-44.18,,,,,3,br-mcom,2026-12-28
+br-ry3hn,1490,ZYH516,23345,BR-BA,Brumado,tx,-14.2,-41.67,,,,,3,br-mcom,2026-12-28
+br-mammr,1490,ZYI446,24104,BR-MT,Comodoro,tx,-13.68,-59.79,,,,,3,br-mcom,2026-12-28
+br-p0w2k,1490,ZYH512,23357,BR-BA,Correntina,tx,-13.35,-44.64,,,,,3,br-mcom,2026-12-28
+br-d70gp,1490,ZYK764,25199,BR-SP,Mauá,tx,-23.63,-46.5,,,,,3,br-mcom,2026-12-28
+br-eja98,1490,ZYK530,25219,BR-SP,Olímpia,tx,-20.73,-48.9,,,,,3,br-mcom,2026-12-28
+br-ymzxe,1490,ZYJ689,24686,BR-RO,Ouro Preto do Oeste,tx,-10.65,-62.28,,,,,3,br-mcom,2026-12-28
+br-p5c00,1490,ZYI449,24136,BR-MT,Paranatinga,tx,-14.44,-54.06,,,,,3,br-mcom,2026-12-28
+br-1506a,1490,ZYH246,23257,BR-AL,Penedo,tx,-10.28,-36.58,,,,,3,br-mcom,2026-12-28
+br-5aza7,1490,ZYL353,23945,BR-MG,Pirapetinga,tx,-21.65,-42.35,,,,,3,br-mcom,2026-12-28
+br-y8p4x,1490,ZYH651,23561,BR-CE,Russas,tx,-4.93,-37.97,,,,,3,br-mcom,2026-12-28
+br-d8n48,1490,ZYK680,25355,BR-SP,Vargem Grande do Sul,tx,-21.87,-46.88,,,,,3,br-mcom,2026-12-28
+br-gg5dn,1500,ZYH615,23473,BR-CE,Baturité,tx,-4.34,-38.88,,,,,3,br-mcom,2026-12-28
+br-5mej6,1500,ZYK384,24767,BR-RS,Estrela,tx,-29.47,-51.97,,,,,3,br-mcom,2026-12-28
+br-vbt1f,1500,ZYK773,25149,BR-SP,Guarulhos,tx,-23.47,-46.4,,,,,3,br-mcom,2026-12-28
+br-v240h,1500,ZYL340,23857,BR-MG,Ilicínea,tx,-20.95,-45.82,,,,,3,br-mcom,2026-12-28
+br-1cpxg,1500,ZYK706,25200,BR-SP,Miguelópolis,tx,-20.17,-48.02,,,,,3,br-mcom,2026-12-28
+br-295ps,1500,ZYH493,23415,BR-BA,Porto Seguro,tx,-16.48,-39.07,,,,,3,br-mcom,2026-12-28
+br-8bhqw,1510,ZYI896,24332,BR-PI,Corrente,tx,-10.44,-45.15,,,,,3,br-mcom,2026-12-28
+br-mqn34,1510,ZYJ326,24413,BR-PR,Céu Azul,tx,-25.13,-53.84,,,,,3,br-mcom,2026-12-28
+br-pg8tb,1510,ZYH770,23668,BR-GO,Goiatuba,tx,-18.02,-49.37,,,,,3,br-mcom,2026-12-28
+br-jmgrd,1510,ZYJ690,24681,BR-RO,Jaru,tx,-10.43,-62.48,,,,,3,br-mcom,2026-12-28
+br-xsccb,1510,ZYN667,25380,BR-TO,Natividade,tx,-11.65,-47.8,,,,,3,br-mcom,2026-12-28
+br-a1k37,1510,ZYH608,23565,BR-CE,São Benedito,tx,-4.04,-40.89,,,,,3,br-mcom,2026-12-28
+br-x17qc,1520,ZYH806,23645,BR-GO,Campos Belos,tx,-13.03,-46.84,,,,,3,br-mcom,2026-12-28
+br-ak57a,1520,ZYH928,23724,BR-MA,Chapadinha,tx,-3.74,-43.35,,,,,3,br-mcom,2026-12-28
+br-d4m04,1520,ZYH797,25370,BR-TO,Cristalândia,tx,-10.59,-49.19,,,,,3,br-mcom,2026-12-28
+br-bjce0,1520,ZYL223,23822,BR-MG,Cássia,tx,-20.58,-46.93,,,,,3,br-mcom,2026-12-28
+br-p169h,1520,ZYK627,25132,BR-SP,Espírito Santo do Pinhal,tx,-22.2,-46.78,,,,,3,br-mcom,2026-12-28
+br-99d9b,1520,ZYH635,23516,BR-CE,Ipu,tx,-4.34,-40.71,,,,,3,br-mcom,2026-12-28
+br-e975f,1520,ZYJ931,25051,BR-SE,Tobias Barreto,tx,-11.17,-38,,,,,3,br-mcom,2026-12-28
+br-bezzy,1520,,25357,BR-SP,Viradouro,tx,-20.87,-48.3,,,,,3,br-mcom,2026-12-28
+br-m3q3g,1520,ZYK760,25359,BR-SP,Votorantim,tx,-23.54,-47.42,,,,,3,br-mcom,2026-12-28
+br-z7nhy,1530,ZYN201,23776,BR-MG,Almenara,tx,-16.18,-40.7,,,,,3,br-mcom,2026-12-28
+br-hwy7v,1530,ZYI444,24099,BR-MT,Campo Novo do Parecis,tx,-13.64,-57.9,,,,,3,br-mcom,2026-12-28
+br-z5as9,1530,ZYH666,23482,BR-CE,Campos Sales,tx,-7.08,-40.39,,,,,3,br-mcom,2026-12-28
+br-nkfs7,1530,ZYK235,24756,BR-RS,Dom Pedrito,tx,-30.97,-54.66,,,,,3,br-mcom,2026-12-28
+br-mcnpg,1530,ZYJ761,24968,BR-SC,Itajaí,tx,-26.92,-48.68,,,,,3,br-mcom,2026-12-28
+br-xhp39,1530,ZYL262,23910,BR-MG,Monte Santo de Minas,tx,-21.18,-46.98,,,,,3,br-mcom,2026-12-28
+br-n0pt2,1530,ZYJ603,24664,BR-RN,Nova Cruz,tx,-6.47,-35.43,,,,,3,br-mcom,2026-12-28
+br-jvmme,1530,ZYJ688,24688,BR-RO,Pimenta Bueno,tx,-11.67,-61.2,,,,,3,br-mcom,2026-12-28
+br-y9pwp,1530,ZYK755,25345,BR-SP,Teodoro Sampaio,tx,-22.49,-52.17,,,,,3,br-mcom,2026-12-28
+br-1jbys,1540,ZYJ611,24652,BR-RN,João Câmara,tx,-5.53,-35.81,,,,,3,br-mcom,2026-12-28
+br-91pfe,1540,ZYH631,23540,BR-CE,Mombaça,tx,-5.74,-39.62,,,,,3,br-mcom,2026-12-28
+br-ef3ad,1540,ZYK282,24837,BR-RS,Quaraí,tx,-30.36,-56.45,,,,,3,br-mcom,2026-12-28
+br-n1h04,1540,ZYK721,25332,BR-SP,Sertãozinho,tx,-21.08,-47.91,,,,,3,br-mcom,2026-12-28
+br-scnz8,1540,ZYH511,23448,BR-BA,Souto Soares,tx,-12.09,-41.65,,,,,3,br-mcom,2026-12-28
+br-ecq9x,1540,ZYI545,24218,BR-PA,São Sebastião da Boa Vista,tx,-1.63,-49.55,,,,,3,br-mcom,2026-12-28
+br-jnsn2,1550,ZYI700,24230,BR-PB,Areia,tx,-6.95,-35.71,,,,,3,br-mcom,2026-12-28
+br-y6hqk,1550,ZYK572,25115,BR-SP,Capivari,tx,-23,-47.51,,,,,3,br-mcom,2026-12-28
+br-xbf9t,1550,ZYK377,24736,BR-RS,Capão do Leão,tx,-31.76,-52.41,,,,,3,br-mcom,2026-12-28
+br-xz681,1550,ZYK501,25168,BR-SP,Itararé,tx,-24.11,-49.33,,,,,3,br-mcom,2026-12-28
+br-2a5wg,1550,ZYH518,23402,BR-BA,Juazeiro,tx,-9.45,-40.49,,,,,3,br-mcom,2026-12-28
+br-xfh0k,1550,ZYL211,23909,BR-MG,Monte Carmelo,tx,-18.73,-47.5,,,,,3,br-mcom,2026-12-28
+br-bpnnp,1550,ZYN617,24068,BR-MS,Nioaque,tx,-21.13,-55.8,,,,,3,br-mcom,2026-12-28
+br-sb0cm,1560,ZYI566,24162,BR-PA,Almeirim,tx,-0.87,-52.52,,,,,3,br-mcom,2026-12-28
+br-c7gzj,1560,ZYH649,23469,BR-CE,Araripe,tx,-7.21,-40.05,,,,,3,br-mcom,2026-12-28
+br-qxcda,1560,ZYJ608,24666,BR-RN,Pau dos Ferros,tx,-6.11,-38.19,,,,,3,br-mcom,2026-12-28
+br-62fht,1560,ZYK725,25236,BR-SP,Pedreira,tx,-22.73,-46.88,,,,,3,br-mcom,2026-12-28
+br-7bh90,1560,ZYH622,23553,BR-CE,Pentecoste,tx,-3.78,-39.26,,,,,3,br-mcom,2026-12-28
+br-gpbhm,1560,ZYJ361,24533,BR-PR,Ribeirão do Pinhal,tx,-23.4,-50.36,,,,,3,br-mcom,2026-12-28
+br-mm3z5,1560,ZYK310,24899,BR-RS,Taquari,tx,-29.78,-51.84,,,,,3,br-mcom,2026-12-28
+br-c7vm1,1560,ZYH903,23770,BR-MA,Vitorino Freire,tx,-4.12,-45.17,,,,,3,br-mcom,2026-12-28
+br-bvafa,1570,ZYL344,23830,BR-MG,Corinto,tx,-18.38,-44.47,,,,,3,br-mcom,2026-12-28
+br-sv45z,1570,ZYN664,25372,BR-TO,Dianópolis,tx,-11.62,-46.8,,,,,3,br-mcom,2026-12-28
+br-0pg81,1570,ZYK358,24778,BR-RS,Gravataí,tx,-29.94,-51.06,,,,,3,br-mcom,2026-12-28
+br-7sqs6,1570,ZYL242,23866,BR-MG,Itajubá,tx,-22.41,-45.44,,,,,3,br-mcom,2026-12-28
+br-3fne8,1570,ZYK648,25286,BR-SP,Santa Rita do Passa Quatro,tx,-21.7,-47.5,,,,,3,br-mcom,2026-12-28
+br-fgkf9,1570,ZYK651,25289,BR-SP,Santo André,tx,-23.64,-46.52,,,,,3,br-mcom,2026-12-28
+br-yjjqa,1570,ZYH621,23567,BR-CE,Senador Pompeu,tx,-5.59,-39.38,,,,,3,br-mcom,2026-12-28
+br-tp6bk,1570,ZYI564,24222,BR-PA,Tailândia,tx,-1.97,-49.7,,,,,3,br-mcom,2026-12-28
+br-8yekr,1580,ZYJ613,24648,BR-RN,Ceará-Mirim,tx,-5.63,-35.38,,,,,3,br-mcom,2026-12-28
+br-kry3q,1580,ZYJ487,24586,BR-RJ,Conceição de Macabu,tx,-22.07,-41.87,,,,,3,br-mcom,2026-12-28
+br-6ghk8,1580,ZYN212,23835,BR-MG,Divino,tx,-20.61,-42.15,,,,,3,br-mcom,2026-12-28
+br-zmgqc,1580,ZYL329,23842,BR-MG,Espinosa,tx,-14.93,-42.82,,,,,3,br-mcom,2026-12-28
+br-1ga7x,1580,ZYI898,24337,BR-PI,Floriano,tx,-6.78,-43.03,,,,,3,br-mcom,2026-12-28
+br-pxw5p,1580,ZYL210,23870,BR-MG,Itapecerica,tx,-20.48,-45.12,,,,,3,br-mcom,2026-12-28
+br-byfgw,1590,ZYJ290,24383,BR-PR,Andirá,tx,-23.04,-50.24,,,,,3,br-mcom,2026-12-28
+br-gt6a9,1590,ZYK212,24712,BR-RS,Bagé,tx,-31.33,-54.1,,,,,3,br-mcom,2026-12-28
+br-0ngkm,1590,ZYJ296,24408,BR-PR,Capitão Leônidas Marques,tx,-25.48,-53.6,,,,,3,br-mcom,2026-12-28
+br-zmzgg,1590,ZYJ376,24419,BR-PR,Clevelândia,tx,-26.4,-52.35,,,,,3,br-mcom,2026-12-28
+br-4d6se,1590,,23891,BR-MG,Lambari,tx,-21.97,-45.37,,,,,3,br-mcom,2026-12-28
+br-sa10s,1590,ZYL368,24000,BR-MG,Ubá,tx,-21.12,-42.94,,,,,3,br-mcom,2026-12-28
+br-gmsg8,1600,ZYK779,25327,BR-SP,São Paulo,tx,-23.5,-46.69,,,,,3,br-mcom,2026-12-28

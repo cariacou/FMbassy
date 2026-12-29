@@ -1,0 +1,13 @@
+FMbassy uses data of many publishers. Each one is a file in data/_sources/ with its address, licence, credit line ("attribution"),
+what its terms say, and how the file was obtained. The data was selected, converted and joined; no publisher endorses it.
+
+Every pack carries the credit lines of the sources it uses, in its table "source", in meta "attribution" and in ATTRIBUTION.txt beside it.
+
+Some sources state no licence ("none-stated"): we found no terms of reuse, or only a general copyright notice, and no sentence against
+reuse. Others allow reuse for non-commercial purposes only ("non-commercial"). Of a few the website's general terms forbid copying its contents
+("terms-forbid"): from those we took single facts only, and remove them on request. All three groups are in the full pack and in the CSV files,
+none is in the pack whose name begins with "fmbassy-open". For commercial use take that one, or build the full one without the last two groups:
+    python tools/build.py --without-licence non-commercial,terms-forbid
+See licences/LICENSE-DATA.md for all groups, docs/REMOVAL.md to have something removed.
+
+The programs are under the MIT licence (LICENSE).

@@ -1,0 +1,11 @@
+code: TR
+name: Turkey
+rds: yes
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: some
+am_level: none
+dab_level: none
+notes: Stations of Istanbul, Ankara and a few other cities from Wikipedia; those whose own page names the frequency are confirmed. Neither the regulator nor TRT publishes a frequency table that could be found.

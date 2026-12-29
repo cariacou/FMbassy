@@ -1,0 +1,21 @@
+code: MX
+name: Mexico
+rds: yes
+fm_total: 2083
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.datos.gob.mx/dataset/infraestructura_estaciones_am_fm
+fm_total_note: FM entries of the regulator's table, counted there; one double entry left out
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 10
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: Every station of the CRT's table; places are town centres, no power
+am_level: complete
+am_as_of: 2026-12-28
+am_basis: Every station of the CRT's table; places are town centres, no power
+dab_level: n/a
+notes: Names are call signs. Coordinates are GeoNames town centres.

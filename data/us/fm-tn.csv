@@ -1,0 +1,547 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-ta3ab,,,,88100,WJIG,767841,US-TN,Bruceton,tx,36.05,-88.20,0.15,,,,3,us-fcc-lms,2026-12-28
+us-zt60h,,,,88100,WUTC,69325,US-TN,Chattanooga,tx,35.21,-85.28,30,,,,3,us-fcc-lms,2026-12-28
+us-avnc9,,,,88100,WAMP,1524,US-TN,Jackson,tx,35.66,-88.86,0.75,,,,3,us-fcc-lms,2026-12-28
+us-80qbn,,,,88100,WRSN,176028,US-TN,Lebanon,tx,36.29,-86.26,0.185,,,,3,us-fcc-lms,2026-12-28
+us-xr6h8,,,,88100,WFSK-FM,21666,US-TN,Nashville,tx,36.17,-86.80,0.7,,,,3,us-fcc-lms,2026-12-28
+us-mfy2s,,,,88100,WAZD,88091,US-TN,Savannah,tx,35.22,-88.24,0.38,,,,3,us-fcc-lms,2026-12-28
+us-ym9ne,,,,88300,WAYQ,83853,US-TN,Clarksville,tx,36.29,-87.31,14,,,,3,us-fcc-lms,2026-12-28
+us-nm6ah,,,,88300,WRCC,176989,US-TN,Dibrell,tx,35.84,-85.78,0.085,,,,3,us-fcc-lms,2026-12-28
+us-9whre,,,,88300,W202BG,88256,US-TN,Dyersburg,tx,36.05,-89.41,0.019,,,,3,us-fcc-lms,2026-12-28
+us-e2e4r,,,,88300,WCQR-FM,53101,US-TN,Kingsport,tx,36.43,-82.14,1.2,,,,3,us-fcc-lms,2026-12-28
+us-av1bp,,,,88300,WYLV,81317,US-TN,Maynardville,tx,36.00,-83.94,2.85,,,,3,us-fcc-lms,2026-12-28
+us-15ke2,,,,88300,WMTS-FM,41998,US-TN,Murfreesboro,tx,35.85,-86.35,0.68,,,,3,us-fcc-lms,2026-12-28
+us-vhz48,,,,88300,WBIA,81729,US-TN,Shelbyville,tx,35.48,-86.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88500,W203AZ,92786,US-TN,Chattanooga,tx,35.13,-85.33,0.01,,,,3,us-fcc-lms,2026-12-28
+us-79jjs,,,,88500,WTTU,65217,US-TN,Cookeville,tx,36.18,-85.51,2,,,,3,us-fcc-lms,2026-12-28
+us-3pge3,,,,88500,WWQS,173912,US-TN,Decatur,tx,35.72,-84.86,6,,,,3,us-fcc-lms,2026-12-28
+us-jrnrx,,,,88500,WVCP,70470,US-TN,Gallatin,tx,36.49,-86.53,1,,,,3,us-fcc-lms,2026-12-28
+us-re67z,,,,88500,WZXX,89511,US-TN,Lawrenceburg,tx,35.20,-87.33,0.03,,,,3,us-fcc-lms,2026-12-28
+us-rfrfn,,,,88500,WQOX,41147,US-TN,Memphis,tx,35.15,-89.82,30,,,,3,us-fcc-lms,2026-12-28
+us-qt0j1,,,,88500,WSDC,90783,US-TN,Sneedville,tx,36.49,-83.22,5,,,,3,us-fcc-lms,2026-12-28
+us-wh75p,,,,88500,WKTH,84363,US-TN,Tullahoma,tx,35.34,-86.18,1.9,,,,3,us-fcc-lms,2026-12-28
+us-x7eww,,,,88700,WIGH,25543,US-TN,Jackson,tx,35.72,-88.60,14,,,,3,us-fcc-lms,2026-12-28
+us-thjv6,,,,88700,WWQK,176955,US-TN,Oak Ridge,tx,36.19,-84.63,4.8,,,,3,us-fcc-lms,2026-12-28
+us-qbc21,,,,88700,WAYM,58421,US-TN,Spring Hill,tx,36.05,-86.83,5,,,,3,us-fcc-lms,2026-12-28
+us-8r72r,,,,88900,WMBW,66021,US-TN,Chattanooga,tx,34.96,-85.38,100,,,,3,us-fcc-lms,2026-12-28
+us-rcdcx,,,,88900,WTAI,93051,US-TN,Union City,tx,36.41,-89.15,0.86,,,,3,us-fcc-lms,2026-12-28
+us-dxkgh,,,,89100,WOFM,22014,US-TN,Alcoa,tx,36.00,-83.94,1.85,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89100,W206BO,122915,US-TN,Dickson,tx,36.10,-87.39,0.019,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,89100,W206BE,121234,US-TN,Johnson City,tx,36.27,-82.34,0.008,,,,3,us-fcc-lms,2026-12-28
+us-awmq5,,,,89100,WOCG,172649,US-TN,Livingston,tx,36.44,-85.41,1.4,,,,3,us-fcc-lms,2026-12-28
+us-yxhjg,,,,89100,WECV,67633,US-TN,Nashville,tx,36.14,-86.75,1,,,,3,us-fcc-lms,2026-12-28
+us-fkf46,,,,89100,WDNX,57955,US-TN,Olive Hill,tx,35.21,-88.06,52,,,,3,us-fcc-lms,2026-12-28
+us-xskae,,,,89300,W207CI,58444,US-TN,Cleveland,tx,35.20,-84.88,0.013,,,,3,us-fcc-lms,2026-12-28
+us-8x19f,,,,89300,WMKW,65986,US-TN,Crossville,tx,35.78,-84.98,0.5,,,,3,us-fcc-lms,2026-12-28
+us-pwn8v,,,,89300,W207CQ,140689,US-TN,Jackson,tx,35.65,-88.79,0.01,,,,3,us-fcc-lms,2026-12-28
+us-2eyhb,,,,89300,WAJJ,93702,US-TN,Mckenzie,tx,36.12,-88.51,0.62,,,,3,us-fcc-lms,2026-12-28
+us-bn4d6,,,,89300,WYPL,13996,US-TN,Memphis,tx,35.47,-90.19,100,,,,3,us-fcc-lms,2026-12-28
+us-f52f7,,,,89500,WHCK,768397,US-TN,Huntsville,tx,36.41,-84.54,0.175,,,,3,us-fcc-lms,2026-12-28
+us-37dvz,,,,89500,WETS-FM,18253,US-TN,Johnson City,tx,36.43,-82.14,12,,,,3,us-fcc-lms,2026-12-28
+us-zvnny,,,,89500,WMOT,41997,US-TN,Murfreesboro,tx,35.85,-86.35,50,,,,3,us-fcc-lms,2026-12-28
+us-30nyy,,,,89700,WYBK,65216,US-TN,Chattanooga,tx,35.17,-85.32,100,,,,3,us-fcc-lms,2026-12-28
+us-nx5sq,,,,89700,WAWI,81646,US-TN,Lawrenceburg,tx,35.27,-87.32,6,,,,3,us-fcc-lms,2026-12-28
+us-56bed,,,,89700,WAUV,81643,US-TN,Ripley,tx,35.78,-89.47,6.4,,,,3,us-fcc-lms,2026-12-28
+us-s45p1,,,,89900,WDVX,14724,US-TN,Clinton,tx,36.20,-84.23,1,,,,3,us-fcc-lms,2026-12-28
+us-qzby3,,,,89900,WRIM,176039,US-TN,Cookeville,tx,36.14,-85.41,27.5,,,,3,us-fcc-lms,2026-12-28
+us-7x1b3,,,,89900,WZTN,177227,US-TN,Cornersville,tx,35.33,-86.88,3.6,,,,3,us-fcc-lms,2026-12-28
+us-csc1d,,,,89900,W210CD,64258,US-TN,Hendersonville,tx,36.27,-86.80,0.01,,,,3,us-fcc-lms,2026-12-28
+us-2q7td,,,,89900,W210BR,123363,US-TN,Kingsport,tx,36.53,-82.59,0.01,,,,3,us-fcc-lms,2026-12-28
+us-zkrsn,,,,89900,WEVL,61272,US-TN,Memphis,tx,35.14,-89.81,4.8,,,,3,us-fcc-lms,2026-12-28
+us-xskae,,,,89900,WAYW,91932,US-TN,New Johnsonville,tx,36.04,-87.95,0.5,,,,3,us-fcc-lms,2026-12-28
+us-9whre,,,,89900,W210BO,89005,US-TN,Tullahoma,tx,35.38,-86.22,0.027,,,,3,us-fcc-lms,2026-12-28
+us-5dnab,,,,90100,WKNP,41885,US-TN,Jackson,tx,35.65,-88.83,18,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,90100,W211CD,43700,US-TN,Johnson City,tx,36.43,-82.14,0.01,,,,3,us-fcc-lms,2026-12-28
+us-63xte,,,,90100,WKTS,91391,US-TN,Kingston,tx,35.77,-84.58,0.055,,,,3,us-fcc-lms,2026-12-28
+us-yzqbk,,,,90100,WZYZ,92532,US-TN,Spencer,tx,35.73,-85.46,0.03,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,90100,W211BG,92753,US-TN,Walden,tx,35.13,-85.33,0.01,,,,3,us-fcc-lms,2026-12-28
+us-h11ss,,,,90300,WCSK,34914,US-TN,Kingsport,tx,36.53,-82.59,0.195,,,,3,us-fcc-lms,2026-12-28
+us-w4xjm,,,,90300,WUTK-FM,69329,US-TN,Knoxville,tx,35.95,-83.93,2.4,,,,3,us-fcc-lms,2026-12-28
+us-zvec0,,,,90300,WUTM,66572,US-TN,Martin,tx,36.34,-88.86,0.175,,,,3,us-fcc-lms,2026-12-28
+us-nbypk,,,,90300,WPLN-FM,53821,US-TN,Nashville,tx,36.04,-86.85,48,,,,3,us-fcc-lms,2026-12-28
+us-9azy6,,,,90300,WWQW,174041,US-TN,Wartburg,tx,36.19,-84.63,0.12,,,,3,us-fcc-lms,2026-12-28
+us-gw2n0,,,,90500,WSMC-FM,61269,US-TN,Collegedale,tx,35.26,-85.23,100,,,,3,us-fcc-lms,2026-12-28
+us-xskae,,,,90500,W213BT,64257,US-TN,Cookeville,tx,36.13,-85.46,0.01,,,,3,us-fcc-lms,2026-12-28
+us-kf0ed,,,,90500,WUMC,82695,US-TN,Elizabethton,tx,36.30,-82.29,0.5,,,,3,us-fcc-lms,2026-12-28
+us-apcnm,,,,90500,WXKV,93338,US-TN,Selmer,tx,35.18,-88.56,20,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90700,W214BQ,93256,US-TN,Brentwood,tx,36.14,-86.87,0.01,,,,3,us-fcc-lms,2026-12-28
+us-7my2j,,,,90700,WZKV,41886,US-TN,Dyersburg,tx,36.10,-89.49,100,,,,3,us-fcc-lms,2026-12-28
+us-ewrsk,,,,90700,WAUO,82543,US-TN,Hohenwald,tx,35.50,-87.45,25,,,,3,us-fcc-lms,2026-12-28
+us-fwxyw,,,,90700,WGSN,84765,US-TN,Newport,tx,35.91,-83.30,1,,,,3,us-fcc-lms,2026-12-28
+us-xskae,,,,90900,W215BH,94111,US-TN,Chattanooga,tx,35.01,-85.34,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sf1pm,,,,90900,WWOG,60780,US-TN,Cookeville,tx,36.18,-85.37,40,,,,3,us-fcc-lms,2026-12-28
+us-vt9nd,,,,90900,WPRH,93121,US-TN,Paris,tx,36.26,-88.19,5.4,,,,3,us-fcc-lms,2026-12-28
+us-jm9qw,,,,91100,WTSE,93012,US-TN,Benton,tx,35.32,-84.30,8.5,,,,3,us-fcc-lms,2026-12-28
+us-a2tex,,,,91100,WKCS,22901,US-TN,Knoxville,tx,35.99,-83.92,0.5,,,,3,us-fcc-lms,2026-12-28
+us-qnk6c,,,,91100,WKNO-FM,41887,US-TN,Memphis,tx,35.15,-89.82,100,,,,3,us-fcc-lms,2026-12-28
+us-jqcq1,,,,91100,WNXP,69816,US-TN,Nashville,tx,36.14,-86.87,10,,,,3,us-fcc-lms,2026-12-28
+us-htwhx,,,,91100,WZTH,172987,US-TN,Tusculum,tx,36.10,-82.94,17,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,91300,W217CD,65970,US-TN,Dyersburg,tx,36.06,-89.44,0.027,,,,3,us-fcc-lms,2026-12-28
+us-kgdkz,,,,91300,WLMU,37551,US-TN,Harrogate,tx,36.56,-83.66,3,,,,3,us-fcc-lms,2026-12-28
+us-9aa5n,,,,91300,WCPI,70895,US-TN,Mcminnville,tx,35.66,-85.75,1.6,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,91300,W217BG,122254,US-TN,Pikeville,tx,35.58,-85.13,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rvpty,,,,91500,WHCB,2460,US-TN,Bristol,tx,36.43,-82.13,1.5,,,,3,us-fcc-lms,2026-12-28
+us-g4gdw,,,,91500,WNRZ,67638,US-TN,Dickson,tx,36.01,-87.51,13,,,,3,us-fcc-lms,2026-12-28
+us-df69b,,,,91500,WFHU,22547,US-TN,Henderson,tx,35.46,-88.68,10.5,,,,3,us-fcc-lms,2026-12-28
+us-ywwt2,,,,91500,WFMQ,14728,US-TN,Lebanon,tx,36.20,-86.30,0.5,,,,3,us-fcc-lms,2026-12-28
+us-51bym,,,,91500,WPDQ,172966,US-TN,Portland,tx,36.58,-86.50,1.6,,,,3,us-fcc-lms,2026-12-28
+us-en2an,,,,91500,WJBP,10670,US-TN,Red Bank,tx,34.94,-85.30,11,,,,3,us-fcc-lms,2026-12-28
+us-zca0b,,,,91500,WEYM,94201,US-TN,Tullahoma,tx,35.40,-86.14,1.55,,,,3,us-fcc-lms,2026-12-28
+us-4kpbw,,,,91700,WHRS,66292,US-TN,Cookeville,tx,36.14,-85.47,0.5,,,,3,us-fcc-lms,2026-12-28
+us-0gcd1,,,,91700,WYXR,66625,US-TN,Memphis,tx,35.15,-89.86,25,,,,3,us-fcc-lms,2026-12-28
+us-kpw9g,,,,91700,WFCM-FM,66111,US-TN,Murfreesboro,tx,35.80,-86.62,2.5,,,,3,us-fcc-lms,2026-12-28
+us-930ee,,,,91900,WTCS-LP,194668,US-TN,Chattanooga,tx,35.00,-85.28,0.1,,,,3,us-fcc-lms,2026-12-28
+us-5hmen,,,,91900,WAPX-FM,3346,US-TN,Clarksville,tx,36.54,-87.36,6,,,,3,us-fcc-lms,2026-12-28
+us-9whre,,,,91900,W220EE,89820,US-TN,Columbia,tx,35.62,-87.04,0.027,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91900,W220CC,89016,US-TN,Johnsonville,tx,36.04,-87.95,0.013,,,,3,us-fcc-lms,2026-12-28
+us-ka545,,,,91900,WUOT,69161,US-TN,Knoxville,tx,36.01,-83.94,91,,,,3,us-fcc-lms,2026-12-28
+us-fba6t,,,,91900,WGBQ,171691,US-TN,Lynchburg,tx,35.28,-86.36,0.9,,,,3,us-fcc-lms,2026-12-28
+us-tmfap,,,,92100,W221EC,200495,US-TN,Bristol,tx,36.57,-82.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nnzzv,,,,92100,WQQK,52521,US-TN,Goodlettsville,tx,36.30,-86.75,3.5,,,,3,us-fcc-lms,2026-12-28
+us-t2p89,,,,92100,W221ED,200902,US-TN,Mcminnville,tx,35.67,-85.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wvmej,,,,92100,W221CR,143750,US-TN,Memphis,tx,35.15,-89.82,0.099,,,,3,us-fcc-lms,2026-12-28
+us-r7y9w,,,,92100,WEUZ,7053,US-TN,Minor Hill,tx,35.12,-87.19,2.6,,,,3,us-fcc-lms,2026-12-28
+us-btcrs,,,,92300,W222BZ,147653,US-TN,Bluhmtown,tx,35.85,-86.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r4xwt,,,,92300,WDEF-FM,57827,US-TN,Chattanooga,tx,35.13,-85.32,18,,,,3,us-fcc-lms,2026-12-28
+us-g6fhs,,,,92300,W222AG,78833,US-TN,Johnson City,tx,36.27,-82.34,0.021,,,,3,us-fcc-lms,2026-12-28
+us-rq478,,,,92300,W222BA,144172,US-TN,Karns,tx,36.00,-83.94,0.17,,,,3,us-fcc-lms,2026-12-28
+us-a4x0n,,,,92300,WHHG,50125,US-TN,Milan,tx,35.90,-88.78,100,,,,3,us-fcc-lms,2026-12-28
+us-fehy9,,,,92300,W222AN,157122,US-TN,Newport,tx,36.00,-83.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-13smy,,,,92500,W223BV,155247,US-TN,Brentwood,tx,36.26,-86.79,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2bq5t,,,,92500,WSAB-LP,135001,US-TN,Jamestown,tx,36.41,-84.93,0.01,,,,3,us-fcc-lms,2026-12-28
+us-h1x9q,,,,92500,W223CY,200361,US-TN,Lewisburg,tx,35.45,-86.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-baf27,,,,92500,W223DM,139539,US-TN,Sevierville,tx,35.81,-83.67,0.09,,,,3,us-fcc-lms,2026-12-28
+us-6php7,,,,92700,W224AZ,151761,US-TN,Chattanooga,tx,35.14,-85.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rx5d9,,,,92700,W224DR,200099,US-TN,Greenfield,tx,36.16,-88.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ycmm5,,,,92700,WIJV,70637,US-TN,Harriman,tx,35.93,-84.57,2.65,,,,3,us-fcc-lms,2026-12-28
+us-7m7na,,,,92700,W224DM,200952,US-TN,Sparta,tx,35.95,-85.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t0mhk,,,,92700,W224EC,201998,US-TN,Waynesboro,tx,35.17,-87.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z6d89,,,,92900,WMFS-FM,4653,US-TN,Bartlett,tx,35.17,-89.94,6,,,,3,us-fcc-lms,2026-12-28
+us-3vby8,,,,92900,WFHG-FM,36982,US-TN,Bluff City,tx,36.27,-82.34,7.6,,,,3,us-fcc-lms,2026-12-28
+us-tac45,,,,92900,WJXA,61035,US-TN,Nashville,tx,36.12,-86.97,100,,,,3,us-fcc-lms,2026-12-28
+us-qz4jp,,,,93100,WTJS,24609,US-TN,Alamo,tx,35.73,-89.06,14,,,,3,us-fcc-lms,2026-12-28
+us-tzthg,,,,93100,WSAA,63493,US-TN,Benton,tx,35.13,-84.79,4.8,,,,3,us-fcc-lms,2026-12-28
+us-fpq6n,,,,93100,WNOX,29741,US-TN,Karns,tx,35.98,-84.11,2.65,,,,3,us-fcc-lms,2026-12-28
+us-mxa5x,,,,93100,W226AF,53666,US-TN,Loretto,tx,35.09,-87.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3g0yk,,,,93100,WMTN-LP,135206,US-TN,Sewanee,tx,35.22,-85.89,0.003,,,,3,us-fcc-lms,2026-12-28
+us-t3tga,,,,93300,W227EC,87687,US-TN,Cookeville,tx,36.18,-85.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6fy87,,,,93300,W227DM,200723,US-TN,Dunlap,tx,35.36,-85.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zsjta,,,,93300,W227DQ,201654,US-TN,Lakeland,tx,35.31,-89.92,0.14,,,,3,us-fcc-lms,2026-12-28
+us-bgy9f,,,,93300,W227DH,59720,US-TN,Morristown,tx,36.23,-83.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4x6pv,,,,93300,W227DC,146836,US-TN,Nashville,tx,36.14,-86.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4ggfw,,,,93300,W227EB,200350,US-TN,Rockwood,tx,35.93,-84.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7avkw,,,,93500,KWUS-LP,193011,US-TN,Clarksville,tx,36.57,-87.38,0.068,,,,3,us-fcc-lms,2026-12-28
+us-jj2sz,,,,93500,WKBQ,57886,US-TN,Covington,tx,35.59,-89.64,6,,,,3,us-fcc-lms,2026-12-28
+us-s3mvs,,,,93500,WMPZ,60659,US-TN,Harrison,tx,35.13,-85.29,6,,,,3,us-fcc-lms,2026-12-28
+us-cpjjf,,,,93500,WKZX-FM,73210,US-TN,Lenoir City,tx,35.77,-84.28,2,,,,3,us-fcc-lms,2026-12-28
+us-3n2wy,,,,93500,WMDA-LP,195039,US-TN,Memphis,tx,35.06,-90.01,0.1,,,,3,us-fcc-lms,2026-12-28
+us-x87ar,,,,93500,WRHW-LP,195426,US-TN,Murfreesboro,tx,35.79,-86.37,0.1,,,,3,us-fcc-lms,2026-12-28
+us-yq5kx,,,,93500,WKWX,65212,US-TN,Savannah,tx,35.22,-88.03,25,,,,3,us-fcc-lms,2026-12-28
+us-ygzbw,,,,93500,W228DG,153485,US-TN,Waverly,tx,36.09,-87.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-22hpa,,,,93700,WTKB-FM,5299,US-TN,Atwood,tx,36.01,-88.64,15,,,,3,us-fcc-lms,2026-12-28
+us-1gmmp,,,,93700,WBXE,31426,US-TN,Baxter,tx,36.18,-85.41,7.2,,,,3,us-fcc-lms,2026-12-28
+us-e2e4r,,,,93700,W229BA,140573,US-TN,Greeneville,tx,36.17,-82.83,0.01,,,,3,us-fcc-lms,2026-12-28
+us-b52fd,,,,93700,W230CV,201604,US-TN,Hartsville,tx,36.39,-86.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zc985,,,,93700,W229DH,201655,US-TN,Johnson City,tx,36.33,-82.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s2rcq,,,,93700,WFRW,18714,US-TN,Kingston Springs,tx,36.14,-86.98,1.15,,,,3,us-fcc-lms,2026-12-28
+us-a3nje,,,,93700,W229DO,144875,US-TN,Knoxville,tx,36.01,-83.94,0.009,,,,3,us-fcc-lms,2026-12-28
+us-xy1k7,,,,93700,W229AK,138957,US-TN,Lafollette,tx,36.39,-84.09,0.019,,,,3,us-fcc-lms,2026-12-28
+us-efywz,,,,93700,W229CT,138455,US-TN,Memphis,tx,35.17,-89.85,0.099,,,,3,us-fcc-lms,2026-12-28
+us-yw4vr,,,,93700,W229DP,200434,US-TN,Pulaski,tx,35.21,-87.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1zb2z,,,,93700,W229DA,200874,US-TN,Tazewell,tx,36.45,-83.57,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zvnny,,,,93900,W230BX,145252,US-TN,Columbia,tx,35.62,-87.04,0.038,,,,3,us-fcc-lms,2026-12-28
+us-yxhjg,,,,93900,W230AD,67635,US-TN,Gallatin,tx,36.47,-86.47,0.1,,,,3,us-fcc-lms,2026-12-28
+us-s45p1,,,,93900,W230BR,11058,US-TN,Gatlinburg,tx,35.70,-83.57,0.01,,,,3,us-fcc-lms,2026-12-28
+us-qb3b0,,,,93900,WQMT,70782,US-TN,Hopewell,tx,35.16,-84.85,3.5,,,,3,us-fcc-lms,2026-12-28
+us-afr20,,,,93900,W230DC,202398,US-TN,La Follette,tx,36.12,-84.02,0.025,,,,3,us-fcc-lms,2026-12-28
+us-zxfwc,,,,93900,W230DM,200943,US-TN,Loudon,tx,35.73,-84.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-km66b,,,,93900,WDUC,183375,US-TN,Lynchburg,tx,35.38,-86.36,4.1,,,,3,us-fcc-lms,2026-12-28
+us-d8s9s,,,,93900,WWGM,71358,US-TN,Selmer,tx,35.17,-88.60,6,,,,3,us-fcc-lms,2026-12-28
+us-np7xg,,,,94100,W231DG,142617,US-TN,Cookeville,tx,36.18,-85.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-n4bpc,,,,94100,W231BU,140692,US-TN,East Union,tx,35.65,-88.83,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b50e3,,,,94100,WKVF,2686,US-TN,Germantown,tx,34.99,-89.86,50,,,,3,us-fcc-lms,2026-12-28
+us-h435q,,,,94100,W231DY,203271,US-TN,Kingston,tx,35.86,-84.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rke57,,,,94100,WMXK,48752,US-TN,Morristown,tx,36.23,-83.33,1,,,,3,us-fcc-lms,2026-12-28
+us-0mxes,,,,94100,WLZK,4806,US-TN,Paris,tx,36.38,-88.16,10.5,,,,3,us-fcc-lms,2026-12-28
+us-32s6w,,,,94300,WTJF-FM,20390,US-TN,Dyer,tx,36.10,-89.08,6,,,,3,us-fcc-lms,2026-12-28
+us-1zvq1,,,,94300,W232BP,158040,US-TN,Kingsport,tx,36.53,-82.59,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dyn2e,,,,94300,WJJM-FM,40477,US-TN,Lewisburg,tx,35.45,-86.78,6,,,,3,us-fcc-lms,2026-12-28
+us-v2ycp,,,,94300,WNFZ,31837,US-TN,Powell,tx,35.97,-84.07,2.95,,,,3,us-fcc-lms,2026-12-28
+us-hycsg,,,,94300,WJTT,6752,US-TN,Red Bank,tx,35.13,-85.29,4.7,,,,3,us-fcc-lms,2026-12-28
+us-ypma7,,,,94500,W233CI,145157,US-TN,Athens,tx,35.46,-84.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nx0wq,,,,94500,WHPY-FM,50126,US-TN,Bellevue,tx,36.08,-87.03,6,,,,3,us-fcc-lms,2026-12-28
+us-2z5rz,,,,94500,W233BN,148120,US-TN,Cowan,tx,35.16,-86.03,0.055,,,,3,us-fcc-lms,2026-12-28
+us-42c2v,,,,94500,W233BP,138953,US-TN,Rogersville,tx,36.42,-82.98,0.25,,,,3,us-fcc-lms,2026-12-28
+us-04gat,,,,94700,WOJG,31865,US-TN,Bolivar,tx,35.26,-88.99,6,,,,3,us-fcc-lms,2026-12-28
+us-kz9w0,,,,94700,W234CZ,200391,US-TN,Chattanooga,tx,35.13,-85.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-engjx,,,,94700,WGSQ,13819,US-TN,Cookeville,tx,36.22,-85.36,100,,,,3,us-fcc-lms,2026-12-28
+us-zvnny,,,,94700,W234CD,145034,US-TN,Hollywood,tx,35.49,-87.03,0.01,,,,3,us-fcc-lms,2026-12-28
+us-j1jav,,,,94700,W234CU,153535,US-TN,Knoxville,tx,36.00,-83.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fkf46,,,,94700,W234AW,141167,US-TN,Pulaski,tx,35.17,-87.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g95z4,,,,94900,W236DC,156098,US-TN,Athens,tx,35.46,-84.60,0.17,,,,3,us-fcc-lms,2026-12-28
+us-yj9jp,,,,94900,WWAI,859,US-TN,Bartlett,tx,35.15,-89.82,2.9,,,,3,us-fcc-lms,2026-12-28
+us-kz9w0,,,,94900,W235AO,148230,US-TN,Chattanooga,tx,34.99,-85.32,0.099,,,,3,us-fcc-lms,2026-12-28
+us-rndes,,,,94900,WGIC-LP,194382,US-TN,Clarksville,tx,36.53,-87.35,0.09,,,,3,us-fcc-lms,2026-12-28
+us-37xew,,,,94900,WTNE-LP,196481,US-TN,Cleveland,tx,35.20,-84.88,0.075,,,,3,us-fcc-lms,2026-12-28
+us-cpx55,,,,94900,WMSR-FM,50128,US-TN,Collinwood,tx,35.03,-87.79,7.7,,,,3,us-fcc-lms,2026-12-28
+us-1bneq,,,,94900,WAEZ,54601,US-TN,Greeneville,tx,36.08,-82.69,100,,,,3,us-fcc-lms,2026-12-28
+us-2g692,,,,94900,WJCR-LP,135232,US-TN,Jasper,tx,35.04,-85.61,0.1,,,,3,us-fcc-lms,2026-12-28
+us-4cm3m,,,,94900,W235BW,142861,US-TN,Nashville,tx,36.14,-86.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ac4j1,,,,95100,WCDZ,67055,US-TN,Dresden,tx,36.26,-88.67,25,,,,3,us-fcc-lms,2026-12-28
+us-vz3k5,,,,95100,W236DA,157012,US-TN,Lenoir City,tx,35.79,-84.30,0.09,,,,3,us-fcc-lms,2026-12-28
+us-b5bnh,,,,95100,W236CI,141270,US-TN,Murfreesboro,tx,35.85,-86.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-q8c8y,,,,95300,WTBG,66659,US-TN,Brownsville,tx,35.61,-89.24,5,,,,3,us-fcc-lms,2026-12-28
+us-zvnny,,,,95300,W237DY,144990,US-TN,Chestnut Ridge,tx,35.36,-86.52,0.01,,,,3,us-fcc-lms,2026-12-28
+us-wthzt,,,,95300,WYFC,5153,US-TN,Clinton,tx,36.07,-84.02,1.45,,,,3,us-fcc-lms,2026-12-28
+us-2z5rz,,,,95300,W237DT,148088,US-TN,Estill Springs,tx,35.28,-86.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1bneq,,,,95300,W237DV,138394,US-TN,Kingsport,tx,36.53,-82.59,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ftev0,,,,95300,WALV-FM,66956,US-TN,Ooltewah,tx,35.13,-85.33,3.4,,,,3,us-fcc-lms,2026-12-28
+us-bsrmt,,,,95500,W238CW,200255,US-TN,Etowah,tx,35.32,-84.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1tae1,,,,95500,W238DC,202062,US-TN,Greeneville,tx,36.17,-82.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b489n,,,,95500,WSM-FM,74065,US-TN,Nashville,tx,36.14,-86.87,31.3,,,,3,us-fcc-lms,2026-12-28
+us-qd4ka,,,,95500,WORB-LP,783613,US-TN,Newport,tx,35.96,-83.20,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1mv71,,,,95500,W238CU,201134,US-TN,Union City,tx,36.43,-89.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7cpfg,,,,95500,W238CP,157856,US-TN,Wartburg,tx,36.19,-84.63,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qg3hd,,,,95700,WAYB-FM,71148,US-TN,Graysville,tx,35.48,-85.13,6,,,,3,us-fcc-lms,2026-12-28
+us-4f48w,,,,95700,WFKX,73392,US-TN,Henderson,tx,35.50,-88.71,6,,,,3,us-fcc-lms,2026-12-28
+us-0rt95,,,,95700,W239CO,201241,US-TN,Lookout Mountain,tx,35.01,-85.34,0.099,,,,3,us-fcc-lms,2026-12-28
+us-k940n,,,,95700,WDKW,23332,US-TN,Maryville,tx,35.83,-84.04,6,,,,3,us-fcc-lms,2026-12-28
+us-r8jsv,,,,95700,W239AE,87435,US-TN,Winchester,tx,35.10,-86.12,0.01,,,,3,us-fcc-lms,2026-12-28
+us-r1eeq,,,,95900,W240CA,140709,US-TN,Brentwood,tx,36.27,-86.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gvenh,,,,95900,WRJB,69768,US-TN,Camden,tx,36.06,-88.10,6,,,,3,us-fcc-lms,2026-12-28
+us-3r3jk,,,,95900,WRZK,47076,US-TN,Colonial Heights,tx,36.53,-82.59,3.5,,,,3,us-fcc-lms,2026-12-28
+us-teehn,,,,95900,W240DT,201188,US-TN,La Follette,tx,36.35,-84.09,0.21,,,,3,us-fcc-lms,2026-12-28
+us-74qva,,,,95900,WLQK,73212,US-TN,Livingston,tx,36.27,-85.59,27,,,,3,us-fcc-lms,2026-12-28
+us-ncrrq,,,,95900,W240EF,200596,US-TN,Shelbyville,tx,35.38,-86.36,0.25,,,,3,us-fcc-lms,2026-12-28
+us-d3th4,,,,96100,W241BV,140189,US-TN,Jackson,tx,35.64,-88.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-89afd,,,,96100,WLNT-LP,133392,US-TN,Loudon,tx,35.74,-84.36,0.025,,,,3,us-fcc-lms,2026-12-28
+us-rx5d9,,,,96100,W241BE,141075,US-TN,Martin,tx,36.26,-88.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zva50,,,,96300,W242CQ,143038,US-TN,Colonial Heights,tx,36.43,-82.13,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w5x7x,,,,96300,W242DH,148738,US-TN,Crossville,tx,35.95,-85.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ybpd0,,,,96300,W242CF,146950,US-TN,Memphis,tx,35.21,-89.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5qnq0,,,,96300,WCJK,61053,US-TN,Murfreesboro,tx,36.09,-86.44,39,,,,3,us-fcc-lms,2026-12-28
+us-qrc2f,,,,96300,W242AS,145181,US-TN,Paris,tx,36.33,-88.27,0.013,,,,3,us-fcc-lms,2026-12-28
+us-s1p5p,,,,96300,WJBZ-FM,59808,US-TN,Seymour,tx,35.94,-83.70,2.9,,,,3,us-fcc-lms,2026-12-28
+us-y9rjb,,,,96500,WDOD-FM,71351,US-TN,Chattanooga,tx,35.16,-85.32,100,,,,3,us-fcc-lms,2026-12-28
+us-ky5n1,,,,96500,WIGS-LP,194015,US-TN,Jellico,tx,36.57,-84.14,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rdazw,,,,96500,WBFG,85424,US-TN,Parker's Crossroads,tx,35.79,-88.39,6,,,,3,us-fcc-lms,2026-12-28
+us-dmcce,,,,96700,WMOD,71647,US-TN,Bolivar,tx,35.25,-88.89,3,,,,3,us-fcc-lms,2026-12-28
+us-hnskh,,,,96700,WNKX-FM,27138,US-TN,Centerville,tx,35.83,-87.57,6,,,,3,us-fcc-lms,2026-12-28
+us-31svn,,,,96700,WMYL,30610,US-TN,Halls Crossroads,tx,36.07,-84.02,2.8,,,,3,us-fcc-lms,2026-12-28
+us-1f01p,,,,96700,W244BY,140011,US-TN,Memphis,tx,35.15,-89.82,0.099,,,,3,us-fcc-lms,2026-12-28
+us-rfqkz,,,,96700,W244CW,158603,US-TN,Murfreesboro,tx,35.98,-86.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z9zra,,,,96700,W244EK,150874,US-TN,White Bluff,tx,36.15,-86.83,0.099,,,,3,us-fcc-lms,2026-12-28
+us-cp09j,,,,96900,WUCH,57190,US-TN,Algood,tx,36.18,-85.41,1.5,,,,3,us-fcc-lms,2026-12-28
+us-q4jf4,,,,96900,W245DZ,138251,US-TN,Cleveland,tx,35.23,-84.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-j3hy8,,,,96900,WJNU-LP,134263,US-TN,Cookeville,tx,36.20,-85.46,0.1,,,,3,us-fcc-lms,2026-12-28
+us-apcnm,,,,96900,W245AR,140022,US-TN,Jackson,tx,35.65,-88.79,0.013,,,,3,us-fcc-lms,2026-12-28
+us-p1gc5,,,,97100,WLVU,26689,US-TN,Belle Meade,tx,36.30,-86.75,23,,,,3,us-fcc-lms,2026-12-28
+us-yxx7h,,,,97100,W246DH,155941,US-TN,Knoxville,tx,36.01,-83.94,0.1,,,,3,us-fcc-lms,2026-12-28
+us-5jcvy,,,,97100,WEOZ-LP,194003,US-TN,Loudon,tx,35.74,-84.36,0.029,,,,3,us-fcc-lms,2026-12-28
+us-ytspv,,,,97100,WHRK,54916,US-TN,Memphis,tx,35.22,-90.04,11,,,,3,us-fcc-lms,2026-12-28
+us-5dz21,,,,97300,WENV-LP,134993,US-TN,Gainesboro,tx,36.28,-85.81,0.028,,,,3,us-fcc-lms,2026-12-28
+us-s7mta,,,,97300,W247CH,144416,US-TN,Kingsport,tx,36.43,-82.13,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nwath,,,,97300,WKJQ-FM,12001,US-TN,Parsons,tx,35.66,-88.07,6,,,,3,us-fcc-lms,2026-12-28
+us-sa0y7,,,,97300,WUUQ,40469,US-TN,South Pittsburg,tx,35.04,-85.68,16,,,,3,us-fcc-lms,2026-12-28
+us-v98r5,,,,97300,WTNV,165320,US-TN,Tiptonville,tx,36.27,-89.32,1.9,,,,3,us-fcc-lms,2026-12-28
+us-zscjx,,,,97500,WJXB-FM,61040,US-TN,Knoxville,tx,36.01,-83.93,100,,,,3,us-fcc-lms,2026-12-28
+us-hw8jb,,,,97500,W248CX,200586,US-TN,Lafayette,tx,36.54,-86.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g0yrs,,,,97500,WLLX,53664,US-TN,Lawrenceburg,tx,35.23,-87.07,42,,,,3,us-fcc-lms,2026-12-28
+us-dy9b6,,,,97500,W248BM,140645,US-TN,Murfreesboro,tx,35.85,-86.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-007e9,,,,97500,W248BQ,155291,US-TN,Nashville,tx,36.18,-86.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-st0hf,,,,97500,W248BK,153039,US-TN,Paris,tx,36.31,-88.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yaar6,,,,97700,W249DA,140660,US-TN,Crossville,tx,35.95,-85.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jpzs1,,,,97700,W249AH,27499,US-TN,Johnson City,tx,36.43,-82.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6fd0c,,,,97700,W249BR,154819,US-TN,Lookout Mountain,tx,35.00,-85.34,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2sv1e,,,,97700,W249DQ,200897,US-TN,Mcminnville,tx,35.67,-85.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b11nn,,,,97700,W249BN,139990,US-TN,Memphis,tx,35.21,-89.82,0.22,,,,3,us-fcc-lms,2026-12-28
+us-fzkzq,,,,97700,WYJJ,54899,US-TN,Trenton,tx,35.93,-88.93,34,,,,3,us-fcc-lms,2026-12-28
+us-d6dyr,,,,97900,WOWE,762510,US-TN,Delano,tx,35.19,-84.56,0.125,,,,3,us-fcc-lms,2026-12-28
+us-snkp9,,,,97900,WOFB-LP,194474,US-TN,Greeneville,tx,36.17,-82.81,0.029,,,,3,us-fcc-lms,2026-12-28
+us-efspx,,,,97900,WLHR-LP,133983,US-TN,Maryville,tx,35.77,-83.93,0.1,,,,3,us-fcc-lms,2026-12-28
+us-h7gcj,,,,97900,WSIX-FM,59815,US-TN,Nashville,tx,36.05,-86.83,15.5,,,,3,us-fcc-lms,2026-12-28
+us-aedqx,,,,97900,W250BR,154740,US-TN,Newport,tx,35.97,-83.21,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wtm2v,,,,98100,W251CJ,27506,US-TN,Bristol,tx,36.43,-82.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9rhz5,,,,98100,W251CO,201419,US-TN,Jamestown,tx,36.43,-84.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4zt9b,,,,98100,W251BR,156661,US-TN,Knoxville,tx,36.00,-83.95,0.01,,,,3,us-fcc-lms,2026-12-28
+us-0w4pp,,,,98100,WXMX,35399,US-TN,Millington,tx,35.47,-90.19,100,,,,3,us-fcc-lms,2026-12-28
+us-69zzk,,,,98100,WLND,72371,US-TN,Signal Mountain,tx,35.09,-85.36,1,,,,3,us-fcc-lms,2026-12-28
+us-6v5j1,,,,98300,WJQJ-LP,195270,US-TN,Gatlinburg,tx,35.78,-83.39,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ck2cp,,,,98300,W252DU,200808,US-TN,Lebanon,tx,36.21,-86.27,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6k05c,,,,98300,W252CM,139698,US-TN,Nashville,tx,36.04,-86.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g5gxc,,,,98300,WMTY-FM,39378,US-TN,Sweetwater,tx,35.61,-84.46,6,,,,3,us-fcc-lms,2026-12-28
+us-qzctw,,,,98500,W253BO,140306,US-TN,Collegedale,tx,35.05,-85.06,0.01,,,,3,us-fcc-lms,2026-12-28
+us-r1zyg,,,,98500,WKSW,72329,US-TN,Cookeville,tx,36.14,-85.47,50,,,,3,us-fcc-lms,2026-12-28
+us-npeqr,,,,98500,W253CX,202987,US-TN,Fayetteville,tx,35.13,-86.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s3e45,,,,98500,WTFM,27489,US-TN,Kingsport,tx,36.53,-82.59,7,,,,3,us-fcc-lms,2026-12-28
+us-vmy2p,,,,98500,W253DF,202962,US-TN,Memphis,tx,35.21,-89.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-eb7mf,,,,98700,W254DB,156865,US-TN,Chattanooga,tx,35.13,-85.33,0.099,,,,3,us-fcc-lms,2026-12-28
+us-n073g,,,,98700,WLCD-LP,134022,US-TN,Jackson,tx,35.61,-88.82,0.1,,,,3,us-fcc-lms,2026-12-28
+us-j7nn3,,,,98700,W254CK,88416,US-TN,Nashville,tx,36.27,-86.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2qb7d,,,,98700,WOKI,10457,US-TN,Oliver Springs,tx,36.11,-84.07,0.7,,,,3,us-fcc-lms,2026-12-28
+us-5n658,,,,98700,W254DW,201687,US-TN,Shelbyville,tx,35.62,-86.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2124r,,,,98900,W255DB,140578,US-TN,Bristol,tx,36.43,-82.14,0.099,,,,3,us-fcc-lms,2026-12-28
+us-ptsbx,,,,98900,WOFE,190390,US-TN,Byrdstown,tx,36.49,-85.03,1.1,,,,3,us-fcc-lms,2026-12-28
+us-qxyvm,,,,98900,W255DK,202748,US-TN,Columbia,tx,35.59,-87.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-f17s8,,,,98900,WRHE-LP,196586,US-TN,Dayton,tx,35.49,-85.05,0.003,,,,3,us-fcc-lms,2026-12-28
+us-8wx1j,,,,98900,W255AP,52225,US-TN,Dickson,tx,36.11,-87.35,0.023,,,,3,us-fcc-lms,2026-12-28
+us-96444,,,,98900,WANT,4103,US-TN,Lebanon,tx,36.29,-86.27,5,,,,3,us-fcc-lms,2026-12-28
+us-a1ntb,,,,98900,W255BF,154940,US-TN,Mckenzie,tx,36.12,-88.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r25a4,,,,98900,WKIM,33671,US-TN,Munford,tx,35.48,-89.95,100,,,,3,us-fcc-lms,2026-12-28
+us-cv2rc,,,,98900,W255BK,151264,US-TN,Newport,tx,36.00,-83.22,0.5,,,,3,us-fcc-lms,2026-12-28
+us-mnt08,,,,99100,W256CI,154860,US-TN,Clarksville,tx,36.54,-87.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-va860,,,,99100,W256DQ,202461,US-TN,Cleveland,tx,35.18,-84.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xfmm6,,,,99100,WRHH-LP,784158,US-TN,Dunlap,tx,35.36,-85.37,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ccqrk,,,,99100,WNML-FM,7998,US-TN,Friendsville,tx,35.75,-84.17,6,,,,3,us-fcc-lms,2026-12-28
+us-evm4t,,,,99100,W256ED,200720,US-TN,Nashville,tx,36.27,-86.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qbc21,,,,99300,W257BX,140706,US-TN,Columbia,tx,35.62,-87.05,0.06,,,,3,us-fcc-lms,2026-12-28
+us-7vdky,,,,99300,WPBX,14618,US-TN,Crossville,tx,35.95,-85.04,1.4,,,,3,us-fcc-lms,2026-12-28
+us-n26gc,,,,99300,W257ES,141727,US-TN,Dickson,tx,36.30,-87.26,0.027,,,,3,us-fcc-lms,2026-12-28
+us-7k9x1,,,,99300,WEXX,18036,US-TN,Elizabethton,tx,36.43,-82.14,4.4,,,,3,us-fcc-lms,2026-12-28
+us-a78yq,,,,99300,WNRX,18403,US-TN,Jefferson City,tx,36.07,-83.58,0.95,,,,3,us-fcc-lms,2026-12-28
+us-r1m98,,,,99300,WZLT,37197,US-TN,Lexington,tx,35.63,-88.39,5,,,,3,us-fcc-lms,2026-12-28
+us-z52m4,,,,99300,W257AZ,56726,US-TN,Lookout Mountain,tx,35.01,-85.34,0.25,,,,3,us-fcc-lms,2026-12-28
+us-74qgq,,,,99300,W257CY,149678,US-TN,Memphis,tx,35.15,-89.82,0.099,,,,3,us-fcc-lms,2026-12-28
+us-qgxfh,,,,99300,WSRR-LP,195788,US-TN,Murfreesboro,tx,35.86,-86.37,0.1,,,,3,us-fcc-lms,2026-12-28
+us-g4gdw,,,,99500,W258AD,63446,US-TN,Clarksville,tx,36.53,-87.43,0.027,,,,3,us-fcc-lms,2026-12-28
+us-7p03n,,,,99500,W258DG,201187,US-TN,Clinton,tx,36.11,-84.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1tae1,,,,99500,W258DM,202061,US-TN,Greeneville,tx,36.17,-82.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wxx74,,,,99500,W258DS,203247,US-TN,Hohenwald,tx,35.52,-87.54,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0mpkw,,,,99500,WYGO,39691,US-TN,Madisonville,tx,35.52,-84.46,2.7,,,,3,us-fcc-lms,2026-12-28
+us-qfwc9,,,,99500,WMYU-LP,133726,US-TN,Ooltewah,tx,35.02,-85.03,0.1,,,,3,us-fcc-lms,2026-12-28
+us-98g31,,,,99500,W258DB,151627,US-TN,Sevierville,tx,35.88,-83.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b4xgn,,,,99700,W259BN,145261,US-TN,Camden,tx,36.06,-88.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pzbfs,,,,99700,W259DN,141682,US-TN,Chattanooga,tx,35.21,-85.28,0.099,,,,3,us-fcc-lms,2026-12-28
+us-xg80c,,,,99700,WWTN,31476,US-TN,Hendersonville,tx,35.82,-86.52,100,,,,3,us-fcc-lms,2026-12-28
+us-ny49k,,,,99700,W259AV,156669,US-TN,Knoxville,tx,36.00,-83.94,0.099,,,,3,us-fcc-lms,2026-12-28
+us-6tyqp,,,,99700,WLFP,59449,US-TN,Memphis,tx,35.17,-89.89,300,,,,3,us-fcc-lms,2026-12-28
+us-rx5d9,,,,99700,W259BT,92504,US-TN,South Fulton,tx,36.48,-88.95,0.25,,,,3,us-fcc-lms,2026-12-28
+us-745s2,,,,99900,W260BA,145274,US-TN,Clarksburg,tx,35.84,-88.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1y0vh,,,,99900,WOOP-LP,134415,US-TN,Cleveland,tx,35.20,-84.88,0.009,,,,3,us-fcc-lms,2026-12-28
+us-t9cr4,,,,99900,WUCP-LP,133919,US-TN,Farragut,tx,35.87,-84.20,0.1,,,,3,us-fcc-lms,2026-12-28
+us-kybtj,,,,99900,WTGP-LP,194930,US-TN,Pikeville,tx,35.61,-85.19,0.1,,,,3,us-fcc-lms,2026-12-28
+us-fzgqy,,,,100100,WPTP-LP,196775,US-TN,Chattanooga,tx,34.99,-85.31,0.1,,,,3,us-fcc-lms,2026-12-28
+us-3j6t8,,,,100100,WASL,17509,US-TN,Dyersburg,tx,36.10,-89.49,26,,,,3,us-fcc-lms,2026-12-28
+us-j855h,,,,100100,WRLT,24427,US-TN,Franklin,tx,36.04,-86.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2q4f0,,,,100100,W232DY,53668,US-TN,Lawrenceburg,tx,35.26,-87.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g0yrs,,,,100300,W262DS,31795,US-TN,Columbia,tx,35.62,-87.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-crx4d,,,,100300,W262CN,155181,US-TN,Hendersonville,tx,36.36,-86.57,0.15,,,,3,us-fcc-lms,2026-12-28
+us-38tzn,,,,100300,WVZM-LP,197420,US-TN,Memphis,tx,35.13,-90.06,0.053,,,,3,us-fcc-lms,2026-12-28
+us-5vmvc,,,,100300,WYDL,85315,US-TN,Middleton,tx,35.00,-88.66,25,,,,3,us-fcc-lms,2026-12-28
+us-f9wkm,,,,100300,WCYQ,49923,US-TN,Oak Ridge,tx,36.20,-84.23,98,,,,3,us-fcc-lms,2026-12-28
+us-s7mta,,,,100300,W262CG,140909,US-TN,Spurgeon,tx,36.53,-82.59,0.24,,,,3,us-fcc-lms,2026-12-28
+us-18sv4,,,,100500,WHIC-LP,195124,US-TN,Carthage,tx,36.24,-85.95,0.1,,,,3,us-fcc-lms,2026-12-28
+us-pj1dr,,,,100500,WIML-LP,191680,US-TN,Lebanon,tx,36.21,-86.27,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rx5d9,,,,100500,W263BF,145710,US-TN,Martin,tx,36.36,-88.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hma3p,,,,100500,WJLL-LP,193452,US-TN,Memphis,tx,35.25,-89.98,0.082,,,,3,us-fcc-lms,2026-12-28
+us-0c2qh,,,,100500,W263AI,77141,US-TN,Murfreesboro,tx,35.98,-86.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-34vbt,,,,100500,WBOU-LP,195738,US-TN,Nashville,tx,36.13,-86.85,0.1,,,,3,us-fcc-lms,2026-12-28
+us-crk4a,,,,100700,WVTD-LP,787714,US-TN,Bolivar,tx,35.18,-89.05,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1wdk1,,,,100700,WBGQ,78711,US-TN,Bulls Gap,tx,36.38,-83.18,0.33,,,,3,us-fcc-lms,2026-12-28
+us-atjzs,,,,100700,W264CK,89006,US-TN,Clarksville,tx,36.54,-87.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e56c3,,,,100700,WUSY,12315,US-TN,Cleveland,tx,35.21,-85.29,100,,,,3,us-fcc-lms,2026-12-28
+us-g0yrs,,,,100700,W264AD,72482,US-TN,Franklin,tx,35.91,-86.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p41a2,,,,100700,W264CR,145083,US-TN,Gallatin,tx,36.36,-86.57,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zva50,,,,100700,W264BY,145098,US-TN,Kingsport,tx,36.53,-82.59,0.07,,,,3,us-fcc-lms,2026-12-28
+us-cr8vg,,,,100700,W264CJ,61051,US-TN,Knoxville,tx,35.98,-83.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rsgk6,,,,100700,WWON-FM,171033,US-TN,Waynesboro,tx,35.27,-87.77,6,,,,3,us-fcc-lms,2026-12-28
+us-afr20,,,,100900,W265BQ,144174,US-TN,Lake City,tx,36.37,-84.13,0.17,,,,3,us-fcc-lms,2026-12-28
+us-2q7td,,,,100900,W265CI,140713,US-TN,Piney Grove,tx,36.27,-82.34,0.01,,,,3,us-fcc-lms,2026-12-28
+us-e8pyq,,,,100900,W265AQ,72728,US-TN,Pulaski,tx,35.21,-87.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ap8t8,,,,100900,W265EE,201689,US-TN,Shelbyville,tx,35.62,-86.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-23cmr,,,,101100,WJFS-LP,195104,US-TN,Gatlinburg,tx,35.75,-83.47,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ajf7r,,,,101100,W262DQ,203203,US-TN,Hixson,tx,35.26,-85.23,0.099,,,,3,us-fcc-lms,2026-12-28
+us-rv9he,,,,101100,WIAM-LP,135475,US-TN,Knoxville,tx,36.01,-83.91,0.031,,,,3,us-fcc-lms,2026-12-28
+us-7p03n,,,,101100,W266AM,155919,US-TN,Oak Ridge,tx,36.11,-84.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rt9v5,,,,101100,W266DE,200372,US-TN,Spring City,tx,35.49,-85.05,0.105,,,,3,us-fcc-lms,2026-12-28
+us-h5vrd,,,,101300,W267BI,140992,US-TN,Cleveland,tx,35.18,-84.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cqsgs,,,,101300,WOPC,190237,US-TN,Linden,tx,35.63,-87.86,2.35,,,,3,us-fcc-lms,2026-12-28
+us-q4ce8,,,,101300,WCMT-FM,67053,US-TN,Martin,tx,36.48,-88.95,22,,,,3,us-fcc-lms,2026-12-28
+us-cxm38,,,,101300,WECO-FM,43775,US-TN,Wartburg,tx,36.19,-84.63,10.5,,,,3,us-fcc-lms,2026-12-28
+us-77ysw,,,,101500,WVFB,19247,US-TN,Celina,tx,36.55,-85.51,6,,,,3,us-fcc-lms,2026-12-28
+us-c1m6w,,,,101500,W268BN,140472,US-TN,Dickson,tx,36.11,-87.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8egre,,,,101500,W268AA,58442,US-TN,Falling Water,tx,35.17,-85.32,0.19,,,,3,us-fcc-lms,2026-12-28
+us-h8fnm,,,,101500,WNWS-FM,29671,US-TN,Jackson,tx,35.62,-88.81,2.2,,,,3,us-fcc-lms,2026-12-28
+us-6btpd,,,,101500,WQUT,67673,US-TN,Johnson City,tx,36.27,-82.34,100,,,,3,us-fcc-lms,2026-12-28
+us-56t18,,,,101500,WFTZ,52436,US-TN,Manchester,tx,35.40,-86.14,5.7,,,,3,us-fcc-lms,2026-12-28
+us-74qgq,,,,101500,W268DP,148303,US-TN,Memphis,tx,35.18,-89.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-82mak,,,,101500,WXNA-LP,195506,US-TN,Nashville,tx,36.18,-86.78,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rx0hz,,,,101500,WMXV,6709,US-TN,St. Joseph,tx,35.01,-87.51,2.85,,,,3,us-fcc-lms,2026-12-28
+us-35d6e,,,,101700,WJSQ,29951,US-TN,Athens,tx,35.48,-84.40,7.5,,,,3,us-fcc-lms,2026-12-28
+us-7my2j,,,,101700,W269BB,140023,US-TN,Brownsville,tx,35.58,-89.29,0.01,,,,3,us-fcc-lms,2026-12-28
+us-j81e3,,,,101700,WKOM,41996,US-TN,Columbia,tx,35.62,-87.04,4.1,,,,3,us-fcc-lms,2026-12-28
+us-44fbn,,,,101700,W269CE,145218,US-TN,Dyersburg,tx,36.07,-89.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vx6ce,,,,101700,WGND-LP,135282,US-TN,Lafollette,tx,36.37,-84.13,0.1,,,,3,us-fcc-lms,2026-12-28
+us-q08qy,,,,101700,WTPR-FM,12496,US-TN,Mckinnon,tx,36.41,-87.97,1.8,,,,3,us-fcc-lms,2026-12-28
+us-jvy0f,,,,101700,WORM-FM,24101,US-TN,Savannah,tx,35.24,-88.24,4.3,,,,3,us-fcc-lms,2026-12-28
+us-p3nw6,,,,101700,WJLE-FM,37052,US-TN,Smithville,tx,35.93,-85.82,4.4,,,,3,us-fcc-lms,2026-12-28
+us-00ksa,,,,101900,WWDA-LP,779406,US-TN,Clarksville,tx,36.52,-87.35,0.1,,,,3,us-fcc-lms,2026-12-28
+us-twf99,,,,101900,W270DR,202595,US-TN,Covington,tx,35.59,-89.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ayfzq,,,,101900,W270BI,142683,US-TN,Crossville,tx,35.93,-84.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kakcn,,,,101900,W270DM,200809,US-TN,Lebanon,tx,36.21,-86.27,0.055,,,,3,us-fcc-lms,2026-12-28
+us-f19pe,,,,101900,W270DD,201393,US-TN,Livingston,tx,36.37,-85.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0c2qh,,,,101900,W270AF,76886,US-TN,Murfreesboro,tx,35.84,-86.39,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4cm3m,,,,101900,W270BK,138380,US-TN,Nashville,tx,36.42,-86.79,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nqfgg,,,,101900,W270BN,140916,US-TN,Walnut Hill,tx,36.59,-82.20,0.23,,,,3,us-fcc-lms,2026-12-28
+us-tkjte,,,,102100,WLCT,29291,US-TN,Lafayette,tx,36.51,-85.98,6,,,,3,us-fcc-lms,2026-12-28
+us-4cm3m,,,,102100,W271AB,43627,US-TN,Nashville,tx,36.14,-86.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rm50e,,,,102100,WWST,29727,US-TN,Sevierville,tx,35.81,-83.67,15,,,,3,us-fcc-lms,2026-12-28
+us-m515p,,,,102300,WZDQ,54032,US-TN,Humboldt,tx,35.76,-88.86,6,,,,3,us-fcc-lms,2026-12-28
+us-e46nz,,,,102300,WGOW-FM,53956,US-TN,Soddy-Daisy,tx,35.20,-85.23,6,,,,3,us-fcc-lms,2026-12-28
+us-t53ah,,,,102500,WOWF,46369,US-TN,Crossville,tx,36.02,-85.00,9,,,,3,us-fcc-lms,2026-12-28
+us-98g31,,,,102500,W273DX,202994,US-TN,Knoxville,tx,36.00,-83.94,0.099,,,,3,us-fcc-lms,2026-12-28
+us-s80sy,,,,102500,WSOJ-LP,133410,US-TN,Mcminnville,tx,35.66,-85.75,0.052,,,,3,us-fcc-lms,2026-12-28
+us-fehy9,,,,102500,W273DK,200934,US-TN,Morristown,tx,36.22,-83.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4cm3m,,,,102500,WPRT-FM,43630,US-TN,Pegram,tx,36.29,-87.31,100,,,,3,us-fcc-lms,2026-12-28
+us-cy0d7,,,,102700,WEGR,58397,US-TN,Arlington,tx,35.28,-89.78,41,,,,3,us-fcc-lms,2026-12-28
+us-7pwnv,,,,102700,WEKX,68133,US-TN,Jellico,tx,36.69,-84.21,0.63,,,,3,us-fcc-lms,2026-12-28
+us-dry8h,,,,102700,W274BZ,156886,US-TN,Lenoir City,tx,35.71,-84.18,0.17,,,,3,us-fcc-lms,2026-12-28
+us-f5zq7,,,,102900,W275BP,157637,US-TN,Jefferson City,tx,36.07,-83.49,0.175,,,,3,us-fcc-lms,2026-12-28
+us-5zm07,,,,102900,W275AD,82561,US-TN,Knoxville,tx,36.00,-83.94,0.01,,,,3,us-fcc-lms,2026-12-28
+us-4x6pv,,,,102900,WBUZ,74243,US-TN,La Vergne,tx,35.80,-86.62,100,,,,3,us-fcc-lms,2026-12-28
+us-nbqm4,,,,102900,W275BF,145619,US-TN,Martin,tx,36.36,-88.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qnykm,,,,102900,W275CK,143270,US-TN,Mountain City,tx,36.47,-81.79,0.25,,,,3,us-fcc-lms,2026-12-28
+us-a8acv,,,,103100,WJLJ,7932,US-TN,Etowah,tx,35.46,-84.68,50,,,,3,us-fcc-lms,2026-12-28
+us-kejrq,,,,103100,WMXX-FM,24099,US-TN,Jackson,tx,35.50,-88.83,42,,,,3,us-fcc-lms,2026-12-28
+us-ybpd0,,,,103100,W276BH,149184,US-TN,Memphis,tx,35.21,-89.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bxqp6,,,,103100,W276CJ,141069,US-TN,Sewanee,tx,35.22,-85.89,0.01,,,,3,us-fcc-lms,2026-12-28
+us-b8670,,,,103100,WIKQ,15518,US-TN,Tusculum,tx,36.13,-82.63,6.8,,,,3,us-fcc-lms,2026-12-28
+us-3ng83,,,,103300,W277DA,144388,US-TN,Chattanooga,tx,35.05,-85.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t2j9g,,,,103300,WKDF,16896,US-TN,Nashville,tx,36.04,-86.85,100,,,,3,us-fcc-lms,2026-12-28
+us-rx5d9,,,,103300,W277CA,90233,US-TN,Union City,tx,36.41,-89.15,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h3xpt,,,,103500,WRBO,7075,US-TN,Germantown,tx,34.86,-89.88,100,,,,3,us-fcc-lms,2026-12-28
+us-48c6k,,,,103500,WIMZ-FM,61046,US-TN,Knoxville,tx,36.14,-83.72,100,,,,3,us-fcc-lms,2026-12-28
+us-xzzj0,,,,103500,W278CH,150859,US-TN,Loretto,tx,35.09,-87.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0hnmt,,,,103500,W278CL,152536,US-TN,Savannah,tx,35.24,-88.24,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7t1y4,,,,103700,W279DL,201357,US-TN,Columbia,tx,35.62,-87.04,0.1,,,,3,us-fcc-lms,2026-12-28
+us-85mzv,,,,103700,W279CH,158253,US-TN,Hermitage,tx,36.14,-86.87,0.055,,,,3,us-fcc-lms,2026-12-28
+us-a95ax,,,,103700,WMQY-LP,785856,US-TN,Smyrna,tx,35.98,-86.58,0.007,,,,3,us-fcc-lms,2026-12-28
+us-64vrj,,,,103700,WRXR-FM,14735,US-TN,Walden,tx,35.13,-85.29,15,,,,3,us-fcc-lms,2026-12-28
+us-63bsw,,,,103900,WIAF-LP,194243,US-TN,Antioch,tx,36.00,-86.83,0.005,,,,3,us-fcc-lms,2026-12-28
+us-mzmqs,,,,103900,WLTD-LP,135070,US-TN,Dickson,tx,36.05,-87.37,0.055,,,,3,us-fcc-lms,2026-12-28
+us-724hc,,,,103900,WXIS,71481,US-TN,Erwin,tx,36.14,-82.38,6,,,,3,us-fcc-lms,2026-12-28
+us-ygm7h,,,,103900,WHQV-LP,194291,US-TN,Hendersonville,tx,36.30,-86.63,0.1,,,,3,us-fcc-lms,2026-12-28
+us-pa6p9,,,,103900,WDEB-FM,4135,US-TN,Jamestown,tx,36.43,-84.94,3.4,,,,3,us-fcc-lms,2026-12-28
+us-1s1zd,,,,103900,WOZO-LP,195161,US-TN,Knoxville,tx,35.95,-83.91,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ffjxf,,,,103900,WOZW-LP,195465,US-TN,Knoxville,tx,35.95,-83.91,0.1,,,,3,us-fcc-lms,2026-12-28
+us-jytae,,,,103900,WLFM,27422,US-TN,Lawrenceburg,tx,35.38,-87.39,6,,,,3,us-fcc-lms,2026-12-28
+us-8jqqa,,,,103900,WQJZ-LP,196315,US-TN,Murfreesboro,tx,35.85,-86.39,0.1,,,,3,us-fcc-lms,2026-12-28
+us-cfrph,,,,104100,WCLE-FM,55099,US-TN,Calhoun,tx,35.18,-84.85,1,,,,3,us-fcc-lms,2026-12-28
+us-qznk5,,,,104100,WUCZ,73600,US-TN,Carthage,tx,36.31,-85.95,4.9,,,,3,us-fcc-lms,2026-12-28
+us-xvmvk,,,,104100,W281BT,145701,US-TN,Clarksville,tx,36.54,-87.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0bs6k,,,,104100,WOGY,14743,US-TN,Jackson,tx,35.65,-88.83,100,,,,3,us-fcc-lms,2026-12-28
+us-7a2na,,,,104100,WMJA-LP,191888,US-TN,Loudon,tx,35.74,-84.36,0.045,,,,3,us-fcc-lms,2026-12-28
+us-a7rd1,,,,104100,W281BR,89003,US-TN,Memphis,tx,35.21,-89.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b9jgh,,,,104100,WFTB-LP,779405,US-TN,Nashville,tx,36.35,-86.78,0.007,,,,3,us-fcc-lms,2026-12-28
+us-zftvx,,,,104100,WDYO-LP,192437,US-TN,Nashville,tx,36.12,-86.75,0.1,,,,3,us-fcc-lms,2026-12-28
+us-qsxhm,,,,104100,W281BQ,67211,US-TN,Sevierville,tx,35.88,-83.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ykdm3,,,,104300,W282AY,153296,US-TN,Chattanooga,tx,35.02,-85.34,0.22,,,,3,us-fcc-lms,2026-12-28
+us-vy95s,,,,104300,WKNT-LP,193998,US-TN,Kingston,tx,35.88,-84.55,0.017,,,,3,us-fcc-lms,2026-12-28
+us-yk2jm,,,,104300,WEYE,73872,US-TN,Surgoinsville,tx,36.53,-82.80,4.1,,,,3,us-fcc-lms,2026-12-28
+us-t8xbs,,,,104500,WKPJ-LP,135040,US-TN,Athens,tx,35.43,-84.58,0.056,,,,3,us-fcc-lms,2026-12-28
+us-w3a7w,,,,104500,WGFX,16893,US-TN,Gallatin,tx,36.27,-86.79,57,,,,3,us-fcc-lms,2026-12-28
+us-1qpdz,,,,104500,WKHT,40854,US-TN,Knoxville,tx,36.00,-83.94,1.4,,,,3,us-fcc-lms,2026-12-28
+us-60aes,,,,104500,WRVR,34375,US-TN,Memphis,tx,35.15,-89.82,10.5,,,,3,us-fcc-lms,2026-12-28
+us-a53f6,,,,104700,W284AE,58443,US-TN,Chattanooga,tx,35.21,-85.28,0.25,,,,3,us-fcc-lms,2026-12-28
+us-691wp,,,,104700,WSGM,14730,US-TN,Coalmont,tx,35.34,-85.77,1,,,,3,us-fcc-lms,2026-12-28
+us-r4hh1,,,,104700,W284DR,85927,US-TN,Cookeville,tx,36.18,-85.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zatav,,,,104700,WHNY-FM,85416,US-TN,Henry,tx,36.14,-88.27,2.9,,,,3,us-fcc-lms,2026-12-28
+us-j9a0b,,,,104700,WGSM-LP,193724,US-TN,Madisonville,tx,35.51,-84.37,0.1,,,,3,us-fcc-lms,2026-12-28
+us-werw8,,,,104700,WLNQ,73346,US-TN,White Pine,tx,36.22,-83.19,2.8,,,,3,us-fcc-lms,2026-12-28
+us-zvnny,,,,104900,W285FB,156000,US-TN,Brentwood,tx,36.05,-86.83,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yakpy,,,,104900,WKVL,36230,US-TN,Greenback,tx,35.64,-83.93,0.439,,,,3,us-fcc-lms,2026-12-28
+us-b52fd,,,,104900,W228CB,140683,US-TN,Hartsville,tx,36.47,-86.28,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qdwb6,,,,104900,WKOS,67674,US-TN,Kingsport,tx,36.55,-82.45,2.75,,,,3,us-fcc-lms,2026-12-28
+us-hy3mz,,,,104900,W285FI,150197,US-TN,Memphis,tx,35.12,-90.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h4css,,,,104900,W285FL,138339,US-TN,Ripley,tx,35.73,-89.54,0.25,,,,3,us-fcc-lms,2026-12-28
+us-79k5b,,,,104900,W285FW,200781,US-TN,South Pittsburg,tx,34.95,-85.66,0.18,,,,3,us-fcc-lms,2026-12-28
+us-5qxds,,,,104900,KYTN,68612,US-TN,Union City,tx,36.47,-88.95,6,,,,3,us-fcc-lms,2026-12-28
+us-pxqkw,,,,104900,WLVN,15531,US-TN,Woodbury,tx,35.83,-86.16,6,,,,3,us-fcc-lms,2026-12-28
+us-1eg7a,,,,105100,W286DF,200598,US-TN,Ardmore,tx,34.99,-86.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ymhys,,,,105100,WCLC-FM,30298,US-TN,Jamestown,tx,36.43,-84.92,6,,,,3,us-fcc-lms,2026-12-28
+us-mzgs0,,,,105100,WUIE,70784,US-TN,Lakesite,tx,35.26,-85.23,0.85,,,,3,us-fcc-lms,2026-12-28
+us-wthzt,,,,105100,W286AG,85826,US-TN,Morristown,tx,36.18,-83.29,0.01,,,,3,us-fcc-lms,2026-12-28
+us-e08pt,,,,105100,W286CY,141723,US-TN,Nashville,tx,36.24,-86.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r826a,,,,105100,WHTR-LP,194644,US-TN,Rosemark,tx,35.36,-89.77,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ncrrq,,,,105100,W286BG,140655,US-TN,Tullahoma,tx,35.34,-86.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ec5s4,,,,105100,WJZM,41865,US-TN,Waverly,tx,36.09,-87.63,50,,,,3,us-fcc-lms,2026-12-28
+us-rfqkz,,,,105300,W287DK,200879,US-TN,Brentwood,tx,36.05,-86.83,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2124r,,,,105300,W287CF,157963,US-TN,Bristol,tx,36.43,-82.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t57t0,,,,105300,WRJH-LP,193632,US-TN,Greeneville,tx,36.14,-82.87,0.02,,,,3,us-fcc-lms,2026-12-28
+us-thz0m,,,,105300,WTJK,6583,US-TN,Humboldt,tx,35.89,-88.84,4.7,,,,3,us-fcc-lms,2026-12-28
+us-yw4vr,,,,105300,W287AA,58445,US-TN,Lawrenceburg,tx,35.26,-87.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,105300,W287DO,138655,US-TN,Lebanon,tx,36.15,-86.38,0.01,,,,3,us-fcc-lms,2026-12-28
+us-9a6wx,,,,105300,WFIV-FM,65151,US-TN,Loudon,tx,35.81,-84.27,6,,,,3,us-fcc-lms,2026-12-28
+us-f5zb7,,,,105300,WOWC,3337,US-TN,Morrison,tx,35.68,-85.78,0.115,,,,3,us-fcc-lms,2026-12-28
+us-ytfhd,,,,105500,W288EL,200340,US-TN,Athens,tx,35.44,-84.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qq40t,,,,105500,W288DQ,201671,US-TN,Clarksville,tx,36.54,-87.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fkf46,,,,105500,W288DC,141179,US-TN,Columbia,tx,35.62,-87.04,0.038,,,,3,us-fcc-lms,2026-12-28
+us-y2a7p,,,,105500,WYTM-FM,67130,US-TN,Fayetteville,tx,35.13,-86.58,6,,,,3,us-fcc-lms,2026-12-28
+us-127tb,,,,105500,WSEV-FM,17059,US-TN,Gatlinburg,tx,35.70,-83.57,0.53,,,,3,us-fcc-lms,2026-12-28
+us-d86j9,,,,105500,W288BJ,140009,US-TN,Memphis,tx,35.12,-90.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,105500,W288CI,141076,US-TN,Nashville,tx,36.27,-86.80,0.01,,,,3,us-fcc-lms,2026-12-28
+us-63s3d,,,,105500,WBNT-FM,50360,US-TN,Oneida,tx,36.50,-84.49,3,,,,3,us-fcc-lms,2026-12-28
+us-pnkf7,,,,105500,WRQR-FM,71502,US-TN,Paris,tx,36.28,-88.29,3.7,,,,3,us-fcc-lms,2026-12-28
+us-vrwcj,,,,105500,W288EF,201615,US-TN,Smyrna,tx,35.98,-86.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p0wke,,,,105500,W288DO,200956,US-TN,Sparta,tx,35.95,-85.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s3e45,,,,105700,W289BZ,147709,US-TN,Bristol,tx,36.43,-82.14,0.2,,,,3,us-fcc-lms,2026-12-28
+us-5aezz,,,,105700,W289CU,201183,US-TN,Knoxville,tx,35.96,-83.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-aptse,,,,105700,W289BQ,148770,US-TN,Morristown,tx,36.18,-83.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9nk64,,,,105700,WIHG,51113,US-TN,Rockwood,tx,35.89,-84.87,2.4,,,,3,us-fcc-lms,2026-12-28
+us-j53av,,,,105700,WQAK,68611,US-TN,Union City,tx,36.52,-89.09,6,,,,3,us-fcc-lms,2026-12-28
+us-2h4pw,,,,105900,W290BG,143603,US-TN,Chattanooga,tx,35.13,-85.33,0.01,,,,3,us-fcc-lms,2026-12-28
+us-ftev0,,,,105900,W290CA,140986,US-TN,Cleveland,tx,35.16,-84.87,0.025,,,,3,us-fcc-lms,2026-12-28
+us-3532y,,,,105900,W290DN,202789,US-TN,Jellico,tx,36.56,-84.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bnaj1,,,,105900,W290DJ,200983,US-TN,Maryville,tx,35.81,-83.67,0.05,,,,3,us-fcc-lms,2026-12-28
+us-tjpkw,,,,105900,WGKX,35009,US-TN,Memphis,tx,35.15,-89.82,11.5,,,,3,us-fcc-lms,2026-12-28
+us-ee76r,,,,105900,WNRQ,34392,US-TN,Nashville,tx,36.04,-86.85,100,,,,3,us-fcc-lms,2026-12-28
+us-h9hpg,,,,106100,W291CA,139941,US-TN,Cookeville,tx,36.14,-85.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xv8hs,,,,106100,W291CP,158325,US-TN,Kingsport,tx,36.59,-82.49,0.235,,,,3,us-fcc-lms,2026-12-28
+us-mxa5x,,,,106100,W291DG,200431,US-TN,Lawrenceburg,tx,35.26,-87.33,0.2,,,,3,us-fcc-lms,2026-12-28
+us-5canc,,,,106100,WATO,170987,US-TN,Oliver Springs,tx,36.11,-84.34,0.19,,,,3,us-fcc-lms,2026-12-28
+us-agrd3,,,,106100,WDSJ-LP,194793,US-TN,Ooltewah,tx,35.03,-85.07,0.003,,,,3,us-fcc-lms,2026-12-28
+us-926w4,,,,106100,WQTR-LP,134572,US-TN,Savannah,tx,35.21,-88.25,0.071,,,,3,us-fcc-lms,2026-12-28
+us-h7xm8,,,,106300,WXOL-LP,194040,US-TN,Dresden,tx,36.28,-88.70,0.075,,,,3,us-fcc-lms,2026-12-28
+us-p1gc5,,,,106300,W292ED,155680,US-TN,Franklin,tx,35.92,-86.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7my2j,,,,106300,W292CZ,143755,US-TN,Jackson,tx,35.62,-88.82,0.027,,,,3,us-fcc-lms,2026-12-28
+us-tb3rb,,,,106300,W290DS,200889,US-TN,Madisonville,tx,35.51,-84.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-atgmt,,,,106300,W292EL,155668,US-TN,Memphis,tx,35.17,-89.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bzrv9,,,,106300,WXNS-LP,194547,US-TN,Nashville,tx,36.19,-86.78,0.01,,,,3,us-fcc-lms,2026-12-28
+us-chk6p,,,,106300,WPFT,170936,US-TN,Pigeon Forge,tx,35.70,-83.57,0.5,,,,3,us-fcc-lms,2026-12-28
+us-xgr2h,,,,106500,WSKZ,54525,US-TN,Chattanooga,tx,35.16,-85.32,1.25,,,,3,us-fcc-lms,2026-12-28
+us-8bftq,,,,106500,WMAK-FM,87463,US-TN,Clifton,tx,35.48,-88.11,3.8,,,,3,us-fcc-lms,2026-12-28
+us-x6ktj,,,,106500,WXMP-LP,133598,US-TN,Cordova,tx,35.42,-89.89,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ycq65,,,,106500,W293AW,148690,US-TN,Loudon,tx,35.72,-84.32,0.013,,,,3,us-fcc-lms,2026-12-28
+us-7fk5z,,,,106500,WJDT,7950,US-TN,Rogersville,tx,36.45,-83.05,0.3,,,,3,us-fcc-lms,2026-12-28
+us-hfdm2,,,,106700,WNFN,29862,US-TN,Franklin,tx,36.05,-86.83,15,,,,3,us-fcc-lms,2026-12-28
+us-svphv,,,,106700,W294BP,142053,US-TN,Memphis,tx,35.15,-89.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2v845,,,,106700,WFGW,76263,US-TN,Norris,tx,36.12,-83.92,1.1,,,,3,us-fcc-lms,2026-12-28
+us-50es0,,,,106700,W294CV,200687,US-TN,Tullahoma,tx,35.36,-86.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r4tbj,,,,106900,W295BI,77270,US-TN,Chattanooga,tx,35.14,-85.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g95z4,,,,106900,W295DF,201429,US-TN,Madisonville,tx,35.52,-84.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c33hf,,,,106900,WWYN,54947,US-TN,Mckenzie,tx,35.90,-88.78,100,,,,3,us-fcc-lms,2026-12-28
+us-qtjns,,,,106900,W295DH,202690,US-TN,Millington,tx,35.45,-89.80,0.2,,,,3,us-fcc-lms,2026-12-28
+us-md91v,,,,106900,WKXD-FM,31387,US-TN,Monterey,tx,36.16,-85.10,23,,,,3,us-fcc-lms,2026-12-28
+us-ne8za,,,,107100,W296DE,67634,US-TN,Donelson,tx,36.16,-86.72,0.099,,,,3,us-fcc-lms,2026-12-28
+us-9x1xf,,,,107100,WNKM-LP,780792,US-TN,Knoxville,tx,36.04,-83.96,0.062,,,,3,us-fcc-lms,2026-12-28
+us-81fwy,,,,107100,WLNU-LP,194017,US-TN,Lenoir City,tx,35.80,-84.20,0.023,,,,3,us-fcc-lms,2026-12-28
+us-x954m,,,,107100,WRFN-LP,135643,US-TN,Pasquo,tx,36.04,-86.99,0.007,,,,3,us-fcc-lms,2026-12-28
+us-x4jv1,,,,107100,W296EN,139937,US-TN,Woodbury,tx,35.78,-86.05,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zjx0w,,,,107300,WZNO-LP,197516,US-TN,Cleveland,tx,35.20,-84.88,0.063,,,,3,us-fcc-lms,2026-12-28
+us-xrsza,,,,107300,W297AX,17782,US-TN,Knoxville,tx,35.81,-83.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zwp3f,,,,107300,WTRZ,17759,US-TN,Spencer,tx,35.75,-85.47,0.125,,,,3,us-fcc-lms,2026-12-28
+us-42w2b,,,,107500,WHBQ-FM,50330,US-TN,Germantown,tx,35.18,-89.74,4,,,,3,us-fcc-lms,2026-12-28
+us-en08t,,,,107500,WRVW,59824,US-TN,Lebanon,tx,36.26,-86.79,46,,,,3,us-fcc-lms,2026-12-28
+us-1gjk3,,,,107700,W299BY,140072,US-TN,Cookeville,tx,36.14,-85.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-69jer,,,,107700,WLBX-LP,196973,US-TN,Decherd,tx,35.18,-86.12,0.1,,,,3,us-fcc-lms,2026-12-28
+us-qn79h,,,,107700,WHHM-FM,10766,US-TN,Henderson,tx,35.33,-88.59,50,,,,3,us-fcc-lms,2026-12-28
+us-vn5cs,,,,107700,WIVK-FM,16890,US-TN,Knoxville,tx,35.81,-83.67,91,,,,3,us-fcc-lms,2026-12-28
+us-w5efx,,,,107700,W299AE,17760,US-TN,Mcminnville,tx,35.67,-85.78,0.1,,,,3,us-fcc-lms,2026-12-28
+us-e8pyq,,,,107700,W299CW,202048,US-TN,Pulaski,tx,35.28,-87.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vnfwb,,,,107900,WOGT,54527,US-TN,East Ridge,tx,35.13,-85.29,25,,,,3,us-fcc-lms,2026-12-28
+us-nsgbt,,,,107900,W300CC,87019,US-TN,Elizabethton,tx,36.34,-82.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p41a2,,,,107900,W300EA,202604,US-TN,Gallatin,tx,36.47,-86.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-50es0,,,,107900,W300BL,140633,US-TN,Manchester,tx,35.47,-86.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cp6zt,,,,107900,W300DE,148438,US-TN,Memphis,tx,35.15,-89.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r1eeq,,,,107900,W300DO,200881,US-TN,Smyrna,tx,36.05,-86.83,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bng7y,,,,107900,W300BY,86931,US-TN,Union City,tx,36.41,-89.15,0.03,,,,3,us-fcc-lms,2026-12-28

@@ -1,0 +1,6 @@
+station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+pe-06tdr,620,,,PE-LIM,,,,,,,,,3,pe-station-pages,2026-12-28
+pe-dgzcp,830,,,PE-CUS,Cusco,town,-13.53,-71.97,,,,,3,pe-station-pages,2026-12-28
+pe-9gq3z,1020,,,PE-CAJ,Bambamarca,town,-6.68,-78.53,,,,,3,pe-station-pages,2026-12-28
+pe-fqxdb,1070,,,PE-ARE,Arequipa,town,-16.40,-71.54,,,,,2,radio-browser,2026-12-28
+pe-5fy8g,1330,,,PE-ARE,Arequipa,town,-16.40,-71.54,,,,,2,radio-browser,2026-12-28

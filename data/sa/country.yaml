@@ -1,0 +1,11 @@
+code: SA
+name: Saudi Arabia
+rds: partial
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: some
+am_level: none
+dab_level: none
+notes: Only two networks could be filled from their own pages (Mix FM in 20 cities, MBC LOUD FM in 3); the state networks, MBC FM, Panorama, Rotana and UFM are missing. RDS is not settled. DAB+ (WorldDAB, March 2026): regular since 7 August 2023 in Riyadh, Dammam and Jeddah, then NEOM, Hail, Medina, Al Ahsa, Qassim, in 2026 Mecca, Abha, Al Baha, Tabuk, Arar, Sakaka, Najran, Duba, Al Ula; no source names blocks, ids or services.

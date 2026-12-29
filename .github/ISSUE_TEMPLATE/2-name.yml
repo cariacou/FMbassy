@@ -1,0 +1,17 @@
+name: Wrong name
+description: A station is called something else now, or its name is misspelt
+title: "Name: "
+labels: [data]
+body:
+  - type: input
+    id: station
+    attributes: {label: Station as we have it, description: "Name or id, and the frequency and town", placeholder: "Radio Example, 98.7MHz, Graz"}
+    validations: {required: true}
+  - type: input
+    id: right
+    attributes: {label: Its name, description: As the station writes it itself}
+    validations: {required: true}
+  - type: input
+    id: proof
+    attributes: {label: Where can we see it?, description: The station's own website if possible, placeholder: "https://"}
+    validations: {required: true}

@@ -1,0 +1,21 @@
+code: CO
+name: Colombia
+rds: partial
+fm_total: 1517
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://mintic.gov.co/portal/maparadio/842/w3-channel.html
+fm_total_note: FM entries of the ministry's list, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 10
+fm_level: complete
+fm_as_of: 2026-11-30
+fm_basis: Every FM station of the ministry's list; places are the municipalities, not the transmitters
+am_level: complete
+am_as_of: 2026-11-30
+am_basis: The same list
+dab_level: n/a
+notes: RDS is not settled: no source found says which stations send it or with which PI (RDS in the ministry's papers means radiodifusión sonora).

@@ -1,0 +1,165 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "country",
+ "description": "data/<cc>/country.yaml: flat `key: value` lines only. Levels: docs/CONTRACT.md, Completeness; none: no row; some: rows, and nobody knows how many are missing; n/a: the system is not used in the country",
+ "type": "object",
+ "properties": {
+  "code": {
+   "type": "string",
+   "pattern": "^[A-Z]{2}$"
+  },
+  "name": {
+   "type": "string",
+   "maxLength": 60
+  },
+  "rds": {
+   "type": "string",
+   "enum": [
+    "yes",
+    "no",
+    "partial"
+   ],
+   "description": "do receivers get PI codes on FM"
+  },
+  "fm_total": {
+   "type": "string",
+   "pattern": "^[1-9]\\d{0,5}$",
+   "description": "how many FM stations or transmitters the country has, by fm_total_source; empty: no credible count. Not our own number"
+  },
+  "fm_total_unit": {
+   "type": "string",
+   "enum": [
+    "stations",
+    "transmitters"
+   ],
+   "description": "what fm_total counts; our side of the percentage is counted the same way"
+  },
+  "fm_total_year": {
+   "type": "string",
+   "pattern": "^(19|20)\\d\\d$",
+   "description": "the year the count speaks of"
+  },
+  "fm_total_kind": {
+   "type": "string",
+   "enum": [
+    "official",
+    "estimate"
+   ],
+   "description": "official: a count or a list of the regulator, the ministry or the operator; estimate: any other, or a rounded number"
+  },
+  "fm_total_source": {
+   "type": "string",
+   "pattern": "^https?://\\S+$",
+   "maxLength": 400
+  },
+  "fm_total_note": {
+   "type": "string",
+   "maxLength": 400,
+   "description": "what was added up, what is left out"
+  },
+  "fm_low_khz": {
+   "type": "string",
+   "pattern": "^\\d{5,6}$"
+  },
+  "fm_high_khz": {
+   "type": "string",
+   "pattern": "^\\d{5,6}$"
+  },
+  "fm_step_khz": {
+   "type": "string",
+   "pattern": "^\\d{2,3}$",
+   "description": "raster from fm_low_khz: 50, 100 or 200"
+  },
+  "am_step_khz": {
+   "type": "string",
+   "enum": [
+    "9",
+    "10"
+   ]
+  },
+  "fm_level": {
+   "type": "string",
+   "enum": [
+    "none",
+    "some",
+    "national",
+    "major",
+    "most",
+    "complete",
+    "n/a"
+   ]
+  },
+  "fm_as_of": {
+   "type": "string",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  },
+  "fm_basis": {
+   "type": "string",
+   "maxLength": 600,
+   "description": "what the level rests on"
+  },
+  "am_level": {
+   "type": "string",
+   "enum": [
+    "none",
+    "some",
+    "national",
+    "major",
+    "most",
+    "complete",
+    "n/a"
+   ]
+  },
+  "am_as_of": {
+   "type": "string",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  },
+  "am_basis": {
+   "type": "string",
+   "maxLength": 600,
+   "description": "what the level rests on"
+  },
+  "dab_level": {
+   "type": "string",
+   "enum": [
+    "none",
+    "some",
+    "national",
+    "major",
+    "most",
+    "complete",
+    "n/a"
+   ]
+  },
+  "dab_as_of": {
+   "type": "string",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  },
+  "dab_basis": {
+   "type": "string",
+   "maxLength": 600,
+   "description": "what the level rests on"
+  },
+  "split": {
+   "type": "string",
+   "pattern": "^(stations|facts|names|links|fm|am|dab|hd|origins)( (stations|facts|names|links|fm|am|dab|hd|origins))*$",
+   "description": "the files that lie in parts, one per region (origins: per table), because one would be over 1MB: fm-ca.csv"
+  },
+  "notes": {
+   "type": "string",
+   "maxLength": 2000
+  }
+ },
+ "required": [
+  "code",
+  "name",
+  "rds",
+  "fm_low_khz",
+  "fm_high_khz",
+  "fm_step_khz",
+  "fm_level",
+  "am_level",
+  "dab_level"
+ ],
+ "additionalProperties": false
+}

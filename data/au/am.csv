@@ -1,0 +1,278 @@
+station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+au-vfw8k,531,,1170737,AU-SA,Adelaide,tx,-34.84,138.57,0.5,0.5,,,3,au-acma,2026-12-28
+au-jhcp5,531,6DL,1198469,AU-WA,Dalwallinu,tx,-30.29,116.61,10,10,,,3,au-acma,2026-12-28
+au-05zsc,531,4KZ,1154662,AU-QLD,Innisfail,tx,-17.53,146.05,5,5,,,3,au-acma,2026-12-28
+au-ehs4a,531,2PM,1384977,AU-NSW,Kempsey,tx,-31.11,152.84,5,5,,,3,au-acma,2026-12-28
+au-yrhhj,531,3GG,1384962,AU-VIC,Warragul,tx,-38.1,145.93,5,5,,,3,au-acma,2026-12-28
+au-p8yz4,540,4QL,1198654,AU-QLD,Longreach,tx,-23.39,144.22,10,10,,,3,au-acma,2026-12-28
+au-gzkj0,540,7SD,1384938,AU-TAS,Scottsdale,tx,-41.11,147.54,5,5,,,3,au-acma,2026-12-28
+au-ymzdh,549,2CR,1198567,AU-NSW,Cumnock,tx,-32.93,148.71,50,50,,,3,au-acma,2026-12-28
+au-x4vy8,558,4AM,1385058,AU-QLD,Atherton,tx,-17.02,145.48,5,5,,,3,au-acma,2026-12-28
+au-snn0c,558,4GY,1384958,AU-QLD,Gympie,tx,-26.17,152.82,5,5,,,3,au-acma,2026-12-28
+au-ea6zd,558,6WA,1198470,AU-WA,Wagin,tx,-33.34,117.09,50,50,,,3,au-acma,2026-12-28
+au-d0nqm,567,2BH,10283061,AU-NSW,Broken Hill,tx,-31.94,141.44,0.5,0.5,,,3,au-acma,2026-12-28
+au-qfntf,567,4JK,1150338,AU-QLD,Julia Creek,tx,-20.65,141.82,10,10,,,3,au-acma,2026-12-28
+au-bhgpt,567,6MN,1198471,AU-WA,Newman,tx,-23.35,119.73,0.1,0.1,,,3,au-acma,2026-12-28
+au-yzh2x,567,6PN,1198472,AU-WA,Pannawonica,tx,-21.66,116.34,0.1,0.1,,,3,au-acma,2026-12-28
+au-kcmzd,567,6PU,1198473,AU-WA,Paraburdoo,tx,-23.22,117.67,0.1,0.1,,,3,au-acma,2026-12-28
+au-zd49p,567,6TP,1198474,AU-WA,Tom Price,tx,-22.7,117.77,0.1,0.1,,,3,au-acma,2026-12-28
+au-945bm,576,2RN,1198568,AU-NSW,Sydney,tx,-33.94,150.89,50,50,,,3,au-acma,2026-12-28
+au-8teh6,585,2WEB,1385121,AU-NSW,Bourke,tx,-30.1,145.98,10,10,,,3,au-acma,2026-12-28
+au-945bm,585,7RN,1198342,AU-TAS,Hobart,tx,-42.93,147.5,10,10,,,3,au-acma,2026-12-28
+au-g841f,585,6PB,1153090,AU-WA,Perth,tx,-31.86,115.82,10,10,,,3,au-acma,2026-12-28
+au-tneeq,594,3WV,1198443,AU-VIC,Horsham,tx,-36.64,142.26,50,50,,,3,au-acma,2026-12-28
+au-3d1b9,603,4CH,1150337,AU-QLD,Charleville,tx,-26.25,146.3,10,10,,,3,au-acma,2026-12-28
+au-945bm,603,2RN,1150283,AU-NSW,Nowra,tx,-35.09,150.56,10,10,,,3,au-acma,2026-12-28
+au-cvf50,603,6PH,1198475,AU-WA,Port Hedland,tx,-20.4,118.68,2,2,,,3,au-acma,2026-12-28
+au-xk2w3,612,4QR,1198655,AU-QLD,Brisbane,tx,-27.31,153.01,50,50,,,3,au-acma,2026-12-28
+au-xk2w3,612,4QR,1198655,AU-QLD,Brisbane,tx,-27.31,153.02,50,50,,,3,au-acma,2026-12-28
+au-945bm,612,6RN,1198476,AU-WA,Dalwallinu,tx,-30.29,116.61,10,10,,,3,au-acma,2026-12-28
+au-beaj2,621,6EL,1170184,AU-WA,Bunbury,tx,-33.34,115.75,2,2,,,3,au-acma,2026-12-28
+au-945bm,621,3RN,1198444,AU-VIC,Melbourne,tx,-37.72,144.78,50,50,,,3,au-acma,2026-12-28
+au-945bm,621,3RN,1198444,AU-VIC,Melbourne,tx,-37.72,144.79,50,50,,,3,au-acma,2026-12-28
+au-5qdc4,630,6AL,1198477,AU-WA,Albany,tx,-35.01,117.82,5,5,,,3,au-acma,2026-12-28
+au-5qdc4,630,6AL,1198477,AU-WA,Albany,tx,-35.01,117.85,1,1,,,3,au-acma,2026-12-28
+au-945bm,630,7RN,1198340,AU-TAS,Queenstown,tx,-42.05,145.53,0.4,0.4,,,3,au-acma,2026-12-28
+au-g841f,630,2PB,1198569,AU-NSW,Sydney,tx,-33.94,150.89,10,10,,,3,au-acma,2026-12-28
+au-nbnme,630,4QN,1198656,AU-QLD,Townsville,tx,-19.51,147.34,50,50,,,3,au-acma,2026-12-28
+au-x9zz8,639,2HC,1384986,AU-NSW,Coffs Harbour,tx,-30.47,153.03,5,5,,,3,au-acma,2026-12-28
+au-945bm,639,8RN,1198403,AU-NT,Katherine,tx,-14.4,132.18,2,2,,,3,au-acma,2026-12-28
+au-wwxc8,639,4MS,1198657,AU-QLD,Mossman,tx,-16.43,145.39,1,1,,,3,au-acma,2026-12-28
+au-wwxc8,639,4MS,1198657,AU-QLD,Mossman,tx,-16.42,145.39,1,1,,,3,au-acma,2026-12-28
+au-h9vxb,639,5CK,1198408,AU-SA,Port Pirie,tx,-33.35,138.25,10,10,,,3,au-acma,2026-12-28
+au-h9vxb,639,5CK,1198408,AU-SA,Port Pirie,tx,-33.34,138.25,10,10,,,3,au-acma,2026-12-28
+au-k309n,648,6GF,1198478,AU-WA,Kalgoorlie,tx,-30.78,121.4,2,2,,,3,au-acma,2026-12-28
+au-k309n,648,6GF,1198478,AU-WA,Kalgoorlie,tx,-30.78,121.41,2,2,,,3,au-acma,2026-12-28
+au-qffh5,648,2NU,1198570,AU-NSW,Tamworth,tx,-30.78,150.74,10,10,,,3,au-acma,2026-12-28
+au-66me0,657,2BY,1150285,AU-NSW,Byrock,tx,-30.65,146.42,10,10,,,3,au-acma,2026-12-28
+au-945bm,657,8RN,1198399,AU-NT,Darwin,tx,-12.42,130.85,2,2,,,3,au-acma,2026-12-28
+au-6z2b6,657,,1170815,AU-WA,Perth,tx,-31.8,115.89,2,2,,,3,au-acma,2026-12-28
+au-80m16,666,4CC,1384950,AU-QLD,Biloela,tx,-24.39,150.49,2,2,,,3,au-acma,2026-12-28
+au-3y2kc,666,2CN,1198316,AU-ACT,Canberra,tx,-35.22,149.12,5,5,,,3,au-acma,2026-12-28
+au-2vqr7,666,6LN,1191487,AU-WA,Carnarvon,tx,-24.91,113.72,1,1,,,3,au-acma,2026-12-28
+au-wz467,666,4LM,1385062,AU-QLD,Mount Isa,tx,-20.72,139.51,,2,,,3,au-acma,2026-12-28
+au-ahgzw,675,6BE,1198479,AU-WA,Broome,tx,-17.89,122.26,5,5,,,3,au-acma,2026-12-28
+au-1k765,675,2CO,1198571,AU-NSW,Corowa,tx,-35.96,146.41,10,10,,,3,au-acma,2026-12-28
+au-1k765,675,2CO,1198571,AU-NSW,Corowa,tx,-35.96,146.42,10,10,,,3,au-acma,2026-12-28
+au-3mm9s,684,6BS,1198480,AU-WA,Busselton,tx,-33.66,115.23,5,5,,,3,au-acma,2026-12-28
+au-aav47,684,2KP,1198572,AU-NSW,Kempsey,tx,-31.01,152.95,10,10,,,3,au-acma,2026-12-28
+au-945bm,684,8RN,1198402,AU-NT,Tennant Creek,tx,-19.67,134.26,1,1,,,3,au-acma,2026-12-28
+au-088fr,693,4KQ,1385007,AU-QLD,Brisbane,tx,-27.46,153.15,,5,,,3,au-acma,2026-12-28
+au-wz467,693,4LM,1385063,AU-QLD,Cloncurry,tx,-20.7,140.5,,1,,,3,au-acma,2026-12-28
+au-z8dd2,693,6WR,1385122,AU-WA,Kununurra,tx,-15.76,128.73,5,5,,,3,au-acma,2026-12-28
+au-1aafc,693,3AW,10301710,AU-VIC,Melbourne,tx,-37.8,144.62,5,5,,,3,au-acma,2026-12-28
+au-r9q1b,693,5SY,1150218,AU-SA,Streaky Bay,tx,-32.76,134.19,1,1,,,3,au-acma,2026-12-28
+au-05zsc,693,4KZ,1153668,AU-QLD,Tully,tx,-18,145.94,0.5,0.5,,,3,au-acma,2026-12-28
+au-0mej2,702,6KP,1198481,AU-WA,Karratha,tx,-20.79,116.89,10,10,,,3,au-acma,2026-12-28
+au-g7csw,702,2BL,1198573,AU-NSW,Sydney,tx,-33.94,150.89,50,50,,,3,au-acma,2026-12-28
+au-x2qh4,711,4QW,1150336,AU-QLD,St George,tx,-28,148.68,10,10,,,3,au-acma,2026-12-28
+au-945bm,720,2RN,1198574,AU-NSW,Armidale,tx,-30.5,151.66,0.05,0.05,,,3,au-acma,2026-12-28
+au-rwstc,720,4AT,1198658,AU-QLD,Atherton,tx,-17.31,145.55,5,5,,,3,au-acma,2026-12-28
+au-rwstc,720,4AT,1198658,AU-QLD,Atherton,tx,-17.31,145.56,5,5,,,3,au-acma,2026-12-28
+au-vskgy,720,2ML,1198575,AU-NSW,Murwillumbah,tx,-28.25,153.49,0.4,0.4,,,3,au-acma,2026-12-28
+au-cem7d,720,3MT,1153089,AU-VIC,Omeo,tx,-37.15,147.66,2,2,,,3,au-acma,2026-12-28
+au-945bm,729,5RN,1198409,AU-SA,Adelaide,tx,-35.1,138.52,50,50,,,3,au-acma,2026-12-28
+au-vskgy,738,2NR,1198576,AU-NSW,Grafton,tx,-29.49,153.11,50,50,,,3,au-acma,2026-12-28
+au-vskgy,738,2NR,1198576,AU-NSW,Grafton,tx,-29.49,153.12,50,50,,,3,au-acma,2026-12-28
+au-fex94,738,6MJ,1150254,AU-WA,Manjimup,tx,-34.32,116.15,5,5,,,3,au-acma,2026-12-28
+au-b28es,747,6SE,1991523,AU-WA,Esperance,tx,-33.77,121.88,5,5,,,3,au-acma,2026-12-28
+au-hdmq1,747,,11304283,AU-NSW,Gosford,tx,-33.42,151.33,,,,,3,au-acma,2026-12-28
+au-g841f,747,7PB,1198329,AU-TAS,Hobart,tx,-42.93,147.5,3.5,3.5,,,3,au-acma,2026-12-28
+au-43tnq,747,8JB,1198346,AU-NT,Jabiru,tx,-12.66,132.85,0.2,0.2,,,3,au-acma,2026-12-28
+au-gq215,747,4QS,1198659,AU-QLD,Toowoomba,tx,-27.15,151.3,10,10,,,3,au-acma,2026-12-28
+au-gq215,747,4QS,1198659,AU-QLD,Toowoomba,tx,-27.14,151.3,10,10,,,3,au-acma,2026-12-28
+au-ty80e,756,6TZ,1150695,AU-WA,Margaret River,tx,-33.8,115.12,2,2,,,3,au-acma,2026-12-28
+au-aav47,756,2TR,1150284,AU-NSW,Taree,tx,-31.82,152.41,2,2,,,3,au-acma,2026-12-28
+au-945bm,756,3RN,1150243,AU-VIC,Wangaratta,tx,-36.27,146.31,10,10,,,3,au-acma,2026-12-28
+au-5ramc,765,4GC,10285556,AU-QLD,Hughenden,tx,-20.84,144.17,0.5,0.5,,,3,au-acma,2026-12-28
+au-t45zv,765,5CC,1384969,AU-SA,Port Lincoln,tx,-34.24,136.2,5,5,,,3,au-acma,2026-12-28
+au-6ytbk,774,3LO,1198445,AU-VIC,Melbourne,tx,-37.72,144.78,50,50,,,3,au-acma,2026-12-28
+au-4xm9j,783,6VA,1385051,AU-WA,Albany,tx,-35.01,117.85,2,2,,,3,au-acma,2026-12-28
+au-chtb0,783,8AL,1150891,AU-NT,Alice Springs,tx,-23.77,133.87,2,2,,,3,au-acma,2026-12-28
+au-945bm,792,4RN,1198660,AU-QLD,Brisbane,tx,-27.31,153.02,25,25,,,3,au-acma,2026-12-28
+au-nbnme,801,4QY,1198661,AU-QLD,Cairns,tx,-17.05,145.78,2,2,,,3,au-acma,2026-12-28
+au-6z2b6,801,,1156586,AU-NSW,Gosford,tx,-33.33,151.47,5,5,,,3,au-acma,2026-12-28
+au-a2we9,801,5RM,1385026,AU-SA,Renmark/Loxton,tx,-34.23,140.64,2,2,,,3,au-acma,2026-12-28
+au-avcve,810,2BA,1198577,AU-NSW,Bega,tx,-36.71,149.82,10,10,,,3,au-acma,2026-12-28
+au-qffh5,819,2GL,1198578,AU-NSW,Glen Innes,tx,-29.79,151.76,10,10,,,3,au-acma,2026-12-28
+au-9a05h,819,6KW,1198483,AU-WA,Kununurra,tx,-15.76,128.73,5,5,,,3,au-acma,2026-12-28
+au-5ramc,828,4GC,10285552,AU-QLD,Charters Towers,tx,-20.07,146.29,1,1,,,3,au-acma,2026-12-28
+au-7t83p,828,6GN,1198485,AU-WA,Geraldton,tx,-28.66,114.71,10,10,,,3,au-acma,2026-12-28
+au-cem7d,828,3GI,1198446,AU-VIC,Sale,tx,-38.19,147.09,10,10,,,3,au-acma,2026-12-28
+au-cem7d,828,3GI,1198446,AU-VIC,Sale,tx,-38.19,147.1,10,10,,,3,au-acma,2026-12-28
+au-xbdq3,837,6ED,1198486,AU-WA,Esperance,tx,-33.75,121.86,1,1,,,3,au-acma,2026-12-28
+au-5dhja,837,4RK,1198662,AU-QLD,Rockhampton,tx,-23.45,150.46,10,10,,,3,au-acma,2026-12-28
+au-20yf5,846,4EL,10301632,AU-QLD,Cairns,tx,-16.9,145.82,5,5,,,3,au-acma,2026-12-28
+au-945bm,846,2RN,1198321,AU-ACT,Canberra,tx,-35.22,149.12,10,10,,,3,au-acma,2026-12-28
+au-67n5c,846,6CA,1198487,AU-WA,Carnarvon,tx,-24.87,113.67,2.5,2.5,,,3,au-acma,2026-12-28
+au-4x6b9,855,4QO,1198664,AU-QLD,Eidsvold,tx,-25.41,151.12,10,10,,,3,au-acma,2026-12-28
+au-6y252,855,3CR,1151101,AU-VIC,Melbourne,tx,-37.89,144.7,3.5,3.5,,,3,au-acma,2026-12-28
+au-4x6b9,855,4QB,1150339,AU-QLD,Pialba,tx,-25.3,152.79,10,10,,,3,au-acma,2026-12-28
+au-z593t,864,7RPH,1385120,AU-TAS,Hobart,tx,-42.95,147.51,2,2,,,3,au-acma,2026-12-28
+au-ty3n4,864,6AM,1385065,AU-WA,Northam,tx,-31.68,116.61,2,2,,,3,au-acma,2026-12-28
+au-tvdvz,864,4GR,1384946,AU-QLD,Toowoomba,tx,-27.6,151.91,2,2,,,3,au-acma,2026-12-28
+au-pqsd3,873,6DB,1198488,AU-WA,Derby (WA),tx,-17.36,123.67,2,2,,,3,au-acma,2026-12-28
+au-pqsd3,873,6DB,1198488,AU-WA,Derby (WA),tx,-17.35,123.67,2,2,,,3,au-acma,2026-12-28
+au-71vsh,873,,1155714,AU-QLD,Innisfail,tx,-17.53,146.05,2,2,,2026-12-28,3,au-acma,2026-12-28
+au-z6g1v,873,2GB,1385019,AU-NSW,Sydney,tx,-33.84,151.06,,6,,,3,au-acma,2026-12-28
+au-p03s6,882,4BC,10301799,AU-QLD,Brisbane,tx,-27.46,153.15,5,5,,,3,au-acma,2026-12-28
+au-sm6aw,882,6PR,1384991,AU-WA,Perth,tx,-31.93,115.92,10,10,,,3,au-acma,2026-12-28
+au-pd1cr,882,3RPH,10446542,AU-VIC,Warrnambool,tx,-38.24,142.61,2,2,,,3,au-acma,2026-12-28
+au-1dk1x,891,5AN,1198410,AU-SA,Adelaide,tx,-35.1,138.52,50,50,,,3,au-acma,2026-12-28
+au-92gs1,891,,1155267,AU-QLD,Townsville,tx,-19.3,147.04,5,5,,,3,au-acma,2026-12-28
+au-93k4f,900,8HA,1385025,AU-NT,Alice Springs,tx,-23.77,133.87,2,2,,,3,au-acma,2026-12-28
+au-qcnj0,900,6BY,10165265,AU-WA,Bridgetown,tx,-34.05,116.18,2,2,,,3,au-acma,2026-12-28
+au-m2fve,900,2LM,1385016,AU-NSW,Lismore,tx,-28.76,153.36,5,5,,,3,au-acma,2026-12-28
+au-rs5zw,900,2LT,1385037,AU-NSW,Lithgow,tx,-33.41,150.1,5,5,,,3,au-acma,2026-12-28
+au-jjr9g,918,4VL,1384943,AU-QLD,Charleville,tx,-26.4,146.22,,2,,,3,au-acma,2026-12-28
+au-w8yv6,918,6NA,1385038,AU-WA,Narrogin,tx,-32.96,117.22,2,2,,,3,au-acma,2026-12-28
+au-80m16,927,4CC,1384949,AU-QLD,Gladstone,tx,-23.86,151.24,5,5,,,3,au-acma,2026-12-28
+au-7nft6,927,3UZ,1384993,AU-VIC,Melbourne,tx,-37.74,145.11,5,5,,,3,au-acma,2026-12-28
+au-g841f,936,4PB,1198665,AU-QLD,Brisbane,tx,-27.31,153.01,10,10,,,3,au-acma,2026-12-28
+au-c14rr,936,6FX,1154651,AU-WA,Fitzroy Crossing,tx,-18.33,125.68,5,5,,,3,au-acma,2026-12-28
+au-tbttc,936,7ZR,1150207,AU-TAS,Hobart,tx,-42.93,147.5,10,10,,,3,au-acma,2026-12-28
+au-c2x3e,945,,1153494,AU-VIC,Bendigo,tx,-36.71,144.22,2,2,,,3,au-acma,2026-12-28
+au-7ks0d,945,4HI,1385061,AU-QLD,Dysart,tx,-22.57,148.37,1,1,,,3,au-acma,2026-12-28
+au-20yf5,954,4EL,10283465,AU-QLD,Gordonvale,tx,-17.13,145.86,0.35,0.35,,,3,au-acma,2026-12-28
+au-hbf3d,954,2UE,1385017,AU-NSW,Sydney,tx,-33.83,151.07,5,5,,,3,au-acma,2026-12-28
+au-ty80e,963,6TZ,1385040,AU-WA,Bunbury,tx,-33.34,115.75,2,2,,,3,au-acma,2026-12-28
+au-xdy16,963,2RG,1384976,AU-NSW,Griffith,tx,-34.33,146.13,5,5,,,3,au-acma,2026-12-28
+au-3ezbe,963,4WK,1384973,AU-QLD,Warwick,tx,-28.02,151.98,5,5,,,3,au-acma,2026-12-28
+au-g841f,972,5PB,1198411,AU-SA,Adelaide,tx,-34.84,138.57,2,2,,,3,au-acma,2026-12-28
+au-ntgn8,972,2DU,1385044,AU-NSW,Cobar,tx,-31.52,145.84,0.3,0.3,,,3,au-acma,2026-12-28
+au-73gg9,972,2MW,1384999,AU-NSW,Murwillumbah,tx,-28.32,153.51,5,5,,,3,au-acma,2026-12-28
+au-kae15,981,3HA,1384959,AU-VIC,Hamilton,tx,-37.68,142.02,2,2,,,3,au-acma,2026-12-28
+au-91hcb,981,6KG,1385069,AU-WA,Kalgoorlie,tx,-30.73,121.5,2,2,,,3,au-acma,2026-12-28
+au-8yajq,981,2NM,1384983,AU-NSW,Muswellbrook,tx,-32.29,150.83,5,5,,,3,au-acma,2026-12-28
+au-945bm,990,3RN,1198447,AU-VIC,Albury/Wodonga,tx,-36.1,146.9,0.5,0.5,,,3,au-acma,2026-12-28
+au-zdzcf,990,8GO,1198400,AU-NT,Nhulunbuy,tx,-12.19,136.79,0.5,0.5,,,3,au-acma,2026-12-28
+au-qcyyt,990,6RPH,10731802,AU-WA,Perth,tx,-31.93,115.92,,,,,3,au-acma,2026-12-28
+au-40njp,990,4RO,1385004,AU-QLD,Rockhampton,tx,-23.58,150.84,5,5,,,3,au-acma,2026-12-28
+au-ayjf5,999,2NB,1150287,AU-NSW,Broken Hill,tx,-31.93,141.48,2,2,,,3,au-acma,2026-12-28
+au-g1d0b,1008,4TAB,1385006,AU-QLD,Brisbane,tx,-27.38,153.24,10,10,,,3,au-acma,2026-12-28
+au-m14hm,1008,,1170202,AU-ACT,Canberra,tx,-35.22,149.13,0.3,0.3,,,3,au-acma,2026-12-28
+au-jysyx,1008,,1952390,AU-WA,Geraldton,tx,-28.78,114.63,2,2,,,3,au-acma,2026-12-28
+au-7162s,1008,,1928525,AU-TAS,Launceston,tx,-41.45,147.22,5,5,,,3,au-acma,2026-12-28
+au-n0a03,1017,,1170832,AU-WA,Bunbury,tx,-33.34,115.74,1,1,,,3,au-acma,2026-12-28
+au-v7nc1,1017,2KY,10236764,AU-NSW,Sydney,tx,-33.84,151.06,5,5,,,3,au-acma,2026-12-28
+au-78v26,1017,6WH,1158288,AU-WA,Wyndham,tx,-15.49,128.14,0.5,0.5,,,3,au-acma,2026-12-28
+au-6929w,1026,4AA,1385009,AU-QLD,Mackay,tx,-21.12,149.21,5,5,,,3,au-acma,2026-12-28
+au-g841f,1026,3PB,1198448,AU-VIC,Melbourne,tx,-37.74,145.11,10,10,,,3,au-acma,2026-12-28
+au-t2ayx,1035,2EA,1144543,AU-NSW,Wollongong,tx,-34.53,150.86,2,2,,,3,au-acma,2026-12-28
+au-r0mv3,1044,6BR,1198490,AU-WA,Bridgetown,tx,-33.92,116.12,1,1,,,3,au-acma,2026-12-28
+au-qyh85,1044,2UH,1150288,AU-NSW,Muswellbrook,tx,-32.23,150.92,2,2,,,3,au-acma,2026-12-28
+au-95k2g,1044,5AU,10285559,AU-SA,Port Pirie,tx,-33.33,138.28,2,2,,,3,au-acma,2026-12-28
+au-6dc8v,1044,4WP,1198666,AU-QLD,Weipa,tx,-12.62,141.89,0.5,0.5,,,3,au-acma,2026-12-28
+au-6z2b6,1053,,1170816,AU-QLD,Brisbane,tx,-27.46,153.12,0.5,0.5,,,3,au-acma,2026-12-28
+au-a21b0,1053,2CA,1384966,AU-ACT,Canberra,tx,-35.22,149.15,5,5,,,3,au-acma,2026-12-28
+au-setx9,1062,5MV,1153273,AU-SA,Renmark/Loxton,tx,-34.27,140.61,2,2,,,3,au-acma,2026-12-28
+au-setx9,1062,5MV,1153273,AU-SA,Renmark/Loxton,tx,-34.27,140.62,2,2,,,3,au-acma,2026-12-28
+au-f42s0,1062,4TI,1198667,AU-QLD,Torres Strait,tx,-10.58,142.21,2,2,,,3,au-acma,2026-12-28
+au-cbsk0,1071,6WB,10165266,AU-WA,Katanning,tx,-33.65,117.5,2,2,,,3,au-acma,2026-12-28
+au-ynq0z,1071,4SB,1384979,AU-QLD,Kingaroy,tx,-26.4,151.83,2,2,,,3,au-acma,2026-12-28
+au-dah9p,1071,3EL,1385056,AU-VIC,Maryborough (Vic),tx,-37.04,143.82,5,5,,,3,au-acma,2026-12-28
+au-p0trr,1080,2MO,1384961,AU-NSW,Gunnedah,tx,-30.98,150.21,2,2,,,3,au-acma,2026-12-28
+au-7162s,1080,,1154091,AU-TAS,Hobart,tx,-42.94,147.51,5,5,,,3,au-acma,2026-12-28
+au-mvtqx,1080,6IX,1960433,AU-WA,Perth,tx,-31.93,115.92,2,2,,,3,au-acma,2026-12-28
+au-vtktg,1089,3WM,1384957,AU-VIC,Horsham,tx,-36.74,142.52,5,5,,,3,au-acma,2026-12-28
+au-1hghf,1089,2EL,1385048,AU-NSW,Orange,tx,-33.46,149.12,5,5,,,3,au-acma,2026-12-28
+au-945bm,1098,2RN,1198579,AU-NSW,Goulburn,tx,-34.75,149.7,0.2,0.2,,,3,au-acma,2026-12-28
+au-hs3hm,1098,4LG,1385046,AU-QLD,Longreach,tx,-23.39,144.22,2,2,,,3,au-acma,2026-12-28
+au-tk1vq,1098,6MD,1385050,AU-WA,Merredin,tx,-31.5,118.21,2,2,,,3,au-acma,2026-12-28
+au-t2ayx,1107,2EA,1198831,AU-NSW,Sydney,tx,-33.84,151.08,5,5,,,3,au-acma,2026-12-28
+au-yejst,1116,4BH,1143919,AU-QLD,Brisbane,tx,-27.36,153.09,,6.3,,,3,au-acma,2026-12-28
+au-hj2k8,1116,3AK,1188158,AU-VIC,Melbourne,tx,-37.74,145.11,5,5,,,3,au-acma,2026-12-28
+au-ncd6k,1125,1RPH,172880,AU-ACT,Canberra,tx,-35.21,149.12,2,2,,,3,au-acma,2026-12-28
+au-y6a39,1134,2AD,1384955,AU-NSW,Armidale,tx,-30.54,151.6,2,2,,,3,au-acma,2026-12-28
+au-pt4g5,1134,3CS,1384956,AU-VIC,Colac,tx,-38.32,143.53,5,5,,,3,au-acma,2026-12-28
+au-ty80e,1134,6TZ,10165272,AU-WA,Collie,tx,-33.37,116.19,2,2,,,3,au-acma,2026-12-28
+au-7ks0d,1143,4HI,1385060,AU-QLD,Emerald,tx,-23.54,148.2,5,5,,,3,au-acma,2026-12-28
+au-h5yv9,1143,2HD,1384954,AU-NSW,Newcastle,tx,-32.86,151.7,2,2,,,3,au-acma,2026-12-28
+au-g841f,1152,6PB,1912714,AU-WA,Busselton,tx,-33.66,115.23,10,10,,,3,au-acma,2026-12-28
+au-486kf,1152,2WG,1385015,AU-NSW,Wagga Wagga,tx,-35.04,147.42,2,2,,,3,au-acma,2026-12-28
+au-1vghm,1161,7FG,1150206,AU-TAS,Fingal,tx,-41.69,147.88,1,1,,,3,au-acma,2026-12-28
+au-0m1hm,1161,4FC,1385023,AU-QLD,Maryborough (Qld),tx,-25.46,152.73,2,2,,,3,au-acma,2026-12-28
+au-25rsn,1161,5PA,1150219,AU-SA,Naracoorte,tx,-36.94,140.67,10,10,,,3,au-acma,2026-12-28
+au-q4kxg,1170,2CH,10074869,AU-NSW,Sydney,tx,-33.84,151.06,,5,,,3,au-acma,2026-12-28
+au-pd1cr,1179,3RPH,1385113,AU-VIC,Melbourne,tx,-37.74,145.11,5,5,,,3,au-acma,2026-12-28
+au-ch7hn,1188,6XM,1198491,AU-WA,Exmouth,tx,-21.96,114.13,2,2,,,3,au-acma,2026-12-28
+au-6pjjc,1188,2NZ,1991728,AU-NSW,Inverell,tx,-29.77,151.23,2,2,,,3,au-acma,2026-12-28
+au-2zpja,1197,5RPH,1170627,AU-SA,Adelaide,tx,-34.84,138.57,2,2,,,3,au-acma,2026-12-28
+au-apwdj,1197,4BI,1170692,AU-QLD,Brisbane,tx,-27.52,153,,0.5,,,3,au-acma,2026-12-28
+au-7xzar,1206,2CC,1384967,AU-ACT,Canberra,tx,-35.22,149.12,,5,,,3,au-acma,2026-12-28
+au-22sa2,1206,,1191917,AU-WA,Perth,tx,-31.93,115.92,2,2,,,3,au-acma,2026-12-28
+au-fbhk4,1215,,1170213,AU-NSW,Bowral,tx,-34.54,150.35,0.35,0.35,,,3,au-acma,2026-12-28
+au-7ks0d,1215,4HI,1384945,AU-QLD,Moranbah,tx,-22,148.02,0.25,0.25,,,3,au-acma,2026-12-28
+au-1x500,1215,6NM,1198492,AU-WA,Northam,tx,-31.66,116.68,0.5,0.5,,,3,au-acma,2026-12-28
+au-t2ayx,1224,3EA,1198833,AU-VIC,Melbourne,tx,-37.62,144.93,5,5,,,3,au-acma,2026-12-28
+au-9pkec,1224,2RPH,1139587,AU-NSW,Sydney,tx,-33.81,150.91,5,5,,,3,au-acma,2026-12-28
+au-h6rw2,1233,2NC,1198580,AU-NSW,Newcastle,tx,-32.8,151.66,10,10,,,3,au-acma,2026-12-28
+au-92gs1,1242,,1153482,AU-NT,Darwin,tx,-12.42,130.85,2,2,,,3,au-acma,2026-12-28
+au-9jsvv,1242,4AK,1384987,AU-QLD,Oakey,tx,-27.46,151.76,2,2,,,3,au-acma,2026-12-28
+au-z4rhr,1242,3GV,1384980,AU-VIC,Sale,tx,-38.06,147.03,5,5,,,3,au-acma,2026-12-28
+au-ntgn8,1251,2DU,1385043,AU-NSW,Dubbo,tx,-32.27,148.67,2,2,,,3,au-acma,2026-12-28
+au-188pv,1260,3SR,1385057,AU-VIC,Shepparton,tx,-36.38,145.54,2,2,,,3,au-acma,2026-12-28
+au-cj5vk,1260,4MW,1154792,AU-QLD,Torres Strait,tx,-10.58,142.21,2,2,,,3,au-acma,2026-12-28
+au-945bm,1269,6RN,1913742,AU-WA,Busselton,tx,-33.66,115.23,5,5,,,3,au-acma,2026-12-28
+au-cq3ym,1269,2SM,1385018,AU-NSW,Sydney,tx,-33.84,151.08,5,5,,,3,au-acma,2026-12-28
+au-6swqd,1278,3EE,1384952,AU-VIC,Melbourne,tx,-37.74,145.11,5,5,,,3,au-acma,2026-12-28
+au-y8cgt,1296,4RPH,1385115,AU-QLD,Brisbane,tx,-27.46,153.12,5,5,,,3,au-acma,2026-12-28
+au-945bm,1296,6RN,1153092,AU-WA,Wagin,tx,-33.34,117.09,10,10,,,3,au-acma,2026-12-28
+au-945bm,1305,5RN,1198412,AU-SA,Renmark/Loxton,tx,-34.27,140.61,2,2,,,3,au-acma,2026-12-28
+au-945bm,1305,5RN,1198412,AU-SA,Renmark/Loxton,tx,-34.27,140.62,2,2,,,3,au-acma,2026-12-28
+au-a0e2d,1314,3BT,1385055,AU-VIC,Ballarat,tx,-37.54,143.78,5,5,,,3,au-acma,2026-12-28
+au-p3602,1314,,1170114,AU-NSW,Wollongong,tx,-34.52,150.87,5,5,,,3,au-acma,2026-12-28
+au-qnxhf,1323,5DN,1384941,AU-SA,Adelaide,tx,-34.84,138.58,,3.3,,,3,au-acma,2026-12-28
+au-w18a3,1323,,1186849,AU-ACT,Canberra,tx,-35.23,149.12,0.4,0.4,,,3,au-acma,2026-12-28
+au-fa5qc,1332,4BU,1385030,AU-QLD,Bundaberg,tx,-24.84,152.41,5,5,,,3,au-acma,2026-12-28
+au-wz0p8,1332,3SH,1385027,AU-VIC,Swan Hill,tx,-35.41,143.58,2,2,,,3,au-acma,2026-12-28
+au-t3ewx,1341,,1306086,AU-VIC,Geelong,tx,-38.17,144.46,5,5,,,3,au-acma,2026-12-28
+au-m14hm,1341,,1170113,AU-NSW,Newcastle,tx,-32.89,151.68,5,5,,,3,au-acma,2026-12-28
+au-b70hv,1350,2LF,1384963,AU-NSW,Young,tx,-34.34,148.34,5,5,,,3,au-acma,2026-12-28
+au-sg7f4,1359,,1152311,AU-VIC,Mildura/Sunraysia,tx,-34.2,142.17,0.2,0.2,,,3,au-acma,2026-12-28
+au-xsp6r,1377,3MP,1188157,AU-VIC,Melbourne,tx,-37.93,145.22,5,5,,,3,au-acma,2026-12-28
+au-3w5pe,1386,,1170739,AU-NSW,Penrith,tx,-33.87,150.72,0.3,0.3,,,3,au-acma,2026-12-28
+au-6dqc3,1395,5AA,1384970,AU-SA,Adelaide,tx,-34.76,138.61,5,5,,,3,au-acma,2026-12-28
+au-3pwnp,1395,2LG,1198581,AU-NSW,Lithgow (City),tx,-33.49,150.16,0.2,0.2,,,3,au-acma,2026-12-28
+au-bv9f4,1404,,1152692,AU-WA,Busselton,tx,-33.7,115.18,4,4,,,3,au-acma,2026-12-28
+au-1twde,1404,2PK,1385052,AU-NSW,Parkes/Forbes,tx,-33.17,148.21,2,2,,,3,au-acma,2026-12-28
+au-t2ayx,1413,2EA,1198386,AU-NSW,Newcastle,tx,-32.86,151.7,5,5,,,3,au-acma,2026-12-28
+au-n0a03,1413,,1154961,AU-VIC,Shepparton,tx,-36.38,145.54,0.5,0.5,,,3,au-acma,2026-12-28
+au-k5r58,1422,,1150643,AU-VIC,Melbourne,tx,-37.83,144.76,5,5,,,3,au-acma,2026-12-28
+au-x4vy8,1422,4AM,1385059,AU-QLD,Port Douglas,tx,-16.5,145.45,1,1,,,3,au-acma,2026-12-28
+au-gty12,1422,,1961777,AU-WA,Wagin,tx,-33.33,117.36,2,2,,,3,au-acma,2026-12-28
+au-j3r2p,1431,,1170736,AU-WA,Kalgoorlie,tx,-30.72,121.47,2,2,,,3,au-acma,2026-12-28
+au-945bm,1431,2RN,1198582,AU-NSW,Wollongong,tx,-34.53,150.86,2,2,,,3,au-acma,2026-12-28
+au-t2ayx,1440,1EA,1144546,AU-ACT,Canberra,tx,-35.22,149.12,2,2,,,3,au-acma,2026-12-28
+au-fsfat,1449,,1152328,AU-WA,Mandurah,tx,-32.64,115.8,2,2,,,3,au-acma,2026-12-28
+au-g841f,1458,2PB,1198583,AU-NSW,Newcastle,tx,-32.8,151.66,2,2,,,3,au-acma,2026-12-28
+au-fp87k,1467,3ML,1385047,AU-VIC,Mildura/Sunraysia,tx,-34.18,142.12,2,2,,,3,au-acma,2026-12-28
+au-25rsn,1476,5MG,1198414,AU-SA,Mount Gambier,tx,-37.82,140.79,1,1,,,3,au-acma,2026-12-28
+au-nc9mg,1476,4ZR,1385064,AU-QLD,Roma,tx,-26.57,148.82,2,2,,,3,au-acma,2026-12-28
+au-x9brg,1485,4HU,1198669,AU-QLD,Hughenden,tx,-20.84,144.19,0.05,0.05,,,3,au-acma,2026-12-28
+au-8wp1d,1485,5LN,1198413,AU-SA,Port Lincoln,tx,-34.73,135.88,0.2,0.2,,,3,au-acma,2026-12-28
+au-945bm,1485,2RN,1198584,AU-NSW,Wilcannia,tx,-31.56,143.37,0.1,0.1,,,3,au-acma,2026-12-28
+au-t2ayx,1485,2EA,1198387,AU-NSW,Wollongong,tx,-34.51,150.88,0.15,0.15,,,3,au-acma,2026-12-28
+au-j1hmj,1494,2AY,1385029,AU-NSW,Albury,tx,-36.05,146.96,2,2,,,3,au-acma,2026-12-28
+au-beaj2,1494,6EL,11616585,AU-WA,Margaret River,tx,-33.8,115.12,2,2,,,3,au-acma,2026-12-28
+au-vrkqp,1503,3KND,1170839,AU-VIC,Melbourne,tx,-37.74,145.11,5,5,,,3,au-acma,2026-12-28
+au-945bm,1512,2RN,1198585,AU-NSW,Newcastle,tx,-32.8,151.66,10,10,,,3,au-acma,2026-12-28
+au-kgzqx,1521,2QN,1385035,AU-NSW,Deniliquin,tx,-35.63,144.91,2,2,,,3,au-acma,2026-12-28
+au-y0d83,1530,2VM,1384984,AU-NSW,Moree,tx,-29.49,149.89,2,2,,,3,au-acma,2026-12-28
+au-92gs1,1539,,1150803,AU-SA,Adelaide,tx,-34.76,138.61,5,5,,,3,au-acma,2026-12-28
+au-6z2b6,1539,,1150817,AU-NSW,Sydney,tx,-33.85,151.08,1,1,,,3,au-acma,2026-12-28
+au-5dhja,1548,4QD,1198670,AU-QLD,Emerald,tx,-23.46,148.15,50,50,,,3,au-acma,2026-12-28
+au-fbhk4,1557,,1152310,AU-SA,Renmark/Loxton,tx,-34.23,140.64,0.5,0.5,,,3,au-acma,2026-12-28
+au-bfwe4,1566,4GM,1198671,AU-QLD,Gympie,tx,-26.21,152.69,0.2,0.2,,,3,au-acma,2026-12-28
+au-5tapw,1566,VL2NI,12127195,,Norfolk Island,tx,-29.03,167.96,,,,,3,au-acma,2026-12-28
+au-wh4h7,1575,,1170116,AU-NSW,Wollongong,tx,-34.51,150.88,5,5,,,3,au-acma,2026-12-28
+au-jjr9g,1584,4VL,10072738,AU-QLD,Cunnamulla,tx,-28.11,145.69,0.161,0.161,,,3,au-acma,2026-12-28
+au-80m16,1584,4CC,1384951,AU-QLD,Rockhampton,tx,-23.35,150.47,0.5,0.5,,,3,au-acma,2026-12-28
+au-1vghm,1584,7SH,1153091,AU-TAS,St Helens,tx,-41.33,148.29,0.1,0.1,,,3,au-acma,2026-12-28
+au-2dy1b,1584,2WA,1198586,AU-NSW,Wilcannia,tx,-31.56,143.37,0.1,0.1,,,3,au-acma,2026-12-28
+au-h9vxb,1584,5WM,1198415,AU-SA,Woomera,tx,-31.2,136.83,0.05,0.05,,,3,au-acma,2026-12-28
+au-6z2b6,1593,,1150834,AU-VIC,Melbourne,tx,-37.64,145.02,5,5,,,3,au-acma,2026-12-28
+au-m14hm,1593,,1170819,AU-NSW,Murwillumbah,tx,-28.25,153.49,0.2,0.2,,,3,au-acma,2026-12-28
+au-avcve,1602,2CP,1198587,AU-NSW,Cooma,tx,-36.23,149.14,0.396,0.396,,,3,au-acma,2026-12-28
+au-1acwv,1602,5LC,1198416,AU-SA,Leigh Creek South,tx,-30.6,138.4,0.2,0.2,,,3,au-acma,2026-12-28
+au-tneeq,1602,3WL,1198449,AU-VIC,Warrnambool,tx,-38.36,142.5,0.25,0.25,,,3,au-acma,2026-12-28

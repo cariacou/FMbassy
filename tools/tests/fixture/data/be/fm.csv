@@ -1,0 +1,4 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+be-00001,,,,88000,,,BE-WHT,,,,,,,,,3,x-test,2026-12-01
+be-00002,,,,89000,,,BE-WLX,Arlon,tx,49.68,5.82,10,,,,3,x-test,2026-12-01
+be-00002,,,,89500,,,BE-WLX,Arlon,tx,49.68,5.82,10,,,,3,x-test,2026-12-01

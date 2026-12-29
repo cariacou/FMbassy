@@ -1,0 +1,393 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-58ds5,,,,88100,KCCO,766778,US-NM,Clayton,tx,36.46,-103.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2wsm3,,,,88100,KYHA,762138,US-NM,Clovis,tx,34.44,-103.21,1,,,,3,us-fcc-lms,2026-12-28
+us-m7av5,,,,88100,KENE,174721,US-NM,Eagle Tail,tx,36.68,-104.41,1.25,,,,3,us-fcc-lms,2026-12-28
+us-m1jh5,,,,88100,KUSW,124178,US-NM,Flora Vista,tx,36.67,-108.23,4.1,,,,3,us-fcc-lms,2026-12-28
+us-m0yym,,,,88100,KGGA,94220,US-NM,Gallup,tx,35.60,-108.68,0.19,,,,3,us-fcc-lms,2026-12-28
+us-63j63,,,,88100,KIDS,93047,US-NM,Grants,tx,35.12,-107.90,0.1,,,,3,us-fcc-lms,2026-12-28
+us-cfvzh,,,,88100,KQTO,173481,US-NM,Hurley,tx,32.86,-108.24,2,,,,3,us-fcc-lms,2026-12-28
+us-ced2z,,,,88100,K201CC,10927,US-NM,Las Cruces,tx,32.26,-106.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3zzp3,,,,88100,K201IW,76186,US-NM,Las Vegas,tx,35.60,-105.26,0.041,,,,3,us-fcc-lms,2026-12-28
+us-wz01q,,,,88100,KENP,768910,US-NM,Las Vegas,tx,35.63,-105.24,0.7,,,,3,us-fcc-lms,2026-12-28
+us-hj6kx,,,,88100,KOFJ,768390,US-NM,Mountain View,tx,35.04,-108.31,0.195,,,,3,us-fcc-lms,2026-12-28
+us-k2mb3,,,,88100,KNHO,768312,US-NM,Roswell,tx,33.39,-104.62,0.35,,,,3,us-fcc-lms,2026-12-28
+us-r53ph,,,,88100,KNMA,122932,US-NM,Tularosa,tx,32.83,-105.89,3.34,,,,3,us-fcc-lms,2026-12-28
+us-ced2z,,,,88300,KLYT,10945,US-NM,Albuquerque,tx,35.21,-106.45,4.1,,,,3,us-fcc-lms,2026-12-28
+us-45jtd,,,,88300,KLHK,93053,US-NM,Hobbs,tx,32.71,-103.09,3.6,,,,3,us-fcc-lms,2026-12-28
+us-s909v,,,,88300,K202EF,154457,US-NM,Tucumcari,tx,35.14,-103.75,0.14,,,,3,us-fcc-lms,2026-12-28
+us-78ssp,,,,88500,K203EZ,10948,US-NM,Alamogordo,tx,32.83,-105.89,0.01,,,,3,us-fcc-lms,2026-12-28
+us-44vp1,,,,88500,K203FW,10895,US-NM,Clovis,tx,34.44,-103.21,0.025,,,,3,us-fcc-lms,2026-12-28
+us-2czjz,,,,88500,KENU,174722,US-NM,Des Moines,tx,36.71,-103.88,0.24,,,,3,us-fcc-lms,2026-12-28
+us-s909v,,,,88500,K203ES,154423,US-NM,Roswell,tx,33.39,-104.62,0.099,,,,3,us-fcc-lms,2026-12-28
+us-xe5jj,,,,88500,KENG,174172,US-NM,Ruidoso,tx,33.40,-105.78,0.071,,,,3,us-fcc-lms,2026-12-28
+us-v7qzk,,,,88700,KYAS,768232,US-NM,Artesia,tx,32.86,-104.39,0.5,,,,3,us-fcc-lms,2026-12-28
+us-zars3,,,,88700,KXNM,172770,US-NM,Encino,tx,34.68,-105.69,18,,,,3,us-fcc-lms,2026-12-28
+us-nenwy,,,,88700,K204GJ,92322,US-NM,Las Vegas,tx,35.60,-105.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4hha5,,,,88700,KVLK,122812,US-NM,Milan,tx,35.25,-107.60,0.26,,,,3,us-fcc-lms,2026-12-28
+us-s909v,,,,88700,K204DB,89528,US-NM,Portales,tx,34.22,-103.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,88700,K204BU,20540,US-NM,Silver City,tx,32.84,-108.24,0.011,,,,3,us-fcc-lms,2026-12-28
+us-h9w7v,,,,88700,KBOM,93246,US-NM,Socorro,tx,34.07,-106.96,0.1,,,,3,us-fcc-lms,2026-12-28
+us-dkv3e,,,,88700,KRTC,175761,US-NM,Truth Or Consequence,tx,32.97,-107.23,0.17,,,,3,us-fcc-lms,2026-12-28
+us-7cpqq,,,,88700,KSFQ,762150,US-NM,Virden,tx,32.89,-109.32,1.6,,,,3,us-fcc-lms,2026-12-28
+us-2sxne,,,,88900,KHII,89990,US-NM,Cloudcroft,tx,32.99,-105.71,2.1,,,,3,us-fcc-lms,2026-12-28
+us-re67z,,,,88900,K205EX,154270,US-NM,Clovis,tx,34.44,-103.21,0.06,,,,3,us-fcc-lms,2026-12-28
+us-5mqf5,,,,88900,KNMI,47890,US-NM,Farmington,tx,36.67,-108.23,27,,,,3,us-fcc-lms,2026-12-28
+us-04er6,,,,88900,KLLU,94212,US-NM,Gallup,tx,35.60,-108.69,0.6,,,,3,us-fcc-lms,2026-12-28
+us-0qyw2,,,,88900,KRUC,76906,US-NM,Las Cruces,tx,32.28,-106.91,0.5,,,,3,us-fcc-lms,2026-12-28
+us-7wype,,,,88900,KVMG,177164,US-NM,Raton,tx,36.99,-104.47,0.45,,,,3,us-fcc-lms,2026-12-28
+us-2pwsr,,,,88900,KENM,174720,US-NM,Tucumcari,tx,35.13,-103.70,3,,,,3,us-fcc-lms,2026-12-28
+us-hergd,,,,89100,KANW,4273,US-NM,Albuquerque,tx,35.21,-106.45,3.15,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89100,K206EG,77537,US-NM,Portales,tx,34.19,-103.28,0.099,,,,3,us-fcc-lms,2026-12-28
+us-mhhyg,,,,89100,KQAI,121997,US-NM,Roswell,tx,33.39,-104.62,2,,,,3,us-fcc-lms,2026-12-28
+us-rhmy5,,,,89100,KURU,171541,US-NM,Silver City,tx,32.86,-108.24,10.5,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,89300,K207CZ,92835,US-NM,Carlsbad,tx,32.44,-104.19,0.115,,,,3,us-fcc-lms,2026-12-28
+us-78ssp,,,,89300,K207CQ,90091,US-NM,Gallup,tx,35.54,-108.74,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6n8mq,,,,89300,KELP-FM,93942,US-NM,Mesquite,tx,32.08,-106.73,3,,,,3,us-fcc-lms,2026-12-28
+us-3zzp3,,,,89300,K207EQ,18348,US-NM,Ruidoso,tx,33.40,-105.78,0.049,,,,3,us-fcc-lms,2026-12-28
+us-t8mwj,,,,89500,K208AS,55522,US-NM,Alamogordo,tx,32.83,-105.89,0.053,,,,3,us-fcc-lms,2026-12-28
+us-9gcmb,,,,89500,K208ED,94158,US-NM,Deming,tx,32.30,-107.76,0.05,,,,3,us-fcc-lms,2026-12-28
+us-wkyd1,,,,89500,K220GM,88470,US-NM,Placitas,tx,35.21,-106.45,0.009,,,,3,us-fcc-lms,2026-12-28
+us-3zzp3,,,,89500,KENW-FM,18344,US-NM,Portales,tx,34.25,-103.24,100,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,89500,K208DR,92755,US-NM,Roswell,tx,33.36,-104.64,0.115,,,,3,us-fcc-lms,2026-12-28
+us-nh984,,,,89500,KSZK,762450,US-NM,Virden,tx,32.89,-109.32,0.43,,,,3,us-fcc-lms,2026-12-28
+us-9gcmb,,,,89700,K209EG,94044,US-NM,Artesia,tx,32.79,-104.21,0.025,,,,3,us-fcc-lms,2026-12-28
+us-gf3hg,,,,89700,KUUT,91346,US-NM,Farmington,tx,36.67,-108.23,1.35,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89700,K215EG,85731,US-NM,Gallup,tx,35.54,-108.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c30c2,,,,89700,KMBN,82482,US-NM,Las Cruces,tx,32.28,-106.91,0.5,,,,3,us-fcc-lms,2026-12-28
+us-j758p,,,,89700,KDNM,762521,US-NM,Lordsburg,tx,32.35,-108.71,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rv0j3,,,,89700,KTDB,55010,US-NM,Ramah,tx,34.97,-108.43,15,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,89700,K209FC,154461,US-NM,Tucumcari,tx,35.14,-103.75,0.14,,,,3,us-fcc-lms,2026-12-28
+us-pjtty,,,,89900,KYCM,93483,US-NM,Alamogordo,tx,32.83,-105.89,1.6,,,,3,us-fcc-lms,2026-12-28
+us-s59cq,,,,89900,KUNM,6083,US-NM,Albuquerque,tx,35.21,-106.45,21.5,,,,3,us-fcc-lms,2026-12-28
+us-vgbm8,,,,89900,K210EB,81422,US-NM,Clovis,tx,34.44,-103.21,0.17,,,,3,us-fcc-lms,2026-12-28
+us-d8tsv,,,,90100,KNIZ,174368,US-NM,Gallup,tx,35.52,-108.73,0.8,,,,3,us-fcc-lms,2026-12-28
+us-78ssp,,,,90100,K211CW,78075,US-NM,Hobbs,tx,32.72,-103.10,0.057,,,,3,us-fcc-lms,2026-12-28
+us-3p1t4,,,,90100,KCEI,82299,US-NM,Red River,tx,36.86,-106.02,2.05,,,,3,us-fcc-lms,2026-12-28
+us-2qyaa,,,,90100,KRLU,122124,US-NM,Roswell,tx,33.36,-104.64,2.4,,,,3,us-fcc-lms,2026-12-28
+us-nenwy,,,,90100,K211DW,93777,US-NM,Tucumcari,tx,35.13,-103.70,0.028,,,,3,us-fcc-lms,2026-12-28
+us-9gcmb,,,,90300,K212BB,20654,US-NM,Alamogordo,tx,32.83,-105.89,0.011,,,,3,us-fcc-lms,2026-12-28
+us-1d616,,,,90300,KLXC,176295,US-NM,Carlsbad,tx,32.44,-104.19,1.1,,,,3,us-fcc-lms,2026-12-28
+us-gfx87,,,,90300,KELU,122198,US-NM,Clovis,tx,34.44,-103.21,14,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90300,K212GQ,78619,US-NM,Farmington,tx,36.66,-108.22,0.05,,,,3,us-fcc-lms,2026-12-28
+us-n5baj,,,,90300,KANM,83874,US-NM,Grants,tx,35.25,-107.60,19.5,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90300,K212GF,79364,US-NM,Las Cruces,tx,32.40,-106.76,0.007,,,,3,us-fcc-lms,2026-12-28
+us-5fzaa,,,,90300,KLYN,766737,US-NM,Las Vegas,tx,35.60,-105.26,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gepb6,,,,90300,K212GD,1636,US-NM,Raton,tx,36.86,-104.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-seg3j,,,,90300,KYWH,768233,US-NM,Ruidoso,tx,33.38,-105.66,0.7,,,,3,us-fcc-lms,2026-12-28
+us-hergd,,,,90300,K216GQ,6049,US-NM,Santa Fe,tx,35.79,-105.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-78ssp,,,,90300,K212EH,76190,US-NM,Silver City,tx,32.84,-108.24,0.002,,,,3,us-fcc-lms,2026-12-28
+us-cq0sr,,,,90500,KCIE,31128,US-NM,Dulce,tx,36.98,-106.97,4.8,,,,3,us-fcc-lms,2026-12-28
+us-s59cq,,,,90500,K213ET,69414,US-NM,Eagle Nest,tx,36.55,-105.19,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90500,K213EA,88509,US-NM,Roswell,tx,33.36,-104.64,0.115,,,,3,us-fcc-lms,2026-12-28
+us-exvv8,,,,90500,KZTU-FM,174833,US-NM,Tucumcari,tx,35.18,-103.72,6,,,,3,us-fcc-lms,2026-12-28
+us-ze7k9,,,,90500,KENY,768269,US-NM,Wagon Mound,tx,35.98,-104.90,0.2,,,,3,us-fcc-lms,2026-12-28
+us-px203,,,,90700,KNKT,122203,US-NM,Cannon Afb,tx,34.45,-103.62,25,,,,3,us-fcc-lms,2026-12-28
+us-12pkh,,,,90700,KHBX,768531,US-NM,Hobbs,tx,32.77,-103.18,0.75,,,,3,us-fcc-lms,2026-12-28
+us-t8mwj,,,,90700,KRWG,55515,US-NM,Las Cruces,tx,32.26,-106.98,100,,,,3,us-fcc-lms,2026-12-28
+us-0hf30,,,,90700,KQLV,59067,US-NM,Santa Fe,tx,35.21,-106.45,20,,,,3,us-fcc-lms,2026-12-28
+us-vg5xm,,,,90900,KRRT,94047,US-NM,Arroyo Seco,tx,36.40,-105.54,5.1,,,,3,us-fcc-lms,2026-12-28
+us-9gcmb,,,,90900,K215EK,92128,US-NM,Carlsbad,tx,32.47,-104.20,0.092,,,,3,us-fcc-lms,2026-12-28
+us-smx1y,,,,90900,KSJE,58863,US-NM,Farmington,tx,36.70,-108.22,15,,,,3,us-fcc-lms,2026-12-28
+us-zaxqv,,,,90900,KENB,767230,US-NM,Roswell,tx,33.40,-104.59,4,,,,3,us-fcc-lms,2026-12-28
+us-3zzp3,,,,90900,K215DT,18345,US-NM,San Augustin,tx,35.40,-105.19,0.104,,,,3,us-fcc-lms,2026-12-28
+us-fs9fh,,,,90900,KSHI,74600,US-NM,Zuni,tx,35.09,-108.79,0.1,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,91100,K216EA,89830,US-NM,Alamogordo,tx,32.83,-105.89,0.01,,,,3,us-fcc-lms,2026-12-28
+us-kb3vh,,,,91100,KAJZ-LP,788248,US-NM,Albuquerque,tx,35.06,-106.58,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bhcsy,,,,91100,KAQF,76096,US-NM,Clovis,tx,34.44,-103.21,0.45,,,,3,us-fcc-lms,2026-12-28
+us-s59cq,,,,91100,K216CU,69415,US-NM,Cuba,tx,36.01,-106.84,0.008,,,,3,us-fcc-lms,2026-12-28
+us-n2y5d,,,,91100,KAQW-FM,767644,US-NM,Espanola,tx,36.10,-106.12,21,,,,3,us-fcc-lms,2026-12-28
+us-2v7sp,,,,91100,KEZF,172582,US-NM,Grants,tx,35.25,-107.60,1,,,,3,us-fcc-lms,2026-12-28
+us-hergd,,,,91100,K216AW,4193,US-NM,Grants,tx,35.12,-107.90,0.175,,,,3,us-fcc-lms,2026-12-28
+us-jg16x,,,,91100,KEDP,4281,US-NM,Las Vegas,tx,35.59,-105.22,3,,,,3,us-fcc-lms,2026-12-28
+us-4n7pe,,,,91100,K216DQ,87446,US-NM,"Raton, Etc.",tx,37.24,-104.52,0.016,,,,3,us-fcc-lms,2026-12-28
+us-3zzp3,,,,91100,K216BJ,55507,US-NM,Roswell,tx,33.40,-104.59,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t5maj,,,,91100,KLCF,175456,US-NM,Truth Or Consequences,tx,32.97,-107.23,1,,,,3,us-fcc-lms,2026-12-28
+us-6gz3r,,,,91300,KDUO,766743,US-NM,Columbus,tx,31.83,-107.64,1,,,,3,us-fcc-lms,2026-12-28
+us-c53qn,,,,91300,K217EU,106693,US-NM,Farmington,tx,36.69,-108.22,0.062,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,91300,K217FA,91449,US-NM,Portales,tx,34.20,-103.32,0.045,,,,3,us-fcc-lms,2026-12-28
+us-dd1aw,,,,91300,KSQR,768715,US-NM,Questa,tx,36.66,-105.63,2.2,,,,3,us-fcc-lms,2026-12-28
+us-sn4p3,,,,91300,KLXZ,91581,US-NM,Ruidoso,tx,33.40,-105.78,0.5,,,,3,us-fcc-lms,2026-12-28
+us-2symh,,,,91300,KRXG,174264,US-NM,Silver City,tx,32.85,-108.24,0.7,,,,3,us-fcc-lms,2026-12-28
+us-nenwy,,,,91500,KFLQ,20637,US-NM,Albuquerque,tx,35.21,-106.45,20,,,,3,us-fcc-lms,2026-12-28
+us-zeb5b,,,,91500,KRUX,4209,US-NM,Las Cruces,tx,32.31,-106.78,1.9,,,,3,us-fcc-lms,2026-12-28
+us-zpxfy,,,,91500,K218FN,1694,US-NM,Las Vegas,tx,35.60,-105.26,0.034,,,,3,us-fcc-lms,2026-12-28
+us-pmnvj,,,,91500,KFNM,762522,US-NM,Lordsburg,tx,32.35,-108.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,91500,K218EF,149467,US-NM,Truth Or Consequence,tx,32.97,-107.23,0.01,,,,3,us-fcc-lms,2026-12-28
+us-dd713,,,,91700,KLAG,81333,US-NM,Alamogordo,tx,32.83,-105.89,1.4,,,,3,us-fcc-lms,2026-12-28
+us-p4j9s,,,,91700,KYOL,172922,US-NM,Chama,tx,36.90,-106.58,0.065,,,,3,us-fcc-lms,2026-12-28
+us-3019s,,,,91700,K219LT,79275,US-NM,Clayton,tx,36.46,-103.19,0.14,,,,3,us-fcc-lms,2026-12-28
+us-re67z,,,,91700,K219DR,88624,US-NM,Clovis,tx,34.44,-103.21,0.098,,,,3,us-fcc-lms,2026-12-28
+us-3zzp3,,,,91700,K219DP,90376,US-NM,Fort Sumner,tx,34.48,-104.36,0.106,,,,3,us-fcc-lms,2026-12-28
+us-kqdga,,,,91700,KTGW,89170,US-NM,Fruitland,tx,36.70,-108.22,12,,,,3,us-fcc-lms,2026-12-28
+us-je9rd,,,,91700,KGLP,23052,US-NM,Gallup,tx,35.60,-108.68,0.88,,,,3,us-fcc-lms,2026-12-28
+us-msh1n,,,,91700,KOBH,92883,US-NM,Hobbs,tx,32.71,-103.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pgx20,,,,91700,KPCV,170140,US-NM,Portales,tx,34.17,-103.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v04q4,,,,91700,KGCN,91494,US-NM,Roswell,tx,33.36,-104.64,3.5,,,,3,us-fcc-lms,2026-12-28
+us-a4t6y,,,,91700,KVLP,91794,US-NM,Tucumcari,tx,35.14,-103.75,2.8,,,,3,us-fcc-lms,2026-12-28
+us-s59cq,,,,91900,K220EM,69412,US-NM,Dzilth-Na-O-Dith-Hle,tx,36.42,-107.84,0.009,,,,3,us-fcc-lms,2026-12-28
+us-ew2mz,,,,91900,KRAR,93833,US-NM,Espanola,tx,36.15,-106.04,5.9,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,91900,K220GF,78657,US-NM,Las Cruces,tx,32.40,-106.76,0.006,,,,3,us-fcc-lms,2026-12-28
+us-m012n,,,,91900,KRRE,122283,US-NM,Las Vegas,tx,35.60,-105.26,0.1,,,,3,us-fcc-lms,2026-12-28
+us-t8mwj,,,,91900,K220AO,55514,US-NM,Lordsburg,tx,32.33,-108.73,0.055,,,,3,us-fcc-lms,2026-12-28
+us-78ssp,,,,91900,K220CE,10918,US-NM,Ruidoso,tx,33.40,-105.78,0.082,,,,3,us-fcc-lms,2026-12-28
+us-rsz21,,,,91900,KANR,93046,US-NM,Santa Rosa,tx,34.96,-104.68,0.1,,,,3,us-fcc-lms,2026-12-28
+us-vaer7,,,,91900,KXFR,91553,US-NM,Socorro,tx,34.40,-107.01,12,,,,3,us-fcc-lms,2026-12-28
+us-s59cq,,,,91900,K220AV,55567,US-NM,Taos,tx,36.40,-105.54,0.043,,,,3,us-fcc-lms,2026-12-28
+us-t8mwj,,,,91900,K220AN,55512,US-NM,Truth Or Consequence,tx,32.97,-107.22,0.055,,,,3,us-fcc-lms,2026-12-28
+us-vm8g3,,,,92100,KATK-FM,54514,US-NM,Carlsbad,tx,32.45,-104.21,6,,,,3,us-fcc-lms,2026-12-28
+us-q3044,,,,92100,K221DJ,30200,US-NM,Farmington,tx,36.70,-108.22,0.101,,,,3,us-fcc-lms,2026-12-28
+us-cx0c9,,,,92100,K221EK,142306,US-NM,Glenwood/Silver City,tx,33.30,-108.93,0.01,,,,3,us-fcc-lms,2026-12-28
+us-3zzp3,,,,92100,K221DM,18343,US-NM,"Wagon Mound, Etc.",tx,35.98,-104.90,0.163,,,,3,us-fcc-lms,2026-12-28
+us-g7wfy,,,,92300,KRST,12584,US-NM,Albuquerque,tx,35.22,-106.45,22,,,,3,us-fcc-lms,2026-12-28
+us-mk3kg,,,,92500,KRWN,47096,US-NM,Farmington,tx,36.70,-108.22,63,,,,3,us-fcc-lms,2026-12-28
+us-haxnm,,,,92500,K223BH,156844,US-NM,Roswell,tx,33.42,-104.57,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x2fhh,,,,92700,KDSK-FM,52454,US-NM,Grants,tx,35.16,-107.84,0.265,,,,3,us-fcc-lms,2026-12-28
+us-jba99,,,,92700,KRSY-FM,14028,US-NM,La Luz,tx,32.97,-105.99,6,,,,3,us-fcc-lms,2026-12-28
+us-rktw9,,,,92700,K224FI,137743,US-NM,Las Cruces,tx,32.30,-106.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c0e7f,,,,92700,KBQL,165327,US-NM,Las Vegas,tx,35.58,-105.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c7w37,,,,92700,KQAY-FM,54167,US-NM,Tucumcari,tx,35.17,-103.71,3,,,,3,us-fcc-lms,2026-12-28
+us-er7yn,,,,92900,KTZA,52066,US-NM,Artesia,tx,32.79,-104.21,100,,,,3,us-fcc-lms,2026-12-28
+us-tvfxq,,,,92900,KYBR,73118,US-NM,Espanola,tx,36.03,-105.81,15.5,,,,3,us-fcc-lms,2026-12-28
+us-2kye6,,,,92900,K225CH,79321,US-NM,Rio Rancho,tx,35.22,-106.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2ecpf,,,,92900,KSCQ,3367,US-NM,Silver City,tx,32.84,-108.24,11.5,,,,3,us-fcc-lms,2026-12-28
+us-medbg,,,,92900,KMXQ,72615,US-NM,Socorro,tx,34.05,-106.91,0.137,,,,3,us-fcc-lms,2026-12-28
+us-f9cje,,,,93300,KOBQ,11250,US-NM,Albuquerque,tx,35.21,-106.45,21.5,,,,3,us-fcc-lms,2026-12-28
+us-pw0fg,,,,93300,K227CB,144753,US-NM,Gallup,tx,35.50,-108.73,0.13,,,,3,us-fcc-lms,2026-12-28
+us-509xk,,,,93300,K227BY,145865,US-NM,Hobbs,tx,32.68,-103.15,0.25,,,,3,us-fcc-lms,2026-12-28
+us-005pp,,,,93300,KRWD,198802,US-NM,Texico,tx,34.44,-103.21,6.1,,,,3,us-fcc-lms,2026-12-28
+us-bh7pz,,,,93500,KFDP-LP,194601,US-NM,Bloomfield,tx,36.73,-107.98,0.1,,,,3,us-fcc-lms,2026-12-28
+us-3zzp3,,,,93500,K228DP,18351,US-NM,Clayton,tx,36.46,-103.19,0.17,,,,3,us-fcc-lms,2026-12-28
+us-t8mwj,,,,93500,K228DK,55518,US-NM,Deming,tx,32.26,-107.76,0.01,,,,3,us-fcc-lms,2026-12-28
+us-t5maj,,,,93500,K228FI,139209,US-NM,Las Cruces,tx,32.31,-106.82,0.018,,,,3,us-fcc-lms,2026-12-28
+us-px203,,,,93500,K228DQ,81230,US-NM,Portales,tx,34.19,-103.28,0.174,,,,3,us-fcc-lms,2026-12-28
+us-k6mg6,,,,93500,KWES-FM,70824,US-NM,Ruidoso,tx,33.39,-105.67,25,,,,3,us-fcc-lms,2026-12-28
+us-qvmdt,,,,93500,KNCE,183377,US-NM,Taos,tx,36.39,-105.59,3,,,,3,us-fcc-lms,2026-12-28
+us-p5b5c,,,,93700,K229CL,158009,US-NM,Albuquerque,tx,35.22,-106.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-69wts,,,,93700,K229AS,141223,US-NM,Artesia,tx,32.82,-104.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9kxny,,,,93700,KXXI,35029,US-NM,Gallup,tx,35.49,-108.74,0.94,,,,3,us-fcc-lms,2026-12-28
+us-3y2xj,,,,93700,KRMK,171005,US-NM,Las Vegas,tx,35.60,-105.20,0.12,,,,3,us-fcc-lms,2026-12-28
+us-8w090,,,,93700,K229BV,146345,US-NM,Roswell,tx,33.44,-104.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dzm36,,,,93700,K229DS,202221,US-NM,Silver City,tx,32.77,-108.30,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vp58r,,,,93900,K230CI,202110,US-NM,Carlsbad,tx,32.45,-104.21,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wnvvn,,,,93900,KGMG-LP,197187,US-NM,Clovis,tx,34.43,-103.19,0.1,,,,3,us-fcc-lms,2026-12-28
+us-0vr1q,,,,93900,K230AF,78074,US-NM,Kirtland,tx,36.66,-108.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w6k27,,,,93900,KRTN-FM,55189,US-NM,Raton,tx,36.68,-104.41,26,,,,3,us-fcc-lms,2026-12-28
+us-sht5g,,,,94100,KZRR,68609,US-NM,Albuquerque,tx,35.21,-106.45,22.5,,,,3,us-fcc-lms,2026-12-28
+us-wshpv,,,,94100,KZOR,48944,US-NM,Hobbs,tx,32.82,-103.23,100,,,,3,us-fcc-lms,2026-12-28
+us-3emmj,,,,94300,KYEE,7866,US-NM,Alamogordo,tx,32.95,-105.95,3,,,,3,us-fcc-lms,2026-12-28
+us-cpwhh,,,,94300,KDEM,39245,US-NM,Deming,tx,32.25,-107.76,3,,,,3,us-fcc-lms,2026-12-28
+us-yfvaf,,,,94300,K232GD,139354,US-NM,Doña Ana,tx,32.40,-106.76,0.02,,,,3,us-fcc-lms,2026-12-28
+us-1q5dw,,,,94500,KYAT,35028,US-NM,Gallup,tx,35.61,-108.69,100,,,,3,us-fcc-lms,2026-12-28
+us-f90e7,,,,94500,K233CG,88468,US-NM,Sandia,tx,35.22,-106.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z941d,,,,94700,K234AQ,147648,US-NM,Ruidoso,tx,33.33,-105.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7wf07,,,,94700,KLBU-FM2,123368,US-NM,Santa Fe,tx,35.68,-105.99,2.3,,,,3,us-fcc-lms,2026-12-28
+us-7wf07,,,,94700,KLBU,31801,US-NM,Santa Fe,tx,35.82,-105.57,100,,,,3,us-fcc-lms,2026-12-28
+us-z6wzk,,,,94900,KWYK-FM,4039,US-NM,Aztec,tx,36.70,-108.22,100,,,,3,us-fcc-lms,2026-12-28
+us-pjyac,,,,94900,K235BR,138863,US-NM,Gallup East,tx,35.61,-108.69,0.24,,,,3,us-fcc-lms,2026-12-28
+us-rk5pp,,,,94900,KBIM-FM,34854,US-NM,Roswell,tx,33.41,-104.52,0.21,,,,3,us-fcc-lms,2026-12-28
+us-nbhj3,,,,95100,KABQ-FM,39265,US-NM,Corrales,tx,35.07,-106.78,9,,,,3,us-fcc-lms,2026-12-28
+us-w6k27,,,,95100,K236AK,92013,US-NM,Eagle Nest,tx,36.64,-105.23,0.01,,,,3,us-fcc-lms,2026-12-28
+us-3j5z9,,,,95100,KNUW,41114,US-NM,Santa Clara,tx,32.86,-108.24,7.7,,,,3,us-fcc-lms,2026-12-28
+us-s909v,,,,95300,K237EQ,147964,US-NM,Farmington,tx,36.67,-108.23,0.023,,,,3,us-fcc-lms,2026-12-28
+us-8s665,,,,95500,KHFM,52813,US-NM,Santa Fe,tx,35.21,-106.45,0.0061,,,,3,us-fcc-lms,2026-12-28
+us-pw0fg,,,,95700,KPCL,70444,US-NM,Farmington,tx,36.73,-108.20,100,,,,3,us-fcc-lms,2026-12-28
+us-sp4qb,,,,95700,KLEA,2870,US-NM,Hobbs,tx,32.72,-103.15,25,,,,3,us-fcc-lms,2026-12-28
+us-510m1,,,,95900,KZHM,189481,US-NM,Alamogordo,tx,32.83,-105.89,2.25,,,,3,us-fcc-lms,2026-12-28
+us-tcxfp,,,,95900,K240BL,8824,US-NM,Albuquerque,tx,35.22,-106.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3j5z9,,,,95900,K240DV,139358,US-NM,Las Cruces,tx,32.28,-106.87,0.05,,,,3,us-fcc-lms,2026-12-28
+us-8s665,,,,95900,K240CN,22654,US-NM,Ruidoso,tx,33.40,-105.78,0.009,,,,3,us-fcc-lms,2026-12-28
+us-w3xey,,,,95900,K240EC,93408,US-NM,Santa Fe,tx,35.68,-105.99,0.07,,,,3,us-fcc-lms,2026-12-28
+us-yvawq,,,,95900,KSSR-FM,84190,US-NM,Santa Rosa,tx,34.95,-104.65,50,,,,3,us-fcc-lms,2026-12-28
+us-kkq90,,,,95900,KEPS,762441,US-NM,Skyline-Ganipa,tx,35.25,-107.60,0.08,,,,3,us-fcc-lms,2026-12-28
+us-x22vb,,,,95900,KKIT,164164,US-NM,Taos,tx,36.36,-105.48,4,,,,3,us-fcc-lms,2026-12-28
+us-r6pd2,,,,96100,KFLH,762507,US-NM,Chama,tx,36.90,-106.60,2.5,,,,3,us-fcc-lms,2026-12-28
+us-zerrx,,,,96100,K241BP,155376,US-NM,Farmington,tx,36.70,-108.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-skgqc,,,,96100,KPQN,191515,US-NM,Roswell,tx,33.40,-104.38,50,,,,3,us-fcc-lms,2026-12-28
+us-5wa7e,,,,96300,KKOB-FM,48596,US-NM,Albuquerque,tx,35.21,-106.45,20,,,,3,us-fcc-lms,2026-12-28
+us-q17w2,,,,96300,K242DB,202470,US-NM,Carlsbad,tx,32.45,-104.21,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z6pcr,,,,96500,KLDK-LP,133630,US-NM,Dixon,tx,36.21,-105.90,0.1,,,,3,us-fcc-lms,2026-12-28
+us-kd63k,,,,96500,K243AO,22173,US-NM,Farmington,tx,36.70,-108.22,0.205,,,,3,us-fcc-lms,2026-12-28
+us-kygpe,,,,96500,KLMA,50155,US-NM,Hobbs,tx,32.46,-103.28,100,,,,3,us-fcc-lms,2026-12-28
+us-8vv1w,,,,96500,KBKZ,78993,US-NM,Raton,tx,36.99,-104.47,5.4,,,,3,us-fcc-lms,2026-12-28
+us-dzm36,,,,96500,K243BH,148667,US-NM,Silver City,tx,32.77,-108.30,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e707t,,,,96700,KNMB,87766,US-NM,Capitan,tx,33.40,-105.78,4,,,,3,us-fcc-lms,2026-12-28
+us-xe6v5,,,,96700,KSHF-LP,192808,US-NM,Espanola,tx,35.99,-106.05,0.1,,,,3,us-fcc-lms,2026-12-28
+us-w3xey,,,,96700,KSFE,183361,US-NM,Grants,tx,35.25,-107.60,0.265,,,,3,us-fcc-lms,2026-12-28
+us-heh4g,,,,96700,K244FF,157004,US-NM,Las Cruces,tx,32.30,-106.80,0.16,,,,3,us-fcc-lms,2026-12-28
+us-96szp,,,,96700,KMDZ,88975,US-NM,Las Vegas,tx,35.58,-105.22,6.5,,,,3,us-fcc-lms,2026-12-28
+us-20n81,,,,96700,K244FD,143508,US-NM,Taos,tx,36.25,-105.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c182w,,,,96900,K245CD,140729,US-NM,Albuquerque,tx,35.21,-106.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-39gaf,,,,96900,KDAG,29519,US-NM,Farmington,tx,36.81,-107.89,2,,,,3,us-fcc-lms,2026-12-28
+us-ypr06,,,,96900,KMRD-LP,194010,US-NM,Madrid,tx,35.40,-106.15,0.035,,,,3,us-fcc-lms,2026-12-28
+us-5r6ks,,,,97100,K246BP,143936,US-NM,Eagle Nest,tx,36.64,-105.23,0.01,,,,3,us-fcc-lms,2026-12-28
+us-89hzx,,,,97100,K246CY,203284,US-NM,Gallup,tx,35.53,-108.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-510m1,,,,97100,K246CG,148434,US-NM,Las Cruces,tx,32.27,-106.87,0.092,,,,3,us-fcc-lms,2026-12-28
+us-s8mt1,,,,97100,KBCQ-FM,57722,US-NM,Roswell,tx,33.40,-104.38,100,,,,3,us-fcc-lms,2026-12-28
+us-0cvq1,,,,97300,KKSS,63928,US-NM,Santa Fe,tx,35.78,-106.53,100,,,,3,us-fcc-lms,2026-12-28
+us-r21vk,,,,97500,K248CB,156993,US-NM,Alamogordo,tx,32.92,-105.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wbfhh,,,,97500,KLMX-FM,189503,US-NM,Clayton,tx,36.44,-103.19,52,,,,3,us-fcc-lms,2026-12-28
+us-rc0pc,,,,97500,KNDN-FM,189502,US-NM,Shiprock,tx,36.46,-109.10,1.5,,,,3,us-fcc-lms,2026-12-28
+us-7q206,,,,97500,K248CV,143941,US-NM,Taos,tx,36.58,-105.46,0.018,,,,3,us-fcc-lms,2026-12-28
+us-pw0fg,,,,97500,K248CL,152757,US-NM,Tohatchi,tx,35.91,-108.77,0.01,,,,3,us-fcc-lms,2026-12-28
+us-0f86b,,,,97700,KLVO,25529,US-NM,Belen,tx,35.21,-106.45,0.0061,,,,3,us-fcc-lms,2026-12-28
+us-gat8e,,,,97700,K249FB,156827,US-NM,Santa Fe,tx,35.68,-105.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ft2qx,,,,97900,KTMN,191499,US-NM,Cloudcroft,tx,32.99,-105.71,19,,,,3,us-fcc-lms,2026-12-28
+us-fvsjv,,,,97900,KISZ-FM1,85691,US-NM,Farmington,tx,36.70,-108.22,5,,,,3,us-fcc-lms,2026-12-28
+us-78ssp,,,,97900,K250AB,10924,US-NM,Roswell,tx,33.39,-104.62,0.205,,,,3,us-fcc-lms,2026-12-28
+us-kqdga,,,,97900,K250AI,146596,US-NM,Thoreau,tx,35.47,-108.24,0.013,,,,3,us-fcc-lms,2026-12-28
+us-v7kqd,,,,98100,K251AU,139245,US-NM,Albuquerque,tx,35.21,-106.45,0.165,,,,3,us-fcc-lms,2026-12-28
+us-y63de,,,,98100,KBAC,40639,US-NM,Las Vegas,tx,35.55,-105.03,100,,,,3,us-fcc-lms,2026-12-28
+us-y63de,,,,98100,KBAC-FM1,40638,US-NM,Santa Fe,tx,35.68,-105.99,1.585,,,,3,us-fcc-lms,2026-12-28
+us-1jc0k,,,,98100,K251CJ,201267,US-NM,Taos,tx,36.39,-105.59,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nbm2c,,,,98300,K252FM,138867,US-NM,Gallup South,tx,35.61,-108.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k50qn,,,,98300,K252CV,16824,US-NM,Hobbs,tx,32.67,-103.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-a6d4n,,,,98500,KABG,44000,US-NM,Los Alamos,tx,35.21,-106.45,14,,,,3,us-fcc-lms,2026-12-28
+us-aztye,,,,98700,KBNM-LP,133409,US-NM,Belen,tx,34.67,-106.77,0.1,,,,3,us-fcc-lms,2026-12-28
+us-754sq,,,,98700,KMTH,4279,US-NM,Maljamar,tx,32.92,-103.78,100,,,,3,us-fcc-lms,2026-12-28
+us-m9d3k,,,,98700,KSNM,60322,US-NM,Truth Or Consequence,tx,32.97,-107.22,49,,,,3,us-fcc-lms,2026-12-28
+us-9rsyn,,,,98900,K255AU,138678,US-NM,Corrales,tx,35.21,-106.45,0.099,,,,3,us-fcc-lms,2026-12-28
+us-zygrd,,,,99100,KCLV-FM,74563,US-NM,Clovis,tx,34.39,-103.19,100,,,,3,us-fcc-lms,2026-12-28
+us-rk34t,,,,99100,KGLX,60596,US-NM,Gallup,tx,35.54,-108.74,51,,,,3,us-fcc-lms,2026-12-28
+us-5z1b2,,,,99100,K256AR,88945,US-NM,Ruidoso,tx,33.40,-105.78,0.015,,,,3,us-fcc-lms,2026-12-28
+us-t5me7,,,,99100,KXMT,18421,US-NM,Taos,tx,36.79,-106.05,60,,,,3,us-fcc-lms,2026-12-28
+us-prw3x,,,,99100,KFMM,72368,US-NM,Virden,tx,32.89,-109.32,3.9,,,,3,us-fcc-lms,2026-12-28
+us-fvsjv,,,,99300,K257DQ,78542,US-NM,Farmington,tx,36.70,-108.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-q8bfn,,,,99300,K257EQ,146004,US-NM,Raton,tx,36.89,-104.44,0.01,,,,3,us-fcc-lms,2026-12-28
+us-9gcmb,,,,99300,KWFL,57715,US-NM,Roswell,tx,33.36,-104.64,16.5,,,,3,us-fcc-lms,2026-12-28
+us-zpv3j,,,,99500,KMGA,11231,US-NM,Albuquerque,tx,35.21,-106.45,22.5,,,,3,us-fcc-lms,2026-12-28
+us-sc164,,,,99500,KXPZ,63453,US-NM,Las Cruces,tx,32.55,-107.19,100,,,,3,us-fcc-lms,2026-12-28
+us-59b0a,,,,99700,K259CJ,141822,US-NM,Raton,tx,36.89,-104.44,0.099,,,,3,us-fcc-lms,2026-12-28
+us-4npsw,,,,99900,KMGG-LP,192230,US-NM,Albuquerque,tx,35.10,-106.50,0.1,,,,3,us-fcc-lms,2026-12-28
+us-b3qc7,,,,99900,KKTC,43767,US-NM,Angel Fire,tx,36.38,-105.24,1.75,,,,3,us-fcc-lms,2026-12-28
+us-h276t,,,,99900,KTQM-FM,14749,US-NM,Clovis,tx,34.36,-103.22,100,,,,3,us-fcc-lms,2026-12-28
+us-hj3y1,,,,99900,KTRO-LP,197623,US-NM,Espanola,tx,36.00,-106.06,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gt8kd,,,,99900,K260DJ,201049,US-NM,Las Vegas,tx,35.58,-105.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xpgc6,,,,99900,KUPR-LP,192359,US-NM,Placitas,tx,35.30,-106.42,0.093,,,,3,us-fcc-lms,2026-12-28
+us-1m1hw,,,,99900,K260CT,139602,US-NM,Santa Fe,tx,35.70,-105.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s909v,,,,99900,K260AR,154442,US-NM,Socorro,tx,34.05,-106.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b3qc7,,,,99900,KKTC-FM1,183441,US-NM,Taos,tx,36.39,-105.59,0.3,,,,3,us-fcc-lms,2026-12-28
+us-tqa6w,,,,99900,KXTC,74310,US-NM,Thoreau,tx,35.60,-108.68,100,,,,3,us-fcc-lms,2026-12-28
+us-kqdga,,,,100100,K261DT,144695,US-NM,Cuba,tx,36.12,-106.96,0.033,,,,3,us-fcc-lms,2026-12-28
+us-xhymb,,,,100100,K261FB,203279,US-NM,Farmington,tx,36.70,-108.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yhrbd,,,,100100,KCMG-LP,134891,US-NM,Lovington,tx,32.94,-103.35,0.1,,,,3,us-fcc-lms,2026-12-28
+us-dq32x,,,,100100,KKSC-LP,134039,US-NM,Silver City,tx,32.74,-108.29,0.05,,,,3,us-fcc-lms,2026-12-28
+us-ynr7v,,,,100300,KPEK,4704,US-NM,Albuquerque,tx,35.21,-106.45,22.5,,,,3,us-fcc-lms,2026-12-28
+us-htkbh,,,,100500,K263BF,156931,US-NM,Alamogordo,tx,32.92,-105.93,0.099,,,,3,us-fcc-lms,2026-12-28
+us-cnma8,,,,100500,K263AZ,149424,US-NM,Hobbs,tx,32.73,-103.15,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s898f,,,,100500,KZDB,57720,US-NM,Roswell,tx,33.40,-104.53,100,,,,3,us-fcc-lms,2026-12-28
+us-v3maw,,,,100700,KLVF,34441,US-NM,Las Vegas,tx,35.60,-105.21,10,,,,3,us-fcc-lms,2026-12-28
+us-s909v,,,,100700,KXXQ,17161,US-NM,Milan,tx,35.47,-108.24,100,,,,3,us-fcc-lms,2026-12-28
+us-vhphs,,,,100700,K264BH,141244,US-NM,Nambe,tx,35.90,-105.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9gcmb,,,,100700,K264BA,93636,US-NM,Portales,tx,34.08,-103.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k4602,,,,100700,K264BS,141836,US-NM,Raton,tx,36.89,-104.44,0.099,,,,3,us-fcc-lms,2026-12-28
+us-rvxrx,,,,100700,K264AE,43768,US-NM,Taos,tx,36.39,-105.59,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hyt80,,,,100900,K265CA,53641,US-NM,Albuquerque,tx,35.21,-106.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gs26k,,,,100900,KNMJ,40206,US-NM,Eunice,tx,32.47,-103.16,50,,,,3,us-fcc-lms,2026-12-28
+us-kdtmq,,,,100900,K278DD,200659,US-NM,Farmington,tx,36.70,-108.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rmrh5,,,,101100,KVLC,31530,US-NM,Hatch,tx,32.68,-107.18,100,,,,3,us-fcc-lms,2026-12-28
+us-rjdnt,,,,101100,KVNM-LP,192176,US-NM,"Veguita, Nm",tx,34.51,-106.77,0.063,,,,3,us-fcc-lms,2026-12-28
+us-rgewb,,,,101100,KSFR,67340,US-NM,White Rock,tx,35.89,-106.39,2.9,,,,3,us-fcc-lms,2026-12-28
+us-9fdxt,,,,101300,KYLZ,16750,US-NM,Albuquerque,tx,35.07,-106.78,3.8,,,,3,us-fcc-lms,2026-12-28
+us-v617k,,,,101500,KRMQ-FM,84330,US-NM,Clovis,tx,34.25,-103.24,100,,,,3,us-fcc-lms,2026-12-28
+us-jfc82,,,,101500,KTAL-LP,195571,US-NM,Las Cruces,tx,32.31,-106.82,0.05,,,,3,us-fcc-lms,2026-12-28
+us-rs8s2,,,,101500,KVSF-FM,83285,US-NM,Pecos,tx,35.55,-105.59,25,,,,3,us-fcc-lms,2026-12-28
+us-fmdnt,,,,101500,KIDX,87732,US-NM,Ruidoso,tx,33.40,-105.78,6,,,,3,us-fcc-lms,2026-12-28
+us-rs8s2,,,,101500,KVSF-FM1,161770,US-NM,Santa Fe,tx,35.61,-105.91,0.2,,,,3,us-fcc-lms,2026-12-28
+us-wr173,,,,101500,KTNN-FM,191366,US-NM,Tohatchi,tx,35.91,-108.77,2.25,,,,3,us-fcc-lms,2026-12-28
+us-q4peq,,,,101700,K269GQ,145998,US-NM,Raton,tx,36.68,-104.41,0.011,,,,3,us-fcc-lms,2026-12-28
+us-hb9m8,,,,101700,KQTM,65256,US-NM,Rio Rancho,tx,35.19,-106.47,0.2,,,,3,us-fcc-lms,2026-12-28
+us-a92w2,,,,101900,K270CS,202805,US-NM,Alamogordo,tx,32.89,-105.95,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7q206,,,,101900,KTAO,64602,US-NM,Taos,tx,36.25,-105.65,1.2,,,,3,us-fcc-lms,2026-12-28
+us-pw0fg,,,,101900,K270AP,144774,US-NM,Thoreau,tx,35.47,-108.24,0.013,,,,3,us-fcc-lms,2026-12-28
+us-sk33d,,,,101900,K270CE,10919,US-NM,Truth Or Consequence,tx,33.14,-107.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8fz90,,,,102100,KQUQ-LP,197331,US-NM,Albuquerque,tx,35.04,-106.72,0.1,,,,3,us-fcc-lms,2026-12-28
+us-dndrw,,,,102100,K271CP,144688,US-NM,Albuquerque,tx,35.13,-106.62,0.099,,,,3,us-fcc-lms,2026-12-28
+us-q5qf6,,,,102100,K271DC,201471,US-NM,Edgewood,tx,35.19,-106.19,0.099,,,,3,us-fcc-lms,2026-12-28
+us-8qk2t,,,,102100,KTRA-FM,16827,US-NM,Farmington,tx,36.81,-107.89,100,,,,3,us-fcc-lms,2026-12-28
+us-njhyr,,,,102100,K271AB,35024,US-NM,Gallup,tx,35.54,-108.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4jcz0,,,,102100,KNMQ,164088,US-NM,Socorro,tx,34.07,-106.96,0.1,,,,3,us-fcc-lms,2026-12-28
+us-y63de,,,,102300,K272ET,143961,US-NM,Eagle Nest,tx,36.64,-105.23,0.01,,,,3,us-fcc-lms,2026-12-28
+us-bcp9q,,,,102500,KALN,164178,US-NM,Dexter,tx,33.40,-104.38,50,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,102500,K273BM,149436,US-NM,Farmington,tx,36.70,-108.22,0.062,,,,3,us-fcc-lms,2026-12-28
+us-k8v3f,,,,102500,KIOT,73117,US-NM,Los Lunas,tx,35.21,-106.45,20,,,,3,us-fcc-lms,2026-12-28
+us-q1k4t,,,,102900,K275AO,139243,US-NM,Albuquerque,tx,35.22,-106.45,0.099,,,,3,us-fcc-lms,2026-12-28
+us-9qtb5,,,,102900,KNFT-FM,28126,US-NM,Bayard,tx,32.84,-108.24,5.1,,,,3,us-fcc-lms,2026-12-28
+us-267vn,,,,102900,KIXN,14024,US-NM,Hobbs,tx,32.70,-103.13,1,,,,3,us-fcc-lms,2026-12-28
+us-h5qx1,,,,102900,KOLZ,76749,US-NM,Kirtland,tx,36.81,-107.89,100,,,,3,us-fcc-lms,2026-12-28
+us-6p4x4,,,,102900,KJFA-FM,83297,US-NM,Pecos,tx,35.67,-105.55,3.7,,,,3,us-fcc-lms,2026-12-28
+us-6p4x4,,,,102900,KJFA-FM3,136434,US-NM,Santa Fe,tx,35.68,-105.99,1.585,,,,3,us-fcc-lms,2026-12-28
+us-d6yss,,,,103100,KHQT,33457,US-NM,Las Cruces,tx,32.31,-106.78,1,,,,3,us-fcc-lms,2026-12-28
+us-8s665,,,,103100,K276ED,86395,US-NM,Roswell,tx,33.39,-104.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v7vmc,,,,103300,KDRF,55052,US-NM,Albuquerque,tx,35.22,-106.45,0.5,,,,3,us-fcc-lms,2026-12-28
+us-pw0fg,,,,103500,K278BN,144772,US-NM,Cuba,tx,36.12,-106.96,0.036,,,,3,us-fcc-lms,2026-12-28
+us-w0tv1,,,,103700,KNMZ,14030,US-NM,Alamogordo,tx,32.89,-105.95,6,,,,3,us-fcc-lms,2026-12-28
+us-8dqps,,,,103700,K279BP,89268,US-NM,Albuquerque,tx,35.22,-106.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5g2bv,,,,103700,KYVA-FM,61902,US-NM,Church Rock,tx,35.61,-108.69,100,,,,3,us-fcc-lms,2026-12-28
+us-6gmp4,,,,103700,KPZA-FM,31594,US-NM,Jal,tx,32.43,-103.15,100,,,,3,us-fcc-lms,2026-12-28
+us-pwze5,,,,103700,K279BW,78195,US-NM,Las Vegas,tx,35.60,-105.21,0.02,,,,3,us-fcc-lms,2026-12-28
+us-20n81,,,,103700,KLNN,164283,US-NM,Questa,tx,36.68,-105.54,51,,,,3,us-fcc-lms,2026-12-28
+us-624k7,,,,103700,K279CX,156867,US-NM,Santa Fe,tx,35.68,-105.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-20n81,,,,103700,KLNN-FM1,172165,US-NM,Taos,tx,36.42,-105.62,0.375,,,,3,us-fcc-lms,2026-12-28
+us-ybnex,,,,103900,K280FL,152956,US-NM,Aztec,tx,36.81,-107.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4za1g,,,,103900,KGRT-FM,63951,US-NM,Las Cruces,tx,32.31,-106.82,6,,,,3,us-fcc-lms,2026-12-28
+us-wnzxy,,,,104100,KCDY,33299,US-NM,Carlsbad,tx,32.57,-104.09,100,,,,3,us-fcc-lms,2026-12-28
+us-fzhmr,,,,104100,KTEG,53652,US-NM,Santa Fe,tx,35.78,-106.53,100,,,,3,us-fcc-lms,2026-12-28
+us-65pyt,,,,104300,K282BW,201470,US-NM,Grants,tx,35.13,-107.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t3m37,,,,104300,K282CD,202798,US-NM,Los Lunas,tx,34.80,-106.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mbk5y,,,,104500,KKFG,29521,US-NM,Bloomfield,tx,36.71,-107.99,100,,,,3,us-fcc-lms,2026-12-28
+us-a9f8n,,,,104500,K283CV,200589,US-NM,Clayton,tx,36.44,-103.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gjyzj,,,,104500,KVIW-LP,195665,US-NM,Deming,tx,32.26,-107.77,0.05,,,,3,us-fcc-lms,2026-12-28
+us-s909v,,,,104500,K283AQ,138653,US-NM,El Dorado,tx,35.69,-105.98,0.05,,,,3,us-fcc-lms,2026-12-28
+us-djyf9,,,,104500,K283BC,152867,US-NM,Hobbs,tx,32.71,-103.15,0.036,,,,3,us-fcc-lms,2026-12-28
+us-ztt07,,,,104500,K283CG,152916,US-NM,Las Cruces,tx,32.31,-106.82,0.215,,,,3,us-fcc-lms,2026-12-28
+us-bcp9q,,,,104500,K283CB,142745,US-NM,Ruidoso,tx,33.39,-105.66,0.028,,,,3,us-fcc-lms,2026-12-28
+us-0s1nx,,,,104700,KNFZ,65704,US-NM,Bosque Farms,tx,34.77,-106.86,100,,,,3,us-fcc-lms,2026-12-28
+us-3q8r7,,,,104700,K284DA,152832,US-NM,Clovis,tx,34.44,-103.21,0.205,,,,3,us-fcc-lms,2026-12-28
+us-2zw2b,,,,104700,KMOU,14927,US-NM,Roswell,tx,33.41,-104.38,100,,,,3,us-fcc-lms,2026-12-28
+us-f9whj,,,,104900,K285AH,22034,US-NM,"Aztec, Etc.",tx,36.81,-107.90,0.025,,,,3,us-fcc-lms,2026-12-28
+us-erfdz,,,,104900,KMVR,54946,US-NM,Mesilla Park,tx,32.30,-106.80,3,,,,3,us-fcc-lms,2026-12-28
+us-4b6ph,,,,105100,KWMW,39522,US-NM,Maljamar,tx,32.86,-103.77,100,,,,3,us-fcc-lms,2026-12-28
+us-0ynjv,,,,105100,KKRG-FM,7051,US-NM,Santa Fe,tx,35.21,-106.45,0.047,,,,3,us-fcc-lms,2026-12-28
+us-w0nqq,,,,105300,KZZX,34923,US-NM,Alamogordo,tx,32.89,-105.95,3,,,,3,us-fcc-lms,2026-12-28
+us-033xk,,,,105300,K287AC,35820,US-NM,Farmington,tx,36.67,-108.23,0.041,,,,3,us-fcc-lms,2026-12-28
+us-jtjaf,,,,105500,KQRI,84247,US-NM,Bosque Farms,tx,35.21,-106.45,16,,,,3,us-fcc-lms,2026-12-28
+us-mt2r6,,,,105500,KSKV-LP,788162,US-NM,Santa Fe,tx,35.68,-105.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-b3s36,,,,105500,KTRZ,191510,US-NM,Taos,tx,36.39,-105.59,4,,,,3,us-fcc-lms,2026-12-28
+us-spyk9,,,,105700,KBFH-LP,787967,US-NM,Farmington,tx,36.77,-108.14,0.1,,,,3,us-fcc-lms,2026-12-28
+us-0rftz,,,,105900,KROZ-LP,133891,US-NM,Hobbs,tx,32.71,-103.15,0.1,,,,3,us-fcc-lms,2026-12-28
+us-37n1v,,,,105900,KSEL-FM,4816,US-NM,Portales,tx,34.19,-103.28,100,,,,3,us-fcc-lms,2026-12-28
+us-bnt3k,,,,105900,K290AY,156941,US-NM,Ruidoso,tx,33.39,-105.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4bejn,,,,105900,KRZY-FM,65475,US-NM,Santa Fe,tx,35.21,-106.45,0.045,,,,3,us-fcc-lms,2026-12-28
+us-szchr,,,,106100,KPZE-FM,77842,US-NM,Carlsbad,tx,32.79,-104.21,100,,,,3,us-fcc-lms,2026-12-28
+us-x5ccw,,,,106100,K291AD,18349,US-NM,Des Moines,tx,36.71,-103.88,0.116,,,,3,us-fcc-lms,2026-12-28
+us-earn8,,,,106100,KFMQ,40806,US-NM,Gallup,tx,35.49,-108.83,100,,,,3,us-fcc-lms,2026-12-28
+us-aspmr,,,,106300,K292GJ,155525,US-NM,Alamogordo,tx,32.95,-105.95,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vhphs,,,,106300,K292GV,155103,US-NM,Espanola,tx,36.10,-106.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pw965,,,,106300,K292KL,143099,US-NM,Farmington,tx,36.70,-108.22,0.095,,,,3,us-fcc-lms,2026-12-28
+us-qm7nf,,,,106300,KXOT,51762,US-NM,Los Lunas,tx,34.80,-106.82,100,,,,3,us-fcc-lms,2026-12-28
+us-8s665,,,,106300,K292FW,142747,US-NM,Taos,tx,36.40,-105.54,0.075,,,,3,us-fcc-lms,2026-12-28
+us-a6mf9,,,,106500,KEND,60059,US-NM,Roswell,tx,33.40,-104.53,65,,,,3,us-fcc-lms,2026-12-28
+us-q1mdz,,,,106500,KJSS-LP,788169,US-NM,Shiprock,tx,36.76,-108.70,0.1,,,,3,us-fcc-lms,2026-12-28
+us-hrp2d,,,,106500,KXXF,191511,US-NM,Springer,tx,36.68,-104.42,100,,,,3,us-fcc-lms,2026-12-28
+us-10edb,,,,106700,K294CB,145875,US-NM,Clovis,tx,34.39,-103.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-78ssp,,,,106700,KVCN,65277,US-NM,Los Alamos,tx,35.89,-106.29,44,,,,3,us-fcc-lms,2026-12-28
+us-hergd,,,,106900,K295DC,81197,US-NM,Santa Rosa,tx,34.95,-104.66,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h295y,,,,107100,KYFV,228,US-NM,Armijo,tx,35.05,-106.86,24.5,,,,3,us-fcc-lms,2026-12-28
+us-ybnex,,,,107100,KLJH-FM2,184454,US-NM,Bloomfield,tx,36.81,-107.89,2.5,,,,3,us-fcc-lms,2026-12-28
+us-ybnex,,,,107100,KLJH-FM1,165301,US-NM,Farmington,tx,36.70,-108.22,2.9,,,,3,us-fcc-lms,2026-12-28
+us-t5axq,,,,107100,KMDS,190438,US-NM,Las Vegas,tx,35.58,-105.22,6,,,,3,us-fcc-lms,2026-12-28
+us-yfvaf,,,,107100,KSIL,87838,US-NM,Rincon,tx,32.70,-107.06,2.3,,,,3,us-fcc-lms,2026-12-28
+us-ey449,,,,107100,KTUM,88798,US-NM,Tatum,tx,32.88,-103.69,100,,,,3,us-fcc-lms,2026-12-28
+us-w6ja1,,,,107300,KCZY,190714,US-NM,Crownpoint,tx,35.69,-108.15,6,,,,3,us-fcc-lms,2026-12-28
+us-9gcmb,,,,107300,K297AE,20636,US-NM,Ruidoso,tx,33.40,-105.78,0.009,,,,3,us-fcc-lms,2026-12-28
+us-egdc5,,,,107500,KABR,183865,US-NM,Alamo Community,tx,34.42,-107.50,10,,,,3,us-fcc-lms,2026-12-28
+us-jfds5,,,,107500,K298BY,8825,US-NM,Albuquerque,tx,35.22,-106.45,0.055,,,,3,us-fcc-lms,2026-12-28
+us-x3tz4,,,,107500,KSMX-FM,64495,US-NM,Clovis,tx,34.19,-103.28,100,,,,3,us-fcc-lms,2026-12-28
+us-j14ky,,,,107500,KQBA,35534,US-NM,Los Alamos,tx,36.09,-106.03,100,,,,3,us-fcc-lms,2026-12-28
+us-j14ky,,,,107500,KQBA-FM1,123369,US-NM,Los Alamos&Santa Fe,tx,35.68,-105.99,2.34,,,,3,us-fcc-lms,2026-12-28
+us-kqdga,,,,107500,K298BT,144698,US-NM,Tohatchi,tx,35.91,-108.77,0.01,,,,3,us-fcc-lms,2026-12-28
+us-4dtfc,,,,107700,KJLL-LP,194207,US-NM,Hobbs,tx,32.78,-103.14,0.026,,,,3,us-fcc-lms,2026-12-28
+us-t4epe,,,,107900,KQEL,88083,US-NM,Alamogordo,tx,33.02,-105.97,3,,,,3,us-fcc-lms,2026-12-28
+us-ke5k9,,,,107900,KBQI,4706,US-NM,Albuquerque,tx,35.21,-106.45,22.5,,,,3,us-fcc-lms,2026-12-28
+us-kqdga,,,,107900,K300CT,146591,US-NM,Gallup,tx,35.50,-108.73,0.13,,,,3,us-fcc-lms,2026-12-28
+us-rrv8a,,,,107900,KPRT-FM,165985,US-NM,Kirtland,tx,36.70,-108.22,6,,,,3,us-fcc-lms,2026-12-28

@@ -1,0 +1,12 @@
+code,name,name_latin,neighbours,anchors
+BM-DEV,Devonshire,,BM-HA BM-HAM BM-PAG BM-PEM BM-SMI BM-WAR,"32.31,-64.76"
+BM-HA,City of Hamilton,,BM-DEV BM-PAG BM-PEM BM-WAR,"32.30,-64.78"
+BM-HAM,Hamilton,,BM-DEV BM-SGE BM-SMI,"32.34,-64.73"
+BM-PAG,Paget,,BM-DEV BM-HA BM-PEM BM-SMI BM-SOU BM-WAR,"32.28,-64.78"
+BM-PEM,Pembroke,,BM-DEV BM-HA BM-PAG BM-WAR,"32.30,-64.79"
+BM-SAN,Sandys,,BM-SOU BM-WAR,"32.30,-64.87"
+BM-SG,City of Saint George,,BM-SGE,"32.38,-64.68"
+BM-SGE,Saint George's,,BM-HAM BM-SG BM-SMI,"32.37,-64.70"
+BM-SMI,Smith's,,BM-DEV BM-HAM BM-PAG BM-SGE,"32.31,-64.74"
+BM-SOU,Southampton,,BM-PAG BM-SAN BM-WAR,"32.25,-64.85"
+BM-WAR,Warwick,,BM-DEV BM-HA BM-PAG BM-PEM BM-SAN BM-SOU,"32.27,-64.81"

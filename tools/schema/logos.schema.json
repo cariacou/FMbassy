@@ -1,0 +1,145 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "logos.csv",
+ "description": "Logo index (kept outside this repository; tools/build.py --logos <folder> reads <folder>/logos.csv and masters). One object per CSV row; every value is a string, an empty cell is left out before validating. A file has every column of x-columns, in that order.",
+ "type": "object",
+ "properties": {
+  "hash": {
+   "type": "string",
+   "description": "SHA-256 of the master, at least its first 16 hex digits",
+   "pattern": "^[0-9a-f]{16,64}$"
+  },
+  "station": {
+   "type": "string",
+   "description": "id of a station of this country (stations.csv)",
+   "pattern": "^[a-z]{2}-[0-9a-hjkmnp-tv-z]{5}$"
+  },
+  "variant": {
+   "type": "string",
+   "description": "dark: the station's own logo for dark backgrounds",
+   "enum": [
+    "dark"
+   ]
+  },
+  "bg": {
+   "type": "string",
+   "description": "background it works on",
+   "enum": [
+    "any",
+    "light",
+    "dark"
+   ]
+  },
+  "plate": {
+   "type": "string",
+   "description": "suggested backing colour",
+   "pattern": "^#[0-9A-Fa-f]{6}$"
+  },
+  "width": {
+   "type": "string",
+   "description": "the logo's own width in the picture, without the square canvas, in pixels; never enlarged",
+   "pattern": "^[1-9][0-9]{0,3}$"
+  },
+  "height": {
+   "type": "string",
+   "description": "the logo's own height in the picture, without the square canvas, in pixels; never enlarged",
+   "pattern": "^[1-9][0-9]{0,3}$"
+  },
+  "origin_url": {
+   "type": "string",
+   "pattern": "^https?://\\S+$"
+  },
+  "page_url": {
+   "type": "string",
+   "description": "the page the picture was found on",
+   "pattern": "^https?://\\S+$"
+  },
+  "etag": {
+   "type": "string",
+   "maxLength": 200
+  },
+  "fetched": {
+   "type": "string",
+   "description": "date the source was read, YYYY-MM-DD",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  },
+  "checked": {
+   "type": "string",
+   "description": "date the source was read, YYYY-MM-DD",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  },
+  "basis": {
+   "type": "string",
+   "description": "where the picture was found: identification = the station's own website; radiodns = the broadcaster's service information; pack = a collection made for car radios, by code; radio-browser = the picture its entry in Radio-Browser names; commons = a picture on Wikimedia without a free licence; web = a page found by a web search, checked by eye; pd-text / free = one on Wikimedia in the public domain (plain lettering) / under a free licence; permission = given by the station",
+   "enum": [
+    "pd-text",
+    "free",
+    "permission",
+    "identification",
+    "radiodns",
+    "pack",
+    "radio-browser",
+    "commons",
+    "web"
+   ]
+  },
+  "licence": {
+   "type": "string",
+   "maxLength": 80
+  },
+  "holder": {
+   "type": "string",
+   "maxLength": 120,
+   "description": "whose logo it is: the station or its owner"
+  },
+  "author": {
+   "type": "string",
+   "maxLength": 120,
+   "description": "who made the picture, as Wikimedia Commons names them: the credit a CC BY licence asks for; else empty"
+  },
+  "pin": {
+   "type": "string",
+   "description": "1: a person chose it",
+   "enum": [
+    "1"
+   ]
+  },
+  "note": {
+   "type": "string",
+   "maxLength": 300
+  }
+ },
+ "required": [
+  "hash",
+  "station",
+  "basis",
+  "origin_url",
+  "fetched"
+ ],
+ "additionalProperties": false,
+ "x-columns": [
+  "hash",
+  "station",
+  "variant",
+  "bg",
+  "plate",
+  "width",
+  "height",
+  "origin_url",
+  "page_url",
+  "etag",
+  "fetched",
+  "checked",
+  "basis",
+  "licence",
+  "holder",
+  "author",
+  "pin",
+  "note"
+ ],
+ "x-sort": [
+  "station",
+  "variant",
+  "hash"
+ ]
+}

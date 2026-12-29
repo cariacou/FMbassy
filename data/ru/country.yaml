@@ -1,0 +1,13 @@
+code: RU
+name: Russia
+rds: partial
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: major
+fm_as_of: 2026-12-28
+fm_basis: Wikipedia's list, confirmed by Radio-Browser or by the stations' own pages
+am_level: none
+dab_level: none
+notes: No open register found: Wikipedia's list; rows that Radio-Browser, the operator or the station's own page confirms are in the pack.

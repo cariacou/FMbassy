@@ -1,0 +1,37 @@
+station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+kr-g9wbe,558,HLQH,,KR-47 KR-27 KR-31 KR-48,,,,,250,250,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,567,HLKF,,KR-45 KR-43,,,,,100,100,,,3,kr-kmcc,2026-12-28
+kr-ntcge,576,HLKZ,,KR-46 KR-48,,,,,10,10,,,3,kr-kmcc,2026-12-28
+kr-g9wbe,603,HLSA,,KR-41 KR-11 KR-28 KR-42 KR-43 KR-44,,,,,250,250,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,630,HLCY,,KR-46 KR-48,,,,,10,10,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,657,HLKM,,KR-42 KR-41,,,,,50,50,,,3,kr-kmcc,2026-12-28
+kr-ntcge,675,HLAS,,KR-45 KR-44,,,,,,,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,711,HLKA,,KR-41 KR-11 KR-44,,,,,500,500,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,738,HLKG,,KR-47 KR-27 KR-48,,,,,100,100,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,747,HLKH,,KR-29 KR-46,,,,,100,100,,,3,kr-kmcc,2026-12-28
+kr-17grx,819,HLCN,,KR-29 KR-46,,,,,20,20,,,3,kr-kca,2026-12-28
+kr-ynk7k,855,HLCX,,KR-45 KR-44,,,,,10,10,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,864,HLKR,,KR-42,,,,,100,100,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,882,HLKI,,KR-30 KR-43,,,,,20,20,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,891,HLKB,,KR-48 KR-26,,,,,250,250,,,3,kr-kmcc,2026-12-28
+kr-ntcge,936,HLKD,,KR-48 KR-26,,,,,10,10,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,963,HLCR,,KR-47,,,,,10,10,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,963,HLKS,,KR-49,,,,,10,10,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,1035,HLCP,,KR-47,,,,,10,10,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,1062,HLKQ,,KR-43 KR-41 KR-47,,,,,50,50,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,1098,HLCJ,,KR-48,,,,,20,20,,,3,kr-kmcc,2026-12-28
+kr-ntcge,1134,HLKC,,KR-41 KR-11 KR-28,,,,,500,500,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,1152,HLCW,,KR-42,,,,,10,10,,,3,kr-kmcc,2026-12-28
+kr-zhne5,1161,,,KR-41,,,,,0.25,0.25,,,1,kr-wikipedia,2026-12-28
+kr-s8wp1,1188,HLKX,,KR-41 KR-11 KR-28 KR-44,,,,,100,100,,,3,kr-kmcc,2026-12-28
+kr-zhne5,1197,,,KR-41,,,,,1,1,,,1,kr-wikipedia,2026-12-28
+kr-1dkwh,1287,HLAF,,KR-42 KR-43,,,,,10,10,,,3,kr-kmcc,2026-12-28
+kr-zhne5,1359,,,KR-41,,,,,1,1,,,1,kr-wikipedia,2026-12-28
+kr-zhne5,1440,,,KR-27,,,,,5,5,,,1,kr-wikipedia,2026-12-28
+kr-zhne5,1440,,,KR-41,,,,,1,1,,,1,kr-wikipedia,2026-12-28
+kr-zhne5,1440,,,KR-42,,,,,0.25,0.25,,,1,kr-wikipedia,2026-12-28
+kr-zhne5,1440,,,KR-45,,,,,1,1,,,1,kr-wikipedia,2026-12-28
+kr-jr7z4,1449,HLQB,,KR-31 KR-48,,,,,10,10,,,3,kr-kmcc,2026-12-28
+kr-jr7z4,1467,HLKN,,KR-46,,,,,50,50,,,3,kr-kmcc,2026-12-28
+kr-zhne5,1512,,,KR-48,,,,,0.25,0.25,,,1,kr-wikipedia,2026-12-28
+kr-xrt4s,1566,HLAZ,,KR-49,,,,,250,250,,,3,kr-kmcc,2026-12-28

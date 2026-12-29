@@ -1,0 +1,4 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-00003,,,,95500,KABD,103,US-CA,Fresno,tx,36.70,-119.80,50,,,,3,x-test,2026-12-01
+us-00001,,,,95500,KABC,101,US-CA,Los Angeles,tx,34.10,-118.30,50,,,,3,x-test,2026-12-01
+us-00001,,,,101500,K268AA,102,US-CA,Oxnard,tx,34.20,-119.20,0.25,,,,3,x-test,2026-12-01

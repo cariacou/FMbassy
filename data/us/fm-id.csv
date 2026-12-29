@@ -1,0 +1,330 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-dahzm,,,,88100,KTFY,91839,US-ID,Buhl,tx,42.73,-114.42,60,,,,3,us-fcc-lms,2026-12-28
+us-0zn7r,,,,88100,K201JC,6327,US-ID,Challis,tx,44.55,-114.09,0.1,,,,3,us-fcc-lms,2026-12-28
+us-jv11h,,,,88100,KRRB,88927,US-ID,Kuna,tx,43.62,-117.21,45,,,,3,us-fcc-lms,2026-12-28
+us-6q1td,,,,88100,K201IG,152310,US-ID,Rexburg,tx,43.80,-111.78,0.17,,,,3,us-fcc-lms,2026-12-28
+us-bhzp3,,,,88300,KKAG,172903,US-ID,Grangeville,tx,45.86,-116.12,0.05,,,,3,us-fcc-lms,2026-12-28
+us-3za66,,,,88300,KGSY,172885,US-ID,Mccall,tx,45.00,-116.13,0.4,,,,3,us-fcc-lms,2026-12-28
+us-bg8rs,,,,88300,KMHO,767950,US-ID,Mountain Home,tx,43.21,-115.57,1.35,,,,3,us-fcc-lms,2026-12-28
+us-kpdz8,,,,88300,KWIS,173445,US-ID,Plummer,tx,47.33,-116.72,2.4,,,,3,us-fcc-lms,2026-12-28
+us-1tx84,,,,88300,KRIF,763567,US-ID,Rockford,tx,43.50,-112.66,10,,,,3,us-fcc-lms,2026-12-28
+us-jb7ym,,,,88500,KBSY,85430,US-ID,Burley,tx,42.36,-113.46,0.59,,,,3,us-fcc-lms,2026-12-28
+us-h0xs5,,,,88500,K203FY,28245,US-ID,Fairfield,tx,43.35,-114.79,0.019,,,,3,us-fcc-lms,2026-12-28
+us-58svm,,,,88500,KDPI,172637,US-ID,Ketchum,tx,43.66,-114.40,0.105,,,,3,us-fcc-lms,2026-12-28
+us-aa95n,,,,88500,KRFY,172591,US-ID,Ponderay,tx,48.30,-116.54,1.45,,,,3,us-fcc-lms,2026-12-28
+us-wn89g,,,,88500,KBXM,762195,US-ID,Salmon,tx,45.15,-114.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qkfxv,,,,88700,K204CC,10104,US-ID,"Challis, Etc.",tx,44.55,-114.09,0.01,,,,3,us-fcc-lms,2026-12-28
+us-1nf70,,,,88700,KIYE,174013,US-ID,Kamiah,tx,46.25,-116.41,15,,,,3,us-fcc-lms,2026-12-28
+us-1nf70,,,,88700,KIYE-FM1,191127,US-ID,Kamiah,tx,46.23,-116.03,0.6,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88700,K204GZ,139380,US-ID,Mccall,tx,45.00,-116.14,0.01,,,,3,us-fcc-lms,2026-12-28
+us-8x9yb,,,,88700,KOAY,61307,US-ID,Middleton,tx,43.75,-116.10,6,,,,3,us-fcc-lms,2026-12-28
+us-axvsf,,,,88700,KIYE-FM2,761217,US-ID,Orofino,tx,46.52,-116.37,0.029,,,,3,us-fcc-lms,2026-12-28
+us-ryfcf,,,,88700,K204AL,20513,US-ID,"Pocatello, Etc.",tx,42.87,-112.51,0.029,,,,3,us-fcc-lms,2026-12-28
+us-495js,,,,88700,KYSK,176751,US-ID,Ririe,tx,43.54,-111.89,21.5,,,,3,us-fcc-lms,2026-12-28
+us-h0p6j,,,,88900,KSBF,767099,US-ID,Bonners Ferry,tx,48.69,-116.34,0.75,,,,3,us-fcc-lms,2026-12-28
+us-drfnc,,,,88900,KLCZ,28532,US-ID,Lewiston,tx,46.41,-117.03,0.23,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,88900,KEFX,8432,US-ID,Twin Falls,tx,42.73,-114.42,100,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89100,K206CX,122263,US-ID,Ammon,tx,43.55,-111.89,0.041,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,89100,K206ET,85652,US-ID,Grangeville,tx,45.86,-116.12,0.01,,,,3,us-fcc-lms,2026-12-28
+us-m271y,,,,89100,KOTF,762602,US-ID,Hayden,tx,48.08,-116.71,1.5,,,,3,us-fcc-lms,2026-12-28
+us-5mkce,,,,89100,KAWS,8417,US-ID,Marsing,tx,43.01,-116.70,8.8,,,,3,us-fcc-lms,2026-12-28
+us-qz86b,,,,89100,KAVY,172886,US-ID,Mccall,tx,45.00,-116.13,0.32,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89100,K206CY,122262,US-ID,Pocatello,tx,42.87,-112.51,0.013,,,,3,us-fcc-lms,2026-12-28
+us-qzctw,,,,89100,K206EU,140898,US-ID,Salmon,tx,45.15,-114.01,0.1,,,,3,us-fcc-lms,2026-12-28
+us-g8pjj,,,,89100,KBXY,762197,US-ID,Stanley,tx,44.21,-114.94,0.205,,,,3,us-fcc-lms,2026-12-28
+us-4mycp,,,,89300,KLGG,172927,US-ID,Kellogg,tx,47.49,-116.14,0.1,,,,3,us-fcc-lms,2026-12-28
+us-7wtfw,,,,89300,KKSV,763565,US-ID,Ketchum,tx,43.66,-114.40,0.018,,,,3,us-fcc-lms,2026-12-28
+us-5bgtm,,,,89300,KUOI-FM,69362,US-ID,Moscow,tx,46.73,-117.01,0.4,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,89300,K207DL,121885,US-ID,Twin Falls,tx,42.56,-114.54,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4vsaz,,,,89500,K208FB,152545,US-ID,Burley,tx,42.48,-113.91,0.115,,,,3,us-fcc-lms,2026-12-28
+us-5hee0,,,,89500,KTSY,23459,US-ID,Caldwell,tx,43.75,-116.10,8.3,,,,3,us-fcc-lms,2026-12-28
+us-dwsm2,,,,89500,KGVI-FM,763562,US-ID,Grangeville,tx,45.86,-116.12,0.5,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,89500,K208GS,139371,US-ID,Mccall,tx,45.00,-116.14,0.01,,,,3,us-fcc-lms,2026-12-28
+us-b410z,,,,89500,KLRI,91942,US-ID,Rigby,tx,43.50,-112.66,78,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89500,K212FQ,153118,US-ID,Salmon,tx,45.18,-113.87,0.075,,,,3,us-fcc-lms,2026-12-28
+us-kmjcz,,,,89700,KBXC,762199,US-ID,Challis,tx,44.55,-114.09,0.1,,,,3,us-fcc-lms,2026-12-28
+us-nx0g9,,,,89900,KRBX,173448,US-ID,Caldwell,tx,43.62,-117.21,7.9,,,,3,us-fcc-lms,2026-12-28
+us-a08ex,,,,89900,KBSK,91742,US-ID,Mccall,tx,45.01,-116.13,0.45,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,89900,K210DT,89205,US-ID,Pocatello,tx,42.87,-112.51,0.013,,,,3,us-fcc-lms,2026-12-28
+us-kcgh2,,,,89900,KYMS,90229,US-ID,Rathdrum,tx,48.08,-116.71,2.8,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89900,KAWZ,8414,US-ID,Twin Falls,tx,42.73,-114.42,100,,,,3,us-fcc-lms,2026-12-28
+us-1g1x2,,,,90100,KNWO,71018,US-ID,Cottonwood,tx,46.07,-116.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8a96q,,,,90100,K211BD,20507,US-ID,Idaho Falls,tx,43.51,-112.01,0.099,,,,3,us-fcc-lms,2026-12-28
+us-kxxq6,,,,90100,KBXS,762194,US-ID,Salmon,tx,45.15,-114.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0zn7r,,,,90300,KBSU,6325,US-ID,Boise,tx,43.76,-116.10,17.5,,,,3,us-fcc-lms,2026-12-28
+us-f5cs8,,,,90300,KRFP,172586,US-ID,Moscow,tx,46.68,-116.97,1.1,,,,3,us-fcc-lms,2026-12-28
+us-8a96q,,,,90300,KZJB,90463,US-ID,Pocatello,tx,42.86,-112.52,0.91,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90300,K212EY,85364,US-ID,Sandpoint,tx,48.23,-116.51,0.013,,,,3,us-fcc-lms,2026-12-28
+us-tej9q,,,,90500,K213EN,141769,US-ID,Hailey,tx,43.64,-114.40,0.005,,,,3,us-fcc-lms,2026-12-28
+us-9bh9s,,,,90500,KAIO,94211,US-ID,Idaho Falls,tx,43.54,-111.89,0.5,,,,3,us-fcc-lms,2026-12-28
+us-nmsxn,,,,90500,K213BN,734,US-ID,Orofino,tx,46.51,-116.22,0.05,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,90500,K213BB,69600,US-ID,Soda Springs,tx,42.63,-111.68,0.111,,,,3,us-fcc-lms,2026-12-28
+us-6w36z,,,,90700,KBSQ,91741,US-ID,Mccall,tx,45.01,-116.13,0.22,,,,3,us-fcc-lms,2026-12-28
+us-cv8tz,,,,90700,KQFR,766240,US-ID,Moyie Springs,tx,48.61,-116.26,0.14,,,,3,us-fcc-lms,2026-12-28
+us-djhec,,,,90700,KZNP,175929,US-ID,Mullan,tx,47.45,-115.66,1.25,,,,3,us-fcc-lms,2026-12-28
+us-q8hn5,,,,90700,KBSP,762198,US-ID,Stanley,tx,44.21,-114.94,0.205,,,,3,us-fcc-lms,2026-12-28
+us-qkfxv,,,,90700,K209BO,20545,US-ID,Tetonia,tx,43.71,-111.35,0.01,,,,3,us-fcc-lms,2026-12-28
+us-qkfxv,,,,90700,KCIR,20532,US-ID,Twin Falls,tx,42.34,-113.61,45,,,,3,us-fcc-lms,2026-12-28
+us-0zn7r,,,,90900,K215BN,6326,US-ID,Cascade,tx,44.52,-116.05,0.01,,,,3,us-fcc-lms,2026-12-28
+us-fcex0,,,,90900,KKRH,172786,US-ID,Grangeville,tx,45.86,-116.12,1.9,,,,3,us-fcc-lms,2026-12-28
+us-62ct9,,,,90900,K215FV,146541,US-ID,Idaho Falls,tx,43.35,-112.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6q1td,,,,91100,KISU-FM,85417,US-ID,Pocatello,tx,42.87,-112.51,5.4,,,,3,us-fcc-lms,2026-12-28
+us-nh6f1,,,,91100,KBSS,87408,US-ID,Sun Valley,tx,43.64,-114.40,0.225,,,,3,us-fcc-lms,2026-12-28
+us-fy315,,,,91300,KANP,177234,US-ID,Ashton,tx,44.17,-111.43,0.2,,,,3,us-fcc-lms,2026-12-28
+us-e0a7m,,,,91300,K217FR,6530,US-ID,Bonners Ferry,tx,48.61,-116.26,0.034,,,,3,us-fcc-lms,2026-12-28
+us-0t7hj,,,,91300,KBXU,762200,US-ID,Challis,tx,44.55,-114.09,0.1,,,,3,us-fcc-lms,2026-12-28
+us-5mkce,,,,91300,K217DR,93680,US-ID,Grangeville,tx,45.86,-116.12,0.01,,,,3,us-fcc-lms,2026-12-28
+us-zpxfy,,,,91300,K217EJ,88556,US-ID,Idaho Falls,tx,43.54,-111.89,0.041,,,,3,us-fcc-lms,2026-12-28
+us-ce1zf,,,,91500,KBSX,28243,US-ID,Boise,tx,43.76,-116.10,27,,,,3,us-fcc-lms,2026-12-28
+us-djyf9,,,,91500,K218EZ,148978,US-ID,Pocatello,tx,42.86,-112.52,0.09,,,,3,us-fcc-lms,2026-12-28
+us-qvts9,,,,91500,KBYR-FM,56352,US-ID,Rexburg,tx,43.82,-111.78,1,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,91500,K218FA,148761,US-ID,Salmon,tx,45.18,-113.87,0.08,,,,3,us-fcc-lms,2026-12-28
+us-s2qa2,,,,91700,K219LW,91526,US-ID,Driggs,tx,43.72,-111.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-39v5e,,,,91700,KBSM,28244,US-ID,Mccall,tx,45.01,-116.13,0.22,,,,3,us-fcc-lms,2026-12-28
+us-jd2k6,,,,91700,KRFA-FM,71016,US-ID,Moscow,tx,46.68,-116.97,28,,,,3,us-fcc-lms,2026-12-28
+us-f33cw,,,,91700,KKEH,766674,US-ID,Ponderay,tx,48.38,-116.62,0.1,,,,3,us-fcc-lms,2026-12-28
+us-nr4wv,,,,91700,KSQS,92376,US-ID,Ririe,tx,43.54,-111.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h0xs5,,,,91700,KBSW,28250,US-ID,Twin Falls,tx,42.73,-114.42,4.5,,,,3,us-fcc-lms,2026-12-28
+us-k79hr,,,,91900,KBWE,173150,US-ID,Burley,tx,42.56,-113.75,4.9,,,,3,us-fcc-lms,2026-12-28
+us-bn6qf,,,,91900,KBSC,762327,US-ID,Cambridge,tx,44.53,-116.66,0.2,,,,3,us-fcc-lms,2026-12-28
+us-y83cs,,,,91900,KCTG,763701,US-ID,Grangeville,tx,45.86,-116.13,0.061,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,91900,K220JU,89823,US-ID,Nampa,tx,43.75,-116.10,0.01,,,,3,us-fcc-lms,2026-12-28
+us-h0xs5,,,,91900,K220CG,28249,US-ID,Salmon,tx,45.15,-114.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3pdp2,,,,91900,KWRV,42917,US-ID,Sun Valley,tx,43.66,-114.40,0.1,,,,3,us-fcc-lms,2026-12-28
+us-7pjh6,,,,92100,KIBX,77383,US-ID,Bonners Ferry,tx,48.61,-116.26,0.074,,,,3,us-fcc-lms,2026-12-28
+us-d0h4h,,,,92100,K221FW,143449,US-ID,Lewiston,tx,46.46,-117.05,0.099,,,,3,us-fcc-lms,2026-12-28
+us-r3h6c,,,,92100,KIDG,87656,US-ID,Pocatello,tx,42.87,-112.51,12,,,,3,us-fcc-lms,2026-12-28
+us-y7wqz,,,,92100,KXJO,164128,US-ID,St. Maries,tx,47.34,-116.57,0.2,,,,3,us-fcc-lms,2026-12-28
+us-x56s8,,,,92100,K221FT,141173,US-ID,Twin Falls,tx,42.73,-114.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zmby3,,,,92300,KIZN,70626,US-ID,Boise,tx,43.76,-116.10,48,,,,3,us-fcc-lms,2026-12-28
+us-p94ef,,,,92300,K222DL,146402,US-ID,Riggins,tx,45.42,-116.31,0.165,,,,3,us-fcc-lms,2026-12-28
+us-asr8j,,,,92300,KIXM,87972,US-ID,Victor,tx,43.60,-111.15,0.82,,,,3,us-fcc-lms,2026-12-28
+us-qaztf,,,,92500,K223AN,89150,US-ID,Coeur D'Alene,tx,47.73,-116.73,0.088,,,,3,us-fcc-lms,2026-12-28
+us-f65tm,,,,92500,K223BU,148644,US-ID,Idaho Falls,tx,43.35,-112.01,0.099,,,,3,us-fcc-lms,2026-12-28
+us-xfmts,,,,92500,K223CK,149073,US-ID,Pocatello,tx,42.86,-112.52,0.023,,,,3,us-fcc-lms,2026-12-28
+us-255qb,,,,92700,K224EP,156878,US-ID,Boise,tx,43.60,-116.15,0.099,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,92700,K224CV,139387,US-ID,Cascade,tx,44.44,-116.14,0.01,,,,3,us-fcc-lms,2026-12-28
+us-6yscj,,,,92700,KORT-FM,136,US-ID,Grangeville,tx,45.86,-116.12,1,,,,3,us-fcc-lms,2026-12-28
+us-jk7m4,,,,92700,KTPZ,164127,US-ID,Hazelton,tx,42.73,-114.42,4.9,,,,3,us-fcc-lms,2026-12-28
+us-9bq4q,,,,92700,K224EJ,146566,US-ID,Montpelier,tx,42.53,-111.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0qx52,,,,92700,KSRA-FM,71526,US-ID,Salmon,tx,45.18,-113.87,1.5,,,,3,us-fcc-lms,2026-12-28
+us-c057w,,,,93100,KEZQ,23306,US-ID,Iona,tx,43.50,-112.66,37,,,,3,us-fcc-lms,2026-12-28
+us-vjdeq,,,,93100,KBOI-FM,39609,US-ID,New Plymouth,tx,43.76,-116.10,48,,,,3,us-fcc-lms,2026-12-28
+us-3jvrb,,,,93300,K227EA,134,US-ID,Grangeville,tx,45.86,-116.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ce1zf,,,,93500,K228CZ,28246,US-ID,Cambridge,tx,44.53,-116.66,0.225,,,,3,us-fcc-lms,2026-12-28
+us-hh4j9,,,,93500,KXCD,164259,US-ID,Fairfield,tx,43.34,-114.79,0.1,,,,3,us-fcc-lms,2026-12-28
+us-nx0g9,,,,93500,K228EK,157250,US-ID,Garden City,tx,43.61,-116.20,0.099,,,,3,us-fcc-lms,2026-12-28
+us-36vrz,,,,93500,K228FP,152530,US-ID,Idaho Falls,tx,43.49,-112.05,0.02,,,,3,us-fcc-lms,2026-12-28
+us-8yhj2,,,,93500,K228DO,28247,US-ID,Ketchum,tx,43.68,-114.37,0.008,,,,3,us-fcc-lms,2026-12-28
+us-bm96n,,,,93500,K228FJ,145392,US-ID,Pocatello,tx,42.87,-112.51,0.013,,,,3,us-fcc-lms,2026-12-28
+us-fx04j,,,,93700,K229DH,200241,US-ID,Caldwell,tx,43.67,-116.63,0.25,,,,3,us-fcc-lms,2026-12-28
+us-36vrz,,,,93900,KZBQ,28254,US-ID,Pocatello,tx,42.87,-112.51,100,,,,3,us-fcc-lms,2026-12-28
+us-wp23f,,,,94100,KBXL,35628,US-ID,Caldwell,tx,43.76,-116.10,40,,,,3,us-fcc-lms,2026-12-28
+us-vghyb,,,,94300,K232CL,49212,US-ID,Challis,tx,44.57,-114.09,0.047,,,,3,us-fcc-lms,2026-12-28
+us-d1npz,,,,94300,K232FO,151898,US-ID,Jerome,tx,42.73,-114.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-62ct9,,,,94300,KBYI,56345,US-ID,Rexburg,tx,43.76,-111.96,100,,,,3,us-fcc-lms,2026-12-28
+us-spg7s,,,,94500,K233DE,145963,US-ID,Boise,tx,43.76,-116.10,0.04,,,,3,us-fcc-lms,2026-12-28
+us-ajmqd,,,,94500,KHTQ,49244,US-ID,Hayden,tx,47.73,-116.73,83,,,,3,us-fcc-lms,2026-12-28
+us-efrwq,,,,94500,K233BJ,138123,US-ID,Mccall,tx,45.00,-116.13,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nhdva,,,,94500,K233CE,22197,US-ID,Pocatello,tx,42.87,-112.51,0.045,,,,3,us-fcc-lms,2026-12-28
+us-0ea4q,,,,94500,KSKI-FM,17828,US-ID,Sun Valley,tx,43.64,-114.40,2.5,,,,3,us-fcc-lms,2026-12-28
+us-amkt9,,,,94700,K234CT,146320,US-ID,Twin Falls,tx,42.73,-114.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8kwhy,,,,94900,K235CP,156852,US-ID,Coeur D'Alene,tx,47.66,-116.95,0.095,,,,3,us-fcc-lms,2026-12-28
+us-m52rd,,,,94900,KPLL-LP,132474,US-ID,Lewiston,tx,46.44,-117.01,0.1,,,,3,us-fcc-lms,2026-12-28
+us-41fqa,,,,94900,KRVB,17397,US-ID,Nampa,tx,43.75,-116.10,49,,,,3,us-fcc-lms,2026-12-28
+us-xy0x9,,,,94900,KPKY,30246,US-ID,Pocatello,tx,42.87,-112.51,100,,,,3,us-fcc-lms,2026-12-28
+us-qm7z1,,,,95100,K236BS,145689,US-ID,Twin Falls,tx,42.56,-114.54,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vnppy,,,,95300,K245HN,33297,US-ID,Moscow,tx,46.68,-116.97,0.023,,,,3,us-fcc-lms,2026-12-28
+us-jnxjj,,,,95300,K237HA,202737,US-ID,Nampa,tx,43.75,-116.10,0.099,,,,3,us-fcc-lms,2026-12-28
+us-x26bz,,,,95300,K237FA,145719,US-ID,Pocatello,tx,42.87,-112.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7r8m3,,,,95300,KECH-FM,1163,US-ID,Sun Valley,tx,43.64,-114.40,2.5,,,,3,us-fcc-lms,2026-12-28
+us-n5t53,,,,95500,K238CI,202629,US-ID,Lewiston,tx,46.46,-117.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9ye8b,,,,95500,KUJJ,191489,US-ID,Mccall,tx,44.76,-116.20,2.7,,,,3,us-fcc-lms,2026-12-28
+us-epetm,,,,95700,K239AU,139608,US-ID,Driggs,tx,43.73,-111.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,95700,K239AC,81218,US-ID,Garden City,tx,43.52,-116.33,0.187,,,,3,us-fcc-lms,2026-12-28
+us-7hyad,,,,95700,K239BN,152313,US-ID,Idaho Falls,tx,43.35,-112.01,0.102,,,,3,us-fcc-lms,2026-12-28
+us-vtse5,,,,95700,K239AY,146568,US-ID,Montpelier,tx,42.32,-111.29,0.115,,,,3,us-fcc-lms,2026-12-28
+us-hw3yd,,,,95700,K239BR,157876,US-ID,Pocatello,tx,42.87,-112.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0zn7r,,,,95700,K239DB,28253,US-ID,Stanley,tx,44.21,-114.94,0.205,,,,3,us-fcc-lms,2026-12-28
+us-4van0,,,,95700,KEZJ-FM,3403,US-ID,Twin Falls,tx,42.73,-114.42,100,,,,3,us-fcc-lms,2026-12-28
+us-6yscj,,,,95900,K240AP,139,US-ID,Pierce,tx,46.49,-115.79,0.045,,,,3,us-fcc-lms,2026-12-28
+us-3y8fg,,,,95900,KLZX,88184,US-ID,Weston,tx,41.87,-111.81,25,,,,3,us-fcc-lms,2026-12-28
+us-zz9pj,,,,96100,KWFI-FM,22195,US-ID,Aberdeen,tx,43.50,-112.66,100,,,,3,us-fcc-lms,2026-12-28
+us-kcvaf,,,,96100,K241DD,202265,US-ID,Twin Falls,tx,42.73,-114.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p21dv,,,,96500,K243BM,121992,US-ID,Boise,tx,43.75,-116.10,0.099,,,,3,us-fcc-lms,2026-12-28
+us-dk6y2,,,,96500,KOZE-FM,137,US-ID,Lewiston,tx,46.46,-117.00,25,,,,3,us-fcc-lms,2026-12-28
+us-aw268,,,,96500,K243CJ,153928,US-ID,Pocatello,tx,42.86,-112.52,0.099,,,,3,us-fcc-lms,2026-12-28
+us-5qmvh,,,,96500,KLIX-FM,3407,US-ID,Twin Falls,tx,42.55,-114.52,100,,,,3,us-fcc-lms,2026-12-28
+us-hztsv,,,,96700,KDDE-LP,194599,US-ID,American Falls,tx,42.78,-112.85,0.1,,,,3,us-fcc-lms,2026-12-28
+us-57qgg,,,,96700,K244BJ,146832,US-ID,Idaho Falls,tx,43.55,-111.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x96cf,,,,96700,KKEX,63834,US-ID,Preston,tx,41.87,-111.81,100,,,,3,us-fcc-lms,2026-12-28
+us-bqpjm,,,,96900,K245CH,152576,US-ID,Grangeville,tx,45.86,-116.12,0.166,,,,3,us-fcc-lms,2026-12-28
+us-z5xp9,,,,96900,KKGL,51212,US-ID,Nampa,tx,43.76,-116.10,48,,,,3,us-fcc-lms,2026-12-28
+us-zz9pj,,,,96900,K245BR,145783,US-ID,Pocatello,tx,42.87,-112.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-a66jv,,,,97100,K246DC,146174,US-ID,Kimberly,tx,42.73,-114.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dfwpg,,,,97100,K246CU,155798,US-ID,Sandpoint,tx,48.32,-116.39,0.2,,,,3,us-fcc-lms,2026-12-28
+us-cz926,,,,97300,KLCE,71772,US-ID,Blackfoot,tx,43.50,-112.66,100,,,,3,us-fcc-lms,2026-12-28
+us-yhak1,,,,97300,KJJI-LP,786842,US-ID,Boise,tx,43.60,-116.15,0.018,,,,3,us-fcc-lms,2026-12-28
+us-8q4f6,,,,97300,KMEI-LP,132207,US-ID,Kamiah,tx,46.21,-115.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-vtchn,,,,97300,K247AW,156787,US-ID,Lewiston,tx,46.46,-117.05,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dff9p,,,,97500,KHAB-LP,132087,US-ID,Hayden,tx,47.79,-116.79,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gewyf,,,,97500,K248BZ,152272,US-ID,Kimberly,tx,42.73,-114.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dhv6v,,,,97500,KIDH-LP,194468,US-ID,Meridian,tx,43.61,-116.40,0.1,,,,3,us-fcc-lms,2026-12-28
+us-dahzm,,,,97500,K248BE,138128,US-ID,Sun Valley,tx,43.66,-114.40,0.01,,,,3,us-fcc-lms,2026-12-28
+us-cz926,,,,97700,K249EE,142204,US-ID,Idaho Falls,tx,43.35,-112.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8wxav,,,,97700,KZBG,83397,US-ID,Lapwai,tx,46.47,-116.75,0.535,,,,3,us-fcc-lms,2026-12-28
+us-cz926,,,,97700,K249CM,71781,US-ID,Pocatello,tx,42.87,-112.51,0.213,,,,3,us-fcc-lms,2026-12-28
+us-b0wjh,,,,97700,KTAQ-LP,195757,US-ID,Sandpoint,tx,48.27,-116.58,0.1,,,,3,us-fcc-lms,2026-12-28
+us-5k6ph,,,,97900,KQFC,51217,US-ID,Boise,tx,43.76,-116.10,48,,,,3,us-fcc-lms,2026-12-28
+us-h37xw,,,,98100,KGTM,73616,US-ID,Shelley,tx,43.54,-111.89,100,,,,3,us-fcc-lms,2026-12-28
+us-rnk3s,,,,98300,K252FA,8408,US-ID,Boise,tx,43.60,-116.15,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r1p9c,,,,98300,KDZY,82884,US-ID,Mccall,tx,45.00,-116.14,0.5,,,,3,us-fcc-lms,2026-12-28
+us-ag013,,,,98300,KSNQ,87843,US-ID,Twin Falls,tx,42.73,-114.41,100,,,,3,us-fcc-lms,2026-12-28
+us-qrqq6,,,,98500,KLLP,8413,US-ID,Blackfoot,tx,42.92,-112.35,7.4,,,,3,us-fcc-lms,2026-12-28
+us-ev2qk,,,,98500,KZID,88203,US-ID,Culdesac,tx,46.46,-116.91,6.3,,,,3,us-fcc-lms,2026-12-28
+us-grw7s,,,,98500,KXGV-LP,192987,US-ID,Garden Valley,tx,44.11,-115.97,0.1,,,,3,us-fcc-lms,2026-12-28
+us-znt0d,,,,98700,K254DI,202898,US-ID,Idaho Falls,tx,43.54,-111.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3nv9f,,,,98900,K255DD,149089,US-ID,Pocatello,tx,42.86,-112.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r5cpw,,,,99100,K256CZ,86932,US-ID,Boise,tx,43.75,-116.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-phzdc,,,,99100,KXTA-FM,28218,US-ID,Gooding,tx,42.73,-114.42,35,,,,3,us-fcc-lms,2026-12-28
+us-4gf77,,,,99100,K256BY,156689,US-ID,Lewiston,tx,46.46,-117.05,0.135,,,,3,us-fcc-lms,2026-12-28
+us-bcwbj,,,,99100,KUPI-FM,64698,US-ID,Rexburg,tx,43.54,-111.89,100,,,,3,us-fcc-lms,2026-12-28
+us-q9wq8,,,,99300,K257DH,6541,US-ID,Bonners Ferry,tx,48.61,-116.26,0.018,,,,3,us-fcc-lms,2026-12-28
+us-r3n45,,,,99300,K257GX,200925,US-ID,Mountain Home,tx,43.21,-115.57,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ryfcf,,,,99300,K257DJ,10893,US-ID,Salmon,tx,45.14,-113.98,0.047,,,,3,us-fcc-lms,2026-12-28
+us-q34h7,,,,99500,KQPI,164125,US-ID,Aberdeen,tx,42.81,-112.49,2.2,,,,3,us-fcc-lms,2026-12-28
+us-62ct9,,,,99500,K258BK,145649,US-ID,Fremont County,tx,44.56,-111.44,0.01,,,,3,us-fcc-lms,2026-12-28
+us-r5pax,,,,99500,KLXI,67612,US-ID,Fruitland,tx,43.80,-116.56,100,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,99500,K258BV,121882,US-ID,Ketchum/Hailey,tx,43.50,-114.32,0.013,,,,3,us-fcc-lms,2026-12-28
+us-yy54b,,,,99900,K260CU,141145,US-ID,Boise,tx,43.75,-116.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bm96n,,,,99900,KZDX,42885,US-ID,Burley,tx,42.34,-113.61,27,,,,3,us-fcc-lms,2026-12-28
+us-zz9pj,,,,99900,K260AD,4406,US-ID,Montpelier,tx,42.39,-111.39,0.01,,,,3,us-fcc-lms,2026-12-28
+us-gha3n,,,,99900,K260CF,145799,US-ID,Pocatello,tx,42.87,-112.51,0.025,,,,3,us-fcc-lms,2026-12-28
+us-rhgaj,,,,99900,KUPY,190386,US-ID,Sugar City,tx,43.93,-111.64,0.77,,,,3,us-fcc-lms,2026-12-28
+us-y1yr1,,,,100100,K261DB,148762,US-ID,Rigby,tx,43.76,-111.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bf3zv,,,,100100,KCHQ,17436,US-ID,Soda Springs,tx,43.46,-110.75,3,,,,3,us-fcc-lms,2026-12-28
+us-zy040,,,,100300,K262BZ,28251,US-ID,Bellevue,tx,43.66,-114.40,0.125,,,,3,us-fcc-lms,2026-12-28
+us-2afwh,,,,100300,K262CR,144996,US-ID,Coeur D'Alene,tx,47.73,-116.73,0.004,,,,3,us-fcc-lms,2026-12-28
+us-621dx,,,,100300,KQXR,42650,US-ID,Payette,tx,44.06,-116.91,4,,,,3,us-fcc-lms,2026-12-28
+us-ncj6q,,,,100300,K262CL,153879,US-ID,Pocatello,tx,42.86,-112.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wrz12,,,,100300,K262DD,200247,US-ID,Twin Falls,tx,42.73,-114.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9edqj,,,,100500,K263BX,202402,US-ID,Rupert,tx,42.60,-113.72,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zy2a9,,,,100500,KQZB,164223,US-ID,Troy,tx,46.81,-116.92,0.885,,,,3,us-fcc-lms,2026-12-28
+us-dc1qz,,,,100700,KSNA,55237,US-ID,Idaho Falls,tx,43.35,-112.01,100,,,,3,us-fcc-lms,2026-12-28
+us-cz926,,,,100700,K264AD,4395,US-ID,Montpelier,tx,42.39,-111.39,0.01,,,,3,us-fcc-lms,2026-12-28
+us-a4gwj,,,,100700,KPDA,72658,US-ID,Mountain Home,tx,43.25,-115.44,0.225,,,,3,us-fcc-lms,2026-12-28
+us-dc1qz,,,,100700,KSNA-FM1,178841,US-ID,Pocatello,tx,42.85,-112.45,2.2,,,,3,us-fcc-lms,2026-12-28
+us-ajmqd,,,,100900,K265AV,6537,US-ID,Bonners Ferry,tx,48.61,-116.26,0.004,,,,3,us-fcc-lms,2026-12-28
+us-sa629,,,,100900,K265EY,86881,US-ID,Cascade,tx,44.44,-116.14,0.01,,,,3,us-fcc-lms,2026-12-28
+us-nmsxn,,,,100900,K265AP,733,US-ID,Lewiston,tx,46.46,-117.02,0.108,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,101100,K266BJ,122265,US-ID,Burley,tx,42.44,-113.62,0.023,,,,3,us-fcc-lms,2026-12-28
+us-g7271,,,,101100,KWYD,7377,US-ID,Parma,tx,43.80,-116.56,100,,,,3,us-fcc-lms,2026-12-28
+us-j8zda,,,,101100,K266BY,146523,US-ID,Pocatello,tx,42.87,-112.51,0.099,,,,3,us-fcc-lms,2026-12-28
+us-sndty,,,,101100,K266AF,71784,US-ID,Pocatello,tx,43.35,-112.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0txpy,,,,101300,K267AE,87708,US-ID,Jerome,tx,42.73,-114.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zt0kw,,,,101500,KCVI,71785,US-ID,Blackfoot,tx,43.19,-112.35,100,,,,3,us-fcc-lms,2026-12-28
+us-d0m6m,,,,101500,K268CU,156838,US-ID,Boise,tx,43.75,-116.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g083n,,,,101500,KATW,73614,US-ID,Lewiston,tx,46.46,-117.10,75,,,,3,us-fcc-lms,2026-12-28
+us-gk2sv,,,,101700,K269FQ,146563,US-ID,Montpelier,tx,42.32,-111.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qvx15,,,,101700,K269DU,61940,US-ID,Sandpoint,tx,48.33,-116.69,0.05,,,,3,us-fcc-lms,2026-12-28
+us-84a7x,,,,101700,K269HA,202071,US-ID,Twin Falls,tx,42.73,-114.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nggq6,,,,101900,KQBL,54509,US-ID,Emmett,tx,43.82,-116.48,52,,,,3,us-fcc-lms,2026-12-28
+us-vvy8q,,,,101900,K270CF,146561,US-ID,Lava Hot Springs,tx,42.87,-112.51,0.099,,,,3,us-fcc-lms,2026-12-28
+us-rrht9,,,,102100,KWFO-FM,87925,US-ID,Driggs,tx,43.73,-111.37,16,,,,3,us-fcc-lms,2026-12-28
+us-fpqf5,,,,102100,KYUN,164129,US-ID,Twin Falls,tx,42.79,-114.20,5.2,,,,3,us-fcc-lms,2026-12-28
+us-e1s7z,,,,102300,K272FS,141790,US-ID,Boise,tx,43.74,-116.14,0.099,,,,3,us-fcc-lms,2026-12-28
+us-4n5j8,,,,102300,K272AR,6536,US-ID,Bonners Ferry,tx,48.61,-116.26,0.034,,,,3,us-fcc-lms,2026-12-28
+us-hax2k,,,,102300,KICR,76431,US-ID,Coeur D'Alene,tx,47.66,-116.95,0.172,,,,3,us-fcc-lms,2026-12-28
+us-362qm,,,,102300,K272FR,156831,US-ID,Mccall,tx,44.91,-116.11,0.02,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,102300,K272DV,87429,US-ID,Mountain Home,tx,43.25,-115.43,0.01,,,,3,us-fcc-lms,2026-12-28
+us-jd2k6,,,,102300,K272DO,71029,US-ID,Orofino,tx,46.51,-116.22,0.037,,,,3,us-fcc-lms,2026-12-28
+us-03wc8,,,,102300,K272AB,22345,US-ID,"Preston, Etc.",tx,42.12,-111.78,0.008,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,102300,K272AG,8810,US-ID,"Soda Springs, Etc.",tx,42.63,-111.68,0.055,,,,3,us-fcc-lms,2026-12-28
+us-n3q8s,,,,102500,KMGI,51215,US-ID,Pocatello,tx,42.87,-112.51,100,,,,3,us-fcc-lms,2026-12-28
+us-4n5j8,,,,102500,KIBR,36236,US-ID,Sandpoint,tx,48.27,-116.55,0.43,,,,3,us-fcc-lms,2026-12-28
+us-525aq,,,,102500,K273DG,200246,US-ID,Twin Falls,tx,42.73,-114.42,0.099,,,,3,us-fcc-lms,2026-12-28
+us-2vd4n,,,,102500,K273DM,203146,US-ID,Victor,tx,43.49,-110.96,0.11,,,,3,us-fcc-lms,2026-12-28
+us-jd2k6,,,,102700,K274BK,71034,US-ID,"Kamiah, Etc.",tx,46.17,-116.04,0.019,,,,3,us-fcc-lms,2026-12-28
+us-2gyab,,,,102700,KZMG,164141,US-ID,Melba,tx,43.75,-116.10,1.2,,,,3,us-fcc-lms,2026-12-28
+us-k13ep,,,,102700,KICC-LP,786910,US-ID,Post Falls,tx,47.62,-116.99,0.001,,,,3,us-fcc-lms,2026-12-28
+us-rpw30,,,,102900,KOUW,83882,US-ID,Island Park,tx,44.39,-111.31,37,,,,3,us-fcc-lms,2026-12-28
+us-aw268,,,,102900,K275BL,152298,US-ID,Pocatello,tx,42.86,-112.52,0.099,,,,3,us-fcc-lms,2026-12-28
+us-3d3sh,,,,102900,K275CF,143336,US-ID,Sandpoint,tx,48.23,-116.51,0.02,,,,3,us-fcc-lms,2026-12-28
+us-3c4ka,,,,103100,KFFI-LP,197572,US-ID,Boise,tx,43.60,-116.15,0.014,,,,3,us-fcc-lms,2026-12-28
+us-emg0w,,,,103100,KEDJ,33446,US-ID,Jerome,tx,42.73,-114.42,71,,,,3,us-fcc-lms,2026-12-28
+us-x737q,,,,103100,K276DW,17827,US-ID,"Ketchum, Etc.",tx,43.68,-114.35,0.025,,,,3,us-fcc-lms,2026-12-28
+us-4tbqj,,,,103100,K276DR,4405,US-ID,Montpelier,tx,42.39,-111.39,0.01,,,,3,us-fcc-lms,2026-12-28
+us-j96te,,,,103100,K276GE,139169,US-ID,Notus,tx,43.85,-116.76,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8zzp5,,,,103100,KCDA,57625,US-ID,Post Falls,tx,47.66,-116.95,18.5,,,,3,us-fcc-lms,2026-12-28
+us-ryvjv,,,,103300,KFTZ,18116,US-ID,Idaho Falls,tx,43.54,-111.89,100,,,,3,us-fcc-lms,2026-12-28
+us-rf1fg,,,,103300,KLER-FM,9890,US-ID,Orofino,tx,46.47,-116.28,2.3,,,,3,us-fcc-lms,2026-12-28
+us-ryvjv,,,,103300,KFTZ-FM1,18118,US-ID,Pocatello,tx,42.85,-112.45,2,,,,3,us-fcc-lms,2026-12-28
+us-8gr33,,,,103300,K277CQ,157000,US-ID,Sandpoint,tx,48.38,-116.62,0.014,,,,3,us-fcc-lms,2026-12-28
+us-01xdc,,,,103300,K277BD,157704,US-ID,Weston,tx,41.87,-111.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-62zdf,,,,103500,KSAS-FM,63920,US-ID,Caldwell,tx,43.75,-116.10,54,,,,3,us-fcc-lms,2026-12-28
+us-5mkce,,,,103500,K278AR,143030,US-ID,Moscow,tx,46.81,-116.91,0.005,,,,3,us-fcc-lms,2026-12-28
+us-62ct9,,,,103500,K278BY,146559,US-ID,Soda Springs,tx,42.63,-111.69,0.011,,,,3,us-fcc-lms,2026-12-28
+us-tjxrk,,,,103500,KTWD,82985,US-ID,Wallace,tx,47.56,-115.83,1.6,,,,3,us-fcc-lms,2026-12-28
+us-b410z,,,,103700,K279CV,149353,US-ID,Burley,tx,42.46,-113.61,0.028,,,,3,us-fcc-lms,2026-12-28
+us-xzf0e,,,,103700,K279AU,151715,US-ID,Idaho Falls,tx,43.54,-111.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nmsxn,,,,103700,K279CN,732,US-ID,Kamiah,tx,46.17,-116.04,0.133,,,,3,us-fcc-lms,2026-12-28
+us-ak7jf,,,,103700,K279CH,151720,US-ID,Pocatello,tx,42.87,-112.51,0.125,,,,3,us-fcc-lms,2026-12-28
+us-9dftf,,,,103700,K279DA,202034,US-ID,Sun Valley,tx,43.66,-114.40,0.075,,,,3,us-fcc-lms,2026-12-28
+us-m1v7s,,,,103700,KDAD,88087,US-ID,Victor,tx,43.61,-111.05,0.821,,,,3,us-fcc-lms,2026-12-28
+us-77ptb,,,,103900,K280FQ,142075,US-ID,Lewiston,tx,46.46,-117.05,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sa629,,,,103900,KCNU,198794,US-ID,Silver City,tx,43.01,-116.70,1.65,,,,3,us-fcc-lms,2026-12-28
+us-nppbb,,,,103900,KDKI-LP,192885,US-ID,Twin Falls,tx,42.54,-114.43,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6trrf,,,,104100,KORR,28256,US-ID,American Falls,tx,42.86,-112.52,56,,,,3,us-fcc-lms,2026-12-28
+us-8v24f,,,,104100,K281BH,139617,US-ID,Driggs,tx,43.73,-111.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zrcy4,,,,104300,KAWO,63916,US-ID,Boise,tx,43.75,-116.10,52,,,,3,us-fcc-lms,2026-12-28
+us-gk2sv,,,,104500,K283CX,203219,US-ID,Montpelier,tx,42.32,-111.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1f5m9,,,,104500,K283BM,143068,US-ID,Pocatello,tx,42.87,-112.51,0.099,,,,3,us-fcc-lms,2026-12-28
+us-yxvkb,,,,104500,KJYR-FM3,198485,US-ID,Sandpoint,tx,48.23,-116.51,0.2,,,,3,us-fcc-lms,2026-12-28
+us-tg7ng,,,,104500,KZKY,164126,US-ID,Ucon,tx,43.80,-111.78,37,,,,3,us-fcc-lms,2026-12-28
+us-t36qm,,,,104500,K283AT,155529,US-ID,Wallace,tx,47.56,-115.83,0.005,,,,3,us-fcc-lms,2026-12-28
+us-ycwtg,,,,104700,K284CY,203207,US-ID,Boise,tx,43.46,-116.24,0.25,,,,3,us-fcc-lms,2026-12-28
+us-16bz2,,,,104700,KIKX,28217,US-ID,Ketchum,tx,43.28,-114.15,100,,,,3,us-fcc-lms,2026-12-28
+us-gsmkr,,,,104700,K284BW,150431,US-ID,Moscow,tx,46.81,-116.92,0.1,,,,3,us-fcc-lms,2026-12-28
+us-62ct9,,,,104900,K285CO,56347,US-ID,"Pocatello, Etc.",tx,42.87,-112.51,0.09,,,,3,us-fcc-lms,2026-12-28
+us-xs48j,,,,105100,KJOT,6329,US-ID,Boise,tx,43.76,-116.10,53,,,,3,us-fcc-lms,2026-12-28
+us-d16t8,,,,105100,K286BU,150295,US-ID,Idaho Falls,tx,43.35,-112.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vzk6z,,,,105100,KVTY,57193,US-ID,Lewiston,tx,46.41,-117.02,0.5,,,,3,us-fcc-lms,2026-12-28
+us-18x36,,,,105100,K286BH,155553,US-ID,Mullan,tx,47.46,-115.65,0.005,,,,3,us-fcc-lms,2026-12-28
+us-16bz2,,,,105100,K286CH,151707,US-ID,Twin Falls,tx,42.56,-114.54,0.19,,,,3,us-fcc-lms,2026-12-28
+us-t36qm,,,,105300,K287AZ,155490,US-ID,Kellogg,tx,47.53,-116.15,0.095,,,,3,us-fcc-lms,2026-12-28
+us-3y8fg,,,,105300,K287AB,4401,US-ID,Montpelier,tx,42.39,-111.39,0.01,,,,3,us-fcc-lms,2026-12-28
+us-nc7m1,,,,105300,K287BT,155393,US-ID,Sandpoint,tx,48.32,-116.39,0.2,,,,3,us-fcc-lms,2026-12-28
+us-03wc8,,,,105500,K288AS,8799,US-ID,Bancroft,tx,42.63,-111.68,0.109,,,,3,us-fcc-lms,2026-12-28
+us-h7n6h,,,,105500,K288HG,202263,US-ID,Boise,tx,43.75,-116.10,0.099,,,,3,us-fcc-lms,2026-12-28
+us-xeb5y,,,,105500,KTHK,33447,US-ID,Idaho Falls,tx,43.35,-112.01,100,,,,3,us-fcc-lms,2026-12-28
+us-kcefw,,,,105500,K288EU,37168,US-ID,Lapwai,tx,46.39,-116.82,0.115,,,,3,us-fcc-lms,2026-12-28
+us-3gnew,,,,105500,K288AG,22347,US-ID,Preston,tx,42.12,-111.79,0.218,,,,3,us-fcc-lms,2026-12-28
+us-mz8jv,,,,105500,KAGF-LP,126205,US-ID,Twin Falls,tx,42.58,-114.44,0.1,,,,3,us-fcc-lms,2026-12-28
+us-yp3ch,,,,105900,KCIX,13750,US-ID,Garden City,tx,43.75,-116.10,49,,,,3,us-fcc-lms,2026-12-28
+us-xeb5y,,,,105900,K290CE,142207,US-ID,Pocatello,tx,42.87,-112.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0pjdy,,,,106100,KZFN,35560,US-ID,Moscow,tx,46.68,-116.97,63,,,,3,us-fcc-lms,2026-12-28
+us-21hyc,,,,106100,K291CV,202884,US-ID,Preston,tx,41.90,-111.96,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2hxpv,,,,106100,KKMV,67744,US-ID,Rupert,tx,42.72,-113.12,3,,,,3,us-fcc-lms,2026-12-28
+us-a6er4,,,,106300,KDBI-FM,87812,US-ID,Homedale,tx,43.55,-117.37,100,,,,3,us-fcc-lms,2026-12-28
+us-ae5vd,,,,106300,K292AR,8809,US-ID,"Soda Springs, Etc.",tx,42.63,-111.68,0.109,,,,3,us-fcc-lms,2026-12-28
+us-renvh,,,,106300,KIDJ,12665,US-ID,Sugar City,tx,43.85,-111.78,100,,,,3,us-fcc-lms,2026-12-28
+us-kntan,,,,106700,K294DC,148693,US-ID,Boise,tx,43.60,-116.15,0.099,,,,3,us-fcc-lms,2026-12-28
+us-qvts9,,,,106700,K294CG,145677,US-ID,Fremont County,tx,44.56,-111.44,0.01,,,,3,us-fcc-lms,2026-12-28
+us-13xx9,,,,106700,KIRQ,166021,US-ID,Hailey,tx,43.28,-114.15,100,,,,3,us-fcc-lms,2026-12-28
+us-9cc94,,,,106700,KTPO,164177,US-ID,Kootenai,tx,48.23,-116.51,1.3,,,,3,us-fcc-lms,2026-12-28
+us-aw268,,,,106700,K294CD,152582,US-ID,Pocatello,tx,42.86,-112.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4y3dp,,,,106900,KMOK,28214,US-ID,Lewiston,tx,46.46,-117.04,99,,,,3,us-fcc-lms,2026-12-28
+us-24n1f,,,,107100,K296BJ,6532,US-ID,Bonners Ferry,tx,48.61,-116.26,0.034,,,,3,us-fcc-lms,2026-12-28
+us-4z033,,,,107100,KTHI,68589,US-ID,Caldwell,tx,43.76,-116.10,52,,,,3,us-fcc-lms,2026-12-28
+us-y1yr1,,,,107100,KQEO,87926,US-ID,Idaho Falls,tx,43.35,-112.01,100,,,,3,us-fcc-lms,2026-12-28
+us-y1yr1,,,,107100,KQEO-FM1,178842,US-ID,Pocatello,tx,42.85,-112.45,2.2,,,,3,us-fcc-lms,2026-12-28
+us-hs7b7,,,,107100,K296AQ,8807,US-ID,"Soda Springs, Etc.",tx,42.63,-111.68,0.109,,,,3,us-fcc-lms,2026-12-28
+us-62ct9,,,,107300,K297AB,56346,US-ID,Burley,tx,42.33,-113.60,0.133,,,,3,us-fcc-lms,2026-12-28
+us-r7txd,,,,107500,K298CN,142206,US-ID,Boise,tx,43.75,-116.10,0.099,,,,3,us-fcc-lms,2026-12-28
+us-xkgff,,,,107500,K298BQ,141187,US-ID,Coeur D'Alene,tx,47.73,-116.73,0.01,,,,3,us-fcc-lms,2026-12-28
+us-nh6f1,,,,107500,K298BE,69088,US-ID,Pocatello,tx,42.81,-112.49,0.01,,,,3,us-fcc-lms,2026-12-28
+us-ekj98,,,,107500,KYZK,1164,US-ID,Sun Valley,tx,43.64,-114.40,2.5,,,,3,us-fcc-lms,2026-12-28
+us-pqsgd,,,,107500,K298CS,201555,US-ID,Victor,tx,43.60,-111.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qffnv,,,,107900,KXLT-FM,18049,US-ID,Eagle,tx,43.75,-116.10,45,,,,3,us-fcc-lms,2026-12-28
+us-cgpg7,,,,107900,KAOX,31169,US-ID,Shelley,tx,43.35,-112.01,32,,,,3,us-fcc-lms,2026-12-28
+us-re67z,,,,107900,K300AZ,150127,US-ID,Twin Falls,tx,42.56,-114.44,0.015,,,,3,us-fcc-lms,2026-12-28

@@ -1,0 +1,6 @@
+code,name,name_latin,neighbours,anchors
+GL-KU,Kommune Kujalleq,,GL-SM,"60.72,-46.04"
+GL-QA,Qaasuitsup Kommunia,,GL-QE GL-SM GL-UO,"69.22,-51.10 68.71,-52.86"
+GL-QE,Qeqqata Kommunia,,GL-QA GL-SM,"66.94,-53.67"
+GL-SM,Kommuneqarfik Sermersooq,,GL-KU GL-QA GL-QE GL-UO,"64.18,-51.72"
+GL-UO,Nationalparken,,GL-QA GL-SM,"77.58,-34.22 76.53,-67.88 71.26,-43.83 71.79,-24.60 83.37,-27.00 81.27,-60.66 75.47,-19.79 73.90,-34.22"

@@ -1,0 +1,307 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+lk-5d2wm,,,,87600,,,,Mount Oliphant,,,,4.8,,,,3,lk-trcsl,2026-12-28
+lk-5d2wm,,,,87800,,,LK-11,Colombo,town,6.94,79.85,3,,,,3,lk-trcsl,2026-12-28
+lk-5d2wm,,,,87800,,,,Gongala,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-5d2wm,,,,87800,,,LK-21,Hantana,,,,0.8,,,,3,lk-trcsl,2026-12-28
+lk-5d2wm,,,,87800,,,LK-22,Karagastenna,,,,1.8,,,,3,lk-trcsl,2026-12-28
+lk-pzpf6,,,,88100,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-pzpf6,,,,88100,,,,Gongala,,,,3.5,,,,3,lk-trcsl,2026-12-28
+lk-pzpf6,,,,88100,,,,Mahagalkanda,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-xj6rg,,,,88300,,,LK-11,Colombo 02,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-xj6rg,,,,88300,,,,Gongala,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-pzpf6,,,,88300,,,LK-21,Hunnasgiriya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-pzpf6,,,,88300,,,LK-23,Kikiliyamana,,,,0.5,,,,3,lk-trcsl,2026-12-28
+lk-vkev4,,,,88600,,,,Pidurutalagala,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-vkev4,,,,88800,,,LK-11,Colombo,town,6.94,79.85,4.7,,,,3,lk-trcsl,2026-12-28
+lk-vkev4,,,,88800,,,LK-22,Gammaduwa,,,,2.7,,,,3,lk-trcsl,2026-12-28
+lk-vkev4,,,,88800,,,,Gongala,,,,2.4,,,,3,lk-trcsl,2026-12-28
+lk-vkev4,,,,88800,,,LK-21,Hanthana,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-bwyee,,,,89100,,,LK-11,Avissawella,,,,0.15,,,,3,lk-trcsl,2026-12-28
+lk-bwyee,,,,89100,,,LK-21,Hanthana,,,,0.8,,,,3,lk-trcsl,2026-12-28
+lk-bwyee,,,,89100,,,LK-22,Karagastenna,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-bwyee,,,,89100,,,,Mount Oliphant,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-bwyee,,,,89100,,,LK-81,Namunukula,,,,1.5,,,,3,lk-trcsl,2026-12-28
+lk-bwyee,,,,89100,,,LK-11,Piliyandala,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-bwyee,,,,89300,,,LK-11,Colombo,town,6.94,79.85,1.5,,,,3,lk-trcsl,2026-12-28
+lk-bwyee,,,,89300,,,,Gongala,,,,1.5,,,,3,lk-trcsl,2026-12-28
+lk-bwyee,,,,89300,,,,Polgahawela,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-bwyee,,,,89300,,,LK-91,Ratnapura,town,6.69,80.40,0.35,,,,3,lk-trcsl,2026-12-28
+lk-q909w,,,,89600,,,LK-11,Colombo 07,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-q909w,,,,89600,,,LK-32,Deniyaya,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-q909w,,,,89600,,,LK-21,Hunnasgiriya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-q909w,,,,89600,,,,Karagahatenna,,,,7,,,,3,lk-trcsl,2026-12-28
+lk-q909w,,,,89600,,,,Radella,,,,0.3,,,,3,lk-trcsl,2026-12-28
+lk-q909w,,,,89800,,,LK-81,Haputale,,,,4,,,,3,lk-trcsl,2026-12-28
+lk-q909w,,,,89800,,,,Kokavil,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-q909w,,,,89800,,,LK-92,Yatiyantota,,,,9,,,,3,lk-trcsl,2026-12-28
+lk-53eds,,,,90100,,,LK-21,Hantana,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-c9tkq,,,,90100,,,LK-81,Haputale,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-wrh7r,,,,90100,,,LK-41,Jaffna,town,9.67,80.01,1,,,,3,lk-trcsl,2026-12-28
+lk-bprjq,,,,90100,,,LK-92,Yatiyantota,,,,2.5,,,,3,lk-trcsl,2026-12-28
+lk-fh19x,,,,90400,,,LK-23,Kikiliyamana,,,,3.5,,,,3,lk-trcsl,2026-12-28
+lk-fh19x,,,,90600,,,LK-11,Colombo,town,6.94,79.85,2,,,,3,lk-trcsl,2026-12-28
+lk-fh19x,,,,90600,,,LK-22,Gammaduwa,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-fh19x,,,,90600,,,,Gongala,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-fh19x,,,,90600,,,LK-21,Hanthana,,,,0.5,,,,3,lk-trcsl,2026-12-28
+lk-fh19x,,,,90600,,,LK-41,Jaffna,town,9.67,80.01,0.8,,,,3,lk-trcsl,2026-12-28
+lk-fh19x,,,,90600,,,LK-81,Nayabedda,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-h7rbc,,,,90900,,,LK-81,Badulla,town,6.98,81.06,1,,,,3,lk-trcsl,2026-12-28
+lk-h7rbc,,,,90900,,,,Colombo 01,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-h7rbc,,,,90900,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-h7rbc,,,,90900,,,,Gongala,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-h7rbc,,,,90900,,,LK-21,Hunnasgiriya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-h7rbc,,,,91100,,,LK-41,Jaffna,town,9.67,80.01,2,,,,3,lk-trcsl,2026-12-28
+lk-h7rbc,,,,91100,,,LK-23,Kikiliyamana,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-h7rbc,,,,91100,,,LK-81,Madolsima,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-h7rbc,,,,91100,,,LK-43,Mannar,town,8.99,79.88,1,,,,3,lk-trcsl,2026-12-28
+lk-h7rbc,,,,91100,,,LK-91,Ratnapura,town,6.69,80.40,1,,,,3,lk-trcsl,2026-12-28
+lk-h7rbc,,,,91100,,,LK-53,Trincomalee,town,8.58,81.23,1,,,,3,lk-trcsl,2026-12-28
+lk-fehva,,,,91400,,,LK-11,Bambalapitiya,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-fehva,,,,91400,,,LK-21,Hantana,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-dwhym,,,,91700,,,LK-11,Colombo 07,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-dwhym,,,,91700,,,LK-32,Deniyaya,,,,4,,,,3,lk-trcsl,2026-12-28
+lk-dwhym,,,,91700,,,LK-21,Hunnasgiriya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-dwhym,,,,91700,,,,Karagahatenna,,,,7,,,,3,lk-trcsl,2026-12-28
+lk-dwhym,,,,91700,,,,Radella,,,,0.3,,,,3,lk-trcsl,2026-12-28
+lk-dwhym,,,,91900,,,LK-81,Haputale,,,,4,,,,3,lk-trcsl,2026-12-28
+lk-dwhym,,,,91900,,,LK-92,Yatiyantota,,,,8,,,,3,lk-trcsl,2026-12-28
+lk-s9ks1,,,,92200,,,LK-41,Jaffna,town,9.67,80.01,2,,,,3,lk-trcsl,2026-12-28
+lk-s9ks1,,,,92200,,,LK-23,Kikiliyamana,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-s9ks1,,,,92200,,,LK-91,Ratnapura,town,6.69,80.40,0.3,,,,3,lk-trcsl,2026-12-28
+lk-s9ks1,,,,92400,,,LK-11,Colombo,town,6.94,79.85,3,,,,3,lk-trcsl,2026-12-28
+lk-s9ks1,,,,92400,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-s9ks1,,,,92400,,,,Gongala,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-s9ks1,,,,92400,,,LK-21,Hanthana,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-s9ks1,,,,92400,,,LK-81,Nayabedda,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-yvcne,,,,92700,,,LK-11,Colombo 02,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-yvcne,,,,92700,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-yvcne,,,,92700,,,,Gongala,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-yvcne,,,,92700,,,LK-21,Hantana,,,,0.98,,,,3,lk-trcsl,2026-12-28
+lk-yvcne,,,,92700,,,LK-41,Jaffna,town,9.67,80.01,1,,,,3,lk-trcsl,2026-12-28
+lk-yvcne,,,,92700,,,LK-13,Kalutara,town,6.58,79.96,1,,,,3,lk-trcsl,2026-12-28
+lk-yvcne,,,,92700,,,LK-61,Kurunegala,town,7.48,80.37,0.8,,,,3,lk-trcsl,2026-12-28
+lk-yvcne,,,,92700,,,LK-81,Nayabedda,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-yvcne,,,,92700,,,LK-91,Ratnapura,town,6.69,80.40,2,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93000,,,LK-81,Badulla,town,6.98,81.06,1,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93000,,,,Colombo 01,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93000,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93000,,,,Gongala,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93000,,,LK-21,Hunnasgiriya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93000,,,LK-42,Kilinochchi,town,9.40,80.40,2,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93200,,,LK-41,Jaffna,town,9.67,80.01,2,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93200,,,LK-23,Kikiliyamana,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93200,,,LK-81,Madolsima,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93200,,,LK-43,Mannar,town,8.99,79.88,1,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93200,,,,Ratnapura-Minuwangala,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93200,,,LK-53,Trincomalee,town,8.58,81.23,1,,,,3,lk-trcsl,2026-12-28
+lk-d7h3d,,,,93200,,,,Vauniya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-z8xnk,,,,93500,,,LK-21,Hunnasgiriya,,,,1.3,,,,3,lk-trcsl,2026-12-28
+lk-z8xnk,,,,93500,,,,Kokavil,,,,2.5,,,,3,lk-trcsl,2026-12-28
+lk-z8xnk,,,,93500,,,LK-81,Nayabedda,,,,4.9,,,,3,lk-trcsl,2026-12-28
+lk-z8xnk,,,,93500,,,LK-92,Yatiyantota,,,,10,,,,3,lk-trcsl,2026-12-28
+lk-z8xnk,,,,93700,,,LK-32,Deniyaya,,,,4.9,,,,3,lk-trcsl,2026-12-28
+lk-z8xnk,,,,93700,,,,Karagahathanne,,,,7,,,,3,lk-trcsl,2026-12-28
+lk-z8xnk,,,,93700,,,,Wickramasinghapura,,,,2.8,,,,3,lk-trcsl,2026-12-28
+lk-dzb4p,,,,94000,,,LK-11,Colombo,town,6.94,79.85,5,,,,3,lk-trcsl,2026-12-28
+lk-dzb4p,,,,94000,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-dzb4p,,,,94000,,,LK-21,Hanthana,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-dzb4p,,,,94000,,,LK-81,Namunukula,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-dzb4p,,,,94000,,,LK-91,Rathnapura,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-dzb4p,,,,94000,,,,Single Tree,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-aq9fv,,,,94800,,,LK-21,Hunnasgiriya,,,,0.2,,,,3,lk-trcsl,2026-12-28
+lk-aq9fv,,,,94800,,,LK-81,Nayabedda,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-aq9fv,,,,94800,,,LK-92,Yatiyanthota,,,,10,,,,3,lk-trcsl,2026-12-28
+lk-aq9fv,,,,95000,,,LK-11,Bambalapitiya,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-aq9fv,,,,95000,,,LK-22,Gammaduwa,,,,7.5,,,,3,lk-trcsl,2026-12-28
+lk-aq9fv,,,,95000,,,,Gongala,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-aq9fv,,,,95000,,,LK-21,Hantana,,,,0.5,,,,3,lk-trcsl,2026-12-28
+lk-aq9fv,,,,95000,,,LK-91,Rathnapura,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-bxdah,,,,95300,,,LK-11,Colombo,town,6.94,79.85,2.1,,,,3,lk-trcsl,2026-12-28
+lk-bxdah,,,,95300,,,LK-21,Hanthana,,,,0.19,,,,3,lk-trcsl,2026-12-28
+lk-t50qf,,,,95600,,,LK-11,Colombo,town,6.94,79.85,3,,,,3,lk-trcsl,2026-12-28
+lk-t50qf,,,,95600,,,,Gongala,,,,4.5,,,,3,lk-trcsl,2026-12-28
+lk-t50qf,,,,95600,,,LK-21,Hantana,,,,0.8,,,,3,lk-trcsl,2026-12-28
+lk-t50qf,,,,95600,,,,Karagahathanna,,,,4.8,,,,3,lk-trcsl,2026-12-28
+lk-t50qf,,,,95800,,,,Mount Oliphant,,,,4.8,,,,3,lk-trcsl,2026-12-28
+lk-1ygyc,,,,96100,,,LK-81,Badulla,town,6.98,81.06,1,,,,3,lk-trcsl,2026-12-28
+lk-1ygyc,,,,96100,,,,Colombo 01,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-1ygyc,,,,96100,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-1ygyc,,,,96100,,,,Gongala,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-1ygyc,,,,96100,,,LK-21,Hunnasgiriya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-1ygyc,,,,96300,,,LK-41,Jaffna,town,9.67,80.01,2,,,,3,lk-trcsl,2026-12-28
+lk-1ygyc,,,,96300,,,LK-23,Kikiliyamana,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-1ygyc,,,,96300,,,LK-81,Madolsima,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-1ygyc,,,,96300,,,LK-43,Mannar,town,8.99,79.88,1,,,,3,lk-trcsl,2026-12-28
+lk-1ygyc,,,,96300,,,,Ratnapura-Minuwangala,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-1ygyc,,,,96300,,,LK-53,Trincomalee,town,8.58,81.23,1,,,,3,lk-trcsl,2026-12-28
+lk-yg0dz,,,,96600,,,LK-11,Colombo,town,6.94,79.85,2,,,,3,lk-trcsl,2026-12-28
+lk-yg0dz,,,,96600,,,,Gongala,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-yg0dz,,,,96600,,,LK-21,Hantana,,,,0.45,,,,3,lk-trcsl,2026-12-28
+lk-yg0dz,,,,96600,,,LK-41,Jaffna,town,9.67,80.01,1,,,,3,lk-trcsl,2026-12-28
+lk-yg0dz,,,,96600,,,LK-61,Kurunegala,town,7.48,80.37,1,,,,3,lk-trcsl,2026-12-28
+lk-12fxg,,,,96900,,,LK-11,Colombo,town,6.94,79.85,2,,,,3,lk-trcsl,2026-12-28
+lk-12fxg,,,,96900,,,LK-21,Hanthana,,,,0.5,,,,3,lk-trcsl,2026-12-28
+lk-2xkt9,,,,97100,,,LK-11,Colombo,town,6.94,79.85,2,,,,3,lk-trcsl,2026-12-28
+lk-2xkt9,,,,97100,,,LK-22,Gammaduwa,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-2xkt9,,,,97100,,,,Gongala,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-2xkt9,,,,97100,,,LK-21,Hanthana,,,,0.3,,,,3,lk-trcsl,2026-12-28
+lk-c9tkq,,,,97400,,,LK-11,Colombo 07,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-c9tkq,,,,97400,,,LK-32,Deniyaya,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-c9tkq,,,,97400,,,LK-21,Hunnasgiriya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-c9tkq,,,,97400,,,,Karagahatenna,,,,7,,,,3,lk-trcsl,2026-12-28
+lk-c9tkq,,,,97400,,,,Radella,,,,0.3,,,,3,lk-trcsl,2026-12-28
+lk-z3va4,,,,97600,,,,Girandurukotte,,,,0.3,,,,3,lk-trcsl,2026-12-28
+lk-hehjq,,,,97600,,,LK-81,Haputale,,,,3.5,,,,3,lk-trcsl,2026-12-28
+lk-k86v4,,,,97600,,,,Kotmale,,,,0.3,,,,3,lk-trcsl,2026-12-28
+lk-c9tkq,,,,97600,,,LK-92,Yatiyantota,,,,8,,,,3,lk-trcsl,2026-12-28
+lk-c3wvv,,,,97900,,,LK-11,Colombo,town,6.94,79.85,1.4,,,,3,lk-trcsl,2026-12-28
+lk-sadkn,,,,98200,,,LK-23,Kikiliyamana,,,,3.5,,,,3,lk-trcsl,2026-12-28
+lk-sadkn,,,,98400,,,LK-11,Colombo,town,6.94,79.85,2,,,,3,lk-trcsl,2026-12-28
+lk-sadkn,,,,98400,,,LK-22,Gammaduwa,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-sadkn,,,,98400,,,,Gongala,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-sadkn,,,,98400,,,LK-21,Hanthana,,,,0.5,,,,3,lk-trcsl,2026-12-28
+lk-sadkn,,,,98400,,,LK-81,Nayabedda,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98700,,,LK-23,Kikiliyamana,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98700,,,LK-42,Kilinochchi,town,9.40,80.40,2,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98700,,,LK-81,Madolsima,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98700,,,LK-43,Mannar,town,8.99,79.88,1,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98700,,,LK-91,Ratnapura,town,6.69,80.40,1,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98700,,,LK-53,Trincomalee,town,8.58,81.23,1,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98700,,,,Vauniya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98900,,,LK-81,Badulla,town,6.98,81.06,1,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98900,,,,Colombo 01,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98900,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98900,,,,Gongala,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98900,,,LK-21,Hunnasgiriya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-fmsny,,,,98900,,,LK-41,Jaffna,town,9.67,80.01,2,,,,3,lk-trcsl,2026-12-28
+lk-vn58j,,,,99200,,,LK-11,Colombo,town,6.94,79.85,2.8,,,,3,lk-trcsl,2026-12-28
+lk-vn58j,,,,99200,,,LK-21,Hantana,,,,0.8,,,,3,lk-trcsl,2026-12-28
+lk-m69zh,,,,99500,,,LK-11,Colombo,town,6.94,79.85,2,,,,3,lk-trcsl,2026-12-28
+lk-m69zh,,,,99700,,,,Pidurutalagala,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-qzgrw,,,,100000,,,LK-11,Colombo 02,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-qzgrw,,,,100000,,,LK-21,Hunnasgiriya,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-qzgrw,,,,100000,,,LK-61,Kurunegala,town,7.48,80.37,0.5,,,,3,lk-trcsl,2026-12-28
+lk-qzgrw,,,,100000,,,LK-81,Nayabedda,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-qzgrw,,,,100000,,,LK-91,Ratnapura,town,6.69,80.40,1,,,,3,lk-trcsl,2026-12-28
+lk-qzgrw,,,,100200,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-qzgrw,,,,100200,,,,Gongala,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-qzgrw,,,,100200,,,LK-23,Kikiliyamana,,,,0.5,,,,3,lk-trcsl,2026-12-28
+lk-qzgrw,,,,100200,,,,Mahagalkanda,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-pzpf6,,,,100500,,,LK-11,Colombo 02,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-pzpf6,,,,100500,,,LK-61,Kurunegala,town,7.48,80.37,0.5,,,,3,lk-trcsl,2026-12-28
+lk-pzpf6,,,,100500,,,LK-81,Nayabedda,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-pzpf6,,,,100500,,,LK-91,Ratnapura,town,6.69,80.40,1,,,,3,lk-trcsl,2026-12-28
+lk-0c3jt,,,,100800,,,LK-21,Hunnasgiriya,,,,0.5,,,,3,lk-trcsl,2026-12-28
+lk-0c3jt,,,,100800,,,,Mount Oliphant,,,,10,,,,3,lk-trcsl,2026-12-28
+lk-0c3jt,,,,101000,,,LK-11,Colombo 02,,,,1.8,,,,3,lk-trcsl,2026-12-28
+lk-0c3jt,,,,101000,,,,Gongala,,,,1.9,,,,3,lk-trcsl,2026-12-28
+lk-0c3jt,,,,101000,,,LK-21,Hantana,,,,0.45,,,,3,lk-trcsl,2026-12-28
+lk-0c3jt,,,,101000,,,LK-41,Jaffna,town,9.67,80.01,0.95,,,,3,lk-trcsl,2026-12-28
+lk-0c3jt,,,,101000,,,LK-61,Kurunegala,town,7.48,80.37,0.25,,,,3,lk-trcsl,2026-12-28
+lk-hyb71,,,,101300,,,,Fairway- Rajagiriya,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-hyb71,,,,101300,,,LK-21,Hantana,,,,0.3,,,,3,lk-trcsl,2026-12-28
+lk-hyb71,,,,101300,,,LK-21,Hunnasgiriya,,,,1.5,,,,3,lk-trcsl,2026-12-28
+lk-hyb71,,,,101300,,,LK-81,Nayabedda,,,,1.5,,,,3,lk-trcsl,2026-12-28
+lk-hyb71,,,,101500,,,,Gongala,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-hyb71,,,,101500,,,,Karagahathanne,,,,4.8,,,,3,lk-trcsl,2026-12-28
+lk-vn58j,,,,101800,,,LK-11,Colombo,town,6.94,79.85,0.3,,,,3,lk-trcsl,2026-12-28
+lk-vn58j,,,,101800,,,,Gongala,,,,4.5,,,,3,lk-trcsl,2026-12-28
+lk-vn58j,,,,101800,,,,Mount Oliphant,,,,1.8,,,,3,lk-trcsl,2026-12-28
+lk-034jy,,,,102100,,,LK-11,Colombo 07,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-034jy,,,,102100,,,LK-32,Deniyaya,,,,0.8,,,,3,lk-trcsl,2026-12-28
+lk-034jy,,,,102100,,,LK-21,Hunnasgiriya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-034jy,,,,102100,,,,Karagahatenna,,,,7,,,,3,lk-trcsl,2026-12-28
+lk-wrh7r,,,,102100,,,,Palali,,,,0.8,,,,3,lk-trcsl,2026-12-28
+lk-034jy,,,,102100,,,,Radella,,,,0.3,,,,3,lk-trcsl,2026-12-28
+lk-034jy,,,,102300,,,LK-81,Haputale,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-034jy,,,,102300,,,LK-92,Yatiyantota,,,,8,,,,3,lk-trcsl,2026-12-28
+lk-vvgzk,,,,102600,,,,Kokavil,,,,2.5,,,,3,lk-trcsl,2026-12-28
+lk-vvgzk,,,,102600,,,LK-81,Nayabedda,,,,4.9,,,,3,lk-trcsl,2026-12-28
+lk-vvgzk,,,,102600,,,LK-92,Yatiyantota,,,,9.5,,,,3,lk-trcsl,2026-12-28
+lk-vvgzk,,,,102800,,,LK-41,Jaffna,town,9.67,80.01,2.8,,,,3,lk-trcsl,2026-12-28
+lk-vvgzk,,,,102800,,,,Karagahathanne,,,,7,,,,3,lk-trcsl,2026-12-28
+lk-vvgzk,,,,102800,,,,Rajagiriya,,,,2.8,,,,3,lk-trcsl,2026-12-28
+lk-vvgzk,,,,102800,,,,UDA Radella,,,,0.5,,,,3,lk-trcsl,2026-12-28
+lk-dzb4p,,,,103100,,,,Gongala,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-dzb4p,,,,103100,,,LK-41,Jaffna,town,9.67,80.01,5,,,,3,lk-trcsl,2026-12-28
+lk-z9htk,,,,103100,,,LK-12,Negombo,town,7.21,79.84,1,,,,3,lk-trcsl,2026-12-28
+lk-dzb4p,,,,103100,,,,Vauniya,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103400,,,LK-41,Jaffna,town,9.67,80.01,2,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103400,,,LK-23,Kikiliyamana,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103400,,,LK-81,Madolsima,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103400,,,LK-43,Mannar,town,8.99,79.88,1,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103400,,,LK-91,Ratnapura,town,6.69,80.40,1,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103400,,,LK-53,Trincomalee,town,8.58,81.23,1,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103400,,,,Vauniya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103600,,,LK-81,Badulla,town,6.98,81.06,1,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103600,,,,Colombo 01,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103600,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103600,,,,Gongala,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103600,,,LK-21,Hunnasgiriya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-689mk,,,,103600,,,LK-42,Kilinochchi,town,9.40,80.40,2,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,103900,,,LK-21,Hunnasgiriya,,,,0.5,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,103900,,,LK-13,Kalutara,town,6.58,79.96,1,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,103900,,,LK-42,Kilinochchi,town,9.40,80.40,5,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,103900,,,,Mount Oliphant,,,,10,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,103900,,,LK-81,Nayabedda,,,,10,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,103900,,,LK-53,Trincomalee,town,8.58,81.23,0.75,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,103900,,,LK-44,Vavuniya,town,8.75,80.50,0.5,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,104100,,,LK-11,Colombo 02,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,104100,,,LK-22,Gammaduwa,,,,4,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,104100,,,,Gongala,,,,1.9,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,104100,,,LK-21,Hantana,,,,0.9,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,104100,,,LK-41,Jaffna,town,9.67,80.01,1.9,,,,3,lk-trcsl,2026-12-28
+lk-3xtvp,,,,104100,,,LK-43,Mannar,town,8.99,79.88,2,,,,3,lk-trcsl,2026-12-28
+lk-37kc3,,,,104400,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-37kc3,,,,104400,,,,Gongala,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-14d7t,,,,104700,,,LK-11,Colombo 07,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-14d7t,,,,104700,,,LK-32,Deniyaya,,,,0.8,,,,3,lk-trcsl,2026-12-28
+lk-14d7t,,,,104700,,,LK-21,Hunnasgiriya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-14d7t,,,,104700,,,LK-41,Jaffna,town,9.67,80.01,1,,,,3,lk-trcsl,2026-12-28
+lk-14d7t,,,,104700,,,,Karagahatenna,,,,7,,,,3,lk-trcsl,2026-12-28
+lk-14d7t,,,,104700,,,,Radella,,,,0.3,,,,3,lk-trcsl,2026-12-28
+lk-14d7t,,,,104900,,,LK-81,Haputale,,,,3.5,,,,3,lk-trcsl,2026-12-28
+lk-14d7t,,,,104900,,,,Kokavil,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-14d7t,,,,104900,,,LK-92,Yatiyantota,,,,8,,,,3,lk-trcsl,2026-12-28
+lk-gfw5v,,,,105200,,,LK-23,Kikiliyamana,,,,6,,,,3,lk-trcsl,2026-12-28
+lk-gfw5v,,,,105400,,,LK-11,Colombo,town,6.94,79.85,5,,,,3,lk-trcsl,2026-12-28
+lk-gfw5v,,,,105400,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-gfw5v,,,,105400,,,,Gongala,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-gfw5v,,,,105400,,,LK-81,Madolsima,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-37kc3,,,,105700,,,LK-81,Nayabedda,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-37kc3,,,,105700,,,LK-92,Yatiyantota,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-5jbj3,,,,106000,,,LK-81,Nayabedda,,,,3,,,,3,lk-trcsl,2026-12-28
+lk-5jbj3,,,,106000,,,LK-91,Ratnapura,town,6.69,80.40,0.22,,,,3,lk-trcsl,2026-12-28
+lk-5jbj3,,,,106000,,,LK-92,Yatiyanthota,,,,7.5,,,,3,lk-trcsl,2026-12-28
+lk-5jbj3,,,,106200,,,,Gongala,,,,4.5,,,,3,lk-trcsl,2026-12-28
+lk-5jbj3,,,,106200,,,LK-21,Hanthana,,,,0.4,,,,3,lk-trcsl,2026-12-28
+lk-5jbj3,,,,106200,,,,Karagahathanne,,,,7.5,,,,3,lk-trcsl,2026-12-28
+lk-5jbj3,,,,106200,,,,Rajagiriya,,,,1.9,,,,3,lk-trcsl,2026-12-28
+lk-5jbj3,,,,106200,,,,Single Tree,,,,0.2,,,,3,lk-trcsl,2026-12-28
+lk-whzt7,,,,106500,,,LK-11,Colombo 02,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-whzt7,,,,106500,,,LK-22,Gammaduwa,,,,4,,,,3,lk-trcsl,2026-12-28
+lk-whzt7,,,,106500,,,,Gongala,,,,4,,,,3,lk-trcsl,2026-12-28
+lk-whzt7,,,,106500,,,LK-21,Hantana,,,,0.98,,,,3,lk-trcsl,2026-12-28
+lk-whzt7,,,,106500,,,LK-41,Jaffna,town,9.67,80.01,1.9,,,,3,lk-trcsl,2026-12-28
+lk-whzt7,,,,106500,,,LK-61,Kurunegala,town,7.48,80.37,0.8,,,,3,lk-trcsl,2026-12-28
+lk-whzt7,,,,106700,,,LK-21,Hunnasgiriya,,,,0.5,,,,3,lk-trcsl,2026-12-28
+lk-whzt7,,,,106700,,,LK-13,Kalutara,town,6.58,79.96,1,,,,3,lk-trcsl,2026-12-28
+lk-whzt7,,,,106700,,,,Mount Oliphant,,,,8,,,,3,lk-trcsl,2026-12-28
+lk-whzt7,,,,106700,,,LK-81,Nayabedda,,,,10,,,,3,lk-trcsl,2026-12-28
+lk-whzt7,,,,106700,,,LK-91,Ratnapura,town,6.69,80.40,2,,,,3,lk-trcsl,2026-12-28
+lk-3q94p,,,,107000,,,LK-11,Colombo,town,6.94,79.85,2,,,,3,lk-trcsl,2026-12-28
+lk-3q94p,,,,107000,,,LK-22,Gammaduwa,,,,5,,,,3,lk-trcsl,2026-12-28
+lk-3q94p,,,,107000,,,,Gongala,,,,3.5,,,,3,lk-trcsl,2026-12-28
+lk-3q94p,,,,107000,,,LK-81,Nayabedda,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-k01mj,,,,107300,,,LK-11,Colombo 07,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-gww6c,,,,107300,,,LK-32,Deniyaya,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-53eds,,,,107300,,,LK-81,Haputale,,,,0.9,,,,3,lk-trcsl,2026-12-28
+lk-nf0p2,,,,107300,,,,Karagahatenna,,,,7,,,,3,lk-trcsl,2026-12-28
+lk-53eds,,,,107300,,,,Radella,,,,0.5,,,,3,lk-trcsl,2026-12-28
+lk-gww6c,,,,107500,,,LK-81,Haputale,,,,3.5,,,,3,lk-trcsl,2026-12-28
+lk-53eds,,,,107500,,,LK-21,Hunnasgiriya,,,,1,,,,3,lk-trcsl,2026-12-28
+lk-034jy,,,,107500,,,,Kokavil,,,,2,,,,3,lk-trcsl,2026-12-28
+lk-t0vrw,,,,107500,,,LK-92,Yatiyantota,,,,8,,,,3,lk-trcsl,2026-12-28
+lk-24egh,,,,107800,,,LK-11,Colombo,town,6.94,79.85,4.6,,,,3,lk-trcsl,2026-12-28
+lk-24egh,,,,107800,,,,Gongala,,,,2.4,,,,3,lk-trcsl,2026-12-28
+lk-24egh,,,,107800,,,LK-21,Hanthana,,,,0.35,,,,3,lk-trcsl,2026-12-28

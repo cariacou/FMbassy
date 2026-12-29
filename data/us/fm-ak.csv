@@ -1,0 +1,383 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-ny6ed,,,,88100,KKQA,757242,US-AK,Akutan,tx,54.13,-165.77,0.09,,,,3,us-fcc-lms,2026-12-28
+us-p7qyj,,,,88100,KRUA,69007,US-AK,Anchorage,tx,61.34,-149.52,0.32,,,,3,us-fcc-lms,2026-12-28
+us-khqww,,,,88100,K201CH,65234,US-AK,Chenega Bay,tx,60.07,-148.01,0.021,,,,3,us-fcc-lms,2026-12-28
+us-8szrv,,,,88100,KCUK,33453,US-AK,Chevak,tx,61.53,-165.59,6,,,,3,us-fcc-lms,2026-12-28
+us-khqww,,,,88100,K201BI,65233,US-AK,Cordova,tx,60.55,-145.73,0.023,,,,3,us-fcc-lms,2026-12-28
+us-vkvdp,,,,88100,KFPS,203577,US-AK,False Pass,tx,54.86,-163.41,0.09,,,,3,us-fcc-lms,2026-12-28
+us-ma2wt,,,,88100,KIYU-FM,178861,US-AK,Galena,tx,64.74,-156.88,0.09,,,,3,us-fcc-lms,2026-12-28
+us-wr833,,,,88100,K201AM,8654,US-AK,Gustavus,tx,58.42,-135.71,0.051,,,,3,us-fcc-lms,2026-12-28
+us-3y7ch,,,,88100,KAKI,175915,US-AK,Juneau,tx,58.30,-134.44,1.7,,,,3,us-fcc-lms,2026-12-28
+us-y6tbr,,,,88100,K201AH,60378,US-AK,Kaktovik,tx,70.13,-143.62,0.039,,,,3,us-fcc-lms,2026-12-28
+us-mm8pa,,,,88100,KOGJ,174802,US-AK,Kenai,tx,60.52,-151.07,1.1,,,,3,us-fcc-lms,2026-12-28
+us-zpxfy,,,,88100,K201EG,84048,US-AK,Ketchikan,tx,55.35,-131.68,0.09,,,,3,us-fcc-lms,2026-12-28
+us-37b43,,,,88100,K201DA,16933,US-AK,King Cove,tx,55.06,-162.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y6tbr,,,,88100,K201AG,60379,US-AK,Nuiqsut,tx,70.21,-150.99,0.2,,,,3,us-fcc-lms,2026-12-28
+us-y6tbr,,,,88100,K201AV,60380,US-AK,Point Lay,tx,69.73,-163.02,0.048,,,,3,us-fcc-lms,2026-12-28
+us-4kted,,,,88100,K201AL,47412,US-AK,Port Protection,tx,56.32,-133.03,0.054,,,,3,us-fcc-lms,2026-12-28
+us-hvph5,,,,88100,K201AO,53867,US-AK,Seward,tx,60.10,-149.44,0.049,,,,3,us-fcc-lms,2026-12-28
+us-mz1a7,,,,88100,K201CL,65237,US-AK,Tatitlek,tx,60.87,-146.68,0.023,,,,3,us-fcc-lms,2026-12-28
+us-p2w9a,,,,88300,KVRK,765583,US-AK,Chickaloon,tx,61.81,-148.09,0.37,,,,3,us-fcc-lms,2026-12-28
+us-nf98w,,,,88300,KKLF,176152,US-AK,Fairbanks,tx,64.88,-148.06,3.2,,,,3,us-fcc-lms,2026-12-28
+us-59jw2,,,,88300,KBKO,177368,US-AK,Kodiak,tx,57.81,-152.36,0.1,,,,3,us-fcc-lms,2026-12-28
+us-nm7hq,,,,88300,K214FK,10959,US-AK,Palmer,tx,61.62,-149.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4ehfr,,,,88300,K202DB,93566,US-AK,Unalaska,tx,53.87,-166.54,0.25,,,,3,us-fcc-lms,2026-12-28
+us-khqww,,,,88300,K202BT,65231,US-AK,Whittier,tx,60.78,-148.69,0.05,,,,3,us-fcc-lms,2026-12-28
+us-rysk3,,,,88500,K203AP,35437,US-AK,Ambler,tx,67.09,-157.85,0.017,,,,3,us-fcc-lms,2026-12-28
+us-bheqw,,,,88500,KAKL,93003,US-AK,Anchorage,tx,61.12,-149.90,11,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,88500,K203CH,82386,US-AK,Juneau,tx,58.30,-134.44,0.05,,,,3,us-fcc-lms,2026-12-28
+us-f5x54,,,,88500,K203BY,76790,US-AK,Kuparuk,tx,70.32,-149.61,0.188,,,,3,us-fcc-lms,2026-12-28
+us-rr6hc,,,,88500,KNKO,189899,US-AK,Shageluk,tx,62.65,-159.53,0.05,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,88700,K204GE,91452,US-AK,Fairbanks,tx,64.86,-147.64,0.05,,,,3,us-fcc-lms,2026-12-28
+us-w1dg5,,,,88700,KCAM-FM,173007,US-AK,Glennallen,tx,62.11,-145.54,1.7,,,,3,us-fcc-lms,2026-12-28
+us-j0551,,,,88700,KJHA,77894,US-AK,Houston,tx,61.65,-149.87,0.43,,,,3,us-fcc-lms,2026-12-28
+us-rysk3,,,,88700,K204AS,35441,US-AK,Shungnak,tx,66.89,-157.14,0.018,,,,3,us-fcc-lms,2026-12-28
+us-fnmrj,,,,88900,KEUL,90379,US-AK,Girdwood,tx,60.96,-149.08,1.4,,,,3,us-fcc-lms,2026-12-28
+us-dzn29,,,,88900,KNGW,176566,US-AK,Juneau,tx,58.37,-134.63,0.125,,,,3,us-fcc-lms,2026-12-28
+us-rysk3,,,,88900,K205BC,35439,US-AK,Kobuk,tx,66.91,-156.88,0.017,,,,3,us-fcc-lms,2026-12-28
+us-0vdjm,,,,88900,KYMR-FM,183685,US-AK,Metlakatla,tx,55.13,-131.58,0.05,,,,3,us-fcc-lms,2026-12-28
+us-ka64q,,,,88900,KJLP,91481,US-AK,Palmer,tx,61.62,-149.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rnekj,,,,88900,KTNA,64555,US-AK,Talkeetna,tx,62.32,-150.30,7.2,,,,3,us-fcc-lms,2026-12-28
+us-gqpjb,,,,89100,K206AO,10938,US-AK,Eagle River,tx,61.34,-149.51,0.043,,,,3,us-fcc-lms,2026-12-28
+us-bcyt1,,,,89100,KRFF,173890,US-AK,Fairbanks,tx,64.88,-148.06,10,,,,3,us-fcc-lms,2026-12-28
+us-nm7hq,,,,89300,KATB,10933,US-AK,Anchorage,tx,61.07,-149.75,14.5,,,,3,us-fcc-lms,2026-12-28
+us-cqqcb,,,,89300,KSVQ,198593,US-AK,Gambell,tx,63.78,-171.73,0.09,,,,3,us-fcc-lms,2026-12-28
+us-502qd,,,,89300,KQQN,176907,US-AK,Nome,tx,64.52,-165.37,0.6,,,,3,us-fcc-lms,2026-12-28
+us-62pnr,,,,89300,KKLK,203398,US-AK,Savoonga,tx,63.70,-170.48,0.09,,,,3,us-fcc-lms,2026-12-28
+us-69c0w,,,,89300,KQQS,176871,US-AK,Sitka,tx,57.05,-135.34,0.5,,,,3,us-fcc-lms,2026-12-28
+us-8ta3b,,,,89500,KMGS,189897,US-AK,Anvik,tx,62.65,-160.20,0.09,,,,3,us-fcc-lms,2026-12-28
+us-fpwk0,,,,89500,KSKC,198150,US-AK,Crooked Creek,tx,61.86,-158.14,0.09,,,,3,us-fcc-lms,2026-12-28
+us-pxjg9,,,,89500,KSKO-FM,198148,US-AK,Mcgrath,tx,62.96,-155.60,0.09,,,,3,us-fcc-lms,2026-12-28
+us-j93xw,,,,89500,KNIB,198149,US-AK,Nikolai,tx,63.01,-154.37,0.09,,,,3,us-fcc-lms,2026-12-28
+us-9mcf6,,,,89500,KSKP,198151,US-AK,Sleetmute,tx,61.70,-157.17,0.09,,,,3,us-fcc-lms,2026-12-28
+us-png3t,,,,89500,KVRF,177165,US-AK,Sutton,tx,61.74,-148.91,0.36,,,,3,us-fcc-lms,2026-12-28
+us-xkdkx,,,,89500,KTKF,198722,US-AK,Tok,tx,63.34,-143.04,0.085,,,,3,us-fcc-lms,2026-12-28
+us-1ekte,,,,89700,KLSF,175901,US-AK,Juneau,tx,58.30,-134.44,1.7,,,,3,us-fcc-lms,2026-12-28
+us-cmbke,,,,89700,KXKM,65236,US-AK,Mccarthy,tx,61.43,-142.92,0.18,,,,3,us-fcc-lms,2026-12-28
+us-1s6cq,,,,89700,K209FY,807,US-AK,Palmer,tx,61.62,-149.01,0.065,,,,3,us-fcc-lms,2026-12-28
+us-a5xny,,,,89700,KUCB,171909,US-AK,Unalaska,tx,53.88,-166.54,0.66,,,,3,us-fcc-lms,2026-12-28
+us-t6p6d,,,,89900,KDLG-FM,171933,US-AK,Dillingham,tx,59.04,-158.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wr833,,,,89900,K210AS,8645,US-AK,Excursion Inlet,tx,58.13,-135.43,0.065,,,,3,us-fcc-lms,2026-12-28
+us-c9r89,,,,89900,KUAC,85347,US-AK,Fairbanks,tx,64.88,-148.05,38,,,,3,us-fcc-lms,2026-12-28
+us-zpxfy,,,,89900,K210CF,85378,US-AK,Kodiak,tx,57.79,-152.43,0.019,,,,3,us-fcc-lms,2026-12-28
+us-n9mgg,,,,89900,KINU,171728,US-AK,Kotzebue,tx,66.90,-162.60,0.1,,,,3,us-fcc-lms,2026-12-28
+us-b1j0v,,,,89900,KJLK,765211,US-AK,Soldotna,tx,60.51,-150.91,5,,,,3,us-fcc-lms,2026-12-28
+us-drb8a,,,,89900,KLIU,766787,US-AK,Unalakleet,tx,63.87,-160.79,0.4,,,,3,us-fcc-lms,2026-12-28
+us-q0eyf,,,,90100,K211AV,54927,US-AK,Hydaburg,tx,55.21,-132.83,0.009,,,,3,us-fcc-lms,2026-12-28
+us-q0eyf,,,,90100,K211AX,54931,US-AK,Klawock,tx,55.55,-133.10,0.09,,,,3,us-fcc-lms,2026-12-28
+us-vmxtr,,,,90100,K211AT,54934,US-AK,"Mountain Point, Etc.",tx,55.29,-131.54,0.081,,,,3,us-fcc-lms,2026-12-28
+us-q0eyf,,,,90100,K211AU,54936,US-AK,Thorne Bay,tx,55.69,-132.53,0.018,,,,3,us-fcc-lms,2026-12-28
+us-kmnre,,,,90100,K211BY,55217,US-AK,Yakutat,tx,59.55,-139.72,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x42sa,,,,90300,KNBA,35289,US-AK,Anchorage,tx,61.42,-149.87,100,,,,3,us-fcc-lms,2026-12-28
+us-s4397,,,,90300,KYUK-FM,172683,US-AK,Bethel,tx,60.79,-161.77,1.4,,,,3,us-fcc-lms,2026-12-28
+us-gdwem,,,,90300,KIAO,173632,US-AK,Delta Junction,tx,64.06,-145.65,0.46,,,,3,us-fcc-lms,2026-12-28
+us-ep57h,,,,90500,KXGA,65235,US-AK,Glennallen,tx,62.11,-146.18,3.2,,,,3,us-fcc-lms,2026-12-28
+us-4v72q,,,,90500,KGYA,190173,US-AK,Grayling,tx,62.91,-160.07,0.05,,,,3,us-fcc-lms,2026-12-28
+us-0pzjb,,,,90700,KCBR,765200,US-AK,Fairbanks,tx,64.88,-148.06,10,,,,3,us-fcc-lms,2026-12-28
+us-038th,,,,90700,KHOO,174406,US-AK,Hoonah,tx,58.11,-135.44,0.01,,,,3,us-fcc-lms,2026-12-28
+us-9bw2d,,,,90700,KQQJ,176903,US-AK,Juneau,tx,58.37,-134.63,0.2,,,,3,us-fcc-lms,2026-12-28
+us-rb0t5,,,,90700,KODK,171986,US-AK,Kodiak,tx,57.79,-152.43,0.215,,,,3,us-fcc-lms,2026-12-28
+us-2dsk6,,,,90700,K214BD,54933,US-AK,North Point Higgins,tx,55.47,-131.82,0.009,,,,3,us-fcc-lms,2026-12-28
+us-pqk04,,,,90700,KAMC-FM,767059,US-AK,Soldotna,tx,60.51,-151.07,4,,,,3,us-fcc-lms,2026-12-28
+us-14b9a,,,,90900,KHCX,762152,US-AK,Homer,tx,59.60,-151.42,0.55,,,,3,us-fcc-lms,2026-12-28
+us-hvph5,,,,91100,KSKA,805,US-AK,Anchorage,tx,61.42,-149.87,100,,,,3,us-fcc-lms,2026-12-28
+us-5jczw,,,,91100,KHYG-FM,199223,US-AK,Hydaburg,tx,55.21,-132.83,0.03,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91100,K216DG,77115,US-AK,Ketchikan,tx,55.34,-131.63,0.075,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91100,K216DF,77070,US-AK,Kodiak,tx,57.79,-152.43,0.0155,,,,3,us-fcc-lms,2026-12-28
+us-49mby,,,,91100,K216AA,47411,US-AK,Point Baker,tx,56.74,-133.08,0.14,,,,3,us-fcc-lms,2026-12-28
+us-hvph5,,,,91100,K216BN,806,US-AK,Prudhoe Bay,tx,70.26,-148.33,0.048,,,,3,us-fcc-lms,2026-12-28
+us-w75vz,,,,91100,KZNR,180911,US-AK,Red Dog Mine,tx,68.07,-162.85,0.01,,,,3,us-fcc-lms,2026-12-28
+us-c9r89,,,,91100,K216DT,88474,US-AK,Tok,tx,63.32,-143.00,0.187,,,,3,us-fcc-lms,2026-12-28
+us-hvph5,,,,91100,K216BG,68755,US-AK,"Unalaska, Etc.",tx,53.88,-166.54,0.13,,,,3,us-fcc-lms,2026-12-28
+us-t3qh0,,,,91300,KPOL,767691,US-AK,Dillingham,tx,59.04,-158.49,1,,,,3,us-fcc-lms,2026-12-28
+us-34bq1,,,,91300,KGAA,765992,US-AK,Glennallen,tx,62.11,-145.86,2.9,,,,3,us-fcc-lms,2026-12-28
+us-c9r89,,,,91300,K217CK,811,US-AK,Nome,tx,64.50,-165.40,0.188,,,,3,us-fcc-lms,2026-12-28
+us-khqww,,,,91300,KCHU-FM,764670,US-AK,Valdez,tx,61.13,-146.35,1,,,,3,us-fcc-lms,2026-12-28
+us-k1vdx,,,,91500,KSUA,20445,US-AK,Fairbanks,tx,64.86,-147.83,3,,,,3,us-fcc-lms,2026-12-28
+us-t6fza,,,,91500,KLOP,189898,US-AK,Holy Cross,tx,62.20,-159.77,0.05,,,,3,us-fcc-lms,2026-12-28
+us-7zeh9,,,,91500,KSUV,764847,US-AK,Talkeetna,tx,62.33,-150.03,0.15,,,,3,us-fcc-lms,2026-12-28
+us-ka64q,,,,91700,K219MA,10946,US-AK,Anchorage,tx,61.07,-149.75,0.01,,,,3,us-fcc-lms,2026-12-28
+us-c9r89,,,,91700,K219AQ,69215,US-AK,Delta Junction,tx,63.79,-145.86,0.125,,,,3,us-fcc-lms,2026-12-28
+us-c9r89,,,,91700,K219DM,90668,US-AK,Eagle,tx,64.79,-141.21,0.155,,,,3,us-fcc-lms,2026-12-28
+us-cgsas,,,,91700,KAUK,762196,US-AK,Juneau,tx,58.39,-134.71,9,,,,3,us-fcc-lms,2026-12-28
+us-kmnre,,,,91700,K219BA,55222,US-AK,Pelican,tx,57.96,-136.23,0.051,,,,3,us-fcc-lms,2026-12-28
+us-h0xhn,,,,91700,KIBH-FM,176521,US-AK,Seward,tx,60.16,-149.39,1,,,,3,us-fcc-lms,2026-12-28
+us-2enyx,,,,91900,K220EA,4976,US-AK,Aniak,tx,61.57,-159.55,0.035,,,,3,us-fcc-lms,2026-12-28
+us-dcx0z,,,,91900,KBRW-FM,60382,US-AK,Barrow,tx,71.29,-156.76,0.89,,,,3,us-fcc-lms,2026-12-28
+us-n6sjj,,,,91900,KJNR,174904,US-AK,Bethel,tx,60.79,-161.77,3,,,,3,us-fcc-lms,2026-12-28
+us-4vqb9,,,,91900,KBUQ,180899,US-AK,Buckland,tx,66.98,-161.13,0.01,,,,3,us-fcc-lms,2026-12-28
+us-v9jqc,,,,91900,KOLD-FM,756181,US-AK,Cold Bay,tx,55.21,-162.71,0.09,,,,3,us-fcc-lms,2026-12-28
+us-k2xbe,,,,91900,KDRG,180900,US-AK,Deering,tx,66.07,-162.73,0.01,,,,3,us-fcc-lms,2026-12-28
+us-5jy5n,,,,91900,KOFW,763946,US-AK,Deltana,tx,63.99,-145.52,0.6,,,,3,us-fcc-lms,2026-12-28
+us-pfmay,,,,91900,KKON,776126,US-AK,Galena,tx,64.74,-156.88,0.09,,,,3,us-fcc-lms,2026-12-28
+us-hvph5,,,,91900,K220AL,810,US-AK,Girdwood,tx,60.95,-149.10,0.052,,,,3,us-fcc-lms,2026-12-28
+us-wr833,,,,91900,K220BT,8652,US-AK,Hoonah,tx,58.11,-135.44,0.009,,,,3,us-fcc-lms,2026-12-28
+us-tgn0s,,,,91900,KDLL,52538,US-AK,Kenai,tx,60.57,-151.13,4.9,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,91900,K220AB,34299,US-AK,Ketchikan,tx,55.35,-131.68,0.136,,,,3,us-fcc-lms,2026-12-28
+us-hr764,,,,91900,KIAN,180910,US-AK,Kiana,tx,66.97,-160.43,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rw83p,,,,91900,KQVK,180889,US-AK,Kivalina,tx,67.73,-164.54,0.01,,,,3,us-fcc-lms,2026-12-28
+us-g0k7p,,,,91900,KTMV,776947,US-AK,Mountain Village,tx,62.09,-163.73,0.06,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,91900,KIAM-FM,174373,US-AK,Nenana,tx,64.56,-149.09,0.26,,,,3,us-fcc-lms,2026-12-28
+us-3qr40,,,,91900,KUUK,180838,US-AK,Noatak,tx,67.57,-162.97,0.01,,,,3,us-fcc-lms,2026-12-28
+us-1y1ax,,,,91900,KORI,180891,US-AK,Noorvik,tx,66.83,-161.05,0.01,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,91900,K220IV,141112,US-AK,North Pole,tx,64.86,-147.64,0.062,,,,3,us-fcc-lms,2026-12-28
+us-kmnre,,,,91900,K220CH,55215,US-AK,Port Alexander,tx,56.25,-134.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bv6ds,,,,91900,K220AU,35344,US-AK,Port Lions,tx,57.87,-152.88,0.009,,,,3,us-fcc-lms,2026-12-28
+us-3fryf,,,,91900,KZNC,180952,US-AK,Red Dog Mine Port,tx,67.60,-164.00,0.01,,,,3,us-fcc-lms,2026-12-28
+us-xdnsh,,,,91900,KAEB,199470,US-AK,Sand Point,tx,55.35,-160.47,0.09,,,,3,us-fcc-lms,2026-12-28
+us-bmt1a,,,,91900,KYUP,198219,US-AK,Scammon Bay,tx,61.84,-165.57,0.09,,,,3,us-fcc-lms,2026-12-28
+us-nwby5,,,,91900,KIEA,180909,US-AK,Selawik,tx,66.61,-160.01,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91900,K220FY,77127,US-AK,Sitka,tx,57.05,-135.33,0.02,,,,3,us-fcc-lms,2026-12-28
+us-mcz9p,,,,91900,K220BK,39333,US-AK,Skagway,tx,59.45,-135.32,0.049,,,,3,us-fcc-lms,2026-12-28
+us-xvfej,,,,91900,KUHB-FM,53494,US-AK,St. Paul,tx,57.12,-170.28,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kmnre,,,,91900,K220BR,55212,US-AK,Tenakee Springs,tx,57.78,-135.22,0.066,,,,3,us-fcc-lms,2026-12-28
+us-cvmt3,,,,91900,KTOG,198456,US-AK,Togiak,tx,59.06,-160.42,0.09,,,,3,us-fcc-lms,2026-12-28
+us-sdq3h,,,,91900,KUDU,76851,US-AK,Tok,tx,63.33,-143.12,0.3,,,,3,us-fcc-lms,2026-12-28
+us-r1t1s,,,,91900,KNUN,201845,US-AK,Toksook Bay,tx,60.53,-165.11,0.09,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,91900,K220AD,819,US-AK,Valdez,tx,61.13,-146.36,1.09,,,,3,us-fcc-lms,2026-12-28
+us-r98a3,,,,91900,K220CV,73925,US-AK,"Wrangell, Etc.",tx,56.42,-132.35,0.051,,,,3,us-fcc-lms,2026-12-28
+us-r9nkf,,,,91900,KYKT,191906,US-AK,Yakutat,tx,59.55,-139.73,0.025,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,92100,K221AA,70439,US-AK,Bettles,tx,66.92,-151.51,0.6,,,,3,us-fcc-lms,2026-12-28
+us-kmnre,,,,92100,K221EP,141875,US-AK,Elfin Cove,tx,58.19,-136.34,0.199,,,,3,us-fcc-lms,2026-12-28
+us-g3q05,,,,92100,KBBO-FM,68694,US-AK,Houston,tx,61.34,-149.52,8.7,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,92100,K221DI,70440,US-AK,Tanana,tx,65.17,-152.04,0.49,,,,3,us-fcc-lms,2026-12-28
+us-csxvp,,,,92300,KWTB,758534,US-AK,Alakanuk,tx,62.68,-164.67,0.09,,,,3,us-fcc-lms,2026-12-28
+us-1gm9y,,,,92300,K222DK,142638,US-AK,Unalaska,tx,53.86,-166.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1btjt,,,,92500,K223BJ,146553,US-AK,Eagle River,tx,61.34,-149.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-a5vns,,,,92500,K223DG,202927,US-AK,Soldotna,tx,60.52,-151.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-76n74,,,,92700,KHKY,198504,US-AK,Akiachak,tx,60.91,-161.43,0.05,,,,3,us-fcc-lms,2026-12-28
+us-2g1vy,,,,92700,KQHE,190428,US-AK,Fairbanks,tx,64.88,-148.06,2,,,,3,us-fcc-lms,2026-12-28
+us-4p7fp,,,,92700,K224DX,142619,US-AK,Seward,tx,60.10,-149.44,0.15,,,,3,us-fcc-lms,2026-12-28
+us-fmx1c,,,,92900,KFAT,221,US-AK,Anchorage,tx,61.34,-149.52,8.8,,,,3,us-fcc-lms,2026-12-28
+us-yzjy1,,,,92900,KXES-LP,123974,US-AK,Galena,tx,64.74,-156.88,0.1,,,,3,us-fcc-lms,2026-12-28
+us-c9r89,,,,93100,K226AY,142605,US-AK,Bettles,tx,66.92,-151.51,0.06,,,,3,us-fcc-lms,2026-12-28
+us-8j3pd,,,,93300,KCEF,758546,US-AK,Chefornak,tx,60.16,-164.28,0.09,,,,3,us-fcc-lms,2026-12-28
+us-fnyvp,,,,93300,KHSK,758543,US-AK,Emmonak,tx,62.78,-164.53,0.09,,,,3,us-fcc-lms,2026-12-28
+us-y57q2,,,,93300,KUIT,758541,US-AK,Goodnews Bay,tx,59.12,-161.59,0.09,,,,3,us-fcc-lms,2026-12-28
+us-1vgj4,,,,93300,K227DP,202195,US-AK,Juneau,tx,58.33,-134.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4p7fp,,,,93300,K227BT,142488,US-AK,Kachemak City,tx,59.60,-151.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4wss7,,,,93300,K227DQ,202240,US-AK,Ketchikan,tx,55.36,-131.80,0.065,,,,3,us-fcc-lms,2026-12-28
+us-qge97,,,,93300,KKWG,758544,US-AK,Kongiganak,tx,59.96,-162.89,0.09,,,,3,us-fcc-lms,2026-12-28
+us-4p7fp,,,,93300,KXBA,86717,US-AK,Nikiski,tx,60.59,-151.34,50,,,,3,us-fcc-lms,2026-12-28
+us-wekke,,,,93300,KUZY,758540,US-AK,Nunam Iqua,tx,62.53,-164.85,0.09,,,,3,us-fcc-lms,2026-12-28
+us-x8yqv,,,,93300,KCGV,761557,US-AK,Palmer,tx,61.61,-149.02,0.09,,,,3,us-fcc-lms,2026-12-28
+us-merkm,,,,93300,KWNQ,758539,US-AK,Quinhagak,tx,59.75,-161.90,0.09,,,,3,us-fcc-lms,2026-12-28
+us-m3egv,,,,93300,KRMR,758545,US-AK,Russian Mission,tx,61.79,-161.33,0.09,,,,3,us-fcc-lms,2026-12-28
+us-wafrm,,,,93300,KVAK-FM,88010,US-AK,Valdez,tx,61.12,-146.27,1.2,,,,3,us-fcc-lms,2026-12-28
+us-7jrp8,,,,93500,KDJF,164233,US-AK,Ester,tx,64.88,-148.06,15.5,,,,3,us-fcc-lms,2026-12-28
+us-4p7fp,,,,93700,K229BQ,142030,US-AK,Anchor Point,tx,59.68,-151.63,0.013,,,,3,us-fcc-lms,2026-12-28
+us-0fd37,,,,93700,KAFC,78507,US-AK,Anchorage,tx,61.07,-149.75,27,,,,3,us-fcc-lms,2026-12-28
+us-m658h,,,,93700,K229CV,139013,US-AK,Kalskag,tx,61.54,-160.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pppw8,,,,93900,KRLL-FM,203344,US-AK,Circle,tx,65.83,-144.07,0.085,,,,3,us-fcc-lms,2026-12-28
+us-4p7fp,,,,93900,K230BH,142104,US-AK,Delta Junction,tx,64.04,-145.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0neqd,,,,94100,KHRA-LP,195110,US-AK,Anchorage,tx,61.16,-149.69,0.1,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,94100,K231BJ,139005,US-AK,Eagle,tx,64.79,-141.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e9mz6,,,,94100,KBJZ-LP,123926,US-AK,Juneau,tx,58.28,-134.41,0.1,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,94300,K232DM,138954,US-AK,Allakaket,tx,66.56,-152.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,94300,K232DU,138968,US-AK,Anaktuvuk Pass,tx,68.13,-151.73,0.25,,,,3,us-fcc-lms,2026-12-28
+us-m658h,,,,94300,K232ER,138978,US-AK,Aniak,tx,61.58,-159.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-eepv4,,,,94300,KWDD,190239,US-AK,Fairbanks,tx,64.92,-147.72,28,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,94300,K232DX,139008,US-AK,Grayling,tx,62.91,-160.07,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4c11p,,,,94300,K232DS,139028,US-AK,Hooper Bay,tx,61.53,-166.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,94300,K232DK,139009,US-AK,Hughes,tx,66.05,-154.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,94300,K232EV,139011,US-AK,Iliamna,tx,59.75,-154.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-60b0e,,,,94300,KVGR,777549,US-AK,Kiana,tx,66.98,-160.43,0.099,,,,3,us-fcc-lms,2026-12-28
+us-6gnbc,,,,94300,KZGR,791787,US-AK,Kotzebue,tx,66.90,-162.60,0.099,,,,3,us-fcc-lms,2026-12-28
+us-m658h,,,,94300,K232DL,139015,US-AK,Mccarthy,tx,61.38,-143.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,94300,K232DZ,139016,US-AK,Mcgrath,tx,62.95,-155.59,0.25,,,,3,us-fcc-lms,2026-12-28
+us-py78d,,,,94300,K232DV,139014,US-AK,Noorvik,tx,66.84,-161.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,94300,K232DJ,139017,US-AK,Perryville,tx,55.92,-159.13,0.25,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,94300,K232ES,139018,US-AK,Port Alsworth,tx,60.20,-154.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,94300,K232DI,139019,US-AK,Prudhoe Bay,tx,70.26,-148.34,0.25,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,94300,K232DW,139020,US-AK,Quinhagak,tx,59.75,-161.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,94300,K232DT,139021,US-AK,Sand Point,tx,55.34,-160.50,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4c11p,,,,94300,KSCM,203434,US-AK,Scammon Bay,tx,61.84,-165.58,0.099,,,,3,us-fcc-lms,2026-12-28
+us-m658h,,,,94300,K232FQ,10823,US-AK,Togiak,tx,59.06,-160.42,0.38,,,,3,us-fcc-lms,2026-12-28
+us-4p7fp,,,,94500,K233CD,142469,US-AK,Homer,tx,59.67,-151.51,0.019,,,,3,us-fcc-lms,2026-12-28
+us-hazht,,,,94700,KZND-FM,10770,US-AK,Houston,tx,61.34,-149.51,18.5,,,,3,us-fcc-lms,2026-12-28
+us-tfvse,,,,94700,K234DN,52158,US-AK,Seward,tx,60.10,-149.44,0.15,,,,3,us-fcc-lms,2026-12-28
+us-9dkar,,,,94900,KPWI,775237,US-AK,Craig,tx,55.48,-133.15,0.09,,,,3,us-fcc-lms,2026-12-28
+us-4jh0v,,,,94900,K235DA,202194,US-AK,Juneau,tx,58.37,-134.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jw0j3,,,,95100,K236CG,138130,US-AK,Anchorage,tx,61.07,-149.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y1jms,,,,95100,KNEE,199595,US-AK,Nenana,tx,64.56,-149.09,0.099,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,95100,K236CC,142622,US-AK,Ninilchik,tx,60.01,-151.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,95300,K237CL,818,US-AK,Homer,tx,59.67,-151.51,0.265,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,95300,K237CI,812,US-AK,Kenai,tx,60.51,-151.27,0.46,,,,3,us-fcc-lms,2026-12-28
+us-m71wf,,,,95500,KDHS-LP,124904,US-AK,Delta Junction,tx,64.04,-145.71,0.1,,,,3,us-fcc-lms,2026-12-28
+us-j0m7q,,,,95500,KNLT,189579,US-AK,Palmer,tx,61.69,-149.27,64,,,,3,us-fcc-lms,2026-12-28
+us-vzdjq,,,,95700,K239AV,155087,US-AK,Sterling,tx,60.49,-150.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pqqt5,,,,95900,KKET,199490,US-AK,Allakaket,tx,66.56,-152.65,0.099,,,,3,us-fcc-lms,2026-12-28
+us-z2zpp,,,,95900,KXLR,49622,US-AK,Fairbanks,tx,64.92,-147.72,28,,,,3,us-fcc-lms,2026-12-28
+us-x79ya,,,,95900,KBOU,775256,US-AK,Tok,tx,63.34,-143.07,0.099,,,,3,us-fcc-lms,2026-12-28
+us-3y1nt,,,,96100,KUIM,199505,US-AK,Bethel,tx,60.80,-161.76,0.099,,,,3,us-fcc-lms,2026-12-28
+us-q8jps,,,,96100,K241CD,156758,US-AK,Moose Pass,tx,60.49,-149.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b4k4w,,,,96100,KNOM-FM,9339,US-AK,Nome,tx,64.50,-165.40,1,,,,3,us-fcc-lms,2026-12-28
+us-za6td,,,,96100,K241AB,70441,US-AK,Ruby,tx,64.74,-155.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4kted,,,,96100,K241AS,152996,US-AK,Whale Pass,tx,56.11,-133.12,0.15,,,,3,us-fcc-lms,2026-12-28
+us-c77fc,,,,96300,KHRS,203334,US-AK,Healy,tx,63.84,-148.98,0.0025,,,,3,us-fcc-lms,2026-12-28
+us-z2k0w,,,,96300,KXLW,78362,US-AK,Houston,tx,61.34,-149.52,9,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,96500,K243AH,817,US-AK,Kachemak City,tx,59.60,-151.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h2y0w,,,,96500,KKIS-FM,34883,US-AK,Soldotna,tx,60.48,-151.05,10,,,,3,us-fcc-lms,2026-12-28
+us-e7xnx,,,,96700,K244EG,139580,US-AK,Anchorage,tx,61.15,-149.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9pjeb,,,,96700,KJBA,776150,US-AK,Craig,tx,55.49,-133.13,0.099,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,96700,K244CU,8614,US-AK,Juneau,tx,58.37,-134.63,0.98,,,,3,us-fcc-lms,2026-12-28
+us-fjr2z,,,,96900,KYSC,77906,US-AK,Fairbanks,tx,64.88,-148.06,15.5,,,,3,us-fcc-lms,2026-12-28
+us-qheds,,,,96900,K245DB,202191,US-AK,Soldotna,tx,60.51,-151.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-08xx6,,,,97100,KHUU,199395,US-AK,Hughes,tx,66.05,-154.26,0.087,,,,3,us-fcc-lms,2026-12-28
+us-npe7y,,,,97100,K246CD,156768,US-AK,Moose Pass,tx,60.41,-149.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4gc7m,,,,97100,KNAK-LP,196092,US-AK,Naknek,tx,58.74,-156.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-64pen,,,,97300,KEAG,28648,US-AK,Anchorage,tx,61.42,-149.87,55,,,,3,us-fcc-lms,2026-12-28
+us-br19k,,,,97300,K247CV,202272,US-AK,Elim,tx,64.62,-162.26,0.025,,,,3,us-fcc-lms,2026-12-28
+us-e1yqw,,,,97500,K248DK,202142,US-AK,Fairbanks,tx,64.88,-148.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5atzr,,,,97500,K248DQ,202193,US-AK,Juneau,tx,58.37,-134.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2e1rh,,,,97500,K248AI,790,US-AK,Ketchikan,tx,55.36,-131.80,0.065,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,97700,K249BY,813,US-AK,Soldotna,tx,60.53,-151.08,0.12,,,,3,us-fcc-lms,2026-12-28
+us-fk95b,,,,97700,KFAQ,777952,US-AK,Wasilla,tx,61.60,-149.45,0.099,,,,3,us-fcc-lms,2026-12-28
+us-g1ef9,,,,98100,KLEF,10839,US-AK,Anchorage,tx,61.22,-149.90,25,,,,3,us-fcc-lms,2026-12-28
+us-0k68n,,,,98100,KWLF,6439,US-AK,Fairbanks,tx,64.92,-147.72,28,,,,3,us-fcc-lms,2026-12-28
+us-sqkv6,,,,98100,KHUS,178866,US-AK,Huslia,tx,65.70,-156.37,0.036,,,,3,us-fcc-lms,2026-12-28
+us-wbcgw,,,,98100,KALG,178864,US-AK,Kaltag,tx,64.33,-158.73,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wzcdt,,,,98100,KOYU,178865,US-AK,Koyukuk,tx,64.88,-157.71,0.1,,,,3,us-fcc-lms,2026-12-28
+us-mjn9v,,,,98100,KRBY,178862,US-AK,Ruby,tx,64.74,-155.48,0.1,,,,3,us-fcc-lms,2026-12-28
+us-2vy53,,,,98100,KSYU,180724,US-AK,Saint Marys,tx,62.05,-163.18,0.053,,,,3,us-fcc-lms,2026-12-28
+us-3qnzr,,,,98300,KEDI,189526,US-AK,Bethel,tx,60.78,-161.84,0.21,,,,3,us-fcc-lms,2026-12-28
+us-6gphe,,,,98300,K252EJ,147853,US-AK,Wrangell,tx,56.47,-132.38,0.04,,,,3,us-fcc-lms,2026-12-28
+us-jw0j3,,,,98500,K253CA,138494,US-AK,Eagle River,tx,61.19,-149.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-82wpj,,,,98500,K253CQ,203189,US-AK,Kenai -Soldotna,tx,60.51,-151.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nn88k,,,,98700,K254BA,142000,US-AK,Kodiak,tx,57.78,-152.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v1f3r,,,,98900,KYMG,12514,US-AK,Anchorage,tx,61.22,-149.90,1.5,,,,3,us-fcc-lms,2026-12-28
+us-e72qg,,,,99100,KRUP,40842,US-AK,Dillingham,tx,59.04,-158.46,6,,,,3,us-fcc-lms,2026-12-28
+us-911es,,,,99100,KNNA-FM,199589,US-AK,Nenana,tx,64.58,-149.08,0.001,,,,3,us-fcc-lms,2026-12-28
+us-8svbg,,,,99100,KNUL,178863,US-AK,Nulato,tx,64.73,-158.11,0.1,,,,3,us-fcc-lms,2026-12-28
+us-t8y9a,,,,99100,KTYU,197861,US-AK,Tanana,tx,65.18,-151.99,0.007,,,,3,us-fcc-lms,2026-12-28
+us-tfc36,,,,99300,K257DB,52162,US-AK,"Anchor Point, Etc.",tx,59.68,-151.63,0.65,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,99300,K257ES,142106,US-AK,Delta Junction,tx,64.04,-145.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z6z17,,,,99300,KXAK,789564,US-AK,Fairbanks,tx,64.86,-147.89,0.099,,,,3,us-fcc-lms,2026-12-28
+us-tjswc,,,,99300,K278GE,32949,US-AK,Juneau,tx,56.98,-133.95,0.05,,,,3,us-fcc-lms,2026-12-28
+us-h2jax,,,,99300,K257ER,142784,US-AK,Kenai,tx,60.51,-151.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bheqw,,,,99300,K257GG,141059,US-AK,Wasilla,tx,61.59,-149.50,0.115,,,,3,us-fcc-lms,2026-12-28
+us-6gphe,,,,99500,K258AD,791,US-AK,Craig,tx,55.48,-133.15,0.1,,,,3,us-fcc-lms,2026-12-28
+us-7f9t1,,,,99500,KFNP-LP,195873,US-AK,North Pole,tx,64.73,-147.28,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,99700,K259BK,145986,US-AK,Seward,tx,60.10,-149.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4vcpq,,,,99700,KAAC,773775,US-AK,Utqiavik,tx,71.29,-156.78,0.099,,,,3,us-fcc-lms,2026-12-28
+us-c79n4,,,,99700,KMBQ-FM,35118,US-AK,Wasilla,tx,61.63,-149.44,51,,,,3,us-fcc-lms,2026-12-28
+us-rterj,,,,99900,K260CY,153978,US-AK,Hope,tx,60.92,-149.62,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r3j3y,,,,99900,KFMJ,77778,US-AK,Ketchikan,tx,55.36,-131.80,0.115,,,,3,us-fcc-lms,2026-12-28
+us-4fd9d,,,,99900,KWRG-LP,124854,US-AK,Wrangell,tx,56.47,-132.38,0.09,,,,3,us-fcc-lms,2026-12-28
+us-j1cgg,,,,100100,K261EI,147978,US-AK,Anchorage,tx,61.19,-149.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-f5x54,,,,100100,K261AO,49635,US-AK,"Arco Base Camp, Prud",tx,70.26,-148.34,0.091,,,,3,us-fcc-lms,2026-12-28
+us-m658h,,,,100100,KYKD,70442,US-AK,Bethel,tx,60.80,-161.79,12,,,,3,us-fcc-lms,2026-12-28
+us-6qfz2,,,,100100,KMXT-FM1,35341,US-AK,Chignik,tx,56.30,-158.42,0.005,,,,3,us-fcc-lms,2026-12-28
+us-tfvse,,,,100100,K261DV,142498,US-AK,Homer,tx,59.67,-151.51,0.023,,,,3,us-fcc-lms,2026-12-28
+us-2rj7w,,,,100100,KWHQ-FM,35636,US-AK,Kenai,tx,60.51,-151.19,25,,,,3,us-fcc-lms,2026-12-28
+us-6qfz2,,,,100100,KMXT,35339,US-AK,Kodiak,tx,57.79,-152.39,0.275,,,,3,us-fcc-lms,2026-12-28
+us-en59p,,,,100300,KICY-FM,2677,US-AK,Nome,tx,64.50,-165.41,1,,,,3,us-fcc-lms,2026-12-28
+us-5t3v8,,,,100300,KJNP-FM,20016,US-AK,North Pole,tx,64.88,-148.06,0.493,,,,3,us-fcc-lms,2026-12-28
+us-j73a4,,,,100500,KBFX,12962,US-AK,Anchorage,tx,61.20,-149.88,25,,,,3,us-fcc-lms,2026-12-28
+us-86gvg,,,,100700,KXLL,31000,US-AK,Juneau,tx,58.39,-134.71,10,,,,3,us-fcc-lms,2026-12-28
+us-vx404,,,,100900,KCDV,56492,US-AK,Cordova,tx,60.54,-145.76,1.2,,,,3,us-fcc-lms,2026-12-28
+us-tfvse,,,,100900,K265CK,52154,US-AK,Kachemak City,tx,59.60,-151.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-02sdp,,,,100900,KAKN,4079,US-AK,Naknek,tx,58.74,-156.98,3,,,,3,us-fcc-lms,2026-12-28
+us-4kted,,,,100900,KFSK,47409,US-AK,Petersburg,tx,56.81,-132.96,2,,,,3,us-fcc-lms,2026-12-28
+us-14553,,,,100900,K265EX,142788,US-AK,Soldotna,tx,60.53,-151.08,0.03,,,,3,us-fcc-lms,2026-12-28
+us-v7m6v,,,,100900,KAYO,165988,US-AK,Wasilla,tx,61.64,-149.00,50,,,,3,us-fcc-lms,2026-12-28
+us-jxzr9,,,,101100,KAKQ-FM,12519,US-AK,Fairbanks,tx,64.91,-147.65,50,,,,3,us-fcc-lms,2026-12-28
+us-eyqds,,,,101100,KVOK-FM,12186,US-AK,Kodiak,tx,57.81,-152.35,3.1,,,,3,us-fcc-lms,2026-12-28
+us-4n57s,,,,101300,KGOT,12515,US-AK,Anchorage,tx,61.17,-149.83,26,,,,3,us-fcc-lms,2026-12-28
+us-y6tbr,,,,101500,K268AB,60376,US-AK,Anaktuvuk Pass,tx,68.14,-151.67,0.018,,,,3,us-fcc-lms,2026-12-28
+us-y6tbr,,,,101500,K268AA,60373,US-AK,Point Hope,tx,68.34,-166.79,0.017,,,,3,us-fcc-lms,2026-12-28
+us-6qfz2,,,,101700,K269AY,35345,US-AK,Akhiok,tx,56.94,-154.17,0.009,,,,3,us-fcc-lms,2026-12-28
+us-q0eyf,,,,101700,K269BA,54930,US-AK,Craig,tx,55.47,-133.14,0.045,,,,3,us-fcc-lms,2026-12-28
+us-xwqa9,,,,101700,KUBY-LP,194179,US-AK,Dillingham,tx,59.04,-158.49,0.09,,,,3,us-fcc-lms,2026-12-28
+us-c2kqg,,,,101700,KWRK-LP,196531,US-AK,Fairbanks,tx,64.86,-147.81,0.1,,,,3,us-fcc-lms,2026-12-28
+us-c9r89,,,,101700,K269AD,69002,US-AK,"Healy, Etc.",tx,63.88,-148.83,0.05,,,,3,us-fcc-lms,2026-12-28
+us-6v2a4,,,,101700,K269AO,8644,US-AK,Juneau,tx,58.30,-134.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6qfz2,,,,101700,K269AX,35343,US-AK,Karluk,tx,57.56,-154.43,0.009,,,,3,us-fcc-lms,2026-12-28
+us-6qfz2,,,,101700,K269AW,35346,US-AK,Larsen Bay,tx,57.54,-153.98,0.009,,,,3,us-fcc-lms,2026-12-28
+us-6qfz2,,,,101700,K269AZ,35340,US-AK,Old Harbor,tx,57.20,-153.30,0.009,,,,3,us-fcc-lms,2026-12-28
+us-1s4cw,,,,101700,KSLK,203709,US-AK,Selawik,tx,66.60,-160.01,0.09,,,,3,us-fcc-lms,2026-12-28
+us-kkvfr,,,,101700,KHGQ,199471,US-AK,Shungnak,tx,66.89,-157.14,0.09,,,,3,us-fcc-lms,2026-12-28
+us-1gm9y,,,,101700,KPEN-FM,52149,US-AK,Soldotna,tx,60.51,-151.27,25,,,,3,us-fcc-lms,2026-12-28
+us-8yd95,,,,101700,KTUY,761866,US-AK,Togiak,tx,59.06,-160.38,0.09,,,,3,us-fcc-lms,2026-12-28
+us-xbcx8,,,,101700,KSTK,73924,US-AK,Wrangell,tx,56.45,-132.38,3,,,,3,us-fcc-lms,2026-12-28
+us-1gm9y,,,,101900,K270CH,52148,US-AK,Homer,tx,59.67,-151.51,0.34,,,,3,us-fcc-lms,2026-12-28
+us-pjcw0,,,,102100,KRAK,28647,US-AK,Anchorage,tx,61.34,-149.52,9,,,,3,us-fcc-lms,2026-12-28
+us-1gm9y,,,,102100,K271AY,142108,US-AK,Delta Junction,tx,64.04,-145.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1gm9y,,,,102100,K271DH,52160,US-AK,Seward,tx,60.10,-149.44,0.15,,,,3,us-fcc-lms,2026-12-28
+us-1gm9y,,,,102100,K271BF,142573,US-AK,Unalaska,tx,53.86,-166.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s799y,,,,102300,KHNS,39331,US-AK,Haines,tx,59.22,-135.43,1,,,,3,us-fcc-lms,2026-12-28
+us-1fhnx,,,,102300,K272FV,824,US-AK,Sitka,tx,57.06,-135.34,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0pqn9,,,,102500,KIAK-FM,12517,US-AK,Fairbanks,tx,64.91,-147.65,1.6,,,,3,us-fcc-lms,2026-12-28
+us-mz31r,,,,102500,K273CM,142791,US-AK,Soldotna,tx,60.53,-151.08,0.03,,,,3,us-fcc-lms,2026-12-28
+us-86sgp,,,,102500,KLMC-LP,779267,US-AK,Wasilla,tx,61.58,-149.49,0.1,,,,3,us-fcc-lms,2026-12-28
+us-p4mqr,,,,102700,KANC-LP,788252,US-AK,Anchorage,tx,61.16,-149.86,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1vp68,,,,102700,KRNN,17049,US-AK,Juneau,tx,58.39,-134.71,10,,,,3,us-fcc-lms,2026-12-28
+us-1gm9y,,,,102700,K274BO,142481,US-AK,Kachemak City,tx,59.60,-151.41,0.15,,,,3,us-fcc-lms,2026-12-28
+us-1gm9y,,,,102700,K274AB,52151,US-AK,Kodiak,tx,57.79,-152.42,0.162,,,,3,us-fcc-lms,2026-12-28
+us-tfvse,,,,102700,K274DD,203204,US-AK,Ninilchik,tx,60.01,-151.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-02sdp,,,,102900,K275AW,141256,US-AK,Manokotak,tx,58.98,-159.06,0.1,,,,3,us-fcc-lms,2026-12-28
+us-xkh55,,,,103100,KMXS,52677,US-AK,Anchorage,tx,61.14,-149.84,100,,,,3,us-fcc-lms,2026-12-28
+us-5md45,,,,103100,K276AF,8659,US-AK,Juneau,tx,58.30,-134.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g7x2s,,,,103100,K276BD,47407,US-AK,Petersburg,tx,56.80,-132.91,0.125,,,,3,us-fcc-lms,2026-12-28
+us-mszwf,,,,103100,KSBZ,60517,US-AK,Sitka,tx,57.05,-135.34,3.1,,,,3,us-fcc-lms,2026-12-28
+us-bzds8,,,,103300,KIGG,199839,US-AK,Igiugig,tx,59.33,-155.90,0.09,,,,3,us-fcc-lms,2026-12-28
+us-xe8j6,,,,103500,KWVV-FM,52145,US-AK,Homer,tx,59.68,-151.63,25,,,,3,us-fcc-lms,2026-12-28
+us-v166h,,,,103700,K279BG,139589,US-AK,Anchorage,tx,61.19,-149.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4jh0v,,,,103700,K279AF,82616,US-AK,Haines & Skagway,tx,59.23,-135.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4jh0v,,,,103900,K280DX,821,US-AK,Angoon,tx,57.50,-134.58,0.046,,,,3,us-fcc-lms,2026-12-28
+us-pz3nw,,,,103900,KTDZ,69405,US-AK,College,tx,64.92,-147.72,28,,,,3,us-fcc-lms,2026-12-28
+us-02sdp,,,,103900,K280FE,138011,US-AK,Egegik,tx,58.21,-157.36,0.1,,,,3,us-fcc-lms,2026-12-28
+us-4jh0v,,,,103900,K280ED,777,US-AK,Hoonah,tx,58.13,-135.43,0.023,,,,3,us-fcc-lms,2026-12-28
+us-rh360,,,,104100,KBRJ,60915,US-AK,Anchorage,tx,61.12,-149.90,55,,,,3,us-fcc-lms,2026-12-28
+us-tfvse,,,,104100,K281BA,142114,US-AK,Delta Junction,tx,64.04,-145.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wr833,,,,104300,KTOO,8650,US-AK,Juneau,tx,58.30,-134.42,1.4,,,,3,us-fcc-lms,2026-12-28
+us-1btjt,,,,104500,K283AZ,154428,US-AK,Anchorage,tx,61.07,-149.75,0.099,,,,3,us-fcc-lms,2026-12-28
+us-xe8j6,,,,104500,K283AB,52155,US-AK,Soldotna,tx,60.53,-151.08,0.26,,,,3,us-fcc-lms,2026-12-28
+us-h9pct,,,,104700,KKED,69120,US-AK,Fairbanks,tx,64.91,-147.65,50,,,,3,us-fcc-lms,2026-12-28
+us-kmnre,,,,104700,KCAW,55213,US-AK,Sitka,tx,57.05,-135.35,3.6,,,,3,us-fcc-lms,2026-12-28
+us-4jh0v,,,,104700,K284AM,137761,US-AK,Skagway,tx,59.46,-135.33,0.013,,,,3,us-fcc-lms,2026-12-28
+us-zqk84,,,,104900,K285DQ,20009,US-AK,Circle,tx,65.83,-144.06,0.14,,,,3,us-fcc-lms,2026-12-28
+us-f0gcs,,,,104900,KAKD,201835,US-AK,Dillingham,tx,59.04,-158.46,0.083,,,,3,us-fcc-lms,2026-12-28
+us-5t3v8,,,,104900,K285AL,20017,US-AK,Fort Yukon,tx,66.57,-145.27,0.004,,,,3,us-fcc-lms,2026-12-28
+us-ygvad,,,,104900,K285DU,52157,US-AK,Homer,tx,59.67,-151.51,0.34,,,,3,us-fcc-lms,2026-12-28
+us-xe8j6,,,,104900,K285EF,52161,US-AK,Kenai,tx,60.51,-151.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xe8j6,,,,104900,K285AA,52164,US-AK,Kodiak,tx,57.79,-152.42,0.16,,,,3,us-fcc-lms,2026-12-28
+us-6kpcb,,,,104900,KYKA,164296,US-AK,Meadow Lakes,tx,61.34,-149.51,19,,,,3,us-fcc-lms,2026-12-28
+us-xe8j6,,,,104900,K285HK,142643,US-AK,Seward,tx,60.10,-149.44,0.15,,,,3,us-fcc-lms,2026-12-28
+us-zqk84,,,,104900,K285DR,20014,US-AK,"Tok, Etc.",tx,63.34,-143.04,0.138,,,,3,us-fcc-lms,2026-12-28
+us-tfvse,,,,104900,K285FU,142580,US-AK,Unalaska,tx,53.86,-166.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bny7r,,,,105100,KAVM,761196,US-AK,Cold Bay,tx,55.21,-162.71,0.09,,,,3,us-fcc-lms,2026-12-28
+us-tjswc,,,,105100,KTKU,32950,US-AK,Juneau,tx,58.33,-134.47,6,,,,3,us-fcc-lms,2026-12-28
+us-1btjt,,,,105300,K287CL,202029,US-AK,Eagle River,tx,61.48,-149.77,0.099,,,,3,us-fcc-lms,2026-12-28
+us-q0eyf,,,,105300,KRBD,54928,US-AK,Ketchikan,tx,55.34,-131.63,3.4,,,,3,us-fcc-lms,2026-12-28
+us-qv7zd,,,,105300,KKNI-FM,72677,US-AK,Sterling,tx,60.49,-150.74,25,,,,3,us-fcc-lms,2026-12-28
+us-kmnre,,,,105500,K288CZ,55221,US-AK,Angoon,tx,57.50,-134.58,0.023,,,,3,us-fcc-lms,2026-12-28
+us-jjr4m,,,,105700,KMVN,49628,US-AK,Anchorage,tx,61.34,-149.51,18.5,,,,3,us-fcc-lms,2026-12-28
+us-xe1ty,,,,105900,KDFJ-LP,195280,US-AK,Fairbanks,tx,64.81,-147.75,0.1,,,,3,us-fcc-lms,2026-12-28
+us-tfvse,,,,105900,K290AA,52163,US-AK,Seldovia,tx,59.68,-151.63,0.65,,,,3,us-fcc-lms,2026-12-28
+us-63p91,,,,106100,KONR-LP,124266,US-AK,Anchorage,tx,61.15,-149.88,0.1,,,,3,us-fcc-lms,2026-12-28
+us-d3mnt,,,,106100,K291CP,156785,US-AK,Bear Creek,tx,60.16,-149.39,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xe8j6,,,,106100,K291BH,142510,US-AK,Kenai,tx,60.51,-151.27,0.205,,,,3,us-fcc-lms,2026-12-28
+us-pxgne,,,,106300,K292FY,139586,US-AK,Anchorage,tx,61.34,-149.51,0.035,,,,3,us-fcc-lms,2026-12-28
+us-gs3yq,,,,106300,KSUP,820,US-AK,Juneau,tx,58.30,-134.44,10,,,,3,us-fcc-lms,2026-12-28
+us-20zwv,,,,106300,K292ED,52150,US-AK,Kachemak City,tx,59.60,-151.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qdy5r,,,,106500,KWHL,52672,US-AK,Anchorage,tx,61.14,-149.84,100,,,,3,us-fcc-lms,2026-12-28
+us-6gphe,,,,106700,KGTW,789,US-AK,Ketchikan,tx,55.36,-131.80,0.44,,,,3,us-fcc-lms,2026-12-28
+us-4naeb,,,,106900,KRGW,199506,US-AK,Fairbanks,tx,64.87,-147.82,0.099,,,,3,us-fcc-lms,2026-12-28
+us-rsz5k,,,,106900,KIGI,203610,US-AK,Igiugig,tx,59.32,-155.91,0.091,,,,3,us-fcc-lms,2026-12-28
+us-8tw0r,,,,106900,KFSE,78420,US-AK,Kasilof,tx,60.43,-151.14,8,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,107100,K296BH,814,US-AK,"Anchor Point, Etc.",tx,59.68,-151.63,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zqk84,,,,107100,K296DI,20021,US-AK,Barrow,tx,71.29,-156.79,0.02,,,,3,us-fcc-lms,2026-12-28
+us-77540,,,,107100,K296CA,54926,US-AK,Clover Pass,tx,55.36,-131.80,0.028,,,,3,us-fcc-lms,2026-12-28
+us-zqk84,,,,107100,K296DU,20011,US-AK,Dot Lake,tx,63.65,-144.07,0.16,,,,3,us-fcc-lms,2026-12-28
+us-zqk84,,,,107100,K296BG,20013,US-AK,Fort Yukon,tx,66.57,-145.27,0.004,,,,3,us-fcc-lms,2026-12-28
+us-kmnre,,,,107100,K296CX,55218,US-AK,Kake,tx,56.98,-133.94,0.03,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,107100,K296DC,35338,US-AK,Kodiak,tx,57.81,-152.36,0.15,,,,3,us-fcc-lms,2026-12-28
+us-zk67h,,,,107100,K296FN,156538,US-AK,North Wrangell Is.,tx,56.49,-132.39,0.01,,,,3,us-fcc-lms,2026-12-28
+us-fngm2,,,,107100,K296FP,146572,US-AK,Willow Creek,tx,61.72,-149.43,0.05,,,,3,us-fcc-lms,2026-12-28
+us-enxwh,,,,107500,KASH-FM,12958,US-AK,Anchorage,tx,61.16,-149.69,100,,,,3,us-fcc-lms,2026-12-28
+us-v7k3j,,,,107900,K300DL,202143,US-AK,Fairbanks,tx,64.88,-148.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rm104,,,,107900,K300AB,822,US-AK,Juneau,tx,58.37,-134.55,0.048,,,,3,us-fcc-lms,2026-12-28
+us-dxwjw,,,,107900,K300DR,203220,US-AK,Kenai -Soldotna,tx,60.51,-151.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4p7fp,,,,107900,K300BZ,142585,US-AK,Kodiak,tx,57.79,-152.43,0.019,,,,3,us-fcc-lms,2026-12-28
+us-7h26f,,,,107900,KTCQ-LP,788127,US-AK,St. Michael,tx,63.48,-162.03,0.1,,,,3,us-fcc-lms,2026-12-28

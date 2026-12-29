@@ -1,0 +1,14 @@
+code: GR
+name: Greece
+rds: yes
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: national
+fm_as_of: 2026-12-28
+fm_basis: ERT's own frequency page and RadioDNS file; about 900 private stations from Wikipedia at confidence 1
+am_level: none
+dab_level: national
+dab_as_of: 2026-12-28
+dab_basis: ERT's RadioDNS file

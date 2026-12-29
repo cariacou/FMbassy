@@ -1,0 +1,8 @@
+code,name,name_latin,neighbours,anchors
+GD-01,Saint Andrew,,GD-02 GD-03 GD-04 GD-05 GD-06,"12.12,-61.62"
+GD-02,Saint David,,GD-01 GD-03 GD-04,"12.05,-61.67"
+GD-03,Saint George,,GD-01 GD-02 GD-04,"12.05,-61.75"
+GD-04,Saint John,,GD-01 GD-02 GD-03 GD-05 GD-06,"12.16,-61.73"
+GD-05,Saint Mark,,GD-01 GD-04 GD-06,"12.19,-61.71"
+GD-06,Saint Patrick,,GD-01 GD-04 GD-05,"12.22,-61.64"
+GD-10,Carriacou and Petite Martinique,,,"12.48,-61.46"

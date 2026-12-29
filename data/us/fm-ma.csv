@@ -1,0 +1,248 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-87p3v,,,,88100,WMBR,64683,US-MA,Cambridge,tx,42.36,-71.09,0.64,,,,3,us-fcc-lms,2026-12-28
+us-pj5vt,,,,88100,WSBR,768412,US-MA,Lee,tx,42.28,-73.25,0.27,,,,3,us-fcc-lms,2026-12-28
+us-xn4wv,,,,88100,WJFE,767390,US-MA,Nantucket,tx,41.28,-70.14,0.35,,,,3,us-fcc-lms,2026-12-28
+us-17mp1,,,,88100,WFHL,87375,US-MA,New Bedford,tx,41.64,-70.87,0.3,,,,3,us-fcc-lms,2026-12-28
+us-gqbbx,,,,88100,WCHC,65560,US-MA,Worcester,tx,42.24,-71.81,0.1,,,,3,us-fcc-lms,2026-12-28
+us-4gdaa,,,,88300,WBMT,40640,US-MA,Boxford,tx,42.63,-70.98,0.66,,,,3,us-fcc-lms,2026-12-28
+us-4g512,,,,88300,WIQH,13556,US-MA,Concord,tx,42.45,-71.35,0.1,,,,3,us-fcc-lms,2026-12-28
+us-whty5,,,,88300,WYZX,175310,US-MA,East Falmouth,tx,41.68,-70.35,8,,,,3,us-fcc-lms,2026-12-28
+us-vq63g,,,,88300,WGAO,15985,US-MA,Franklin,tx,42.09,-71.40,0.175,,,,3,us-fcc-lms,2026-12-28
+us-48yps,,,,88300,WRPS,57299,US-MA,Rockland,tx,42.13,-70.92,0.105,,,,3,us-fcc-lms,2026-12-28
+us-wqdyw,,,,88500,WFCR,69304,US-MA,Amherst,tx,42.36,-72.42,13,,,,3,us-fcc-lms,2026-12-28
+us-ryq2v,,,,88500,WPMW,177016,US-MA,Middleborough Center,tx,41.75,-70.97,2.3,,,,3,us-fcc-lms,2026-12-28
+us-x0ymf,,,,88500,WWRN,176844,US-MA,Rockport,tx,42.59,-70.70,2.7,,,,3,us-fcc-lms,2026-12-28
+us-qedrt,,,,88700,WMVY,175715,US-MA,Edgartown,tx,41.44,-70.61,13,,,,3,us-fcc-lms,2026-12-28
+us-4yes9,,,,88900,WERS,19482,US-MA,Boston,tx,42.35,-71.06,4,,,,3,us-fcc-lms,2026-12-28
+us-vpzxx,,,,89100,WHAB,426,US-MA,Acton,tx,42.48,-71.46,0.008,,,,3,us-fcc-lms,2026-12-28
+us-ph0g6,,,,89100,WBUH,173933,US-MA,Brewster,tx,41.74,-70.01,21,,,,3,us-fcc-lms,2026-12-28
+us-7628d,,,,89300,WAMH,68222,US-MA,Amherst,tx,42.36,-72.42,0.13,,,,3,us-fcc-lms,2026-12-28
+us-f0xth,,,,89300,WCDV-LP,196236,US-MA,Lynn,tx,42.47,-70.94,0.014,,,,3,us-fcc-lms,2026-12-28
+us-vt1d7,,,,89300,WQPH,176678,US-MA,Shirley,tx,42.55,-71.80,0.58,,,,3,us-fcc-lms,2026-12-28
+us-6chsv,,,,89500,WNNU,174491,US-MA,Great Barrington,tx,42.24,-73.49,0.27,,,,3,us-fcc-lms,2026-12-28
+us-zzs1s,,,,89500,WNCK,87830,US-MA,Nantucket,tx,41.28,-70.14,1,,,,3,us-fcc-lms,2026-12-28
+us-85gsa,,,,89500,WSKB,72025,US-MA,Westfield,tx,42.13,-72.80,0.1,,,,3,us-fcc-lms,2026-12-28
+us-g4je0,,,,89700,WGBH,70510,US-MA,Boston,tx,42.21,-71.11,100,,,,3,us-fcc-lms,2026-12-28
+us-cge3c,,,,89700,WTBR-FM,52749,US-MA,Pittsfield,tx,42.45,-73.25,0.35,,,,3,us-fcc-lms,2026-12-28
+us-czab1,,,,89900,WSCB,66279,US-MA,Springfield,tx,42.10,-72.56,0.1,,,,3,us-fcc-lms,2026-12-28
+us-4r1w4,,,,90100,WYQQ,4102,US-MA,Charlton,tx,42.19,-71.98,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2e7yc,,,,90100,WRYP,122299,US-MA,Wellfleet,tx,42.03,-70.09,2.5,,,,3,us-fcc-lms,2026-12-28
+us-pnkea,,,,90100,WCAI,8566,US-MA,Woods Hole,tx,41.44,-70.61,12.5,,,,3,us-fcc-lms,2026-12-28
+us-f6s96,,,,90300,WZBC,68240,US-MA,Newton,tx,42.33,-71.17,1,,,,3,us-fcc-lms,2026-12-28
+us-t80yw,,,,90500,WSMA,122202,US-MA,Scituate,tx,41.93,-70.59,7.7,,,,3,us-fcc-lms,2026-12-28
+us-97dw6,,,,90500,WICN,72379,US-MA,Worcester,tx,42.30,-71.90,1.1,,,,3,us-fcc-lms,2026-12-28
+us-nh08s,,,,90700,WTCC,62018,US-MA,Springfield,tx,42.11,-72.58,4,,,,3,us-fcc-lms,2026-12-28
+us-3m8y3,,,,90700,WKKL,8572,US-MA,West Barnstable,tx,41.69,-70.34,0.205,,,,3,us-fcc-lms,2026-12-28
+us-f3gck,,,,90900,WBUR-FM,68241,US-MA,Boston,tx,42.31,-71.22,11,,,,3,us-fcc-lms,2026-12-28
+us-5tky0,,,,91100,WMUA,69184,US-MA,Amherst,tx,42.39,-72.52,0.39,,,,3,us-fcc-lms,2026-12-28
+us-69a1v,,,,91100,WNAN,8600,US-MA,Nantucket,tx,41.29,-70.14,2.3,,,,3,us-fcc-lms,2026-12-28
+us-qfqv2,,,,91100,WJJW,49102,US-MA,North Adams,tx,42.69,-73.10,0.423,,,,3,us-fcc-lms,2026-12-28
+us-22za2,,,,91100,WTKL,69407,US-MA,North Dartmouth,tx,41.63,-71.01,1.2,,,,3,us-fcc-lms,2026-12-28
+us-vnhk6,,,,91300,WSHL-FM,63487,US-MA,Easton,tx,42.06,-71.08,0.1,,,,3,us-fcc-lms,2026-12-28
+us-8b76b,,,,91300,WXPL,21667,US-MA,Fitchburg,tx,42.59,-71.79,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ywj7b,,,,91300,WDJM-FM,22221,US-MA,Framingham,tx,42.30,-71.44,0.1,,,,3,us-fcc-lms,2026-12-28
+us-w711f,,,,91300,WFMR,93704,US-MA,Orleans,tx,41.79,-69.99,1.6,,,,3,us-fcc-lms,2026-12-28
+us-9an7a,,,,91300,WNGF,172199,US-MA,Petersham,tx,42.53,-72.28,0.6,,,,3,us-fcc-lms,2026-12-28
+us-3aw1v,,,,91300,WCUW,74162,US-MA,Worcester,tx,42.26,-71.80,0.63,,,,3,us-fcc-lms,2026-12-28
+us-8f8tx,,,,91500,WBIM-FM,6820,US-MA,Bridgewater,tx,41.99,-70.97,0.18,,,,3,us-fcc-lms,2026-12-28
+us-y6hwh,,,,91500,WMVC,768062,US-MA,Edgartown,tx,41.35,-70.52,0.1,,,,3,us-fcc-lms,2026-12-28
+us-61z47,,,,91500,WUMZ,174558,US-MA,Gloucester,tx,42.61,-70.67,0.1,,,,3,us-fcc-lms,2026-12-28
+us-4k9wj,,,,91500,WUML,69410,US-MA,Lowell,tx,42.65,-71.32,1.4,,,,3,us-fcc-lms,2026-12-28
+us-rr2sn,,,,91500,WMFO,68320,US-MA,Medford,tx,42.41,-71.12,0.125,,,,3,us-fcc-lms,2026-12-28
+us-7w9hk,,,,91500,WMLN-FM,14747,US-MA,Milton,tx,42.24,-71.11,0.17,,,,3,us-fcc-lms,2026-12-28
+us-espj9,,,,91500,WSDH,59002,US-MA,Sandwich,tx,41.74,-70.46,0.31,,,,3,us-fcc-lms,2026-12-28
+us-cd6cm,,,,91500,WMHC,68245,US-MA,South Hadley,tx,42.25,-72.58,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6scjg,,,,91500,WZLY,71457,US-MA,Wellesley,tx,42.29,-71.31,0.007,,,,3,us-fcc-lms,2026-12-28
+us-ec085,,,,91700,WJNF,175441,US-MA,Dalton,tx,42.44,-73.05,0.16,,,,3,us-fcc-lms,2026-12-28
+us-fx5en,,,,91700,WNNZ-FM,68194,US-MA,Deerfield,tx,42.53,-72.59,0.1,,,,3,us-fcc-lms,2026-12-28
+us-jab3j,,,,91700,WJWT,122204,US-MA,Gardner,tx,42.56,-72.05,0.85,,,,3,us-fcc-lms,2026-12-28
+us-d42y2,,,,91700,WUMT,122278,US-MA,Kingston,tx,41.93,-70.59,0.45,,,,3,us-fcc-lms,2026-12-28
+us-evr3q,,,,91700,WTYN,122297,US-MA,Lunenburg,tx,42.59,-71.67,1,,,,3,us-fcc-lms,2026-12-28
+us-c1tvh,,,,91700,WAVM,40791,US-MA,Maynard,tx,42.42,-71.45,0.5,,,,3,us-fcc-lms,2026-12-28
+us-gwqme,,,,91700,WNEF,93889,US-MA,Newburyport,tx,42.87,-70.94,1.8,,,,3,us-fcc-lms,2026-12-28
+us-bt8xp,,,,91700,WBSL-FM,65455,US-MA,Sheffield,tx,42.12,-73.42,0.23,,,,3,us-fcc-lms,2026-12-28
+us-ynw1g,,,,91700,WUMG,122279,US-MA,Stow,tx,42.42,-71.45,0.5,,,,3,us-fcc-lms,2026-12-28
+us-r4vkn,,,,91900,WUMB-FM,66578,US-MA,Boston,tx,42.26,-71.03,0.16,,,,3,us-fcc-lms,2026-12-28
+us-17t0t,,,,91900,WFPB-FM,69057,US-MA,Falmouth,tx,41.61,-70.60,5.2,,,,3,us-fcc-lms,2026-12-28
+us-tsfn5,,,,91900,WOZQ,68226,US-MA,Northampton,tx,42.32,-72.64,0.02,,,,3,us-fcc-lms,2026-12-28
+us-gj1xm,,,,91900,WAIC,1749,US-MA,Springfield,tx,42.11,-72.56,0.2,,,,3,us-fcc-lms,2026-12-28
+us-p9pkc,,,,91900,WCFM,66277,US-MA,Williamstown,tx,42.71,-73.20,0.44,,,,3,us-fcc-lms,2026-12-28
+us-rmytk,,,,91900,WBPR,69163,US-MA,Worcester,tx,42.25,-71.96,0.27,,,,3,us-fcc-lms,2026-12-28
+us-x960s,,,,92100,WOMR,38905,US-MA,Provincetown,tx,42.07,-70.16,6,,,,3,us-fcc-lms,2026-12-28
+us-agant,,,,92100,W221EE,201495,US-MA,Topsfield,tx,42.64,-70.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-56789,,,,92300,W222CH,140079,US-MA,Greenfield,tx,42.57,-72.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-23zzh,,,,92500,WXRV,49385,US-MA,Andover,tx,42.77,-71.10,25,,,,3,us-fcc-lms,2026-12-28
+us-34sz4,,,,92500,WXRV-FM5,198907,US-MA,Boston,tx,42.35,-71.06,0.06,,,,3,us-fcc-lms,2026-12-28
+us-j0mdw,,,,92500,WXRV-FM4,198695,US-MA,Boston,tx,42.39,-71.08,1.2,,,,3,us-fcc-lms,2026-12-28
+us-23zzh,,,,92500,WXRV-FM2,198697,US-MA,Dover,tx,42.38,-71.27,0.099,,,,3,us-fcc-lms,2026-12-28
+us-97mz7,,,,92700,WBUA,7055,US-MA,Tisbury,tx,41.44,-70.61,3,,,,3,us-fcc-lms,2026-12-28
+us-aetvk,,,,92900,WBOS,23439,US-MA,Brookline,tx,42.30,-71.22,13,,,,3,us-fcc-lms,2026-12-28
+us-559n4,,,,93100,WHYN-FM,55758,US-MA,Springfield,tx,42.24,-72.65,10,,,,3,us-fcc-lms,2026-12-28
+us-bgzba,,,,93300,WSNE-FM,74069,US-MA,Taunton,tx,41.87,-71.29,31,,,,3,us-fcc-lms,2026-12-28
+us-zr5rf,,,,93500,WFRQ,29570,US-MA,Harwich Port,tx,41.69,-70.15,6,,,,3,us-fcc-lms,2026-12-28
+us-xjpfk,,,,93700,W229DC,200240,US-MA,Fall River,tx,41.69,-71.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cpj02,,,,93700,WEEI-FM,1919,US-MA,Lawrence,tx,42.67,-71.19,40,,,,3,us-fcc-lms,2026-12-28
+us-trht8,,,,93900,W230CP,153531,US-MA,Pittsfield,tx,42.44,-73.05,0.106,,,,3,us-fcc-lms,2026-12-28
+us-qfbhj,,,,93900,WRSI,8775,US-MA,Turners Falls,tx,42.37,-72.67,3,,,,3,us-fcc-lms,2026-12-28
+us-n7pq4,,,,94100,W231AK,87061,US-MA,Great Barrington,tx,42.21,-73.34,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cy0fh,,,,94100,WXBJ-LP,195189,US-MA,Salisbury,tx,42.85,-70.82,0.05,,,,3,us-fcc-lms,2026-12-28
+us-x3d7s,,,,94300,W232BW,84372,US-MA,Amherst,tx,42.36,-72.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tbfrk,,,,94300,WZAI,162458,US-MA,Brewster,tx,41.78,-70.01,4.7,,,,3,us-fcc-lms,2026-12-28
+us-pe4df,,,,94500,WJMN,53972,US-MA,Boston,tx,42.31,-71.22,9.2,,,,3,us-fcc-lms,2026-12-28
+us-g81e3,,,,94700,W234DP,140929,US-MA,Hyannis,tx,41.56,-70.60,0.16,,,,3,us-fcc-lms,2026-12-28
+us-6g8yd,,,,94700,W234DD,201077,US-MA,North Adams,tx,42.70,-73.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2s07z,,,,94900,WAEM-LP,193918,US-MA,Acton,tx,42.47,-71.45,0.021,,,,3,us-fcc-lms,2026-12-28
+us-0ypm0,,,,94900,W235CS,138346,US-MA,Dedham,tx,42.25,-71.05,0.25,,,,3,us-fcc-lms,2026-12-28
+us-56v3v,,,,94900,WZMW-LP,196674,US-MA,East Boston,tx,42.38,-71.03,0.069,,,,3,us-fcc-lms,2026-12-28
+us-dxg5a,,,,94900,WZMR-LP,194385,US-MA,East Boston,tx,42.38,-71.03,0.071,,,,3,us-fcc-lms,2026-12-28
+us-q4apt,,,,94900,W235AV,138657,US-MA,Tatnuck,tx,42.31,-71.90,0.23,,,,3,us-fcc-lms,2026-12-28
+us-36csf,,,,95100,WXRB,48827,US-MA,Dudley,tx,42.04,-71.93,0.06,,,,3,us-fcc-lms,2026-12-28
+us-dpga9,,,,95100,WLPZ-LP,195191,US-MA,Leominster,tx,42.54,-71.73,0.021,,,,3,us-fcc-lms,2026-12-28
+us-1zrff,,,,95100,W236CU,139030,US-MA,Lowell,tx,42.65,-71.22,0.17,,,,3,us-fcc-lms,2026-12-28
+us-yndpm,,,,95100,WXTK,6250,US-MA,West Yarmouth,tx,41.69,-70.00,50,,,,3,us-fcc-lms,2026-12-28
+us-fqs88,,,,95300,WHRB,26341,US-MA,Cambridge,tx,42.37,-71.12,1.45,,,,3,us-fcc-lms,2026-12-28
+us-5dbkd,,,,95300,WPVQ-FM,54780,US-MA,Greenfield,tx,42.59,-72.62,3,,,,3,us-fcc-lms,2026-12-28
+us-grw68,,,,95900,W240EB,202219,US-MA,Fall River,tx,41.72,-71.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zv9wc,,,,95900,WATD-FM,40468,US-MA,Marshfield,tx,42.11,-70.70,1.6,,,,3,us-fcc-lms,2026-12-28
+us-nb705,,,,95900,WBEC-FM,71437,US-MA,Pittsfield,tx,42.41,-73.28,1,,,,3,us-fcc-lms,2026-12-28
+us-16xsk,,,,96100,WSRS,35225,US-MA,Worcester,tx,42.31,-71.90,13.5,,,,3,us-fcc-lms,2026-12-28
+us-actvy,,,,96300,WEII,54037,US-MA,Dennis,tx,41.73,-70.17,3.9,,,,3,us-fcc-lms,2026-12-28
+us-zw2wv,,,,96300,WJOP-LP,191764,US-MA,Newburyport,tx,42.81,-70.89,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wqdyw,,,,96300,W242AT,142211,US-MA,Williamstown,tx,42.71,-73.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ej41d,,,,96500,W243DC,148707,US-MA,Boston,tx,42.35,-71.06,0.099,,,,3,us-fcc-lms,2026-12-28
+us-4yes9,,,,96500,W243BG,142088,US-MA,New Bedford,tx,41.64,-70.92,0.055,,,,3,us-fcc-lms,2026-12-28
+us-2e7yc,,,,96700,W244CF,138875,US-MA,Plymouth,tx,41.80,-70.54,0.01,,,,3,us-fcc-lms,2026-12-28
+us-sz9c4,,,,96700,WVVY-LP,135357,US-MA,Tisbury,tx,41.45,-70.61,0.093,,,,3,us-fcc-lms,2026-12-28
+us-3qs53,,,,96900,W245BK,84114,US-MA,Amherst,tx,42.37,-72.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0mqjz,,,,96900,WBQT,25050,US-MA,Boston,tx,42.30,-71.22,11,,,,3,us-fcc-lms,2026-12-28
+us-trht8,,,,97100,W246DM,201507,US-MA,Pittsfield,tx,42.48,-73.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y8gf8,,,,97300,WLPV-LP,132955,US-MA,Greenfield,tx,42.61,-72.60,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bgfxs,,,,97300,WJFD-FM,18720,US-MA,New Bedford,tx,41.64,-70.87,50,,,,3,us-fcc-lms,2026-12-28
+us-67x04,,,,97300,WKXE,762508,US-MA,Orange,tx,42.60,-72.38,5.8,,,,3,us-fcc-lms,2026-12-28
+us-jexty,,,,97300,W247DL,144790,US-MA,Westfield,tx,42.08,-72.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sbz43,,,,97500,WNRC-LP,133676,US-MA,Dudley,tx,42.04,-71.93,0.031,,,,3,us-fcc-lms,2026-12-28
+us-90zzn,,,,97500,WCAJ-LP,779205,US-MA,Worcester,tx,42.26,-71.80,0.007,,,,3,us-fcc-lms,2026-12-28
+us-tf0wa,,,,97700,WZRM,19633,US-MA,Brockton,tx,42.05,-71.05,2.05,,,,3,us-fcc-lms,2026-12-28
+us-yh0za,,,,97700,WBCR-LP,135676,US-MA,Great Barrington,tx,42.19,-73.37,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6jyd0,,,,97700,WAZK,189510,US-MA,Nantucket,tx,41.28,-70.14,1.75,,,,3,us-fcc-lms,2026-12-28
+us-y05v7,,,,97700,W249DP,63474,US-MA,Springfield,tx,42.14,-72.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9tjnf,,,,97900,WHAV-LP,193811,US-MA,Haverhill,tx,42.77,-71.10,0.004,,,,3,us-fcc-lms,2026-12-28
+us-gcb6q,,,,97900,WUTY-LP,193860,US-MA,Worcester,tx,42.26,-71.80,0.1,,,,3,us-fcc-lms,2026-12-28
+us-mr420,,,,98100,WACF-LP,195317,US-MA,Brookfield,tx,42.22,-72.10,0.1,,,,3,us-fcc-lms,2026-12-28
+us-mygft,,,,98100,W251CQ,201705,US-MA,Gardner,tx,42.59,-71.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8rr3t,,,,98100,WGUA-LP,196055,US-MA,Lawrence,tx,42.65,-71.22,0.006,,,,3,us-fcc-lms,2026-12-28
+us-z8bh7,,,,98100,WCTK,25869,US-MA,New Bedford,tx,41.62,-70.92,38,,,,3,us-fcc-lms,2026-12-28
+us-1fzq8,,,,98100,W251CT,200871,US-MA,Springfield,tx,42.11,-72.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jgmhb,,,,98300,WHAI,25833,US-MA,Greenfield,tx,42.57,-72.64,2.4,,,,3,us-fcc-lms,2026-12-28
+us-wqdyw,,,,98300,W252BG,142208,US-MA,Lee,tx,42.29,-73.22,0.013,,,,3,us-fcc-lms,2026-12-28
+us-xvmbw,,,,98500,WBZ-FM,1901,US-MA,Boston,tx,42.31,-71.22,16,,,,3,us-fcc-lms,2026-12-28
+us-tz35f,,,,98500,W253CD,156452,US-MA,East Longmeadow,tx,42.12,-72.41,0.19,,,,3,us-fcc-lms,2026-12-28
+us-wqdyw,,,,98700,W254AU,142841,US-MA,Great Barrington,tx,42.21,-73.34,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1wqhy,,,,98900,WNNI,189578,US-MA,Adams,tx,42.70,-73.06,1.45,,,,3,us-fcc-lms,2026-12-28
+us-tpakf,,,,98900,W255DL,202568,US-MA,Springfield,tx,42.24,-72.65,0.04,,,,3,us-fcc-lms,2026-12-28
+us-m2p08,,,,98900,WORC-FM,50231,US-MA,Webster,tx,42.04,-71.99,1.87,,,,3,us-fcc-lms,2026-12-28
+us-bwzx7,,,,99100,WPLM-FM,52838,US-MA,Plymouth,tx,41.97,-70.70,50,,,,3,us-fcc-lms,2026-12-28
+us-0x6hz,,,,99300,WLZX-FM,46963,US-MA,Northampton,tx,42.37,-72.67,5.8,,,,3,us-fcc-lms,2026-12-28
+us-gkfh9,,,,99300,W257EH,201540,US-MA,Webster,tx,42.04,-71.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-30vhn,,,,99500,WCRB,23441,US-MA,Lowell,tx,42.65,-71.22,27,,,,3,us-fcc-lms,2026-12-28
+us-9gs04,,,,99500,W258DR,202288,US-MA,New Bedford,tx,41.64,-70.92,0.128,,,,3,us-fcc-lms,2026-12-28
+us-1k5p4,,,,99700,WLCQ-LP,133854,US-MA,Feeding Hills,tx,42.08,-72.65,0.1,,,,3,us-fcc-lms,2026-12-28
+us-sdgd4,,,,99700,W259DD,200670,US-MA,Middleborough Center,tx,41.88,-71.06,0.02,,,,3,us-fcc-lms,2026-12-28
+us-3g22z,,,,99900,WKMY,51124,US-MA,Athol,tx,42.59,-72.20,1.85,,,,3,us-fcc-lms,2026-12-28
+us-5mnyp,,,,99900,WQRC,58948,US-MA,Barnstable,tx,41.69,-70.35,50,,,,3,us-fcc-lms,2026-12-28
+us-7xgrf,,,,99900,W260DS,202747,US-MA,Boston,tx,42.35,-71.07,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sz7fk,,,,99900,WHHB,27476,US-MA,Holliston,tx,42.21,-71.44,0.017,,,,3,us-fcc-lms,2026-12-28
+us-bm3km,,,,99900,W260AS,153138,US-MA,Lawrence,tx,42.77,-71.10,0.01,,,,3,us-fcc-lms,2026-12-28
+us-vv18s,,,,99900,WQEB-LP,196801,US-MA,Winchester,tx,42.50,-71.22,0.1,,,,3,us-fcc-lms,2026-12-28
+us-s8616,,,,100100,WUPE-FM,4821,US-MA,North Adams,tx,42.70,-73.06,1.15,,,,3,us-fcc-lms,2026-12-28
+us-rsn0v,,,,100100,WWFX,18310,US-MA,Southbridge,tx,42.04,-71.99,2.85,,,,3,us-fcc-lms,2026-12-28
+us-dt8hp,,,,100100,W261DD,66424,US-MA,Springfield,tx,42.10,-72.63,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1nbs9,,,,100100,WBRS,6638,US-MA,Waltham,tx,42.37,-71.26,0.025,,,,3,us-fcc-lms,2026-12-28
+us-mb6bx,,,,100300,W262CV,145583,US-MA,Boston,tx,42.25,-71.05,0.045,,,,3,us-fcc-lms,2026-12-28
+us-k15jw,,,,100500,W263DE,201279,US-MA,Greenfield,tx,42.59,-72.62,0.25,,,,3,us-fcc-lms,2026-12-28
+us-74y2z,,,,100500,W263CU,140925,US-MA,Hyannis,tx,41.69,-70.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-42z72,,,,100700,WZLX,13806,US-MA,Boston,tx,42.35,-71.08,1,,,,3,us-fcc-lms,2026-12-28
+us-a9nzs,,,,100900,WRNX,25906,US-MA,Amherst,tx,42.36,-72.49,0.87,,,,3,us-fcc-lms,2026-12-28
+us-k0gxm,,,,101100,W266DA,140627,US-MA,Brockton,tx,42.05,-71.06,0.22,,,,3,us-fcc-lms,2026-12-28
+us-k1n8e,,,,101100,WHYA,29571,US-MA,Mashpee,tx,41.58,-70.51,2.9,,,,3,us-fcc-lms,2026-12-28
+us-wqdyw,,,,101100,W266AW,142212,US-MA,North Adams,tx,42.70,-73.06,0.01,,,,3,us-fcc-lms,2026-12-28
+us-79bhz,,,,101100,W266DQ,202403,US-MA,Weymouth,tx,42.25,-71.05,0.25,,,,3,us-fcc-lms,2026-12-28
+us-22vsa,,,,101100,W266DK,200926,US-MA,Worcester,tx,42.30,-71.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kgase,,,,101300,W267CE,145374,US-MA,Cambridge,tx,42.39,-71.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t4zd3,,,,101300,W267CD,140722,US-MA,Milford,tx,42.16,-71.55,0.15,,,,3,us-fcc-lms,2026-12-28
+us-kdbfn,,,,101300,W267CY,202740,US-MA,New Bedford,tx,41.62,-70.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wj2b6,,,,101300,WBCN-LP,777947,US-MA,Scituate,tx,42.13,-70.73,0.009,,,,3,us-fcc-lms,2026-12-28
+us-jscxw,,,,101500,WKFY,189527,US-MA,East Harwich,tx,41.79,-69.99,6,,,,3,us-fcc-lms,2026-12-28
+us-4yes9,,,,101500,W268AM,138772,US-MA,Gloucester,tx,42.62,-70.65,0.038,,,,3,us-fcc-lms,2026-12-28
+us-ck4me,,,,101500,W268CQ,139775,US-MA,Leicester,tx,42.30,-71.90,0.054,,,,3,us-fcc-lms,2026-12-28
+us-t9ag3,,,,101500,W268CZ,200012,US-MA,Northampton,tx,42.36,-72.42,0.175,,,,3,us-fcc-lms,2026-12-28
+us-68a80,,,,101700,WBWL,40824,US-MA,Lynn,tx,42.43,-71.09,13.5,,,,3,us-fcc-lms,2026-12-28
+us-xzn26,,,,101700,WBRK-FM,71231,US-MA,Pittsfield,tx,42.48,-73.27,3,,,,3,us-fcc-lms,2026-12-28
+us-etwjf,,,,101700,WIOM-LP,192781,US-MA,Springfield,tx,42.16,-72.50,0.1,,,,3,us-fcc-lms,2026-12-28
+us-24xqh,,,,101900,WCIB,2683,US-MA,Falmouth,tx,41.45,-70.61,12,,,,3,us-fcc-lms,2026-12-28
+us-2e7yc,,,,102100,W271CG,156579,US-MA,Quincy,tx,42.25,-71.05,0.01,,,,3,us-fcc-lms,2026-12-28
+us-tky9v,,,,102100,WAQY,58551,US-MA,Springfield,tx,42.12,-72.41,4,,,,3,us-fcc-lms,2026-12-28
+us-bthc3,,,,102300,WGTX-FM,68214,US-MA,Truro,tx,42.02,-70.07,2.15,,,,3,us-fcc-lms,2026-12-28
+us-swgv1,,,,102500,WZCS-LP,192782,US-MA,Springfield,tx,42.14,-72.61,0.1,,,,3,us-fcc-lms,2026-12-28
+us-7mewf,,,,102500,WKLB-FM,10542,US-MA,Waltham,tx,42.31,-71.24,7.2,,,,3,us-fcc-lms,2026-12-28
+us-ef8sb,,,,102900,WLAS-LP,195619,US-MA,Auburndale,tx,42.31,-71.22,0.1,,,,3,us-fcc-lms,2026-12-28
+us-t9x2m,,,,102900,WBCA-LP,194505,US-MA,Boston,tx,42.32,-71.10,0.014,,,,3,us-fcc-lms,2026-12-28
+us-cn0j8,,,,102900,W275CM,138293,US-MA,Concord,tx,42.45,-71.43,0.082,,,,3,us-fcc-lms,2026-12-28
+us-dq6td,,,,102900,WBPG-LP,193675,US-MA,Dorchester,tx,42.31,-71.06,0.1,,,,3,us-fcc-lms,2026-12-28
+us-qf1rx,,,,102900,WFPR-LP,194829,US-MA,Franklin,tx,42.08,-71.44,0.019,,,,3,us-fcc-lms,2026-12-28
+us-vtnkq,,,,102900,W275AS,147371,US-MA,Greenfield,tx,42.59,-72.60,0.095,,,,3,us-fcc-lms,2026-12-28
+us-qrfw1,,,,102900,WPXC,54620,US-MA,Hyannis,tx,41.65,-70.28,0.5,,,,3,us-fcc-lms,2026-12-28
+us-aqd7s,,,,102900,W275BH,155444,US-MA,Lawrence,tx,42.67,-71.19,0.215,,,,3,us-fcc-lms,2026-12-28
+us-tkxt1,,,,102900,WVDP-LP,192162,US-MA,Templeton,tx,42.60,-72.10,0.051,,,,3,us-fcc-lms,2026-12-28
+us-pd34e,,,,103300,WBGB,9639,US-MA,Boston,tx,42.31,-71.22,8.7,,,,3,us-fcc-lms,2026-12-28
+us-15f1s,,,,103300,WXOJ-LP,133520,US-MA,Northampton,tx,42.32,-72.67,0.1,,,,3,us-fcc-lms,2026-12-28
+us-v1hh8,,,,103300,W277CJ,145171,US-MA,Pittsfield,tx,42.44,-73.28,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ge440,,,,103500,WCCH,27526,US-MA,Holyoke,tx,42.20,-72.64,0.01,,,,3,us-fcc-lms,2026-12-28
+us-93pmq,,,,103500,W278DW,140919,US-MA,Vineyard Haven,tx,41.56,-70.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x0ymf,,,,103700,W279BQ,152268,US-MA,Boston,tx,42.35,-71.07,0.01,,,,3,us-fcc-lms,2026-12-28
+us-g7730,,,,103700,W279DH,26359,US-MA,Haverhill,tx,42.65,-71.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kaabq,,,,103900,WKPE-FM,8586,US-MA,South Yarmouth,tx,41.69,-70.19,5.5,,,,3,us-fcc-lms,2026-12-28
+us-2jkh1,,,,104100,WBMX,26897,US-MA,Boston,tx,42.35,-71.08,3.7,,,,3,us-fcc-lms,2026-12-28
+us-txqhp,,,,104300,WRRS-LP,133782,US-MA,Pittsfield,tx,42.45,-73.26,0.1,,,,3,us-fcc-lms,2026-12-28
+us-z063e,,,,104500,WXLO-FM1,201850,US-MA,Boston,tx,42.35,-71.07,0.01,,,,3,us-fcc-lms,2026-12-28
+us-z063e,,,,104500,WXLO,43557,US-MA,Fitchburg,tx,42.51,-71.83,37,,,,3,us-fcc-lms,2026-12-28
+us-z063e,,,,104500,WXLO-FM2,201849,US-MA,Lexington,tx,42.41,-71.21,0.45,,,,3,us-fcc-lms,2026-12-28
+us-z063e,,,,104500,WXLO-FM3,201847,US-MA,Waltham,tx,42.38,-71.27,0.7,,,,3,us-fcc-lms,2026-12-28
+us-tkr88,,,,104500,W283CK,139393,US-MA,West Springfield,tx,42.14,-72.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5geaf,,,,104700,WKGT-LP,133361,US-MA,North Adams,tx,42.70,-73.13,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ywbn5,,,,104700,WOCN-FM,8592,US-MA,Orleans,tx,41.78,-70.01,50,,,,3,us-fcc-lms,2026-12-28
+us-6w978,,,,104900,WRBB,49425,US-MA,Boston,tx,42.34,-71.09,0.019,,,,3,us-fcc-lms,2026-12-28
+us-mj536,,,,104900,WNKC,61409,US-MA,Gloucester,tx,42.64,-70.94,6,,,,3,us-fcc-lms,2026-12-28
+us-28xd5,,,,104900,WREA-LP,134302,US-MA,Holyoke,tx,42.13,-72.75,0.1,,,,3,us-fcc-lms,2026-12-28
+us-5mds2,,,,105100,WAMQ,70847,US-MA,Great Barrington,tx,42.17,-73.37,0.73,,,,3,us-fcc-lms,2026-12-28
+us-071nt,,,,105300,W287BT,146879,US-MA,Fitchburg,tx,42.59,-71.84,0.15,,,,3,us-fcc-lms,2026-12-28
+us-60eqs,,,,105300,W287CW,139956,US-MA,Methuen,tx,42.43,-71.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p81te,,,,105300,W287DE,200242,US-MA,Orleans,tx,41.78,-70.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-67xd9,,,,105500,WWEI,11295,US-MA,Easthampton,tx,42.24,-72.65,0.72,,,,3,us-fcc-lms,2026-12-28
+us-1j42p,,,,105500,WNPD-LP,193641,US-MA,Nantucket,tx,41.27,-70.07,0.03,,,,3,us-fcc-lms,2026-12-28
+us-r0fkn,,,,105500,WJZV-LP,779420,US-MA,Oak Bluffs,tx,41.46,-70.57,0.1,,,,3,us-fcc-lms,2026-12-28
+us-pth89,,,,105700,WROR-FM,20438,US-MA,Framingham,tx,42.30,-71.22,13,,,,3,us-fcc-lms,2026-12-28
+us-zddr8,,,,105900,WVAO-LP,191917,US-MA,Athol,tx,42.57,-72.23,0.059,,,,3,us-fcc-lms,2026-12-28
+us-94v00,,,,106100,W291CZ,144592,US-MA,Boston,tx,42.35,-71.07,0.096,,,,3,us-fcc-lms,2026-12-28
+us-923an,,,,106100,W291DA,138873,US-MA,Fitchburg,tx,42.59,-71.83,0.25,,,,3,us-fcc-lms,2026-12-28
+us-agant,,,,106100,W291CC,150780,US-MA,Haverhill,tx,42.77,-71.10,0.225,,,,3,us-fcc-lms,2026-12-28
+us-4p7eg,,,,106100,WCOD-FM,29568,US-MA,Hyannis,tx,41.73,-70.17,8.1,,,,3,us-fcc-lms,2026-12-28
+us-wqdyw,,,,106100,W291CH,141373,US-MA,Pittsfield,tx,42.41,-73.28,0.01,,,,3,us-fcc-lms,2026-12-28
+us-2gzad,,,,106100,W291DB,138941,US-MA,Worcester,tx,42.22,-71.88,0.145,,,,3,us-fcc-lms,2026-12-28
+us-1bs6m,,,,106300,WELB,14771,US-MA,Northampton,tx,42.37,-72.67,3,,,,3,us-fcc-lms,2026-12-28
+us-2b9vh,,,,106500,W293DW,142210,US-MA,West Yarmouth,tx,41.68,-70.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vg93h,,,,106700,WMJX,25052,US-MA,Boston,tx,42.35,-71.08,1.9,,,,3,us-fcc-lms,2026-12-28
+us-frkrw,,,,107100,WFHN,10453,US-MA,Fairhaven,tx,41.64,-70.92,5.5,,,,3,us-fcc-lms,2026-12-28
+us-a6eh5,,,,107100,WMNB-LP,194075,US-MA,North Adams,tx,42.70,-73.11,0.1,,,,3,us-fcc-lms,2026-12-28
+us-w591d,,,,107300,WKVB-FM1,755567,US-MA,Boston,tx,42.35,-71.07,0.013,,,,3,us-fcc-lms,2026-12-28
+us-n1nqk,,,,107300,WGSL-LP,788478,US-MA,Lee,tx,42.28,-73.25,0.1,,,,3,us-fcc-lms,2026-12-28
+us-w5qm1,,,,107300,WKVB-FM2,755568,US-MA,Lexington,tx,42.41,-71.21,0.63,,,,3,us-fcc-lms,2026-12-28
+us-bqy9g,,,,107300,WKVB-FM3,755569,US-MA,Waltham,tx,42.38,-71.27,1.4,,,,3,us-fcc-lms,2026-12-28
+us-cpykh,,,,107300,WKVB,74467,US-MA,Westborough,tx,42.38,-71.49,2.1,,,,3,us-fcc-lms,2026-12-28
+us-h811f,,,,107500,WKCC,17066,US-MA,Chatham,tx,41.74,-70.01,50,,,,3,us-fcc-lms,2026-12-28
+us-0d0ze,,,,107500,W298CA,25008,US-MA,Greenfield,tx,42.59,-72.62,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ag02z,,,,107500,WSFD-LP,778780,US-MA,Westfield,tx,42.09,-72.80,0.1,,,,3,us-fcc-lms,2026-12-28
+us-tek3e,,,,107700,WAIY-LP,196208,US-MA,Belchertown,tx,42.35,-72.47,0.1,,,,3,us-fcc-lms,2026-12-28
+us-mzf7v,,,,107900,WMCB-LP,134902,US-MA,Greenfield,tx,42.59,-72.60,0.1,,,,3,us-fcc-lms,2026-12-28
+us-fz7rc,,,,107900,WXKS-FM,53965,US-MA,Medford,tx,42.35,-71.08,20.5,,,,3,us-fcc-lms,2026-12-28
+us-zkz70,,,,107900,WLHZ-LP,134242,US-MA,Springfield,tx,42.15,-72.69,0.007,,,,3,us-fcc-lms,2026-12-28

@@ -1,0 +1,11 @@
+id: ai-station-pages
+title: Frequencies on the stations' own sites
+publisher: The stations themselves (address in facts.csv)
+url: https://backups.radio-browser.info/
+kind: broadcaster
+licence: none-stated
+attribution: The stations themselves (address in facts.csv)
+terms: Single facts: the frequency that the station's own page names. The addresses are Radio-Browser's (public domain). Each site's terms were read (data/_tables/world2_terms.csv), one that forbids reuse is not used
+redistribute: yes
+fetched: 2026-12-28
+obtained: program

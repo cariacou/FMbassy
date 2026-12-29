@@ -1,0 +1,21 @@
+code: FR
+name: France
+rds: yes
+fm_total: 8000
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: estimate
+fm_total_source: https://www.arcom.fr/en/radio-and-audio-numeric
+fm_total_note: The regulator's own round number: "some 8,000 frequencies"; it may include the overseas territories
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: most
+fm_as_of: 2026-12-28
+fm_basis: RDS code tables and FM licences of the regulator as printed in the Journal officiel, licences of private stations since 2021 and those of Radio France, without withdrawn ones; frequency pages of six broadcasters; RadioDNS files; our own list of names by PI
+am_level: none
+dab_level: some
+dab_as_of: 2026-12-28
+dab_basis: Only the services in the two public RadioDNS files; the DAB licences in the Journal officiel give no service id
+notes: Codes with a second digit 2 are national, 4 to F name a region. The local stations of ici share a few codes, so they need the frequency. Local programmes of national brands are listed under the brand, without a code. Not here: the overseas departments and territories, temporary licences and their codes (F3xx). Missing: most DAB service ids. The regulator's own spreadsheet needs its consent and was not used.

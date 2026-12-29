@@ -1,0 +1,60 @@
+station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+ro-pgcpp,153,,,,Bod,town,45.77,25.65,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,531,,,,Petroșani,town,45.42,23.37,,,,,3,ro-cna-srr,2026-12-28
+ro-pgcpp,531,,,,Urziceni,town,44.72,26.63,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,558,,,,Târgu Jiu,town,45.05,23.28,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,567,,,,Bod,town,45.77,25.65,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,567,,,,Satu Mare,town,47.80,22.86,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,603,,,,Botoșani,town,47.75,26.67,,,,,3,ro-cna-srr,2026-12-28
+ro-fk85z,603,,,,București - Herăstrău,town,44.48,26.09,,,,,3,ro-cna-srr,2026-12-28
+ro-pgcpp,603,,,,București - Herăstrău,town,44.48,26.09,,,,,3,ro-cna-srr,2026-12-28
+ro-jsfec,603,,,,Dr. Tr. Severin,town,44.63,22.65,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,603,,,,Oradea - Rontău,town,47.00,22.00,,,,,3,ro-cna-srr,2026-12-28
+ro-f0dv1,630,,,,Orțișoara,town,45.96,21.20,,,,,3,ro-cna-srr,2026-12-28
+ro-pgcpp,630,,,,Voinești,town,45.07,25.25,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,711,,,,Sighet,town,47.93,23.89,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,720,,,,Baia Mare,town,47.66,23.57,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,720,,,,Nufăru,town,45.15,28.92,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,720,,,,Sinaia,town,45.35,25.55,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,756,,,,Boldur,town,45.69,21.78,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,855,,,,Tâncăbești,town,44.68,26.08,,,,,3,ro-cna-srr,2026-12-28
+ro-1ybt8,909,,,,Jucu,,,,,,,,3,ro-cna-srr,2026-12-28
+ro-fk85z,909,,,,Jucu,,,,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,909,,,,Timișoara,town,45.75,21.23,,,,,3,ro-cna-srr,2026-12-28
+ro-n56w2,909,,,,Valu lui Traian,town,44.17,28.47,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,945,,,,Miercurea Ciuc,town,46.35,25.80,,,,,3,ro-cna-srr,2026-12-28
+ro-d5b5m,1053,,,,Uricani,town,47.15,27.49,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,1152,,,,Jucu,,,,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,1179,,,,Galbeni,town,46.46,26.95,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,1179,,,,Reșița - Vașcău,town,45.30,21.89,,,,,3,ro-cna-srr,2026-12-28
+ro-3br08,1197,,,,Bod,town,45.77,25.65,,,,,3,ro-cna-srr,2026-12-28
+ro-fk85z,1197,,,,Bod,town,45.77,25.65,,,,,3,ro-cna-srr,2026-12-28
+ro-jsfec,1314,,,,Craiova,town,44.32,23.80,,,,,3,ro-cna-srr,2026-12-28
+ro-fk85z,1314,,,,Timișoara,town,45.75,21.23,,,,,3,ro-cna-srr,2026-12-28
+ro-pgcpp,1314,,,,Timișoara,town,45.75,21.23,,,,,3,ro-cna-srr,2026-12-28
+ro-pgcpp,1314,,,,Valu lui Traian,town,44.17,28.47,,,,,3,ro-cna-srr,2026-12-28
+ro-3br08,1323,,,,Târgu Mureș - Ernei,town,46.61,24.64,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,1332,,,,Galați - Barboși,town,45.40,27.99,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,1404,,,,Sibiu,town,45.80,24.15,,,,,3,ro-cna-srr,2026-12-28
+ro-1ybt8,1404,,,,Sighet,town,47.93,23.89,,,,,3,ro-cna-srr,2026-12-28
+ro-pdcef,1404,,,,Sighet,town,47.93,23.89,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,1422,,,,Olănești,town,45.18,24.26,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,1458,,,,Valu lui Traian,town,44.17,28.47,,,,,3,ro-cna-srr,2026-12-28
+ro-jhnr2,1485,,,,Botoșani,town,47.75,26.67,,,,,3,ro-cna-radio,2026-12-28
+ro-jhnr2,1485,,,,Oradea,town,47.05,21.92,,,,,3,ro-cna-radio,2026-12-28
+ro-n56w2,1530,,,,Nufăru,town,45.15,28.92,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,1530,,,,Rădăuți,town,47.85,25.92,,,,,3,ro-cna-srr,2026-12-28
+ro-jhnr2,1584,,,,Iași,town,47.17,27.60,,,,,3,ro-cna-radio,2026-12-28
+ro-jhnr2,1584,,,,Sighetu Marmației,town,47.93,23.89,,,,,3,ro-cna-radio,2026-12-28
+ro-jhnr2,1584,,,,Tecuci,town,45.85,27.43,,,,,3,ro-cna-radio,2026-12-28
+ro-t78hd,1584,,,,Timișoara,town,45.75,21.23,,,,,3,ro-cna-radio,2026-12-28
+ro-jhnr2,1584,,,,Vatra Dornei,town,47.35,25.37,,,,,3,ro-cna-radio,2026-12-28
+ro-s3y0m,1593,,,,Ion Corvin,town,44.12,27.80,,,,,3,ro-cna-srr,2026-12-28
+ro-3br08,1593,,,,Miercurea Ciuc,town,46.35,25.80,,,,,3,ro-cna-srr,2026-12-28
+ro-fk85z,1593,,,,Miercurea Ciuc,town,46.35,25.80,,,,,3,ro-cna-srr,2026-12-28
+ro-1ybt8,1593,,,,Oradea - Rontău,town,47.00,22.00,,,,,3,ro-cna-srr,2026-12-28
+ro-fk85z,1593,,,,Oradea - Rontău,town,47.00,22.00,,,,,3,ro-cna-srr,2026-12-28
+ro-1ybt8,1593,,,,Sibiu,town,45.80,24.15,,,,,3,ro-cna-srr,2026-12-28
+ro-fk85z,1593,,,,Sibiu,town,45.80,24.15,,,,,3,ro-cna-srr,2026-12-28
+ro-t78hd,1602,,,,Arad,town,46.18,21.32,,,,,3,ro-cna-radio,2026-12-28
+ro-jhnr2,1602,,,,Piatra Neamț,town,46.92,26.33,,,,,3,ro-cna-radio,2026-12-28

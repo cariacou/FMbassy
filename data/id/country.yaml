@@ -1,0 +1,15 @@
+code: ID
+name: Indonesia
+rds: partial
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: major
+fm_as_of: 2026-12-28
+fm_basis: Wikipedia's lists of every province but East Java (that page cites FMLIST and is not used) and RRI's table of transmitters; no open regulator list
+am_level: major
+am_as_of: 2026-12-28
+am_basis: The same lists; many AM stations may be off the air
+dab_level: none
+notes: RDS is in use: the lists give the RDS name of some 200 stations. No list of PI codes. DAB+ of RRI in a few cities, without open service ids.

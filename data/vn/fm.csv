@@ -1,0 +1,235 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+vn-mvsat,,,,87700,,,VN-SG,Hồ Chí Minh,town,10.82,106.63,20,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,88000,,,VN-33,Buôn Ma Thuột,town,12.67,108.04,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,88000,,,VN-73,Cần Thơ,town,10.04,105.79,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,88000,,,VN-35,Da Lat,town,11.95,108.44,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,88500,,,VN-24,Đồng Hới,town,17.47,106.62,,,,,3,vn-mst,2026-12-28
+vn-4kvq2,,,,88600,,,VN-09,Lạng Sơn,town,21.85,106.76,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,89000,,,VN-73,Cần Thơ,town,10.04,105.79,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,89000,,,VN-HN,Hà Nội,town,21.02,105.84,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,89000,,,VN-SG,Hồ Chí Minh,town,10.82,106.63,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,89000,,,VN-DN,Đà Nẵng,town,16.07,108.22,,,,,3,vn-mst,2026-12-28
+vn-d0xpa,,,,89400,,,VN-39,Biên Hòa,town,10.94,106.82,5,,,,3,vn-mst,2026-12-28
+vn-c0kj3,,,,89600,,,VN-73,Cần Thơ,town,10.04,105.79,3,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,90000,,,VN-73,Cần Thơ,town,10.04,105.79,,,,,3,vn-mst,2026-12-28
+vn-dp8kg,,,,90000,,,VN-HN,Hà Nội,town,21.02,105.84,20,,,,3,vn-mst,2026-12-28
+vn-632tw,,,,90200,,,VN-49,Vĩnh Long,town,10.25,105.97,2,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,90500,,,VN-33,Buôn Ma Thuột,town,12.67,108.04,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,90500,,,VN-35,Da Lat,town,11.95,108.44,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,90500,,,VN-01,Lai Châu,town,22.40,103.46,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,90500,,,VN-34,Nha Trang,town,12.25,109.19,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,90500,,,VN-30,Pleiku,town,13.98,108.00,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,90500,,,VN-47,Rạch Giá,town,10.01,105.08,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,90500,,,VN-07,Tuyên Quang,town,21.82,105.21,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,90500,,,VN-71,Điện Biên Phủ,town,21.39,103.02,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91000,,,VN-33,Buôn Ma Thuột,town,12.67,108.04,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91000,,,VN-23,Hà Tĩnh,town,18.34,105.91,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91000,,,VN-13,Hạ Long,town,20.95,107.07,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91000,,,VN-SG,Hồ Chí Minh,town,10.82,106.63,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91000,,,VN-34,Nha Trang,town,12.25,109.19,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91000,,,VN-30,Pleiku,town,13.98,108.00,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91000,,,VN-68,Việt Trì,town,21.32,105.40,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91000,,,VN-DN,Đà Nẵng,town,16.07,108.22,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91500,,,VN-33,Buôn Ma Thuột,town,12.67,108.04,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91500,,,VN-35,Da Lat,town,11.95,108.44,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91500,,,VN-13,Hạ Long,town,20.95,107.07,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91500,,,VN-02,Lào Cai,town,22.49,103.97,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91500,,,VN-09,Lạng Sơn,town,21.85,106.76,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91500,,,VN-34,Nha Trang,town,12.25,109.19,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91500,,,VN-29,Quảng Ngãi,town,15.12,108.79,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91500,,,VN-21,Thanh Hóa,town,19.80,105.77,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,91500,,,VN-24,Đồng Hới,town,17.47,106.62,,,,,3,vn-mst,2026-12-28
+vn-mvsat,,,,92000,,,VN-SG,Hồ Chí Minh,town,10.82,106.63,5,,,,3,vn-mst,2026-12-28
+vn-5rq1e,,,,92000,,,VN-07,Tuyên Quang,town,21.82,105.21,5,,,,3,vn-mst,2026-12-28
+vn-4djss,,,,92100,,,VN-56,Bắc Ninh,town,21.19,106.08,2,,,,3,vn-mst,2026-12-28
+vn-egz8c,,,,92100,,,VN-02,Lào Cai,town,22.49,103.97,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,92200,,,VN-73,Cần Thơ,town,10.04,105.79,,,,,3,vn-mst,2026-12-28
+vn-8j8fk,,,,92300,,,VN-35,Da Lat,town,11.95,108.44,5,,,,3,vn-mst,2026-12-28
+vn-2yk7y,,,,92300,,,VN-21,Thanh Hóa,town,19.80,105.77,5,,,,3,vn-mst,2026-12-28
+vn-mvsat,,,,92500,,,VN-SG,Hồ Chí Minh,town,10.82,106.63,5,,,,3,vn-mst,2026-12-28
+vn-3yt45,,,,92500,,,VN-24,Đồng Hới,town,17.47,106.62,5,,,,3,vn-mst,2026-12-28
+vn-krm17,,,,92700,,,VN-66,Hưng Yên,town,20.65,106.05,5,,,,3,vn-mst,2026-12-28
+vn-632tw,,,,92700,,,VN-49,Vĩnh Long,town,10.25,105.97,3,,,,3,vn-mst,2026-12-28
+vn-r4nf4,,,,93000,,,VN-26,Huế,town,16.46,107.60,5,,,,3,vn-mst,2026-12-28
+vn-xqxd5,,,,93100,,,VN-47,Rạch Giá,town,10.01,105.08,5,,,,3,vn-mst,2026-12-28
+vn-yhkcs,,,,93300,,,VN-18,Ninh Bình,town,20.26,105.98,2,,,,3,vn-mst,2026-12-28
+vn-1f3jz,,,,93700,,,VN-HP,Hải Phòng,town,20.86,106.68,5,,,,3,vn-mst,2026-12-28
+vn-68mdz,,,,93800,,,VN-59,Cà Mau,town,9.18,105.15,3,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-33,Buôn Ma Thuột,town,12.67,108.04,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-04,Cao Bằng,town,22.67,106.26,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-35,Da Lat,town,11.95,108.44,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-23,Hà Tĩnh,town,18.34,105.91,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-13,Hạ Long,town,20.95,107.07,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-SG,Hồ Chí Minh,town,10.82,106.63,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-02,Lào Cai,town,22.49,103.97,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-29,Quảng Ngãi,town,15.12,108.79,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-05,Sơn La,town,21.33,103.92,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-21,Thanh Hóa,town,19.80,105.77,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-22,Vinh,town,18.67,105.69,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-68,Việt Trì,town,21.32,105.40,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94000,,,VN-24,Đồng Hới,town,17.47,106.62,,,,,3,vn-mst,2026-12-28
+vn-hp0pz,,,,94100,,,VN-01,Lai Châu,town,22.40,103.46,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94500,,,VN-35,Da Lat,town,11.95,108.44,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94500,,,VN-23,Hà Tĩnh,town,18.34,105.91,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,94500,,,VN-07,Tuyên Quang,town,21.82,105.21,,,,,3,vn-mst,2026-12-28
+vn-68mdz,,,,94600,,,VN-59,Cà Mau,town,9.18,105.15,5,,,,3,vn-mst,2026-12-28
+vn-2550a,,,,94700,,,VN-33,Buôn Ma Thuột,town,12.67,108.04,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-35,Da Lat,town,11.95,108.44,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-26,Huế,town,16.46,107.60,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-23,Hà Tĩnh,town,18.34,105.91,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-13,Hạ Long,town,20.95,107.07,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-HP,Hải Phòng,town,20.86,106.68,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-01,Lai Châu,town,22.40,103.46,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-09,Lạng Sơn,town,21.85,106.76,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-34,Nha Trang,town,12.25,109.19,,,,,3,vn-mst,2026-12-28
+vn-yc7cn,,,,95000,,,VN-34,Nha Trang,town,12.25,109.19,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-30,Pleiku,town,13.98,108.00,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-29,Quảng Ngãi,town,15.12,108.79,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-47,Rạch Giá,town,10.01,105.08,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-05,Sơn La,town,21.33,103.92,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-21,Thanh Hóa,town,19.80,105.77,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-07,Tuyên Quang,town,21.82,105.21,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-22,Vinh,town,18.67,105.69,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-49,Vĩnh Long,town,10.25,105.97,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-71,Điện Biên Phủ,town,21.39,103.02,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-DN,Đà Nẵng,town,16.07,108.22,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,95000,,,VN-24,Đồng Hới,town,17.47,106.62,,,,,3,vn-mst,2026-12-28
+vn-yhkcs,,,,95100,,,VN-18,Ninh Bình,town,20.26,105.98,2,,,,3,vn-mst,2026-12-28
+vn-a9sca,,,,95100,,,VN-29,Quảng Ngãi,town,15.12,108.79,5,,,,3,vn-mst,2026-12-28
+vn-mvsat,,,,95600,,,VN-SG,Hồ Chí Minh,town,10.82,106.63,20,,,,3,vn-mst,2026-12-28
+vn-5rq1e,,,,95600,,,VN-07,Tuyên Quang,town,21.82,105.21,5,,,,3,vn-mst,2026-12-28
+vn-2550a,,,,96000,,,VN-33,Buôn Ma Thuột,town,12.67,108.04,5,,,,3,vn-mst,2026-12-28
+vn-dp8kg,,,,96000,,,VN-HN,Hà Nội,town,21.02,105.84,20,,,,3,vn-mst,2026-12-28
+vn-gkd0d,,,,96000,,,VN-05,Sơn La,town,21.33,103.92,5,,,,3,vn-mst,2026-12-28
+vn-3yt45,,,,96100,,,VN-24,Đồng Hới,town,17.47,106.62,5,,,,3,vn-mst,2026-12-28
+vn-hw99z,,,,96200,,,VN-46,Mỹ Tho,town,10.36,106.36,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-33,Buôn Ma Thuột,town,12.67,108.04,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-23,Hà Tĩnh,town,18.34,105.91,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-13,Hạ Long,town,20.95,107.07,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-SG,Hồ Chí Minh,town,10.82,106.63,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-01,Lai Châu,town,22.40,103.46,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-34,Nha Trang,town,12.25,109.19,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-30,Pleiku,town,13.98,108.00,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-47,Rạch Giá,town,10.01,105.08,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-05,Sơn La,town,21.33,103.92,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-21,Thanh Hóa,town,19.80,105.77,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-07,Tuyên Quang,town,21.82,105.21,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-68,Việt Trì,town,21.32,105.40,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-71,Điện Biên Phủ,town,21.39,103.02,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-DN,Đà Nẵng,town,16.07,108.22,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,96500,,,VN-24,Đồng Hới,town,17.47,106.62,,,,,3,vn-mst,2026-12-28
+vn-8j8fk,,,,96600,,,VN-35,Da Lat,town,11.95,108.44,5,,,,3,vn-mst,2026-12-28
+vn-h3hwq,,,,96900,,,VN-37,Tây Ninh,town,11.31,106.10,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,97000,,,VN-04,Cao Bằng,town,22.67,106.26,,,,,3,vn-mst,2026-12-28
+vn-8j8fk,,,,97000,,,VN-35,Da Lat,town,11.95,108.44,5,,,,3,vn-mst,2026-12-28
+vn-egz8c,,,,97000,,,VN-02,Lào Cai,town,22.49,103.97,5,,,,3,vn-mst,2026-12-28
+vn-q0tkp,,,,97000,,,VN-30,Pleiku,town,13.98,108.00,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,97000,,,VN-29,Quảng Ngãi,town,15.12,108.79,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,97000,,,VN-05,Sơn La,town,21.33,103.92,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,97000,,,VN-07,Tuyên Quang,town,21.82,105.21,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,97000,,,VN-22,Vinh,town,18.67,105.69,,,,,3,vn-mst,2026-12-28
+vn-c0kj3,,,,97300,,,VN-73,Cần Thơ,town,10.04,105.79,5,,,,3,vn-mst,2026-12-28
+vn-d0xpa,,,,97500,,,VN-39,Biên Hòa,town,10.94,106.82,5,,,,3,vn-mst,2026-12-28
+vn-z8wa8,,,,97600,,,VN-DN,Đà Nẵng,town,16.07,108.22,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,97800,,,VN-59,Cà Mau,town,9.18,105.15,,,,,3,vn-mst,2026-12-28
+vn-33vd6,,,,97800,,,VN-23,Hà Tĩnh,town,18.34,105.91,5,,,,3,vn-mst,2026-12-28
+vn-vkfj6,,,,97800,,,VN-13,Hạ Long,town,20.95,107.07,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,97800,,,VN-69,Thái Nguyên,town,21.59,105.85,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,97800,,,VN-22,Vinh,town,18.67,105.69,,,,,3,vn-mst,2026-12-28
+vn-632tw,,,,97900,,,VN-49,Vĩnh Long,town,10.25,105.97,3,,,,3,vn-mst,2026-12-28
+vn-3h2zn,,,,98000,,,VN-71,Điện Biên Phủ,town,21.39,103.02,5,,,,3,vn-mst,2026-12-28
+vn-yhkcs,,,,98100,,,VN-18,Ninh Bình,town,20.26,105.98,5,,,,3,vn-mst,2026-12-28
+vn-4djss,,,,98400,,,VN-56,Bắc Ninh,town,21.19,106.08,5,,,,3,vn-mst,2026-12-28
+vn-hw99z,,,,98400,,,VN-46,Mỹ Tho,town,10.36,106.36,5,,,,3,vn-mst,2026-12-28
+vn-z8wa8,,,,98500,,,VN-DN,Đà Nẵng,town,16.07,108.22,5,,,,3,vn-mst,2026-12-28
+vn-dp8kg,,,,98900,,,VN-HN,Hà Nội,town,21.02,105.84,20,,,,3,vn-mst,2026-12-28
+vn-aamqj,,,,99000,,,VN-04,Cao Bằng,town,22.67,106.26,5,,,,3,vn-mst,2026-12-28
+vn-xqxd5,,,,99400,,,VN-47,Rạch Giá,town,10.01,105.08,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,99500,,,VN-35,Da Lat,town,11.95,108.44,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,99500,,,VN-01,Lai Châu,town,22.40,103.46,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,99500,,,VN-09,Lạng Sơn,town,21.85,106.76,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,99500,,,VN-29,Quảng Ngãi,town,15.12,108.79,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,99500,,,VN-69,Thái Nguyên,town,21.59,105.85,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,99500,,,VN-07,Tuyên Quang,town,21.82,105.21,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,99500,,,VN-68,Việt Trì,town,21.32,105.40,,,,,3,vn-mst,2026-12-28
+vn-c0svb,,,,99600,,,VN-22,Vinh,town,18.67,105.69,5,,,,3,vn-mst,2026-12-28
+vn-mvsat,,,,99900,,,VN-SG,Hồ Chí Minh,town,10.82,106.63,20,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-33,Buôn Ma Thuột,town,12.67,108.04,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-26,Huế,town,16.46,107.60,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-13,Hạ Long,town,20.95,107.07,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-01,Lai Châu,town,22.40,103.46,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-34,Nha Trang,town,12.25,109.19,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-30,Pleiku,town,13.98,108.00,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-29,Quảng Ngãi,town,15.12,108.79,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-05,Sơn La,town,21.33,103.92,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-21,Thanh Hóa,town,19.80,105.77,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-07,Tuyên Quang,town,21.82,105.21,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-22,Vinh,town,18.67,105.69,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-68,Việt Trì,town,21.32,105.40,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-71,Điện Biên Phủ,town,21.39,103.02,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-DN,Đà Nẵng,town,16.07,108.22,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,100000,,,VN-24,Đồng Hới,town,17.47,106.62,,,,,3,vn-mst,2026-12-28
+vn-c0kj3,,,,100400,,,VN-73,Cần Thơ,town,10.04,105.79,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101000,,,VN-35,Da Lat,town,11.95,108.44,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101000,,,VN-HN,Hà Nội,town,21.02,105.84,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101000,,,VN-02,Lào Cai,town,22.49,103.97,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101000,,,VN-09,Lạng Sơn,town,21.85,106.76,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101000,,,VN-34,Nha Trang,town,12.25,109.19,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101000,,,VN-29,Quảng Ngãi,town,15.12,108.79,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101000,,,VN-47,Rạch Giá,town,10.01,105.08,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101000,,,VN-05,Sơn La,town,21.33,103.92,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101000,,,VN-21,Thanh Hóa,town,19.80,105.77,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101000,,,VN-37,Tây Ninh,town,11.31,106.10,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101000,,,VN-24,Đồng Hới,town,17.47,106.62,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101500,,,VN-39,Biên Hòa,town,10.94,106.82,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101500,,,VN-59,Cà Mau,town,9.18,105.15,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101500,,,VN-35,Da Lat,town,11.95,108.44,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101500,,,VN-26,Huế,town,16.46,107.60,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101500,,,VN-13,Hạ Long,town,20.95,107.07,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101500,,,VN-30,Pleiku,town,13.98,108.00,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101500,,,VN-29,Quảng Ngãi,town,15.12,108.79,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101500,,,VN-21,Thanh Hóa,town,19.80,105.77,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,101500,,,VN-24,Đồng Hới,town,17.47,106.62,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,102000,,,VN-73,Cần Thơ,town,10.04,105.79,,,,,3,vn-mst,2026-12-28
+vn-q0tkp,,,,102000,,,VN-30,Pleiku,town,13.98,108.00,5,,,,3,vn-mst,2026-12-28
+vn-42v66,,,,102100,,,VN-69,Thái Nguyên,town,21.59,105.85,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,102700,,,VN-33,Buôn Ma Thuột,town,12.67,108.04,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,102700,,,VN-23,Hà Tĩnh,town,18.34,105.91,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,102700,,,VN-SG,Hồ Chí Minh,town,10.82,106.63,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,102700,,,VN-34,Nha Trang,town,12.25,109.19,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,102700,,,VN-30,Pleiku,town,13.98,108.00,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,102700,,,VN-68,Việt Trì,town,21.32,105.40,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,102700,,,VN-71,Điện Biên Phủ,town,21.39,103.02,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,102700,,,VN-DN,Đà Nẵng,town,16.07,108.22,,,,,3,vn-mst,2026-12-28
+vn-a9sca,,,,102900,,,VN-29,Quảng Ngãi,town,15.12,108.79,5,,,,3,vn-mst,2026-12-28
+vn-h3hwq,,,,103100,,,VN-37,Tây Ninh,town,11.31,106.10,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,103500,,,VN-04,Cao Bằng,town,22.67,106.26,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,103500,,,VN-35,Da Lat,town,11.95,108.44,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,103500,,,VN-13,Hạ Long,town,20.95,107.07,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,103500,,,VN-02,Lào Cai,town,22.49,103.97,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,103500,,,VN-30,Pleiku,town,13.98,108.00,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,103500,,,VN-29,Quảng Ngãi,town,15.12,108.79,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,103500,,,VN-47,Rạch Giá,town,10.01,105.08,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,103500,,,VN-05,Sơn La,town,21.33,103.92,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,103500,,,VN-21,Thanh Hóa,town,19.80,105.77,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,103500,,,VN-22,Vinh,town,18.67,105.69,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,103500,,,VN-49,Vĩnh Long,town,10.25,105.97,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,103500,,,VN-24,Đồng Hới,town,17.47,106.62,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,104000,,,VN-73,Cần Thơ,town,10.04,105.79,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,104000,,,VN-HN,Hà Nội,town,21.02,105.84,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,104000,,,VN-13,Hạ Long,town,20.95,107.07,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,104000,,,VN-SG,Hồ Chí Minh,town,10.82,106.63,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,104000,,,VN-34,Nha Trang,town,12.25,109.19,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,104000,,,VN-DN,Đà Nẵng,town,16.07,108.22,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,104500,,,VN-26,Huế,town,16.46,107.60,,,,,3,vn-mst,2026-12-28
+vn-1f3jz,,,,104500,,,VN-HP,Hải Phòng,town,20.86,106.68,3,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,104500,,,VN-47,Rạch Giá,town,10.01,105.08,,,,,3,vn-mst,2026-12-28
+vn-81rmb,,,,105000,,,VN-68,Việt Trì,town,21.32,105.40,5,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,105500,,,VN-HN,Hà Nội,town,21.02,105.84,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,105500,,,VN-DN,Đà Nẵng,town,16.07,108.22,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,105700,,,VN-13,Hạ Long,town,20.95,107.07,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,105700,,,VN-SG,Hồ Chí Minh,town,10.82,106.63,,,,,3,vn-mst,2026-12-28
+vn-kfneq,,,,105900,,,VN-47,Rạch Giá,town,10.01,105.08,,,,,3,vn-mst,2026-12-28
+vn-81rmb,,,,106000,,,VN-68,Việt Trì,town,21.32,105.40,5,,,,3,vn-mst,2026-12-28
+vn-yc7cn,,,,106500,,,VN-34,Nha Trang,town,12.25,109.19,5,,,,3,vn-mst,2026-12-28
+vn-42v66,,,,106500,,,VN-69,Thái Nguyên,town,21.59,105.85,5,,,,3,vn-mst,2026-12-28

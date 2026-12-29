@@ -1,0 +1,130 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "facts.csv",
+ "description": "What other sources add to a station of stations.csv: website, format. At most one row per station and conf; brands are in names.csv. The pack takes each field from the surest row it may use. One object per CSV row; every value is a string, an empty cell is left out before validating. A file has every column of x-columns, in that order.",
+ "type": "object",
+ "properties": {
+  "station": {
+   "type": "string",
+   "description": "id of a station of this country (stations.csv)",
+   "pattern": "^[a-z]{2}-[0-9a-hjkmnp-tv-z]{5}$"
+  },
+  "website": {
+   "type": "string",
+   "pattern": "^https?://\\S+$"
+  },
+  "wikidata": {
+   "type": "string",
+   "pattern": "^Q\\d+$"
+  },
+  "genre": {
+   "type": "string",
+   "description": "RDS programme type",
+   "enum": [
+    "news",
+    "affairs",
+    "info",
+    "sport",
+    "education",
+    "drama",
+    "culture",
+    "science",
+    "varied",
+    "pop",
+    "rock",
+    "easy",
+    "light-classical",
+    "classical",
+    "other-music",
+    "weather",
+    "finance",
+    "children",
+    "social",
+    "religion",
+    "phone-in",
+    "travel",
+    "leisure",
+    "jazz",
+    "country",
+    "national",
+    "oldies",
+    "folk",
+    "documentary",
+    "talk",
+    "classic-rock",
+    "adult-hits",
+    "soft-rock",
+    "top-40",
+    "nostalgia",
+    "rnb",
+    "soft-rnb",
+    "language",
+    "religious-music",
+    "religious-talk",
+    "personality",
+    "public",
+    "college",
+    "spanish-talk",
+    "spanish-music",
+    "hip-hop"
+   ]
+  },
+  "languages": {
+   "type": "string",
+   "description": "languages spoken on air",
+   "pattern": "^[a-z]{2,3}(-[A-Z][a-z]{3})?(-[A-Z]{2})?( [a-z]{2,3}(-[A-Z][a-z]{3})?(-[A-Z]{2})?)*$"
+  },
+  "owner": {
+   "type": "string",
+   "description": "the company listeners and advertisers know, not the licensee",
+   "maxLength": 120
+  },
+  "conf": {
+   "type": "string",
+   "description": "3 regulator or the broadcaster itself; 2 two independent sources agree; 1 one other source (not in the default pack)",
+   "enum": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "src": {
+   "type": "string",
+   "description": "file name of data/_sources/<id>.yaml",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "src2": {
+   "type": "string",
+   "description": "the second source that says the same",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "seen": {
+   "type": "string",
+   "description": "when this row last changed, YYYY-MM-DD; when its source was last read says `fetched` in data/_sources/<id>.yaml",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  }
+ },
+ "required": [
+  "station",
+  "conf",
+  "src",
+  "seen"
+ ],
+ "additionalProperties": false,
+ "x-columns": [
+  "station",
+  "website",
+  "wikidata",
+  "genre",
+  "languages",
+  "owner",
+  "conf",
+  "src",
+  "src2",
+  "seen"
+ ],
+ "x-sort": [
+  "station",
+  "conf"
+ ]
+}

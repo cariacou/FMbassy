@@ -1,0 +1,96 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "dab.csv",
+ "description": "DAB / DAB+ services; an empty eid means any ensemble of the country. One object per CSV row; every value is a string, an empty cell is left out before validating. A file has every column of x-columns, in that order.",
+ "type": "object",
+ "properties": {
+  "station": {
+   "type": "string",
+   "description": "id of a station of this country (stations.csv)",
+   "pattern": "^[a-z]{2}-[0-9a-hjkmnp-tv-z]{5}$"
+  },
+  "sid": {
+   "type": "string",
+   "description": "service id, 4 hex digits, upper case",
+   "pattern": "^([0-9A-F]{4}|[0-9A-F]{8})$"
+  },
+  "ecc": {
+   "type": "string",
+   "description": "extended country code, 2 hex digits, upper case",
+   "pattern": "^[0-9A-F]{2}$"
+  },
+  "eid": {
+   "type": "string",
+   "description": "ensemble id, 4 hex digits, upper case",
+   "pattern": "^[0-9A-F]{4}$"
+  },
+  "label": {
+   "type": "string",
+   "description": "16-character label exactly as sent",
+   "maxLength": 16
+  },
+  "short_label": {
+   "type": "string",
+   "description": "8-character label as sent",
+   "maxLength": 8
+  },
+  "since": {
+   "type": "string",
+   "description": "on air under this row from: YYYY, YYYY-MM or YYYY-MM-DD",
+   "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+  },
+  "until": {
+   "type": "string",
+   "description": "closed on; rows are never deleted",
+   "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+  },
+  "conf": {
+   "type": "string",
+   "description": "3 regulator or the broadcaster itself; 2 two independent sources agree; 1 one other source (not in the default pack)",
+   "enum": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "src": {
+   "type": "string",
+   "description": "file name of data/_sources/<id>.yaml",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "seen": {
+   "type": "string",
+   "description": "when this row last changed, YYYY-MM-DD; when its source was last read says `fetched` in data/_sources/<id>.yaml",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  }
+ },
+ "required": [
+  "station",
+  "sid",
+  "ecc",
+  "conf",
+  "src",
+  "seen"
+ ],
+ "additionalProperties": false,
+ "x-columns": [
+  "station",
+  "sid",
+  "ecc",
+  "eid",
+  "label",
+  "short_label",
+  "since",
+  "until",
+  "conf",
+  "src",
+  "seen"
+ ],
+ "x-sort": [
+  "sid",
+  "ecc",
+  "eid",
+  "station",
+  "label"
+ ]
+}

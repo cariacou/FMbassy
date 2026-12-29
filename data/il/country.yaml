@@ -1,0 +1,13 @@
+code: IL
+name: Israel
+rds: partial
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: most
+fm_as_of: 2026-12-04
+fm_basis: Wikipedia's list by reception area (it cites Kan's, Galatz's and the regulator's pages), the regional stations from the regulator's page
+am_level: none
+dab_level: none
+notes: RDS: the public broadcaster's networks are reported to send it, others not settled; no source gives a PI. The rows are frequencies receivable per area, so one transmitter can stand in two areas. Kan's own PDF of frequencies refuses programs.

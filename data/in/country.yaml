@@ -1,0 +1,21 @@
+code: IN
+name: India
+rds: partial
+fm_total: 1610
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.mib.gov.in/sites/default/files/2026-12/details-of-407-pvt-fm-operational-details-as-on-15-12-2026.pdf
+fm_total_note: 407 private channels (December 2026) and 578 community stations (July 2026) of the ministry's lists, 625 FM transmitters of Akashvani by its own total of May 2024
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: Every private channel (407, December 2026) and community station of the ministry's lists; Akashvani's rate card of 2025 and its list of transmitters of May 2024
+am_level: most
+am_as_of: 2026-12-28
+am_basis: Akashvani's rate card of 2025 and its list of transmitters of May 2024
+dab_level: n/a
+notes: RDS is not settled: no source says who sends it, the RDS Forum was still arguing for it before the regulator in 2024. Digital radio in India is DRM on medium wave.

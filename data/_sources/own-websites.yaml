@@ -1,0 +1,11 @@
+id: own-websites
+title: The stations' own websites, found and checked
+publisher: the stations
+url: https://www.wikidata.org/wiki/Property:P856
+kind: broadcaster
+licence: none-stated
+attribution: the stations' own pages (single facts)
+terms: The station's own home page, one request each, robots.txt respected; read from it: that it is this station's (call sign, or name or licence with frequency and town), the name it uses, its addresses of schedule and stream. origins.csv has the page. Sites that refuse our requests or every program are not asked
+redistribute: yes
+fetched: 2026-12-28
+obtained: program

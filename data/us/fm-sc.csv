@@ -1,0 +1,343 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-4z2r1,,,,88100,WSBF-FM,12000,US-SC,Clemson,tx,34.68,-82.82,3,,,,3,us-fcc-lms,2026-12-28
+us-te6re,,,,88100,WUBK,173812,US-SC,Enoree,tx,34.63,-82.03,0.097,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,88100,W201CH,92801,US-SC,South Charleston,tx,32.82,-79.84,0.01,,,,3,us-fcc-lms,2026-12-28
+us-hhfsh,,,,88100,WRJA-FM,60974,US-SC,Sumter,tx,33.88,-80.27,21.86,,,,3,us-fcc-lms,2026-12-28
+us-fp8v4,,,,88300,WAFJ,54859,US-SC,Belvedere,tx,33.41,-81.84,4.5,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,88300,W202CG,94256,US-SC,Clinton,tx,34.53,-81.90,0.027,,,,3,us-fcc-lms,2026-12-28
+us-w1m9g,,,,88300,WMBJ,76588,US-SC,Murrells Inlet,tx,33.66,-79.04,6.4,,,,3,us-fcc-lms,2026-12-28
+us-kb08n,,,,88500,WYFV,5101,US-SC,Cayce,tx,33.91,-81.10,50,,,,3,us-fcc-lms,2026-12-28
+us-a353b,,,,88500,WFCH,20853,US-SC,Charleston,tx,32.82,-79.84,29.5,,,,3,us-fcc-lms,2026-12-28
+us-hz13w,,,,88500,WAHP,67212,US-SC,Due West,tx,34.40,-82.50,50,,,,3,us-fcc-lms,2026-12-28
+us-w1m9g,,,,88500,W203BQ,154665,US-SC,Walterboro,tx,32.90,-80.67,0.03,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,88700,W204BQ,106455,US-SC,Andrews,tx,33.48,-79.59,0.055,,,,3,us-fcc-lms,2026-12-28
+us-7px8e,,,,88700,WAGP,12534,US-SC,Beaufort,tx,32.36,-80.92,100,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88700,W204AL,12405,US-SC,Kingstree,tx,33.71,-79.81,0.013,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,88700,W204BR,106568,US-SC,Manning,tx,33.66,-80.31,0.05,,,,3,us-fcc-lms,2026-12-28
+us-0seyb,,,,88700,WBIJ,174989,US-SC,Saluda,tx,33.96,-81.90,51,,,,3,us-fcc-lms,2026-12-28
+us-yck8e,,,,88900,W205CU,147255,US-SC,Clemson,tx,34.83,-82.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rz5n6,,,,88900,WKVC,14226,US-SC,North Myrtle Beach,tx,34.09,-78.47,100,,,,3,us-fcc-lms,2026-12-28
+us-p4ngp,,,,88900,WNSC-FM,60962,US-SC,Rock Hill,tx,34.84,-81.02,19.47,,,,3,us-fcc-lms,2026-12-28
+us-2dvr8,,,,88900,WZLC,173901,US-SC,Summerville,tx,33.19,-80.56,70,,,,3,us-fcc-lms,2026-12-28
+us-a4evn,,,,89100,WLJK,60960,US-SC,Aiken,tx,33.41,-81.84,10,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89100,W206AR,82785,US-SC,Florence,tx,34.14,-79.83,0.08,,,,3,us-fcc-lms,2026-12-28
+us-3zhgs,,,,89100,W206BY,92612,US-SC,Sumter,tx,33.95,-80.39,0.013,,,,3,us-fcc-lms,2026-12-28
+us-fktx5,,,,89300,WSCI,60950,US-SC,Charleston,tx,32.92,-79.70,100,,,,3,us-fcc-lms,2026-12-28
+us-xcrfa,,,,89300,WRFE,91536,US-SC,Chesterfield,tx,34.90,-80.15,50,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89300,W207BQ,91844,US-SC,Columbia,tx,34.15,-80.91,0.01,,,,3,us-fcc-lms,2026-12-28
+us-7nmgw,,,,89300,WLFJ,54856,US-SC,Greenville,tx,34.94,-82.41,41,,,,3,us-fcc-lms,2026-12-28
+us-7jya3,,,,89700,WMHK,12410,US-SC,Columbia,tx,34.06,-80.98,13,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89700,W208BA,12407,US-SC,Myrtle Beach,tx,33.72,-78.90,0.027,,,,3,us-fcc-lms,2026-12-28
+us-sd63x,,,,89700,W209CM,121232,US-SC,Simpsonville,tx,34.94,-82.41,0.21,,,,3,us-fcc-lms,2026-12-28
+us-9vc8k,,,,89900,WJWJ-FM,61006,US-SC,Beaufort,tx,32.71,-80.68,15.2,,,,3,us-fcc-lms,2026-12-28
+us-cznsr,,,,90100,WHMC-FM,60998,US-SC,Conway,tx,33.95,-79.11,6,,,,3,us-fcc-lms,2026-12-28
+us-j61nr,,,,90100,WEPR,60926,US-SC,Greenville,tx,34.94,-82.41,83,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90100,W211BV,141234,US-SC,Lexington,tx,33.90,-81.22,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90300,W212CN,89524,US-SC,Charleston,tx,32.82,-79.84,0.01,,,,3,us-fcc-lms,2026-12-28
+us-yffqg,,,,90300,WSSB-FM,60972,US-SC,Orangeburg,tx,33.50,-80.84,80,,,,3,us-fcc-lms,2026-12-28
+us-z21v1,,,,90300,WRBK,81638,US-SC,Richburg,tx,34.70,-81.02,0.275,,,,3,us-fcc-lms,2026-12-28
+us-jcxw3,,,,90500,WUSC-FM,66603,US-SC,Columbia,tx,34.00,-81.03,0.24,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90500,W213CF,12403,US-SC,Conway,tx,33.85,-79.02,0.027,,,,3,us-fcc-lms,2026-12-28
+us-p2xc7,,,,90500,WDLL,85507,US-SC,Dillon,tx,34.33,-79.56,25,,,,3,us-fcc-lms,2026-12-28
+us-atz4g,,,,90500,WHQB,173384,US-SC,Gray Court,tx,34.32,-81.98,21,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90700,W214CE,91287,US-SC,Greenville,tx,34.93,-82.29,0.019,,,,3,us-fcc-lms,2026-12-28
+us-d1tek,,,,90700,WYFH,5095,US-SC,North Charleston,tx,32.97,-80.23,50,,,,3,us-fcc-lms,2026-12-28
+us-efse7,,,,90900,WZJO-LP,195629,US-SC,Columbia,tx,34.00,-80.99,0.068,,,,3,us-fcc-lms,2026-12-28
+us-mj6w7,,,,90900,WLGI,38505,US-SC,Hemingway,tx,33.72,-79.33,50,,,,3,us-fcc-lms,2026-12-28
+us-0dann,,,,90900,WNBK,175985,US-SC,Whitmire,tx,34.50,-81.55,1.8,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,90900,W215CK,106546,US-SC,Winnsboro,tx,34.31,-81.03,0.01,,,,3,us-fcc-lms,2026-12-28
+us-k0fn0,,,,91100,WYFG,5132,US-SC,Gaffney,tx,35.12,-81.78,100,,,,3,us-fcc-lms,2026-12-28
+us-4bawk,,,,91100,WKER-FM,173439,US-SC,Mccormick,tx,33.74,-82.52,15.5,,,,3,us-fcc-lms,2026-12-28
+us-vrayx,,,,91100,WEBK,175269,US-SC,Society Hill,tx,34.54,-79.91,5.6,,,,3,us-fcc-lms,2026-12-28
+us-jw1vg,,,,91100,W216BJ,91735,US-SC,Wando,tx,32.82,-79.84,0.099,,,,3,us-fcc-lms,2026-12-28
+us-n7s26,,,,91300,WLTR,60984,US-SC,Columbia,tx,34.12,-80.94,22.4,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91500,W218BX,89261,US-SC,Bluffton,tx,32.24,-80.96,0.013,,,,3,us-fcc-lms,2026-12-28
+us-4gavf,,,,91500,WRFJ,175640,US-SC,Fort Mill,tx,35.00,-80.98,0.14,,,,3,us-fcc-lms,2026-12-28
+us-pf6yv,,,,91500,WTBI-FM,64496,US-SC,Greenville,tx,34.83,-82.45,9.5,,,,3,us-fcc-lms,2026-12-28
+us-3f919,,,,91500,WKCL,10340,US-SC,Ladson,tx,33.01,-80.09,100,,,,3,us-fcc-lms,2026-12-28
+us-sfetz,,,,91700,WLPG,9083,US-SC,Florence,tx,34.07,-79.68,20,,,,3,us-fcc-lms,2026-12-28
+us-4jwx0,,,,91700,W219CY,76023,US-SC,Irmo,tx,34.12,-80.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w1m9g,,,,91900,W220CN,91737,US-SC,Charleston,tx,32.82,-79.84,0.05,,,,3,us-fcc-lms,2026-12-28
+us-x56s4,,,,91900,WHRT-FM,173883,US-SC,Cokesbury,tx,34.36,-82.15,9,,,,3,us-fcc-lms,2026-12-28
+us-vhse2,,,,91900,WWOS-FM,171479,US-SC,St. George,tx,33.36,-80.68,6,,,,3,us-fcc-lms,2026-12-28
+us-axh31,,,,92100,W221CI,91551,US-SC,Goose Creek,tx,32.93,-80.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rj9ey,,,,92100,W221EK,203048,US-SC,Greenville,tx,35.24,-82.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y44cn,,,,92100,WGYT-LP,193955,US-SC,Greer,tx,34.96,-82.20,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ebjzs,,,,92100,WBHC-FM,25915,US-SC,Hampton,tx,32.84,-81.13,6,,,,3,us-fcc-lms,2026-12-28
+us-nk114,,,,92100,WCFJ,17765,US-SC,Irmo,tx,34.00,-81.03,1.2,,,,3,us-fcc-lms,2026-12-28
+us-cgvma,,,,92100,WMYB,27265,US-SC,Myrtle Beach,tx,33.48,-79.09,94,,,,3,us-fcc-lms,2026-12-28
+us-qgxh7,,,,92100,WXPS-LP,194738,US-SC,Spartanburg,tx,34.97,-81.93,0.039,,,,3,us-fcc-lms,2026-12-28
+us-b698y,,,,92100,W221EO,92500,US-SC,York,tx,35.00,-81.25,0.013,,,,3,us-fcc-lms,2026-12-28
+us-1g3ep,,,,92300,W222CV,147790,US-SC,Rock Hill,tx,34.91,-81.00,0.055,,,,3,us-fcc-lms,2026-12-28
+us-axkbz,,,,92300,W222BH,141978,US-SC,Sumter,tx,33.91,-80.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fnrcn,,,,92500,WESC-FM,4679,US-SC,Greenville,tx,35.22,-82.55,10,,,,3,us-fcc-lms,2026-12-28
+us-kb08n,,,,92500,W223BG,84553,US-SC,Lugoff,tx,34.17,-80.71,0.027,,,,3,us-fcc-lms,2026-12-28
+us-v0sab,,,,92500,WCKN,11651,US-SC,Moncks Corner,tx,32.92,-79.70,12.5,,,,3,us-fcc-lms,2026-12-28
+us-36r2p,,,,92700,WROP-LP,195583,US-SC,Columbia,tx,34.01,-81.04,0.1,,,,3,us-fcc-lms,2026-12-28
+us-679y6,,,,92700,WLFW,18656,US-SC,Johnston,tx,33.76,-81.85,1.8,,,,3,us-fcc-lms,2026-12-28
+us-1yj1s,,,,92700,W224DQ,200835,US-SC,Sumter,tx,33.93,-80.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qk1v9,,,,92900,WZLA-FM,60101,US-SC,Abbeville,tx,34.17,-82.33,6,,,,3,us-fcc-lms,2026-12-28
+us-6crfx,,,,92900,WEGX,16936,US-SC,Dillon,tx,34.37,-79.32,100,,,,3,us-fcc-lms,2026-12-28
+us-84na3,,,,92900,W225AZ,156233,US-SC,Greenville,tx,34.93,-82.40,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ycj4x,,,,92900,W225DB,201535,US-SC,Orangeburg,tx,33.50,-80.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,92900,W225AJ,138636,US-SC,Sandy,tx,32.87,-80.09,0.08,,,,3,us-fcc-lms,2026-12-28
+us-jf972,,,,92900,W238AW,142981,US-SC,West View,tx,34.86,-82.02,0.03,,,,3,us-fcc-lms,2026-12-28
+us-cnge6,,,,93100,WZMJ,12421,US-SC,Batesburg,tx,33.90,-81.41,2.1,,,,3,us-fcc-lms,2026-12-28
+us-bh5r8,,,,93300,WFOC-LP,195378,US-SC,Florence,tx,34.16,-79.80,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gv1tp,,,,93300,WWWZ,61278,US-SC,Summerville,tx,32.91,-79.92,50,,,,3,us-fcc-lms,2026-12-28
+us-axkbz,,,,93300,W227BI,141121,US-SC,Sumter,tx,33.95,-80.39,0.085,,,,3,us-fcc-lms,2026-12-28
+us-8qtgd,,,,93300,W227BK,156477,US-SC,Surfside Beach,tx,33.58,-79.02,0.027,,,,3,us-fcc-lms,2026-12-28
+us-48ad5,,,,93500,WDOG-FM,24620,US-SC,Allendale,tx,33.02,-81.33,6,,,,3,us-fcc-lms,2026-12-28
+us-54jmn,,,,93500,WARQ,58400,US-SC,Columbia,tx,34.03,-80.98,2.8,,,,3,us-fcc-lms,2026-12-28
+us-twavd,,,,93700,WOEZ,25206,US-SC,Burton,tx,32.42,-80.47,11,,,,3,us-fcc-lms,2026-12-28
+us-enjy6,,,,93700,WPGI,69835,US-SC,Georgetown,tx,33.44,-79.27,2.85,,,,3,us-fcc-lms,2026-12-28
+us-8st3q,,,,93700,WFBC-FM,34390,US-SC,Greenville,tx,35.11,-82.60,100,,,,3,us-fcc-lms,2026-12-28
+us-749d9,,,,93700,WSIM,55269,US-SC,Lamar,tx,34.20,-79.86,2.8,,,,3,us-fcc-lms,2026-12-28
+us-843bc,,,,93700,WOCS-LP,194463,US-SC,Orangeburg,tx,33.49,-80.86,0.046,,,,3,us-fcc-lms,2026-12-28
+us-1v3kd,,,,93900,W230AS,138752,US-SC,Cheraw,tx,34.68,-79.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ca89g,,,,93900,WGLD-FM,17485,US-SC,Conway,tx,33.84,-78.87,3.7,,,,3,us-fcc-lms,2026-12-28
+us-9y6e9,,,,93900,WSCZ,54576,US-SC,Winnsboro,tx,34.36,-80.86,8.9,,,,3,us-fcc-lms,2026-12-28
+us-bn0a1,,,,94100,WRZE,3121,US-SC,Kingstree,tx,33.67,-79.83,6,,,,3,us-fcc-lms,2026-12-28
+us-ajwpy,,,,94100,W231BX,155761,US-SC,Seneca,tx,34.69,-82.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tc712,,,,94100,W231BA,156208,US-SC,Spartanburg,tx,35.00,-82.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gaa4f,,,,94300,WUDE,83396,US-SC,Forest Acres,tx,34.00,-81.03,2.55,,,,3,us-fcc-lms,2026-12-28
+us-8gcj6,,,,94300,WSCC-FM,31939,US-SC,Goose Creek,tx,32.94,-79.80,25,,,,3,us-fcc-lms,2026-12-28
+us-svsz1,,,,94300,WCMG,72929,US-SC,Latta,tx,34.43,-79.50,0.085,,,,3,us-fcc-lms,2026-12-28
+us-r46yx,,,,94300,W232AX,50778,US-SC,Rock Hill,tx,34.92,-81.02,0.054,,,,3,us-fcc-lms,2026-12-28
+us-54hjq,,,,94500,W233AW,146391,US-SC,Beaufort,tx,32.40,-80.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bdg2y,,,,94500,WSPX,54503,US-SC,Bowman,tx,33.37,-80.73,3.5,,,,3,us-fcc-lms,2026-12-28
+us-j83gk,,,,94500,WKVG,73296,US-SC,Greenville,tx,34.94,-82.41,100,,,,3,us-fcc-lms,2026-12-28
+us-ypcn7,,,,94500,WTKN,34901,US-SC,Murrells Inlet,tx,33.55,-79.22,12,,,,3,us-fcc-lms,2026-12-28
+us-bg0ft,,,,94700,W234CV,152922,US-SC,Charleston,tx,32.82,-79.95,0.099,,,,3,us-fcc-lms,2026-12-28
+us-8dn63,,,,94700,WWBD,29140,US-SC,Sumter,tx,34.05,-80.21,8.1,,,,3,us-fcc-lms,2026-12-28
+us-9kwk9,,,,94700,WAAW,4094,US-SC,Williston,tx,33.40,-81.42,2.55,,,,3,us-fcc-lms,2026-12-28
+us-wa5gb,,,,94900,WVCO,57036,US-SC,Loris,tx,33.99,-78.77,11,,,,3,us-fcc-lms,2026-12-28
+us-rj9ey,,,,94900,W235BM,144201,US-SC,Mauldin,tx,34.93,-82.40,0.2,,,,3,us-fcc-lms,2026-12-28
+us-0g0vj,,,,94900,W235CH,142014,US-SC,St. Matthews,tx,34.00,-81.03,0.099,,,,3,us-fcc-lms,2026-12-28
+us-dvqsf,,,,95100,WSSX-FM,72378,US-SC,Charleston,tx,32.80,-79.84,13.2,,,,3,us-fcc-lms,2026-12-28
+us-ecfsp,,,,95100,W236CD,156298,US-SC,Seneca,tx,34.83,-82.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vesy8,,,,95300,WWOK-LP,131869,US-SC,Greenville,tx,34.94,-82.41,0.001,,,,3,us-fcc-lms,2026-12-28
+us-hhfk5,,,,95300,WFRK,183329,US-SC,Quinby,tx,34.23,-79.75,3.9,,,,3,us-fcc-lms,2026-12-28
+us-xza9y,,,,95300,WJTB-FM,24376,US-SC,South Congaree,tx,33.87,-81.11,6,,,,3,us-fcc-lms,2026-12-28
+us-bnpgy,,,,95500,W238CJ,138264,US-SC,Atlantic Beach,tx,33.84,-78.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fmgqn,,,,95500,W238CO,151739,US-SC,Charleston,tx,32.82,-79.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-th8c8,,,,95500,WKSX,762536,US-SC,Edgefield,tx,33.79,-81.97,4.4,,,,3,us-fcc-lms,2026-12-28
+us-57ca0,,,,95500,W238BI,156519,US-SC,Georgetown,tx,33.43,-79.27,0.027,,,,3,us-fcc-lms,2026-12-28
+us-v2jah,,,,95500,WNIR-LP,132071,US-SC,Newberry,tx,34.28,-81.62,0.058,,,,3,us-fcc-lms,2026-12-28
+us-2nt63,,,,95500,WLTE,170949,US-SC,Powdersville,tx,34.74,-82.52,6,,,,3,us-fcc-lms,2026-12-28
+us-2mr4y,,,,95500,WIBZ,55268,US-SC,Wedgefield,tx,33.85,-80.53,4.4,,,,3,us-fcc-lms,2026-12-28
+us-sahe7,,,,95700,W239DA,138263,US-SC,Columbia,tx,34.06,-80.98,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8st3q,,,,95900,W240EL,156087,US-SC,Anderson,tx,34.47,-82.63,0.22,,,,3,us-fcc-lms,2026-12-28
+us-mf624,,,,95900,WPLS-LP,132033,US-SC,Greenville,tx,34.92,-82.44,0.083,,,,3,us-fcc-lms,2026-12-28
+us-rn8gr,,,,95900,WMXZ,6634,US-SC,Isle Of Palms,tx,32.82,-80.00,50,,,,3,us-fcc-lms,2026-12-28
+us-618gf,,,,95900,W240BO,156218,US-SC,Woodruff,tx,34.76,-82.05,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ggj47,,,,96100,W241DJ,5187,US-SC,Columbia,tx,34.04,-81.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-842mq,,,,96100,WKZQ-FM,13890,US-SC,Forestbrook,tx,33.59,-79.05,8.5,,,,3,us-fcc-lms,2026-12-28
+us-ga7ny,,,,96100,W241DA,202863,US-SC,Hampton,tx,32.84,-81.13,0.025,,,,3,us-fcc-lms,2026-12-28
+us-k0gwe,,,,96100,W241CV,153405,US-SC,Hilton Head Island,tx,32.23,-80.85,0.099,,,,3,us-fcc-lms,2026-12-28
+us-r37yt,,,,96100,W241CT,201552,US-SC,Holly Hill,tx,33.34,-80.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kb08n,,,,96100,W241BI,76179,US-SC,Orangeburg,tx,33.47,-80.84,0.12,,,,3,us-fcc-lms,2026-12-28
+us-c2bmw,,,,96300,WKSP,46966,US-SC,Aiken,tx,33.71,-81.82,17.5,,,,3,us-fcc-lms,2026-12-28
+us-0r492,,,,96300,WOHM-LP,195374,US-SC,Charleston,tx,32.81,-79.95,0.025,,,,3,us-fcc-lms,2026-12-28
+us-4rbk1,,,,96300,W242CB,142029,US-SC,Florence,tx,34.20,-79.86,0.17,,,,3,us-fcc-lms,2026-12-28
+us-wymns,,,,96300,W242BX,156099,US-SC,Greenville,tx,34.93,-82.40,0.14,,,,3,us-fcc-lms,2026-12-28
+us-kb08n,,,,96300,W242AH,84628,US-SC,Sumter,tx,33.91,-80.34,0.17,,,,3,us-fcc-lms,2026-12-28
+us-ek4rn,,,,96500,W243EF,201590,US-SC,Bamberg-Denmark,tx,33.31,-81.08,0.25,,,,3,us-fcc-lms,2026-12-28
+us-17ts5,,,,96500,W243DU,156940,US-SC,Clinton,tx,34.45,-81.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zh6s1,,,,96500,WLRE-LP,131836,US-SC,Elloree,tx,33.49,-80.55,0.065,,,,3,us-fcc-lms,2026-12-28
+us-y3c7c,,,,96700,WLTY,4667,US-SC,Cayce,tx,33.99,-81.28,3.3,,,,3,us-fcc-lms,2026-12-28
+us-sfetz,,,,96700,W244AY,3238,US-SC,Myrtle Beach,tx,33.67,-78.90,0.027,,,,3,us-fcc-lms,2026-12-28
+us-etyz7,,,,96700,WSEJ-LP,192850,US-SC,Spartanburg,tx,34.95,-81.93,0.078,,,,3,us-fcc-lms,2026-12-28
+us-rwm2f,,,,96700,WJNA,84470,US-SC,Westminster,tx,34.53,-82.92,17,,,,3,us-fcc-lms,2026-12-28
+us-yn888,,,,96900,WIWF,60039,US-SC,Charleston,tx,32.92,-79.70,100,,,,3,us-fcc-lms,2026-12-28
+us-s1bry,,,,96900,W245CH,137994,US-SC,Travelers Rest,tx,34.94,-82.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nzdz2,,,,97100,WPCX-LP,131284,US-SC,Clinton,tx,34.47,-81.87,0.056,,,,3,us-fcc-lms,2026-12-28
+us-tcgcy,,,,97100,W246AW,138949,US-SC,Florence,tx,34.20,-79.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,97100,W246AS,141241,US-SC,Olympia,tx,34.01,-81.01,0.013,,,,3,us-fcc-lms,2026-12-28
+us-rsz93,,,,97100,W246BX,142004,US-SC,Orangeburg,tx,33.44,-80.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8st3q,,,,97100,W246CV,151679,US-SC,Spartanburg,tx,34.98,-81.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k0fn0,,,,97300,W247BR,76181,US-SC,Anderson,tx,34.51,-82.65,0.08,,,,3,us-fcc-lms,2026-12-28
+us-4zt9b,,,,97300,W247AB,29263,US-SC,Greenville,tx,34.85,-82.40,0.019,,,,3,us-fcc-lms,2026-12-28
+us-nqh45,,,,97300,WZVZ-LP,197459,US-SC,Six Mile,tx,34.83,-82.80,0.002,,,,3,us-fcc-lms,2026-12-28
+us-995cn,,,,97500,WCOS-FM,71290,US-SC,Columbia,tx,34.14,-81.06,100,,,,3,us-fcc-lms,2026-12-28
+us-0m1ac,,,,97500,W248DD,202596,US-SC,Cowpens,tx,34.89,-81.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-77vw7,,,,97700,WVFF-LP,788205,US-SC,Cottageville,tx,32.96,-80.45,0.033,,,,3,us-fcc-lms,2026-12-28
+us-c8cy1,,,,97700,WWXM,12181,US-SC,Garden City,tx,33.60,-79.05,100,,,,3,us-fcc-lms,2026-12-28
+us-m08qy,,,,97700,W249DL,156091,US-SC,Greenville,tx,34.93,-82.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-d3q4x,,,,97700,WHZK-LP,131832,US-SC,Greenwood,tx,34.19,-82.15,0.036,,,,3,us-fcc-lms,2026-12-28
+us-feq8x,,,,97900,WIIZ,15307,US-SC,Blackville,tx,33.11,-81.39,50,,,,3,us-fcc-lms,2026-12-28
+us-zv5bn,,,,97900,W250BJ,158024,US-SC,Florence,tx,34.23,-79.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7bc23,,,,98100,WYBB,36139,US-SC,Folly Beach,tx,32.82,-79.84,33,,,,3,us-fcc-lms,2026-12-28
+us-51mme,,,,98100,WXNE-LP,194778,US-SC,Pontiac,tx,34.13,-80.88,0.025,,,,3,us-fcc-lms,2026-12-28
+us-gaxqa,,,,98100,WHZT,5971,US-SC,Williamston,tx,34.69,-82.99,100,,,,3,us-fcc-lms,2026-12-28
+us-p89ag,,,,98300,WHHD,24148,US-SC,Clearwater,tx,33.51,-82.08,6.2,,,,3,us-fcc-lms,2026-12-28
+us-rz5n6,,,,98300,W252BL,139657,US-SC,Mullins,tx,34.19,-79.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g02qd,,,,98300,W252DQ,156546,US-SC,Spartanburg,tx,34.97,-81.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zrjtc,,,,98300,WLJI,63707,US-SC,Summerton,tx,33.72,-80.35,16,,,,3,us-fcc-lms,2026-12-28
+us-n7qsq,,,,98500,W253BG,156113,US-SC,Arial,tx,34.93,-82.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gxdjw,,,,98500,W253BW,151544,US-SC,Charleston,tx,32.82,-79.95,0.145,,,,3,us-fcc-lms,2026-12-28
+us-h4cfx,,,,98500,W253BL,156229,US-SC,Greenwood,tx,34.21,-82.15,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5sgzs,,,,98500,WBZF,26327,US-SC,Hartsville,tx,34.47,-80.10,6,,,,3,us-fcc-lms,2026-12-28
+us-s570z,,,,98500,WOMG,37200,US-SC,Lexington,tx,33.90,-81.22,6,,,,3,us-fcc-lms,2026-12-28
+us-ycvmd,,,,98500,WDAI,59490,US-SC,Pawleys Island,tx,33.52,-79.07,6.1,,,,3,us-fcc-lms,2026-12-28
+us-nxt5q,,,,98500,W278BE,155823,US-SC,Union,tx,34.76,-81.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qjzdy,,,,98700,WYKZ,67680,US-SC,Beaufort,tx,32.33,-80.94,100,,,,3,us-fcc-lms,2026-12-28
+us-m8pc4,,,,98700,W254DQ,201670,US-SC,Camden,tx,34.22,-80.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w13f9,,,,98700,W254DG,201295,US-SC,Scranton,tx,33.91,-79.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w3db1,,,,98900,W255DR,142008,US-SC,Columbia,tx,33.96,-81.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ymmcq,,,,98900,W255BZ,147982,US-SC,Conway,tx,33.85,-79.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8gfbp,,,,98900,WVOY-LP,131885,US-SC,Jefferson,tx,34.68,-80.38,0.058,,,,3,us-fcc-lms,2026-12-28
+us-c4y6g,,,,98900,WTMZ-FM,24201,US-SC,Mcclellanville,tx,33.19,-79.56,50,,,,3,us-fcc-lms,2026-12-28
+us-xbber,,,,98900,WYRD-FM,66400,US-SC,Spartanburg,tx,35.17,-82.29,50,,,,3,us-fcc-lms,2026-12-28
+us-e7dpn,,,,99100,WHBJ,184539,US-SC,Barnwell,tx,33.42,-81.30,25,,,,3,us-fcc-lms,2026-12-28
+us-mwhxa,,,,99100,W256CB,154709,US-SC,Beaufort,tx,32.39,-80.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-45ep3,,,,99100,WXNW-LP,194785,US-SC,Seven Oaks,tx,34.13,-81.23,0.049,,,,3,us-fcc-lms,2026-12-28
+us-saxey,,,,99300,W257BQ,149563,US-SC,Charleston,tx,32.82,-80.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0nd6a,,,,99300,WMXG,10764,US-SC,Chester,tx,34.79,-81.27,7.7,,,,3,us-fcc-lms,2026-12-28
+us-rxqvg,,,,99300,WXRY-LP,131722,US-SC,Columbia,tx,34.00,-81.03,0.018,,,,3,us-fcc-lms,2026-12-28
+us-eja4j,,,,99300,WWKT-FM,15836,US-SC,Kingstree,tx,33.70,-79.96,11,,,,3,us-fcc-lms,2026-12-28
+us-r877n,,,,99500,WKXC-FM,24147,US-SC,Aiken,tx,33.74,-81.82,24,,,,3,us-fcc-lms,2026-12-28
+us-e5bwc,,,,99500,WQAT-LP,196290,US-SC,Belton,tx,34.51,-82.55,0.1,,,,3,us-fcc-lms,2026-12-28
+us-x9w3f,,,,99500,W258DL,201290,US-SC,Camden,tx,34.22,-80.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tmpbd,,,,99500,W258CB,156241,US-SC,Greenville,tx,34.93,-82.40,0.22,,,,3,us-fcc-lms,2026-12-28
+us-nxc3k,,,,99500,WRNN-FM,53949,US-SC,Socastee,tx,33.72,-78.90,21.5,,,,3,us-fcc-lms,2026-12-28
+us-bfmd9,,,,99700,W259CL,142011,US-SC,Columbia,tx,34.00,-81.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-asq6k,,,,99700,WMSZ-LP,778310,US-SC,Hartsville,tx,34.33,-80.09,0.1,,,,3,us-fcc-lms,2026-12-28
+us-saxey,,,,99700,WXST,3969,US-SC,Hollywood,tx,32.42,-80.47,70,,,,3,us-fcc-lms,2026-12-28
+us-d2587,,,,99900,WEHF-LP,196399,US-SC,Bennettsville,tx,34.60,-79.69,0.1,,,,3,us-fcc-lms,2026-12-28
+us-d1tek,,,,99900,W260AK,81201,US-SC,Georgetown,tx,33.43,-79.27,0.055,,,,3,us-fcc-lms,2026-12-28
+us-5bs1v,,,,99900,WUCC,189539,US-SC,Williston,tx,33.39,-81.39,3.1,,,,3,us-fcc-lms,2026-12-28
+us-69y0k,,,,100100,W261DG,141216,US-SC,Charleston,tx,32.82,-80.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-eff7k,,,,100100,WWFN-FM,21745,US-SC,Lake City,tx,33.98,-79.81,3.3,,,,3,us-fcc-lms,2026-12-28
+us-5y9ka,,,,100100,W261CY,151847,US-SC,Rock Hill,tx,34.91,-81.00,0.085,,,,3,us-fcc-lms,2026-12-28
+us-w758y,,,,100100,WXBT,13589,US-SC,West Columbia,tx,33.99,-81.04,5.9,,,,3,us-fcc-lms,2026-12-28
+us-8efps,,,,100300,WSEA,3221,US-SC,Atlantic Beach,tx,33.78,-78.88,12,,,,3,us-fcc-lms,2026-12-28
+us-srmjc,,,,100300,WORG,11643,US-SC,Elloree,tx,33.37,-80.67,25,,,,3,us-fcc-lms,2026-12-28
+us-xpmbn,,,,100500,WALC,72377,US-SC,Charleston,tx,32.70,-79.93,13.5,,,,3,us-fcc-lms,2026-12-28
+us-xqgj7,,,,100500,WSSL-FM,59819,US-SC,Gray Court,tx,34.57,-82.11,98,,,,3,us-fcc-lms,2026-12-28
+us-cyyqn,,,,100500,WQPD,11653,US-SC,Marion,tx,34.39,-79.59,25,,,,3,us-fcc-lms,2026-12-28
+us-hem7n,,,,100700,WYEZ,23898,US-SC,Andrews,tx,33.41,-79.45,3.1,,,,3,us-fcc-lms,2026-12-28
+us-0t4h7,,,,100700,WKWQ-LP,194454,US-SC,Beaufort,tx,32.44,-80.71,0.1,,,,3,us-fcc-lms,2026-12-28
+us-e7r9m,,,,100700,W264DF,138354,US-SC,Columbia,tx,34.04,-81.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qaae1,,,,100900,WAYA-FM,25374,US-SC,Ridgeville,tx,33.07,-80.20,13,,,,3,us-fcc-lms,2026-12-28
+us-ksj2k,,,,101100,WROQ,318,US-SC,Anderson,tx,34.65,-82.27,25,,,,3,us-fcc-lms,2026-12-28
+us-3hd65,,,,101100,W266DG,200307,US-SC,Georgetown,tx,33.43,-79.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hzw5y,,,,101100,WLVH,31094,US-SC,Hardeeville,tx,32.05,-81.24,8,,,,3,us-fcc-lms,2026-12-28
+us-xm69e,,,,101300,W267BK,149547,US-SC,Mount Pleasant,tx,32.82,-79.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-66n5w,,,,101300,WWDM,58398,US-SC,Sumter,tx,34.05,-80.68,100,,,,3,us-fcc-lms,2026-12-28
+us-0mfx8,,,,101500,WRTH-LP,192101,US-SC,Greenville,tx,34.85,-82.32,0.025,,,,3,us-fcc-lms,2026-12-28
+us-ky4cj,,,,101500,WXMB-LP,195045,US-SC,Myrtle Beach,tx,33.72,-78.90,0.012,,,,3,us-fcc-lms,2026-12-28
+us-3hsbn,,,,101500,W268AS,138261,US-SC,North Augusta,tx,33.57,-81.92,0.01,,,,3,us-fcc-lms,2026-12-28
+us-sgwzd,,,,101500,W268DM,200549,US-SC,Rock Hill,tx,34.95,-81.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ap8eq,,,,101700,WRQP-LP,195815,US-SC,Bennettsville,tx,34.65,-79.66,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6sb9e,,,,101700,W269DU,146223,US-SC,Columbia,tx,34.07,-81.07,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3ewm9,,,,101700,WAVF,24776,US-SC,Hanahan,tx,32.82,-79.84,100,,,,3,us-fcc-lms,2026-12-28
+us-hy1ce,,,,101700,W269DW,202623,US-SC,Newberry,tx,34.29,-81.62,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vw3e3,,,,101700,WGOG,2462,US-SC,Walhalla,tx,34.69,-82.99,0.72,,,,3,us-fcc-lms,2026-12-28
+us-mwdnk,,,,101700,W269DM,201639,US-SC,Woodruff,tx,34.76,-82.05,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nmdm1,,,,101900,W270BZ,83075,US-SC,Conway,tx,33.85,-79.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-536rq,,,,102100,W271CP,150982,US-SC,Charleston,tx,32.82,-79.95,0.145,,,,3,us-fcc-lms,2026-12-28
+us-gxc8v,,,,102100,W271BS,156073,US-SC,Greenville,tx,34.94,-82.41,0.099,,,,3,us-fcc-lms,2026-12-28
+us-pzsfb,,,,102100,WMXT,51420,US-SC,Pamplico,tx,33.87,-79.76,0.394,,,,3,us-fcc-lms,2026-12-28
+us-mm1py,,,,102100,W271AJ,156081,US-SC,Seneca,tx,34.71,-82.99,0.027,,,,3,us-fcc-lms,2026-12-28
+us-hfffj,,,,102300,WBSC-LP,195457,US-SC,Bamberg,tx,33.30,-81.04,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bnpgy,,,,102300,W272CV,148009,US-SC,Myrtle Beach,tx,33.78,-78.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vkdw0,,,,102300,WGSP-FM,57452,US-SC,Pageland,tx,34.76,-80.26,2.55,,,,3,us-fcc-lms,2026-12-28
+us-6kzjz,,,,102300,WFOX,19471,US-SC,St. Andrews,tx,34.10,-81.08,6,,,,3,us-fcc-lms,2026-12-28
+us-4zmd5,,,,102300,WTPJ-LP,196923,US-SC,York,tx,35.00,-81.25,0.027,,,,3,us-fcc-lms,2026-12-28
+us-ychg6,,,,102500,WXLY,34163,US-SC,North Charleston,tx,32.82,-79.84,25,,,,3,us-fcc-lms,2026-12-28
+us-33x21,,,,102700,WPUB-FM,34295,US-SC,Camden,tx,34.23,-80.68,6,,,,3,us-fcc-lms,2026-12-28
+us-gj8vk,,,,102700,WOPA-LP,197377,US-SC,Clio,tx,34.57,-79.55,0.1,,,,3,us-fcc-lms,2026-12-28
+us-80e8x,,,,102700,W274CC,201237,US-SC,Greenwood,tx,34.16,-82.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-syaec,,,,102900,WRHG-LP,194428,US-SC,Charleston,tx,32.87,-79.98,0.1,,,,3,us-fcc-lms,2026-12-28
+us-4085j,,,,102900,W275BJ,138758,US-SC,Greenville,tx,34.94,-82.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w3db1,,,,102900,WQKI-FM,6484,US-SC,Orangeburg,tx,33.44,-80.80,4,,,,3,us-fcc-lms,2026-12-28
+us-zmzsb,,,,102900,WZTF,3115,US-SC,Scranton,tx,33.92,-79.74,2.9,,,,3,us-fcc-lms,2026-12-28
+us-kn93t,,,,103100,WLXC,54794,US-SC,Columbia,tx,34.05,-81.00,6,,,,3,us-fcc-lms,2026-12-28
+us-gf0tn,,,,103100,WHQA,21830,US-SC,Honea Path,tx,34.40,-82.50,6,,,,3,us-fcc-lms,2026-12-28
+us-d7tfd,,,,103100,WVSC,49910,US-SC,Port Royal,tx,32.23,-80.85,8.4,,,,3,us-fcc-lms,2026-12-28
+us-4vq6v,,,,103100,WSYN,46964,US-SC,Surfside Beach,tx,33.72,-78.87,8,,,,3,us-fcc-lms,2026-12-28
+us-rb0fg,,,,103300,W277DC,138324,US-SC,Batesburg,tx,33.88,-81.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zjgtk,,,,103300,WJMX-FM,3114,US-SC,Cheraw,tx,34.52,-80.01,50,,,,3,us-fcc-lms,2026-12-28
+us-38jct,,,,103300,WLTS,73241,US-SC,Greer,tx,35.00,-82.14,2.7,,,,3,us-fcc-lms,2026-12-28
+us-w8tbg,,,,103500,WEZL,2441,US-SC,Charleston,tx,32.82,-79.84,100,,,,3,us-fcc-lms,2026-12-28
+us-enyef,,,,103500,W278CY,202554,US-SC,Columbia,tx,34.04,-81.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x082m,,,,103500,WZSN,68852,US-SC,Greenwood,tx,34.16,-82.19,25,,,,3,us-fcc-lms,2026-12-28
+us-ec1m4,,,,103500,W278DF,202622,US-SC,North Myrtle Beach,tx,33.84,-78.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bnpgy,,,,103700,W279EI,88011,US-SC,Conway,tx,33.85,-79.06,0.175,,,,3,us-fcc-lms,2026-12-28
+us-h8075,,,,103700,W247BN,155946,US-SC,Kingstree,tx,33.90,-80.00,0.18,,,,3,us-fcc-lms,2026-12-28
+us-abjbf,,,,103900,WTYB,14069,US-SC,Bluffton,tx,32.01,-80.85,7.2,,,,3,us-fcc-lms,2026-12-28
+us-q92aq,,,,103900,WSHP-FM,73239,US-SC,Easley,tx,34.79,-82.59,25,,,,3,us-fcc-lms,2026-12-28
+us-3xfe2,,,,103900,W280EX,156747,US-SC,North Charleston,tx,32.93,-80.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v9p56,,,,103900,WHXT,50522,US-SC,Orangeburg,tx,33.81,-81.03,9.2,,,,3,us-fcc-lms,2026-12-28
+us-bsem5,,,,104100,W281BE,153412,US-SC,Fort Mill,tx,34.88,-80.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c4sdz,,,,104100,W281BX,200823,US-SC,Laurens,tx,34.50,-82.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pfxww,,,,104100,WYAV,36947,US-SC,Myrtle Beach,tx,33.72,-78.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mm1py,,,,104100,WHRZ-LP,131757,US-SC,Spartanburg,tx,34.95,-81.93,0.047,,,,3,us-fcc-lms,2026-12-28
+us-fvh0s,,,,104300,W282CL,200035,US-SC,Easley,tx,34.84,-82.64,0.095,,,,3,us-fcc-lms,2026-12-28
+us-cksr6,,,,104300,W282AX,156310,US-SC,Gaffney,tx,35.09,-81.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x8133,,,,104300,WCGF-LP,197418,US-SC,Greer,tx,34.94,-82.23,0.045,,,,3,us-fcc-lms,2026-12-28
+us-v8cxw,,,,104300,WFOX-LP,196993,US-SC,Sandy Springs,tx,34.59,-82.75,0.037,,,,3,us-fcc-lms,2026-12-28
+us-h32s3,,,,104500,W283CY,200288,US-SC,Chester,tx,34.70,-81.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vz1xq,,,,104500,W283AB,3116,US-SC,Florence,tx,34.20,-79.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ngbsw,,,,104500,WMXP-LP,132472,US-SC,Greenville,tx,34.90,-82.41,0.1,,,,3,us-fcc-lms,2026-12-28
+us-8st3q,,,,104500,W283CG,156119,US-SC,Inman,tx,34.98,-81.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-f0qaj,,,,104500,WRFQ,38901,US-SC,Mount Pleasant,tx,32.82,-79.84,25,,,,3,us-fcc-lms,2026-12-28
+us-6n4av,,,,104500,WYCJ-LP,131927,US-SC,Simpsonville,tx,34.76,-82.21,0.045,,,,3,us-fcc-lms,2026-12-28
+us-r0sdb,,,,104700,W284CZ,141680,US-SC,Anderson,tx,34.53,-82.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ct8tr,,,,104700,WNOK,19472,US-SC,Columbia,tx,34.15,-80.91,90,,,,3,us-fcc-lms,2026-12-28
+us-g3f4b,,,,104900,W285FJ,150411,US-SC,Aiken,tx,33.55,-81.70,0.092,,,,3,us-fcc-lms,2026-12-28
+us-rgehd,,,,104900,W285DV,153420,US-SC,Charleston,tx,32.82,-79.84,0.099,,,,3,us-fcc-lms,2026-12-28
+us-vvt96,,,,104900,WROO,25240,US-SC,Mauldin,tx,34.92,-82.40,2.3,,,,3,us-fcc-lms,2026-12-28
+us-bk6d8,,,,104900,WLHH,40705,US-SC,Ridgeland,tx,32.23,-80.85,0.48,,,,3,us-fcc-lms,2026-12-28
+us-4t34j,,,,105100,W286DD,200692,US-SC,Anderson,tx,34.53,-82.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ychg6,,,,105100,W286AY,150415,US-SC,Charleston,tx,32.97,-80.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b7egj,,,,105100,W286CT,147585,US-SC,Columbia,tx,34.00,-81.03,0.099,,,,3,us-fcc-lms,2026-12-28
+us-12z63,,,,105100,WPDT,66643,US-SC,Coward,tx,33.92,-79.87,9,,,,3,us-fcc-lms,2026-12-28
+us-et995,,,,105100,WGFJ,84438,US-SC,Cross Hill,tx,34.20,-81.91,3.6,,,,3,us-fcc-lms,2026-12-28
+us-cq1g6,,,,105300,WGFG,6485,US-SC,Branchville,tx,33.43,-80.91,12.5,,,,3,us-fcc-lms,2026-12-28
+us-jhqf3,,,,105300,WOSF,23006,US-SC,Gaffney,tx,35.42,-81.78,51,,,,3,us-fcc-lms,2026-12-28
+us-9ggfa,,,,105300,W287DF,201562,US-SC,Greer,tx,34.93,-82.26,0.08,,,,3,us-fcc-lms,2026-12-28
+us-exq5w,,,,105500,WCCP-FM,24481,US-SC,Clemson,tx,34.64,-82.71,20,,,,3,us-fcc-lms,2026-12-28
+us-fs749,,,,105500,W288CX,139935,US-SC,Columbia,tx,34.04,-81.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dtwkh,,,,105500,WDAR-FM,3120,US-SC,Darlington,tx,34.34,-80.02,17,,,,3,us-fcc-lms,2026-12-28
+us-chffb,,,,105500,WCOO,50729,US-SC,Kiawah Island,tx,32.82,-79.84,28,,,,3,us-fcc-lms,2026-12-28
+us-fhej3,,,,105500,W288DK,153336,US-SC,Myrtle Beach,tx,33.72,-78.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wrc4h,,,,105700,WGEO-LP,131456,US-SC,Georgetown,tx,33.37,-79.29,0.1,,,,3,us-fcc-lms,2026-12-28
+us-h4whv,,,,105700,W289BS,156110,US-SC,Spartanburg,tx,35.02,-82.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vz1xq,,,,105900,W290CD,3117,US-SC,Darlington,tx,34.32,-79.89,0.145,,,,3,us-fcc-lms,2026-12-28
+us-r4rtc,,,,105900,W290BW,156090,US-SC,Greenville,tx,34.93,-82.40,0.099,,,,3,us-fcc-lms,2026-12-28
+us-g08t6,,,,105900,WEZV,49986,US-SC,North Myrtle Beach,tx,33.83,-78.76,17,,,,3,us-fcc-lms,2026-12-28
+us-nhmde,,,,105900,WTUA,23895,US-SC,St. Stephen,tx,33.36,-80.14,25,,,,3,us-fcc-lms,2026-12-28
+us-0bz8d,,,,105900,W290AY,141983,US-SC,Sumter,tx,33.91,-80.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c1h30,,,,106100,WFXH-FM,48367,US-SC,Hilton Head Island,tx,32.19,-80.75,25,,,,3,us-fcc-lms,2026-12-28
+us-zcpyg,,,,106100,WOBS-LP,196134,US-SC,"Orangeburg, Sc",tx,33.50,-80.84,0.061,,,,3,us-fcc-lms,2026-12-28
+us-gqnrd,,,,106300,W292EU,142880,US-SC,Columbia,tx,34.04,-81.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6sfv5,,,,106300,WYNN-FM,22049,US-SC,Florence,tx,34.23,-79.78,0.394,,,,3,us-fcc-lms,2026-12-28
+us-4ee4e,,,,106300,WJNI,66798,US-SC,Ladson,tx,32.93,-80.10,6,,,,3,us-fcc-lms,2026-12-28
+us-m1b86,,,,106300,WSPA-FM,53623,US-SC,Simpsonville,tx,34.84,-82.17,25,,,,3,us-fcc-lms,2026-12-28
+us-abhgk,,,,106500,WLFF,63932,US-SC,Georgetown,tx,33.44,-79.14,50,,,,3,us-fcc-lms,2026-12-28
+us-vkwsa,,,,106500,W293BZ,138733,US-SC,Hilton Head,tx,32.23,-80.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nvg5w,,,,106700,W294CJ,201559,US-SC,Charleston,tx,32.77,-80.02,0.099,,,,3,us-fcc-lms,2026-12-28
+us-94kgg,,,,106700,W294CW,202481,US-SC,Loris,tx,33.85,-78.72,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4mckn,,,,106700,WTCB,54791,US-SC,Orangeburg,tx,33.78,-80.92,100,,,,3,us-fcc-lms,2026-12-28
+us-xayzp,,,,106900,WUBB,16844,US-SC,Bluffton,tx,32.15,-80.97,100,,,,3,us-fcc-lms,2026-12-28
+us-6f6c8,,,,106900,WFSC-LP,196834,US-SC,Florence,tx,34.24,-79.79,0.03,,,,3,us-fcc-lms,2026-12-28
+us-ggy7t,,,,107100,WRXZ,66138,US-SC,Briarcliff Acres,tx,33.94,-78.96,50,,,,3,us-fcc-lms,2026-12-28
+us-mt89f,,,,107100,W296EI,138369,US-SC,Columbia,tx,33.90,-81.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-055vd,,,,107100,WRHM,50776,US-SC,Lancaster,tx,34.80,-80.80,2.4,,,,3,us-fcc-lms,2026-12-28
+us-tc712,,,,107300,WJMZ-FM,1303,US-SC,Anderson,tx,34.70,-82.61,100,,,,3,us-fcc-lms,2026-12-28
+us-z5ebz,,,,107300,WVSZ,14911,US-SC,Chesterfield,tx,34.74,-80.09,4.5,,,,3,us-fcc-lms,2026-12-28
+us-00wa2,,,,107300,WMGL,61592,US-SC,Ravenel,tx,32.91,-79.92,50,,,,3,us-fcc-lms,2026-12-28
+us-a3kkr,,,,107500,WNKT,38900,US-SC,Eastover,tx,33.82,-80.64,40,,,,3,us-fcc-lms,2026-12-28
+us-ztwa0,,,,107500,W298BI,142034,US-SC,Florence,tx,34.20,-79.86,0.16,,,,3,us-fcc-lms,2026-12-28
+us-d1mjj,,,,107500,W298CO,200306,US-SC,Georgetown,tx,33.43,-79.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-q5bvz,,,,107700,W299BK,150122,US-SC,Anderson,tx,34.53,-82.69,0.189,,,,3,us-fcc-lms,2026-12-28
+us-2vnzz,,,,107700,W299BO,156292,US-SC,Berea,tx,34.93,-82.40,0.01,,,,3,us-fcc-lms,2026-12-28
+us-q76pp,,,,107700,W299CY,202463,US-SC,Charleston,tx,32.82,-80.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sfqs1,,,,107700,WGWY-LP,192849,US-SC,Greenville,tx,34.76,-82.30,0.1,,,,3,us-fcc-lms,2026-12-28
+us-2rmg8,,,,107900,WGTR,3118,US-SC,Bucksport,tx,33.60,-79.05,20,,,,3,us-fcc-lms,2026-12-28
+us-5b7he,,,,107900,WLXM-LP,131555,US-SC,Lexington,tx,33.99,-81.25,0.018,,,,3,us-fcc-lms,2026-12-28
+us-0rg9k,,,,107900,WXRU-LP,194855,US-SC,Piedmont,tx,34.73,-82.47,0.1,,,,3,us-fcc-lms,2026-12-28
+us-vdjvh,,,,107900,WRWN,72387,US-SC,Port Royal,tx,32.23,-80.85,24,,,,3,us-fcc-lms,2026-12-28
+us-rkc9e,,,,107900,WFBS-LP,194314,US-SC,Salem,tx,34.84,-82.92,0.016,,,,3,us-fcc-lms,2026-12-28

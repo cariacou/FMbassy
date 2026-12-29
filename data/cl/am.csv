@@ -1,0 +1,142 @@
+station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+cl-h1eg4,540,CB-054,,CL-RM,Melipilla,tx,-33.66,-71.26,1,,,,3,cl-subtel,2026-12-28
+cl-bvmy1,550,CD-055,,CL-AR,Angol,,,,1,,,,3,cl-subtel,2026-12-28
+cl-5s4c2,550,CC-055,,CL-BI,Penco,tx,-36.78,-73.15,2,,,,3,cl-subtel,2026-12-28
+cl-kwted,570,CB-057,,CL-RM,Santiago,tx,-33.58,-70.8,50,,,,3,cl-subtel,2026-12-28
+cl-tmmeh,590,CC-059,,CL-BI,Concepcion,tx,-36.81,-73.04,1,,,,3,cl-subtel,2026-12-28
+cl-dz4f6,590,CD-059,,CL-MA,Punta Arenas,tx,-52.91,-71.03,10,,,,3,cl-subtel,2026-12-28
+cl-ee0ze,600,CD-060,,CL-LL,Osorno,tx,-40.61,-73.19,0.5,,,,3,cl-subtel,2026-12-28
+cl-n464w,600,CB-060,,CL-RM,Santiago,tx,-33.33,-70.75,10,,,,3,cl-subtel,2026-12-28
+cl-vn3cv,610,CD-061,,CL-AI,Puerto Aysen,,,,1,,,,3,cl-subtel,2026-12-28
+cl-tpprv,620,CC-062,,CL-BI,Concepcion,tx,-36.78,-73.15,10,,,,3,cl-subtel,2026-12-28
+cl-10ptz,620,CA-062,,CL-CO,Ovalle,tx,-30.6,-71.22,1,,,,3,cl-subtel,2026-12-28
+cl-tzbc1,630,CB-063,,CL-VS,Valparaiso,tx,-33.07,-71.62,10,,,,3,cl-subtel,2026-12-28
+cl-3px6t,640,CC-064,,CL-ML,Curico,,,,0.25,,,,3,cl-subtel,2026-12-28
+cl-fgsn8,640,CD-064,,CL-AR,Temuco,tx,-38.69,-72.67,10,,,,3,cl-subtel,2026-12-28
+cl-10ffj,660,CB-066,,CL-RM,Santiago,tx,-33.33,-70.74,50,,,,3,cl-subtel,2026-12-28
+cl-fgsn8,680,CC-068,,CL-BI,Concepcion,tx,-36.78,-73.15,10,,,,3,cl-subtel,2026-12-28
+cl-a1pym,690,CB-069,,CL-RM,Santiago,tx,-33.52,-70.55,10,,,,3,cl-subtel,2026-12-28
+cl-dzzsh,700,CD-070A,,CL-MA,Punta Arenas,,,,5,,,,3,cl-subtel,2026-12-28
+cl-9865c,720,CC-072,,CL-BI,Concepcion,tx,-36.83,-73.15,1,,,,3,cl-subtel,2026-12-28
+cl-3px6t,720,CA-072,,CL-TA,Iquique,,,,1,,,,3,cl-subtel,2026-12-28
+cl-08axh,730,CD-073,,CL-BI,Los Angeles,tx,-37.5,-72.38,1,,,,3,cl-subtel,2026-12-28
+cl-fgsn8,730,CB-073,,CL-VS,Valparaiso,tx,-33.08,-71.62,10,,,,3,cl-subtel,2026-12-28
+cl-fgsn8,760,CB-076,,CL-RM,Santiago,tx,-33.34,-70.75,50,,,,3,cl-subtel,2026-12-28
+cl-wbx09,780,CD-078,,CL-LL,Osorno,tx,-40.5,-73.18,10,,,,3,cl-subtel,2026-12-28
+cl-akh19,800,CB-080,,CL-VS,Viña del Mar,tx,-33.06,-71.64,5,,,,3,cl-subtel,2026-12-28
+cl-gpaqs,820,CA-082A,,CL-CO,La Serena,tx,-29.87,-71.22,10,,,,3,cl-subtel,2026-12-28
+cl-97b48,820,CD-082,,CL-LR,La Union,tx,-40.27,-73.07,1,,,,3,cl-subtel,2026-12-28
+cl-b8j8r,820,CC-082,,CL-BI,Talcahuano,tx,-36.79,-73.16,1,,,,3,cl-subtel,2026-12-28
+cl-fq6nf,840,CD-084,,CL-AI,Coyhaique,tx,-45.53,-72.11,10,,,,3,cl-subtel,2026-12-28
+cl-gpx86,840,CB-084,,CL-VS,Valparaiso,tx,-33.08,-71.62,10,,,,3,cl-subtel,2026-12-28
+cl-zwfm8,860,CC-086,,CL-BI,Concepcion,tx,-36.81,-73.04,10,,,,3,cl-subtel,2026-12-28
+cl-jmvsr,880,CB-088,,CL-RM,Santiago,tx,-33.33,-70.75,10,,,,3,cl-subtel,2026-12-28
+cl-65d9z,890,CC-089,,CL-BI,Concepcion,tx,-36.83,-73.15,1,,,,3,cl-subtel,2026-12-28
+cl-wbx12,890,CD-089,,CL-MA,Punta Arenas,tx,-53.16,-70.91,10,,,,3,cl-subtel,2026-12-28
+cl-34gm9,900,CC-090,,CL-NB,Chillan,tx,-36.67,-72.13,1,,,,3,cl-subtel,2026-12-28
+cl-jxh24,900,CD-090,,CL-LL,Osorno,tx,-40.52,-73.21,1,,,,3,cl-subtel,2026-12-28
+cl-ard2c,900,CB-090,,CL-VS,Valparaiso,tx,-33.07,-71.62,1,,,,3,cl-subtel,2026-12-28
+cl-a3fms,910,CC-091,,CL-ML,Talca,tx,-35.48,-71.74,1,,,,3,cl-subtel,2026-12-28
+cl-6qv0k,920,CD-092,,CL-AR,Temuco,tx,-38.77,-72.61,1,,,,3,cl-subtel,2026-12-28
+cl-m7k0n,930,CD-093,,CL-LL,Puerto Montt,tx,-41.46,-73.02,10,,,,3,cl-subtel,2026-12-28
+cl-mpjdm,930,CB-093,,CL-RM,Santiago,tx,-33.33,-70.75,10,,,,3,cl-subtel,2026-12-28
+cl-gyyjk,940,CD-094,,CL-AR,Temuco,,,,0.25,,,,3,cl-subtel,2026-12-28
+cl-3me4p,940,CB-094,,CL-VS,Valparaiso,tx,-33.07,-71.63,1,,,,3,cl-subtel,2026-12-28
+cl-870d2,960,CD-096,,CL-MA,Punta Arenas,tx,-53.16,-70.98,10,,,,3,cl-subtel,2026-12-28
+cl-jqjp5,960,CB-096,,CL-RM,Santiago,tx,-33.59,-70.66,10,,,,3,cl-subtel,2026-12-28
+cl-kg96f,970,CD-097A,,CL-AI,Coyhaique,tx,-45.58,-72.04,1,,,,3,cl-subtel,2026-12-28
+cl-cvpan,970,CC-097,,CL-ML,Talca,tx,-35.4,-71.63,1,,,,3,cl-subtel,2026-12-28
+cl-estff,970,CD-097,,CL-LR,Valdivia,tx,-39.86,-73.23,1,,,,3,cl-subtel,2026-12-28
+cl-57zdh,980,CB-098,,CL-VS,Valparaiso,tx,-33.06,-71.64,10,,,,3,cl-subtel,2026-12-28
+cl-xh6dw,1000,CB-100,,CL-RM,Santiago,tx,-33.41,-70.87,10,,,,3,cl-subtel,2026-12-28
+cl-k06xf,1010,CD-101,,CL-AR,Temuco,tx,-38.69,-72.48,10,,,,3,cl-subtel,2026-12-28
+cl-jswbb,1020,CC-102,,CL-ML,Talca,,,,5,,,,3,cl-subtel,2026-12-28
+cl-ghbwv,1030,CD-103,,CL-LL,Castro,,,,1,,,,3,cl-subtel,2026-12-28
+cl-8k8ey,1030,CC-103,,CL-BI,Concepcion,tx,-36.73,-73.1,10,,,,3,cl-subtel,2026-12-28
+cl-nyn01,1030,CD-103A,,CL-MA,Puerto Natales,tx,-51.73,-72.5,1,,,,3,cl-subtel,2026-12-28
+cl-zrvvp,1030,CB-103,,CL-RM,Talagante,tx,-33.7,-70.87,1,,,,3,cl-subtel,2026-12-28
+cl-ewpfe,1060,CB-106,,CL-RM,Santiago,tx,-33.58,-70.8,50,,,,3,cl-subtel,2026-12-28
+cl-sb92s,1080,CD-108,,CL-AR,Angol,tx,-37.81,-72.66,1,,,,3,cl-subtel,2026-12-28
+cl-ycjd7,1080,CA-108,,CL-CO,Vicuña,tx,-30.04,-70.71,1,,,,3,cl-subtel,2026-12-28
+cl-ev34c,1090,CD-109,,CL-LL,Castro,,,,5,,,,3,cl-subtel,2026-12-28
+cl-pgmk7,1090,CC-109,,CL-ML,Talca,,,,5,,,,3,cl-subtel,2026-12-28
+cl-nqjpd,1100,CA-110,,CL-AN,Antofagasta,,,,1,,,,3,cl-subtel,2026-12-28
+cl-xh6dw,1100,CB-110,,CL-VS,Viña del Mar,tx,-33.02,-71.5,10,,,,3,cl-subtel,2026-12-28
+cl-e4g6d,1110,CD-111,,CL-AR,Temuco,tx,-38.7,-72.65,6.5,,,,3,cl-subtel,2026-12-28
+cl-5fx83,1140,CB-114,,CL-RM,Santiago,tx,-33.36,-70.69,100,,,,3,cl-subtel,2026-12-28
+cl-d1www,1160,CA-116,,CL-CO,Coquimbo-La Serena,,,,1,,,,3,cl-subtel,2026-12-28
+cl-t65rt,1160,CC-116A,,CL-AR,Labranza,tx,-38.77,-72.77,1,,,,3,cl-subtel,2026-12-28
+cl-596xz,1160,CC-116,,CL-ML,Linares,tx,-35.83,-71.63,1,,,,3,cl-subtel,2026-12-28
+cl-05wvf,1170,CD-117,,CL-MA,Puerto Natales,tx,-51.7,-72.52,5,,,,3,cl-subtel,2026-12-28
+cl-ah7mr,1180,CB-118,,CL-RM,Santiago,tx,-33.44,-70.8,50,,,,3,cl-subtel,2026-12-28
+cl-h1azm,1210,CD-121,,CL-LL,Puerto Montt,tx,-41.45,-72.94,10,,,,3,cl-subtel,2026-12-28
+cl-20p3r,1210,CC-121,,CL-ML,Talca,tx,-35.44,-71.53,1,,,,3,cl-subtel,2026-12-28
+cl-34gqq,1210,CB-121,,CL-VS,Viña del Mar,tx,-33.07,-71.62,1,,,,3,cl-subtel,2026-12-28
+cl-wyq0d,1220,CD-122A,,CL-MA,Puerto Natales,tx,-51.74,-72.5,1,,,,3,cl-subtel,2026-12-28
+cl-hsys2,1220,CD-122,,CL-AR,Temuco,tx,-38.69,-72.67,10,,,,3,cl-subtel,2026-12-28
+cl-z5rt4,1240,CA-124,,CL-AN,Calama,tx,-22.46,-68.93,0.25,,,,3,cl-subtel,2026-12-28
+cl-af27m,1240,CB-124,,CL-RM,Santiago,tx,-33.59,-70.66,25,,,,3,cl-subtel,2026-12-28
+cl-9kcvp,1250,CD-125,,CL-LR,Valdivia,tx,-39.86,-73.18,10,,,,3,cl-subtel,2026-12-28
+cl-5h38d,1260,CC-126,,CL-ML,Curico,tx,-34,-71.24,1,,,,3,cl-subtel,2026-12-28
+cl-24ck3,1260,CD-126,,CL-MA,Punta Arenas,tx,-53.16,-70.99,10,,,,3,cl-subtel,2026-12-28
+cl-9ne32,1270,CD-134A,,CL-AR,Temuco,tx,-38.75,-72.56,1,,,,3,cl-subtel,2026-12-28
+cl-czf0y,1270,CB-127,,CL-VS,Viña del Mar,tx,-33.01,-71.49,10,,,,3,cl-subtel,2026-12-28
+cl-nvmhy,1280,CD-128,,CL-LL,Osorno,tx,-40.61,-73.19,1,,,,3,cl-subtel,2026-12-28
+cl-2fe14,1280,CC-147,,CL-NB,San Carlos,tx,-36.42,-71.94,1,,,,3,cl-subtel,2026-12-28
+cl-4ze3j,1290,CC-129,,CL-BI,Los Angeles,tx,-37.51,-72.38,0.25,,,,3,cl-subtel,2026-12-28
+cl-tfyv8,1300,CB-130,,CL-RM,Santiago,tx,-33.33,-70.75,1,,,,3,cl-subtel,2026-12-28
+cl-zzf21,1310,CB-131,,CL-VS,Valparaiso,tx,-33.07,-71.61,1,,,,3,cl-subtel,2026-12-28
+cl-k1489,1320,CD-132,,CL-BI,Mulchen,tx,-37.73,-72.23,1,,,,3,cl-subtel,2026-12-28
+cl-71naw,1330,CD-133,,CL-LL,Puerto Montt,tx,-41.44,-72.87,1,,,,3,cl-subtel,2026-12-28
+cl-60dmg,1330,CB-133,,CL-RM,Santiago,tx,-33.41,-70.87,3,,,,3,cl-subtel,2026-12-28
+cl-f5ed1,1340,CC-134,,CL-NB,Chillan,tx,-36.57,-72.08,1,,,,3,cl-subtel,2026-12-28
+cl-wvqv3,1340,CD-134,,CL-LR,Panguipulli,tx,-39.64,-72.33,1,,,,3,cl-subtel,2026-12-28
+cl-7jn5v,1340,CB-134,,CL-VS,Valparaiso,tx,-33,-71.52,10,,,,3,cl-subtel,2026-12-28
+cl-b1kn9,1350,CA-135,,CL-CO,Coquimbo,tx,-29.96,-71.32,1,,,,3,cl-subtel,2026-12-28
+cl-n0yr9,1360,CC-136,,CL-BI,Concepcion,tx,-36.82,-73.01,5,,,,3,cl-subtel,2026-12-28
+cl-3zj82,1370,CD-137,,CL-AR,Temuco,tx,-38.77,-72.66,1,,,,3,cl-subtel,2026-12-28
+cl-3px6t,1380,CB-138,,CL-RM,Santiago,tx,-33.61,-70.8,50,,,,3,cl-subtel,2026-12-28
+cl-psc15,1400,CA-140,,CL-TA,Iquique,,,,0.25,,,,3,cl-subtel,2026-12-28
+cl-t4cce,1400,CD-140,,CL-BI,Los Angeles,tx,-37.47,-72.33,5,,,,3,cl-subtel,2026-12-28
+cl-d4qgw,1400,CD-140A,,CL-LL,Puerto Montt,tx,-41.5,-73,5,,,,3,cl-subtel,2026-12-28
+cl-k2a36,1410,CD-141,,CL-AR,Loncoche,tx,-39.36,-72.61,1,,,,3,cl-subtel,2026-12-28
+cl-x5jvz,1410,CB-141,,CL-VS,Valparaiso,tx,-33.07,-71.61,1,,,,3,cl-subtel,2026-12-28
+cl-6sq4n,1420,CB-142,,CL-RM,Santiago,tx,-33.47,-70.76,1,,,,3,cl-subtel,2026-12-28
+cl-z6vev,1430,CC-143,,CL-LI,Rancagua,tx,-34.06,-70.72,1,,,,3,cl-subtel,2026-12-28
+cl-71wrf,1450,CC-145,,CL-ML,Curico,tx,-34.87,-71.27,4,,,,3,cl-subtel,2026-12-28
+cl-0q713,1450,CD-145,,CL-LL,Puerto Varas,tx,-41.31,-73,1,,,,3,cl-subtel,2026-12-28
+cl-ep7dm,1450,CB-145,,CL-VS,Valparaiso,tx,-33.04,-71.49,1,,,,3,cl-subtel,2026-12-28
+cl-sntgy,1460,CD-146B,,CL-MA,Porvenir,tx,-53.27,-70.36,1,,,,3,cl-subtel,2026-12-28
+cl-bkexm,1460,CB-146,,CL-RM,Santiago,tx,-33.52,-70.55,1,,,,3,cl-subtel,2026-12-28
+cl-h1azm,1460,CC-146,,CL-BI,Talcahuano,tx,-36.79,-73.16,1,,,,3,cl-subtel,2026-12-28
+cl-e7p6e,1470,CB-147,,CL-VS,San Antonio,tx,-33.56,-71.57,1,,,,3,cl-subtel,2026-12-28
+cl-ga1de,1480,CC-148,,CL-BI,Tome,tx,-36.63,-72.79,1,,,,3,cl-subtel,2026-12-28
+cl-843h1,1490,CA-149,,CL-AT,El Salvador,tx,-26.25,-69.65,1,,,,3,cl-subtel,2026-12-28
+cl-r3sd5,1490,CB-149,,CL-RM,San Bernardo,tx,-33.33,-70.75,0.25,,,,3,cl-subtel,2026-12-28
+cl-9ed1f,1490,CD-149,,CL-AR,Victoria,tx,-38.23,-72.32,5,,,,3,cl-subtel,2026-12-28
+cl-ths01,1500,CB-150,,CL-VS,Los Andes,tx,-32.81,-70.62,1,,,,3,cl-subtel,2026-12-28
+cl-z4dp4,1500,CD-150,,CL-MA,Porvenir,tx,-53.29,-70.39,1,,,,3,cl-subtel,2026-12-28
+cl-dy8mg,1500,CC-150,,CL-ML,San Javier,tx,-35.59,-71.7,1,,,,3,cl-subtel,2026-12-28
+cl-vhf3b,1510,CC-151,,CL-LI,Rancagua,tx,-34.2,-70.76,1,,,,3,cl-subtel,2026-12-28
+cl-vy6t1,1520,CC-152,,CL-ML,Linares,tx,-35.82,-71.65,1,,,,3,cl-subtel,2026-12-28
+cl-b8n5t,1520,CB-152,,CL-VS,Llo Lleo,tx,-33.56,-71.6,1,,,,3,cl-subtel,2026-12-28
+cl-zf6zj,1530,CC-153,,CL-BI,Lota,tx,-37.02,-73.17,1,,,,3,cl-subtel,2026-12-28
+cl-mpjdm,1530,CD-153,,CL-LL,Puerto Montt,,,,0.25,,,,3,cl-subtel,2026-12-28
+cl-rq10b,1530,CB-153,,CL-VS,Quillota,tx,-32.83,-71.21,1,,,,3,cl-subtel,2026-12-28
+cl-5x2ey,1540,CD-154,,CL-LR,Rio Bueno,tx,-40.35,-72.95,1,,,,3,cl-subtel,2026-12-28
+cl-bxnf2,1540,CB-154,,CL-RM,Santiago,tx,-33.54,-70.67,1,,,,3,cl-subtel,2026-12-28
+cl-xnrtn,1550,CB-155,,CL-VS,Putaendo,tx,-32.62,-70.71,1,,,,3,cl-subtel,2026-12-28
+cl-xybvy,1550,CC-155,,CL-LI,San Fernando,tx,-34.57,-70.99,1,,,,3,cl-subtel,2026-12-28
+cl-bqypc,1560,CA-156,,CL-AP,Putre,tx,-18.2,-69.56,5,,,,3,cl-subtel,2026-12-28
+cl-1eq7m,1560,CB-156,,CL-RM,Talagante,tx,-33.69,-70.93,1,,,,3,cl-subtel,2026-12-28
+cl-smhrw,1560,CD-156,,CL-AR,Villarrica,tx,-39.27,-72.25,1,,,,3,cl-subtel,2026-12-28
+cl-f0r1y,1570,CB-157,,CL-VS,Los Andes,tx,-32.79,-70.72,0.1,,,,3,cl-subtel,2026-12-28
+cl-7tx3j,1570,CC-157,,CL-LI,Rancagua,tx,-34.2,-70.76,1,,,,3,cl-subtel,2026-12-28
+cl-gmt9k,1570,CC-157A,,CL-ML,Talca,tx,-35.47,-71.74,1,,,,3,cl-subtel,2026-12-28
+cl-jaeyr,1580,CC-158,,CL-LI,Santa Cruz,tx,-34.64,-71.41,1,,,,3,cl-subtel,2026-12-28
+cl-xnx7x,1590,CC-159A,,CL-ML,Parral,tx,-36.11,-71.8,0.1,,,,3,cl-subtel,2026-12-28
+cl-mpjdm,1590,CC-159,,CL-LI,Rengo,,,,0.25,,,,3,cl-subtel,2026-12-28
+cl-6vzcw,1590,CB-159,,CL-VS,San Felipe,tx,-32.74,-70.73,1,,,,3,cl-subtel,2026-12-28
+cl-15mee,1600,CB-160,,CL-RM,Santiago,tx,-33.45,-70.52,0.25,,,,3,cl-subtel,2026-12-28
+cl-zadjs,1600,CD-160,,CL-AR,Temuco,,,,0.25,,,,3,cl-subtel,2026-12-28
+cl-z4chr,1600,CB-160A,,CL-VS,Viña del Mar,tx,-33.07,-71.62,0.25,,,,3,cl-subtel,2026-12-28

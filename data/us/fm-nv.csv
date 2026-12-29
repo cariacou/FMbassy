@@ -1,0 +1,256 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-rjhbk,,,,87900,K200AA,83363,US-NV,Sun Valley,tx,39.58,-119.80,0.028,,,,3,us-fcc-lms,2026-12-28
+us-gx0pz,,,,88100,KTQQ,175328,US-NV,Elko,tx,40.70,-115.90,0.23,,,,3,us-fcc-lms,2026-12-28
+us-0ghhv,,,,88100,KCEP,50390,US-NV,Las Vegas,tx,36.01,-115.01,10,,,,3,us-fcc-lms,2026-12-28
+us-2fgbc,,,,88100,K201HX,48357,US-NV,Mesquite,tx,36.82,-114.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c53qn,,,,88100,K201HO,21091,US-NV,Reno,tx,39.22,-119.79,0.075,,,,3,us-fcc-lms,2026-12-28
+us-6pg9h,,,,88100,K201BF,49874,US-NV,Scotty's Junction,tx,37.30,-117.26,0.11,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88100,K201FF,92129,US-NV,Winnemucca,tx,41.01,-117.77,0.01,,,,3,us-fcc-lms,2026-12-28
+us-0cpef,,,,88300,KYSA,124888,US-NV,Sparks,tx,39.76,-119.47,2.95,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,88500,K203DP,122156,US-NV,Argenta,tx,40.56,-116.70,0.013,,,,3,us-fcc-lms,2026-12-28
+us-ybh20,,,,88500,K203FR,138864,US-NV,Las Vegas,tx,36.12,-115.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y7wv4,,,,88500,KVID,76248,US-NV,Mesquite,tx,36.68,-114.51,20.5,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,88700,K204EU,92229,US-NV,Elko,tx,40.93,-115.84,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88700,K204FR,92131,US-NV,Lovelock,tx,40.12,-118.73,0.01,,,,3,us-fcc-lms,2026-12-28
+us-nw40d,,,,88700,KWPR,90472,US-NV,Lund,tx,39.31,-115.09,3,,,,3,us-fcc-lms,2026-12-28
+us-338kf,,,,88700,KUNR,69001,US-NV,Reno,tx,39.58,-119.80,1.2,,,,3,us-fcc-lms,2026-12-28
+us-2fgbc,,,,88900,KNPR,79047,US-NV,Las Vegas,tx,35.97,-115.50,2,,,,3,us-fcc-lms,2026-12-28
+us-gm66e,,,,89100,KGFN,175110,US-NV,Goldfield,tx,37.73,-117.22,1,,,,3,us-fcc-lms,2026-12-28
+us-rw5ca,,,,89100,KVNV,172600,US-NV,Sun Valley,tx,39.76,-119.47,0.79,,,,3,us-fcc-lms,2026-12-28
+us-8mc5y,,,,89300,KLKR,174342,US-NV,Elko,tx,40.92,-115.85,5,,,,3,us-fcc-lms,2026-12-28
+us-rdtc9,,,,89300,KAER,93355,US-NV,Mesquite,tx,36.01,-115.01,9,,,,3,us-fcc-lms,2026-12-28
+us-2fgbc,,,,89300,K207CY,92879,US-NV,Round Mountain,tx,38.66,-117.00,0.009,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89300,K207CP,89733,US-NV,South Lake Tahoe,tx,39.04,-119.88,0.01,,,,3,us-fcc-lms,2026-12-28
+us-sfp42,,,,89500,K208BR,71801,US-NV,Eureka,tx,39.51,-115.97,0.05,,,,3,us-fcc-lms,2026-12-28
+us-bzjc0,,,,89500,KLAP,174022,US-NV,Gerlach,tx,40.65,-119.36,0.13,,,,3,us-fcc-lms,2026-12-28
+us-2fgbc,,,,89500,K208BB,48353,US-NV,"Laughlin, Etc.",tx,35.25,-114.74,0.135,,,,3,us-fcc-lms,2026-12-28
+us-re67z,,,,89500,K208EW,149480,US-NV,Lovelock,tx,40.19,-118.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7mgtj,,,,89500,KNCJ,78489,US-NV,Reno,tx,39.58,-119.80,2.85,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89500,K208ET,93152,US-NV,Tonopah,tx,38.05,-117.23,0.01,,,,3,us-fcc-lms,2026-12-28
+us-k9tv0,,,,89700,KCNV,48348,US-NV,Las Vegas,tx,35.97,-115.50,0.55,,,,3,us-fcc-lms,2026-12-28
+us-8fgqc,,,,89700,KLYX,175553,US-NV,Pioche,tx,37.89,-114.58,0.2,,,,3,us-fcc-lms,2026-12-28
+us-nhdk3,,,,89900,KQNV,176348,US-NV,Fallon,tx,39.91,-118.92,12.5,,,,3,us-fcc-lms,2026-12-28
+us-km3hd,,,,89900,K210AK,69187,US-NV,"Incline Village, Etc",tx,39.25,-119.92,0.043,,,,3,us-fcc-lms,2026-12-28
+us-2fgbc,,,,89900,K210ET,48352,US-NV,"Moapa, Etc.",tx,36.69,-114.52,0.09,,,,3,us-fcc-lms,2026-12-28
+us-sdvph,,,,89900,KHIQ,767775,US-NV,Tonopah,tx,38.07,-117.23,0.015,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,89900,K211FE,92263,US-NV,Winnemucca,tx,41.01,-117.77,0.01,,,,3,us-fcc-lms,2026-12-28
+us-nnkm0,,,,90100,K211FG,71822,US-NV,Battle Mountain,tx,40.62,-116.69,0.094,,,,3,us-fcc-lms,2026-12-28
+us-h71sd,,,,90100,KXXS,767998,US-NV,Goldfield,tx,37.71,-117.24,0.1,,,,3,us-fcc-lms,2026-12-28
+us-fkrp3,,,,90100,KQMC,79036,US-NV,Hawthorne,tx,38.46,-118.77,0.48,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90100,K211DC,78969,US-NV,Las Vegas,tx,36.12,-115.19,0.05,,,,3,us-fcc-lms,2026-12-28
+us-tybjq,,,,90100,KCPV-LP,787094,US-NV,Pahrump,tx,36.20,-116.07,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bjae3,,,,90300,KQMB,767540,US-NV,Beatty,tx,36.92,-116.75,0.1,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,90300,K212AM,19397,US-NV,"Carlin, Etc.",tx,40.70,-115.90,0.046,,,,3,us-fcc-lms,2026-12-28
+us-8n5xe,,,,90300,KHRM,762651,US-NV,Round Mountain,tx,38.70,-117.21,0.22,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,90500,KSOS,20528,US-NV,Las Vegas,tx,36.01,-115.01,100,,,,3,us-fcc-lms,2026-12-28
+us-sfp42,,,,90700,K214FA,71812,US-NV,"Hawthorne, Etc.",tx,38.46,-118.76,0.04,,,,3,us-fcc-lms,2026-12-28
+us-nnkm0,,,,90700,KNVQ,173285,US-NV,Spring Creek,tx,40.81,-115.70,0.5,,,,3,us-fcc-lms,2026-12-28
+us-sfp42,,,,90700,K214EV,71824,US-NV,Winnemucca,tx,41.01,-117.77,0.017,,,,3,us-fcc-lms,2026-12-28
+us-b9mpz,,,,90900,K215FJ,144149,US-NV,Carson City,tx,39.21,-119.77,0.008,,,,3,us-fcc-lms,2026-12-28
+us-0mc0e,,,,90900,KDYR,762903,US-NV,Dyer,tx,38.04,-118.19,1,,,,3,us-fcc-lms,2026-12-28
+us-338kf,,,,90900,K215CM,88142,US-NV,"Eureka, Etc.",tx,39.51,-115.97,0.025,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,90900,K215CX,92320,US-NV,Lovelock,tx,40.12,-118.73,0.01,,,,3,us-fcc-lms,2026-12-28
+us-ybh20,,,,90900,K215FA,48349,US-NV,North Las Vegas,tx,36.30,-115.28,0.075,,,,3,us-fcc-lms,2026-12-28
+us-xqz8r,,,,90900,KIYQ,763859,US-NV,Pahrump,tx,36.27,-116.06,1.7,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90900,K215DX,91591,US-NV,Round Mountain,tx,38.69,-117.16,0.09,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,90900,K215FK,8420,US-NV,Sparks,tx,39.58,-119.80,0.028,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,91100,K216BB,19388,US-NV,"Elko, Etc.",tx,40.81,-115.70,0.01,,,,3,us-fcc-lms,2026-12-28
+us-trs5w,,,,91100,KVKL,88719,US-NV,Las Vegas,tx,35.95,-115.04,0.23,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,91100,K216EV,93131,US-NV,Logandale,tx,36.68,-114.52,0.043,,,,3,us-fcc-lms,2026-12-28
+us-sfp42,,,,91300,KNIS,71818,US-NV,Carson City,tx,39.26,-119.71,4.2,,,,3,us-fcc-lms,2026-12-28
+us-xzxjj,,,,91300,KXXP,767961,US-NV,Crystal,tx,36.49,-116.17,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gj27f,,,,91300,KBSJ,92575,US-NV,Jackpot,tx,41.79,-114.84,3.9,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91300,K217DN,93087,US-NV,Riepetown/Ely,tx,39.31,-115.09,0.01,,,,3,us-fcc-lms,2026-12-28
+us-338kf,,,,91300,K217AX,69223,US-NV,Winnemucca,tx,41.01,-117.77,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91500,K218EV,93262,US-NV,Battle Mountain,tx,40.56,-116.70,0.013,,,,3,us-fcc-lms,2026-12-28
+us-ekn0d,,,,91500,KNCC,49582,US-NV,Elko,tx,40.89,-115.63,0.054,,,,3,us-fcc-lms,2026-12-28
+us-00kxc,,,,91500,KFBR,175807,US-NV,Gerlach,tx,40.65,-119.36,0.6,,,,3,us-fcc-lms,2026-12-28
+us-338kf,,,,91500,K218AO,69009,US-NV,Hawthorne,tx,38.46,-118.76,0.01,,,,3,us-fcc-lms,2026-12-28
+us-km3hd,,,,91500,KUNV,68921,US-NV,Las Vegas,tx,35.95,-115.04,12,,,,3,us-fcc-lms,2026-12-28
+us-6pg9h,,,,91700,K219AV,49873,US-NV,Beatty,tx,36.94,-116.85,0.082,,,,3,us-fcc-lms,2026-12-28
+us-sfp42,,,,91700,K219BT,50707,US-NV,Orovada,tx,41.63,-117.74,0.462,,,,3,us-fcc-lms,2026-12-28
+us-yh2mn,,,,91700,KLNR,48350,US-NV,Panaca,tx,37.89,-114.58,1,,,,3,us-fcc-lms,2026-12-28
+us-6pg9h,,,,91700,KTPH,48356,US-NV,Tonopah,tx,38.05,-117.23,1,,,,3,us-fcc-lms,2026-12-28
+us-7khjr,,,,91700,K219AR,69279,US-NV,Verdi,tx,39.58,-119.94,0.19,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91900,K220HG,92319,US-NV,Elko,tx,40.93,-115.84,0.01,,,,3,us-fcc-lms,2026-12-28
+us-sfp42,,,,91900,K220DT,71826,US-NV,"Ely, Etc.",tx,39.26,-114.89,0.011,,,,3,us-fcc-lms,2026-12-28
+us-84mrt,,,,91900,KELC,176372,US-NV,Hawthorne,tx,38.52,-118.62,0.1,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,91900,K220JW,122267,US-NV,Las Vegas,tx,36.12,-115.19,0.05,,,,3,us-fcc-lms,2026-12-28
+us-338kf,,,,91900,K220BC,69363,US-NV,"Yerington, Etc.",tx,38.99,-119.24,0.045,,,,3,us-fcc-lms,2026-12-28
+us-p1red,,,,92100,K221BF,4452,US-NV,Beatty,tx,36.93,-116.77,0.017,,,,3,us-fcc-lms,2026-12-28
+us-847qe,,,,92100,KRAT-FM2,199465,US-NV,Carson City,tx,39.21,-119.77,0.045,,,,3,us-fcc-lms,2026-12-28
+us-gm66e,,,,92100,K221AR,42706,US-NV,Hawthorne,tx,38.46,-118.76,0.05,,,,3,us-fcc-lms,2026-12-28
+us-0zjw6,,,,92100,K221DR,86133,US-NV,Round Mountain,tx,38.66,-117.00,0.009,,,,3,us-fcc-lms,2026-12-28
+us-e5r3d,,,,92100,KRAT,13528,US-NV,Sparks,tx,39.62,-119.62,10.5,,,,3,us-fcc-lms,2026-12-28
+us-t6cd2,,,,92300,KOMP,38451,US-NV,Las Vegas,tx,35.95,-115.04,5,,,,3,us-fcc-lms,2026-12-28
+us-m0dp1,,,,92300,KSVL,88665,US-NV,Smith,tx,38.79,-119.33,0.49,,,,3,us-fcc-lms,2026-12-28
+us-dr60s,,,,92500,K223AL,83337,US-NV,Reno,tx,39.58,-119.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,92500,K223AM,106680,US-NV,Wells,tx,41.20,-114.94,0.011,,,,3,us-fcc-lms,2026-12-28
+us-gmsjr,,,,92700,K224AR,4447,US-NV,Beatty,tx,36.93,-116.77,0.017,,,,3,us-fcc-lms,2026-12-28
+us-rw4v7,,,,92700,KDSS,63558,US-NV,Ely,tx,39.25,-114.93,32,,,,3,us-fcc-lms,2026-12-28
+us-m5hze,,,,92700,KRRN-FM2,171488,US-NV,Las Vegas,tx,36.33,-115.36,20,,,,3,us-fcc-lms,2026-12-28
+us-m5hze,,,,92700,KRRN,27982,US-NV,Moapa Valley,tx,35.95,-115.04,0.05,,,,3,us-fcc-lms,2026-12-28
+us-4jqhx,,,,92700,KWNA-FM,60047,US-NV,Winnemucca,tx,41.01,-117.77,0.47,,,,3,us-fcc-lms,2026-12-28
+us-b9mpz,,,,92900,KLRH,64055,US-NV,Reno,tx,39.58,-119.80,48,,,,3,us-fcc-lms,2026-12-28
+us-b9mpz,,,,93100,K226AL,86510,US-NV,Carson City,tx,39.21,-119.77,0.095,,,,3,us-fcc-lms,2026-12-28
+us-z87sb,,,,93100,KVGK,6893,US-NV,Las Vegas,tx,35.97,-115.50,23.5,,,,3,us-fcc-lms,2026-12-28
+us-pg4ch,,,,93300,KBOK-LP,193411,US-NV,Reno,tx,39.52,-119.78,0.1,,,,3,us-fcc-lms,2026-12-28
+us-jv0z0,,,,93500,K228DA,18541,US-NV,Carson City,tx,39.26,-119.71,0.17,,,,3,us-fcc-lms,2026-12-28
+us-gp8fa,,,,93500,KADD-FM3,790332,US-NV,Henderson,tx,36.11,-115.00,0.35,,,,3,us-fcc-lms,2026-12-28
+us-g2h96,,,,93500,KADD-FM2,790331,US-NV,Las Vegas,tx,36.21,-115.06,0.275,,,,3,us-fcc-lms,2026-12-28
+us-8xxv7,,,,93500,KADD,72528,US-NV,Logandale,tx,36.33,-114.97,0.054,,,,3,us-fcc-lms,2026-12-28
+us-dre7a,,,,93700,KLKO,19370,US-NV,Elko,tx,40.84,-115.75,4.5,,,,3,us-fcc-lms,2026-12-28
+us-2qyyd,,,,93700,K229CT,56170,US-NV,Las Vegas,tx,35.95,-115.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2vg70,,,,93700,KPGF,77800,US-NV,Sun Valley,tx,39.58,-119.80,3.6,,,,3,us-fcc-lms,2026-12-28
+us-34ts4,,,,93900,KAVS-LP,126241,US-NV,Fallon,tx,39.47,-118.77,0.044,,,,3,us-fcc-lms,2026-12-28
+us-w4pn7,,,,94100,KDJJ,190451,US-NV,Fernley,tx,39.91,-118.92,45,,,,3,us-fcc-lms,2026-12-28
+us-t9br1,,,,94100,KMXB,51676,US-NV,Henderson,tx,36.01,-115.01,100,,,,3,us-fcc-lms,2026-12-28
+us-hcm4n,,,,94100,K231CS,138802,US-NV,Reno,tx,39.58,-119.80,0.152,,,,3,us-fcc-lms,2026-12-28
+us-dne6r,,,,94300,K232EA,86396,US-NV,Carson City,tx,39.21,-119.77,0.099,,,,3,us-fcc-lms,2026-12-28
+us-aje3v,,,,94300,K232BK,28107,US-NV,Winnemucca,tx,41.01,-117.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ff6mn,,,,94500,KUOL,164140,US-NV,Elko,tx,40.93,-115.84,36,,,,3,us-fcc-lms,2026-12-28
+us-k9zn9,,,,94500,KXLI-FM3,790349,US-NV,Henderson,tx,36.11,-115.00,0.35,,,,3,us-fcc-lms,2026-12-28
+us-tdf0w,,,,94500,KXLI-FM2,762666,US-NV,Las Vegas,tx,36.21,-115.06,0.275,,,,3,us-fcc-lms,2026-12-28
+us-3h19k,,,,94500,KXLI,164097,US-NV,Moapa,tx,36.33,-114.97,0.054,,,,3,us-fcc-lms,2026-12-28
+us-dne6r,,,,94500,KTHX-FM,83586,US-NV,Sun Valley,tx,39.58,-119.80,50,,,,3,us-fcc-lms,2026-12-28
+us-h5twx,,,,94700,KYHW-LP,126654,US-NV,Gardnerville,tx,38.91,-119.73,0.1,,,,3,us-fcc-lms,2026-12-28
+us-8ptm6,,,,94700,K234BS,156220,US-NV,Las Vegas,tx,35.95,-115.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-12gm8,,,,94900,K235DC,156756,US-NV,Reno,tx,39.58,-119.80,0.125,,,,3,us-fcc-lms,2026-12-28
+us-q1pam,,,,95100,KRBV-LP,196337,US-NV,Bunkerville,tx,36.77,-114.13,0.1,,,,3,us-fcc-lms,2026-12-28
+us-2nw38,,,,95100,KNVC-LP,193729,US-NV,Carson City,tx,39.22,-119.79,0.1,,,,3,us-fcc-lms,2026-12-28
+us-fkrp3,,,,95100,K236AP,149455,US-NV,Fallon,tx,39.49,-118.75,0.1,,,,3,us-fcc-lms,2026-12-28
+us-51m2f,,,,95100,K236BM,93213,US-NV,Las Vegas,tx,36.01,-115.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k5jy0,,,,95100,KNYE,78350,US-NV,Pahrump,tx,36.20,-116.04,6,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,95300,K237AX,20543,US-NV,Caliente,tx,37.62,-114.51,0.005,,,,3,us-fcc-lms,2026-12-28
+us-z5gny,,,,95300,KRJC,27460,US-NV,Elko,tx,40.91,-115.82,25,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,95300,K237AY,20533,US-NV,Pioche,tx,37.92,-114.45,0.005,,,,3,us-fcc-lms,2026-12-28
+us-gmsjr,,,,95500,KWNR,61527,US-NV,Henderson,tx,36.01,-115.01,100,,,,3,us-fcc-lms,2026-12-28
+us-t4mwn,,,,95500,KNEV,11244,US-NV,Reno,tx,39.26,-119.71,71,,,,3,us-fcc-lms,2026-12-28
+us-vxp6s,,,,95900,K240AI,8878,US-NV,Carlin,tx,40.81,-115.70,0.23,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,95900,K240FG,142426,US-NV,Fernley,tx,39.49,-119.30,0.01,,,,3,us-fcc-lms,2026-12-28
+us-5pd1a,,,,95900,KFDG-LP,192224,US-NV,Las Vegas,tx,36.15,-115.14,0.1,,,,3,us-fcc-lms,2026-12-28
+us-xh7dr,,,,95900,KACP,189474,US-NV,Pahrump,tx,36.21,-115.96,25,,,,3,us-fcc-lms,2026-12-28
+us-va41h,,,,96100,K241AK,87691,US-NV,Reno,tx,39.58,-119.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sxh8v,,,,96300,KKLZ,40757,US-NV,Las Vegas,tx,36.01,-115.01,12,,,,3,us-fcc-lms,2026-12-28
+us-hsk3b,,,,96700,KYLI,164142,US-NV,Bunkerville,tx,37.16,-113.88,13,,,,3,us-fcc-lms,2026-12-28
+us-gavg8,,,,96700,KHIX,84839,US-NV,Carlin,tx,40.92,-115.85,12.6,,,,3,us-fcc-lms,2026-12-28
+us-tqene,,,,96700,K244EX,153545,US-NV,Las Vegas,tx,36.15,-115.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,96700,K244CE,54320,US-NV,Pahrump,tx,36.20,-115.96,0.17,,,,3,us-fcc-lms,2026-12-28
+us-6nfwh,,,,96900,K245DM,139518,US-NV,Carson City,tx,39.26,-119.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x2wcw,,,,96900,K245BV,142118,US-NV,Reno,tx,39.58,-119.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-j4p37,,,,97100,KXPT,38450,US-NV,Las Vegas,tx,35.95,-115.04,4.7,,,,3,us-fcc-lms,2026-12-28
+us-wf9wd,,,,97300,KOLC,53706,US-NV,Carson City,tx,39.26,-119.71,20.5,,,,3,us-fcc-lms,2026-12-28
+us-kywsy,,,,97500,KVEG-FM1,92496,US-NV,Henderson,tx,36.01,-115.01,20,,,,3,us-fcc-lms,2026-12-28
+us-kywsy,,,,97500,KVEG,83278,US-NV,Mesquite,tx,36.58,-114.60,100,,,,3,us-fcc-lms,2026-12-28
+us-v0w2f,,,,97700,KPFF-LP,191768,US-NV,Pahrump,tx,36.23,-115.97,0.1,,,,3,us-fcc-lms,2026-12-28
+us-438w8,,,,97700,KWNK-LP,195719,US-NV,Reno,tx,39.58,-119.80,0.007,,,,3,us-fcc-lms,2026-12-28
+us-rjjca,,,,97900,KKTT-LP,126278,US-NV,Winnemucca,tx,40.97,-117.71,0.1,,,,3,us-fcc-lms,2026-12-28
+us-myr7h,,,,98100,KBUL-FM,11245,US-NV,Carson City,tx,39.26,-119.70,74,,,,3,us-fcc-lms,2026-12-28
+us-gx0a4,,,,98100,K251BS,48502,US-NV,Las Vegas,tx,35.95,-115.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mmnjn,,,,98100,KPFV-LP,191831,US-NV,Pahrump,tx,36.18,-116.03,0.1,,,,3,us-fcc-lms,2026-12-28
+us-3sdwe,,,,98300,KACE,189484,US-NV,Beatty,tx,36.94,-116.85,2.1,,,,3,us-fcc-lms,2026-12-28
+us-t16ya,,,,98500,K253CJ,201462,US-NV,Ely,tx,39.26,-114.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0cpef,,,,98500,K253BH,141498,US-NV,Gardnerville,tx,39.13,-119.78,0.14,,,,3,us-fcc-lms,2026-12-28
+us-xa12e,,,,98500,KLUC-FM,47744,US-NV,Las Vegas,tx,36.01,-115.01,26.9,,,,3,us-fcc-lms,2026-12-28
+us-46pyy,,,,98700,KAVB,164094,US-NV,Hawthorne,tx,38.46,-118.76,0.1,,,,3,us-fcc-lms,2026-12-28
+us-0rrv8,,,,98700,K254AK,20892,US-NV,Reno,tx,39.58,-119.80,0.028,,,,3,us-fcc-lms,2026-12-28
+us-7qer7,,,,98900,K255CE,76168,US-NV,Elko,tx,40.81,-115.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z9d4s,,,,98900,K255CT,38447,US-NV,Henderson,tx,36.15,-115.16,0.099,,,,3,us-fcc-lms,2026-12-28
+us-g39e0,,,,99100,KKFT,9136,US-NV,Gardnerville-Minden,tx,39.26,-119.71,1.9,,,,3,us-fcc-lms,2026-12-28
+us-g39e0,,,,99100,KKFT-FM1,185499,US-NV,Stateline,tx,38.96,-119.94,5.5,,,,3,us-fcc-lms,2026-12-28
+us-t4mwn,,,,99300,K257AX,36494,US-NV,Battle Mountain,tx,40.54,-116.70,0.078,,,,3,us-fcc-lms,2026-12-28
+us-gy42a,,,,99300,K257FM,157072,US-NV,Laughlin,tx,35.25,-114.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-179hv,,,,99300,KRGT,11614,US-NV,Sunrise Manor,tx,36.01,-115.01,8.8,,,,3,us-fcc-lms,2026-12-28
+us-d0sw9,,,,99500,KKTU-FM,36244,US-NV,Fallon,tx,39.49,-118.82,6,,,,3,us-fcc-lms,2026-12-28
+us-gm66e,,,,99500,K258AF,81206,US-NV,Oasis Valley,tx,36.88,-116.68,0.016,,,,3,us-fcc-lms,2026-12-28
+us-eb65r,,,,99500,K258BN,203,US-NV,Verdi,tx,39.58,-119.94,0.045,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,99700,K259AK,86398,US-NV,Carson City,tx,39.21,-119.77,0.019,,,,3,us-fcc-lms,2026-12-28
+us-7bjgp,,,,99700,KHYZ-FM2,178524,US-NV,Las Vegas,tx,35.95,-115.04,0.17,,,,3,us-fcc-lms,2026-12-28
+us-c53qn,,,,99700,K259AY,154473,US-NV,Reno,tx,39.58,-119.80,0.006,,,,3,us-fcc-lms,2026-12-28
+us-k8m9n,,,,100100,KHWG-FM,165946,US-NV,Crystal,tx,36.46,-116.06,1.8,,,,3,us-fcc-lms,2026-12-28
+us-c87ch,,,,100100,KXZZ,48685,US-NV,Dayton,tx,39.49,-119.32,0.35,,,,3,us-fcc-lms,2026-12-28
+us-dehb2,,,,100100,KHSJ-LP,195413,US-NV,Las Vegas,tx,36.11,-115.09,0.03,,,,3,us-fcc-lms,2026-12-28
+us-k8m9n,,,,100100,K261BZ,54321,US-NV,Las Vegas,tx,35.89,-115.50,0.165,,,,3,us-fcc-lms,2026-12-28
+us-qycd7,,,,100100,K261ES,149465,US-NV,Las Vegas,tx,36.16,-115.26,0.04,,,,3,us-fcc-lms,2026-12-28
+us-83a9n,,,,100300,KACG,189485,US-NV,Goldfield,tx,37.71,-117.24,0.14,,,,3,us-fcc-lms,2026-12-28
+us-ekn0d,,,,100500,K263AB,36496,US-NV,Battle Mountain,tx,40.57,-116.70,0.019,,,,3,us-fcc-lms,2026-12-28
+us-rw5ca,,,,100500,K263BL,147869,US-NV,Carson City,tx,39.26,-119.71,0.099,,,,3,us-fcc-lms,2026-12-28
+us-99jqt,,,,100500,KXQQ-FM,12560,US-NV,Henderson,tx,36.01,-115.01,26.9,,,,3,us-fcc-lms,2026-12-28
+us-qc3h6,,,,100500,KJLR-LP,194486,US-NV,Reno,tx,39.50,-119.80,0.1,,,,3,us-fcc-lms,2026-12-28
+us-92317,,,,100500,K263BD,85900,US-NV,Spring Creek,tx,40.81,-115.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r6dvw,,,,100900,K265EZ,147567,US-NV,Henderson,tx,36.01,-115.01,0.035,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,100900,K265CJ,30451,US-NV,Laughlin,tx,35.25,-114.75,0.12,,,,3,us-fcc-lms,2026-12-28
+us-bc05c,,,,100900,KRFN,48683,US-NV,Sparks,tx,39.53,-119.66,6,,,,3,us-fcc-lms,2026-12-28
+us-6npav,,,,101100,KPKK,87384,US-NV,Amargosa Valley,tx,36.64,-116.40,26,,,,3,us-fcc-lms,2026-12-28
+us-8k9pn,,,,101100,K266AB,19403,US-NV,Elko,tx,40.81,-115.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3wdjp,,,,101100,KVXL-LP,192574,US-NV,Las Vegas,tx,36.20,-115.24,0.1,,,,3,us-fcc-lms,2026-12-28
+us-sfp42,,,,101100,K266AO,71804,US-NV,Lovelock,tx,40.12,-118.73,0.073,,,,3,us-fcc-lms,2026-12-28
+us-v5dy5,,,,101300,KRNG,60327,US-NV,Fallon,tx,39.47,-118.78,1.65,,,,3,us-fcc-lms,2026-12-28
+us-p8ksn,,,,101300,K267AA,2102,US-NV,Incline Village,tx,39.25,-119.92,0.046,,,,3,us-fcc-lms,2026-12-28
+us-v5dy5,,,,101300,KRNG-FM1,90322,US-NV,Reno,tx,39.65,-119.46,0.12,,,,3,us-fcc-lms,2026-12-28
+us-1hy7w,,,,101500,K268CS,157046,US-NV,Las Vegas,tx,36.15,-115.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2gkgf,,,,101700,K269DB,2093,US-NV,Carson City,tx,39.26,-119.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-afw92,,,,101700,K269FC,148597,US-NV,Reno,tx,39.58,-119.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0zjw6,,,,101700,K269AV,24948,US-NV,Tonopah & Goldfield,tx,38.05,-117.23,0.007,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,101900,K270CX,156670,US-NV,Calnevair,tx,35.17,-114.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-26aq6,,,,101900,KWID,55503,US-NV,Las Vegas,tx,35.95,-115.04,47,,,,3,us-fcc-lms,2026-12-28
+us-m6nvr,,,,102100,KRNV-FM,50305,US-NV,Reno,tx,39.58,-119.80,11,,,,3,us-fcc-lms,2026-12-28
+us-0zjw6,,,,102300,K272AE,42700,US-NV,Hawthorne,tx,38.46,-118.76,0.01,,,,3,us-fcc-lms,2026-12-28
+us-akd4n,,,,102300,K272EE,157240,US-NV,Las Vegas,tx,36.15,-115.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,102300,KJJJ,63410,US-NV,Laughlin,tx,34.55,-114.19,0.6,,,,3,us-fcc-lms,2026-12-28
+us-b0yf2,,,,102300,KVUW,84328,US-NV,Wendover,tx,41.12,-114.57,100,,,,3,us-fcc-lms,2026-12-28
+us-hf0e0,,,,102500,K273AF,13529,US-NV,Carson City,tx,39.26,-119.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3h9xp,,,,102500,KNVR,190452,US-NV,Fallon,tx,39.47,-118.78,0.18,,,,3,us-fcc-lms,2026-12-28
+us-edpjr,,,,102700,KCYE,57281,US-NV,Boulder City,tx,35.95,-115.04,99,,,,3,us-fcc-lms,2026-12-28
+us-6nsny,,,,102700,KHYX,171502,US-NV,Winnemucca,tx,41.01,-117.77,0.3,,,,3,us-fcc-lms,2026-12-28
+us-ajn5m,,,,103100,K276GX,203222,US-NV,Las Vegas,tx,35.95,-115.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,103100,K276BL,20510,US-NV,Pahrump,tx,35.96,-115.49,0.157,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,103300,K277BW,82391,US-NV,Reno,tx,39.59,-119.93,0.01,,,,3,us-fcc-lms,2026-12-28
+us-b2sq8,,,,103300,K277DL,201663,US-NV,Sparks,tx,39.57,-119.75,0.098,,,,3,us-fcc-lms,2026-12-28
+us-8xjyc,,,,103300,KNTC,762226,US-NV,Tonopah,tx,38.07,-117.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ae9h3,,,,103500,KISF,28893,US-NV,Las Vegas,tx,36.17,-115.15,100,,,,3,us-fcc-lms,2026-12-28
+us-g5kab,,,,103900,K280DD,966,US-NV,Las Vegas,tx,36.15,-115.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sf2f7,,,,103900,KBGZ,166019,US-NV,Spring Creek,tx,40.92,-115.85,0.36,,,,3,us-fcc-lms,2026-12-28
+us-ghbqt,,,,104100,KUEZ,165338,US-NV,Fallon,tx,39.91,-118.92,100,,,,3,us-fcc-lms,2026-12-28
+us-ghbqt,,,,104100,KUEZ-FM1,181097,US-NV,Reno,tx,39.58,-119.80,17.5,,,,3,us-fcc-lms,2026-12-28
+us-hefkk,,,,104300,KVPH,19062,US-NV,North Las Vegas,tx,35.97,-115.50,24.5,,,,3,us-fcc-lms,2026-12-28
+us-kfgcj,,,,104500,KDOT,38457,US-NV,Reno,tx,39.31,-119.88,39,,,,3,us-fcc-lms,2026-12-28
+us-v4vj6,,,,104700,KEAU,189486,US-NV,Elko,tx,40.92,-115.85,1.15,,,,3,us-fcc-lms,2026-12-28
+us-p1red,,,,104700,KJUL,63769,US-NV,Moapa Valley,tx,36.68,-114.51,100,,,,3,us-fcc-lms,2026-12-28
+us-sbzyr,,,,104900,K285EK,36495,US-NV,Battle Mountain,tx,40.57,-116.70,0.019,,,,3,us-fcc-lms,2026-12-28
+us-wf2cx,,,,104900,KISK,164263,US-NV,Cal-Nev-Ari,tx,35.25,-114.75,1.5,,,,3,us-fcc-lms,2026-12-28
+us-0zjw6,,,,104900,K285EH,42703,US-NV,"Mina, Etc.",tx,38.39,-118.05,0.009,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,104900,K285AT,20538,US-NV,"Pioche, Etc.",tx,37.89,-114.58,0.115,,,,3,us-fcc-lms,2026-12-28
+us-cw65j,,,,104900,K285EQ,2094,US-NV,Reno,tx,39.58,-119.80,0.24,,,,3,us-fcc-lms,2026-12-28
+us-7452q,,,,104900,K285BO,20514,US-NV,Wells,tx,41.20,-114.94,0.078,,,,3,us-fcc-lms,2026-12-28
+us-erwm9,,,,105100,K286AG,81843,US-NV,Carson City,tx,39.26,-119.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yptw8,,,,105100,KQRT,51731,US-NV,Las Vegas,tx,36.30,-115.35,50,,,,3,us-fcc-lms,2026-12-28
+us-55jrh,,,,105300,KZTI,189473,US-NV,Fallon Station,tx,39.91,-118.92,100,,,,3,us-fcc-lms,2026-12-28
+us-3aq8g,,,,105300,KNVM-LP,788351,US-NV,Mesquite,tx,36.83,-114.06,0.1,,,,3,us-fcc-lms,2026-12-28
+us-55jrh,,,,105300,KZTI-FM1,190469,US-NV,Reno,tx,39.58,-119.80,0.099,,,,3,us-fcc-lms,2026-12-28
+us-gt2v7,,,,105500,K288AU,8880,US-NV,Carlin,tx,40.94,-116.05,0.075,,,,3,us-fcc-lms,2026-12-28
+us-p1red,,,,105500,K288CE,4451,US-NV,Oasis Valley,tx,36.88,-116.68,0.028,,,,3,us-fcc-lms,2026-12-28
+us-4vatg,,,,105700,KOAS-FM1,132721,US-NV,Henderson,tx,36.15,-115.16,2.5,,,,3,us-fcc-lms,2026-12-28
+us-vktqr,,,,105700,KOZZ-FM,38452,US-NV,Reno,tx,39.31,-119.88,39,,,,3,us-fcc-lms,2026-12-28
+us-xtefw,,,,106100,KRZQ,170180,US-NV,Amargosa Valley,tx,36.63,-116.33,51,,,,3,us-fcc-lms,2026-12-28
+us-yjrpn,,,,106100,K291AA,36498,US-NV,Battle Mountain,tx,40.59,-116.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qycd7,,,,106100,K291BX,157179,US-NV,Las Vegas,tx,36.18,-115.00,0.099,,,,3,us-fcc-lms,2026-12-28
+us-4hpby,,,,106300,K292EP,205,US-NV,Incline Village,tx,39.25,-119.92,0.099,,,,3,us-fcc-lms,2026-12-28
+us-8f42e,,,,106300,K293DB,27983,US-NV,Laughlin,tx,35.25,-114.74,0.052,,,,3,us-fcc-lms,2026-12-28
+us-yz146,,,,106300,KWNZ,164200,US-NV,Lovelock,tx,39.91,-118.92,2.8,,,,3,us-fcc-lms,2026-12-28
+us-p1red,,,,106300,K292BS,4455,US-NV,Oasis Valley,tx,36.88,-116.68,0.028,,,,3,us-fcc-lms,2026-12-28
+us-yz146,,,,106300,KWNZ-FM1,190208,US-NV,Reno,tx,39.58,-119.80,17.5,,,,3,us-fcc-lms,2026-12-28
+us-vktqr,,,,106500,K293AA,36497,US-NV,Battle Mountain,tx,40.57,-116.70,0.019,,,,3,us-fcc-lms,2026-12-28
+us-wgm67,,,,106500,K293CA,138833,US-NV,Carson City,tx,39.26,-119.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-53kje,,,,106500,KSNE-FM,71525,US-NV,Las Vegas,tx,36.01,-115.01,100,,,,3,us-fcc-lms,2026-12-28
+us-r9a6z,,,,106900,KVGQ-FM1,181108,US-NV,Apex,tx,36.33,-114.97,20,,,,3,us-fcc-lms,2026-12-28
+us-s90mv,,,,106900,KRNO,204,US-NV,Incline Village,tx,39.31,-119.88,37,,,,3,us-fcc-lms,2026-12-28
+us-r9a6z,,,,106900,KVGQ,164204,US-NV,Overton,tx,36.97,-114.56,100,,,,3,us-fcc-lms,2026-12-28
+us-6m1nr,,,,106900,KMRG-LP,191832,US-NV,Pahrump,tx,36.31,-116.05,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ebpqq,,,,107100,K296HP,202925,US-NV,North Las Vegas,tx,36.21,-115.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xffyk,,,,107300,K297BC,19392,US-NV,"Carlin, Etc.",tx,40.70,-115.90,0.014,,,,3,us-fcc-lms,2026-12-28
+us-3mamv,,,,107300,KNEZ,166018,US-NV,Hazen,tx,39.91,-118.92,16,,,,3,us-fcc-lms,2026-12-28
+us-3mamv,,,,107300,KNEZ-FM1,180965,US-NV,Reno,tx,39.58,-119.80,17.5,,,,3,us-fcc-lms,2026-12-28
+us-qrxaq,,,,107500,KLVG-FM,2100,US-NV,Pahrump,tx,35.97,-115.50,24.5,,,,3,us-fcc-lms,2026-12-28
+us-btq94,,,,107700,K299AN,138272,US-NV,Elko,tx,40.89,-115.63,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gjggd,,,,107900,KCYE-FM1,132722,US-NV,Henderson,tx,36.15,-115.16,2.5,,,,3,us-fcc-lms,2026-12-28

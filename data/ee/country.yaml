@@ -1,0 +1,21 @@
+code: EE
+name: Estonia
+rds: yes
+fm_total: 242
+fm_total_unit: transmitters
+fm_total_year: 2025
+fm_total_kind: official
+fm_total_source: https://ttja.ee/sites/default/files/documents/2025-07/FMraadio_2025.07.04.pdf
+fm_total_note: FM entries of the regulator's document of July 2025, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2025-07-04
+fm_basis: The regulator's document of all FM programmes with every frequency; no PI codes
+am_level: none
+dab_level: complete
+dab_as_of: 2026-12-28
+dab_basis: The DAB+ operators' own table of both ensembles with labels and service ids
+notes: FM PI codes are not published. Raadio XFM took over frequencies of Tre Raadio in January 2026, after the FM document.

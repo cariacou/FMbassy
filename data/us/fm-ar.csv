@@ -1,0 +1,383 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-xkhjr,,,,88100,KBAP,175536,US-AR,Batesville,tx,35.80,-91.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6yqge,,,,88100,KRQA,77546,US-AR,Bentonville,tx,36.39,-94.18,1,,,,3,us-fcc-lms,2026-12-28
+us-06b4v,,,,88100,KBPW,91490,US-AR,Hampton,tx,33.54,-92.47,60,,,,3,us-fcc-lms,2026-12-28
+us-59ybn,,,,88100,KCGS-FM,765851,US-AR,Marshall,tx,35.90,-92.62,0.38,,,,3,us-fcc-lms,2026-12-28
+us-dv55j,,,,88300,KBCM,84785,US-AR,Blytheville,tx,35.91,-89.89,1.2,,,,3,us-fcc-lms,2026-12-28
+us-jhdac,,,,88300,KXUA,86662,US-AR,Fayetteville,tx,36.07,-94.18,0.47,,,,3,us-fcc-lms,2026-12-28
+us-fnxej,,,,88300,KJSB,106689,US-AR,Jonesboro,tx,35.81,-90.81,1.9,,,,3,us-fcc-lms,2026-12-28
+us-m9pmp,,,,88300,KABF,2772,US-AR,Little Rock,tx,34.79,-92.48,91,,,,3,us-fcc-lms,2026-12-28
+us-xv36z,,,,88500,K203BO,4239,US-AR,Mena,tx,34.59,-94.24,0.205,,,,3,us-fcc-lms,2026-12-28
+us-szp6r,,,,88500,KWMV,764223,US-AR,Mountain View,tx,35.85,-92.12,0.95,,,,3,us-fcc-lms,2026-12-28
+us-6cmjc,,,,88500,KTYC,175551,US-AR,Nashville,tx,33.96,-93.87,5,,,,3,us-fcc-lms,2026-12-28
+us-rs5wp,,,,88500,KIJA,768016,US-AR,Sulphur Springs,tx,36.45,-94.49,4.2,,,,3,us-fcc-lms,2026-12-28
+us-61fft,,,,88500,KOYR,176803,US-AR,Yorktown,tx,33.73,-91.82,4.5,,,,3,us-fcc-lms,2026-12-28
+us-zxj4c,,,,88700,KBPU,92030,US-AR,De Queen,tx,34.04,-94.37,5,,,,3,us-fcc-lms,2026-12-28
+us-zd4kj,,,,88700,KSMD,767972,US-AR,Dover,tx,35.49,-92.90,10,,,,3,us-fcc-lms,2026-12-28
+us-yqs02,,,,88700,KGSF,92987,US-AR,Huntsville,tx,36.36,-93.75,5,,,,3,us-fcc-lms,2026-12-28
+us-r71cj,,,,88700,KPGC,767350,US-AR,Norman,tx,34.46,-93.68,2.1,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88700,K204DN,92655,US-AR,Paragould,tx,36.07,-90.63,0.14,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88700,K204DO,92518,US-AR,Pine Bluff,tx,34.22,-92.01,0.099,,,,3,us-fcc-lms,2026-12-28
+us-q62mr,,,,88700,KLUY,176668,US-AR,Searcy,tx,35.26,-91.79,0.65,,,,3,us-fcc-lms,2026-12-28
+us-seyre,,,,88900,KAKV,91423,US-AR,El Dorado,tx,33.21,-92.71,26,,,,3,us-fcc-lms,2026-12-28
+us-40bwr,,,,88900,K205AA,4235,US-AR,Fayetteville,tx,36.07,-94.17,0.025,,,,3,us-fcc-lms,2026-12-28
+us-dpwm7,,,,88900,KAOW,1617,US-AR,Fort Smith,tx,35.45,-94.36,26.5,,,,3,us-fcc-lms,2026-12-28
+us-bv1m4,,,,88900,KWCV,175725,US-AR,Walnut Ridge,tx,35.98,-91.34,64,,,,3,us-fcc-lms,2026-12-28
+us-4sm40,,,,89100,KDCY,763544,US-AR,Eudora,tx,33.10,-91.27,1.5,,,,3,us-fcc-lms,2026-12-28
+us-7b4sg,,,,89100,KUAR,4296,US-AR,Little Rock,tx,34.80,-92.49,39.5,,,,3,us-fcc-lms,2026-12-28
+us-kkmmy,,,,89300,KAYH,79130,US-AR,Fayetteville,tx,36.18,-94.09,25,,,,3,us-fcc-lms,2026-12-28
+us-03675,,,,89300,KQWM,766587,US-AR,Mena,tx,34.69,-94.39,4.5,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89300,K207CW,92540,US-AR,Paris,tx,35.17,-93.68,0.01,,,,3,us-fcc-lms,2026-12-28
+us-3syqs,,,,89300,KKLT,91620,US-AR,Texarkana,tx,33.39,-93.86,23,,,,3,us-fcc-lms,2026-12-28
+us-jgjd4,,,,89500,KCAC,8467,US-AR,Camden,tx,33.65,-92.68,10,,,,3,us-fcc-lms,2026-12-28
+us-kxsr8,,,,89500,KBMJ,87466,US-AR,Heber Springs,tx,35.73,-92.26,70,,,,3,us-fcc-lms,2026-12-28
+us-kkmmy,,,,89500,K208GP,92408,US-AR,Hot Springs,tx,34.40,-93.12,0.028,,,,3,us-fcc-lms,2026-12-28
+us-j0g2x,,,,89700,KBHN,92814,US-AR,Booneville,tx,35.14,-94.06,59,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,89700,K209DT,93576,US-AR,El Dorado,tx,33.21,-92.70,0.205,,,,3,us-fcc-lms,2026-12-28
+us-87nv8,,,,89700,KXAR,767360,US-AR,Emmet,tx,33.73,-93.47,3,,,,3,us-fcc-lms,2026-12-28
+us-4qtq5,,,,89700,KJSA,176248,US-AR,Jonesboro,tx,35.92,-90.85,10.5,,,,3,us-fcc-lms,2026-12-28
+us-em6hk,,,,89700,KUAP,6113,US-AR,Pine Bluff,tx,34.24,-92.02,50,,,,3,us-fcc-lms,2026-12-28
+us-nzr1f,,,,89900,KVMN,9418,US-AR,Cave City,tx,35.95,-91.55,3.3,,,,3,us-fcc-lms,2026-12-28
+us-gepb6,,,,89900,K210BN,1657,US-AR,Clarksville,tx,35.42,-93.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-re67z,,,,89900,K210DV,151020,US-AR,De Queen,tx,34.04,-94.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h6bw5,,,,89900,KEUD,766248,US-AR,Eudora,tx,33.11,-91.26,50,,,,3,us-fcc-lms,2026-12-28
+us-g9c69,,,,89900,KWHA,176074,US-AR,West Helena,tx,34.53,-90.61,5,,,,3,us-fcc-lms,2026-12-28
+us-k61vj,,,,90100,KCVC,91227,US-AR,Cherry Valley,tx,35.60,-90.52,4,,,,3,us-fcc-lms,2026-12-28
+us-xj7yq,,,,90100,KBNV,82694,US-AR,Fayetteville,tx,36.13,-93.99,16,,,,3,us-fcc-lms,2026-12-28
+us-m8y45,,,,90100,KLRO,9785,US-AR,Hot Springs,tx,34.51,-93.08,38,,,,3,us-fcc-lms,2026-12-28
+us-gepb6,,,,90100,K211BX,1555,US-AR,Pocahontas,tx,36.31,-91.02,0.17,,,,3,us-fcc-lms,2026-12-28
+us-j3are,,,,90300,KCAV,172443,US-AR,Marshall,tx,35.87,-92.65,1.2,,,,3,us-fcc-lms,2026-12-28
+us-3xzrq,,,,90300,KLFS,93775,US-AR,Van Buren,tx,35.39,-94.55,2.4,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90500,K213EU,88124,US-AR,Fayetteville,tx,36.02,-94.22,0.05,,,,3,us-fcc-lms,2026-12-28
+us-n53cr,,,,90500,KAOG,1673,US-AR,Jonesboro,tx,35.81,-90.81,40,,,,3,us-fcc-lms,2026-12-28
+us-m4pv0,,,,90500,KLRE-FM,37788,US-AR,Little Rock,tx,34.68,-92.32,19,,,,3,us-fcc-lms,2026-12-28
+us-8yzww,,,,90500,KNLL,85071,US-AR,Nashville,tx,33.50,-93.58,100,,,,3,us-fcc-lms,2026-12-28
+us-bv1m4,,,,90500,K213CN,88930,US-AR,West Memphis,tx,35.13,-90.09,0.08,,,,3,us-fcc-lms,2026-12-28
+us-qr5hy,,,,90700,KLFH,89309,US-AR,Fort Smith,tx,35.17,-93.68,26,,,,3,us-fcc-lms,2026-12-28
+us-04cv1,,,,90700,KLMK,84852,US-AR,Marvell,tx,34.62,-90.98,50,,,,3,us-fcc-lms,2026-12-28
+us-q1j6g,,,,90700,KLRM,93114,US-AR,Melbourne,tx,36.09,-92.26,7,,,,3,us-fcc-lms,2026-12-28
+us-gvpbf,,,,90900,KBSA,4217,US-AR,El Dorado,tx,33.27,-92.70,3,,,,3,us-fcc-lms,2026-12-28
+us-cz5a7,,,,90900,KNFR,175961,US-AR,Gravel Ridge,tx,35.01,-92.07,1.5,,,,3,us-fcc-lms,2026-12-28
+us-wjznh,,,,90900,KLLN,48700,US-AR,Newark,tx,35.72,-91.44,4,,,,3,us-fcc-lms,2026-12-28
+us-q3f1m,,,,91100,KVGF,767790,US-AR,Fox,tx,35.73,-92.26,3.1,,,,3,us-fcc-lms,2026-12-28
+us-bv1m4,,,,91100,K216GL,82546,US-AR,Jonesboro,tx,35.80,-90.74,0.127,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,91100,K216FX,10931,US-AR,Mena,tx,34.57,-94.23,0.095,,,,3,us-fcc-lms,2026-12-28
+us-mbt9g,,,,91100,KMTC,58266,US-AR,Russellville,tx,35.30,-93.15,0.36,,,,3,us-fcc-lms,2026-12-28
+us-2ms00,,,,91100,KANX,1710,US-AR,Sheridan,tx,34.29,-92.49,40,,,,3,us-fcc-lms,2026-12-28
+us-db2d9,,,,91300,KUCA,69401,US-AR,Conway,tx,35.05,-92.46,5,,,,3,us-fcc-lms,2026-12-28
+us-xv36z,,,,91300,KUAF,4307,US-AR,Fayetteville,tx,35.84,-94.03,11.5,,,,3,us-fcc-lms,2026-12-28
+us-gepb6,,,,91300,K217BW,1605,US-AR,Warren,tx,33.62,-92.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bh5sc,,,,91500,KALR,2536,US-AR,Hot Springs,tx,34.62,-93.01,4.5,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91500,K218DE,92689,US-AR,Jonesboro,tx,35.91,-90.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jdmah,,,,91500,KCMH,10913,US-AR,Mountain Home,tx,36.27,-92.42,26,,,,3,us-fcc-lms,2026-12-28
+us-9scjd,,,,91700,KEJA,171670,US-AR,Cale,tx,33.48,-93.27,3,,,,3,us-fcc-lms,2026-12-28
+us-fcmpw,,,,91700,KBDO,78630,US-AR,Des Arc,tx,35.00,-91.74,56,,,,3,us-fcc-lms,2026-12-28
+us-9whre,,,,91700,K219LZ,78828,US-AR,Springdale,tx,36.20,-94.10,0.14,,,,3,us-fcc-lms,2026-12-28
+us-nn3x2,,,,91900,KGPW,767676,US-AR,Caddo Valley,tx,34.35,-93.16,4.8,,,,3,us-fcc-lms,2026-12-28
+us-t2zcc,,,,91900,KCVL-FM,767530,US-AR,Clarksville,tx,35.46,-93.49,6,,,,3,us-fcc-lms,2026-12-28
+us-9n7ra,,,,91900,KHLR,87465,US-AR,Harrison,tx,36.37,-93.22,5.5,,,,3,us-fcc-lms,2026-12-28
+us-mn25h,,,,91900,KASU,2785,US-AR,Jonesboro,tx,35.89,-90.67,100,,,,3,us-fcc-lms,2026-12-28
+us-rexbx,,,,91900,KWQX,173021,US-AR,Perryville,tx,34.90,-92.85,0.14,,,,3,us-fcc-lms,2026-12-28
+us-n9ksp,,,,91900,KXRJ,2786,US-AR,Russellville,tx,35.30,-93.14,0.1,,,,3,us-fcc-lms,2026-12-28
+us-88kjq,,,,92100,KHPQ,71395,US-AR,Clinton,tx,35.66,-92.27,10,,,,3,us-fcc-lms,2026-12-28
+us-rzsyv,,,,92100,KDQN-FM,30599,US-AR,De Queen,tx,34.23,-94.29,50,,,,3,us-fcc-lms,2026-12-28
+us-d3x8w,,,,92100,KQSM-FM,16569,US-AR,Fayetteville,tx,36.18,-93.98,7.6,,,,3,us-fcc-lms,2026-12-28
+us-8yww2,,,,92300,K290BU,22426,US-AR,Mt. Nebo,tx,35.23,-93.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mmmcb,,,,92300,KIPR,13925,US-AR,Pine Bluff,tx,34.37,-92.17,100,,,,3,us-fcc-lms,2026-12-28
+us-856sm,,,,92500,K223DK,142340,US-AR,Morrilton,tx,35.15,-92.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nrcfh,,,,92500,KWYN-FM,18182,US-AR,Wynne,tx,35.18,-90.75,50,,,,3,us-fcc-lms,2026-12-28
+us-pazcz,,,,92700,KBEU,191500,US-AR,Bearden,tx,33.65,-92.68,6,,,,3,us-fcc-lms,2026-12-28
+us-exxpd,,,,92700,KDYN-FM,22057,US-AR,Coal Hill,tx,35.49,-93.89,12.5,,,,3,us-fcc-lms,2026-12-28
+us-9pmbp,,,,92700,KRZP,189491,US-AR,Gassville,tx,36.34,-92.43,3.1,,,,3,us-fcc-lms,2026-12-28
+us-k54yw,,,,92700,K224DW,148981,US-AR,Jonesboro,tx,35.82,-90.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zk3nv,,,,92700,K224FN,200499,US-AR,Pine Bluff,tx,34.21,-92.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-edw0w,,,,92700,KCON,14465,US-AR,Vilonia,tx,35.06,-92.07,25,,,,3,us-fcc-lms,2026-12-28
+us-anmjc,,,,92900,KYFE-LP,196941,US-AR,Bentonville,tx,36.39,-94.18,0.038,,,,3,us-fcc-lms,2026-12-28
+us-tgs5f,,,,92900,KHRN-LP,782217,US-AR,Helena,tx,34.53,-90.59,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wywv9,,,,92900,KVRE,8150,US-AR,Hot Springs Village,tx,34.64,-93.19,6,,,,3,us-fcc-lms,2026-12-28
+us-c85k3,,,,93100,KZLE,72262,US-AR,Batesville,tx,35.89,-91.73,99,,,,3,us-fcc-lms,2026-12-28
+us-kwr7e,,,,93100,KHDX,26912,US-AR,Conway,tx,35.10,-92.44,0.008,,,,3,us-fcc-lms,2026-12-28
+us-r6678,,,,93100,K226BS,22412,US-AR,Fort Smith,tx,35.35,-94.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-m27cr,,,,93100,KAWX-LP,785620,US-AR,Mena,tx,34.59,-94.24,0.1,,,,3,us-fcc-lms,2026-12-28
+us-m8y45,,,,93100,K226AG,59475,US-AR,Pine Bluff,tx,34.20,-92.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dm79d,,,,93100,K226CU,202059,US-AR,Russellville,tx,35.23,-93.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8bnch,,,,93300,KMJI,7828,US-AR,Ashdown,tx,33.50,-94.21,7.7,,,,3,us-fcc-lms,2026-12-28
+us-ycjaq,,,,93300,KVNB,39751,US-AR,Bryant,tx,34.74,-92.32,22,,,,3,us-fcc-lms,2026-12-28
+us-yg7ma,,,,93300,KAGL,48949,US-AR,El Dorado,tx,33.13,-92.85,18,,,,3,us-fcc-lms,2026-12-28
+us-vwqe8,,,,93300,KWEM-LP,193203,US-AR,West Memphis,tx,35.19,-90.26,0.043,,,,3,us-fcc-lms,2026-12-28
+us-rwge0,,,,93500,KPWA,170989,US-AR,Bismarck,tx,34.21,-93.30,11.5,,,,3,us-fcc-lms,2026-12-28
+us-4yps9,,,,93500,KBFC,22053,US-AR,Forrest City,tx,34.88,-90.92,25,,,,3,us-fcc-lms,2026-12-28
+us-zyfmz,,,,93500,KOMT,84090,US-AR,Lakeview,tx,36.31,-92.43,16,,,,3,us-fcc-lms,2026-12-28
+us-q1j6g,,,,93700,K229CF,140423,US-AR,Batesville,tx,35.71,-91.59,0.17,,,,3,us-fcc-lms,2026-12-28
+us-3fgcm,,,,93700,KHTL,63336,US-AR,Fort Smith,tx,35.71,-94.14,88,,,,3,us-fcc-lms,2026-12-28
+us-5d1z3,,,,93700,KJBR,3465,US-AR,Marked Tree,tx,35.60,-90.52,2.1,,,,3,us-fcc-lms,2026-12-28
+us-v569y,,,,93700,KHBM-FM,42063,US-AR,Monticello,tx,33.78,-91.72,23,,,,3,us-fcc-lms,2026-12-28
+us-4j2cy,,,,93700,KFFH-LP,788545,US-AR,North Little Rock,tx,34.77,-92.35,0.013,,,,3,us-fcc-lms,2026-12-28
+us-zt44g,,,,93900,KAMJ,24666,US-AR,Gosnell,tx,35.90,-89.88,1,,,,3,us-fcc-lms,2026-12-28
+us-3fgcm,,,,94100,K231BS,22386,US-AR,Fort Smith,tx,35.35,-94.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1ah6m,,,,94100,KKPT,60364,US-AR,Little Rock,tx,34.80,-92.49,8.7,,,,3,us-fcc-lms,2026-12-28
+us-s4c68,,,,94100,K231BV,142875,US-AR,Newport,tx,35.61,-91.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zkrh9,,,,94300,K232FT,201198,US-AR,El Dorado,tx,33.27,-92.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p417g,,,,94300,KZZC-LP,195886,US-AR,Hope,tx,33.66,-93.59,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ye71x,,,,94300,KAMO-FM,31881,US-AR,Rogers,tx,36.40,-93.93,25,,,,3,us-fcc-lms,2026-12-28
+us-t6n07,,,,94300,KCMC-FM,166081,US-AR,Viola,tx,36.33,-91.98,8.1,,,,3,us-fcc-lms,2026-12-28
+us-trv5g,,,,94500,KFPW-FM,26911,US-AR,Barling,tx,35.27,-94.36,18.5,,,,3,us-fcc-lms,2026-12-28
+us-0jnzz,,,,94500,K233BF,146083,US-AR,Greenbrier,tx,34.69,-92.31,0.185,,,,3,us-fcc-lms,2026-12-28
+us-tdah3,,,,94500,KJIW-FM,19237,US-AR,Helena,tx,34.73,-90.44,36,,,,3,us-fcc-lms,2026-12-28
+us-7b4sg,,,,94500,K233AD,37790,US-AR,Monticello,tx,33.60,-91.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s7sjt,,,,94700,K234BV,147401,US-AR,Clinton,tx,35.64,-92.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w07rw,,,,94700,KDNY-LP,194587,US-AR,Hope,tx,33.66,-93.60,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1kc1r,,,,94700,KLJK,52903,US-AR,Weiner,tx,35.56,-90.82,6,,,,3,us-fcc-lms,2026-12-28
+us-haac7,,,,94900,KRMW,70257,US-AR,Cedarville,tx,35.85,-94.38,21,,,,3,us-fcc-lms,2026-12-28
+us-gep1f,,,,94900,K235CE,149730,US-AR,Harrison,tx,36.24,-93.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tsp4w,,,,94900,KHKN,61366,US-AR,Maumelle,tx,34.44,-92.22,100,,,,3,us-fcc-lms,2026-12-28
+us-qr5hy,,,,94900,K235DB,22395,US-AR,Mena,tx,34.59,-94.24,0.205,,,,3,us-fcc-lms,2026-12-28
+us-3as2f,,,,95100,KAMS,51107,US-AR,Mammoth Spring,tx,36.55,-91.43,100,,,,3,us-fcc-lms,2026-12-28
+us-n308a,,,,95300,KCXY,23279,US-AR,East Camden,tx,33.50,-92.81,100,,,,3,us-fcc-lms,2026-12-28
+us-tpgxb,,,,95300,K237FT,143457,US-AR,Eureka Springs,tx,36.36,-93.75,0.092,,,,3,us-fcc-lms,2026-12-28
+us-7992v,,,,95300,K237GR,154564,US-AR,Johnson,tx,36.15,-94.19,0.044,,,,3,us-fcc-lms,2026-12-28
+us-8t6pc,,,,95300,K237FI,146186,US-AR,Jonesboro,tx,35.80,-90.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-45mfg,,,,95300,KVHU,164173,US-AR,Judsonia,tx,35.23,-91.49,14,,,,3,us-fcc-lms,2026-12-28
+us-e24kw,,,,95300,K237GW,201398,US-AR,Little Rock,tx,34.78,-92.19,0.24,,,,3,us-fcc-lms,2026-12-28
+us-3twxd,,,,95300,KERX,40744,US-AR,Paris,tx,35.37,-93.74,50,,,,3,us-fcc-lms,2026-12-28
+us-sz9g7,,,,95500,KOYH,190430,US-AR,Elaine,tx,34.37,-90.64,6,,,,3,us-fcc-lms,2026-12-28
+us-s2ssa,,,,95500,K238BN,138337,US-AR,Wynne,tx,35.20,-90.72,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b0ctk,,,,95700,KSEC,34795,US-AR,Bentonville,tx,36.30,-94.17,6,,,,3,us-fcc-lms,2026-12-28
+us-031zg,,,,95700,KSSN,61363,US-AR,Little Rock,tx,34.80,-92.49,3.7,,,,3,us-fcc-lms,2026-12-28
+us-sk9rd,,,,95900,KWHF,51923,US-AR,Harrisburg,tx,35.80,-90.82,42,,,,3,us-fcc-lms,2026-12-28
+us-8qtf9,,,,95900,KUUZ,15961,US-AR,Lake Village,tx,33.35,-91.10,20,,,,3,us-fcc-lms,2026-12-28
+us-tvm7k,,,,96100,KMRX,35010,US-AR,El Dorado,tx,33.27,-92.66,100,,,,3,us-fcc-lms,2026-12-28
+us-35yd5,,,,96100,K241CE,22394,US-AR,Fayetteville,tx,36.02,-94.22,0.062,,,,3,us-fcc-lms,2026-12-28
+us-fj7fp,,,,96100,K241AP,144644,US-AR,Ferndale,tx,34.79,-92.48,0.099,,,,3,us-fcc-lms,2026-12-28
+us-mk3jh,,,,96100,KCWD,26242,US-AR,Harrison,tx,36.12,-92.97,8,,,,3,us-fcc-lms,2026-12-28
+us-4q4t3,,,,96100,K241CY,200187,US-AR,Stuttgart,tx,34.43,-91.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-55dmw,,,,96300,KHLS,63607,US-AR,Blytheville,tx,35.92,-89.87,100,,,,3,us-fcc-lms,2026-12-28
+us-a371w,,,,96300,KTTG,71487,US-AR,Mena,tx,34.69,-93.94,47,,,,3,us-fcc-lms,2026-12-28
+us-fh1rg,,,,96300,K242AZ,146194,US-AR,Searcy,tx,35.54,-91.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-m5cd4,,,,96500,KHTE-FM,40746,US-AR,England,tx,34.52,-92.13,10.5,,,,3,us-fcc-lms,2026-12-28
+us-7sw40,,,,96500,KQIX-LP,135062,US-AR,Perryville,tx,35.04,-92.79,0.008,,,,3,us-fcc-lms,2026-12-28
+us-bafek,,,,96500,K243CR,200188,US-AR,Pocahontas,tx,36.28,-90.95,0.25,,,,3,us-fcc-lms,2026-12-28
+us-78wym,,,,96500,KDUA-LP,134998,US-AR,Rogers,tx,36.33,-94.14,0.043,,,,3,us-fcc-lms,2026-12-28
+us-52rz0,,,,96700,KXRD,51098,US-AR,Fayetteville,tx,35.90,-94.10,25,,,,3,us-fcc-lms,2026-12-28
+us-e2k2n,,,,96700,KLXQ,33874,US-AR,Hot Springs,tx,34.53,-93.06,0.94,,,,3,us-fcc-lms,2026-12-28
+us-ez7qp,,,,96700,KOKR,48743,US-AR,Newport,tx,35.48,-91.38,40,,,,3,us-fcc-lms,2026-12-28
+us-vw1yh,,,,96900,K245BJ,69859,US-AR,Berryville,tx,36.35,-93.49,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rx7z4,,,,96900,KWLR,23849,US-AR,Bigelow,tx,34.89,-92.41,19,,,,3,us-fcc-lms,2026-12-28
+us-8t6pc,,,,96900,K245CW,200191,US-AR,Jonesboro,tx,35.95,-90.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mb64n,,,,96900,KWLR-FM1,778341,US-AR,Little Rock,tx,34.77,-92.36,1.4,,,,3,us-fcc-lms,2026-12-28
+us-2cdgh,,,,96900,KSSW,88051,US-AR,Nashville,tx,33.99,-93.87,6,,,,3,us-fcc-lms,2026-12-28
+us-ma8sy,,,,97100,KJMT,162375,US-AR,Calico Rock,tx,36.01,-92.29,5.2,,,,3,us-fcc-lms,2026-12-28
+us-wj3s1,,,,97100,KAMD-FM,8469,US-AR,Camden,tx,33.59,-92.83,50,,,,3,us-fcc-lms,2026-12-28
+us-xmn1a,,,,97100,K246CT,200195,US-AR,Dardanelle,tx,35.23,-93.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rj0k0,,,,97100,KOJC-LP,785906,US-AR,Springdale,tx,36.18,-94.09,0.012,,,,3,us-fcc-lms,2026-12-28
+us-kc2vg,,,,97300,KDEW-FM,40747,US-AR,De Witt,tx,34.21,-91.42,50,,,,3,us-fcc-lms,2026-12-28
+us-8bzpp,,,,97300,KPSQ-LP,191871,US-AR,Fayetteville,tx,36.06,-94.16,0.018,,,,3,us-fcc-lms,2026-12-28
+us-s7sjt,,,,97300,K247CQ,201391,US-AR,Guy,tx,35.30,-92.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-swqzh,,,,97300,KHEL-LP,134355,US-AR,Rogers,tx,36.33,-94.14,0.097,,,,3,us-fcc-lms,2026-12-28
+us-6y6zv,,,,97300,KJAT-LP,135764,US-AR,Sulphur Springs,tx,36.48,-94.45,0.1,,,,3,us-fcc-lms,2026-12-28
+us-x2dk5,,,,97500,K248DA,151045,US-AR,Harrison,tx,36.25,-93.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-n62a7,,,,97500,KQUS-FM,16572,US-AR,Hot Springs,tx,34.40,-93.12,100,,,,3,us-fcc-lms,2026-12-28
+us-481aq,,,,97500,K248DM,203008,US-AR,Huntsville,tx,36.08,-93.72,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jnemn,,,,97700,KJSM-FM,26390,US-AR,Augusta,tx,35.18,-91.40,100,,,,3,us-fcc-lms,2026-12-28
+us-t2kc6,,,,97700,KENJ-LP,195291,US-AR,Lowell,tx,36.26,-94.14,0.078,,,,3,us-fcc-lms,2026-12-28
+us-phf7j,,,,97900,K250BQ,106622,US-AR,Camden,tx,33.56,-92.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4aa5e,,,,97900,K250CE,201191,US-AR,Hot Springs,tx,34.57,-93.08,0.18,,,,3,us-fcc-lms,2026-12-28
+us-7538e,,,,97900,K250BH,144082,US-AR,Jonesboro,tx,35.95,-90.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mcq08,,,,97900,KTLO-FM,35672,US-AR,Mountain Home,tx,36.17,-92.25,30,,,,3,us-fcc-lms,2026-12-28
+us-gf2rp,,,,97900,K250CF,201566,US-AR,Sherwood,tx,34.77,-92.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-paebs,,,,98100,KTPB,190416,US-AR,Altheimer,tx,34.17,-91.84,9.5,,,,3,us-fcc-lms,2026-12-28
+us-dm79d,,,,98100,K251CO,200259,US-AR,Dardanelle,tx,35.23,-93.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-m5hat,,,,98100,KINC-LP,195289,US-AR,Little Rock,tx,34.89,-92.10,0.05,,,,3,us-fcc-lms,2026-12-28
+us-770dh,,,,98300,KFCM,34416,US-AR,Ash Flat,tx,36.37,-91.48,25,,,,3,us-fcc-lms,2026-12-28
+us-eawdb,,,,98300,KKEG,16571,US-AR,Bentonville,tx,36.13,-93.99,100,,,,3,us-fcc-lms,2026-12-28
+us-c4wt4,,,,98500,K253BQ,146807,US-AR,Jonesboro,tx,35.82,-90.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-acnh4,,,,98500,KURB,19559,US-AR,Little Rock,tx,34.80,-92.50,100,,,,3,us-fcc-lms,2026-12-28
+us-h1p6x,,,,98700,KMLK,19090,US-AR,El Dorado,tx,33.21,-92.69,14,,,,3,us-fcc-lms,2026-12-28
+us-agc90,,,,98700,KDIV-LP,196533,US-AR,Fayetteville,tx,36.03,-94.18,0.1,,,,3,us-fcc-lms,2026-12-28
+us-m6zvc,,,,98700,K254AM,85710,US-AR,Fort Smith,tx,35.29,-94.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vagb2,,,,98700,KNAS,54822,US-AR,Nashville,tx,34.01,-93.87,19,,,,3,us-fcc-lms,2026-12-28
+us-yc3xt,,,,98900,K255DN,146181,US-AR,Conway,tx,35.11,-92.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yfyfv,,,,98900,K255DI,200595,US-AR,Fordyce,tx,33.80,-92.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-j6spz,,,,98900,K255BH,150880,US-AR,Glenwood,tx,34.31,-93.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3s1d1,,,,98900,KWCP-LP,195491,US-AR,Little Rock,tx,34.71,-92.37,0.1,,,,3,us-fcc-lms,2026-12-28
+us-0vs4f,,,,98900,K255AX,150984,US-AR,Pine Bluff,tx,34.28,-92.13,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y0hgj,,,,98900,KMRW-LP,196505,US-AR,Springdale,tx,36.17,-94.19,0.028,,,,3,us-fcc-lms,2026-12-28
+us-bwhr1,,,,99100,K256BG,143398,US-AR,Bentonville,tx,36.39,-94.17,0.205,,,,3,us-fcc-lms,2026-12-28
+us-vm2yv,,,,99100,KMAG,22098,US-AR,Fort Smith,tx,35.17,-93.68,100,,,,3,us-fcc-lms,2026-12-28
+us-jdmah,,,,99100,K256CF,142059,US-AR,Harrison,tx,36.23,-93.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2zns6,,,,99100,KHSA-LP,135443,US-AR,Hot Springs,tx,34.50,-93.06,0.1,,,,3,us-fcc-lms,2026-12-28
+us-mg4xt,,,,99100,KRZS,87603,US-AR,Pangburn,tx,35.49,-91.86,25,,,,3,us-fcc-lms,2026-12-28
+us-fv2n3,,,,99100,KILB-LP,193673,US-AR,Paron,tx,34.75,-92.78,0.1,,,,3,us-fcc-lms,2026-12-28
+us-n07kx,,,,99100,KVMZ,86171,US-AR,Waldo,tx,33.30,-93.23,4.1,,,,3,us-fcc-lms,2026-12-28
+us-qfjg6,,,,99300,KASR,77279,US-AR,Atkins,tx,35.24,-92.88,5,,,,3,us-fcc-lms,2026-12-28
+us-w062g,,,,99300,KTPG,171030,US-AR,Paragould,tx,35.91,-90.62,18.5,,,,3,us-fcc-lms,2026-12-28
+us-z6wcp,,,,99300,KPBA,190417,US-AR,Pine Bluff,tx,34.22,-91.97,6,,,,3,us-fcc-lms,2026-12-28
+us-vpzqv,,,,99300,K257HA,151073,US-AR,Sheridan,tx,34.37,-92.83,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5z4te,,,,99500,KBTA-FM,85325,US-AR,Batesville,tx,35.87,-91.59,3.4,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,99500,K258CE,157551,US-AR,Fort Smith,tx,35.35,-94.43,0.08,,,,3,us-fcc-lms,2026-12-28
+us-fkb92,,,,99500,KAKS,69858,US-AR,Goshen,tx,36.18,-94.09,3.6,,,,3,us-fcc-lms,2026-12-28
+us-k004t,,,,99500,KHMB,34020,US-AR,Hamburg,tx,33.23,-91.80,3.2,,,,3,us-fcc-lms,2026-12-28
+us-e6rfv,,,,99500,KDIS-FM,47309,US-AR,Little Rock,tx,34.74,-92.32,5.7,,,,3,us-fcc-lms,2026-12-28
+us-a1ke2,,,,99500,KMTB,52175,US-AR,Murfreesboro,tx,34.10,-93.69,25,,,,3,us-fcc-lms,2026-12-28
+us-rnkb0,,,,99700,KWPS-FM,183370,US-AR,Caddo Valley,tx,34.35,-93.16,0.98,,,,3,us-fcc-lms,2026-12-28
+us-jzzb8,,,,99900,KTCS-FM,5220,US-AR,Fort Smith,tx,35.07,-94.68,100,,,,3,us-fcc-lms,2026-12-28
+us-0jnzz,,,,99900,K260DT,202938,US-AR,Little Rock,tx,34.77,-92.35,0.099,,,,3,us-fcc-lms,2026-12-28
+us-a2kbz,,,,99900,KGPQ,51150,US-AR,Monticello,tx,33.72,-91.81,25,,,,3,us-fcc-lms,2026-12-28
+us-46zzx,,,,99900,K260CS,143474,US-AR,Rogers,tx,36.30,-94.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-eq250,,,,99900,KWCK-FM,11744,US-AR,Searcy,tx,35.45,-91.95,50,,,,3,us-fcc-lms,2026-12-28
+us-13a5b,,,,100100,K261EA,153612,US-AR,Forrest City,tx,35.05,-90.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tfqbd,,,,100300,K262DM,139221,US-AR,Fort Smith,tx,35.35,-94.43,0.145,,,,3,us-fcc-lms,2026-12-28
+us-n9kqx,,,,100300,KRLY,33072,US-AR,Gravette,tx,36.43,-94.51,4,,,,3,us-fcc-lms,2026-12-28
+us-w8efj,,,,100300,KDJE,23025,US-AR,Jacksonville,tx,34.80,-92.49,3.8,,,,3,us-fcc-lms,2026-12-28
+us-f43tp,,,,100500,K263CB,200528,US-AR,Springdale,tx,36.18,-94.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2d337,,,,100500,KZHE,201,US-AR,Stamps,tx,33.47,-93.25,50,,,,3,us-fcc-lms,2026-12-28
+us-0mkjb,,,,100500,KEGI,53473,US-AR,Trumann,tx,35.95,-90.67,38,,,,3,us-fcc-lms,2026-12-28
+us-9qvkh,,,,100700,K264DA,200315,US-AR,Decatur,tx,36.31,-94.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qhxww,,,,100700,KNSH,23869,US-AR,Fort Smith,tx,35.23,-94.34,50,,,,3,us-fcc-lms,2026-12-28
+us-ea6q4,,,,100700,KBHQ-LP,193187,US-AR,Harrison,tx,36.24,-93.12,0.036,,,,3,us-fcc-lms,2026-12-28
+us-jpzhc,,,,100700,KEAZ,48748,US-AR,Kensett,tx,35.31,-91.90,50,,,,3,us-fcc-lms,2026-12-28
+us-efywz,,,,100700,W264CO,141904,US-AR,Marion,tx,34.99,-89.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7g6km,,,,100900,KDEL-FM,24733,US-AR,Arkadelphia,tx,34.11,-93.05,3,,,,3,us-fcc-lms,2026-12-28
+us-e24kw,,,,100900,K265EO,150992,US-AR,England,tx,34.58,-91.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7nw5m,,,,100900,KESA,48520,US-AR,Eureka Springs,tx,36.36,-93.75,1.3,,,,3,us-fcc-lms,2026-12-28
+us-kb1rs,,,,100900,KWKK,31884,US-AR,Russellville,tx,35.28,-93.13,0.28,,,,3,us-fcc-lms,2026-12-28
+us-g7w94,,,,100900,KHOM,6619,US-AR,Salem,tx,36.59,-91.67,50,,,,3,us-fcc-lms,2026-12-28
+us-rxyds,,,,101100,KDXE,49255,US-AR,Cammack Village,tx,34.80,-92.50,0.85,,,,3,us-fcc-lms,2026-12-28
+us-21n96,,,,101100,KJBS-LP,134109,US-AR,Mena,tx,34.59,-94.24,0.061,,,,3,us-fcc-lms,2026-12-28
+us-bwhr1,,,,101100,KLAB,31470,US-AR,Siloam Springs,tx,36.19,-94.57,5.1,,,,3,us-fcc-lms,2026-12-28
+us-wyfm4,,,,101100,K266BS,151080,US-AR,Van Buren,tx,35.45,-94.37,0.092,,,,3,us-fcc-lms,2026-12-28
+us-8xq3m,,,,101300,KARV-FM,78267,US-AR,Ola,tx,35.02,-93.23,0.74,,,,3,us-fcc-lms,2026-12-28
+us-xc5g7,,,,101300,K267AS,151068,US-AR,Piggott,tx,35.95,-90.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4nmny,,,,101300,KDPX,190418,US-AR,Pine Bluff,tx,34.17,-91.84,13.5,,,,3,us-fcc-lms,2026-12-28
+us-ndq36,,,,101500,KOAR,35482,US-AR,Beebe,tx,35.13,-91.90,6,,,,3,us-fcc-lms,2026-12-28
+us-0dcbw,,,,101500,KZYQ,82035,US-AR,Eudora,tx,33.20,-91.26,15,,,,3,us-fcc-lms,2026-12-28
+us-bt55e,,,,101500,KXVB,88358,US-AR,Greenland,tx,35.90,-94.10,5.5,,,,3,us-fcc-lms,2026-12-28
+us-bmpvn,,,,101500,KLBQ,85169,US-AR,Junction City,tx,32.94,-92.62,4.5,,,,3,us-fcc-lms,2026-12-28
+us-v6atp,,,,101500,KLBL,39368,US-AR,Malvern,tx,34.36,-92.81,6,,,,3,us-fcc-lms,2026-12-28
+us-bvx2f,,,,101700,KBYB,33762,US-AR,Hope,tx,33.67,-93.62,50,,,,3,us-fcc-lms,2026-12-28
+us-pydzd,,,,101700,KVLO,28114,US-AR,Humnoke,tx,34.56,-91.75,6,,,,3,us-fcc-lms,2026-12-28
+us-2e42j,,,,101700,KVOM-FM,43831,US-AR,Morrilton,tx,35.16,-92.77,6,,,,3,us-fcc-lms,2026-12-28
+us-s4c68,,,,101700,KIYS,70465,US-AR,Walnut Ridge,tx,36.15,-90.68,10.5,,,,3,us-fcc-lms,2026-12-28
+us-tg1zf,,,,101700,KCTT-FM,178,US-AR,Yellville,tx,36.26,-92.69,6,,,,3,us-fcc-lms,2026-12-28
+us-e6qhm,,,,101900,KWNW,51855,US-AR,Crawfordsville,tx,35.20,-90.13,8.5,,,,3,us-fcc-lms,2026-12-28
+us-3fgcm,,,,101900,K270BR,22418,US-AR,Fort Smith,tx,35.35,-94.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2wr2s,,,,101900,KSUG,191357,US-AR,Heber Springs,tx,35.58,-91.93,9.4,,,,3,us-fcc-lms,2026-12-28
+us-8pcr4,,,,101900,KMXF,48955,US-AR,Lowell,tx,36.44,-93.97,10,,,,3,us-fcc-lms,2026-12-28
+us-kt0k3,,,,101900,KJDS,40223,US-AR,Mountain Pine,tx,34.45,-93.27,3.1,,,,3,us-fcc-lms,2026-12-28
+us-048zr,,,,102100,KUDO-LP,193160,US-AR,Harrison,tx,36.19,-93.03,0.1,,,,3,us-fcc-lms,2026-12-28
+us-xc5g7,,,,102100,K271CV,200190,US-AR,Jonesboro,tx,35.95,-90.69,0.24,,,,3,us-fcc-lms,2026-12-28
+us-3tv7a,,,,102100,KQOR,85585,US-AR,Mena,tx,34.55,-94.31,24,,,,3,us-fcc-lms,2026-12-28
+us-yeh0y,,,,102100,KOKY,15161,US-AR,Sherwood,tx,34.77,-92.34,4.1,,,,3,us-fcc-lms,2026-12-28
+us-xd7g0,,,,102300,KTRQ,67701,US-AR,Colt,tx,34.97,-90.85,40,,,,3,us-fcc-lms,2026-12-28
+us-2rcrd,,,,102300,KCJC,31886,US-AR,Dardanelle,tx,35.28,-93.10,0.28,,,,3,us-fcc-lms,2026-12-28
+us-vw1yh,,,,102300,K272FX,201165,US-AR,Eureka Springs,tx,36.36,-93.75,0.14,,,,3,us-fcc-lms,2026-12-28
+us-11cxd,,,,102300,KQEW,15310,US-AR,Fordyce,tx,33.96,-92.49,25,,,,3,us-fcc-lms,2026-12-28
+us-e4s0c,,,,102300,KGDA-LP,195805,US-AR,Fort Smith,tx,35.41,-94.39,0.1,,,,3,us-fcc-lms,2026-12-28
+us-fngax,,,,102300,KSSQ-LP,135619,US-AR,Siloam Springs,tx,36.17,-94.52,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ahjpw,,,,102500,KPZK-FM,25860,US-AR,Cabot,tx,34.98,-92.01,3,,,,3,us-fcc-lms,2026-12-28
+us-sfgy7,,,,102500,KOTN,81678,US-AR,Gould,tx,33.97,-91.55,6,,,,3,us-fcc-lms,2026-12-28
+us-mew1e,,,,102500,KUHS-LP,196928,US-AR,Hot Springs,tx,34.51,-93.08,0.002,,,,3,us-fcc-lms,2026-12-28
+us-0f09x,,,,102500,KLEK-LP,196022,US-AR,Jonesboro,tx,35.83,-90.68,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1t0hs,,,,102700,K274BJ,142099,US-AR,Harmon,tx,36.18,-94.30,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tseas,,,,102700,KWLT,60917,US-AR,North Crossett,tx,33.14,-92.07,25,,,,3,us-fcc-lms,2026-12-28
+us-4q4t3,,,,102700,K274BX,138338,US-AR,Stuttgart,tx,34.49,-91.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fh4a5,,,,102700,KBBQ-FM,37827,US-AR,Van Buren,tx,35.45,-94.37,17,,,,3,us-fcc-lms,2026-12-28
+us-xn7bx,,,,102900,KOZR-LP,135278,US-AR,Gentry,tx,36.25,-94.49,0.095,,,,3,us-fcc-lms,2026-12-28
+us-ar5hd,,,,102900,KHBZ,26235,US-AR,Harrison,tx,36.73,-93.09,100,,,,3,us-fcc-lms,2026-12-28
+us-xbth9,,,,102900,KFLO-LP,134653,US-AR,Jonesboro,tx,35.82,-90.71,0.086,,,,3,us-fcc-lms,2026-12-28
+us-fmjyn,,,,102900,KARN-FM,24151,US-AR,Sheridan,tx,34.54,-92.41,50,,,,3,us-fcc-lms,2026-12-28
+us-e7wfh,,,,102900,K275BR,148399,US-AR,Wynne,tx,35.26,-90.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rxc7h,,,,103100,KQLO-LP,191772,US-AR,Clarksville,tx,35.46,-93.45,0.1,,,,3,us-fcc-lms,2026-12-28
+us-eba1t,,,,103100,KXSA-FM,35992,US-AR,Dermott,tx,33.53,-91.46,5.5,,,,3,us-fcc-lms,2026-12-28
+us-7992v,,,,103100,K276CO,22406,US-AR,Fayetteville,tx,36.15,-94.19,0.14,,,,3,us-fcc-lms,2026-12-28
+us-8hr4k,,,,103100,KFFA-FM,16518,US-AR,Helena,tx,34.55,-90.61,13,,,,3,us-fcc-lms,2026-12-28
+us-wb1hy,,,,103300,KOBV-LP,192500,US-AR,Bentonville,tx,36.39,-94.18,0.061,,,,3,us-fcc-lms,2026-12-28
+us-4821b,,,,103300,KIXB,48946,US-AR,El Dorado,tx,33.24,-92.67,1,,,,3,us-fcc-lms,2026-12-28
+us-k9z91,,,,103300,K277DP,202855,US-AR,Little Rock,tx,34.80,-92.49,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rfgx5,,,,103300,KWOZ,46336,US-AR,Mountain View,tx,35.79,-91.96,100,,,,3,us-fcc-lms,2026-12-28
+us-bwhr1,,,,103500,K278BB,144056,US-AR,Fayetteville,tx,36.18,-94.09,0.075,,,,3,us-fcc-lms,2026-12-28
+us-mapn1,,,,103500,KHGG-FM,12231,US-AR,Mansfield,tx,35.18,-94.13,4.1,,,,3,us-fcc-lms,2026-12-28
+us-x0fmh,,,,103700,K279BJ,148689,US-AR,Blytheville,tx,35.91,-89.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cf372,,,,103700,KABZ,60134,US-AR,Little Rock,tx,34.80,-92.50,100,,,,3,us-fcc-lms,2026-12-28
+us-327wa,,,,103700,K279CQ,146178,US-AR,Paragould,tx,36.03,-90.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c7tjf,,,,103900,KPGG,4438,US-AR,Ashdown,tx,33.60,-94.08,5.1,,,,3,us-fcc-lms,2026-12-28
+us-dadcc,,,,103900,KERL,78214,US-AR,Earle,tx,35.26,-90.65,12.5,,,,3,us-fcc-lms,2026-12-28
+us-xh4j9,,,,103900,KKIX,48951,US-AR,Fayetteville,tx,36.09,-94.17,100,,,,3,us-fcc-lms,2026-12-28
+us-fe8k1,,,,104100,K281DJ,150843,US-AR,Benton,tx,34.51,-92.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xn9a5,,,,104100,KBRI,189490,US-AR,Clarendon,tx,34.67,-91.21,24,,,,3,us-fcc-lms,2026-12-28
+us-z3bs3,,,,104100,KENA-FM,84055,US-AR,Hatfield,tx,34.53,-94.36,28.5,,,,3,us-fcc-lms,2026-12-28
+us-hj7rn,,,,104100,KPOC-FM,59407,US-AR,Pocahontas,tx,36.28,-90.95,6,,,,3,us-fcc-lms,2026-12-28
+us-1bmjv,,,,104100,KIHW-LP,135189,US-AR,West Helena,tx,34.53,-90.61,0.024,,,,3,us-fcc-lms,2026-12-28
+us-3g25n,,,,104300,KARH,87570,US-AR,Fouke,tx,33.35,-93.84,5,,,,3,us-fcc-lms,2026-12-28
+us-0f2be,,,,104300,KGGG-LP,778367,US-AR,Jonesboro,tx,35.83,-90.68,0.1,,,,3,us-fcc-lms,2026-12-28
+us-t5cy3,,,,104300,KBCN-FM,14064,US-AR,Marshall,tx,35.87,-92.65,100,,,,3,us-fcc-lms,2026-12-28
+us-hdsxf,,,,104500,KMGC,29780,US-AR,Camden,tx,33.50,-92.81,3,,,,3,us-fcc-lms,2026-12-28
+us-dc4jx,,,,104500,K283CT,201111,US-AR,Dequeen,tx,34.04,-94.28,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6jmkx,,,,104500,KHHS,8149,US-AR,Pearcy,tx,34.46,-93.32,4.1,,,,3,us-fcc-lms,2026-12-28
+us-zady7,,,,104500,KTRN,4127,US-AR,White Hall,tx,34.25,-92.03,3,,,,3,us-fcc-lms,2026-12-28
+us-eweam,,,,104700,KFLI,88063,US-AR,Des Arc,tx,35.01,-91.67,25,,,,3,us-fcc-lms,2026-12-28
+us-gd4j1,,,,104700,KOOU,31839,US-AR,Hardy,tx,36.33,-91.44,5.4,,,,3,us-fcc-lms,2026-12-28
+us-pp6bh,,,,104700,KTOY,31348,US-AR,Texarkana,tx,33.43,-94.12,3.1,,,,3,us-fcc-lms,2026-12-28
+us-jh845,,,,104700,KQBK,71701,US-AR,Waldron,tx,35.18,-94.13,50,,,,3,us-fcc-lms,2026-12-28
+us-8zbtm,,,,104900,KAGH-FM,2936,US-AR,Crossett,tx,33.13,-91.95,6,,,,3,us-fcc-lms,2026-12-28
+us-zc40w,,,,104900,KZEQ-LP,195097,US-AR,Harrison,tx,36.19,-93.03,0.1,,,,3,us-fcc-lms,2026-12-28
+us-3fgcm,,,,104900,K285AY,22405,US-AR,Havana,tx,35.16,-93.68,0.076,,,,3,us-fcc-lms,2026-12-28
+us-vq4dd,,,,104900,KDXY,53472,US-AR,Lake City,tx,35.86,-90.58,13.5,,,,3,us-fcc-lms,2026-12-28
+us-2rzzj,,,,104900,KXNA,71703,US-AR,Springdale,tx,36.33,-94.38,2.75,,,,3,us-fcc-lms,2026-12-28
+us-vpr1q,,,,104900,KCLT,71608,US-AR,West Helena,tx,34.52,-90.67,3,,,,3,us-fcc-lms,2026-12-28
+us-hh5f7,,,,105100,KMJX,39689,US-AR,Conway,tx,34.80,-92.49,3.8,,,,3,us-fcc-lms,2026-12-28
+us-zjr54,,,,105100,K286AQ,140263,US-AR,El Dorado,tx,33.10,-92.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dqybn,,,,105300,K287AN,150321,US-AR,Fayetteville,tx,36.15,-94.19,0.062,,,,3,us-fcc-lms,2026-12-28
+us-p1tyg,,,,105300,KLFJ,43243,US-AR,Hoxie,tx,36.06,-91.05,25,,,,3,us-fcc-lms,2026-12-28
+us-mc5aq,,,,105300,KAKJ,36143,US-AR,Marianna,tx,34.79,-90.79,6,,,,3,us-fcc-lms,2026-12-28
+us-d6be6,,,,105500,KYEL,76511,US-AR,Danville,tx,35.10,-93.23,5.4,,,,3,us-fcc-lms,2026-12-28
+us-3fgcm,,,,105500,K288GO,22385,US-AR,Fort Smith,tx,35.35,-94.43,0.243,,,,3,us-fcc-lms,2026-12-28
+us-4aa5e,,,,105500,K288FP,150219,US-AR,Hot Springs,tx,34.40,-93.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-02hwn,,,,105500,K288EZ,150214,US-AR,Little Rock,tx,34.80,-92.24,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r0nv1,,,,105500,KILX,50772,US-AR,Lockesburg,tx,33.87,-93.93,25,,,,3,us-fcc-lms,2026-12-28
+us-mnmc5,,,,105500,KPFM,44022,US-AR,Mountain Home,tx,36.35,-92.40,19,,,,3,us-fcc-lms,2026-12-28
+us-axsp2,,,,105500,KBOA-FM,33673,US-AR,Piggott,tx,36.33,-90.12,6,,,,3,us-fcc-lms,2026-12-28
+us-jh10n,,,,105500,KWAK-FM,2775,US-AR,Stuttgart,tx,34.43,-91.44,2.7,,,,3,us-fcc-lms,2026-12-28
+us-w25f3,,,,105500,KWRF-FM,52651,US-AR,Warren,tx,33.63,-92.06,3,,,,3,us-fcc-lms,2026-12-28
+us-vets1,,,,105700,KBGB,164210,US-AR,Magness,tx,35.66,-91.65,20,,,,3,us-fcc-lms,2026-12-28
+us-m5we3,,,,105700,KMCK-FM,64630,US-AR,Prairie Grove,tx,36.19,-94.30,100,,,,3,us-fcc-lms,2026-12-28
+us-7n3x0,,,,105900,KLAZ,48947,US-AR,Hot Springs,tx,34.37,-93.03,95,,,,3,us-fcc-lms,2026-12-28
+us-wzg09,,,,106100,KFFB,57192,US-AR,Fairfield Bay,tx,35.68,-92.28,15.5,,,,3,us-fcc-lms,2026-12-28
+us-2zx3z,,,,106100,K291CK,140398,US-AR,Fayetteville,tx,36.18,-94.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-83ydb,,,,106300,KJBX,18085,US-AR,Cash,tx,35.98,-90.87,3.6,,,,3,us-fcc-lms,2026-12-28
+us-eepge,,,,106300,KZKZ-FM,20611,US-AR,Greenwood,tx,35.18,-94.18,15,,,,3,us-fcc-lms,2026-12-28
+us-ggt7c,,,,106300,K292HG,201199,US-AR,Hot Springs,tx,34.46,-93.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1tdx7,,,,106300,KOLL,38392,US-AR,Lonoke,tx,34.60,-91.86,50,,,,3,us-fcc-lms,2026-12-28
+us-b8f24,,,,106300,KYGL,12312,US-AR,Texarkana,tx,33.30,-93.95,50,,,,3,us-fcc-lms,2026-12-28
+us-ghq93,,,,106500,KBVA,23365,US-AR,Bella Vista,tx,36.31,-94.45,8,,,,3,us-fcc-lms,2026-12-28
+us-qcdp3,,,,106500,K293BS,138336,US-AR,Forrest City,tx,35.05,-90.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-m2w5r,,,,106500,KELD-FM,61239,US-AR,Hampton,tx,33.58,-92.27,17.5,,,,3,us-fcc-lms,2026-12-28
+us-aqtbx,,,,106500,KKIK,86169,US-AR,Horseshoe Bend,tx,36.26,-91.92,12,,,,3,us-fcc-lms,2026-12-28
+us-datz5,,,,106500,K293CE,147409,US-AR,Searcy,tx,35.29,-91.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qxstq,,,,106700,KBZU,6819,US-AR,Benton,tx,34.70,-92.50,10.5,,,,3,us-fcc-lms,2026-12-28
+us-wyfm4,,,,106700,K294DM,148870,US-AR,Fort Smith,tx,35.35,-94.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tcbdm,,,,106700,K276FJ,142879,US-AR,Walnut Ridge,tx,35.95,-90.69,0.21,,,,3,us-fcc-lms,2026-12-28
+us-tnze9,,,,106900,KCCJ-LP,134755,US-AR,Batesville,tx,35.78,-91.64,0.093,,,,3,us-fcc-lms,2026-12-28
+us-br3n8,,,,106900,K295BS,92678,US-AR,Bentonville,tx,36.39,-94.18,0.14,,,,3,us-fcc-lms,2026-12-28
+us-856sm,,,,106900,KMVM,29496,US-AR,Clarksville,tx,35.55,-93.41,6,,,,3,us-fcc-lms,2026-12-28
+us-ebagx,,,,106900,KXFE,774,US-AR,Dumas,tx,33.93,-91.63,25,,,,3,us-fcc-lms,2026-12-28
+us-64yjs,,,,106900,KYXK,52416,US-AR,Gurdon,tx,33.91,-93.24,17.5,,,,3,us-fcc-lms,2026-12-28
+us-e7wfh,,,,106900,K295CT,200186,US-AR,Wynne,tx,35.20,-90.72,0.24,,,,3,us-fcc-lms,2026-12-28
+us-hm8w4,,,,107100,KTHS-FM,35667,US-AR,Berryville,tx,36.33,-93.33,3.2,,,,3,us-fcc-lms,2026-12-28
+us-s9jzj,,,,107100,KCNY,31452,US-AR,Greenbrier,tx,35.30,-92.32,12.5,,,,3,us-fcc-lms,2026-12-28
+us-sd1ah,,,,107100,K296FC,143378,US-AR,Magnolia,tx,33.30,-93.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g7e0n,,,,107100,KXHT,5213,US-AR,Marion,tx,35.16,-90.10,2.75,,,,3,us-fcc-lms,2026-12-28
+us-7cgw1,,,,107100,KDRS-FM,59150,US-AR,Paragould,tx,36.03,-90.60,3,,,,3,us-fcc-lms,2026-12-28
+us-2x0n7,,,,107100,KTFS-FM,33541,US-AR,Texarkana,tx,33.43,-94.12,2.9,,,,3,us-fcc-lms,2026-12-28
+us-q3qa5,,,,107300,KCHR-FM,164112,US-AR,Cotton Plant,tx,34.97,-91.00,14,,,,3,us-fcc-lms,2026-12-28
+us-908fz,,,,107300,KRSA-LP,787884,US-AR,Harmon,tx,36.18,-94.30,0.034,,,,3,us-fcc-lms,2026-12-28
+us-awp59,,,,107300,KZLI-LP,196053,US-AR,Little Rock,tx,34.64,-92.28,0.011,,,,3,us-fcc-lms,2026-12-28
+us-sr6t6,,,,107300,KOSE-FM,52904,US-AR,Osceola,tx,35.72,-89.93,1.6,,,,3,us-fcc-lms,2026-12-28
+us-d9dca,,,,107300,KWKO-LP,782941,US-AR,Rosston,tx,33.60,-93.34,0.008,,,,3,us-fcc-lms,2026-12-28
+us-ej631,,,,107500,K298AV,149862,US-AR,Jonesboro,tx,35.82,-90.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kynza,,,,107500,KKTZ,39532,US-AR,Mountain Home,tx,36.48,-92.52,100,,,,3,us-fcc-lms,2026-12-28
+us-py4bt,,,,107700,KLAL,47880,US-AR,Wrightsville,tx,34.68,-92.24,12,,,,3,us-fcc-lms,2026-12-28
+us-2x02n,,,,107900,KEZA,12702,US-AR,Fayetteville,tx,35.85,-94.03,100,,,,3,us-fcc-lms,2026-12-28
+us-j6spz,,,,107900,K300DJ,201326,US-AR,Glenwood,tx,34.50,-93.08,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8m0w7,,,,107900,KHOA-LP,194911,US-AR,Hope,tx,33.67,-93.59,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gyj65,,,,107900,KFIN,17690,US-AR,Jonesboro,tx,35.80,-90.74,100,,,,3,us-fcc-lms,2026-12-28

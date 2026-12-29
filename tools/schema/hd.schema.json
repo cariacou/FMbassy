@@ -1,0 +1,95 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "hd.csv",
+ "description": "HD Radio services beyond the main one. One object per CSV row; every value is a string, an empty cell is left out before validating. A file has every column of x-columns, in that order.",
+ "type": "object",
+ "properties": {
+  "station": {
+   "type": "string",
+   "description": "id of a station of this country (stations.csv)",
+   "pattern": "^[a-z]{2}-[0-9a-hjkmnp-tv-z]{5}$"
+  },
+  "facility": {
+   "type": "string",
+   "description": "the regulator's own permanent number for the licence or transmitter",
+   "pattern": "^\\S{1,24}$"
+  },
+  "subchannel": {
+   "type": "string",
+   "enum": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  "freq_khz": {
+   "type": "string",
+   "description": "frequency in kHz (89.1MHz = 89100)",
+   "pattern": "^\\d{3,6}$"
+  },
+  "callsign": {
+   "type": "string",
+   "description": "call sign as the regulator writes it, with -FM, -LP where it has one",
+   "pattern": "^[A-ZÑ0-9][A-ZÑ0-9-]{1,11}$"
+  },
+  "since": {
+   "type": "string",
+   "description": "on air under this row from: YYYY, YYYY-MM or YYYY-MM-DD",
+   "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+  },
+  "until": {
+   "type": "string",
+   "description": "closed on; rows are never deleted",
+   "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+  },
+  "conf": {
+   "type": "string",
+   "description": "3 regulator or the broadcaster itself; 2 two independent sources agree; 1 one other source (not in the default pack)",
+   "enum": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "src": {
+   "type": "string",
+   "description": "file name of data/_sources/<id>.yaml",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "seen": {
+   "type": "string",
+   "description": "when this row last changed, YYYY-MM-DD; when its source was last read says `fetched` in data/_sources/<id>.yaml",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  }
+ },
+ "required": [
+  "station",
+  "facility",
+  "subchannel",
+  "conf",
+  "src",
+  "seen"
+ ],
+ "additionalProperties": false,
+ "x-columns": [
+  "station",
+  "facility",
+  "subchannel",
+  "freq_khz",
+  "callsign",
+  "since",
+  "until",
+  "conf",
+  "src",
+  "seen"
+ ],
+ "x-sort": [
+  "facility",
+  "subchannel"
+ ]
+}

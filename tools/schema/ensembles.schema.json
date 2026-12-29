@@ -1,0 +1,81 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "ensembles.csv",
+ "description": "DAB ensembles (multiplexes). One object per CSV row; every value is a string, an empty cell is left out before validating. A file has every column of x-columns, in that order.",
+ "type": "object",
+ "properties": {
+  "ecc": {
+   "type": "string",
+   "description": "extended country code, 2 hex digits, upper case",
+   "pattern": "^[0-9A-F]{2}$"
+  },
+  "eid": {
+   "type": "string",
+   "description": "ensemble id, 4 hex digits, upper case",
+   "pattern": "^[0-9A-F]{4}$"
+  },
+  "mux": {
+   "type": "string",
+   "description": "the regulator's own key of the multiplex (a licence number); needed when the ensemble id is not known, also welcome beside it",
+   "pattern": "^\\S{1,40}$"
+  },
+  "label": {
+   "type": "string",
+   "description": "as sent, else the regulator's name",
+   "maxLength": 40
+  },
+  "block": {
+   "type": "string",
+   "description": "channel block(s): 11C; separated by one space",
+   "pattern": "^(5|6|7|8|9|10|11|12|13)[A-F]N?( (5|6|7|8|9|10|11|12|13)[A-F]N?)*$"
+  },
+  "area": {
+   "type": "string",
+   "maxLength": 120
+  },
+  "src": {
+   "type": "string",
+   "description": "file name of data/_sources/<id>.yaml",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "seen": {
+   "type": "string",
+   "description": "when this row last changed, YYYY-MM-DD; when its source was last read says `fetched` in data/_sources/<id>.yaml",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  }
+ },
+ "required": [
+  "ecc",
+  "src",
+  "seen"
+ ],
+ "anyOf": [
+  {
+   "required": [
+    "eid"
+   ]
+  },
+  {
+   "required": [
+    "mux"
+   ]
+  }
+ ],
+ "additionalProperties": false,
+ "x-columns": [
+  "ecc",
+  "eid",
+  "mux",
+  "label",
+  "block",
+  "area",
+  "src",
+  "seen"
+ ],
+ "x-sort": [
+  "ecc",
+  "eid",
+  "mux",
+  "area"
+ ]
+}

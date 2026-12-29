@@ -1,0 +1,79 @@
+table,station,key,field,src,url,conf,seen
+facts,cy-3e7rx,2,website,own-websites,https://www.njoyradio.com.cy/,2,2026-12-28
+facts,cy-aas2p,2,website,own-websites,https://www.ant1live.com/,2,2026-12-28
+facts,cy-v69g0,3,website,own-websites,https://russianradio.cy/,3,2026-12-28
+fm,cy-12dhy,"93300 35.17,33.35 Nicosia",lat,cy-wikipedia-list,,1,2026-12-28
+fm,cy-12dhy,"93300 35.17,33.35 Nicosia",site,cy-wikipedia-list,,1,2026-12-28
+fm,cy-3w3md,"91600 34.68,33.04 Limassol",lat,cy-wikipedia-list,,1,2026-12-28
+fm,cy-3w3md,"91600 34.68,33.04 Limassol",site,cy-wikipedia-list,,1,2026-12-28
+fm,cy-4dn9b,"106300 35.12,33.94 Famagusta",lat,cy-wikipedia-list,,1,2026-12-28
+fm,cy-4dn9b,"106300 35.12,33.94 Famagusta",site,cy-wikipedia-list,,1,2026-12-28
+fm,cy-5rc9m,"93000 34.92,33.63 Larnaca",lat,cy-wikipedia-list,,1,2026-12-28
+fm,cy-5rc9m,"93000 34.92,33.63 Larnaca",site,cy-wikipedia-list,,1,2026-12-28
+fm,cy-5rc9m,"93000 35.12,33.94 Famagusta",lat,cy-wikipedia-list,,1,2026-12-28
+fm,cy-5rc9m,"93000 35.12,33.94 Famagusta",site,cy-wikipedia-list,,1,2026-12-28
+fm,cy-75qpt,"95200 34.68,33.04 Limassol",lat,cy-wikipedia-list,,1,2026-12-28
+fm,cy-75qpt,"95200 34.68,33.04 Limassol",site,cy-wikipedia-list,,1,2026-12-28
+fm,cy-bhjv6,"104500 34.68,33.04 Limassol",lat,cy-wikipedia-list,,1,2026-12-28
+fm,cy-bhjv6,"104500 34.68,33.04 Limassol",site,cy-wikipedia-list,,1,2026-12-28
+fm,cy-gp2cm,"97000 34.92,33.63 Larnaca",lat,cy-wikipedia-list,,1,2026-12-28
+fm,cy-gp2cm,"97000 34.92,33.63 Larnaca",site,cy-wikipedia-list,,1,2026-12-28
+fm,cy-keax0,"95200 34.68,33.04 Limassol",lat,cy-wikipedia-list,,1,2026-12-28
+fm,cy-keax0,"95200 34.68,33.04 Limassol",site,cy-wikipedia-list,,1,2026-12-28
+fm,cy-pz2ws,"105600 34.78,32.42 Paphos",lat,cy-wikipedia-list,,1,2026-12-28
+fm,cy-pz2ws,"105600 34.78,32.42 Paphos",site,cy-wikipedia-list,,1,2026-12-28
+fm,cy-pz2ws,"87900 34.78,32.42 Paphos",lat,cy-wikipedia-list,,1,2026-12-28
+fm,cy-pz2ws,"87900 34.78,32.42 Paphos",site,cy-wikipedia-list,,1,2026-12-28
+stations,cy-0b2d5,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-0htcb,,genre,cy-wikipedia-list,,1,2026-12-28
+stations,cy-0htcb,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-0htcb,,name_latin,cy-wikipedia-list,,1,2026-12-28
+stations,cy-0n64k,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-10cha,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-12dhy,,genre,cy-wikipedia-list,,1,2026-12-28
+stations,cy-12dhy,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-12dhy,,name_latin,cy-wikipedia-list,,1,2026-12-28
+stations,cy-217qv,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-3w3md,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-4dn9b,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-4dn9b,,name_latin,cy-wikipedia-list,,1,2026-12-28
+stations,cy-5rc9m,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-6scem,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-75qpt,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-8wknj,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-94vkr,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-94vkr,,name_latin,cy-wikipedia-list,,1,2026-12-28
+stations,cy-bhjv6,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-bxx05,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-cfxyw,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-gp2cm,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-gp2cm,,name_latin,cy-wikipedia-list,,1,2026-12-28
+stations,cy-hzxgb,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-hzxgb,,name_latin,cy-wikipedia-list,,1,2026-12-28
+stations,cy-jcqhq,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-keax0,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-kyfge,,genre,cy-wikipedia-list,,1,2026-12-28
+stations,cy-kyfge,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-kyfge,,name_latin,cy-wikipedia-list,,1,2026-12-28
+stations,cy-p93zh,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-p93zh,,name_latin,cy-wikipedia-list,,1,2026-12-28
+stations,cy-prhny,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-pz2ws,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-pz2ws,,name_latin,cy-wikipedia-list,,1,2026-12-28
+stations,cy-q8q4x,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-r64kq,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-s85hy,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-sq7mt,,genre,cy-wikipedia-list,,1,2026-12-28
+stations,cy-sq7mt,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-sq7mt,,name_latin,cy-wikipedia-list,,1,2026-12-28
+stations,cy-v2hb1,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-v2hb1,,name_latin,cy-wikipedia-list,,1,2026-12-28
+stations,cy-vz1w4,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-wcnr4,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-xdzkt,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-xjvj0,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-xjvj0,,name_latin,cy-wikipedia-list,,1,2026-12-28
+stations,cy-xpbzp,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-ynqgx,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-zf1b3,,languages,cy-wikipedia-list,,1,2026-12-28
+stations,cy-zf1b3,,name_latin,cy-wikipedia-list,,1,2026-12-28

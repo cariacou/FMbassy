@@ -1,0 +1,19 @@
+code: LV
+name: Latvia
+rds: yes
+fm_total: 276
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.esakari.lv/lv/fm-apraides-staciju-saraksts
+fm_total_note: Entries of the permit office's FM list, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: The permit office's list of all FM stations; no PI codes
+am_level: none
+dab_level: none
+notes: No PI code is published. Sites are town centres (GeoNames).

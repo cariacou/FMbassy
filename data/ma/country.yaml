@@ -1,0 +1,19 @@
+code: MA
+name: Morocco
+rds: partial
+fm_total: 1139
+fm_total_unit: transmitters
+fm_total_year: 2023
+fm_total_kind: official
+fm_total_source: https://www.haca.ma/fr/frequences-radios
+fm_total_note: FM entries of the regulator's tables of October 2023, counted there: public and private stations; what was licensed since is not in it
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2023-10-20
+fm_basis: Every frequency of the regulator's tables of October 2023, public service and private
+am_level: none
+dab_level: n/a
+notes: RDS is not settled: no source found says which stations send it or with which PI. No open list of the long and medium wave transmitters was found.

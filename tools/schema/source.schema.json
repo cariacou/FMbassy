@@ -1,0 +1,80 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "source",
+ "description": "data/_sources/<id>.yaml: flat `key: value` lines only",
+ "type": "object",
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "title": {
+   "type": "string",
+   "maxLength": 200
+  },
+  "publisher": {
+   "type": "string",
+   "maxLength": 120
+  },
+  "url": {
+   "type": "string",
+   "pattern": "^https?://\\S+$"
+  },
+  "kind": {
+   "type": "string",
+   "enum": [
+    "regulator",
+    "broadcaster",
+    "open-data",
+    "observation",
+    "contribution"
+   ]
+  },
+  "licence": {
+   "type": "string",
+   "maxLength": 80,
+   "description": "SPDX id; LicenseRef-<name> for a stated permission that is no known licence; none-stated when no terms of reuse were found or only a general copyright notice; non-commercial when reuse is allowed for that only, with the conditions quoted in `terms`; terms-forbid when the site's general terms forbid copying its contents and only single facts were taken. The id without its version is the group tools/build.py --without-licence leaves out"
+  },
+  "attribution": {
+   "type": "string",
+   "maxLength": 400
+  },
+  "terms": {
+   "type": "string",
+   "maxLength": 1000,
+   "description": "what the terms say about reuse, and where"
+  },
+  "redistribute": {
+   "type": "string",
+   "enum": [
+    "yes",
+    "no"
+   ]
+  },
+  "fetched": {
+   "type": "string",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  },
+  "obtained": {
+   "type": "string",
+   "enum": [
+    "program",
+    "hand",
+    "copy"
+   ],
+   "description": "how the file was got: fetched by a program with our own user agent, saved by a person in a browser, or taken from somebody else's copy (terms says whose)"
+  }
+ },
+ "required": [
+  "id",
+  "title",
+  "url",
+  "kind",
+  "licence",
+  "redistribute",
+  "fetched",
+  "attribution",
+  "obtained"
+ ],
+ "additionalProperties": false
+}

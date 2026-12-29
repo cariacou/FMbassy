@@ -1,0 +1,20 @@
+code: DE
+name: Germany
+rds: yes
+fm_total: 3062
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: estimate
+fm_total_source: https://de.wikipedia.org/wiki/Liste_der_UKW-H%C3%B6rfunksender_in_Deutschland
+fm_total_note: Entries of the German Wikipedia list of all FM transmitters, counted there in December 2026; no official count found
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+fm_level: major
+fm_as_of: 2026-12-28
+fm_basis: The state media authorities' public-value list of 2026-11-27 (every public programme and the private ones with that status, with PI and frequencies per area) and the private broadcasters' open RadioDNS files
+am_level: none
+dab_level: major
+dab_as_of: 2026-12-28
+dab_basis: The same list and files: service and ensemble ids of both national ensembles, the public ones and the listed private programmes
+notes: ARD's own files and pages are closed to programs, so SWR4 in Rhineland-Palatinate, MDR SACHSEN-ANHALT and MDR THÜRINGEN are one station each, not one per studio. Missing: private stations without public-value status and most campus and citizen radios. Frequencies are those named for an area, not every relay. No PS or DAB label: the sources do not give them as sent. The large medium and long wave transmitters are closed; small ones are not listed.

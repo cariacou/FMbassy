@@ -1,0 +1,73 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "links.csv",
+ "description": "Public addresses of a station: links, never the content behind them. One object per CSV row; every value is a string, an empty cell is left out before validating. A file has every column of x-columns, in that order.",
+ "type": "object",
+ "properties": {
+  "station": {
+   "type": "string",
+   "description": "id of a station of this country (stations.csv)",
+   "pattern": "^[a-z]{2}-[0-9a-hjkmnp-tv-z]{5}$"
+  },
+  "kind": {
+   "type": "string",
+   "enum": [
+    "radiodns_si",
+    "nowplaying",
+    "schedule",
+    "stream",
+    "logo",
+    "frequencies",
+    "podcasts",
+    "contact",
+    "radio_browser",
+    "wikidata"
+   ]
+  },
+  "url": {
+   "type": "string",
+   "description": "the address; for kind wikidata the Q id, for radio_browser the station UUID",
+   "pattern": "^(https?://\\S+|Q\\d+|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$"
+  },
+  "format": {
+   "type": "string",
+   "description": "media type or short name: application/json, xml, html, mp3",
+   "maxLength": 40
+  },
+  "note": {
+   "type": "string",
+   "maxLength": 200
+  },
+  "src": {
+   "type": "string",
+   "description": "file name of data/_sources/<id>.yaml",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "dead": {
+   "type": "string",
+   "description": "did not answer at three monthly checks in a row, since then; written by tools/check_links.py, which keeps its own state outside git",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  }
+ },
+ "required": [
+  "station",
+  "kind",
+  "url",
+  "src"
+ ],
+ "additionalProperties": false,
+ "x-columns": [
+  "station",
+  "kind",
+  "url",
+  "format",
+  "note",
+  "src",
+  "dead"
+ ],
+ "x-sort": [
+  "station",
+  "kind",
+  "url"
+ ]
+}

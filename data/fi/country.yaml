@@ -1,0 +1,19 @@
+code: FI
+name: Finland
+rds: yes
+fm_total: 954
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://opendata.traficom.fi/api/v13/Radioasematiedot
+fm_total_note: Permanent FM licences of the regulator's open data, counted there; short-term licences and relays inside buildings left out
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: Every permanent FM licence of Traficom's open data, relays inside buildings left out
+am_level: none
+dab_level: n/a
+notes: The table has no PI. Åland is included.

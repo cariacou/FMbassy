@@ -1,0 +1,13 @@
+code: HN
+name: Honduras
+rds: partial
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 10
+fm_level: some
+am_level: most
+am_as_of: 2026-12-28
+am_basis: CONATEL, licencias vigentes
+dab_level: none
+notes: AM from the regulator's register; its FM page did not answer, so FM is Wikipedia's list and the stations' own pages.

@@ -1,0 +1,289 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+rs-jvw00,,,,87600,,,,Dobra 1,town,44.64,21.91,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,87600,,,,Džep,town,42.77,22.09,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,87600,,,,Medveđa 1,town,43.63,21.08,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,87600,,,,Tutin,town,42.99,20.33,,,,,3,rs-rts-frequencies,2026-12-28
+rs-7d4bz,,,,87700,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-jvw00,,,,87700,,,,Deli Jovan,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-tdyww,,,,87700,,,,Novi Sad,town,45.25,19.84,,,,,1,rs-wikipedia-list,2026-12-28
+rs-d0ht9,,,,87900,,,,Brus,town,43.38,21.03,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,87900,,,,Kruševac,town,43.58,21.33,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,87900,,,,Leskovac,town,43.00,21.95,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,87900,,,,Niš,town,43.32,21.90,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,87900,,,,Niš - Jastrebac,town,43.32,21.90,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,87900,,,,Paraćin,town,43.86,21.41,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,87900,,,,Predajane,,,,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,87900,,,,Prokuplje,town,43.23,21.59,,,,,3,rs-private-frequencies,2026-12-28
+rs-qypzm,,,,88000,,,,Novi Pazar,town,43.14,20.51,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,88100,,,,Ovčar,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,88300,,,,Beograd Zvezdara,town,44.80,20.47,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,88700,,,,Ušće,town,43.46,20.60,,,,,3,rs-rts-frequencies,2026-12-28
+rs-ttg94,,,,88800,,,,Niš,town,43.32,21.90,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,88900,,,,Medveđa 1,town,43.63,21.08,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,88900,,,,Subotica,town,46.10,19.67,,,,,3,rs-rts-frequencies,2026-12-28
+rs-ttg94,,,,89100,,,,Čačak,town,43.89,20.35,,,,,3,rs-private-frequencies,2026-12-28
+rs-jvw00,,,,89200,,,,Golubac,town,44.65,21.63,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,89200,,,,Tutin,town,42.99,20.33,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,89300,,,,Jastrebac,town,42.41,21.84,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,89400,,,,Prijepolje Gradina,town,43.39,19.65,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,89400,,,,Tekija 1,town,43.60,21.40,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,89700,,,,Jagodina Crni Vrh,town,43.98,21.26,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,89900,,,,Džep,town,42.77,22.09,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,90000,,,,Donji Milanovac,town,44.47,22.15,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,90000,,,,Medveđa 1,town,43.63,21.08,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,90100,,,,Ovčar,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,90100,,,,Trgovište 1,town,42.35,22.06,,,,,3,rs-rts-frequencies,2026-12-28
+rs-hm9md,,,,90200,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-jvw00,,,,90400,,,,Kučevo,town,44.48,21.67,,,,,3,rs-rts-frequencies,2026-12-28
+rs-51qqw,,,,90500,,,,Novi Sad,town,45.25,19.84,,,,,1,rs-wikipedia-list,2026-12-28
+rs-jvw00,,,,90600,,,,Tornik,town,43.66,19.63,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,90700,,,,Kardašnica,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,90700,,,,Rosomač,town,43.17,22.86,,,,,3,rs-rts-frequencies,2026-12-28
+rs-85t10,,,,90900,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-jvw00,,,,90900,,,,Kopaonik Gobelja,town,43.29,20.81,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,90900,,,,Sombor,town,45.77,19.11,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,91000,,,,Džep,town,42.77,22.09,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,91000,,,,Priboj Bič,town,43.58,19.53,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,91100,,,,Gučevo,town,44.45,19.19,,,,,3,rs-rts-frequencies,2026-12-28
+rs-ttg94,,,,91200,,,,Kovin,town,44.75,20.98,,,,,3,rs-private-frequencies,2026-12-28
+rs-ttg94,,,,91200,,,,Smederevo,town,44.66,20.93,,,,,3,rs-private-frequencies,2026-12-28
+rs-9cvfg,,,,91300,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-jvw00,,,,91500,,,,Kopaonik Pančićev Vrh,town,43.29,20.81,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,91700,,,,Besna Kobila,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,91700,,,,Bitovik,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-ttg94,,,,91700,,,,Bor,town,44.07,22.10,,,,,3,rs-private-frequencies,2026-12-28
+rs-jvw00,,,,91700,,,,Gadžin Han Mosor,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-ttg94,,,,91700,,,,Negotin,town,44.23,22.53,,,,,3,rs-private-frequencies,2026-12-28
+rs-5b1wk,,,,91700,,,,Novi Sad,town,45.25,19.84,,,,,1,rs-wikipedia-list,2026-12-28
+rs-nxkan,,,,91700,,,,Ušće,town,43.46,20.60,,,,,3,rs-rts-frequencies,2026-12-28
+rs-ttg94,,,,91800,,,,Beograd,town,44.80,20.47,,,,,3,rs-private-frequencies,2026-12-28
+rs-ttg94,,,,91800,,,,Vrnjačka Banja,town,43.63,20.90,,,,,3,rs-private-frequencies,2026-12-28
+rs-jvw00,,,,91900,,,,Bajina Bašta,town,43.97,19.57,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,92100,,,,Surdulica,town,42.69,22.17,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,92100,,,,Tekija 1,town,43.60,21.40,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,92300,,,,Gučevo,town,44.45,19.19,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,92300,,,,Kikinda,town,45.83,20.47,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,92300,,,,Trgovište 1,town,42.35,22.06,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,92500,,,,Brodarevo,town,43.23,19.72,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,92500,,,,Crna Trava 1,town,42.81,22.30,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,92500,,,,Tupižnica,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,92800,,,,Gadžin Han Mosor,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,92900,,,,Bačka Palanka,town,45.25,19.40,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,92900,,,,Bačka Topola,town,45.82,19.63,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,92900,,,,Beograd,town,44.80,20.47,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,92900,,,,Bečej,town,45.62,20.03,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,92900,,,,Bitovik,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,92900,,,,Inđija,town,45.05,20.08,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,92900,,,,Novi Sad,town,45.25,19.84,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,92900,,,,Ruma,town,45.01,19.82,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,92900,,,,Srbobran,town,45.55,19.80,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,92900,,,,Sremska Mitrovica,town,44.98,19.61,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,92900,,,,Zrenjanin,town,45.38,20.38,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,93000,,,,Bajina Bašta,town,43.97,19.57,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,93000,,,,Zvonce,town,42.93,22.58,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,93100,,,,Kardašnica,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,93300,,,,Tutin,town,42.99,20.33,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,93400,,,,Maljen,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,93400,,,,Rosomač,town,43.17,22.86,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,93600,,,,Brodarevo,town,43.23,19.72,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,93600,,,,Majdanpek Starica,town,44.43,21.95,,,,,3,rs-rts-frequencies,2026-12-28
+rs-pf5hv,,,,93700,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-jvw00,,,,93700,,,,Kikinda,town,45.83,20.47,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,93700,,,,Kopaonik Gobelja,town,43.29,20.81,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,93700,,,,Vranje,town,42.55,21.90,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,93800,,,,Sombor,town,45.77,19.11,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,94000,,,,Bajina Bašta,town,43.97,19.57,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,94000,,,,Ljubovija Nemić,town,44.19,19.38,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,94100,,,,Bor,town,44.07,22.10,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,94100,,,,Knjaževac,town,43.57,22.26,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,94100,,,,Negotin,town,44.23,22.53,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,94100,,,,Priboj,town,43.58,19.53,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,94100,,,,Prijepolje,town,43.39,19.65,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,94100,,,,Zaječar,town,43.90,22.26,,,,,3,rs-private-frequencies,2026-12-28
+rs-jvw00,,,,94200,,,,Dimitrovgrad,town,43.01,22.78,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,94500,,,,Crveni Čot,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,94500,,,,Kladovo,town,44.61,22.61,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,94500,,,,Negotin,town,44.23,22.53,,,,,3,rs-private-frequencies,2026-12-28
+rs-jvw00,,,,94500,,,,Planinica,town,43.01,22.69,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,94500,,,,Surdulica,town,42.69,22.17,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,94500,,,,Ušće,town,43.46,20.60,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,94500,,,,Zvonce,town,42.93,22.58,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,94600,,,,Rosomač,town,43.17,22.86,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,94900,,,,Basara,town,43.16,22.68,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,94900,,,,Beograd,town,44.80,20.47,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,94900,,,,Deli Jovan,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-ttg94,,,,95000,,,,Kraljevo,town,43.73,20.69,,,,,3,rs-private-frequencies,2026-12-28
+rs-jvw00,,,,95300,,,,Avala,town,44.43,19.93,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,95300,,,,Besna Kobila,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,95500,,,,Majdanpek Starica,town,44.43,21.95,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,95700,,,,Crna Trava 1,town,42.81,22.30,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,95700,,,,Vršački Breg,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-c8v84,,,,95800,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-qypzm,,,,96000,,,,Krstato Drvo Bosilegrad,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,96100,,,,Basara,town,43.16,22.68,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,96100,,,,Tupižnica,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-9pfm5,,,,96200,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-qypzm,,,,96200,,,,Golubac,town,44.65,21.63,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,96300,,,,Arilje,town,43.75,20.10,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,96300,,,,Gornji Milanovac,town,44.03,20.46,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,96300,,,,Kraljevo,town,43.73,20.69,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,96300,,,,Lučani,town,42.34,22.39,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,96300,,,,Ovčar,,,,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,96300,,,,Požega,town,43.15,20.42,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,96300,,,,Užice,town,43.86,19.85,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,96300,,,,Čačak,town,43.89,20.35,,,,,3,rs-private-frequencies,2026-12-28
+rs-qypzm,,,,96400,,,,Brodarevo,town,43.23,19.72,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,96500,,,,Crveni Čot,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,96500,,,,Kladovo,town,44.61,22.61,,,,,3,rs-private-frequencies,2026-12-28
+rs-jvw00,,,,96500,,,,Novi Pazar,town,43.14,20.51,,,,,3,rs-rts-frequencies,2026-12-28
+rs-da90b,,,,96900,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-jvw00,,,,96900,,,,Jastrebac,town,42.41,21.84,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,96900,,,,Trgovište 1,town,42.35,22.06,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,97000,,,,Dobra 1,town,44.64,21.91,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,97000,,,,Planinica,town,43.01,22.69,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,97000,,,,Tekija 1,town,43.60,21.40,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,97000,,,,Vršac,town,45.12,21.30,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,97200,,,,Novi Sad,town,45.25,19.84,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,97200,,,,Zrenjanin,town,45.38,20.38,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,97300,,,,Crni vrh - Pirot,town,42.52,22.13,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,97300,,,,Dimitrovgrad,town,43.01,22.78,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,97300,,,,Pirot,town,43.15,22.59,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,97500,,,,Tornik,town,43.66,19.63,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,97600,,,,Avala,town,44.43,19.93,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,97600,,,,Babušnica Berduj,town,43.06,22.41,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,97700,,,,Surdulica,town,42.69,22.17,,,,,3,rs-rts-frequencies,2026-12-28
+rs-ttg94,,,,97900,,,,Kragujevac,town,44.02,20.92,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,97900,,,,Prijepolje Gradina,town,43.39,19.65,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,98000,,,,Dobra 1,town,44.64,21.91,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,98100,,,,Novi Pazar,town,43.14,20.51,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,98100,,,,Vršački Breg,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,98500,,,,Beograd,town,44.80,20.47,,,,,3,rs-private-frequencies,2026-12-28
+rs-jvw00,,,,98500,,,,Pirot Crni Vrh,town,43.15,22.59,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,98500,,,,Smederevo,town,44.66,20.93,,,,,3,rs-private-frequencies,2026-12-28
+rs-qypzm,,,,98500,,,,Subotica,town,46.10,19.67,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,98500,,,,Valjevo,town,44.28,19.90,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,98700,,,,Brus,town,43.38,21.03,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,98700,,,,Kopaonik,town,43.29,20.81,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,98700,,,,Kruševac,town,43.58,21.33,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,98700,,,,Novi Pazar,town,43.14,20.51,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,98700,,,,Prokuplje,town,43.23,21.59,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,98700,,,,Raška,town,43.29,20.62,,,,,3,rs-private-frequencies,2026-12-28
+rs-jvw00,,,,98800,,,,Basara,town,43.16,22.68,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,98900,,,,Deli Jovan,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,99000,,,,Pirot,town,43.15,22.59,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxv8s,,,,99100,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-nxkan,,,,99300,,,,Jagodina Crni Vrh,town,43.98,21.26,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,99500,,,,Krstato Drvo Bosilegrad,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,99600,,,,Apatin,town,45.67,18.98,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,99600,,,,Crna Trava 1,town,42.81,22.30,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,99600,,,,Odzaci,town,43.60,21.04,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,99600,,,,Sombor,town,45.77,19.11,,,,,3,rs-private-frequencies,2026-12-28
+rs-qypzm,,,,99700,,,,Kučevo,town,44.48,21.67,,,,,3,rs-rts-frequencies,2026-12-28
+rs-6nv0b,,,,100000,,,,,,,,,,,,1,rs-wikipedia-list,2026-12-28
+rs-qypzm,,,,100100,,,,Besna Kobila,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,100200,,,,Donji Milanovac,town,44.47,22.15,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,100200,,,,Kraljevo,town,43.73,20.69,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,100200,,,,Kruševac,town,43.58,21.33,,,,,3,rs-private-frequencies,2026-12-28
+rs-qypzm,,,,100200,,,,Tornik,town,43.66,19.63,,,,,3,rs-rts-frequencies,2026-12-28
+rs-j4470,,,,100400,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-qypzm,,,,100400,,,,Tupižnica,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,100600,,,,Golubac,town,44.65,21.63,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,100700,,,,Bitovik,,,,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,100700,,,,Nova Varoš,town,43.46,19.81,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,100700,,,,Priboj,town,43.58,19.53,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,100700,,,,Prijepolje,town,43.39,19.65,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,100700,,,,Zlatibor,town,43.73,19.70,,,,,3,rs-private-frequencies,2026-12-28
+rs-qypzm,,,,100800,,,,Majdanpek Starica,town,44.43,21.95,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,101000,,,,Jagodina Crni Vrh,town,43.98,21.26,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,101000,,,,Pirot Crni Vrh,town,43.15,22.59,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,101100,,,,Bujanovac,town,42.46,21.77,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,101100,,,,Preševo,town,42.31,21.65,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,101100,,,,Subotica,town,46.10,19.67,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,101100,,,,Vladičin Han,town,42.71,22.06,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,101100,,,,Vranje,town,42.55,21.90,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,101200,,,,Novi Pazar,town,43.14,20.51,,,,,3,rs-private-frequencies,2026-12-28
+rs-qypzm,,,,101500,,,,Planinica,town,43.01,22.69,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,101600,,,,Ovčar,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,101800,,,,Crveni Čot,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,101900,,,,Aleksinac,town,43.54,21.71,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,101900,,,,Dimitrovgrad,town,43.01,22.78,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,101900,,,,Leskovac,town,43.00,21.95,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,101900,,,,Niš,town,43.32,21.90,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,101900,,,,Prokuplje,town,43.23,21.59,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,102000,,,,Babušnica Berduj,town,43.06,22.41,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,102100,,,,Kikinda,town,45.83,20.47,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,102100,,,,Kopaonik Gobelja,town,43.29,20.81,,,,,3,rs-rts-frequencies,2026-12-28
+rs-17r53,,,,102200,,,,Beograd,town,44.80,20.47,,,,,3,rs-station-pages,2026-12-28
+rs-qypzm,,,,102200,,,,Priboj Bič,town,43.58,19.53,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,102200,,,,Sombor,town,45.77,19.11,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,102300,,,,Prijepolje Gradina,town,43.39,19.65,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,102400,,,,Bačka Topola,town,45.82,19.63,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,102400,,,,Kanjiža,town,46.07,20.05,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,102400,,,,Senta,town,45.93,20.08,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,102400,,,,Subotica,town,46.10,19.67,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,102500,,,,Loznica,town,44.53,19.24,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,102500,,,,Pirot Crni Vrh,town,43.15,22.59,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,102500,,,,Šabac,town,44.75,19.69,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,102900,,,,Batočina,town,44.15,21.08,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,102900,,,,Crni vrh – Jagodina,town,42.52,22.13,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,102900,,,,Jagodina,town,43.98,21.26,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,102900,,,,Kragujevac,town,44.02,20.92,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,102900,,,,Paraćin,town,43.86,21.41,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,102900,,,,Požarevac,town,44.62,21.19,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,102900,,,,Topola,town,43.88,21.19,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,102900,,,,Velika Plana,town,43.32,21.44,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,102900,,,,Ćuprija,town,43.93,21.37,,,,,3,rs-private-frequencies,2026-12-28
+rs-qypzm,,,,103000,,,,Vršački Breg,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,103100,,,,Kitka,town,42.49,22.15,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,103500,,,,Jastrebac,town,42.41,21.84,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,103600,,,,Krstato Drvo Bosilegrad,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,103900,,,,Kardašnica,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,104000,,,,Avala,town,44.43,19.93,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,104000,,,,Ljubovija Nemić,town,44.19,19.38,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,104200,,,,Babušnica Berduj,town,43.06,22.41,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,104300,,,,Bitovik,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,104500,,,,Maljen,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-ccp0p,,,,104700,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-d0ht9,,,,104800,,,,Bogatić,town,44.84,19.48,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,104800,,,,Gučevo,town,44.45,19.19,,,,,3,rs-private-frequencies,2026-12-28
+rs-qypzm,,,,104800,,,,Kikinda,town,45.83,20.47,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,104800,,,,Loznica,town,44.53,19.24,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,104800,,,,Mali Zvornik,town,44.37,19.11,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,105000,,,,Apatin,town,45.67,18.98,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,105000,,,,Sombor,town,45.77,19.11,,,,,3,rs-private-frequencies,2026-12-28
+rs-nxkan,,,,105100,,,,Kitka,town,42.49,22.15,,,,,3,rs-rts-frequencies,2026-12-28
+rs-0e0y9,,,,105200,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-qypzm,,,,105200,,,,Dimitrovgrad,town,43.01,22.78,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,105200,,,,Kopaonik Pančićev Vrh,town,43.29,20.81,,,,,3,rs-rts-frequencies,2026-12-28
+rs-sp1rk,,,,105200,,,,Subotica,town,46.10,19.67,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,105300,,,,Boljevac,town,43.41,21.51,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,105300,,,,Bor,town,44.07,22.10,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,105300,,,,Knjažvac,,,,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,105300,,,,Svrljig,town,43.41,22.12,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,105300,,,,Tupižnica,,,,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,105300,,,,Zaječar,town,43.90,22.26,,,,,3,rs-private-frequencies,2026-12-28
+rs-qypzm,,,,105600,,,,Ljubovija Nemić,town,44.19,19.38,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,105800,,,,Kučevo,town,44.48,21.67,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,106100,,,,Priboj Bič,town,43.58,19.53,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nsgj3,,,,106300,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-qypzm,,,,106600,,,,Gučevo,town,44.45,19.19,,,,,3,rs-rts-frequencies,2026-12-28
+rs-jvw00,,,,106700,,,,Donji Milanovac,town,44.47,22.15,,,,,3,rs-rts-frequencies,2026-12-28
+rs-r26yt,,,,106800,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-sp1rk,,,,106800,,,,Jagodina,town,43.98,21.26,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,106800,,,,Kragujevac,town,44.02,20.92,,,,,3,rs-private-frequencies,2026-12-28
+rs-qypzm,,,,107000,,,,Gadžin Han Mosor,,,,,,,,3,rs-rts-frequencies,2026-12-28
+rs-qypzm,,,,107200,,,,Kitka,town,42.49,22.15,,,,,3,rs-rts-frequencies,2026-12-28
+rs-bqpc1,,,,107300,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-qypzm,,,,107300,,,,Zvonce,town,42.93,22.58,,,,,3,rs-rts-frequencies,2026-12-28
+rs-d0ht9,,,,107400,,,,Kikinda,town,45.83,20.47,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,107500,,,,Golubac,town,44.65,21.63,,,,,3,rs-private-frequencies,2026-12-28
+rs-ttg94,,,,107500,,,,Novi Sad,town,45.25,19.84,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,107500,,,,Požega,town,43.15,20.42,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,107500,,,,Užice,town,43.86,19.85,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,107500,,,,Veliki Gradište,town,44.76,21.52,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,107500,,,,Vršac,town,45.12,21.30,,,,,3,rs-private-frequencies,2026-12-28
+rs-d0ht9,,,,107500,,,,Vršački breg,,,,,,,,3,rs-private-frequencies,2026-12-28
+rs-sp1rk,,,,107500,,,,Čačak,town,43.89,20.35,,,,,3,rs-private-frequencies,2026-12-28
+rs-v78r1,,,,107900,,,,Beograd,town,44.80,20.47,,,,,1,rs-wikipedia-list,2026-12-28
+rs-nxkan,,,,107900,,,,Kopaonik Pančićev Vrh,town,43.29,20.81,,,,,3,rs-rts-frequencies,2026-12-28
+rs-nxkan,,,,107900,,,,Maljen,,,,,,,,3,rs-rts-frequencies,2026-12-28

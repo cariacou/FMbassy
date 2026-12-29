@@ -1,0 +1,12 @@
+code,name,name_latin,neighbours,anchors
+BB-01,Christ Church,,BB-03 BB-05 BB-08 BB-10,"13.07,-59.55"
+BB-02,Saint Andrew,,BB-04 BB-06 BB-07 BB-09 BB-11,"13.21,-59.58"
+BB-03,Saint George,,BB-01 BB-04 BB-05 BB-06 BB-08 BB-10 BB-11,"13.15,-59.55"
+BB-04,Saint James,,BB-02 BB-03 BB-06 BB-08 BB-09 BB-11,"13.19,-59.64"
+BB-05,Saint John,,BB-01 BB-03 BB-06 BB-10 BB-11,"13.21,-59.53"
+BB-06,Saint Joseph,,BB-02 BB-03 BB-04 BB-05 BB-11,"13.21,-59.55"
+BB-07,Saint Lucy,,BB-02 BB-09,"13.28,-59.64"
+BB-08,Saint Michael,,BB-01 BB-03 BB-04 BB-11,"13.11,-59.62"
+BB-09,Saint Peter,,BB-02 BB-04 BB-07 BB-11,"13.25,-59.64"
+BB-10,Saint Philip,,BB-01 BB-03 BB-05,"13.10,-59.45"
+BB-11,Saint Thomas,,BB-02 BB-03 BB-04 BB-05 BB-06 BB-08 BB-09,"13.19,-59.58"

@@ -1,0 +1,15 @@
+code: NZ
+name: New Zealand
+rds: yes
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: major
+fm_as_of: 2026-12-28
+fm_basis: The commercial networks of NZME and MediaWorks everywhere, from their own pages; all stations in Auckland, Wellington, Canterbury and Marlborough only (Wikipedia's lists of the other regions cite FMLIST and are not used), so RNZ and the local stations are missing elsewhere; the low power guard band (88 and 107MHz) left out
+am_level: major
+am_as_of: 2026-12-28
+am_basis: The same lists
+dab_level: none
+notes: Wikipedia (Radio in New Zealand) calls the commercial use of RDS widespread; no open list of PI codes. DAB+ was only ever a trial.

@@ -1,0 +1,21 @@
+code: UA
+name: Ukraine
+rds: yes
+fm_total: 1256
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://nrada.gov.ua/wp-content/uploads/2026/12/dodatok_perelik-subyektiv-u-sferi-media-stanom-na-01.12.2026.xlsx
+fm_total_note: FM entries of the media council's register, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-01
+fm_basis: The media council's register of all radio licences with frequency and town; no PI codes
+am_level: most
+am_as_of: 2026-12-01
+am_basis: The same register
+dab_level: none
+notes: No PI code is known. 79 licences for places in Crimea and 41 rows whose callsign is a tune or a sentence are left out, also 57 on the old band 66-74 MHz; stations in occupied areas may be off the air. Sites are town centres (GeoNames).

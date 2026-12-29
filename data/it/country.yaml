@@ -1,0 +1,23 @@
+code: IT
+name: Italy
+rds: yes
+fm_total: 17288
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: estimate
+fm_total_source: https://www.italiaoggi.it/marketing-e-media/media/radio-italiane-a-rischio-per-le-interferenze-con-lestero-scadono-i-termini-ue-per-la-soluzione-bjfn4pa9
+fm_total_note: 13,788 private transmitters in the regulator's register, which is of the FM band, as a newspaper gives it in January 2026, and about 3,500 of RAI by the same paper three days later
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: national
+fm_as_of: 2026-12-28
+fm_basis: the networks' and stations' own frequency pages (town and frequency), the RadioDNS files of the stations' own domains, RadioDNS name records with our own list of names, two magazines' lists for the networks without a readable page of their own, and transmitter tables of Tuscany and South Tyrol for the Rai networks
+am_level: national
+am_basis: Wikipedia's table of medium wave stations, compared with the ministry's list of assignments
+am_as_of: 2026-12-28
+dab_level: national
+dab_as_of: 2026-12-28
+dab_basis: The three national ensembles (Rai, DAB Italia, EuroDAB) and two of Veneto and Friuli as decoded by the open receiver in Koper; more local ones named in the RadioDNS files
+notes: Missing: the Rai networks' frequencies outside Tuscany and South Tyrol, the places of Radio Radicale and Radiofreccia, Rai Radio 3, most of the 1040 authorised local stations (those without a frequency page), their PI codes, and most local DAB ensembles. The frequency register of AGCOM does not answer.

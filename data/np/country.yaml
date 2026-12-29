@@ -1,0 +1,17 @@
+code: NP
+name: Nepal
+rds: partial
+fm_total: 736
+fm_total_unit: stations
+fm_total_year: 2019
+fm_total_kind: estimate
+fm_total_source: https://github.com/factbook/factbook.json/blob/master/south-asia/np.json
+fm_total_note: CIA World Factbook: 736 licensed FM stations; many of them are said to be off the air
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: some
+am_level: none
+dab_level: none
+notes: No open register found: Wikipedia's list; rows that Radio-Browser, the operator or the station's own page confirms are in the pack.

@@ -1,0 +1,399 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+br-etvf1,,,,85700,ZYT104,82766,BR-GO,Goiânia,,,,2.3142,,,,3,br-mcom,2026-12-28
+br-0g3ad,,,,87100,ZYR113,82917,BR-GO,Rio Verde,,,,25.0082,,,,3,br-mcom,2026-12-28
+br-caq36,,,,87700,ZYV965,rc1859703,BR-GO,Maurilândia,tx,-17.98,-50.34,0.025,,,,3,br-mcom,2026-12-28
+br-gdyyj,,,,87900,ZYT271,rc48579,BR-GO,Abadia de Goiás,tx,-16.76,-49.44,0.025,,,,3,br-mcom,2026-12-28
+br-4awbg,,,,87900,ZYC583,rc46364,BR-GO,Abadiânia,tx,-16.19,-48.71,0.025,,,,3,br-mcom,2026-12-28
+br-52kcq,,,,87900,ZYC619,rc46365,BR-GO,Acreúna,tx,-17.4,-50.38,0.025,,,,3,br-mcom,2026-12-28
+br-jrr81,,,,87900,ZYR240,rc2773826,BR-GO,Aloândia,tx,-17.73,-49.48,0.025,,,,3,br-mcom,2026-12-28
+br-03fe4,,,,87900,ZYL472,rc46368,BR-GO,Alto Horizonte,tx,-14.2,-49.34,0.025,,,,3,br-mcom,2026-12-28
+br-pnxn5,,,,87900,ZYC606,rc46369,BR-GO,Alto Paraíso de Goiás,tx,-14.13,-47.52,0.025,,,,3,br-mcom,2026-12-28
+br-st7ms,,,,87900,ZYO456,rc3443198,BR-GO,Alto Paraíso de Goiás,tx,-14.18,-47.81,0.025,,,,3,br-mcom,2026-12-28
+br-26113,,,,87900,ZYL480,rc46370,BR-GO,Alvorada do Norte,tx,-14.48,-46.49,0.025,,,,3,br-mcom,2026-12-28
+br-stt1e,,,,87900,ZYC605,rc46374,BR-GO,Anicuns,tx,-16.46,-49.96,0.025,,,,3,br-mcom,2026-12-28
+br-8phf7,,,,87900,ZYT210,rc46371,BR-GO,Anápolis,tx,-16.37,-48.94,0.025,,,,3,br-mcom,2026-12-28
+br-q62hv,,,,87900,ZYT236,rc46372,BR-GO,Anápolis,tx,-16.33,-48.95,0.025,,,,3,br-mcom,2026-12-28
+br-x17j0,,,,87900,ZYT224,rc46373,BR-GO,Anápolis,tx,-16.29,-48.95,0.025,,,,3,br-mcom,2026-12-28
+br-3pgmk,,,,87900,ZYT242,rc46377,BR-GO,Aparecida de Goiânia,tx,-16.8,-49.32,0.025,,,,3,br-mcom,2026-12-28
+br-4kxtw,,,,87900,ZYT204,rc46375,BR-GO,Aparecida de Goiânia,tx,-16.78,-49.27,0.025,,,,3,br-mcom,2026-12-28
+br-hje4r,,,,87900,ZYT298,rc1299935,BR-GO,Aparecida de Goiânia,tx,-16.75,-49.34,0.025,,,,3,br-mcom,2026-12-28
+br-v0702,,,,87900,ZYT218,rc46376,BR-GO,Aparecida de Goiânia,tx,-16.83,-49.28,0.025,,,,3,br-mcom,2026-12-28
+br-x7ryf,,,,87900,ZYT272,rc48580,BR-GO,Aparecida de Goiânia,tx,-16.74,-49.23,0.025,,,,3,br-mcom,2026-12-28
+br-g9hfq,,,,87900,ZYR258,rc3021637,BR-GO,Aparecida do Rio Doce,tx,-18.3,-51.15,0.025,,,,3,br-mcom,2026-12-28
+br-v5rxd,,,,87900,ZYV936,rc1758574,BR-GO,Araguapaz,tx,-15.09,-50.63,0.025,,,,3,br-mcom,2026-12-28
+br-9f8yr,,,,87900,ZYR217,rc2512015,BR-GO,Arenópolis,tx,-16.39,-51.56,0.025,,,,3,br-mcom,2026-12-28
+br-4rash,,,,87900,ZYT209,rc46378,BR-GO,Aruanã,tx,-14.92,-51.08,0.025,,,,3,br-mcom,2026-12-28
+br-q74xg,,,,87900,ZYC604,rc46379,BR-GO,Aurilândia,tx,-16.68,-50.46,0.025,,,,3,br-mcom,2026-12-28
+br-zqfpp,,,,87900,ZYT268,rc46381,BR-GO,Barro Alto,tx,-14.97,-48.93,0.025,,,,3,br-mcom,2026-12-28
+br-99gsw,,,,87900,ZYT297,rc1290659,BR-GO,Bela Vista de Goiás,tx,-16.97,-48.95,0.025,,,,3,br-mcom,2026-12-28
+br-25cnb,,,,87900,ZYL482,rc46383,BR-GO,Bom Jesus de Goiás,tx,-18.22,-49.73,0.025,,,,3,br-mcom,2026-12-28
+br-86kg1,,,,87900,ZYC603,rc46384,BR-GO,Bonfinópolis,tx,-16.62,-48.97,0.025,,,,3,br-mcom,2026-12-28
+br-3vmxa,,,,87900,ZYV923,rc1655891,BR-GO,Bonópolis,tx,-13.64,-49.81,0.025,,,,3,br-mcom,2026-12-28
+br-c94wv,,,,87900,ZYR244,rc2769352,BR-GO,Brazabrantes,tx,-16.43,-49.39,0.025,,,,3,br-mcom,2026-12-28
+br-hff2s,,,,87900,ZYT269,rc46386,BR-GO,Cabeceiras,tx,-15.8,-46.93,0.025,,,,3,br-mcom,2026-12-28
+br-cgfn6,,,,87900,ZYV999,rc3382164,BR-GO,Campestre de Goiás,tx,-16.76,-49.69,0.025,,,,3,br-mcom,2026-12-28
+br-agpx9,,,,87900,ZYV915,rc1607112,BR-GO,Campinorte,tx,-14.31,-49.15,0.025,,,,3,br-mcom,2026-12-28
+br-7dmgz,,,,87900,ZYR116,rc3663085,BR-GO,Campo Alegre de Goiás,tx,-17.63,-47.77,0.025,,,,3,br-mcom,2026-12-28
+br-gtgbb,,,,87900,ZYV959,rc1832201,BR-GO,Campo Limpo de Goiás,tx,-16.3,-49.09,0.025,,,,3,br-mcom,2026-12-28
+br-c0mt1,,,,87900,ZYC599,rc46390,BR-GO,Campos Belos,tx,-13.05,-46.75,0.025,,,,3,br-mcom,2026-12-28
+br-gdjde,,,,87900,ZYC598,rc46392,BR-GO,Carmo do Rio Verde,tx,-15.36,-49.7,0.025,,,,3,br-mcom,2026-12-28
+br-hr2wy,,,,87900,ZYR220,rc2534857,BR-GO,Castelândia,tx,-18.09,-50.22,0.025,,,,3,br-mcom,2026-12-28
+br-0je7e,,,,87900,ZYO466,rc3443373,BR-GO,Catalão,tx,-17.95,-47.46,0.025,,,,3,br-mcom,2026-12-28
+br-7wc33,,,,87900,ZYL470,rc46394,BR-GO,Catalão,tx,-18.19,-47.94,0.025,,,,3,br-mcom,2026-12-28
+br-9yam1,,,,87900,ZYC597,rc46393,BR-GO,Catalão,tx,-18.15,-47.93,0.025,,,,3,br-mcom,2026-12-28
+br-xe5q6,,,,87900,ZYC596,rc46395,BR-GO,Caturaí,tx,-16.44,-49.5,0.025,,,,3,br-mcom,2026-12-28
+br-7c6j9,,,,87900,ZYC607,rc46388,BR-GO,Caçu,tx,-18.56,-51.14,0.025,,,,3,br-mcom,2026-12-28
+br-4cb98,,,,87900,ZYV957,rc1819323,BR-GO,Ceres,tx,-15.31,-49.6,0.025,,,,3,br-mcom,2026-12-28
+br-67vz6,,,,87900,ZYV904,rc1373475,BR-GO,Cezarina,tx,-16.97,-49.76,0.025,,,,3,br-mcom,2026-12-28
+br-5gcgh,,,,87900,ZYC618,rc46396,BR-GO,Chapadão do Céu,tx,-18.41,-52.55,0.025,,,,3,br-mcom,2026-12-28
+br-6bzne,,,,87900,ZYV966,rc1879753,BR-GO,Colinas do Sul,tx,-14.15,-48.07,0.025,,,,3,br-mcom,2026-12-28
+br-8hnnn,,,,87900,ZYV941,rc1782669,BR-GO,Corumbaíba,tx,-18.15,-48.57,0.025,,,,3,br-mcom,2026-12-28
+br-vgqdr,,,,87900,ZYV951,rc1801611,BR-GO,Corumbaíba,tx,-18.19,-48.56,0.025,,,,3,br-mcom,2026-12-28
+br-4cq6g,,,,87900,ZYV922,rc1655378,BR-GO,Corumbá de Goiás,tx,-15.93,-48.81,0.025,,,,3,br-mcom,2026-12-28
+br-bce9z,,,,87900,ZYL479,rc46398,BR-GO,Cristalina,tx,-16.78,-47.63,0.025,,,,3,br-mcom,2026-12-28
+br-fz513,,,,87900,ZYT232,rc46399,BR-GO,Cristalina,tx,-16.11,-47.52,0.025,,,,3,br-mcom,2026-12-28
+br-3yqbg,,,,87900,ZYV901,rc1312824,BR-GO,Crixás,tx,-14.54,-49.97,0.025,,,,3,br-mcom,2026-12-28
+br-527kh,,,,87900,ZYT211,rc46400,BR-GO,Cromínia,tx,-17.29,-49.38,0.025,,,,3,br-mcom,2026-12-28
+br-1r88t,,,,87900,ZYR227,rc2552552,BR-GO,Damianópolis,tx,-14.57,-46.17,0.025,,,,3,br-mcom,2026-12-28
+br-ftegw,,,,87900,ZYV940,rc1780670,BR-GO,Davinópolis,tx,-18.15,-47.56,0.025,,,,3,br-mcom,2026-12-28
+br-9t0zq,,,,87900,ZYC612,rc46401,BR-GO,Divinópolis de Goiás,tx,-13.29,-46.4,0.025,,,,3,br-mcom,2026-12-28
+br-3bgx6,,,,87900,ZYT294,rc1126984,BR-GO,Doverlândia,tx,-16.73,-52.31,0.025,,,,3,br-mcom,2026-12-28
+br-c9f5n,,,,87900,ZYT292,rc1101963,BR-GO,Edealina,tx,-17.43,-49.66,0.025,,,,3,br-mcom,2026-12-28
+br-mpezw,,,,87900,ZYT284,rc48581,BR-GO,Edéia,tx,-17.34,-49.92,0.025,,,,3,br-mcom,2026-12-28
+br-haaq9,,,,87900,ZYV973,rc1892503,BR-GO,Faina,tx,-15.44,-50.37,0.025,,,,3,br-mcom,2026-12-28
+br-re7j0,,,,87900,ZYR219,rc2517776,BR-GO,Fazenda Nova,tx,-16.18,-50.78,0.025,,,,3,br-mcom,2026-12-28
+br-5n3sk,,,,87900,ZYL478,rc46402,BR-GO,Firminópolis,tx,-16.59,-50.31,0.025,,,,3,br-mcom,2026-12-28
+br-458ak,,,,87900,ZYV920,rc1627529,BR-GO,Flores de Goiás,tx,-14.46,-47.04,0.025,,,,3,br-mcom,2026-12-28
+br-1xp0m,,,,87900,ZYR127,rc3537908,BR-GO,Formosa,tx,-15.56,-47.27,0.025,,,,3,br-mcom,2026-12-28
+br-8tfpc,,,,87900,ZYV995,rc3374047,BR-GO,Formosa,tx,-15.49,-47.11,0.025,,,,3,br-mcom,2026-12-28
+br-h3401,,,,87900,ZYR211,rc2398786,BR-GO,Formosa,tx,-15.52,-47.41,0.025,,,,3,br-mcom,2026-12-28
+br-wqdh4,,,,87900,ZYR103,rc3642361,BR-GO,Formosa,tx,-15.09,-47.19,0.025,,,,3,br-mcom,2026-12-28
+br-ycqxc,,,,87900,ZYV967,rc1879880,BR-GO,Formosa,tx,-15.53,-47.33,0.025,,,,3,br-mcom,2026-12-28
+br-z28jg,,,,87900,ZYR268,rc3252920,BR-GO,Formosa,tx,-15.57,-47.34,0.025,,,,3,br-mcom,2026-12-28
+br-bb0c7,,,,87900,ZYV977,rc1957106,BR-GO,Gameleira de Goiás,tx,-16.48,-48.64,0.025,,,,3,br-mcom,2026-12-28
+br-y3ghe,,,,87900,ZYT103,rc3669734,BR-GO,Goianira,tx,-16.5,-49.44,0.025,,,,3,br-mcom,2026-12-28
+br-xp6jy,,,,87900,ZYT205,rc46403,BR-GO,Goianápolis,tx,-16.51,-49.02,0.025,,,,3,br-mcom,2026-12-28
+br-6p370,,,,87900,ZYR254,rc2954306,BR-GO,Goianésia,tx,-15.3,-49.12,0.025,,,,3,br-mcom,2026-12-28
+br-gtrq8,,,,87900,ZYL481,rc46404,BR-GO,Goianésia,tx,-15.33,-49.13,0.025,,,,3,br-mcom,2026-12-28
+br-xxb0d,,,,87900,ZYL484,rc46406,BR-GO,Goiás,tx,-15.95,-50.15,0.025,,,,3,br-mcom,2026-12-28
+br-38jvj,,,,87900,ZYR212,rc2401559,BR-GO,Goiânia,tx,-16.66,-49.19,0.025,,,,3,br-mcom,2026-12-28
+br-50tyc,,,,87900,ZYR242,rc2773956,BR-GO,Goiânia,tx,-16.65,-49.34,0.025,,,,3,br-mcom,2026-12-28
+br-60kh5,,,,87900,ZYR215,rc2460359,BR-GO,Goiânia,tx,-16.66,-49.28,0.025,,,,3,br-mcom,2026-12-28
+br-bva5b,,,,87900,ZYR224,rc2541921,BR-GO,Goiânia,tx,-16.71,-49.24,0.025,,,,3,br-mcom,2026-12-28
+br-d8w5q,,,,87900,ZYT241,rc46405,BR-GO,Goiânia,tx,-16.73,-49.27,0.025,,,,3,br-mcom,2026-12-28
+br-hdbrq,,,,87900,ZYV939,rc1763722,BR-GO,Goiânia,tx,-16.79,-49.36,0.025,,,,3,br-mcom,2026-12-28
+br-mfft3,,,,87900,ZYR243,rc2773871,BR-GO,Goiânia,tx,-16.71,-48.31,0.025,,,,3,br-mcom,2026-12-28
+br-w0gcd,,,,87900,ZYR223,rc2541916,BR-GO,Goiânia,tx,-16.62,-49.32,0.025,,,,3,br-mcom,2026-12-28
+br-z6fs6,,,,87900,ZYR110,rc3653699,BR-GO,Goiânia,tx,-16.62,-49.22,0.025,,,,3,br-mcom,2026-12-28
+br-dg821,,,,87900,ZYT221,rc46407,BR-GO,Guapó,tx,-16.83,-49.54,0.025,,,,3,br-mcom,2026-12-28
+br-wwx69,,,,87900,ZYR117,rc3663093,BR-GO,Guarani de Goiás,tx,-13.94,-46.48,0.025,,,,3,br-mcom,2026-12-28
+br-x2cz7,,,,87900,ZYR213,rc2401510,BR-GO,Heitoraí,tx,-15.72,-49.83,0.025,,,,3,br-mcom,2026-12-28
+br-zmkqp,,,,87900,ZYV906,rc1409361,BR-GO,Hidrolina,tx,-14.72,-49.46,0.025,,,,3,br-mcom,2026-12-28
+br-453vg,,,,87900,ZYT285,rc46409,BR-GO,Hidrolândia,tx,-16.9,-49.33,0.025,,,,3,br-mcom,2026-12-28
+br-tk6zt,,,,87900,ZYC611,rc46408,BR-GO,Hidrolândia,tx,-16.97,-49.23,0.025,,,,3,br-mcom,2026-12-28
+br-9c0an,,,,87900,ZYC609,rc46410,BR-GO,Inaciolândia,tx,-18.49,-49.99,0.025,,,,3,br-mcom,2026-12-28
+br-h3m4n,,,,87900,ZYC610,rc46411,BR-GO,Indiara,tx,-17.14,-50,0.025,,,,3,br-mcom,2026-12-28
+br-qqvv0,,,,87900,ZYT282,rc46412,BR-GO,Inhumas,tx,-16.36,-49.5,0.025,,,,3,br-mcom,2026-12-28
+br-0g7jt,,,,87900,ZYC608,rc46413,BR-GO,Ipameri,tx,-17.73,-48.16,0.025,,,,3,br-mcom,2026-12-28
+br-yghd2,,,,87900,ZYC595,rc46414,BR-GO,Iporá,tx,-16.44,-51.12,0.025,,,,3,br-mcom,2026-12-28
+br-ywwjm,,,,87900,ZYV953,rc1816597,BR-GO,Israelândia,tx,-16.32,-50.91,0.025,,,,3,br-mcom,2026-12-28
+br-h37tc,,,,87900,ZYT289,rc1090770,BR-GO,Itaberaí,tx,-16.02,-49.8,0.025,,,,3,br-mcom,2026-12-28
+br-k2xe9,,,,87900,ZYR246,rc2786538,BR-GO,Itaguari,tx,-15.92,-49.6,0.025,,,,3,br-mcom,2026-12-28
+br-qbzz3,,,,87900,ZYV917,rc1617256,BR-GO,Itapaci,tx,-14.96,-49.55,0.025,,,,3,br-mcom,2026-12-28
+br-rwetr,,,,87900,ZYL477,rc46415,BR-GO,Itapirapuã,tx,-15.82,-50.6,0.025,,,,3,br-mcom,2026-12-28
+br-zdqbw,,,,87900,ZYT277,rc48585,BR-GO,Itapuranga,tx,-15.56,-49.95,0.025,,,,3,br-mcom,2026-12-28
+br-hj06w,,,,87900,ZYV900,rc1304536,BR-GO,Itumbiara,tx,-18.41,-49.22,0.025,,,,3,br-mcom,2026-12-28
+br-8mwwb,,,,87900,ZYT288,rc745732,BR-GO,Jandaia,tx,-17.05,-50.14,0.025,,,,3,br-mcom,2026-12-28
+br-e4yf7,,,,87900,ZYT228,rc46417,BR-GO,Jaraguá,tx,-15.75,-49.33,0.025,,,,3,br-mcom,2026-12-28
+br-xn0aw,,,,87900,ZYV969,rc1883751,BR-GO,Jaupaci,tx,-16.18,-50.95,0.025,,,,3,br-mcom,2026-12-28
+br-0v1xg,,,,87900,ZYL471,rc46419,BR-GO,Joviânia,tx,-17.8,-49.63,0.025,,,,3,br-mcom,2026-12-28
+br-9jd1m,,,,87900,ZYL469,rc46420,BR-GO,Jussara,tx,-15.87,-50.87,0.025,,,,3,br-mcom,2026-12-28
+br-4skdk,,,,87900,ZYR241,rc2773912,BR-GO,Leopoldo de Bulhões,tx,-16.62,-48.74,0.025,,,,3,br-mcom,2026-12-28
+br-r5psq,,,,87900,ZYV925,rc1667923,BR-GO,Marzagão,tx,-17.98,-48.64,0.025,,,,3,br-mcom,2026-12-28
+br-wvc0x,,,,87900,ZYV944,rc1792027,BR-GO,Mimoso de Goiás,tx,-15.06,-48.16,0.025,,,,3,br-mcom,2026-12-28
+br-4n9wr,,,,87900,ZYT101,rc3669950,BR-GO,Mineiros,tx,-17.54,-52.54,0.025,,,,3,br-mcom,2026-12-28
+br-zn0t0,,,,87900,ZYV932,rc1747780,BR-GO,Mineiros,tx,-17.57,-52.54,0.025,,,,3,br-mcom,2026-12-28
+br-6hzsy,,,,87900,ZYV912,rc1547904,BR-GO,Monte Alegre de Goiás,tx,-13.26,-46.9,0.025,,,,3,br-mcom,2026-12-28
+br-1zahq,,,,87900,ZYC581,rc46422,BR-GO,Montes Claros de Goiás,tx,-16.01,-51.4,0.025,,,,3,br-mcom,2026-12-28
+br-qpsn2,,,,87900,ZYO465,rc3537048,BR-GO,Montividiu,tx,-17.46,-51.16,0.025,,,,3,br-mcom,2026-12-28
+br-nfznr,,,,87900,ZYC592,rc46425,BR-GO,Mozarlândia,tx,-14.75,-50.57,0.025,,,,3,br-mcom,2026-12-28
+br-3zssq,,,,87900,ZYT222,rc46426,BR-GO,Mundo Novo,tx,-13.77,-50.28,0.025,,,,3,br-mcom,2026-12-28
+br-y9048,,,,87900,ZYV928,rc1716868,BR-GO,Nazário,tx,-16.59,-49.88,0.025,,,,3,br-mcom,2026-12-28
+br-0zx4z,,,,87900,ZYT201,rc46427,BR-GO,Nerópolis,tx,-16.43,-49.22,0.025,,,,3,br-mcom,2026-12-28
+br-nae11,,,,87900,ZYR225,rc2546876,BR-GO,Niquelândia,tx,-14.46,-48.42,0.025,,,,3,br-mcom,2026-12-28
+br-nh05r,,,,87900,ZYR222,rc2541904,BR-GO,Niquelândia,tx,-14.47,-48.46,0.025,,,,3,br-mcom,2026-12-28
+br-42ea6,,,,87900,ZYV946,rc1787025,BR-GO,Nova Crixás,tx,-14.1,-50.33,0.025,,,,3,br-mcom,2026-12-28
+br-skrfm,,,,87900,ZYV919,rc1625115,BR-GO,Nova Veneza,tx,-16.37,-49.32,0.025,,,,3,br-mcom,2026-12-28
+br-x1506,,,,87900,ZYV949,rc1802766,BR-GO,Novo Brasil,tx,-16.03,-50.71,0.025,,,,3,br-mcom,2026-12-28
+br-da87e,,,,87900,ZYT293,rc1124556,BR-GO,Orizona,tx,-17.03,-48.31,0.025,,,,3,br-mcom,2026-12-28
+br-mw1n3,,,,87900,ZYL468,rc46428,BR-GO,Ouro Verde de Goiás,tx,-16.22,-49.2,0.025,,,,3,br-mcom,2026-12-28
+br-g75ka,,,,87900,ZYT214,rc46429,BR-GO,Padre Bernardo,tx,-15.17,-48.29,0.025,,,,3,br-mcom,2026-12-28
+br-kn9tb,,,,87900,ZYT215,rc46430,BR-GO,Palmeiras de Goiás,tx,-16.82,-49.91,0.025,,,,3,br-mcom,2026-12-28
+br-wk4s4,,,,87900,ZYV960,rc1833596,BR-GO,Palmelo,tx,-17.33,-48.43,0.025,,,,3,br-mcom,2026-12-28
+br-djadz,,,,87900,ZYV963,rc1852278,BR-GO,Palminópolis,tx,-16.79,-50.17,0.025,,,,3,br-mcom,2026-12-28
+br-m5y1x,,,,87900,ZYR238,rc2742956,BR-GO,Panamá,tx,-18.18,-49.35,0.025,,,,3,br-mcom,2026-12-28
+br-8kjv2,,,,87900,ZYL465,rc46432,BR-GO,Paraúna,tx,-16.97,-50.43,0.025,,,,3,br-mcom,2026-12-28
+br-panm4,,,,87900,ZYT278,rc48586,BR-GO,Petrolina de Goiás,tx,-16.11,-49.33,0.025,,,,3,br-mcom,2026-12-28
+br-3y3vm,,,,87900,ZYC591,rc46433,BR-GO,Pirenópolis,tx,-15.85,-48.96,0.025,,,,3,br-mcom,2026-12-28
+br-g41yt,,,,87900,ZYR218,rc2512612,BR-GO,Porteirão,tx,-17.81,-50.16,0.025,,,,3,br-mcom,2026-12-28
+br-6rrqh,,,,87900,ZYT202,rc46438,BR-GO,Quirinópolis,tx,-18.45,-50.45,0.025,,,,3,br-mcom,2026-12-28
+br-gqe5g,,,,87900,ZYR129,rc3665132,BR-GO,Rianápolis,tx,-15.45,-49.51,0.025,,,,3,br-mcom,2026-12-28
+br-2fnvj,,,,87900,ZYT270,rc46440,BR-GO,Rio Verde,tx,-17.78,-50.91,0.025,,,,3,br-mcom,2026-12-28
+br-vb68d,,,,87900,ZYR104,rc3642022,BR-GO,Rio Verde,tx,-17.79,-50.95,0.025,,,,3,br-mcom,2026-12-28
+br-jnwhh,,,,87900,ZYT281,rc46442,BR-GO,Sanclerlândia,tx,-16.2,-50.31,0.025,,,,3,br-mcom,2026-12-28
+br-dyyfd,,,,87900,ZYV964,rc1852322,BR-GO,Santa Fé de Goiás,tx,-15.77,-51.1,0.025,,,,3,br-mcom,2026-12-28
+br-byvm6,,,,87900,ZYR115,rc3662366,BR-GO,Santa Helena de Goiás,tx,-17.81,-50.64,0.025,,,,3,br-mcom,2026-12-28
+br-kc012,,,,87900,ZYC588,rc46443,BR-GO,Santa Helena de Goiás,tx,-17.82,-50.6,0.025,,,,3,br-mcom,2026-12-28
+br-n7ypy,,,,87900,ZYR221,rc2535640,BR-GO,Santa Helena de Goiás,tx,-17.79,-50.58,0.025,,,,3,br-mcom,2026-12-28
+br-aek8r,,,,87900,ZYV945,rc1787032,BR-GO,Santa Rita do Novo Destino,tx,-15.13,-49.13,0.025,,,,3,br-mcom,2026-12-28
+br-dm5p9,,,,87900,ZYR257,rc2991642,BR-GO,Santa Terezinha de Goiás,tx,-14.44,-49.71,0.025,,,,3,br-mcom,2026-12-28
+br-qjk5m,,,,87900,ZYC587,rc46450,BR-GO,Senador Canedo,tx,-16.7,-49.1,0.025,,,,3,br-mcom,2026-12-28
+br-k29rd,,,,87900,ZYT233,rc46452,BR-GO,Silvânia,tx,-16.67,-48.63,0.025,,,,3,br-mcom,2026-12-28
+br-kraq4,,,,87900,ZYL466,rc46447,BR-GO,São João d'Aliança,tx,-14.71,-47.51,0.025,,,,3,br-mcom,2026-12-28
+br-qyf8h,,,,87900,ZYV976,rc1938025,BR-GO,São Luiz do Norte,tx,-14.86,-49.33,0.025,,,,3,br-mcom,2026-12-28
+br-crrge,,,,87900,ZYT280,rc48588,BR-GO,São Luís de Montes Belos,tx,-16.52,-50.37,0.025,,,,3,br-mcom,2026-12-28
+br-e71p3,,,,87900,ZYV961,rc1833713,BR-GO,São Miguel do Passa Quatro,tx,-17.05,-48.66,0.025,,,,3,br-mcom,2026-12-28
+br-kqbdc,,,,87900,ZYR259,rc3070155,BR-GO,Taquaral de Goiás,tx,-16.05,-49.61,0.025,,,,3,br-mcom,2026-12-28
+br-c11ge,,,,87900,ZYV942,rc1781097,BR-GO,Terezópolis de Goiás,tx,-16.48,-49.09,0.025,,,,3,br-mcom,2026-12-28
+br-k7zew,,,,87900,ZYT295,rc1180639,BR-GO,Trindade,tx,-16.66,-49.49,0.025,,,,3,br-mcom,2026-12-28
+br-hvx0x,,,,87900,ZYV921,rc1643812,BR-GO,Turvânia,tx,-16.61,-50.13,0.025,,,,3,br-mcom,2026-12-28
+br-asdhp,,,,87900,ZYR253,rc2943941,BR-GO,Uirapuru,tx,-14.29,-49.92,0.025,,,,3,br-mcom,2026-12-28
+br-77erd,,,,87900,ZYC584,rc46455,BR-GO,Urutaí,tx,-17.46,-48.2,0.025,,,,3,br-mcom,2026-12-28
+br-6zemh,,,,87900,ZYC614,rc46458,BR-GO,Vianópolis,tx,-16.74,-48.52,0.025,,,,3,br-mcom,2026-12-28
+br-c0vs3,,,,87900,ZYT223,rc46459,BR-GO,Vicentinópolis,tx,-17.73,-49.76,0.025,,,,3,br-mcom,2026-12-28
+br-4r2cd,,,,87900,ZYR121,rc3625092,BR-GO,Vila Boa,tx,-15.04,-47.06,0.025,,,,3,br-mcom,2026-12-28
+br-ns533,,,,87900,ZYO467,rc3537588,BR-GO,Água Fria de Goiás,tx,-14.98,-47.78,0.025,,,,3,br-mcom,2026-12-28
+br-qw5ve,,,,88300,ZYT247,26566,BR-GO,Britânia,tx,-15.25,-51.17,4.5771,,,,3,br-mcom,2026-12-28
+br-4qsny,,,,88300,ZYT237,26806,BR-GO,Valparaíso de Goiás,tx,-16.02,-47.98,13.4452,,,,3,br-mcom,2026-12-28
+br-758qv,,,,88500,ZYR118,26574,BR-GO,Cachoeira Dourada,tx,-18.49,-49.48,0.0348,,,,3,br-mcom,2026-12-28
+br-4315k,,,,88500,ZYR109,79803,BR-GO,Goiânia,,,,10.2844,,,,3,br-mcom,2026-12-28
+br-g16mw,,,,88500,ZYV937,26666,BR-GO,Itapaci,tx,-14.94,-49.55,0.1433,,,,3,br-mcom,2026-12-28
+br-e12wa,,,,88500,ZYT254,26667,BR-GO,Itapirapuã,tx,-15.8,-50.64,1.5833,,,,3,br-mcom,2026-12-28
+br-2msfa,,,,88500,ZYR105,26669,BR-GO,Itarumã,tx,-18.77,-51.35,0.0455,,,,3,br-mcom,2026-12-28
+br-x5gj2,,,,88500,ZYR112,62309,BR-GO,Posse,tx,-14.09,-46.37,0.0781,,,,3,br-mcom,2026-12-28
+br-nkwsv,,,,88900,ZYO468,26560,BR-GO,Bela Vista de Goiás,tx,-16.97,-48.95,37.2547,,,,3,br-mcom,2026-12-28
+br-0xj0x,,,,88900,ZYR102,26735,BR-GO,Perolândia,tx,-17.53,-52.06,0.0345,,,,3,br-mcom,2026-12-28
+br-h61y3,,,,88900,ZYT263,26776,BR-GO,Santo Antônio do Descoberto,tx,-16.05,-48.11,20.6805,,,,3,br-mcom,2026-12-28
+br-d9mgm,,,,89100,ZYR108,26571,BR-GO,Cachoeira Alta,tx,-18.76,-50.94,0.1103,,,,3,br-mcom,2026-12-28
+br-hz7cs,,,,89100,ZYV938,26598,BR-GO,Cocalzinho de Goiás,tx,-15.77,-48.77,0.0409,,,,3,br-mcom,2026-12-28
+br-zxkhx,,,,89100,ZYE204,26639,BR-GO,Goianira,tx,-16.5,-49.43,0.066,,,,3,br-mcom,2026-12-28
+br-cb6pn,,,,89300,ZYO460,62287,BR-GO,Cristalina,tx,-16.78,-47.62,2.1789,,,,3,br-mcom,2026-12-28
+br-696fv,,,,89300,ZYR120,62300,BR-GO,Jaraguá,tx,-15.75,-49.33,2.7005,,,,3,br-mcom,2026-12-28
+br-s8y2n,,,,89500,ZYT250,26645,BR-GO,Guapó,tx,-16.77,-49.43,9.7886,,,,3,br-mcom,2026-12-28
+br-gb2pv,,,,89500,ZYO469,26749,BR-GO,Portelândia,tx,-17.35,-52.68,5.8393,,,,3,br-mcom,2026-12-28
+br-cpyee,,,,89900,ZYR235,26556,BR-GO,Aurilândia,tx,-16.71,-50.45,2.3677,,,,3,br-mcom,2026-12-28
+br-hz9xr,,,,89900,ZYE208,26714,BR-GO,Nova América,tx,-15.02,-49.9,0.3952,,,,3,br-mcom,2026-12-28
+br-1gkd3,,,,90100,ZYO470,26596,BR-GO,Chapadão do Céu,tx,-18.41,-52.55,7.7619,,,,3,br-mcom,2026-12-28
+br-90tg5,,,,90100,ZYC540,26631,BR-GO,Goiânia,tx,-16.65,-49.35,12.3171,,,,3,br-mcom,2026-12-28
+br-fvbs8,,,,90300,ZYR267,62290,BR-GO,Goianésia,tx,-15.31,-49.12,4.7663,,,,3,br-mcom,2026-12-28
+br-9y0d4,,,,90300,ZYV980,26741,BR-GO,Pires do Rio,tx,-17.27,-48.27,2.9695,,,,3,br-mcom,2026-12-28
+br-ge9h6,,,,90500,ZYR114,62314,BR-GO,Santa Helena de Goiás,tx,-17.81,-50.6,19.8037,,,,3,br-mcom,2026-12-28
+br-2a382,,,,90700,ZYR226,26627,BR-GO,Goianápolis,tx,-16.58,-49.16,100.8923,,,,3,br-mcom,2026-12-28
+br-qyrvh,,,,90700,ZYO462,62308,BR-GO,Porangatu,tx,-13.44,-49.15,5.11,,,,3,br-mcom,2026-12-28
+br-w30tf,,,,90700,ZYT262,26756,BR-GO,Rio Quente,tx,-17.78,-48.74,17.2523,,,,3,br-mcom,2026-12-28
+br-z7b1p,,,,90900,ZYR229,26576,BR-GO,Caiapônia,tx,-16.91,-51.79,0.0695,,,,3,br-mcom,2026-12-28
+br-d7e60,,,,90900,ZYR263,26621,BR-GO,Firminópolis,tx,-16.56,-50.3,0.0443,,,,3,br-mcom,2026-12-28
+br-x6b55,,,,90900,ZYC572,26687,BR-GO,Luziânia,tx,-16.23,-47.94,27.1411,,,,3,br-mcom,2026-12-28
+br-jg0nt,,,,91100,ZYE209,72026,BR-GO,Caçu,,,,0.9906,,,,3,br-mcom,2026-12-28
+br-zyqfe,,,,91100,ZYR265,62296,BR-GO,Itaberaí,tx,-16.02,-49.81,7.089,,,,3,br-mcom,2026-12-28
+br-nsc5s,,,,91100,ZYV968,26787,BR-GO,São Simão,tx,-18.99,-50.56,0.0828,,,,3,br-mcom,2026-12-28
+br-j3yh9,,,,91300,ZYC557,26623,BR-GO,Formosa,tx,-15.56,-47.37,6.497,,,,3,br-mcom,2026-12-28
+br-gk909,,,,91300,ZYT230,26672,BR-GO,Itumbiara,tx,-18.39,-49.31,1.4178,,,,3,br-mcom,2026-12-28
+br-spq2x,,,,91500,ZYO452,62294,BR-GO,Ipameri,tx,-17.65,-48.17,35.1781,,,,3,br-mcom,2026-12-28
+br-w9csm,,,,91500,ZYT256,26679,BR-GO,Jataí,tx,-17.88,-51.71,20.4834,,,,3,br-mcom,2026-12-28
+br-kbj1n,,,,91700,ZYT220,26524,BR-GO,Acreúna,tx,-17.39,-50.37,0.38,,,,3,br-mcom,2026-12-28
+br-yn0g9,,,,91900,ZYT243,26546,BR-GO,Aparecida de Goiânia,tx,-16.82,-49.3,1.4,,,,3,br-mcom,2026-12-28
+br-9e94q,,,,91900,ZYR107,62295,BR-GO,Iporá,tx,-16.44,-51.12,1.5293,,,,3,br-mcom,2026-12-28
+br-wjrkp,,,,91900,ZYV991,62304,BR-GO,Mineiros,tx,-17.57,-52.55,22.1339,,,,3,br-mcom,2026-12-28
+br-z36gt,,,,92100,ZYC573,26624,BR-GO,Formosa,tx,-15.56,-47.31,10.93,,,,3,br-mcom,2026-12-28
+br-b73y8,,,,92100,ZYR260,62307,BR-GO,Pires do Rio,tx,-17.3,-48.28,6.872,,,,3,br-mcom,2026-12-28
+br-ssy71,,,,92100,ZYR255,26774,BR-GO,Santo Antônio da Barra,tx,-17.55,-50.71,218.0973,,,,3,br-mcom,2026-12-28
+br-d78es,,,,92300,ZYE211,79804,BR-GO,Goiânia,,,,21.6721,,,,3,br-mcom,2026-12-28
+br-2wevx,,,,92300,ZYC547,26673,BR-GO,Itumbiara,tx,-18.39,-49.31,10.1628,,,,3,br-mcom,2026-12-28
+br-vxv6s,,,,92300,ZYE206,62306,BR-GO,Niquelândia,tx,-14.47,-48.46,1.7754,,,,3,br-mcom,2026-12-28
+br-jxqkj,,,,92500,ZYC575,26761,BR-GO,Rubiataba,tx,-15.24,-49.8,3.7827,,,,3,br-mcom,2026-12-28
+br-sgavj,,,,92700,ZYC546,26632,BR-GO,Goiânia,tx,-16.66,-49.34,24.4636,,,,3,br-mcom,2026-12-28
+br-qrcq9,,,,92900,ZYC574,26688,BR-GO,Luziânia,tx,-16.02,-47.98,17.939,,,,3,br-mcom,2026-12-28
+br-6s3sz,,,,93100,ZYC555,26680,BR-GO,Jataí,tx,-17.87,-51.72,17.4542,,,,3,br-mcom,2026-12-28
+br-dneh9,,,,93300,ZYC566,26538,BR-GO,Anápolis,tx,-16.39,-48.98,35.6655,,,,3,br-mcom,2026-12-28
+br-1fxn1,,,,93300,ZYO454,62289,BR-GO,Formosa,tx,-15.54,-47.34,3.2149,,,,3,br-mcom,2026-12-28
+br-tp6gf,,,,93300,ZYO453,67697,BR-GO,Luziânia,,,,13.1207,,,,3,br-mcom,2026-12-28
+br-p24c4,,,,93300,ZYV983,26752,BR-GO,Quirinópolis,tx,-18.41,-50.44,0.101,,,,3,br-mcom,2026-12-28
+br-7yced,,,,93500,ZYR125,62281,BR-GO,Caiapônia,tx,-16.95,-51.81,1.1305,,,,3,br-mcom,2026-12-28
+br-1082e,,,,93500,ZYT265,26803,BR-GO,Uruaçu,tx,-14.57,-49.13,0.2732,,,,3,br-mcom,2026-12-28
+br-xasxr,,,,93900,ZYT244,26633,BR-GO,Goiânia,tx,-16.71,-49.26,4.6039,,,,3,br-mcom,2026-12-28
+br-57sdc,,,,93900,ZYV990,62310,BR-GO,Quirinópolis,tx,-18.45,-50.45,0.7104,,,,3,br-mcom,2026-12-28
+br-4eq7j,,,,94100,ZYC576,26601,BR-GO,Corumbá de Goiás,tx,-15.92,-48.82,151.1924,,,,3,br-mcom,2026-12-28
+br-2ph5e,,,,94100,ZYC560,26747,BR-GO,Porangatu,tx,-13.43,-49.14,36.4681,,,,3,br-mcom,2026-12-28
+br-13x9a,,,,94300,ZYR251,26563,BR-GO,Bonfinópolis,tx,-16.62,-48.97,0.0532,,,,3,br-mcom,2026-12-28
+br-a3y6e,,,,94300,ZYV982,26616,BR-GO,Edéia,tx,-17.33,-49.92,1.1783,,,,3,br-mcom,2026-12-28
+br-r3k0a,,,,94300,ZYE207,62318,BR-GO,Uruaçu,tx,-14.52,-49.14,47.6575,,,,3,br-mcom,2026-12-28
+br-36hj7,,,,94500,ZYC552,26705,BR-GO,Morrinhos,tx,-17.72,-49.06,,,,,3,br-mcom,2026-12-28
+br-bmkd7,,,,94700,ZYO461,62298,BR-GO,Itumbiara,tx,-18.41,-49.22,0.2569,,,,3,br-mcom,2026-12-28
+br-9qcrx,,,,94900,ZYT246,26533,BR-GO,Alto Paraíso de Goiás,tx,-14.14,-47.52,0.0643,,,,3,br-mcom,2026-12-28
+br-kfk1g,,,,94900,ZYC569,26655,BR-GO,Inhumas,tx,-16.66,-49.34,250,,,,3,br-mcom,2026-12-28
+br-p7f6c,,,,94900,ZYV975,26665,BR-GO,Itajá,tx,-19.04,-51.53,0.71,,,,3,br-mcom,2026-12-28
+br-bm142,,,,95100,ZYT240,26559,BR-GO,Barro Alto,tx,-14.97,-48.92,0.5,,,,3,br-mcom,2026-12-28
+br-memwt,,,,95100,ZYE214,62311,BR-GO,Quirinópolis,tx,-18.45,-50.45,0.3004,,,,3,br-mcom,2026-12-28
+br-n3yw8,,,,95300,ZYC544,26757,BR-GO,Rio Verde,tx,-17.75,-50.96,37.5,,,,3,br-mcom,2026-12-28
+br-41tq6,,,,95500,ZYR124,79805,BR-GO,Goiânia,,,,8.0724,,,,3,br-mcom,2026-12-28
+br-v350y,,,,95700,ZYR231,26604,BR-GO,Cristalina,tx,-16.75,-47.61,0.0297,,,,3,br-mcom,2026-12-28
+br-aq20c,,,,95900,ZYR248,26522,BR-GO,Abadia de Goiás,tx,-16.77,-49.43,9.631,,,,3,br-mcom,2026-12-28
+br-a009s,,,,95900,ZYC558,26577,BR-GO,Caldas Novas,tx,-17.77,-48.67,25.34,,,,3,br-mcom,2026-12-28
+br-nhksb,,,,95900,ZYV974,26691,BR-GO,Mara Rosa,tx,-14.02,-49.17,0.7511,,,,3,br-mcom,2026-12-28
+br-j5f7s,,,,96300,ZYC541,26539,BR-GO,Anápolis,tx,-16.3,-48.95,25.47,,,,3,br-mcom,2026-12-28
+br-01z24,,,,96500,ZYR266,62293,BR-GO,Inhumas,tx,-16.39,-49.5,8.7652,,,,3,br-mcom,2026-12-28
+br-ttg9h,,,,96500,ZYV993,26745,BR-GO,Planaltina,tx,-15.46,-47.5,53.8171,,,,3,br-mcom,2026-12-28
+br-yvcg5,,,,96700,ZYV984,26652,BR-GO,Iaciara,tx,-14.11,-46.63,0.1965,,,,3,br-mcom,2026-12-28
+br-3b0gf,,,,96700,ZYT257,26685,BR-GO,Jussara,tx,-15.88,-50.85,0.1286,,,,3,br-mcom,2026-12-28
+br-j9py9,,,,96700,ZYR250,26773,BR-GO,Santa Terezinha de Goiás,tx,-14.45,-49.69,2.5234,,,,3,br-mcom,2026-12-28
+br-ka6hh,,,,96700,ZYO464,62316,BR-GO,Silvânia,tx,-16.7,-48.62,2.61,,,,3,br-mcom,2026-12-28
+br-gacdc,,,,96900,ZYC564,26758,BR-GO,Rio Verde,tx,-17.78,-50.92,9.7388,,,,3,br-mcom,2026-12-28
+br-54xpx,,,,97100,ZYC543,26634,BR-GO,Goiânia,tx,-16.66,-49.34,60.9523,,,,3,br-mcom,2026-12-28
+br-5fg58,,,,97300,ZYT100,80641,BR-GO,Santo Antônio do Descoberto,,,,3.087,,,,3,br-mcom,2026-12-28
+br-qke4z,,,,97500,ZYR100,26588,BR-GO,Catalão,tx,-18.17,-47.94,1.54,,,,3,br-mcom,2026-12-28
+br-z5ghv,,,,97500,ZYT231,26575,BR-GO,Caçu,tx,-18.57,-51.14,0.8005,,,,3,br-mcom,2026-12-28
+br-fyt0z,,,,97500,ZYR249,26668,BR-GO,Itapuranga,tx,-15.69,-49.92,3.3813,,,,3,br-mcom,2026-12-28
+br-bs1yn,,,,97700,ZYV988,62280,BR-GO,Anápolis,tx,-16.33,-48.95,24.7553,,,,3,br-mcom,2026-12-28
+br-8bygk,,,,97700,ZYC559,26759,BR-GO,Rio Verde,tx,-17.78,-50.92,44.8394,,,,3,br-mcom,2026-12-28
+br-kf40j,,,,97900,,26659,BR-GO,Iporá,tx,-16.44,-51.12,0.14,,,,3,br-mcom,2026-12-28
+br-4tt21,,,,97900,ZYR264,62305,BR-GO,Morrinhos,tx,-17.73,-49.11,4.6039,,,,3,br-mcom,2026-12-28
+br-s7q1y,,,,97900,ZYO459,62312,BR-GO,Rialma,tx,-15.33,-49.56,2.3484,,,,3,br-mcom,2026-12-28
+br-47kcz,,,,97900,ZYR214,26781,BR-GO,São João d Aliança,tx,-14.71,-47.56,1.9911,,,,3,br-mcom,2026-12-28
+br-2c7ee,,,,97900,ZYT264,26784,BR-GO,São Miguel do Araguaia,tx,-13.29,-50.16,1.4573,,,,3,br-mcom,2026-12-28
+br-5ndkz,,,,98100,ZYV996,26578,BR-GO,Caldas Novas,tx,-17.74,-48.63,5.1835,,,,3,br-mcom,2026-12-28
+br-h5fam,,,,98100,ZYV948,rc1798934,BR-GO,Cidade Ocidental,tx,-16.1,-47.93,0.025,,,,3,br-mcom,2026-12-28
+br-angjd,,,,98100,ZYL467,rc46397,BR-GO,Cocalzinho de Goiás,tx,-15.79,-48.77,0.025,,,,3,br-mcom,2026-12-28
+br-910vf,,,,98100,ZYV947,rc1794285,BR-GO,Luziânia,tx,-16.26,-47.95,0.025,,,,3,br-mcom,2026-12-28
+br-hxb8h,,,,98100,ZYV958,rc1819190,BR-GO,Novo Gama,tx,-16.1,-48.03,0.025,,,,3,br-mcom,2026-12-28
+br-6brdm,,,,98100,ZYC589,rc46435,BR-GO,Planaltina,tx,-15.46,-47.6,0.025,,,,3,br-mcom,2026-12-28
+br-qg5w7,,,,98100,ZYV909,rc1444174,BR-GO,Planaltina,tx,-15.43,-47.61,0.025,,,,3,br-mcom,2026-12-28
+br-bmsaz,,,,98100,ZYT200,rc46445,BR-GO,Santo Antônio do Descoberto,tx,-15.94,-48.26,0.025,,,,3,br-mcom,2026-12-28
+br-rs658,,,,98100,ZYT216,rc46446,BR-GO,Santo Antônio do Descoberto,tx,-15.95,-48.29,0.025,,,,3,br-mcom,2026-12-28
+br-1kqpd,,,,98100,ZYV943,rc1783051,BR-GO,Valparaíso de Goiás,tx,-16.09,-47.99,0.025,,,,3,br-mcom,2026-12-28
+br-f7b6w,,,,98100,ZYT234,rc46456,BR-GO,Valparaíso de Goiás,tx,-16.06,-48.01,0.025,,,,3,br-mcom,2026-12-28
+br-p4pwk,,,,98100,ZYT238,rc46457,BR-GO,Valparaíso de Goiás,tx,-16.03,-47.98,0.025,,,,3,br-mcom,2026-12-28
+br-pws1f,,,,98100,ZYV905,rc1403967,BR-GO,Águas Lindas de Goiás,tx,-15.76,-48.33,0.025,,,,3,br-mcom,2026-12-28
+br-x9g6q,,,,98100,ZYT225,rc46366,BR-GO,Águas Lindas de Goiás,tx,-15.75,-48.26,0.025,,,,3,br-mcom,2026-12-28
+br-8ffy2,,,,98300,ZYT296,rc1264962,BR-GO,Aragarças,tx,-15.91,-52.24,0.025,,,,3,br-mcom,2026-12-28
+br-0w94q,,,,98300,ZYT249,26635,BR-GO,Goiânia,tx,-16.66,-49.34,1,,,,3,br-mcom,2026-12-28
+br-7071y,,,,98300,ZYV935,rc1748752,BR-GO,Gouvelândia,tx,-18.44,-50.14,0.025,,,,3,br-mcom,2026-12-28
+br-djjmf,,,,98300,ZYC578,26727,BR-GO,Padre Bernardo,tx,-15.61,-48.25,,,,,3,br-mcom,2026-12-28
+br-jxb9e,,,,98500,ZYV927,rc1704100,BR-GO,Iaciara,tx,-14.11,-46.64,0.025,,,,3,br-mcom,2026-12-28
+br-112yz,,,,98700,ZYC602,rc46385,BR-GO,Buriti Alegre,tx,-18.13,-49.04,0.025,,,,3,br-mcom,2026-12-28
+br-4bg83,,,,98700,ZYV902,rc1322194,BR-GO,Caldas Novas,tx,-17.74,-48.63,0.025,,,,3,br-mcom,2026-12-28
+br-77n5h,,,,98700,ZYV978,rc1963877,BR-GO,Caldas Novas,tx,-17.71,-48.61,0.025,,,,3,br-mcom,2026-12-28
+br-f6bcj,,,,98700,ZYV950,rc1801590,BR-GO,Caldas Novas,tx,-17.66,-48.71,0.025,,,,3,br-mcom,2026-12-28
+br-fhb5p,,,,98700,ZYV914,rc1601029,BR-GO,Caldas Novas,tx,-17.74,-48.59,0.025,,,,3,br-mcom,2026-12-28
+br-g2d4a,,,,98700,ZYV962,rc1848706,BR-GO,Caldas Novas,tx,-17.76,-48.66,0.025,,,,3,br-mcom,2026-12-28
+br-wqa3w,,,,98700,ZYV971,rc1887526,BR-GO,Caldas Novas,tx,-17.72,-48.66,0.025,,,,3,br-mcom,2026-12-28
+br-gtyhs,,,,98700,ZYV972,rc1887564,BR-GO,Campinaçu,tx,-13.79,-48.57,0.025,,,,3,br-mcom,2026-12-28
+br-7w5st,,,,98700,ZYR230,rc2586867,BR-GO,Formoso,tx,-13.65,-48.88,0.025,,,,3,br-mcom,2026-12-28
+br-mk0d7,,,,98700,ZYE213,79806,BR-GO,Goiânia,,,,14.6949,,,,3,br-mcom,2026-12-28
+br-7e4v4,,,,98700,ZYC593,rc46424,BR-GO,Morrinhos,tx,-17.73,-49.12,0.025,,,,3,br-mcom,2026-12-28
+br-7ktjf,,,,98700,ZYT290,rc1090791,BR-GO,Piracanjuba,tx,-17.3,-49.02,0.025,,,,3,br-mcom,2026-12-28
+br-shwd5,,,,98700,ZYT203,rc46439,BR-GO,Rio Quente,tx,-17.81,-48.77,0.025,,,,3,br-mcom,2026-12-28
+br-wjkpk,,,,98700,ZYR237,rc2743020,BR-GO,Rio Quente,tx,-17.77,-48.76,0.025,,,,3,br-mcom,2026-12-28
+br-b43a1,,,,98700,ZYV903,rc1338018,BR-GO,Santa Tereza de Goiás,tx,-13.72,-49.02,0.025,,,,3,br-mcom,2026-12-28
+br-zt012,,,,98700,ZYC585,rc46454,BR-GO,Trombas,tx,-13.51,-48.74,0.025,,,,3,br-mcom,2026-12-28
+br-m50qk,,,,98900,ZYT261,26750,BR-GO,Posse,tx,-14.08,-46.36,4.9664,,,,3,br-mcom,2026-12-28
+br-0xyy2,,,,99100,ZYR234,26708,BR-GO,Mozarlândia,tx,-14.75,-50.55,0.104,,,,3,br-mcom,2026-12-28
+br-11cjm,,,,99100,ZYV924,26712,BR-GO,Nerópolis,tx,-16.51,-49.19,116.8211,,,,3,br-mcom,2026-12-28
+br-35y3n,,,,99500,ZYC542,26636,BR-GO,Goiânia,tx,-16.66,-49.34,34.1007,,,,3,br-mcom,2026-12-28
+br-asamm,,,,99500,ZYR122,62317,BR-GO,Uruaçu,tx,-14.52,-49.14,0.4666,,,,3,br-mcom,2026-12-28
+br-bhg88,,,,99700,ZYR128,26640,BR-GO,Goiás,tx,-15.92,-50.12,0.2427,,,,3,br-mcom,2026-12-28
+br-qta7w,,,,99700,ZYT219,26744,BR-GO,Planaltina,tx,-15.43,-47.59,50.9098,,,,3,br-mcom,2026-12-28
+br-89dke,,,,99900,ZYX662,26551,BR-GO,Aragarças,tx,-15.87,-52.26,0.0104,,,,3,br-mcom,2026-12-28
+br-ttqev,,,,99900,ZYR262,26720,BR-GO,Nova Veneza,tx,-16.37,-49.32,10.1374,,,,3,br-mcom,2026-12-28
+br-k9kba,,,,100300,ZYC548,26541,BR-GO,Anápolis,tx,-16.31,-48.96,12.5116,,,,3,br-mcom,2026-12-28
+br-et467,,,,100500,ZYC562,26658,BR-GO,Ipameri,tx,-17.66,-48.17,,,,,3,br-mcom,2026-12-28
+br-s0xkt,,,,100500,ZYV986,62297,BR-GO,Itapuranga,tx,-15.56,-49.95,0.1184,,,,3,br-mcom,2026-12-28
+br-4gd7p,,,,100500,ZYR236,26777,BR-GO,Santo Antônio do Descoberto,tx,-15.94,-48.27,2.3953,,,,3,br-mcom,2026-12-28
+br-4z7fw,,,,100900,ZYV979,26606,BR-GO,Crixás,tx,-14.55,-49.98,0.73,,,,3,br-mcom,2026-12-28
+br-kc2mm,,,,100900,ZYO457,62313,BR-GO,Rio Verde,tx,-17.79,-50.92,18.6896,,,,3,br-mcom,2026-12-28
+br-nwemw,,,,101100,ZYR269,62284,BR-GO,Catalão,tx,-18.16,-47.96,10.0245,,,,3,br-mcom,2026-12-28
+br-b0apz,,,,101100,,51671,BR-GO,Goiânia,tx,-16.68,-49.25,,,,,3,br-mcom,2026-12-28
+br-03nv7,,,,101500,ZYT253,26660,BR-GO,Iporá,tx,-16.38,-51.09,0.218,,,,3,br-mcom,2026-12-28
+br-zvp8x,,,,101500,ZYT255,26677,BR-GO,Jaraguá,tx,-15.79,-49.34,3.1,,,,3,br-mcom,2026-12-28
+br-2nefg,,,,101500,ZYV992,26716,BR-GO,Nova Crixás,tx,-14.1,-50.33,30.1961,,,,3,br-mcom,2026-12-28
+br-f148p,,,,101700,ZYE212,79808,BR-GO,Goiânia,,,,28.5569,,,,3,br-mcom,2026-12-28
+br-tn7bg,,,,101700,ZYV989,62299,BR-GO,Itumbiara,tx,-18.41,-49.22,13.9014,,,,3,br-mcom,2026-12-28
+br-ta2rg,,,,101900,ZYC565,26593,BR-GO,Ceres,tx,-15.29,-49.62,19.5485,,,,3,br-mcom,2026-12-28
+br-qscfb,,,,102100,ZYV981,26637,BR-GO,Goiânia,tx,-16.66,-49.34,15.2066,,,,3,br-mcom,2026-12-28
+br-xyspa,,,,102100,ZYR123,26722,BR-GO,Novo Gama,tx,-16.06,-48.04,0.036,,,,3,br-mcom,2026-12-28
+br-08741,,,,102100,ZYV970,26733,BR-GO,Paranaiguara,tx,-18.64,-50.55,9.4094,,,,3,br-mcom,2026-12-28
+br-dmpnd,,,,102300,ZYC551,26742,BR-GO,Pires do Rio,tx,-17.43,-48.39,16.3478,,,,3,br-mcom,2026-12-28
+br-5xrqt,,,,102500,ZYR130,74237,BR-GO,Aparecida de Goiânia,,,,7.2479,,,,3,br-mcom,2026-12-28
+br-01brx,,,,102500,ZYO458,62291,BR-GO,Goiatuba,tx,-18.01,-49.37,0.2597,,,,3,br-mcom,2026-12-28
+br-fzakr,,,,102500,ZYR126,26782,BR-GO,São Luís de Montes Belos,tx,-16.52,-50.37,0.373,,,,3,br-mcom,2026-12-28
+br-s5ff2,,,,102700,ZYC549,26589,BR-GO,Catalão,tx,-18.16,-47.94,7.956,,,,3,br-mcom,2026-12-28
+br-0mq4n,,,,102700,ZYC553,26766,BR-GO,Santa Helena de Goiás,tx,-17.81,-50.6,,,,,3,br-mcom,2026-12-28
+br-7f6wq,,,,102900,ZYC571,26798,BR-GO,Trindade,tx,-16.66,-49.34,20.2121,,,,3,br-mcom,2026-12-28
+br-616pb,,,,103100,ZYC570,26743,BR-GO,Pires do Rio,tx,-17.27,-48.27,29.8843,,,,3,br-mcom,2026-12-28
+br-hv12b,,,,103100,ZYR101,62315,BR-GO,São Luís de Montes Belos,tx,-16.52,-50.37,5.0115,,,,3,br-mcom,2026-12-28
+br-eq39m,,,,103300,ZYR252,26662,BR-GO,Itaberaí,tx,-16.03,-49.78,69.3298,,,,3,br-mcom,2026-12-28
+br-bkhyv,,,,103500,ZYE203,49550,BR-GO,Caldas Novas,tx,-17.74,-48.62,1.257,,,,3,br-mcom,2026-12-28
+br-42dg0,,,,103700,ZYC567,26542,BR-GO,Anápolis,tx,-16.29,-48.98,38.3814,,,,3,br-mcom,2026-12-28
+br-qs80f,,,,103700,ZYT258,26699,BR-GO,Mineiros,tx,-17.57,-52.55,10.996,,,,3,br-mcom,2026-12-28
+br-6462j,,,,103900,ZYC554,26629,BR-GO,Goianésia,tx,-15.27,-49.09,6.71,,,,3,br-mcom,2026-12-28
+br-cd48t,,,,103900,ZYR228,26738,BR-GO,Piracanjuba,tx,-17.33,-49.03,48.2801,,,,3,br-mcom,2026-12-28
+br-a34zy,,,,104100,ZYR247,26562,BR-GO,Bom Jesus de Goiás,tx,-18.22,-49.72,0.033,,,,3,br-mcom,2026-12-28
+br-f0cb4,,,,104300,ZYC545,26638,BR-GO,Goiânia,tx,-16.66,-49.34,68.756,,,,3,br-mcom,2026-12-28
+br-7qq94,,,,104300,ZYC577,26713,BR-GO,Niquelândia,tx,-14.44,-48.45,3.9526,,,,3,br-mcom,2026-12-28
+br-qdnvx,,,,104500,ZYR111,62303,BR-GO,Minaçu,tx,-13.53,-48.22,0.515,,,,3,br-mcom,2026-12-28
+br-ngwjy,,,,104500,ZYT266,26804,BR-GO,Uruana,tx,-15.5,-49.69,17.201,,,,3,br-mcom,2026-12-28
+br-1gd46,,,,104700,ZYT259,26703,BR-GO,Montividiu,tx,-17.47,-51.16,48.6396,,,,3,br-mcom,2026-12-28
+br-denmn,,,,104700,ZYR106,26729,BR-GO,Palmeiras de Goiás,tx,-16.8,-49.93,64.7549,,,,3,br-mcom,2026-12-28
+br-3xg3y,,,,104900,ZYV987,64056,BR-GO,Anápolis,tx,-16.33,-48.95,9.8571,,,,3,br-mcom,2026-12-28
+br-vpj34,,,,104900,ZYL475,rc46382,BR-GO,Bom Jardim de Goiás,tx,-16.2,-52.17,0.025,,,,3,br-mcom,2026-12-28
+br-fq4ej,,,,104900,ZYC601,rc46387,BR-GO,Cachoeira Alta,tx,-18.75,-50.94,0.025,,,,3,br-mcom,2026-12-28
+br-1hk7j,,,,104900,ZYC600,rc46389,BR-GO,Caiapônia,tx,-16.96,-51.82,0.025,,,,3,br-mcom,2026-12-28
+br-9pjp2,,,,104900,ZYT239,rc46391,BR-GO,Campos Verdes,tx,-14.27,-49.66,0.025,,,,3,br-mcom,2026-12-28
+br-y62n5,,,,104900,ZYV931,rc1748978,BR-GO,Cumari,tx,-18.26,-48.15,0.025,,,,3,br-mcom,2026-12-28
+br-f49fy,,,,104900,ZYT299,rc1300797,BR-GO,Goiandira,tx,-18.13,-48.09,0.025,,,,3,br-mcom,2026-12-28
+br-9ehf0,,,,104900,ZYO451,26643,BR-GO,Goiatuba,tx,-18.02,-49.37,0.0222,,,,3,br-mcom,2026-12-28
+br-sanx1,,,,104900,ZYV952,rc1816636,BR-GO,Ipiranga de Goiás,tx,-15.18,-49.67,0.025,,,,3,br-mcom,2026-12-28
+br-44ms5,,,,104900,ZYV913,rc1553174,BR-GO,Jataí,tx,-17.89,-51.73,0.025,,,,3,br-mcom,2026-12-28
+br-tz644,,,,104900,ZYV954,rc1816611,BR-GO,Jataí,tx,-17.88,-51.69,0.025,,,,3,br-mcom,2026-12-28
+br-javzy,,,,104900,ZYV908,rc1418887,BR-GO,Mara Rosa,tx,-14.01,-49.18,0.025,,,,3,br-mcom,2026-12-28
+br-e7qw2,,,,104900,ZYV955,rc1816531,BR-GO,Morro Agudo de Goiás,tx,-15.32,-50.06,0.025,,,,3,br-mcom,2026-12-28
+br-megj6,,,,104900,ZYT286,rc745667,BR-GO,Nova Glória,tx,-15.15,-49.58,0.025,,,,3,br-mcom,2026-12-28
+br-w32th,,,,104900,ZYT287,rc745459,BR-GO,Ouvidor,tx,-18.24,-47.84,0.025,,,,3,br-mcom,2026-12-28
+br-h40kz,,,,104900,ZYV929,rc1735774,BR-GO,Palestina de Goiás,tx,-16.75,-51.53,0.025,,,,3,br-mcom,2026-12-28
+br-90sfn,,,,104900,ZYT227,rc46431,BR-GO,Paranaiguara,tx,-18.89,-50.49,0.025,,,,3,br-mcom,2026-12-28
+br-d8m63,,,,104900,ZYV933,rc1747797,BR-GO,Perolândia,tx,-17.53,-52.07,0.025,,,,3,br-mcom,2026-12-28
+br-3wfmb,,,,104900,ZYV911,rc1539367,BR-GO,Piranhas,tx,-16.43,-51.82,0.025,,,,3,br-mcom,2026-12-28
+br-51981,,,,104900,ZYT207,rc46437,BR-GO,Posse,tx,-14.08,-46.37,0.025,,,,3,br-mcom,2026-12-28
+br-s9ptt,,,,104900,ZYV918,rc1608918,BR-GO,Posse,tx,-14.1,-46.33,0.025,,,,3,br-mcom,2026-12-28
+br-gmj6x,,,,104900,ZYT213,rc46441,BR-GO,Rubiataba,tx,-15.16,-49.8,0.025,,,,3,br-mcom,2026-12-28
+br-pxgxy,,,,104900,ZYR216,rc2466904,BR-GO,Santa Rita do Araguaia,tx,-17.32,-53.2,0.025,,,,3,br-mcom,2026-12-28
+br-7z67j,,,,104900,ZYT226,rc46444,BR-GO,Santo Antônio da Barra,tx,-17.56,-50.64,0.025,,,,3,br-mcom,2026-12-28
+br-er4py,,,,104900,ZYC586,rc46451,BR-GO,Serranópolis,tx,-18.3,-51.96,0.025,,,,3,br-mcom,2026-12-28
+br-1fbjm,,,,104900,ZYT212,rc46453,BR-GO,Simolândia,tx,-14.47,-46.48,0.025,,,,3,br-mcom,2026-12-28
+br-23khq,,,,104900,ZYC580,rc46448,BR-GO,São Miguel do Araguaia,tx,-13.28,-50.16,0.025,,,,3,br-mcom,2026-12-28
+br-9pn6d,,,,104900,ZYT283,rc46449,BR-GO,São Simão,tx,-18.99,-50.56,0.025,,,,3,br-mcom,2026-12-28
+br-bcrny,,,,104900,ZYV934,rc1747033,BR-GO,Três Ranchos,tx,-18.35,-47.78,0.025,,,,3,br-mcom,2026-12-28
+br-9z5gd,,,,105100,ZYT248,26567,BR-GO,Buriti Alegre,tx,-18.13,-49.1,1.1,,,,3,br-mcom,2026-12-28
+br-ndz07,,,,105100,ZYT102,rc3670307,BR-GO,Cachoeira Dourada,tx,-18.48,-49.64,0.025,,,,3,br-mcom,2026-12-28
+br-y5e66,,,,105100,ZYT291,rc1101048,BR-GO,Cachoeira Dourada,tx,-18.49,-49.48,0.025,,,,3,br-mcom,2026-12-28
+br-xrw71,,,,105100,ZYC568,26697,BR-GO,Minaçu,tx,-13.53,-48.21,23.0399,,,,3,br-mcom,2026-12-28
+br-d72n1,,,,105300,ZYC563,26656,BR-GO,Inhumas,tx,-16.39,-49.5,44.25,,,,3,br-mcom,2026-12-28
+br-6yvqc,,,,105700,ZYV998,67611,BR-GO,Anápolis,,,,39.6121,,,,3,br-mcom,2026-12-28
+br-p5gmq,,,,105700,ZYV997,62282,BR-GO,Caldas Novas,tx,-17.74,-48.62,36.2593,,,,3,br-mcom,2026-12-28
+br-5bjj6,,,,105900,ZYV916,rc1616685,BR-GO,Aporé,tx,-18.96,-51.92,0.025,,,,3,br-mcom,2026-12-28
+br-jgzcb,,,,105900,ZYV985,26630,BR-GO,Goianésia,tx,-15.34,-49.11,0.7789,,,,3,br-mcom,2026-12-28
+br-cg1rw,,,,105900,ZYV907,26641,BR-GO,Goiás,tx,-15.93,-50.13,0.1126,,,,3,br-mcom,2026-12-28
+br-fmtwv,,,,105900,ZYT276,rc48584,BR-GO,Itajá,tx,-19.07,-51.55,0.025,,,,3,br-mcom,2026-12-28
+br-3jfr1,,,,105900,ZYR256,26696,BR-GO,Mimoso de Goiás,tx,-15.06,-48.16,84.1611,,,,3,br-mcom,2026-12-28
+br-qs5z0,,,,105900,ZYR239,rc2733359,BR-GO,Minaçu,tx,-13.52,-48.21,0.025,,,,3,br-mcom,2026-12-28
+br-58n5t,,,,105900,ZYV926,rc1701364,BR-GO,Porangatu,tx,-13.44,-49.13,0.025,,,,3,br-mcom,2026-12-28
+br-5wvcm,,,,106100,ZYR245,26674,BR-GO,Itumbiara,tx,-18.4,-49.22,1.3002,,,,3,br-mcom,2026-12-28
+br-7sxry,,,,106100,ZYV910,26788,BR-GO,Senador Canedo,tx,-16.66,-49.34,12.3814,,,,3,br-mcom,2026-12-28
+br-pf7h0,,,,106500,ZYV994,62286,BR-GO,Ceres,tx,-15.31,-49.6,3.16,,,,3,br-mcom,2026-12-28
+br-n7je8,,,,106700,ZYV956,26529,BR-GO,Alexânia,tx,-16.12,-48.41,8.2171,,,,3,br-mcom,2026-12-28
+br-fj79b,,,,106700,ZYT251,26650,BR-GO,Hidrolândia,tx,-16.93,-49.25,23.3136,,,,3,br-mcom,2026-12-28
+br-1vvyp,,,,107100,ZYR233,26789,BR-GO,Serranópolis,tx,-18.15,-51.88,72.235,,,,3,br-mcom,2026-12-28
+br-6rbzk,,,,107300,ZYR261,26547,BR-GO,Aparecida de Goiânia,tx,-16.66,-49.34,16.081,,,,3,br-mcom,2026-12-28
+br-c0zxf,,,,107500,ZYO463,62292,BR-GO,Goiatuba,tx,-18.01,-49.37,0.0272,,,,3,br-mcom,2026-12-28
+br-pw1sv,,,,107700,ZYO455,65579,BR-GO,Anápolis,tx,-16.32,-48.9,1.267,,,,3,br-mcom,2026-12-28
+br-2dcq0,,,,107900,ZYR232,26528,BR-GO,Águas Lindas de Goiás,tx,-15.75,-48.26,64.0118,,,,3,br-mcom,2026-12-28

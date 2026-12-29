@@ -1,0 +1,618 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-qx6j0,,,,88100,WCSW,768271,US-IL,Arrowsmith,tx,40.48,-88.55,0.1,,,,3,us-fcc-lms,2026-12-28
+us-0accy,,,,88100,WESN,28319,US-IL,Bloomington,tx,40.49,-88.99,0.12,,,,3,us-fcc-lms,2026-12-28
+us-qqwkm,,,,88100,WWTG,93049,US-IL,Carpentersville,tx,42.11,-88.38,2,,,,3,us-fcc-lms,2026-12-28
+us-54thx,,,,88100,WZGL,83381,US-IL,Charleston,tx,39.48,-88.14,2.1,,,,3,us-fcc-lms,2026-12-28
+us-pfxg1,,,,88100,WCRX,12424,US-IL,Chicago,tx,41.87,-87.62,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ywtrm,,,,88100,WBMF,89339,US-IL,Crete,tx,41.42,-87.64,0.09,,,,3,us-fcc-lms,2026-12-28
+us-5jh42,,,,88100,WNLD,28294,US-IL,Decatur,tx,39.81,-88.99,1,,,,3,us-fcc-lms,2026-12-28
+us-s0kg6,,,,88100,WAXR,86861,US-IL,Geneseo,tx,41.48,-90.27,3,,,,3,us-fcc-lms,2026-12-28
+us-h4kyp,,,,88100,WIHM-FM,175887,US-IL,Harrisburg,tx,37.72,-88.54,4.8,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,88100,W201BL,83550,US-IL,Jacksonville,tx,39.72,-90.20,0.027,,,,3,us-fcc-lms,2026-12-28
+us-cwb0g,,,,88100,WLTL,39369,US-IL,La Grange,tx,41.81,-87.88,0.18,,,,3,us-fcc-lms,2026-12-28
+us-d77j1,,,,88100,WLRA,37190,US-IL,Lockport,tx,41.60,-88.08,0.14,,,,3,us-fcc-lms,2026-12-28
+us-tyc2r,,,,88100,WPTH,50292,US-IL,Olney,tx,38.70,-88.04,2.9,,,,3,us-fcc-lms,2026-12-28
+us-rc13t,,,,88100,WLWJ,89735,US-IL,Petersburg,tx,40.00,-89.70,6,,,,3,us-fcc-lms,2026-12-28
+us-haq9c,,,,88100,WTZI,173970,US-IL,Rosemont,tx,41.96,-87.87,0.3,,,,3,us-fcc-lms,2026-12-28
+us-g2w9b,,,,88100,WSOG,91823,US-IL,Spring Valley,tx,41.29,-89.13,4,,,,3,us-fcc-lms,2026-12-28
+us-vhrb8,,,,88100,WLWX,66499,US-IL,Wheaton,tx,41.87,-88.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-m5se6,,,,88100,WNTH,6052,US-IL,Winnetka,tx,42.09,-87.72,0.047,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,88300,W202CF,93450,US-IL,Champaign,tx,40.11,-88.24,0.06,,,,3,us-fcc-lms,2026-12-28
+us-2zb8m,,,,88300,WZRD,49444,US-IL,Chicago,tx,41.98,-87.72,0.1,,,,3,us-fcc-lms,2026-12-28
+us-2zgty,,,,88300,WXAV,62179,US-IL,Chicago,tx,41.71,-87.72,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kkdv5,,,,88300,WQOT,763096,US-IL,Clinton,tx,40.19,-88.80,2.3,,,,3,us-fcc-lms,2026-12-28
+us-pmqmb,,,,88300,WDGC-FM,59285,US-IL,Downers Grove,tx,41.80,-88.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z7ekz,,,,88300,WAWF,78927,US-IL,Kankakee,tx,41.08,-87.76,1.25,,,,3,us-fcc-lms,2026-12-28
+us-hpj7a,,,,88300,WIUS,71788,US-IL,Macomb,tx,40.47,-90.69,0.22,,,,3,us-fcc-lms,2026-12-28
+us-zwjd3,,,,88300,WHJR,175898,US-IL,Murphysboro,tx,37.79,-89.34,0.49,,,,3,us-fcc-lms,2026-12-28
+us-ndpmk,,,,88300,WHCM,72720,US-IL,Palatine,tx,42.08,-88.07,0.1,,,,3,us-fcc-lms,2026-12-28
+us-620bn,,,,88300,WPJC,91342,US-IL,Pontiac,tx,40.89,-88.64,20,,,,3,us-fcc-lms,2026-12-28
+us-ba66m,,,,88300,WJLY,78719,US-IL,Ramsey,tx,39.14,-89.10,25,,,,3,us-fcc-lms,2026-12-28
+us-wznwe,,,,88300,WBWJ,768557,US-IL,Rochester,tx,39.67,-89.54,1.25,,,,3,us-fcc-lms,2026-12-28
+us-zbb8p,,,,88300,WFEN,20468,US-IL,Rockford,tx,42.36,-89.14,8.5,,,,3,us-fcc-lms,2026-12-28
+us-nhmg3,,,,88300,WRLJ,89433,US-IL,White Hall,tx,39.48,-90.41,2,,,,3,us-fcc-lms,2026-12-28
+us-2ba6f,,,,88500,WSFI,175700,US-IL,Antioch,tx,42.48,-88.19,6.1,,,,3,us-fcc-lms,2026-12-28
+us-e198y,,,,88500,WBEL-FM,87567,US-IL,Cairo,tx,36.99,-88.99,64,,,,3,us-fcc-lms,2026-12-28
+us-yfcw6,,,,88500,WWAD,767698,US-IL,Carol Stream,tx,41.94,-88.12,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wpdz7,,,,88500,W203CE,90440,US-IL,Charleston,tx,39.50,-88.17,0.055,,,,3,us-fcc-lms,2026-12-28
+us-5111a,,,,88500,WHPK,69000,US-IL,Chicago,tx,41.78,-87.60,0.052,,,,3,us-fcc-lms,2026-12-28
+us-yrfv8,,,,88500,W203BD,84933,US-IL,Decatur,tx,39.81,-88.99,0.099,,,,3,us-fcc-lms,2026-12-28
+us-49atj,,,,88500,WHFH,12922,US-IL,Flossmoor,tx,41.55,-87.69,1.5,,,,3,us-fcc-lms,2026-12-28
+us-v1bzj,,,,88500,WGBK,42125,US-IL,Glenview,tx,42.11,-87.83,0.185,,,,3,us-fcc-lms,2026-12-28
+us-7kkwp,,,,88500,WHSD,27263,US-IL,Hinsdale,tx,41.79,-87.93,0.125,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88500,K203EF,92538,US-IL,Mount Vernon,tx,38.33,-88.91,0.055,,,,3,us-fcc-lms,2026-12-28
+us-s30re,,,,88500,WBNH,9893,US-IL,Pekin,tx,40.65,-89.56,48,,,,3,us-fcc-lms,2026-12-28
+us-rbveq,,,,88500,WGCA,24944,US-IL,Quincy,tx,39.97,-91.33,40,,,,3,us-fcc-lms,2026-12-28
+us-tz9jb,,,,88500,WAED,177028,US-IL,Sheridan,tx,41.51,-88.62,0.165,,,,3,us-fcc-lms,2026-12-28
+us-yr940,,,,88700,WPCD,51693,US-IL,Champaign,tx,40.22,-88.30,10.5,,,,3,us-fcc-lms,2026-12-28
+us-5x5xb,,,,88700,WLUW,38939,US-IL,Chicago,tx,42.00,-87.66,0.1,,,,3,us-fcc-lms,2026-12-28
+us-qtx3n,,,,88700,WSIE,6128,US-IL,Edwardsville,tx,38.78,-89.99,50,,,,3,us-fcc-lms,2026-12-28
+us-k0fn0,,,,88700,W204BG,81356,US-IL,Effingham,tx,39.18,-88.53,0.019,,,,3,us-fcc-lms,2026-12-28
+us-mtpdk,,,,88700,WSFV,768831,US-IL,Indian Creek,tx,42.19,-88.09,0.075,,,,3,us-fcc-lms,2026-12-28
+us-beh46,,,,88700,WCSF,12283,US-IL,Joliet,tx,41.53,-88.10,0.1,,,,3,us-fcc-lms,2026-12-28
+us-f9k45,,,,88700,WEGN,171523,US-IL,Kankakee,tx,41.21,-87.97,5,,,,3,us-fcc-lms,2026-12-28
+us-ex3xj,,,,88700,WPRC,173264,US-IL,Sheffield,tx,41.61,-89.67,8.5,,,,3,us-fcc-lms,2026-12-28
+us-6as93,,,,88700,WSRI,93787,US-IL,Sugar Grove,tx,41.70,-88.43,0.6,,,,3,us-fcc-lms,2026-12-28
+us-nwmtr,,,,88700,WITM,768281,US-IL,West Frankfort,tx,37.85,-88.93,0.67,,,,3,us-fcc-lms,2026-12-28
+us-qagtg,,,,88900,WEIU,18299,US-IL,Charleston,tx,39.48,-88.17,4,,,,3,us-fcc-lms,2026-12-28
+us-fcdss,,,,88900,WIIT,28307,US-IL,Chicago,tx,41.83,-87.63,0.003,,,,3,us-fcc-lms,2026-12-28
+us-9pcmj,,,,88900,WEPS,4266,US-IL,Elgin,tx,42.04,-88.28,0.74,,,,3,us-fcc-lms,2026-12-28
+us-yzvfy,,,,88900,WYWL,763973,US-IL,Harvard,tx,42.40,-88.62,5.7,,,,3,us-fcc-lms,2026-12-28
+us-nrfzy,,,,88900,WMXM,36309,US-IL,Lake Forest,tx,42.25,-87.83,0.295,,,,3,us-fcc-lms,2026-12-28
+us-pd583,,,,88900,WLNX,37558,US-IL,Lincoln,tx,40.16,-89.36,0.225,,,,3,us-fcc-lms,2026-12-28
+us-4ehfr,,,,88900,WGEN-FM,43708,US-IL,Monee,tx,41.41,-87.77,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ab7bf,,,,88900,WVSI,122736,US-IL,Mount Vernon,tx,38.35,-88.94,4,,,,3,us-fcc-lms,2026-12-28
+us-4h269,,,,88900,WDCR,176592,US-IL,Oreana,tx,39.93,-88.86,1.1,,,,3,us-fcc-lms,2026-12-28
+us-h8ypp,,,,88900,WWGN,13926,US-IL,Ottawa,tx,41.30,-88.95,4.1,,,,3,us-fcc-lms,2026-12-28
+us-gd975,,,,88900,WRRG,68153,US-IL,River Grove,tx,41.92,-87.84,0.1,,,,3,us-fcc-lms,2026-12-28
+us-qrnct,,,,88900,WTTT,8603,US-IL,Springfield,tx,39.80,-89.65,0.2,,,,3,us-fcc-lms,2026-12-28
+us-hn0by,,,,88900,WARG,12921,US-IL,Summit,tx,41.78,-87.80,0.5,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,89100,W206AN,83545,US-IL,Carlinville,tx,39.27,-89.96,0.08,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,89100,W206CE,145343,US-IL,Dekalb,tx,41.95,-88.72,0.025,,,,3,us-fcc-lms,2026-12-28
+us-jz7he,,,,89100,WNIE,49555,US-IL,Freeport,tx,42.31,-89.59,6,,,,3,us-fcc-lms,2026-12-28
+us-yvmr2,,,,89100,WVJC,28305,US-IL,Mount Carmel,tx,38.44,-87.76,50,,,,3,us-fcc-lms,2026-12-28
+us-n9yxn,,,,89100,WIMB,172907,US-IL,Murphysboro,tx,37.82,-89.27,3.5,,,,3,us-fcc-lms,2026-12-28
+us-p4cdj,,,,89100,WONC,49179,US-IL,Naperville,tx,41.78,-88.19,1.5,,,,3,us-fcc-lms,2026-12-28
+us-my69d,,,,89100,WGLT,28310,US-IL,Normal,tx,40.48,-89.05,25,,,,3,us-fcc-lms,2026-12-28
+us-6sdst,,,,89100,WOKL,175042,US-IL,Round Lake Beach,tx,42.39,-88.02,0.55,,,,3,us-fcc-lms,2026-12-28
+us-yx0sy,,,,89300,WKKC,6115,US-IL,Chicago,tx,41.78,-87.64,0.28,,,,3,us-fcc-lms,2026-12-28
+us-dbg57,,,,89300,WDLM-FM,43691,US-IL,East Moline,tx,41.55,-90.48,100,,,,3,us-fcc-lms,2026-12-28
+us-ynhbc,,,,89300,WNUR-FM,49779,US-IL,Evanston,tx,42.05,-87.68,7.2,,,,3,us-fcc-lms,2026-12-28
+us-70wp2,,,,89300,WUON,176405,US-IL,Morris,tx,41.35,-88.50,1.95,,,,3,us-fcc-lms,2026-12-28
+us-zkbtq,,,,89300,WIPA,59011,US-IL,Pittsfield,tx,39.72,-90.69,50,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89300,W207CS,87065,US-IL,Pontiac,tx,40.89,-88.64,0.08,,,,3,us-fcc-lms,2026-12-28
+us-dzcgt,,,,89300,WGNJ,13927,US-IL,St. Joseph,tx,40.09,-87.90,50,,,,3,us-fcc-lms,2026-12-28
+us-8b6hj,,,,89300,WWJR,766074,US-IL,Tower Hill,tx,39.31,-88.93,5.6,,,,3,us-fcc-lms,2026-12-28
+us-sdkcs,,,,89500,WJMU,42654,US-IL,Decatur,tx,39.84,-88.97,1.65,,,,3,us-fcc-lms,2026-12-28
+us-8wzk9,,,,89500,WNIJ,49550,US-IL,Dekalb,tx,42.02,-89.00,50,,,,3,us-fcc-lms,2026-12-28
+us-962bb,,,,89500,WEFI,91350,US-IL,Effingham,tx,39.14,-88.56,0.4,,,,3,us-fcc-lms,2026-12-28
+us-ym3v9,,,,89500,WSPI,176414,US-IL,Ellsworth,tx,40.48,-88.55,7,,,,3,us-fcc-lms,2026-12-28
+us-7da5x,,,,89500,WGRN,25233,US-IL,Greenville,tx,38.90,-89.41,0.3,,,,3,us-fcc-lms,2026-12-28
+us-vc49c,,,,89500,WIUW,71792,US-IL,Warsaw,tx,40.35,-91.40,10.6,,,,3,us-fcc-lms,2026-12-28
+us-4pvpz,,,,89700,WCBW-FM,83448,US-IL,East St. Louis,tx,38.63,-90.18,0.15,,,,3,us-fcc-lms,2026-12-28
+us-2sh9a,,,,89700,WONU,50284,US-IL,Kankakee,tx,41.16,-87.87,35,,,,3,us-fcc-lms,2026-12-28
+us-sy4cw,,,,89700,WHPA,173722,US-IL,Macomb,tx,40.45,-90.71,0.2,,,,3,us-fcc-lms,2026-12-28
+us-fd1c3,,,,89700,WBMV,28302,US-IL,Mount Vernon,tx,38.37,-88.92,10.5,,,,3,us-fcc-lms,2026-12-28
+us-hngkn,,,,89700,WLUJ,13576,US-IL,Springfield,tx,39.81,-89.63,20,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89900,W213BI,77110,US-IL,Decatur,tx,39.82,-88.97,0.08,,,,3,us-fcc-lms,2026-12-28
+us-keg1s,,,,89900,WLCA,37167,US-IL,Godfrey,tx,38.95,-90.20,1.5,,,,3,us-fcc-lms,2026-12-28
+us-49cap,,,,89900,WLKL,12868,US-IL,Mattoon,tx,39.42,-88.38,1.3,,,,3,us-fcc-lms,2026-12-28
+us-82mzm,,,,89900,WCBU,6610,US-IL,Peoria,tx,40.63,-89.57,26.5,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89900,W209CH,152831,US-IL,Quincy,tx,39.93,-91.33,0.01,,,,3,us-fcc-lms,2026-12-28
+us-kjcd4,,,,89900,WSWS,177172,US-IL,Smithboro,tx,38.94,-89.10,2,,,,3,us-fcc-lms,2026-12-28
+us-mfndr,,,,90100,WLLM-FM,28303,US-IL,Carlinville,tx,39.35,-89.80,5,,,,3,us-fcc-lms,2026-12-28
+us-f4z6z,,,,90100,WEFT,71419,US-IL,Champaign,tx,40.18,-88.32,10,,,,3,us-fcc-lms,2026-12-28
+us-9zt4y,,,,90100,WMBI-FM,66063,US-IL,Chicago,tx,41.93,-88.01,10,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,90100,W211BJ,94011,US-IL,Crossville,tx,38.17,-88.03,0.038,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,90100,W211AQ,66034,US-IL,Freeport,tx,42.29,-89.66,0.038,,,,3,us-fcc-lms,2026-12-28
+us-g7hx9,,,,90100,W211AD,21503,US-IL,Granite City,tx,38.70,-90.14,0.06,,,,3,us-fcc-lms,2026-12-28
+us-gr1mj,,,,90100,WAWJ,84755,US-IL,Marion,tx,37.86,-89.14,3,,,,3,us-fcc-lms,2026-12-28
+us-s781t,,,,90300,WJWR,93641,US-IL,Bloomington,tx,40.68,-88.76,18,,,,3,us-fcc-lms,2026-12-28
+us-13mnp,,,,90300,WLTM,765792,US-IL,Harrisburg,tx,37.59,-88.51,0.26,,,,3,us-fcc-lms,2026-12-28
+us-j2exd,,,,90300,W212AN,28295,US-IL,Jacksonville,tx,39.67,-90.26,0.055,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90300,W212CO,79410,US-IL,Kankakee,tx,41.12,-87.89,0.027,,,,3,us-fcc-lms,2026-12-28
+us-0gx7f,,,,90300,WUSI,6108,US-IL,Olney,tx,38.84,-88.13,25,,,,3,us-fcc-lms,2026-12-28
+us-31xee,,,,90300,WQUB,54282,US-IL,Quincy,tx,39.96,-91.39,28,,,,3,us-fcc-lms,2026-12-28
+us-59nm9,,,,90300,WVIK,3242,US-IL,Rock Island,tx,41.50,-90.55,0.815,,,,3,us-fcc-lms,2026-12-28
+us-9jj2y,,,,90300,WMSH,172232,US-IL,Sparta,tx,37.95,-89.88,5.2,,,,3,us-fcc-lms,2026-12-28
+us-7x3yn,,,,90500,WHOZ,763575,US-IL,Charleston,tx,39.50,-88.17,0.1,,,,3,us-fcc-lms,2026-12-28
+us-5nvgn,,,,90500,WWOU,763572,US-IL,Macomb,tx,40.46,-90.69,4,,,,3,us-fcc-lms,2026-12-28
+us-ma001,,,,90500,WTLG,768697,US-IL,Makanda,tx,37.58,-89.18,0.185,,,,3,us-fcc-lms,2026-12-28
+us-qcjr6,,,,90500,WAPO,76286,US-IL,Mount Vernon,tx,38.33,-88.91,1.1,,,,3,us-fcc-lms,2026-12-28
+us-x3t4p,,,,90500,WMTH,6050,US-IL,Park Ridge,tx,42.04,-87.86,0.008,,,,3,us-fcc-lms,2026-12-28
+us-8w1k3,,,,90500,WRTK,176945,US-IL,Paxton,tx,40.49,-88.05,3,,,,3,us-fcc-lms,2026-12-28
+us-q04pm,,,,90500,WNIU,49545,US-IL,Rockford,tx,42.02,-89.00,50,,,,3,us-fcc-lms,2026-12-28
+us-j2exd,,,,90500,WSCT,28285,US-IL,Springfield,tx,39.64,-89.51,3.8,,,,3,us-fcc-lms,2026-12-28
+us-hyrdb,,,,90700,WRTE,10794,US-IL,Chicago,tx,41.87,-87.65,0.006,,,,3,us-fcc-lms,2026-12-28
+us-e1x15,,,,90700,WVKC,35258,US-IL,Galesburg,tx,40.94,-90.37,1,,,,3,us-fcc-lms,2026-12-28
+us-x9053,,,,90700,WBEQ,92544,US-IL,Morris,tx,41.29,-88.43,1.45,,,,3,us-fcc-lms,2026-12-28
+us-mkjv5,,,,90700,WAZU,90309,US-IL,Peoria,tx,40.78,-89.66,0.5,,,,3,us-fcc-lms,2026-12-28
+us-zygsd,,,,90700,WZIV,90548,US-IL,Princeton,tx,41.28,-89.59,0.65,,,,3,us-fcc-lms,2026-12-28
+us-pz1af,,,,90900,WVYN,158741,US-IL,Bluford,tx,38.22,-88.63,11,,,,3,us-fcc-lms,2026-12-28
+us-ztpyr,,,,90900,WDCB,12281,US-IL,Glen Ellyn,tx,41.84,-88.08,5,,,,3,us-fcc-lms,2026-12-28
+us-qt0pw,,,,90900,WILL-FM,68940,US-IL,Urbana,tx,40.04,-88.67,105,,,,3,us-fcc-lms,2026-12-28
+us-neeh8,,,,91100,WDBX,27099,US-IL,Carbondale,tx,37.73,-89.22,3,,,,3,us-fcc-lms,2026-12-28
+us-g7hx9,,,,91100,WIBI,28289,US-IL,Carlinville,tx,39.35,-89.80,50,,,,3,us-fcc-lms,2026-12-28
+us-jyf5g,,,,91100,W216CL,91647,US-IL,Chicago,tx,41.90,-87.62,0.05,,,,3,us-fcc-lms,2026-12-28
+us-18dry,,,,91100,WBEK,33327,US-IL,Kankakee,tx,41.16,-87.88,2.6,,,,3,us-fcc-lms,2026-12-28
+us-vqb1a,,,,91100,WILV,11064,US-IL,Loves Park,tx,42.32,-89.01,7,,,,3,us-fcc-lms,2026-12-28
+us-eh4ja,,,,91300,WGMR,172818,US-IL,Effingham,tx,39.12,-88.53,0.62,,,,3,us-fcc-lms,2026-12-28
+us-z6g3m,,,,91300,W217BJ,94160,US-IL,Freeport,tx,42.33,-89.62,0.055,,,,3,us-fcc-lms,2026-12-28
+us-xj3dc,,,,91300,W217BB,93403,US-IL,Hickory Point,tx,39.88,-89.02,0.018,,,,3,us-fcc-lms,2026-12-28
+us-kjz8q,,,,91300,WNIW,49556,US-IL,La Salle,tx,41.41,-89.28,36,,,,3,us-fcc-lms,2026-12-28
+us-8dpbd,,,,91300,WIUM,71791,US-IL,Macomb,tx,40.43,-90.68,50,,,,3,us-fcc-lms,2026-12-28
+us-22v5j,,,,91300,WJCZ,122006,US-IL,Milford,tx,40.59,-87.96,25,,,,3,us-fcc-lms,2026-12-28
+us-mbcv2,,,,91300,WSLE,1702,US-IL,Salem,tx,38.63,-88.94,0.77,,,,3,us-fcc-lms,2026-12-28
+us-5na87,,,,91300,WTZY,174052,US-IL,Wonder Lake,tx,42.46,-88.42,4,,,,3,us-fcc-lms,2026-12-28
+us-67vxj,,,,91500,WLHW,73713,US-IL,Casey,tx,39.30,-87.97,6,,,,3,us-fcc-lms,2026-12-28
+us-kh90r,,,,91500,WBEZ,66649,US-IL,Chicago,tx,41.94,-87.75,19,,,,3,us-fcc-lms,2026-12-28
+us-7khyy,,,,91500,WCIC,28301,US-IL,Pekin,tx,40.56,-89.57,47,,,,3,us-fcc-lms,2026-12-28
+us-ep2a3,,,,91500,W218DD,85373,US-IL,Springfield,tx,39.73,-89.64,0.027,,,,3,us-fcc-lms,2026-12-28
+us-86mnk,,,,91500,WNIQ,49557,US-IL,Sterling,tx,41.90,-89.61,2.4,,,,3,us-fcc-lms,2026-12-28
+us-53krb,,,,91700,WBJW,76428,US-IL,Albion,tx,38.32,-88.04,1.7,,,,3,us-fcc-lms,2026-12-28
+us-r68r5,,,,91700,WBGL,28296,US-IL,Champaign,tx,40.15,-88.12,20,,,,3,us-fcc-lms,2026-12-28
+us-kh90r,,,,91700,W219CD,90195,US-IL,Elgin,tx,42.02,-88.38,0.01,,,,3,us-fcc-lms,2026-12-28
+us-j2exd,,,,91700,W219DV,87717,US-IL,Jacksonville,tx,39.71,-90.26,0.038,,,,3,us-fcc-lms,2026-12-28
+us-nvxhm,,,,91700,WVNL,92248,US-IL,Vandalia,tx,38.95,-89.10,0.1,,,,3,us-fcc-lms,2026-12-28
+us-h74h9,,,,91700,WZKL,94208,US-IL,Woodstock,tx,42.30,-88.59,6.5,,,,3,us-fcc-lms,2026-12-28
+us-9k6a1,,,,91900,WSIU,61309,US-IL,Carbondale,tx,37.71,-89.23,50,,,,3,us-fcc-lms,2026-12-28
+us-ar0r6,,,,91900,W220EN,144072,US-IL,Carlyle,tx,38.64,-89.38,0.17,,,,3,us-fcc-lms,2026-12-28
+us-0nm63,,,,91900,WJCH,20847,US-IL,Joliet,tx,41.42,-88.27,50,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,91900,W220BL,78668,US-IL,Rockford,tx,42.37,-89.09,0.05,,,,3,us-fcc-lms,2026-12-28
+us-q6azb,,,,91900,WUIS,59012,US-IL,Springfield,tx,39.78,-89.45,0.5,,,,3,us-fcc-lms,2026-12-28
+us-zy0dg,,,,92100,WWGO,72317,US-IL,Charleston,tx,39.51,-88.22,6,,,,3,us-fcc-lms,2026-12-28
+us-71be2,,,,92100,WQKQ,7635,US-IL,Dallas City,tx,40.41,-91.17,0.39,,,,3,us-fcc-lms,2026-12-28
+us-cyxkd,,,,92100,WFPS,22647,US-IL,Freeport,tx,42.33,-89.73,3.6,,,,3,us-fcc-lms,2026-12-28
+us-kvt5g,,,,92100,W221CY,138465,US-IL,Normal,tx,40.51,-88.95,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6n3ha,,,,92100,W221BX,144070,US-IL,Pittsfield,tx,39.68,-90.76,0.17,,,,3,us-fcc-lms,2026-12-28
+us-epxpm,,,,92100,W221DU,157749,US-IL,Salem,tx,38.63,-88.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-061xt,,,,92300,W222BG,149362,US-IL,Clinton,tx,40.10,-88.96,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8gztc,,,,92300,WZPW,3464,US-IL,Peoria,tx,40.79,-89.78,19.2,,,,3,us-fcc-lms,2026-12-28
+us-0909n,,,,92300,W222CG,138645,US-IL,Springfield,tx,39.76,-89.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4jkw3,,,,92500,W223CA,145803,US-IL,Bloomington,tx,40.49,-89.01,0.038,,,,3,us-fcc-lms,2026-12-28
+us-taq47,,,,92500,WCLR,15974,US-IL,Dekalb,tx,41.88,-88.75,20,,,,3,us-fcc-lms,2026-12-28
+us-ak4bp,,,,92500,WGVV-LP,125960,US-IL,Rock Island,tx,41.49,-90.54,0.066,,,,3,us-fcc-lms,2026-12-28
+us-42a0h,,,,92500,WKXQ,36579,US-IL,Rushville,tx,40.14,-90.66,6,,,,3,us-fcc-lms,2026-12-28
+us-v4ddb,,,,92500,WREE,41592,US-IL,Urbana,tx,40.03,-88.17,16,,,,3,us-fcc-lms,2026-12-28
+us-5vfxq,,,,92500,W223CN,142464,US-IL,Zion,tx,42.44,-88.06,0.065,,,,3,us-fcc-lms,2026-12-28
+us-geywe,,,,92700,WCPY,15520,US-IL,Arlington Heights,tx,42.13,-87.98,1.8,,,,3,us-fcc-lms,2026-12-28
+us-0byvq,,,,92700,W224DC,156900,US-IL,Caseyville,tx,38.63,-90.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yvj82,,,,92700,WLSR,49514,US-IL,Galesburg,tx,40.96,-90.31,4.2,,,,3,us-fcc-lms,2026-12-28
+us-bamj4,,,,92700,WVZA,124,US-IL,Herrin,tx,37.76,-89.23,25,,,,3,us-fcc-lms,2026-12-28
+us-vx9pd,,,,92700,WVLI,62360,US-IL,Kankakee,tx,41.12,-87.89,3,,,,3,us-fcc-lms,2026-12-28
+us-a38ht,,,,92700,WQLZ,38346,US-IL,Taylorville,tx,39.64,-89.51,11.5,,,,3,us-fcc-lms,2026-12-28
+us-31hcx,,,,92900,WRPW,15486,US-IL,Colfax,tx,40.49,-88.72,6,,,,3,us-fcc-lms,2026-12-28
+us-ba66m,,,,92900,W225BY,157321,US-IL,Mattoon,tx,39.53,-88.36,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6ytzw,,,,92900,WSEI,69634,US-IL,Olney,tx,38.70,-88.08,49,,,,3,us-fcc-lms,2026-12-28
+us-gw2eg,,,,92900,W225DC,203244,US-IL,Peoria,tx,40.74,-89.57,0.25,,,,3,us-fcc-lms,2026-12-28
+us-d8bxz,,,,92900,W225CX,200678,US-IL,Staunton,tx,39.04,-89.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rgxar,,,,92900,W225CC,153339,US-IL,Sycamore,tx,42.01,-88.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-a5pg1,,,,93100,WWVL-LP,779416,US-IL,Alton,tx,38.89,-90.16,0.1,,,,3,us-fcc-lms,2026-12-28
+us-q1440,,,,93100,WXRT,16853,US-IL,Chicago,tx,41.90,-87.62,14,,,,3,us-fcc-lms,2026-12-28
+us-va410,,,,93100,WYDS,71440,US-IL,Decatur,tx,39.79,-88.99,4.6,,,,3,us-fcc-lms,2026-12-28
+us-np19q,,,,93100,W226AZ,144404,US-IL,Martinsville,tx,39.35,-87.88,0.12,,,,3,us-fcc-lms,2026-12-28
+us-ba66m,,,,93100,W226BW,158057,US-IL,Mt Vernon,tx,38.33,-88.91,0.038,,,,3,us-fcc-lms,2026-12-28
+us-0zzyt,,,,93100,W226CL,201428,US-IL,Sterling,tx,41.85,-89.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ctg43,,,,93300,W227ED,145221,US-IL,Carmi,tx,38.08,-88.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-n9bqt,,,,93300,WPBG,42114,US-IL,Peoria,tx,40.64,-89.54,41,,,,3,us-fcc-lms,2026-12-28
+us-2txka,,,,93300,WTRH,14071,US-IL,Ramsey,tx,39.14,-89.10,3,,,,3,us-fcc-lms,2026-12-28
+us-e7teb,,,,93300,WHJG-LP,126983,US-IL,Rockford,tx,42.26,-88.98,0.1,,,,3,us-fcc-lms,2026-12-28
+us-hngkn,,,,93500,W228BG,144789,US-IL,Beardstown,tx,40.06,-90.47,0.027,,,,3,us-fcc-lms,2026-12-28
+us-d1qaj,,,,93500,W228CK,139309,US-IL,Decatur,tx,39.79,-88.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hngkn,,,,93500,W228BB,79202,US-IL,Jacksonville,tx,39.73,-90.23,0.12,,,,3,us-fcc-lms,2026-12-28
+us-t6wne,,,,93500,WVIV-FM,48449,US-IL,Lemont,tx,41.86,-87.95,3.5,,,,3,us-fcc-lms,2026-12-28
+us-n25nb,,,,93500,W228DP,200133,US-IL,Murphysboro,tx,37.76,-89.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tvmwt,,,,93500,W228DZ,200882,US-IL,Ottawa,tx,41.38,-88.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k7td1,,,,93500,W228DT,200245,US-IL,Rochelle,tx,41.92,-89.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hc81e,,,,93500,W228DL,154931,US-IL,Springfield,tx,39.79,-89.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3wp6s,,,,93500,WSJK,57471,US-IL,Tuscola,tx,39.80,-88.29,5,,,,3,us-fcc-lms,2026-12-28
+us-zeg08,,,,93700,W229BZ,141941,US-IL,Canton,tx,40.54,-90.02,0.204,,,,3,us-fcc-lms,2026-12-28
+us-k0ya0,,,,93700,W229BO,143029,US-IL,Galesburg,tx,40.94,-90.34,0.21,,,,3,us-fcc-lms,2026-12-28
+us-70zq0,,,,93700,W229CR,152770,US-IL,Harrisburg,tx,37.72,-88.54,0.25,,,,3,us-fcc-lms,2026-12-28
+us-16tmv,,,,93700,W229DI,202608,US-IL,Metropolis,tx,37.17,-88.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-m91d9,,,,93700,WPOK,37818,US-IL,Pontiac,tx,40.76,-88.63,12,,,,3,us-fcc-lms,2026-12-28
+us-dfmp2,,,,93700,WOWA,191487,US-IL,West Salem,tx,38.57,-88.02,3.5,,,,3,us-fcc-lms,2026-12-28
+us-t2dkt,,,,93900,KQCJ,70277,US-IL,Cambridge,tx,41.38,-90.18,4.2,,,,3,us-fcc-lms,2026-12-28
+us-6ve21,,,,93900,WCEZ,79019,US-IL,Carthage,tx,40.42,-91.25,6,,,,3,us-fcc-lms,2026-12-28
+us-565dd,,,,93900,W230CW,201600,US-IL,Champaign,tx,40.08,-88.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4zfd8,,,,93900,WLIT-FM,70042,US-IL,Chicago,tx,41.90,-87.62,6.3,,,,3,us-fcc-lms,2026-12-28
+us-fd1c3,,,,93900,W230BS,145216,US-IL,Effingham,tx,39.11,-88.57,0.038,,,,3,us-fcc-lms,2026-12-28
+us-sjgtk,,,,93900,WTAX-FM,9964,US-IL,Sherman,tx,39.99,-89.51,15,,,,3,us-fcc-lms,2026-12-28
+us-5vwaa,,,,94100,WMIX-FM,73103,US-IL,Mount Vernon,tx,38.37,-88.92,50,,,,3,us-fcc-lms,2026-12-28
+us-38tk6,,,,94100,WGFA-FM,29203,US-IL,Watseka,tx,40.79,-87.75,50,,,,3,us-fcc-lms,2026-12-28
+us-68cm6,,,,94300,W232CR,144705,US-IL,Alton,tx,38.93,-90.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-re8g8,,,,94300,WRMS-FM,13650,US-IL,Beardstown,tx,40.08,-90.43,6,,,,3,us-fcc-lms,2026-12-28
+us-p90d5,,,,94300,WAWE-FM3,203411,US-IL,Chicago,tx,41.87,-87.69,0.099,,,,3,us-fcc-lms,2026-12-28
+us-p90d5,,,,94300,WAWE-FM2,203412,US-IL,Chicago,tx,41.88,-87.64,0.099,,,,3,us-fcc-lms,2026-12-28
+us-w6z9p,,,,94300,WPMJ,33882,US-IL,Chillicothe,tx,40.83,-89.50,6,,,,3,us-fcc-lms,2026-12-28
+us-p90d5,,,,94300,WAWE-FM1,203413,US-IL,Elmwood Park,tx,41.93,-87.81,0.9,,,,3,us-fcc-lms,2026-12-28
+us-m66m6,,,,94300,WAWE-FM4,759359,US-IL,Glendale Heights,tx,41.94,-87.75,0.099,,,,3,us-fcc-lms,2026-12-28
+us-p90d5,,,,94300,WAWE,19221,US-IL,Glendale Heights,tx,41.86,-87.95,3.5,,,,3,us-fcc-lms,2026-12-28
+us-fv6rj,,,,94300,WKYX-FM,40647,US-IL,Golconda,tx,37.23,-88.50,3.1,,,,3,us-fcc-lms,2026-12-28
+us-ba66m,,,,94300,W232CN,157622,US-IL,Highland,tx,38.76,-89.69,0.013,,,,3,us-fcc-lms,2026-12-28
+us-dar60,,,,94300,WXMR-LP,193156,US-IL,Marengo,tx,42.24,-88.59,0.1,,,,3,us-fcc-lms,2026-12-28
+us-txywd,,,,94300,WMKR,42646,US-IL,Pana,tx,39.45,-89.29,1,,,,3,us-fcc-lms,2026-12-28
+us-y6qw9,,,,94300,WLLT,59235,US-IL,Polo,tx,41.90,-89.61,3.3,,,,3,us-fcc-lms,2026-12-28
+us-wxbzm,,,,94300,W232DC,152849,US-IL,Robinson,tx,39.01,-87.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5bjvg,,,,94500,WLRW,58542,US-IL,Champaign,tx,40.13,-88.29,50,,,,3,us-fcc-lms,2026-12-28
+us-b8218,,,,94500,W233CY,202633,US-IL,Mount Vernon,tx,38.31,-88.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-amrtg,,,,94500,WRWO-LP,193965,US-IL,Ottawa,tx,41.35,-88.84,0.1,,,,3,us-fcc-lms,2026-12-28
+us-yzvfy,,,,94500,W233AD,20742,US-IL,Rockford,tx,42.27,-89.07,0.038,,,,3,us-fcc-lms,2026-12-28
+us-hsz1s,,,,94700,W234CK,141322,US-IL,Casey,tx,39.30,-87.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rmp40,,,,94700,WLS-FM,73228,US-IL,Chicago,tx,41.88,-87.64,4.4,,,,3,us-fcc-lms,2026-12-28
+us-g2w9b,,,,94700,W234AO,145892,US-IL,El Paso,tx,40.74,-89.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ppp5x,,,,94700,W234CC,138451,US-IL,Springfield,tx,39.76,-89.65,0.145,,,,3,us-fcc-lms,2026-12-28
+us-bk8gh,,,,94900,WXRJ-LP,126570,US-IL,Bloomington,tx,40.50,-88.93,0.079,,,,3,us-fcc-lms,2026-12-28
+us-0vbd9,,,,94900,WRHK,57465,US-IL,Danville,tx,40.14,-87.48,6,,,,3,us-fcc-lms,2026-12-28
+us-x0m9c,,,,94900,WDKB,16408,US-IL,Dekalb,tx,41.94,-88.90,3,,,,3,us-fcc-lms,2026-12-28
+us-stgkm,,,,94900,WAAG,23038,US-IL,Galesburg,tx,40.94,-90.34,50,,,,3,us-fcc-lms,2026-12-28
+us-qdzv4,,,,94900,WYNG,56560,US-IL,Mount Carmel,tx,38.40,-87.79,50,,,,3,us-fcc-lms,2026-12-28
+us-f2sa9,,,,94900,W235CF,138447,US-IL,Quincy,tx,39.96,-91.38,0.027,,,,3,us-fcc-lms,2026-12-28
+us-7jsw2,,,,95100,WUEZ,39520,US-IL,Carterville,tx,37.73,-89.26,17.6,,,,3,us-fcc-lms,2026-12-28
+us-z7ywj,,,,95100,W236CF,140658,US-IL,Chicago,tx,41.88,-87.64,0.06,,,,3,us-fcc-lms,2026-12-28
+us-sec9z,,,,95100,WDZQ,47004,US-IL,Decatur,tx,39.63,-89.08,50,,,,3,us-fcc-lms,2026-12-28
+us-3e4mg,,,,95100,W236DM,200979,US-IL,Dixon,tx,41.82,-89.50,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8ynd3,,,,95100,WJHV-LP,126528,US-IL,Fairbury,tx,40.75,-88.52,0.047,,,,3,us-fcc-lms,2026-12-28
+us-ccdd2,,,,95100,WFAV,42656,US-IL,Kankakee,tx,41.08,-87.76,3.1,,,,3,us-fcc-lms,2026-12-28
+us-x661p,,,,95100,W236DB,145922,US-IL,Plano,tx,41.67,-88.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jvmmr,,,,95300,WRXX,26625,US-IL,Centralia,tx,38.58,-89.11,5.5,,,,3,us-fcc-lms,2026-12-28
+us-p7bkx,,,,95300,WRKX,70304,US-IL,Ottawa,tx,41.38,-88.85,4.3,,,,3,us-fcc-lms,2026-12-28
+us-fsb41,,,,95300,WJEK,57466,US-IL,Rantoul,tx,40.31,-88.22,1.9,,,,3,us-fcc-lms,2026-12-28
+us-nzyh4,,,,95300,WRTB,59620,US-IL,Winnebago,tx,42.30,-89.17,3,,,,3,us-fcc-lms,2026-12-28
+us-ct2pv,,,,95500,KXBS,4948,US-IL,Bethalto,tx,38.65,-90.28,10.5,,,,3,us-fcc-lms,2026-12-28
+us-90q4j,,,,95500,WCHI-FM,53971,US-IL,Chicago,tx,41.90,-87.62,8,,,,3,us-fcc-lms,2026-12-28
+us-6p24y,,,,95500,W238CH,138378,US-IL,Decatur,tx,39.79,-88.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0r4fs,,,,95500,W238CQ,148058,US-IL,Marion,tx,37.75,-88.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dcd8x,,,,95500,WGLO,68622,US-IL,Pekin,tx,40.61,-89.54,7,,,,3,us-fcc-lms,2026-12-28
+us-g50th,,,,95700,WLHF-LP,192458,US-IL,Champaign,tx,40.11,-88.24,0.033,,,,3,us-fcc-lms,2026-12-28
+us-1tdrc,,,,95700,WCRC,19048,US-IL,Effingham,tx,39.11,-88.56,50,,,,3,us-fcc-lms,2026-12-28
+us-1n15x,,,,95700,W239DB,143971,US-IL,Monmouth,tx,40.92,-90.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4acfn,,,,95700,WURX,1641,US-IL,Oregon,tx,42.07,-89.42,3.2,,,,3,us-fcc-lms,2026-12-28
+us-k0jt9,,,,95700,WJDK-FM,40728,US-IL,Seneca,tx,41.25,-88.59,3,,,,3,us-fcc-lms,2026-12-28
+us-0yn3y,,,,95700,WQNA-LP,780211,US-IL,Springfield,tx,39.80,-89.65,0.017,,,,3,us-fcc-lms,2026-12-28
+us-ybg7t,,,,95900,WERV-FM,73171,US-IL,Aurora,tx,41.84,-88.08,4.5,,,,3,us-fcc-lms,2026-12-28
+us-ar0r6,,,,95900,WOLG,8882,US-IL,Carlinville,tx,39.28,-89.88,6,,,,3,us-fcc-lms,2026-12-28
+us-dxyg2,,,,95900,WEZC,13901,US-IL,Clinton,tx,40.10,-88.96,6,,,,3,us-fcc-lms,2026-12-28
+us-skqbk,,,,95900,WDQN-FM,17749,US-IL,Duquoin,tx,38.04,-89.24,6,,,,3,us-fcc-lms,2026-12-28
+us-b7dsg,,,,95900,W240DE,147928,US-IL,Evanston,tx,42.14,-87.89,0.08,,,,3,us-fcc-lms,2026-12-28
+us-x8rqs,,,,95900,W240EH,202249,US-IL,Evanston,tx,42.04,-87.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ygnx2,,,,95900,W240EI,203056,US-IL,Harvey,tx,41.60,-87.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e814b,,,,95900,WNLF,84197,US-IL,Macomb,tx,40.42,-90.61,6,,,,3,us-fcc-lms,2026-12-28
+us-tpemz,,,,95900,W240DM,152553,US-IL,Peoria,tx,40.65,-89.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-es3d4,,,,95900,WIQI,164237,US-IL,Watseka,tx,40.80,-87.79,6,,,,3,us-fcc-lms,2026-12-28
+us-8bm25,,,,96100,W241BS,140888,US-IL,Bourbonnais,tx,41.16,-87.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9d40v,,,,96100,WQQB,73229,US-IL,Rantoul,tx,40.32,-88.15,3.8,,,,3,us-fcc-lms,2026-12-28
+us-c8k93,,,,96100,W241DF,202281,US-IL,Rockford,tx,42.28,-89.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hr4ah,,,,96100,W241CF,85685,US-IL,Taylorville,tx,39.45,-89.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-j8gbv,,,,96100,W241CC,151646,US-IL,Williamsville,tx,39.89,-89.61,0.05,,,,3,us-fcc-lms,2026-12-28
+us-yqbgg,,,,96300,WLCN,82090,US-IL,Atlanta,tx,40.24,-89.26,6,,,,3,us-fcc-lms,2026-12-28
+us-fsnf1,,,,96300,WBBM-FM,9613,US-IL,Chicago,tx,41.88,-87.64,1.4,,,,3,us-fcc-lms,2026-12-28
+us-ff2em,,,,96300,W242CK,138453,US-IL,Effingham,tx,39.11,-88.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ge6v5,,,,96500,WKIB,68793,US-IL,Anna,tx,37.37,-89.53,22.5,,,,3,us-fcc-lms,2026-12-28
+us-38pk2,,,,96500,W243DF,144105,US-IL,Decatur,tx,39.81,-88.99,0.013,,,,3,us-fcc-lms,2026-12-28
+us-5cz8z,,,,96500,WHPI,76410,US-IL,Farmington,tx,40.67,-89.89,4.3,,,,3,us-fcc-lms,2026-12-28
+us-bf31g,,,,96500,WLWF,3958,US-IL,Marseilles,tx,41.31,-88.81,4.3,,,,3,us-fcc-lms,2026-12-28
+us-paes7,,,,96500,W243AM,146845,US-IL,Mattoon,tx,39.53,-88.36,0.14,,,,3,us-fcc-lms,2026-12-28
+us-7kssj,,,,96500,W243AV,146841,US-IL,Mount Vernon,tx,38.37,-88.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nbva6,,,,96500,W243DN,147839,US-IL,Taylorville,tx,39.45,-89.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-j0mg3,,,,96700,WCXO,12052,US-IL,Carlyle,tx,38.55,-89.36,2.1,,,,3,us-fcc-lms,2026-12-28
+us-z0v3g,,,,96700,WGNX,164225,US-IL,Colchester,tx,40.40,-90.73,1.8,,,,3,us-fcc-lms,2026-12-28
+us-f4whx,,,,96700,WSSR,62240,US-IL,Joliet,tx,41.60,-87.98,3.1,,,,3,us-fcc-lms,2026-12-28
+us-jft53,,,,96700,WKGL-FM,38638,US-IL,Loves Park,tx,42.33,-89.08,2.2,,,,3,us-fcc-lms,2026-12-28
+us-yfnwx,,,,96700,WIKF,4617,US-IL,Normal,tx,40.48,-89.03,3.6,,,,3,us-fcc-lms,2026-12-28
+us-v7k85,,,,96700,W244BQ,145323,US-IL,Park Ridge,tx,41.88,-87.64,0.075,,,,3,us-fcc-lms,2026-12-28
+us-1shbp,,,,96700,WIKC,70275,US-IL,Virden,tx,39.63,-89.81,6,,,,3,us-fcc-lms,2026-12-28
+us-yj0ya,,,,96900,W245DP,149358,US-IL,Champaign,tx,40.13,-88.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hs7ja,,,,96900,WXLP,13663,US-IL,Moline,tx,41.34,-90.38,50,,,,3,us-fcc-lms,2026-12-28
+us-g4my4,,,,96900,W245CE,158459,US-IL,Morris,tx,41.29,-88.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2q7rp,,,,96900,W245CV,142613,US-IL,Watseka,tx,40.79,-87.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z2z1k,,,,96900,WWDV,49547,US-IL,Zion,tx,42.51,-87.89,50,,,,3,us-fcc-lms,2026-12-28
+us-31fkp,,,,97100,WDRV,49552,US-IL,Chicago,tx,41.89,-87.62,3,,,,3,us-fcc-lms,2026-12-28
+us-ae1pw,,,,97100,W246BD,138468,US-IL,Clinton,tx,40.16,-88.95,0.038,,,,3,us-fcc-lms,2026-12-28
+us-asxfr,,,,97100,W246DU,202490,US-IL,Du Quoin,tx,38.03,-89.24,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kaesa,,,,97100,W246DP,201421,US-IL,Jacksonville,tx,39.72,-90.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4qwbs,,,,97100,W246CO,138707,US-IL,Lincoln,tx,40.14,-89.39,0.055,,,,3,us-fcc-lms,2026-12-28
+us-zvf91,,,,97100,W246DW,202364,US-IL,Rockford,tx,42.37,-89.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ar0r6,,,,97100,W246BL,144393,US-IL,Salem,tx,38.62,-88.93,0.099,,,,3,us-fcc-lms,2026-12-28
+us-rctf4,,,,97300,WRUL,9010,US-IL,Carmi,tx,38.08,-88.20,50,,,,3,us-fcc-lms,2026-12-28
+us-p23hr,,,,97300,WGVD-LP,196510,US-IL,Dwight,tx,41.10,-88.44,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rzrr8,,,,97300,WFYR,72080,US-IL,Elmwood,tx,40.77,-89.75,23.5,,,,3,us-fcc-lms,2026-12-28
+us-k6fyh,,,,97300,W247CP,138452,US-IL,Sparta,tx,38.12,-89.72,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dsznw,,,,97300,WRAN,79008,US-IL,Taylorville,tx,39.45,-89.29,4.6,,,,3,us-fcc-lms,2026-12-28
+us-70552,,,,97500,WDLJ,78414,US-IL,Breese,tx,38.61,-89.39,2.55,,,,3,us-fcc-lms,2026-12-28
+us-rh6kr,,,,97500,WHMS-FM,14962,US-IL,Champaign,tx,40.08,-88.25,50,,,,3,us-fcc-lms,2026-12-28
+us-1f965,,,,97500,W248BB,144731,US-IL,Chicago,tx,41.89,-87.62,0.25,,,,3,us-fcc-lms,2026-12-28
+us-39gv5,,,,97500,WAGI-LP,192208,US-IL,Kankakee,tx,41.12,-87.94,0.068,,,,3,us-fcc-lms,2026-12-28
+us-v2z35,,,,97500,WBBA-FM,62351,US-IL,Pittsfield,tx,39.61,-90.84,10,,,,3,us-fcc-lms,2026-12-28
+us-v63hh,,,,97500,WZOK,48986,US-IL,Rockford,tx,42.28,-89.04,50,,,,3,us-fcc-lms,2026-12-28
+us-awjmx,,,,97700,WMOI,33711,US-IL,Monmouth,tx,40.91,-90.65,3.4,,,,3,us-fcc-lms,2026-12-28
+us-4vb8d,,,,97700,W249CZ,149355,US-IL,Peoria,tx,40.70,-89.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-m77n7,,,,97700,WMAY-FM,56229,US-IL,Petersburg,tx,40.00,-89.70,6,,,,3,us-fcc-lms,2026-12-28
+us-jayz7,,,,97700,WSTQ,63534,US-IL,Streator,tx,41.18,-88.87,6,,,,3,us-fcc-lms,2026-12-28
+us-9r0wp,,,,97700,WHET,53978,US-IL,West Frankfort,tx,37.88,-88.93,3.5,,,,3,us-fcc-lms,2026-12-28
+us-szm1s,,,,97900,W250BL,152571,US-IL,Champaign,tx,40.13,-88.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-65tr4,,,,97900,WCKL,73233,US-IL,Chicago,tx,41.94,-87.75,10.5,,,,3,us-fcc-lms,2026-12-28
+us-szc7x,,,,97900,WXEF,53399,US-IL,Effingham,tx,39.12,-88.64,6,,,,3,us-fcc-lms,2026-12-28
+us-7t9nd,,,,97900,WBBE,164104,US-IL,Heyworth,tx,40.35,-88.98,5.4,,,,3,us-fcc-lms,2026-12-28
+us-mn35b,,,,98100,WILP,191502,US-IL,Cuba,tx,40.49,-90.12,4.9,,,,3,us-fcc-lms,2026-12-28
+us-spk6w,,,,98100,W251BN,71441,US-IL,Decatur,tx,39.82,-88.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rmzbw,,,,98100,W251DC,200584,US-IL,Marion,tx,37.66,-88.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fsafk,,,,98100,WZOE-FM,74290,US-IL,Princeton,tx,41.36,-89.39,6,,,,3,us-fcc-lms,2026-12-28
+us-c9ctm,,,,98300,W252EC,202597,US-IL,Centralia,tx,38.37,-88.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-csgr1,,,,98300,W252AW,149046,US-IL,Chicago,tx,41.86,-87.62,0.21,,,,3,us-fcc-lms,2026-12-28
+us-dfwh9,,,,98300,WQEG-LP,196767,US-IL,Chicago,tx,42.12,-87.92,0.1,,,,3,us-fcc-lms,2026-12-28
+us-p9j95,,,,98300,WCCQ,10677,US-IL,Crest Hill,tx,41.47,-88.13,3,,,,3,us-fcc-lms,2026-12-28
+us-d1eq7,,,,98300,WPEO-FM,53122,US-IL,Farmer City,tx,40.28,-88.53,5.2,,,,3,us-fcc-lms,2026-12-28
+us-48cfh,,,,98300,WJLI,63817,US-IL,Metropolis,tx,36.75,-88.50,100,,,,3,us-fcc-lms,2026-12-28
+us-yb4jk,,,,98300,WRLR-LP,125575,US-IL,Round Lake Beach,tx,42.39,-88.07,0.016,,,,3,us-fcc-lms,2026-12-28
+us-jzy59,,,,98300,WSVZ,78691,US-IL,Tower Hill,tx,39.28,-88.97,3.7,,,,3,us-fcc-lms,2026-12-28
+us-kcga2,,,,98500,WLSB,190445,US-IL,Augusta,tx,40.23,-90.95,0.1,,,,3,us-fcc-lms,2026-12-28
+us-sd7r7,,,,98500,WPIA,28317,US-IL,Eureka,tx,40.72,-89.27,6,,,,3,us-fcc-lms,2026-12-28
+us-1nea0,,,,98500,WXXQ,63137,US-IL,Freeport,tx,42.31,-89.59,11,,,,3,us-fcc-lms,2026-12-28
+us-zaps8,,,,98500,WWVR,51153,US-IL,Paris,tx,39.46,-87.48,5,,,,3,us-fcc-lms,2026-12-28
+us-1yj32,,,,98500,W253BX,155737,US-IL,Streator,tx,41.18,-88.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c9ctm,,,,98700,W254BE,152474,US-IL,Centralia,tx,38.52,-89.13,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mqj54,,,,98700,WFMT,10801,US-IL,Chicago,tx,41.90,-87.62,6,,,,3,us-fcc-lms,2026-12-28
+us-z25ap,,,,98700,WNNS,38347,US-IL,Springfield,tx,39.70,-89.78,50,,,,3,us-fcc-lms,2026-12-28
+us-7khyy,,,,98900,W255AI,28297,US-IL,Bloomington,tx,40.50,-88.93,0.055,,,,3,us-fcc-lms,2026-12-28
+us-qwra9,,,,98900,W255BN,153248,US-IL,Dekalb,tx,41.94,-88.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vk9fr,,,,98900,WJEZ,19211,US-IL,Dwight,tx,41.04,-88.44,1.3,,,,3,us-fcc-lms,2026-12-28
+us-6zkv4,,,,98900,WISH-FM,70601,US-IL,Galatia,tx,37.93,-88.68,4.1,,,,3,us-fcc-lms,2026-12-28
+us-c9abb,,,,98900,WHQQ,73997,US-IL,Neoga,tx,39.25,-88.38,3.2,,,,3,us-fcc-lms,2026-12-28
+us-9ydma,,,,98900,WLKU,8590,US-IL,Rock Island,tx,41.31,-90.38,36,,,,3,us-fcc-lms,2026-12-28
+us-sbgve,,,,99100,W256DZ,140186,US-IL,Carthage,tx,40.41,-91.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ss7zr,,,,99100,W256CL,152811,US-IL,Chicago,tx,41.88,-87.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8dstt,,,,99100,WZQC-LP,192949,US-IL,Cicero,tx,41.83,-87.76,0.1,,,,3,us-fcc-lms,2026-12-28
+us-pwer2,,,,99100,W256DU,202818,US-IL,Cloverdale,tx,41.93,-88.10,0.034,,,,3,us-fcc-lms,2026-12-28
+us-4mm9g,,,,99100,W256DC,155076,US-IL,Deerfield,tx,42.14,-87.89,0.05,,,,3,us-fcc-lms,2026-12-28
+us-65tr4,,,,99100,W256CA,145160,US-IL,Joliet,tx,41.54,-88.04,0.02,,,,3,us-fcc-lms,2026-12-28
+us-n2d8c,,,,99100,W256EC,201038,US-IL,Oswego,tx,41.67,-88.58,0.085,,,,3,us-fcc-lms,2026-12-28
+us-9qfpb,,,,99100,W256CH,141901,US-IL,Pekin,tx,40.62,-89.57,0.013,,,,3,us-fcc-lms,2026-12-28
+us-zzn73,,,,99100,WYXY,28195,US-IL,Savoy,tx,40.15,-87.77,50,,,,3,us-fcc-lms,2026-12-28
+us-taf5c,,,,99300,W257DT,1675,US-IL,Flora,tx,38.68,-88.49,0.25,,,,3,us-fcc-lms,2026-12-28
+us-t9n5z,,,,99300,WDUK,28313,US-IL,Havana,tx,40.31,-90.06,3,,,,3,us-fcc-lms,2026-12-28
+us-0nhpe,,,,99300,WAJK,36181,US-IL,La Salle,tx,41.37,-89.22,2.25,,,,3,us-fcc-lms,2026-12-28
+us-dcjqw,,,,99300,W257DW,143977,US-IL,Lawrenceville,tx,38.72,-87.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-j52rr,,,,99300,WXFM,64677,US-IL,Mount Zion,tx,39.81,-88.99,1.15,,,,3,us-fcc-lms,2026-12-28
+us-vj20d,,,,99300,WTPB-LP,125839,US-IL,Rockford,tx,42.27,-89.01,0.047,,,,3,us-fcc-lms,2026-12-28
+us-v1754,,,,99500,WUSN,28620,US-IL,Chicago,tx,41.90,-87.62,5.7,,,,3,us-fcc-lms,2026-12-28
+us-4ny0w,,,,99500,W258CY,140811,US-IL,Danville,tx,40.08,-87.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fn129,,,,99500,W258DP,202334,US-IL,Herrin,tx,37.83,-89.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3k0qj,,,,99500,WZIM,88354,US-IL,Lexington,tx,40.58,-88.84,6,,,,3,us-fcc-lms,2026-12-28
+us-z5kar,,,,99500,W258CQ,141259,US-IL,Neoga,tx,39.25,-88.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hkz54,,,,99500,WCOY,64844,US-IL,Quincy,tx,40.02,-91.65,100,,,,3,us-fcc-lms,2026-12-28
+us-s0cfa,,,,99700,W259BG,152539,US-IL,Champaign,tx,40.13,-88.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qwra9,,,,99700,W259CS,153276,US-IL,Dekalb,tx,42.04,-88.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-brpxx,,,,99700,WCVS-FM,4738,US-IL,Hillsboro,tx,39.35,-89.53,50,,,,3,us-fcc-lms,2026-12-28
+us-y0te5,,,,99900,WFEL-LP,126337,US-IL,Antioch,tx,42.49,-88.11,0.049,,,,3,us-fcc-lms,2026-12-28
+us-8f5e3,,,,99900,WWCT,27727,US-IL,Bartonville,tx,40.74,-89.67,1.5,,,,3,us-fcc-lms,2026-12-28
+us-cg0nd,,,,99900,WZJM-LP,125617,US-IL,Freeburg,tx,38.37,-89.92,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bj0z0,,,,99900,WOOZ-FM,74581,US-IL,Harrisburg,tx,37.61,-88.87,32,,,,3,us-fcc-lms,2026-12-28
+us-64jsv,,,,99900,WYML-LP,195052,US-IL,Ingleside,tx,42.25,-88.29,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rvv3t,,,,99900,WYHI,23476,US-IL,Park Forest,tx,41.30,-87.83,3.5,,,,3,us-fcc-lms,2026-12-28
+us-ce98j,,,,99900,W260BL,140797,US-IL,Waukegan,tx,42.33,-87.91,0.01,,,,3,us-fcc-lms,2026-12-28
+us-s30re,,,,100100,W261BK,9897,US-IL,Bloomington,tx,40.48,-89.00,0.019,,,,3,us-fcc-lms,2026-12-28
+us-k8c2c,,,,100100,WXWS-LP,197306,US-IL,Bone Gap,tx,38.44,-88.00,0.1,,,,3,us-fcc-lms,2026-12-28
+us-hngkn,,,,100100,W261CQ,37561,US-IL,Decatur,tx,39.81,-88.93,0.099,,,,3,us-fcc-lms,2026-12-28
+us-1r7a7,,,,100100,W261AF,92803,US-IL,Lincoln,tx,40.14,-89.39,0.055,,,,3,us-fcc-lms,2026-12-28
+us-pas71,,,,100100,WKAI,60016,US-IL,Macomb,tx,40.53,-90.86,25,,,,3,us-fcc-lms,2026-12-28
+us-4ffkf,,,,100100,WGLC-FM,41165,US-IL,Mendota,tx,41.54,-89.11,2.5,,,,3,us-fcc-lms,2026-12-28
+us-ywg43,,,,100100,WJBD-FM,70308,US-IL,Salem,tx,38.56,-89.00,1.15,,,,3,us-fcc-lms,2026-12-28
+us-21krc,,,,100300,WIXY,58539,US-IL,Champaign,tx,40.01,-88.14,13,,,,3,us-fcc-lms,2026-12-28
+us-4sxnx,,,,100300,WTBC-FM,10059,US-IL,Chicago,tx,41.90,-87.62,6.9,,,,3,us-fcc-lms,2026-12-28
+us-97p2s,,,,100300,W262BY,148784,US-IL,Peoria,tx,40.72,-89.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3ewms,,,,100300,WCCI,9119,US-IL,Savanna,tx,42.13,-90.14,9.6,,,,3,us-fcc-lms,2026-12-28
+us-92rc3,,,,100500,W263CT,157861,US-IL,Centralia,tx,38.55,-89.13,0.075,,,,3,us-fcc-lms,2026-12-28
+us-h0q6z,,,,100500,WYMG,58537,US-IL,Chatham,tx,39.66,-89.92,50,,,,3,us-fcc-lms,2026-12-28
+us-rgxar,,,,100500,W263BM,153314,US-IL,De Kalb,tx,41.94,-88.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vjqjk,,,,100500,W263AQ,85639,US-IL,Effingham,tx,39.11,-88.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7khyy,,,,100500,W263AO,81198,US-IL,Galesburg,tx,40.94,-90.34,0.019,,,,3,us-fcc-lms,2026-12-28
+us-2j59h,,,,100500,WGRG-LP,126996,US-IL,Geneseo,tx,41.46,-90.16,0.1,,,,3,us-fcc-lms,2026-12-28
+us-pmbwv,,,,100500,WRVY-FM,28292,US-IL,Henry,tx,41.11,-89.36,3,,,,3,us-fcc-lms,2026-12-28
+us-ddsth,,,,100500,W263BJ,155295,US-IL,Loves Park,tx,42.32,-88.95,0.23,,,,3,us-fcc-lms,2026-12-28
+us-rcj5a,,,,100500,WSJD-FM1,189800,US-IL,Mount Carmel,tx,38.41,-87.76,0.1,,,,3,us-fcc-lms,2026-12-28
+us-7a1wc,,,,100700,WRXQ,3959,US-IL,Coal City,tx,41.29,-88.28,2.45,,,,3,us-fcc-lms,2026-12-28
+us-x6bfs,,,,100700,W264BF,140680,US-IL,Englewood,tx,41.88,-87.64,0.006,,,,3,us-fcc-lms,2026-12-28
+us-ys1w1,,,,100700,WWHX,164105,US-IL,Normal,tx,40.45,-88.96,4.2,,,,3,us-fcc-lms,2026-12-28
+us-ar0r6,,,,100900,W265CW,144394,US-IL,Centralia,tx,38.54,-89.16,0.17,,,,3,us-fcc-lms,2026-12-28
+us-hv1kj,,,,100900,WTGT-LP,193390,US-IL,Donnellson,tx,39.03,-89.47,0.074,,,,3,us-fcc-lms,2026-12-28
+us-58x8v,,,,100900,WHPO,27614,US-IL,Hoopeston,tx,40.48,-87.69,3,,,,3,us-fcc-lms,2026-12-28
+us-tpbw0,,,,100900,WZUS,61225,US-IL,Macon,tx,39.68,-88.92,6,,,,3,us-fcc-lms,2026-12-28
+us-4431w,,,,100900,WBZG,69732,US-IL,Peru,tx,41.29,-89.13,3,,,,3,us-fcc-lms,2026-12-28
+us-c6kte,,,,100900,WQFL,54255,US-IL,Rockford,tx,42.32,-89.01,2.7,,,,3,us-fcc-lms,2026-12-28
+us-k6hrc,,,,101100,WKQX,19525,US-IL,Chicago,tx,41.88,-87.64,3.7,,,,3,us-fcc-lms,2026-12-28
+us-vyf6j,,,,101100,WXOS,56512,US-IL,East St. Louis,tx,38.65,-90.28,40,,,,3,us-fcc-lms,2026-12-28
+us-79y6d,,,,101100,WZPN,78165,US-IL,Glasford,tx,40.57,-89.81,3.3,,,,3,us-fcc-lms,2026-12-28
+us-3bk1c,,,,101100,W266BZ,148810,US-IL,Springfield,tx,39.79,-89.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vp010,,,,101100,W266AF,81534,US-IL,Urbana,tx,40.12,-88.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zkjdg,,,,101300,KUUL,43208,US-IL,East Moline,tx,41.62,-90.29,50,,,,3,us-fcc-lms,2026-12-28
+us-wz5f0,,,,101300,WHIW-LP,192275,US-IL,Harvard,tx,42.43,-88.60,0.024,,,,3,us-fcc-lms,2026-12-28
+us-7mf63,,,,101300,W267CI,156887,US-IL,Kankakee,tx,41.12,-87.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2gs1h,,,,101300,WMCI,65572,US-IL,Mattoon,tx,39.25,-88.38,0.135,,,,3,us-fcc-lms,2026-12-28
+us-zbeb4,,,,101300,WVIL,40222,US-IL,Virginia,tx,40.01,-90.35,4,,,,3,us-fcc-lms,2026-12-28
+us-2bbdd,,,,101500,WBNQ,68588,US-IL,Bloomington,tx,40.46,-89.01,50,,,,3,us-fcc-lms,2026-12-28
+us-f7kwk,,,,101500,WCIL-FM,65949,US-IL,Carbondale,tx,37.72,-89.50,28.5,,,,3,us-fcc-lms,2026-12-28
+us-6zvjg,,,,101500,WHRU-LP,192021,US-IL,Huntley,tx,42.15,-88.41,0.032,,,,3,us-fcc-lms,2026-12-28
+us-vp692,,,,101500,WLGS-LP,126664,US-IL,Lake Villa,tx,42.42,-88.11,0.1,,,,3,us-fcc-lms,2026-12-28
+us-s5vzv,,,,101500,W268AY,145107,US-IL,Seward Township,tx,41.90,-87.62,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jatck,,,,101500,W268CY,201595,US-IL,Tinley Park,tx,41.55,-87.79,0.15,,,,3,us-fcc-lms,2026-12-28
+us-z0fsp,,,,101500,W268DB,203245,US-IL,Yorkville,tx,41.67,-88.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8xwpy,,,,101700,WRCV,21203,US-IL,Dixon,tx,41.82,-89.50,6,,,,3,us-fcc-lms,2026-12-28
+us-sfeje,,,,101700,WGEL,6343,US-IL,Greenville,tx,38.80,-89.35,6,,,,3,us-fcc-lms,2026-12-28
+us-gybn4,,,,101700,WTYE,2271,US-IL,Robinson,tx,39.02,-87.72,3.1,,,,3,us-fcc-lms,2026-12-28
+us-zff19,,,,101900,WTMX,6377,US-IL,Skokie,tx,41.88,-87.64,4.4,,,,3,us-fcc-lms,2026-12-28
+us-z57ra,,,,101900,WLFZ,58549,US-IL,Springfield,tx,39.71,-89.65,50,,,,3,us-fcc-lms,2026-12-28
+us-mj08a,,,,102100,W271DC,200845,US-IL,Bloomington,tx,40.45,-89.01,0.05,,,,3,us-fcc-lms,2026-12-28
+us-vqgp1,,,,102100,WDNL,48332,US-IL,Danville,tx,40.15,-87.63,50,,,,3,us-fcc-lms,2026-12-28
+us-sf56z,,,,102100,W271BL,150675,US-IL,Kewanee,tx,41.23,-89.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2ytz7,,,,102100,WQLF,59674,US-IL,Lena,tx,42.33,-89.73,3.6,,,,3,us-fcc-lms,2026-12-28
+us-8ww85,,,,102100,WIBV,15485,US-IL,Mount Vernon,tx,38.40,-89.14,10.5,,,,3,us-fcc-lms,2026-12-28
+us-ksm8d,,,,102100,WALS,17316,US-IL,Oglesby,tx,41.28,-88.97,2.25,,,,3,us-fcc-lms,2026-12-28
+us-rwbx8,,,,102300,WRMJ,71790,US-IL,Aledo,tx,41.21,-90.80,3,,,,3,us-fcc-lms,2026-12-28
+us-hdwtv,,,,102300,W272EP,202935,US-IL,Aurora,tx,41.81,-88.27,0.09,,,,3,us-fcc-lms,2026-12-28
+us-7z1bn,,,,102300,W272DQ,151530,US-IL,Chicago,tx,41.89,-87.63,0.1,,,,3,us-fcc-lms,2026-12-28
+us-60ewh,,,,102300,WYCA,73700,US-IL,Crete,tx,41.31,-87.62,1.05,,,,3,us-fcc-lms,2026-12-28
+us-4n0dr,,,,102300,WEBQ-FM,70349,US-IL,Eldorado,tx,37.82,-88.45,6,,,,3,us-fcc-lms,2026-12-28
+us-gg7wh,,,,102300,W272CB,143625,US-IL,Long Creek,tx,39.81,-88.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ehk1k,,,,102300,WKZF,43877,US-IL,Morton,tx,40.64,-89.41,4.1,,,,3,us-fcc-lms,2026-12-28
+us-yt69z,,,,102300,WYOT,57269,US-IL,Rochelle,tx,41.92,-89.06,6,,,,3,us-fcc-lms,2026-12-28
+us-4qsgn,,,,102300,WKJT,31833,US-IL,Teutopolis,tx,39.12,-88.64,6,,,,3,us-fcc-lms,2026-12-28
+us-bnm5d,,,,102300,WXLC,10451,US-IL,Waukegan,tx,42.35,-87.88,3,,,,3,us-fcc-lms,2026-12-28
+us-tnncc,,,,102500,W273DE,156955,US-IL,Anna,tx,37.45,-89.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ae1pw,,,,102500,WGNN,58449,US-IL,Fisher,tx,40.34,-88.41,10,,,,3,us-fcc-lms,2026-12-28
+us-shewt,,,,102500,WJRE,12236,US-IL,Galva,tx,41.17,-90.04,6,,,,3,us-fcc-lms,2026-12-28
+us-eh4ja,,,,102500,W273CF,154178,US-IL,Mattoon,tx,39.49,-88.35,0.055,,,,3,us-fcc-lms,2026-12-28
+us-rgxar,,,,102500,W273CZ,153213,US-IL,Plano,tx,41.67,-88.58,0.025,,,,3,us-fcc-lms,2026-12-28
+us-ppp5x,,,,102500,W273DR,202958,US-IL,Springfield,tx,39.70,-89.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4d3sn,,,,102700,W274CE,200258,US-IL,Greenville,tx,38.86,-89.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z4yqw,,,,102700,WJEQ,9896,US-IL,Macomb,tx,40.48,-90.64,10,,,,3,us-fcc-lms,2026-12-28
+us-rs23n,,,,102700,WZZT,37209,US-IL,Morrison,tx,41.84,-89.92,6,,,,3,us-fcc-lms,2026-12-28
+us-69dht,,,,102700,WVAZ,6588,US-IL,Oak Park,tx,41.90,-87.62,3.8,,,,3,us-fcc-lms,2026-12-28
+us-8bkk4,,,,102700,W274BM,149364,US-IL,Peoria,tx,40.65,-89.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6ate6,,,,102900,WSOY-FM,36951,US-IL,Decatur,tx,39.88,-88.94,54,,,,3,us-fcc-lms,2026-12-28
+us-j6q09,,,,102900,WMKB,88204,US-IL,Earlville,tx,41.62,-89.09,2.15,,,,3,us-fcc-lms,2026-12-28
+us-zrg9a,,,,102900,W275BM,144079,US-IL,Jacksonville,tx,39.72,-90.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h4kyp,,,,102900,W275CB,144396,US-IL,Mount Vernon,tx,38.33,-88.91,0.08,,,,3,us-fcc-lms,2026-12-28
+us-n00nj,,,,102900,WQIN-LP,126908,US-IL,Quincy,tx,39.95,-91.41,0.06,,,,3,us-fcc-lms,2026-12-28
+us-8y660,,,,103100,WXEC-LP,779143,US-IL,Eureka,tx,40.71,-89.27,0.071,,,,3,us-fcc-lms,2026-12-28
+us-b1hwg,,,,103100,WPNA-FM,74177,US-IL,Evanston,tx,42.05,-87.68,6,,,,3,us-fcc-lms,2026-12-28
+us-654eh,,,,103100,WAKO-FM,36787,US-IL,Lawrenceville,tx,38.72,-87.65,6,,,,3,us-fcc-lms,2026-12-28
+us-ap3f0,,,,103100,WCSJ-FM,17038,US-IL,Morris,tx,41.29,-88.33,6,,,,3,us-fcc-lms,2026-12-28
+us-wnbzs,,,,103100,WGFB,73975,US-IL,Rockton,tx,42.37,-89.09,2.4,,,,3,us-fcc-lms,2026-12-28
+us-afytm,,,,103300,WZND-LP,126023,US-IL,Bloomington,tx,40.51,-88.99,0.011,,,,3,us-fcc-lms,2026-12-28
+us-svwam,,,,103300,WLSE,184672,US-IL,Canton,tx,40.50,-89.95,5.7,,,,3,us-fcc-lms,2026-12-28
+us-vaer2,,,,103300,W277DB,147710,US-IL,Decatur,tx,39.88,-88.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7kff9,,,,103300,W277CZ,152896,US-IL,Fairfield,tx,38.38,-88.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5v3q7,,,,103300,K277CF,143911,US-IL,Quincy,tx,39.94,-91.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-07hbp,,,,103300,WIVQ,28312,US-IL,Spring Valley,tx,41.33,-89.13,4.9,,,,3,us-fcc-lms,2026-12-28
+us-tb1cn,,,,103300,WKZS,4807,US-IL,Thomasboro,tx,40.20,-88.25,3,,,,3,us-fcc-lms,2026-12-28
+us-5fh0k,,,,103500,WKSC-FM,74178,US-IL,Chicago,tx,41.88,-87.62,17,,,,3,us-fcc-lms,2026-12-28
+us-2pnrw,,,,103500,WXLT,6647,US-IL,Christopher,tx,37.93,-88.96,6,,,,3,us-fcc-lms,2026-12-28
+us-g1b14,,,,103500,WIKK,58366,US-IL,Newton,tx,39.08,-88.19,25,,,,3,us-fcc-lms,2026-12-28
+us-p5b5q,,,,103500,W278AE,86278,US-IL,Peoria,tx,40.70,-89.60,0.05,,,,3,us-fcc-lms,2026-12-28
+us-efx1w,,,,103500,W278DE,152773,US-IL,Rockford,tx,42.27,-89.07,0.25,,,,3,us-fcc-lms,2026-12-28
+us-znabv,,,,103700,WJAF-LP,126517,US-IL,Centralia,tx,38.52,-89.14,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6csvs,,,,103700,WYUR,165987,US-IL,Gilman,tx,40.90,-88.00,3.6,,,,3,us-fcc-lms,2026-12-28
+us-72mxt,,,,103700,W279AQ,151819,US-IL,Mascoutah,tx,38.57,-90.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-a3aa5,,,,103700,WDBR,9960,US-IL,Springfield,tx,39.79,-89.61,13,,,,3,us-fcc-lms,2026-12-28
+us-k8nt9,,,,103900,WXAN,26173,US-IL,Ava,tx,37.86,-89.47,2.9,,,,3,us-fcc-lms,2026-12-28
+us-43524,,,,103900,W280DE,84770,US-IL,Champaign,tx,40.10,-88.25,0.12,,,,3,us-fcc-lms,2026-12-28
+us-bxp7f,,,,103900,W280EM,140763,US-IL,Chicago,tx,41.88,-87.64,0.09,,,,3,us-fcc-lms,2026-12-28
+us-4s8tj,,,,103900,WAWY,3135,US-IL,Dundee,tx,42.11,-88.38,6,,,,3,us-fcc-lms,2026-12-28
+us-avz5z,,,,103900,WNOI,25753,US-IL,Flora,tx,38.68,-88.49,3.3,,,,3,us-fcc-lms,2026-12-28
+us-y1m79,,,,103900,W280DR,140631,US-IL,Greenville,tx,38.88,-89.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7yw01,,,,103900,W280EK,138373,US-IL,Mattoon,tx,39.53,-88.36,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4vb8d,,,,103900,W280FA,154450,US-IL,Peoria,tx,40.79,-89.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ws92k,,,,103900,W280EG,151843,US-IL,Peru,tx,41.30,-89.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-n5csp,,,,103900,WQCY,37579,US-IL,Quincy,tx,39.93,-91.39,1.8,,,,3,us-fcc-lms,2026-12-28
+us-aex4t,,,,104100,WMQZ,78977,US-IL,Colchester,tx,40.52,-90.85,6,,,,3,us-fcc-lms,2026-12-28
+us-t48aw,,,,104100,WBWN,40906,US-IL,Le Roy,tx,40.42,-88.87,47,,,,3,us-fcc-lms,2026-12-28
+us-k26bh,,,,104100,W281BO,148859,US-IL,Taylorville,tx,39.45,-89.29,0.22,,,,3,us-fcc-lms,2026-12-28
+us-866g2,,,,104300,WCBH,19050,US-IL,Casey,tx,39.27,-87.93,12.5,,,,3,us-fcc-lms,2026-12-28
+us-qezgc,,,,104300,WSCR-FM,28621,US-IL,Chicago,tx,41.88,-87.64,4.1,,,,3,us-fcc-lms,2026-12-28
+us-b23t8,,,,104300,WLPL-LP,191645,US-IL,Dixon,tx,41.85,-89.45,0.1,,,,3,us-fcc-lms,2026-12-28
+us-c5pm1,,,,104300,W282BS,141895,US-IL,Dunlap,tx,40.70,-89.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-22wmp,,,,104300,W282CT,202101,US-IL,Freeport,tx,42.31,-89.59,0.25,,,,3,us-fcc-lms,2026-12-28
+us-q6kwv,,,,104500,WBVN,34015,US-IL,Carrier Mills,tx,37.71,-88.67,6,,,,3,us-fcc-lms,2026-12-28
+us-3d1bb,,,,104500,WFMB-FM,48331,US-IL,Springfield,tx,39.76,-89.65,43,,,,3,us-fcc-lms,2026-12-28
+us-fw09h,,,,104500,WRFU-LP,126154,US-IL,Urbana,tx,40.11,-88.21,0.09,,,,3,us-fcc-lms,2026-12-28
+us-r4qa8,,,,104700,W284BT,138464,US-IL,Bloomington,tx,40.49,-89.01,0.038,,,,3,us-fcc-lms,2026-12-28
+us-c2ky7,,,,104700,WLMD,36613,US-IL,Bushnell,tx,40.55,-90.51,3.3,,,,3,us-fcc-lms,2026-12-28
+us-adq9n,,,,104700,W284DA,155174,US-IL,Chicago,tx,41.89,-87.63,0.05,,,,3,us-fcc-lms,2026-12-28
+us-e2t77,,,,104700,W284DD,200747,US-IL,Danville,tx,40.15,-87.63,0.01,,,,3,us-fcc-lms,2026-12-28
+us-cb7nm,,,,104700,W284DN,202598,US-IL,Jerseyville,tx,39.12,-90.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c8njw,,,,104700,W284CV,151800,US-IL,Kewanee,tx,41.23,-89.93,0.22,,,,3,us-fcc-lms,2026-12-28
+us-p1qcq,,,,104700,WCFL,28304,US-IL,Morris,tx,41.42,-88.27,50,,,,3,us-fcc-lms,2026-12-28
+us-j9nja,,,,104700,WNSV,15380,US-IL,Nashville,tx,38.34,-89.39,3.4,,,,3,us-fcc-lms,2026-12-28
+us-4d3sn,,,,104700,W284BI,139303,US-IL,Vandalia,tx,38.94,-89.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8b13y,,,,104900,WXRX,672,US-IL,Belvidere,tx,42.25,-88.98,4,,,,3,us-fcc-lms,2026-12-28
+us-1adkk,,,,104900,KTLK-FM,13793,US-IL,Columbia,tx,38.57,-90.33,8.4,,,,3,us-fcc-lms,2026-12-28
+us-8e9wa,,,,104900,WFIW-FM,71161,US-IL,Fairfield,tx,38.38,-88.33,4.9,,,,3,us-fcc-lms,2026-12-28
+us-jfwhe,,,,104900,WPXN,51989,US-IL,Paxton,tx,40.45,-88.10,3,,,,3,us-fcc-lms,2026-12-28
+us-kap6k,,,,104900,WXCL,33879,US-IL,Pekin,tx,40.65,-89.56,6,,,,3,us-fcc-lms,2026-12-28
+us-eham4,,,,104900,W285EX,151636,US-IL,Springfield,tx,39.81,-89.74,0.019,,,,3,us-fcc-lms,2026-12-28
+us-t7qdv,,,,105100,WOJO,67073,US-IL,Evanston,tx,41.90,-87.62,8.4,,,,3,us-fcc-lms,2026-12-28
+us-m2dr3,,,,105100,WTAO-FM,37243,US-IL,Murphysboro,tx,37.68,-89.28,25,,,,3,us-fcc-lms,2026-12-28
+us-w0aqx,,,,105100,WGEM-FM,54281,US-IL,Quincy,tx,39.97,-91.33,26.5,,,,3,us-fcc-lms,2026-12-28
+us-0qkqm,,,,105100,WEJT,65570,US-IL,Shelbyville,tx,39.59,-88.85,13,,,,3,us-fcc-lms,2026-12-28
+us-c6kte,,,,105300,W287AU,145336,US-IL,Dekalb,tx,41.88,-88.75,0.019,,,,3,us-fcc-lms,2026-12-28
+us-bm6sa,,,,105300,WKAY,76984,US-IL,Knoxville,tx,40.94,-90.34,3.7,,,,3,us-fcc-lms,2026-12-28
+us-4qwbs,,,,105300,W287BP,138361,US-IL,Lincoln,tx,40.14,-89.39,0.1,,,,3,us-fcc-lms,2026-12-28
+us-kp325,,,,105300,W287BY,151837,US-IL,Rockford,tx,42.33,-89.08,0.135,,,,3,us-fcc-lms,2026-12-28
+us-mfndr,,,,105300,W287CK,138566,US-IL,Springfield,tx,39.81,-89.66,0.08,,,,3,us-fcc-lms,2026-12-28
+us-f91ax,,,,105300,WAOX,64563,US-IL,Staunton,tx,39.04,-89.75,6,,,,3,us-fcc-lms,2026-12-28
+us-jj42k,,,,105500,WJKG,191579,US-IL,Altamont,tx,39.11,-88.56,3.6,,,,3,us-fcc-lms,2026-12-28
+us-6ph1c,,,,105500,WLPN-LP,197687,US-IL,Chicago,tx,41.87,-87.69,0.017,,,,3,us-fcc-lms,2026-12-28
+us-a623p,,,,105500,W288EM,140663,US-IL,Justice,tx,41.71,-87.78,0.1,,,,3,us-fcc-lms,2026-12-28
+us-7gh41,,,,105500,WREZ,73277,US-IL,Metropolis,tx,37.18,-88.73,6,,,,3,us-fcc-lms,2026-12-28
+us-dcn8w,,,,105500,WKIO,46942,US-IL,Monticello,tx,40.05,-88.57,6,,,,3,us-fcc-lms,2026-12-28
+us-byns7,,,,105500,WJVO,43773,US-IL,South Jacksonville,tx,39.72,-90.20,6,,,,3,us-fcc-lms,2026-12-28
+us-4gwsg,,,,105500,WSSQ,37208,US-IL,Sterling,tx,41.85,-89.71,6,,,,3,us-fcc-lms,2026-12-28
+us-4ynry,,,,105500,WYKT,36120,US-IL,Wilmington,tx,41.29,-88.24,1.3,,,,3,us-fcc-lms,2026-12-28
+us-ef5xf,,,,105500,WZSR,53505,US-IL,Woodstock,tx,42.26,-88.36,1.4,,,,3,us-fcc-lms,2026-12-28
+us-jb3jh,,,,105700,KPNT,56525,US-IL,Collinsville,tx,38.39,-90.36,54,,,,3,us-fcc-lms,2026-12-28
+us-zw84y,,,,105700,WLBM-LP,125790,US-IL,Danville,tx,40.13,-87.61,0.1,,,,3,us-fcc-lms,2026-12-28
+us-fqbwc,,,,105700,WQJT-LP,192467,US-IL,Freeport,tx,42.28,-89.62,0.1,,,,3,us-fcc-lms,2026-12-28
+us-m9jap,,,,105700,WIXO,9894,US-IL,Peoria,tx,40.64,-89.54,39,,,,3,us-fcc-lms,2026-12-28
+us-yg0qg,,,,105700,W289AB,49549,US-IL,Rockford,tx,42.27,-89.08,0.055,,,,3,us-fcc-lms,2026-12-28
+us-09sg9,,,,105900,W290CL,147384,US-IL,Decatur,tx,39.85,-88.95,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jm1hf,,,,105900,WCFS-FM,71283,US-IL,Elmwood Park,tx,41.88,-87.64,25.1,,,,3,us-fcc-lms,2026-12-28
+us-rbx5t,,,,105900,WOKZ,71164,US-IL,Fairfield,tx,38.41,-88.40,6,,,,3,us-fcc-lms,2026-12-28
+us-xr39f,,,,105900,WGKC,10112,US-IL,Mahomet,tx,40.22,-88.30,2.5,,,,3,us-fcc-lms,2026-12-28
+us-225xm,,,,105900,WMMC,28282,US-IL,Marshall,tx,39.37,-87.77,2.3,,,,3,us-fcc-lms,2026-12-28
+us-njs1c,,,,105900,WPFS-LP,193862,US-IL,Monmouth,tx,40.91,-90.64,0.1,,,,3,us-fcc-lms,2026-12-28
+us-q4yd8,,,,106100,WZIE,762412,US-IL,Abingdon,tx,40.94,-90.34,5.3,,,,3,us-fcc-lms,2026-12-28
+us-xqt3v,,,,106100,WSMI-FM,64566,US-IL,Litchfield,tx,39.26,-89.61,50,,,,3,us-fcc-lms,2026-12-28
+us-efv3r,,,,106100,WYYS,35058,US-IL,Streator,tx,41.28,-88.97,2.45,,,,3,us-fcc-lms,2026-12-28
+us-6n3ha,,,,106300,W292FC,156873,US-IL,Beardstown,tx,40.00,-90.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ev5y3,,,,106300,WQRL,15378,US-IL,Benton,tx,37.95,-88.67,12.5,,,,3,us-fcc-lms,2026-12-28
+us-0tddp,,,,106300,W292EO,138454,US-IL,Decatur,tx,39.82,-88.97,0.045,,,,3,us-fcc-lms,2026-12-28
+us-gmwkj,,,,106300,WYRB,21202,US-IL,Genoa,tx,42.07,-88.82,1.9,,,,3,us-fcc-lms,2026-12-28
+us-3g3at,,,,106300,WGCY,20383,US-IL,Gibson City,tx,40.57,-88.34,6,,,,3,us-fcc-lms,2026-12-28
+us-grjsp,,,,106300,WSRB,6590,US-IL,Lansing,tx,41.58,-87.55,2.25,,,,3,us-fcc-lms,2026-12-28
+us-qdqdb,,,,106300,WTND-LP,126554,US-IL,Macomb,tx,40.46,-90.66,0.025,,,,3,us-fcc-lms,2026-12-28
+us-kh9r8,,,,106300,W292DW,138376,US-IL,Mattoon,tx,39.53,-88.36,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6eyf2,,,,106300,WPNV-LP,193576,US-IL,Peoria,tx,40.70,-89.60,0.04,,,,3,us-fcc-lms,2026-12-28
+us-vy5es,,,,106500,W293DB,148907,US-IL,Champaign,tx,40.18,-88.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g091r,,,,106500,WARH,74577,US-IL,Granite City,tx,38.57,-90.32,50,,,,3,us-fcc-lms,2026-12-28
+us-061xt,,,,106500,W293DJ,200238,US-IL,Normal,tx,40.48,-89.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pr3h8,,,,106500,WXNU,164267,US-IL,St. Anne,tx,41.01,-87.70,1.95,,,,3,us-fcc-lms,2026-12-28
+us-277na,,,,106700,WPPN,25053,US-IL,Des Plaines,tx,42.14,-87.98,50,,,,3,us-fcc-lms,2026-12-28
+us-dgqnd,,,,106700,WPWQ,39624,US-IL,Mount Sterling,tx,39.94,-90.96,25,,,,3,us-fcc-lms,2026-12-28
+us-0tddp,,,,106700,WZNX,57461,US-IL,Sullivan,tx,39.63,-88.51,0.11,,,,3,us-fcc-lms,2026-12-28
+us-1q69p,,,,106900,WHRD,184747,US-IL,Freeport,tx,42.33,-89.62,6,,,,3,us-fcc-lms,2026-12-28
+us-d8bxz,,,,106900,W295BQ,144723,US-IL,Litchfield,tx,39.26,-89.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p7pp9,,,,106900,WSWT,13041,US-IL,Peoria,tx,40.72,-89.51,50,,,,3,us-fcc-lms,2026-12-28
+us-7tkbj,,,,106900,WDML,70468,US-IL,Woodlawn,tx,38.36,-89.10,6,,,,3,us-fcc-lms,2026-12-28
+us-68cm6,,,,107100,W296DR,200260,US-IL,Alton,tx,38.93,-90.22,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hjp2d,,,,107100,W295CG,141545,US-IL,Arlington Heights,tx,42.14,-87.98,0.001,,,,3,us-fcc-lms,2026-12-28
+us-g0y6g,,,,107100,W236CG,140691,US-IL,Chicago,tx,41.88,-87.64,0.075,,,,3,us-fcc-lms,2026-12-28
+us-qvbk4,,,,107100,WCXP-LP,192383,US-IL,Chicago,tx,41.98,-87.66,0.018,,,,3,us-fcc-lms,2026-12-28
+us-k4s0g,,,,107100,WEAI,30970,US-IL,Lynnville,tx,39.69,-90.35,6,,,,3,us-fcc-lms,2026-12-28
+us-rzx53,,,,107100,W296BV,146848,US-IL,Olney,tx,38.70,-88.08,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bmwbq,,,,107100,WSPY-FM,48247,US-IL,Plano,tx,41.66,-88.54,3.1,,,,3,us-fcc-lms,2026-12-28
+us-dc44s,,,,107100,W296CT,144102,US-IL,Stonington,tx,39.54,-89.27,0.17,,,,3,us-fcc-lms,2026-12-28
+us-hjjgm,,,,107100,WPGU,28283,US-IL,Urbana,tx,40.11,-88.24,3,,,,3,us-fcc-lms,2026-12-28
+us-gfsj2,,,,107100,WKRV,42088,US-IL,Vandalia,tx,38.96,-89.12,6,,,,3,us-fcc-lms,2026-12-28
+us-adq9n,,,,107100,W296DA,157668,US-IL,Vernon Hills,tx,42.39,-88.09,0.217,,,,3,us-fcc-lms,2026-12-28
+us-742gg,,,,107300,WWQC,185080,US-IL,Clifton,tx,40.95,-88.18,6,,,,3,us-fcc-lms,2026-12-28
+us-ngq4t,,,,107300,WDDD-FM,123,US-IL,Johnston City,tx,37.75,-88.93,50,,,,3,us-fcc-lms,2026-12-28
+us-v7ask,,,,107300,WDKR,40425,US-IL,Maroa,tx,39.97,-89.06,3,,,,3,us-fcc-lms,2026-12-28
+us-xwym3,,,,107500,WGCI-FM,51165,US-IL,Chicago,tx,41.88,-87.64,3.7,,,,3,us-fcc-lms,2026-12-28
+us-4a8cz,,,,107500,WDBQ-FM,30617,US-IL,Galena,tx,42.42,-90.43,6,,,,3,us-fcc-lms,2026-12-28
+us-gw2eg,,,,107500,W298BH,149357,US-IL,Peoria,tx,40.60,-89.59,0.225,,,,3,us-fcc-lms,2026-12-28
+us-hr4ah,,,,107500,W298CD,141267,US-IL,Shelbyville,tx,39.40,-88.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4j66a,,,,107500,W298AP,140935,US-IL,Springfield,tx,39.79,-89.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z5kar,,,,107700,W299CO,200257,US-IL,Effingham,tx,39.11,-88.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6evfm,,,,107700,WQUD,166073,US-IL,Erie,tx,41.48,-90.27,6,,,,3,us-fcc-lms,2026-12-28
+us-ypxz9,,,,107700,WIBL,86178,US-IL,Fairbury,tx,40.63,-88.78,14,,,,3,us-fcc-lms,2026-12-28
+us-hr4ah,,,,107700,W300EH,200237,US-IL,Pana,tx,39.37,-89.08,0.25,,,,3,us-fcc-lms,2026-12-28
+us-shewt,,,,107700,W299BN,153547,US-IL,Princeton,tx,41.36,-89.39,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ex40x,,,,107900,WDWS-FM,57469,US-IL,Arcola,tx,39.68,-88.31,3.6,,,,3,us-fcc-lms,2026-12-28
+us-600qx,,,,107900,WLEY-FM,71282,US-IL,Aurora,tx,41.90,-87.62,5,,,,3,us-fcc-lms,2026-12-28
+us-k9d99,,,,107900,WPZA,22899,US-IL,Canton,tx,40.54,-90.02,25,,,,3,us-fcc-lms,2026-12-28
+us-f7k10,,,,107900,W300DY,202207,US-IL,Carbondale,tx,37.73,-89.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ch2wg,,,,107900,WLLU-LP,193123,US-IL,Decatur,tx,39.82,-88.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-hsz1s,,,,107900,W300DD,143535,US-IL,Greenup,tx,39.22,-88.23,0.05,,,,3,us-fcc-lms,2026-12-28
+us-b8218,,,,107900,W300BD,150130,US-IL,Mcleansboro,tx,38.03,-88.57,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7mshg,,,,107900,WQJC-LP,125912,US-IL,Quincy,tx,39.94,-91.40,0.03,,,,3,us-fcc-lms,2026-12-28

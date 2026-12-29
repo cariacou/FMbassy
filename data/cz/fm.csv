@@ -1,0 +1,1404 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+cz-brr4v,2203,E2,,87600,,,CZ-64,Brno,tx,49.37,16.82,66.99,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,87600,,,CZ-20,Melnik Mesto,tx,50.35,14.49,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,87600,,,CZ-52,Broumov,tx,50.59,16.33,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,87600,,,CZ-71,Jesenik Mesto 3,tx,50.23,17.20,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,87600,,,CZ-52,Jicin Mesto,tx,50.44,15.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,87600,,,CZ-51,Liberec-Cerny V.,tx,50.78,15.05,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,87600,,,CZ-20,Mlada Boleslav-Mesto,tx,50.42,14.91,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,87600,,,CZ-52,Nachod 3,tx,50.42,16.17,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,87600,,,CZ-31,Tabor Mesto 3,tx,49.41,14.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,87600,,,CZ-52,Trutnov-Mesto,tx,50.56,15.91,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,87600,,,CZ-42,Decin Mesto 2,tx,50.77,14.19,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,87600,,,CZ-80,Ostrava Slezska Ostrava Ii,tx,49.85,18.31,0.05,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,87600,,,CZ-42,Teplice I,tx,50.66,13.85,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,87600,,,CZ-80,Trinec I,tx,49.67,18.68,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,87600,,,CZ-32,Domazlice-Vavrinec,tx,49.42,12.91,0.099,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,87600,,,CZ-20,Pribram Orlov,tx,49.68,13.95,0.398,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,87600,,,CZ-51,Harrachov 2,tx,50.77,15.43,0.019,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,87600,,,CZ-52,Pec P Snez Horizont,tx,50.70,15.74,0.019,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,87600,,,CZ-52,Spindleruv Mlyn,tx,50.73,15.61,0.019,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,87600,,,CZ-41,Sokolov Ii,tx,50.17,12.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2435,E2,,87600,,,CZ-20,Mlada Boleslav-Mesto,tx,50.42,14.91,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,87600,,,CZ-42,Decin Mesto 2,tx,50.77,14.19,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,87600,,,CZ-42,Teplice I,tx,50.66,13.85,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,24A0,E2,,87600,,,CZ-41,Sokolov Ii,tx,50.17,12.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2535,E2,,87600,,,CZ-31,Tabor Mesto 3,tx,49.41,14.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-z4paa,2550,E2,,87600,,,CZ-31,Kaplice,tx,48.75,14.42,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2653,E2,,87600,,,CZ-32,Domazlice-Vavrinec,tx,49.42,12.91,0.099,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2660,E2,,87600,,,CZ-20,Pribram Orlov,tx,49.68,13.95,0.398,,,,3,cz-ctu,2026-12-28
+cz-cst10,2735,E2,,87600,,,CZ-51,Liberec-Cerny V.,tx,50.78,15.05,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2737,E2,,87600,,,CZ-80,Ostrava Slezska Ostrava Ii,tx,49.85,18.31,0.05,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2737,E2,,87600,,,CZ-80,Trinec I,tx,49.67,18.68,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2835,E2,,87600,,,CZ-52,Broumov,tx,50.59,16.33,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2835,E2,,87600,,,CZ-52,Jicin Mesto,tx,50.44,15.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2835,E2,,87600,,,CZ-52,Nachod 3,tx,50.42,16.17,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2835,E2,,87600,,,CZ-52,Trutnov-Mesto,tx,50.56,15.91,0.1,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2880,E2,,87600,,,CZ-51,Harrachov 2,tx,50.77,15.43,0.019,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2880,E2,,87600,,,CZ-52,Pec P Snez Horizont,tx,50.70,15.74,0.019,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2880,E2,,87600,,,CZ-52,Spindleruv Mlyn,tx,50.73,15.61,0.019,,,,3,cz-ctu,2026-12-28
+cz-cst10,2B35,E2,,87600,,,CZ-71,Jesenik Mesto 3,tx,50.23,17.20,0.05,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,87700,,,CZ-20,Kutna Hora Kank,tx,49.97,15.28,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,87700,,,CZ-32,Susice 5,tx,49.25,13.52,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,87700,,,CZ-20,Kutna Hora Kank,tx,49.97,15.28,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,87700,,,CZ-32,Susice 5,tx,49.25,13.52,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,87800,,,CZ-10,Praha-Malesice,tx,50.08,14.54,1,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,87800,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,87800,,,CZ-53,Kraliky,tx,50.05,16.69,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,87800,,,CZ-31,C.Budejovice - I,tx,48.98,14.47,0.099,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,87800,,,CZ-32,Cernice,tx,49.68,13.42,0.05,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,25A0,E2,,87800,,,CZ-31,C.Budejovice - I,tx,48.98,14.47,0.099,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,25F8,E2,,87800,,,CZ-32,Cernice,tx,49.68,13.42,0.05,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2C80,E2,,87800,,,CZ-53,Kraliky,tx,50.05,16.69,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2E3C,E2,,87800,,,CZ-10,Praha-Malesice,tx,50.08,14.54,1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,87900,,,CZ-31,Pisek Mesto,tx,49.31,14.15,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,87900,,,CZ-32,Tachov,tx,49.75,12.80,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,87900,,,CZ-32,Tachov,tx,49.75,12.80,0.199,,,,3,cz-ctu,2026-12-28
+cz-wb671,243B,E2,,87900,,,CZ-72,Zlin Priluky,tx,49.23,17.71,0.1,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,87900,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2535,E2,,87900,,,CZ-31,Pisek Mesto,tx,49.31,14.15,0.1,,,,3,cz-ctu,2026-12-28
+cz-3w4cm,2D09,E2,,87900,,,CZ-63,Jihlava Mesto,tx,49.47,15.45,10,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,88000,,,CZ-42,Usti Nl Naklerov Iv,tx,50.71,13.86,0.501,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,88000,,,CZ-32,Rokycany,tx,49.74,13.61,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,88000,,,CZ-53,Pardubice I,tx,50.04,15.81,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,88000,,,CZ-64,Znojmo 4,tx,48.86,16.05,0.1,,,,3,cz-ctu,2026-12-28
+cz-z4paa,2550,E2,,88000,,,CZ-31,Cesky Krumlov-I,tx,48.83,14.33,0.1,,,,3,cz-ctu,2026-12-28
+cz-z4paa,2550,E2,,88000,,,CZ-31,Tabor-Mesto,tx,49.41,14.69,0.199,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,25F8,E2,,88000,,,CZ-53,Pardubice I,tx,50.04,15.81,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2660,E2,,88000,,,CZ-32,Rokycany,tx,49.74,13.61,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2704,E2,,88000,,,CZ-42,Usti Nl Naklerov Iv,tx,50.71,13.86,0.501,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,88100,,,CZ-51,Liberec,tx,50.73,14.98,1,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,88100,,,CZ-63,Trebic,tx,49.21,15.87,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,88100,,,CZ-32,Susice,tx,49.23,13.49,0.151,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,239F,E2,,88100,,,CZ-80,Jesenik,tx,50.08,17.23,10,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2660,E2,,88100,,,CZ-32,Susice,tx,49.23,13.49,0.151,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,2B9F,E2,,88100,,,CZ-80,Jesenik,tx,50.08,17.23,10,,,,3,cz-ctu,2026-12-28
+cz-602bc,2C04,E2,,88100,,,CZ-51,Liberec,tx,50.73,14.98,1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,88200,,,CZ-10,Praha - Mesto,tx,50.08,14.39,5.011,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,88200,,,CZ-41,Cheb 2,tx,50.08,12.38,0.05,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,88200,,,CZ-31,Prachatice Mesto,tx,49.01,14.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2404,E2,,88200,,,CZ-10,Praha - Mesto,tx,50.08,14.39,5.011,,,,3,cz-ctu,2026-12-28
+cz-27z4e,2414,E2,,88200,,,CZ-72,Uherske Hradiste 5,tx,49.06,17.48,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,88200,,,CZ-31,Prachatice Mesto,tx,49.01,14.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-8dksf,250D,E2,,88200,,,CZ-31,Slavonice,tx,48.99,15.35,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,88300,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.88,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,88300,,,CZ-64,Brno Mesto Hady,tx,49.22,16.67,10,,,,3,cz-ctu,2026-12-28
+cz-0rzyw,243A,E2,,88300,,,CZ-31,Strakonice 4,tx,49.26,13.89,0.05,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,88300,,,CZ-63,Pelhrimov,tx,49.43,15.21,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,88300,,,CZ-64,Brno Mesto Hady,tx,49.22,16.67,10,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,88300,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.88,0.199,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,2AF8,E2,,88300,,,CZ-63,Pelhrimov,tx,49.43,15.21,0.1,,,,3,cz-ctu,2026-12-28
+cz-p53fg,,,,88400,,,CZ-42,Varnsdorf,tx,50.86,14.56,0.199,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,88400,,,CZ-63,Jihlava Rudny,tx,49.43,15.58,0.1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,88400,,,CZ-20,Beroun-Zahrabska 1,tx,49.97,14.11,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,88400,,,CZ-31,C Budejovice Baba,tx,49.00,14.56,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,253C,E2,,88400,,,CZ-31,C Budejovice Baba,tx,49.00,14.56,1,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,88400,,,CZ-72,Kromeriz 2,tx,49.30,17.40,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,88500,,,CZ-72,Uhersky Brod Kralov,tx,49.00,17.69,0.199,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,88500,,,CZ-52,Trutnov,tx,50.65,15.74,10.71,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,88500,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,88500,,,CZ-72,Vsetin,tx,49.33,17.99,0.099,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,88500,,,CZ-42,Chomutov Mesto,tx,50.47,13.40,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2BA0,E2,,88500,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2BA0,E2,,88500,,,CZ-72,Vsetin,tx,49.33,17.99,0.099,,,,3,cz-ctu,2026-12-28
+cz-602bc,2C04,E2,,88500,,,CZ-72,Uhersky Brod Kralov,tx,49.00,17.69,0.199,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,88600,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,10,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,239F,E2,,88600,,,CZ-80,Opava,tx,49.96,17.92,0.501,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,239F,E2,,88600,,,CZ-72,Zlin 5,tx,49.23,17.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,88600,,,CZ-41,Sokolov Na Ovcarne,tx,50.18,12.66,0.1,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,88600,,,CZ-71,Drysice,tx,49.35,17.07,0.05,,,,3,cz-ctu,2026-12-28
+cz-5y6b4,24C7,E2,,88600,,,CZ-80,Klimkovice,tx,49.80,18.16,0.05,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,88600,,,CZ-71,Zabreh Silo,tx,49.87,16.89,0.05,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,299F,E2,,88600,,,CZ-80,Opava,tx,49.96,17.92,0.501,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,2C9F,E2,,88600,,,CZ-72,Zlin 5,tx,49.23,17.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,88700,,,CZ-71,Jesenik-Mesto,tx,50.24,17.19,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,88700,,,CZ-63,Velke Mezirici,tx,49.36,16.03,0.199,,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,88700,,,CZ-64,Blansko Mesto 1,tx,49.36,16.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,88700,,,CZ-63,Velke Mezirici,tx,49.36,16.03,0.199,,,,3,cz-ctu,2026-12-28
+cz-tfvwx,2B07,E2,,88700,,,CZ-71,Lipnik Nad Becvou,tx,49.55,17.65,0.199,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,88700,,,CZ-53,Moravska Trebova,tx,49.76,16.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,88800,,,CZ-71,Olomouc Mesto 2,tx,49.59,17.28,0.1,,,,3,cz-ctu,2026-12-28
+cz-pw9kn,2709,E2,,88800,,,CZ-42,Usti Nad Labem,tx,50.67,14.23,100,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2837,E2,,88800,,,CZ-71,Olomouc Mesto 2,tx,49.59,17.28,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,88900,,,CZ-63,Jihlava Centrum 2,tx,49.40,15.57,0.199,,,,3,cz-ctu,2026-12-28
+cz-5dc5j,2429,E2,,88900,,,CZ-64,Hodonin,tx,49.02,17.06,10,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,88900,,,CZ-80,Bruntal,tx,50.00,17.47,0.1,,,,3,cz-ctu,2026-12-28
+cz-kyt6f,280C,E2,,88900,,,CZ-53,Vysoke Myto,tx,49.97,16.17,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,88900,,,CZ-63,Jihlava Centrum 2,tx,49.40,15.57,0.199,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,89000,,,CZ-80,Ostrava,tx,49.86,18.21,42.66,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,89000,,,CZ-63,Chotebor,tx,49.68,15.70,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,89000,,,CZ-52,Dvur Kralove 2,tx,50.42,15.81,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,89000,,,CZ-31,Pisek,tx,49.31,14.19,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,89000,,,CZ-31,Dacice,tx,49.04,15.41,0.501,,,,3,cz-ctu,2026-12-28
+cz-hzndw,2401,E2,,89000,,,CZ-10,Praha Utb,tx,50.04,14.43,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2553,E2,,89000,,,CZ-31,Pisek,tx,49.31,14.19,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,89000,,,CZ-31,Dacice,tx,49.04,15.41,0.501,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,89000,,,CZ-52,Dvur Kralove 2,tx,50.42,15.81,0.1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,89100,,,CZ-32,Plzen,tx,50.00,13.08,89.12,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,89100,,,CZ-52,Hradec Kralove Sp,tx,50.22,15.85,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,89100,,,CZ-71,Sumperk Kolsov,tx,49.90,16.94,0.501,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,89100,,,CZ-63,Velke Mezirici 2,tx,49.35,16.00,0.301,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,89100,,,CZ-71,Sumperk Kolsov,tx,49.90,16.94,0.501,,,,3,cz-ctu,2026-12-28
+cz-cst10,2835,E2,,89100,,,CZ-52,Hradec Kralove Sp,tx,50.22,15.85,0.1,,,,3,cz-ctu,2026-12-28
+cz-2j6jg,2311,E2,,89200,,,CZ-20,Mnichovo Hradiste K,tx,50.55,14.98,0.099,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,89200,,,CZ-31,Jindrichuv Hradec,tx,49.13,15.00,0.05,,,,3,cz-ctu,2026-12-28
+cz-2j6jg,2411,E2,,89200,,,CZ-20,Mnichovo Hradiste K,tx,50.55,14.98,0.099,,,,3,cz-ctu,2026-12-28
+cz-a098v,2553,E2,,89200,,,CZ-31,Jindrichuv Hradec,tx,49.13,15.00,0.05,,,,3,cz-ctu,2026-12-28
+cz-6j98e,2AC2,E2,,89200,,,CZ-64,Mokra 2,tx,49.12,16.76,0.05,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,89300,,,CZ-31,Prachatice,tx,49.03,13.99,0.099,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,89300,,,CZ-42,Decin-Chlum,tx,50.75,14.23,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,89300,,,CZ-42,Teplice,tx,50.62,13.82,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,89300,,,CZ-31,Cesky Krumlov 3,tx,48.83,14.33,0.05,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,239F,E2,,89300,,,CZ-72,Bystrice-Kelcsky Jav.,tx,49.40,17.77,0.501,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,89300,,,CZ-53,Litomysl,tx,49.89,16.28,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,24A0,E2,,89300,,,CZ-53,Litomysl,tx,49.89,16.28,0.199,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,89300,,,CZ-20,Benesov Lbosin,tx,49.79,14.83,5.011,,,,3,cz-ctu,2026-12-28
+cz-602bc,2504,E2,,89300,,,CZ-31,Prachatice,tx,49.03,13.99,0.099,,,,3,cz-ctu,2026-12-28
+cz-a098v,2553,E2,,89300,,,CZ-31,Cesky Krumlov 3,tx,48.83,14.33,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2735,E2,,89300,,,CZ-42,Decin-Chlum,tx,50.75,14.23,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2735,E2,,89300,,,CZ-42,Teplice,tx,50.62,13.82,0.199,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,2B9F,E2,,89300,,,CZ-72,Bystrice-Kelcsky Jav.,tx,49.40,17.77,0.501,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,89400,,,CZ-64,Boskovice 1,tx,49.50,16.63,0.501,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,89400,,,CZ-52,Trutnov 2,tx,50.52,15.83,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,24A0,E2,,89400,,,CZ-52,Trutnov 2,tx,50.52,15.83,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,89400,,,CZ-64,Boskovice 1,tx,49.50,16.63,0.501,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,,,,89500,,,CZ-80,Trinec-Godula,tx,49.65,18.55,1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,89500,,,CZ-41,Karlovy Vary Mesto,tx,50.24,12.87,0.1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,89500,,,CZ-64,Brno Mesto 3,tx,49.22,16.64,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,89500,,,CZ-71,Sumperk Mesto 2,tx,49.97,16.98,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,89500,,,CZ-10,Praha-Mesto,tx,50.08,14.47,5.011,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,89500,,,CZ-10,Praha-Mesto,tx,50.08,14.47,5.011,,,,3,cz-ctu,2026-12-28
+cz-9r299,2605,E2,,89500,,,CZ-41,Karlovy Vary Mesto,tx,50.24,12.87,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2B35,E2,,89500,,,CZ-71,Sumperk Mesto 2,tx,49.97,16.98,0.1,,,,3,cz-ctu,2026-12-28
+cz-7q8xg,2E02,E2,,89500,,,CZ-72,Vsetin,tx,49.33,17.99,0.079,,,,3,cz-ctu,2026-12-28
+cz-wp10x,2E0B,E2,,89500,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,0.05,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,89600,,,CZ-32,Plzen-Krkavec,tx,49.80,13.34,1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,89600,,,CZ-31,Jindrichuv Hradec M,tx,49.14,15.02,0.1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,89600,,,CZ-64,Znojmo I,tx,48.88,16.09,3.019,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,89600,,,CZ-72,Zlin,tx,49.21,17.65,10,,,,3,cz-ctu,2026-12-28
+cz-9r299,2605,E2,,89600,,,CZ-32,Plzen-Krkavec,tx,49.80,13.34,1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2B53,E2,,89600,,,CZ-72,Zlin,tx,49.21,17.65,10,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,89700,,,CZ-32,Susice 3,tx,49.23,13.53,0.1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,89700,,,CZ-53,Pardubice,tx,49.82,15.74,100,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,89700,,,CZ-42,Chomutov Silo,tx,50.46,13.36,0.199,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,89700,,,CZ-41,Marianske Lazne,tx,49.95,12.71,0.1,,,,3,cz-ctu,2026-12-28
+cz-0rzyw,243A,E2,,89700,,,CZ-31,Blatna,tx,49.43,13.88,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2753,E2,,89700,,,CZ-42,Chomutov Silo,tx,50.46,13.36,0.199,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,89700,,,CZ-80,Opava Mesto,tx,49.93,17.89,0.158,,,,3,cz-ctu,2026-12-28
+cz-zgqch,210E,E2,,89800,,,CZ-31,C Budejovice Iii,tx,48.99,14.50,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,89800,,,CZ-80,Ostrava Slezska Ostrava I,tx,49.85,18.31,0.05,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2AA0,E2,,89800,,,CZ-80,Ostrava Slezska Ostrava I,tx,49.85,18.31,0.05,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,89900,,,CZ-72,Valasske Mezirici-M,tx,49.48,17.94,1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,89900,,,CZ-51,Liberec,tx,50.73,14.98,19.95,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,89900,,,CZ-80,Bruntal Mesto,tx,50.00,17.47,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2AA0,E2,,89900,,,CZ-80,Bruntal Mesto,tx,50.00,17.47,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,90000,,,CZ-71,Prostejov-I,tx,49.49,17.15,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,90000,,,CZ-71,Sumperk-I,tx,49.97,16.94,1,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,90000,,,CZ-31,Jindrichuv Hradec 1,tx,49.16,14.94,0.199,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,90000,,,CZ-41,As Skrivanci Vrch,tx,50.22,12.21,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,90000,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,90000,,,CZ-32,Plzen - Mesto,tx,49.82,13.67,10,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,90000,,,CZ-64,Blansko 3,tx,49.37,16.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2A60,E2,,90000,,,CZ-41,As Skrivanci Vrch,tx,50.22,12.21,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2A60,E2,,90000,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2D3C,E2,,90000,,,CZ-71,Prostejov-I,tx,49.49,17.15,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2D3C,E2,,90000,,,CZ-71,Sumperk-I,tx,49.97,16.94,1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,90100,,,CZ-20,Psare Exit,tx,49.77,14.94,0.05,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,90100,,,CZ-52,Rychnov Nad Kneznou Mesto,tx,50.14,16.27,0.05,,,,3,cz-ctu,2026-12-28
+cz-phgzm,2442,E2,,90100,,,CZ-80,Opava Mesto,tx,49.93,17.90,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,24A0,E2,,90100,,,CZ-52,Rychnov Nad Kneznou Mesto,tx,50.14,16.27,0.05,,,,3,cz-ctu,2026-12-28
+cz-z4paa,2550,E2,,90100,,,CZ-31,Strakonice Mesto 1,tx,49.26,13.91,0.1,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,90100,,,CZ-53,Svitavy Mesto,tx,49.76,16.48,0.151,,,,3,cz-ctu,2026-12-28
+cz-3w4cm,2D09,E2,,90100,,,CZ-63,Trebic-Vladislav,tx,49.21,15.89,0.199,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,90200,,,CZ-64,Znojmo Mesto 2,tx,48.86,16.05,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,90200,,,CZ-64,Hodonin 3,tx,48.86,17.12,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,90200,,,CZ-42,Usti Nad Labem Svadov,tx,50.66,14.11,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,90200,,,CZ-20,Kutna Hora-Kank,tx,49.97,15.28,1,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,90200,,,CZ-71,Slavic 2,tx,49.55,17.65,0.05,,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,90200,,,CZ-80,Rymarov 2,tx,49.92,17.27,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2753,E2,,90200,,,CZ-42,Usti Nad Labem Svadov,tx,50.66,14.11,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,27A0,E2,,90200,,,CZ-20,Kutna Hora-Kank,tx,49.97,15.28,1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2C04,E2,,90200,,,CZ-64,Hodonin 3,tx,48.86,17.12,0.1,,,,3,cz-ctu,2026-12-28
+cz-wb671,203B,E2,,90300,,,CZ-10,Praha Strahov I,tx,50.08,14.39,5.011,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,90300,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,10,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,90300,,,CZ-63,Jihlava Holy Vrch,tx,49.36,15.62,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,90300,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,90300,,,CZ-51,Liberec Vratislavice,tx,50.76,15.07,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,90300,,,CZ-72,Zlin,tx,49.21,17.65,2.754,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,90300,,,CZ-63,Jihlava Holy Vrch,tx,49.36,15.62,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2753,E2,,90300,,,CZ-51,Liberec Vratislavice,tx,50.76,15.07,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,90300,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,90400,,,CZ-64,Brno - Mesto - Hady,tx,49.22,16.67,5.754,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,90400,,,CZ-20,Pribram Brezove Hory,tx,49.69,14.00,0.05,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,90400,,,CZ-80,Ostrava Slezska Ostrava Ii,tx,49.85,18.31,0.1,,,,3,cz-ctu,2026-12-28
+cz-ja6pj,2CFF,E2,,90400,,,CZ-42,Varnsdorf,tx,50.86,14.56,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,90500,,,CZ-31,C.Budejovice Iii,tx,48.99,14.50,1.584,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,90500,,,CZ-41,Sokolov Iii,tx,50.18,12.66,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,90500,,,CZ-41,Marianske Lazne Mesto,tx,49.95,12.71,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2504,E2,,90500,,,CZ-31,C.Budejovice Iii,tx,48.99,14.50,1.584,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,26A0,E2,,90500,,,CZ-41,Marianske Lazne Mesto,tx,49.95,12.71,0.1,,,,3,cz-ctu,2026-12-28
+cz-s3bwx,27EE,E2,,90500,,,CZ-42,Terezin,tx,50.51,14.14,0.1,,,,3,cz-ctu,2026-12-28
+cz-wn42x,2802,E2,,90500,,,CZ-52,Trutnov,tx,50.65,15.74,19.95,,,,3,cz-ctu,2026-12-28
+cz-602bc,2D04,E2,,90500,,,CZ-41,Sokolov Iii,tx,50.18,12.66,0.199,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,90600,,,CZ-32,Susice,tx,49.23,13.49,1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,90600,,,CZ-20,Beroun Mestska Hora,tx,49.96,14.06,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2435,E2,,90600,,,CZ-20,Beroun Mestska Hora,tx,49.96,14.06,0.1,,,,3,cz-ctu,2026-12-28
+cz-s3bwx,27EE,E2,,90600,,,CZ-42,Chomutov-Vodarna,tx,50.47,13.38,3.981,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,90600,,,CZ-80,Opava Mesto,tx,49.93,17.90,0.251,,,,3,cz-ctu,2026-12-28
+cz-xpfm3,2AA1,E2,,90600,,,CZ-72,Hostyn,tx,49.38,17.70,1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,90700,,,CZ-63,Jihlava,tx,49.22,15.34,19.95,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,90700,,,CZ-51,Liberec-Vysina I,tx,50.78,15.09,0.501,,,,3,cz-ctu,2026-12-28
+cz-phgzm,2442,E2,,90700,,,CZ-10,Praha Strahov I,tx,50.08,14.39,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,90700,,,CZ-80,Frydek Mistek 1,tx,49.69,18.36,0.05,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,25F8,E2,,90700,,,CZ-80,Frydek Mistek 1,tx,49.69,18.36,0.05,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,27A0,E2,,90700,,,CZ-51,Liberec-Vysina I,tx,50.78,15.09,0.501,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,90800,,,CZ-80,Rymarov,tx,49.95,17.26,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,90800,,,CZ-32,Domazlice Vavrinec,tx,49.42,12.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,90800,,,CZ-53,Svitavy Opatov,tx,49.82,16.51,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,90800,,,CZ-32,Domazlice Vavrinec,tx,49.42,12.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,90800,,,CZ-53,Svitavy Opatov,tx,49.82,16.51,0.199,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,90900,,,CZ-42,Usti Nad Labem,tx,50.67,14.23,100,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,90900,,,CZ-71,Mohelnice 2,tx,49.78,16.89,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,90900,,,CZ-64,Znojmo,tx,48.89,16.10,0.501,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2737,E2,,90900,,,CZ-71,Mohelnice 2,tx,49.78,16.89,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,90900,,,CZ-64,Znojmo,tx,48.89,16.10,0.501,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,91000,,,CZ-41,Marianske Lazne I,tx,49.95,12.71,0.099,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,91000,,,CZ-80,Ostrava,tx,49.86,18.21,70.79,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,91000,,,CZ-20,Vlasim,tx,49.70,14.90,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,91000,,,CZ-64,Brno Nebovid,tx,49.13,16.54,0.501,,,,3,cz-ctu,2026-12-28
+cz-sk2t3,2608,E2,,91000,,,CZ-32,Plzen-Kosutka,tx,49.78,13.35,1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2905,E2,,91000,,,CZ-80,Ostrava,tx,49.86,18.21,70.79,,,,3,cz-ctu,2026-12-28
+cz-602bc,2D04,E2,,91000,,,CZ-41,Marianske Lazne I,tx,49.95,12.71,0.099,,,,3,cz-ctu,2026-12-28
+cz-wp10x,2E0B,E2,,91000,,,CZ-41,Karlovy Vary,tx,50.23,12.89,1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,91100,,,CZ-31,C.Budejovice,tx,48.87,14.28,77.62,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,91100,,,CZ-53,Hodesovice,tx,50.14,15.90,1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,91100,,,CZ-64,Vyskov,tx,49.23,17.03,0.199,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,91100,,,CZ-72,Valas. Klobouky 2,tx,49.15,18.01,0.151,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,91200,,,CZ-10,Praha-Petrin,tx,50.08,14.39,2.818,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,91200,,,CZ-72,Uh Hradiste Jalubi,tx,49.09,17.43,0.199,,,,3,cz-ctu,2026-12-28
+cz-mva7d,2A2A,E2,,91200,,,CZ-63,Velke Mezirici 9,tx,49.36,15.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2B53,E2,,91200,,,CZ-72,Uh Hradiste Jalubi,tx,49.09,17.43,0.199,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,91300,,,CZ-80,Jesenik,tx,50.08,17.23,19.95,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,91300,,,CZ-51,Liberec Vratislavice,tx,50.76,15.08,0.501,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,91400,,,CZ-32,Plzen,tx,50.00,13.08,72.44,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,91400,,,CZ-20,Kolin,tx,50.02,15.20,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,91400,,,CZ-63,Havlickuv Brod 3,tx,49.56,15.63,0.151,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,91400,,,CZ-64,Rosice,tx,49.19,16.43,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,91400,,,CZ-52,Trutnov 2,tx,50.52,15.83,0.151,,,,3,cz-ctu,2026-12-28
+cz-wt8wq,24A6,E2,,91400,,,CZ-64,Hodonin Mesto,tx,48.85,17.12,0.501,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,91400,,,CZ-20,Kolin,tx,50.02,15.20,0.1,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,91500,,,CZ-64,Blansko 2,tx,49.34,16.64,0.1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,91600,,,CZ-20,Pribram Mesto,tx,49.67,13.98,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,91600,,,CZ-63,Velke Mezirici,tx,49.36,16.03,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,91600,,,CZ-42,Decin - Decinsky Snez,tx,50.79,14.11,1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,91600,,,CZ-53,Pardubice-Tkb,tx,50.13,15.79,5.011,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,91600,,,CZ-80,Novy Jicin Silo,tx,49.60,18.01,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,91600,,,CZ-31,C Budejovice V,tx,48.97,14.47,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2605,E2,,91600,,,CZ-20,Pribram Mesto,tx,49.67,13.98,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,273C,E2,,91600,,,CZ-42,Decin - Decinsky Snez,tx,50.79,14.11,1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2837,E2,,91600,,,CZ-63,Velke Mezirici,tx,49.36,16.03,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,91600,,,CZ-53,Pardubice-Tkb,tx,50.13,15.79,5.011,,,,3,cz-ctu,2026-12-28
+cz-rsjwb,,,,91700,,,CZ-20,Benesov,tx,49.76,14.68,0.199,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,91700,,,CZ-20,Mlada Boleslav 2,tx,50.41,14.89,0.199,,,,3,cz-ctu,2026-12-28
+cz-rsjwb,2430,E2,,91700,,,CZ-31,Sezimovo Usti,tx,49.38,14.70,0.199,,,,3,cz-ctu,2026-12-28
+cz-phgzm,2442,E2,,91700,,,CZ-63,Jihlava Centrum,tx,49.40,15.58,0.05,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2480,E2,,91700,,,CZ-20,Mlada Boleslav 2,tx,50.41,14.89,0.199,,,,3,cz-ctu,2026-12-28
+cz-s3bwx,27EE,E2,,91700,,,CZ-20,Melnik,tx,50.34,14.50,0.199,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,91700,,,CZ-64,Hustopece U Brna,tx,48.94,16.74,0.158,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,91700,,,CZ-71,Jesenik Mesto 2,tx,50.22,17.18,0.1,,,,3,cz-ctu,2026-12-28
+cz-2g0r5,2BC1,E2,,91700,,,CZ-72,Zlin Mladcova,tx,49.24,17.65,5.011,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,91800,,,CZ-20,Rakovnik,tx,50.11,13.73,0.151,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,91800,,,CZ-53,Svitavy Opatov,tx,49.82,16.51,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,91800,,,CZ-63,Trebic Komin,tx,49.21,15.86,0.301,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,91800,,,CZ-41,Cheb 1,tx,50.09,12.38,0.05,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,91800,,,CZ-41,Karlovy Vary - Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,91800,,,CZ-32,Kasperske Hory,tx,49.14,13.65,0.501,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,91800,,,CZ-32,Plzen Doubravka,tx,49.75,13.38,0.199,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,91800,,,CZ-80,Ostrava Mesto,tx,49.83,18.28,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2435,E2,,91800,,,CZ-20,Rakovnik,tx,50.11,13.73,0.151,,,,3,cz-ctu,2026-12-28
+cz-wt8wq,24A6,E2,,91800,,,CZ-64,Kyjov,tx,49.02,17.13,0.1,,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,91800,,,CZ-80,Bruntal Mesto,tx,50.00,17.47,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2637,E2,,91800,,,CZ-53,Svitavy Opatov,tx,49.82,16.51,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2653,E2,,91800,,,CZ-41,Cheb 1,tx,50.09,12.38,0.05,,,,3,cz-ctu,2026-12-28
+cz-a098v,2653,E2,,91800,,,CZ-41,Karlovy Vary - Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2653,E2,,91800,,,CZ-32,Kasperske Hory,tx,49.14,13.65,0.501,,,,3,cz-ctu,2026-12-28
+cz-a098v,2653,E2,,91800,,,CZ-32,Plzen Doubravka,tx,49.75,13.38,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2837,E2,,91800,,,CZ-63,Trebic Komin,tx,49.21,15.86,0.301,,,,3,cz-ctu,2026-12-28
+cz-k59gy,2039,E2,,91900,,,CZ-10,Praha Petrin,tx,50.08,14.38,1.995,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,91900,,,CZ-72,Valas Klobouky 2,tx,49.16,18.01,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,91900,,,CZ-63,Zdar Nad Sazavou 1,tx,49.55,15.95,0.1,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,91900,,,CZ-64,Boskovice-Habri,tx,49.50,16.63,0.301,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,91900,,,CZ-64,Vyskov,tx,49.27,17.02,0.05,,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,91900,,,CZ-71,Zabreh,tx,49.86,16.86,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2837,E2,,91900,,,CZ-63,Zdar Nad Sazavou 1,tx,49.55,15.95,0.1,,,,3,cz-ctu,2026-12-28
+cz-mmhy7,290D,E2,,91900,,,CZ-80,Hradec Nad Moravici,tx,49.86,17.88,0.05,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,91900,,,CZ-71,Hranice,tx,49.54,17.75,0.099,,,,3,cz-ctu,2026-12-28
+cz-gqjjt,2017,E2,,92000,,,CZ-71,Olomouc Slavonin 2,tx,49.58,17.23,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,92000,,,CZ-42,Most-Spicak,tx,50.51,13.64,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,92000,,,CZ-31,Jindrichuv Hradec 1,tx,49.16,14.94,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,92000,,,CZ-42,Decin Mesto 2,tx,50.77,14.19,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,92000,,,CZ-31,Jindrichuv Hradec 1,tx,49.16,14.94,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2735,E2,,92000,,,CZ-42,Most-Spicak,tx,50.51,13.64,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2753,E2,,92000,,,CZ-42,Decin Mesto 2,tx,50.77,14.19,0.1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,92100,,,CZ-51,Liberec Mesto I,tx,50.77,15.05,0.199,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,92100,,,CZ-52,Trutnov,tx,50.65,15.74,10.96,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,92100,,,CZ-80,Trinec,tx,49.63,18.63,1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,92100,,,CZ-72,Vsetin,tx,49.33,17.99,0.079,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,92100,,,CZ-31,Tabor I,tx,49.41,14.67,0.099,,,,3,cz-ctu,2026-12-28
+cz-a098v,2553,E2,,92100,,,CZ-31,Tabor I,tx,49.41,14.67,0.099,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,92100,,,CZ-72,Uhersky Brod Silo,tx,49.02,17.63,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2037,E2,,92200,,,CZ-20,Pribram Mesto,tx,49.68,13.98,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,92200,,,CZ-32,Plzen Centrum,tx,49.75,13.38,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,92200,,,CZ-41,Karlovy Vary I,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,92200,,,CZ-64,Hodonin Doly,tx,48.84,17.13,0.05,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,92200,,,CZ-63,Pelhrimov,tx,49.43,15.21,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,92200,,,CZ-63,Pelhrimov,tx,49.43,15.21,0.1,,,,3,cz-ctu,2026-12-28
+cz-0rzyw,243A,E2,,92200,,,CZ-32,"Horazdovice 92,2",tx,49.33,13.71,0.05,,,,3,cz-ctu,2026-12-28
+cz-0rzyw,243A,E2,,92200,,,CZ-31,Pisek Mesto 3,tx,49.30,14.15,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2535,E2,,92200,,,CZ-41,Karlovy Vary I,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2604,E2,,92200,,,CZ-32,Plzen Centrum,tx,49.75,13.38,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2837,E2,,92200,,,CZ-64,Hodonin Doly,tx,48.84,17.13,0.05,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,92200,,,CZ-64,Rosice,tx,49.19,16.43,0.149,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,92200,,,CZ-63,Velke Mezirici,tx,49.35,16.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,,,,92300,,,CZ-71,Olomouc-Pohorany,tx,49.68,17.39,5.011,,,,3,cz-ctu,2026-12-28
+cz-x4st1,2434,E2,,92300,,,CZ-20,Kladno,tx,50.11,14.10,1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,92400,,,CZ-64,Breclav I,tx,48.76,16.89,0.05,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,92400,,,CZ-42,Teplice Mesto,tx,50.65,13.85,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,92400,,,CZ-20,Sedlec-Prcice,tx,49.54,14.50,0.501,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,92400,,,CZ-42,Rumburk,tx,50.95,14.55,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,92400,,,CZ-63,Trebic,tx,49.21,15.86,0.1,,,,3,cz-ctu,2026-12-28
+cz-bqgpc,2415,E2,,92400,,,CZ-52,Vamberk 2,tx,50.12,16.31,0.05,,,,3,cz-ctu,2026-12-28
+cz-phgzm,2442,E2,,92400,,,CZ-64,Znojmo 4,tx,48.86,16.05,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2660,E2,,92400,,,CZ-20,Sedlec-Prcice,tx,49.54,14.50,0.501,,,,3,cz-ctu,2026-12-28
+cz-a098v,2753,E2,,92400,,,CZ-42,Teplice Mesto,tx,50.65,13.85,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,27A0,E2,,92400,,,CZ-42,Rumburk,tx,50.95,14.55,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2837,E2,,92400,,,CZ-64,Breclav I,tx,48.76,16.89,0.05,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,92400,,,CZ-63,Trebic,tx,49.21,15.86,0.1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,92500,,,CZ-80,Valasske Mezirici,tx,49.49,18.22,7.244,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,92500,,,CZ-41,Marianske Lazne Dylen,tx,49.97,12.50,5.011,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,92500,,,CZ-20,Kutna Hora Nemocnice,tx,49.95,15.25,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,92500,,,CZ-63,Jihlava Holy Vrch,tx,49.36,15.62,0.251,,,,3,cz-ctu,2026-12-28
+cz-phgzm,2442,E2,,92500,,,CZ-31,Cesky Krumlov 4,tx,48.82,14.33,0.05,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,92500,,,CZ-41,Marianske Lazne Dylen,tx,49.97,12.50,5.011,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,92500,,,CZ-20,Kutna Hora Nemocnice,tx,49.95,15.25,0.1,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,92600,,,CZ-53,Pardubice Mesto,tx,50.05,15.77,0.061,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,92600,,,CZ-31,Pisek 3,tx,49.30,14.13,0.199,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,92600,,,CZ-64,Brno - Mesto - Hady,tx,49.22,16.67,5.754,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,92600,,,CZ-10,Praha - Mesto,tx,50.08,14.45,5.011,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,92600,,,CZ-72,Uherske Hradiste 6,tx,49.07,17.47,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,25A0,E2,,92600,,,CZ-31,Pisek 3,tx,49.30,14.13,0.199,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2E80,E2,,92600,,,CZ-53,Pardubice Mesto,tx,50.05,15.77,0.061,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2037,E2,,92700,,,CZ-32,Rokycany I,tx,49.74,13.61,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,92700,,,CZ-42,Decin Mesto 2,tx,50.77,14.19,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,92700,,,CZ-51,Jablonec Nad Nisou 6,tx,50.73,15.15,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,92700,,,CZ-20,Krivsoudov,tx,49.64,15.11,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,92700,,,CZ-72,Zlin Priluky,tx,49.23,17.71,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,92700,,,CZ-20,Krivsoudov,tx,49.64,15.11,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,92700,,,CZ-51,Ceska Lipa Vodarna,tx,50.70,14.55,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,26F8,E2,,92700,,,CZ-51,Ceska Lipa Vodarna,tx,50.70,14.55,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2704,E2,,92700,,,CZ-42,Decin Mesto 2,tx,50.77,14.19,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2735,E2,,92700,,,CZ-51,Jablonec Nad Nisou 6,tx,50.73,15.15,0.1,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,,,,92800,,,CZ-80,Ostrava-Dobroslavice,tx,49.87,18.14,5.011,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,92800,,,CZ-64,Hodonin Doly,tx,48.84,17.13,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,92800,,,CZ-31,Prachatice 1,tx,49.02,14.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,92800,,,CZ-64,Znojmo 4,tx,48.86,16.04,0.199,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,92800,,,CZ-52,Nachod,tx,50.40,16.19,1,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,92800,,,CZ-42,Litomerice,tx,50.52,14.14,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,253C,E2,,92800,,,CZ-31,Prachatice 1,tx,49.02,14.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,92800,,,CZ-64,Hodonin Doly,tx,48.84,17.13,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,92800,,,CZ-64,Znojmo 4,tx,48.86,16.04,0.199,,,,3,cz-ctu,2026-12-28
+cz-tfvwx,2B07,E2,,92800,,,CZ-71,Olomouc-Radikov,tx,49.64,17.37,0.794,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2B80,E2,,92800,,,CZ-52,Nachod,tx,50.40,16.19,1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,92900,,,CZ-63,Velke Mezirici 3,tx,49.36,16.02,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,92900,,,CZ-53,Svitavy Komin,tx,49.76,16.47,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,92900,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.98,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,92900,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,0.501,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,92900,,,CZ-20,Mlada Boleslav-Doubek,tx,50.39,14.94,1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,92900,,,CZ-31,Cesky Krumlov 2,tx,48.81,14.33,0.199,,,,3,cz-ctu,2026-12-28
+cz-83qge,2452,E2,,92900,,,CZ-31,Dacice Cerveny Vrch,tx,49.09,15.43,0.316,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,26A0,E2,,92900,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,0.501,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,283C,E2,,92900,,,CZ-53,Svitavy Komin,tx,49.76,16.47,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,28A0,E2,,92900,,,CZ-20,Mlada Boleslav-Doubek,tx,50.39,14.94,1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2B53,E2,,92900,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.98,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2D04,E2,,92900,,,CZ-63,Velke Mezirici 3,tx,49.36,16.02,0.199,,,,3,cz-ctu,2026-12-28
+cz-brr4v,,,,93000,,,CZ-41,Karlovy Vary Mesto,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,93000,,,CZ-72,Uhersky Brod,tx,49.00,17.61,1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,93000,,,CZ-42,Most,tx,50.52,13.62,0.398,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,93100,,,CZ-20,Praha,tx,49.60,14.67,93.33,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,93100,,,CZ-72,Kromeriz 2,tx,49.30,17.42,0.1,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,93100,,,CZ-72,Vsetin,tx,49.33,17.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-63t47,2A0F,E2,,93100,,,CZ-64,Brno - Hady,tx,49.22,16.67,1.995,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2D3C,E2,,93100,,,CZ-72,Kromeriz 2,tx,49.30,17.42,0.1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,93200,,,CZ-80,Jablunkov,tx,49.60,18.77,0.099,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,93200,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,1,,,,3,cz-ctu,2026-12-28
+cz-wt8wq,24A6,E2,,93200,,,CZ-64,Breclav Mesto 2,tx,48.76,16.89,0.1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2905,E2,,93200,,,CZ-80,Jablunkov,tx,49.60,18.77,0.099,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,93200,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,1,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,93300,,,CZ-80,Jesenik,tx,50.08,17.23,19.95,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,93300,,,CZ-32,Plzen - Mesto,tx,49.82,13.67,10,,,,3,cz-ctu,2026-12-28
+cz-ja6pj,2CFF,E2,,93300,,,CZ-51,Liberec Vodarna,tx,50.78,15.09,0.501,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,93400,,,CZ-63,Jihlava,tx,49.22,15.34,19.95,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,93400,,,CZ-52,Trutnov Porici,tx,50.57,15.95,0.1,,,,3,cz-ctu,2026-12-28
+cz-wb671,243B,E2,,93400,,,CZ-41,Karlovy Vary I,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2D05,E2,,93400,,,CZ-63,Jihlava,tx,49.22,15.34,19.95,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,93500,,,CZ-42,Usti Nad Labem,tx,50.67,14.23,100,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,93500,,,CZ-32,Klatovy Centrum,tx,49.40,13.29,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,93500,,,CZ-53,Litomysl,tx,49.89,16.28,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,93500,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,93500,,,CZ-72,Vsetin,tx,49.33,17.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2705,E2,,93500,,,CZ-42,Usti Nad Labem,tx,50.67,14.23,100,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,93600,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-z4paa,2550,E2,,93600,,,CZ-31,Pisek I,tx,49.36,14.07,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,26A0,E2,,93600,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-63t47,2A0F,E2,,93600,,,CZ-64,Hodonin,tx,49.02,17.06,9.12,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,93700,,,CZ-80,Ostrava,tx,49.86,18.21,39.81,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,93700,,,CZ-63,Velka Bites Cikov,tx,49.26,16.14,0.1,,,,3,cz-ctu,2026-12-28
+cz-6j98e,2432,E2,,93700,,,CZ-10,Praha - Mesto,tx,50.08,14.45,5.011,,,,3,cz-ctu,2026-12-28
+cz-kyt6f,280C,E2,,93700,,,CZ-64,Velke Opatovice,tx,49.62,16.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,293C,E2,,93700,,,CZ-80,Ostrava,tx,49.86,18.21,39.81,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,93800,,,CZ-41,Karlovy Vary,tx,50.21,12.79,1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,93800,,,CZ-32,Susice 2,tx,49.24,13.49,0.099,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,93800,,,CZ-71,Olomouc Mesto 2,tx,49.59,17.28,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,93800,,,CZ-64,Znojmo Deblinek,tx,48.89,16.10,0.251,,,,3,cz-ctu,2026-12-28
+cz-9r299,2605,E2,,93800,,,CZ-32,Susice 2,tx,49.24,13.49,0.099,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,93800,,,CZ-72,Luhacovice,tx,49.10,17.75,0.151,,,,3,cz-ctu,2026-12-28
+cz-602bc,2D04,E2,,93800,,,CZ-41,Karlovy Vary,tx,50.21,12.79,1,,,,3,cz-ctu,2026-12-28
+cz-zgqch,210E,E2,,93900,,,CZ-72,Zlin Mladcova,tx,49.24,17.65,0.501,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,93900,,,CZ-53,Pardubice,tx,49.82,15.74,100,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,93900,,,CZ-42,Usti Nad Labem Klise,tx,50.68,14.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,283C,E2,,93900,,,CZ-53,Pardubice,tx,49.82,15.74,100,,,,3,cz-ctu,2026-12-28
+cz-brr4v,,,,94000,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,10,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,94100,,,CZ-31,C.Budejovice,tx,48.87,14.28,61.66,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,94100,,,CZ-80,Valasske Mezirici,tx,49.49,18.22,10,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,94100,,,CZ-10,Praha Michle,tx,50.05,14.47,0.05,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,94100,,,CZ-51,Liberec Mesto I,tx,50.77,15.05,0.199,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,94100,,,CZ-41,Cheb 2,tx,50.08,12.38,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2435,E2,,94100,,,CZ-10,Praha Michle,tx,50.05,14.47,0.05,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,94100,,,CZ-64,Horni Herspice,tx,49.16,16.61,0.05,,,,3,cz-ctu,2026-12-28
+cz-9r299,2505,E2,,94100,,,CZ-31,C.Budejovice,tx,48.87,14.28,61.66,,,,3,cz-ctu,2026-12-28
+cz-9r299,2905,E2,,94100,,,CZ-80,Valasske Mezirici,tx,49.49,18.22,10,,,,3,cz-ctu,2026-12-28
+cz-2j6jg,2311,E2,,94200,,,CZ-52,Jicin Silo,tx,50.42,15.37,0.199,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,94200,,,CZ-42,Chomutov,tx,50.55,13.46,10,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,94200,,,CZ-71,Javornik,tx,50.40,17.01,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,94200,,,CZ-64,Boskovice 1,tx,49.50,16.63,0.301,,,,3,cz-ctu,2026-12-28
+cz-2j6jg,2411,E2,,94200,,,CZ-52,Jicin Silo,tx,50.42,15.37,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,94200,,,CZ-72,Uhersky Brod-Vodarna,tx,49.01,17.62,0.1,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,94200,,,CZ-64,Javurek,tx,49.25,16.36,0.05,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,94200,,,CZ-64,Krepice,tx,49.00,16.73,0.05,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,94200,,,CZ-64,Mikulov,tx,48.81,16.62,0.05,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,94200,,,CZ-64,Boskovice 1,tx,49.50,16.63,0.301,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,94300,,,CZ-41,Sokolov Na Ovcarne,tx,50.18,12.66,0.398,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,94300,,,CZ-72,Zlin 3,tx,49.23,17.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-mva7d,2A2A,E2,,94300,,,CZ-63,Jihlava Mesto,tx,49.47,15.45,10,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2B3C,E2,,94300,,,CZ-72,Zlin 3,tx,49.23,17.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,94400,,,CZ-71,Libina,tx,49.84,17.05,0.501,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,94400,,,CZ-20,Pribram Mesto 2,tx,49.69,14.01,0.05,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,94400,,,CZ-64,Vyskov,tx,49.23,17.03,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,94400,,,CZ-20,Mlada Boleslav 1,tx,50.44,14.93,0.099,,,,3,cz-ctu,2026-12-28
+cz-cst10,2435,E2,,94400,,,CZ-20,Pribram Mesto 2,tx,49.69,14.01,0.05,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2837,E2,,94400,,,CZ-64,Vyskov,tx,49.23,17.03,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2B35,E2,,94400,,,CZ-71,Libina,tx,49.84,17.05,0.501,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,94500,,,CZ-53,Pardubice Polabiny,tx,50.05,15.76,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,94500,,,CZ-52,Trutnov - Sibenicni V.,tx,50.56,15.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,94500,,,CZ-42,Usti N/Labem-Kockov,tx,50.68,14.04,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,94500,,,CZ-51,Jablonec Nad Nisou 2,tx,50.75,15.15,0.05,,,,3,cz-ctu,2026-12-28
+cz-wb671,243B,E2,,94500,,,CZ-32,Plzen Centrum,tx,49.75,13.38,0.199,,,,3,cz-ctu,2026-12-28
+cz-j7yxq,24B2,E2,,94500,,,CZ-31,Sezimovo Usti,tx,49.38,14.70,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2637,E2,,94500,,,CZ-52,Trutnov - Sibenicni V.,tx,50.56,15.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,273C,E2,,94500,,,CZ-42,Usti N/Labem-Kockov,tx,50.68,14.04,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2835,E2,,94500,,,CZ-53,Pardubice Polabiny,tx,50.05,15.76,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,94600,,,CZ-64,Blansko 2,tx,49.34,16.64,0.199,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,94600,,,CZ-10,Praha - Mesto,tx,50.08,14.45,5.011,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,94600,,,CZ-80,Bruntal Mesto,tx,50.00,17.47,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,94600,,,CZ-71,Slavic,tx,49.55,17.65,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,94600,,,CZ-31,Strakonice 3,tx,49.27,13.90,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,94600,,,CZ-64,Breclav I,tx,48.76,16.89,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,94600,,,CZ-31,Strakonice 3,tx,49.27,13.90,0.1,,,,3,cz-ctu,2026-12-28
+cz-z4paa,2550,E2,,94600,,,CZ-31,Jindrichuv Hradec,tx,49.13,15.00,0.05,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2737,E2,,94600,,,CZ-80,Bruntal Mesto,tx,50.00,17.47,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2737,E2,,94600,,,CZ-71,Slavic,tx,49.55,17.65,0.199,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,94600,,,CZ-64,Oslavany,tx,49.12,16.33,0.151,,,,3,cz-ctu,2026-12-28
+cz-602bc,2A04,E2,,94600,,,CZ-64,Blansko 2,tx,49.34,16.64,0.199,,,,3,cz-ctu,2026-12-28
+cz-96ta1,210E,E2,,94700,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,94700,,,CZ-31,C Budejovice Hotel,tx,48.98,14.47,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,94700,,,CZ-80,Ostrava,tx,49.87,18.14,1,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,94700,,,CZ-52,Broumov,tx,50.59,16.33,0.099,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2382,E2,,94700,,,CZ-52,Rychnov Nad Kneznou,tx,50.10,16.35,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,94700,,,CZ-31,C Budejovice Hotel,tx,48.98,14.47,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2737,E2,,94700,,,CZ-80,Ostrava,tx,49.87,18.14,1,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,94700,,,CZ-63,Merin,tx,49.40,15.90,0.05,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2B80,E2,,94700,,,CZ-52,Broumov,tx,50.59,16.33,0.099,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2D82,E2,,94700,,,CZ-52,Rychnov Nad Kneznou,tx,50.10,16.35,0.199,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,94800,,,CZ-72,Zlin,tx,49.21,17.65,5.495,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,94800,,,CZ-42,Decin - Mesto,tx,50.76,14.21,0.5,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,94800,,,CZ-63,Zdar Nad Sazavou 1,tx,49.55,15.95,0.251,,,,3,cz-ctu,2026-12-28
+cz-rsjwb,2430,E2,,94800,,,CZ-20,Mlada Boleslav Bradlec,tx,50.45,14.92,0.199,,,,3,cz-ctu,2026-12-28
+cz-x4st1,2434,E2,,94800,,,CZ-42,Louny,tx,50.38,13.79,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,273C,E2,,94800,,,CZ-42,Decin - Mesto,tx,50.76,14.21,0.5,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,94800,,,CZ-63,Zdar Nad Sazavou 1,tx,49.55,15.95,0.251,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,94900,,,CZ-41,Cheb - Spitalsky Vrch,tx,50.09,12.36,0.099,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,94900,,,CZ-64,Znojmo 2,tx,48.85,16.04,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,94900,,,CZ-80,Opava Chlebicov,tx,49.93,17.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,94900,,,CZ-32,Plzen Doubravka I,tx,49.72,13.37,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,94900,,,CZ-52,Hradec Kralove M,tx,50.24,15.81,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2737,E2,,94900,,,CZ-80,Opava Chlebicov,tx,49.93,17.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2A05,E2,,94900,,,CZ-64,Znojmo 2,tx,48.85,16.04,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2D04,E2,,94900,,,CZ-41,Cheb - Spitalsky Vrch,tx,50.09,12.36,0.099,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,95000,,,CZ-71,Jesenik Mesto,tx,50.24,17.19,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,95000,,,CZ-20,Praha,tx,49.60,14.67,93.33,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,243C,E2,,95000,,,CZ-20,Praha,tx,49.60,14.67,93.33,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,95100,,,CZ-64,Brno,tx,49.37,16.82,83.18,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,95100,,,CZ-52,Dvur Kralove,tx,50.45,15.70,0.1,,,,3,cz-ctu,2026-12-28
+cz-phgzm,2442,E2,,95100,,,CZ-51,Liberec Mesto Iii,tx,50.77,15.07,0.05,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,95100,,,CZ-41,Karlovy Vary Mesto 2,tx,50.24,12.83,0.199,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,25F8,E2,,95100,,,CZ-41,Karlovy Vary Mesto 2,tx,50.24,12.83,0.199,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2880,E2,,95100,,,CZ-52,Dvur Kralove,tx,50.45,15.70,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,95200,,,CZ-42,Usti N/L-Vysoky Ostry,tx,50.64,14.08,5.011,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,95200,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2653,E2,,95200,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2735,E2,,95200,,,CZ-42,Usti N/L-Vysoky Ostry,tx,50.64,14.08,5.011,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,95300,,,CZ-31,Strakonice 2,tx,49.27,13.90,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,95300,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.99,0.158,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,95300,,,CZ-10,Praha Petrin,tx,50.08,14.47,2.511,,,,3,cz-ctu,2026-12-28
+cz-602bc,2504,E2,,95300,,,CZ-31,Strakonice 2,tx,49.27,13.90,0.1,,,,3,cz-ctu,2026-12-28
+cz-wn42x,280A,E2,,95300,,,CZ-52,Hradec Kralove Ckd,tx,50.24,15.79,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2B3C,E2,,95300,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.99,0.158,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,95400,,,CZ-80,Frydek Mistek,tx,49.68,18.34,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,95400,,,CZ-71,Prerov,tx,49.46,17.44,0.1,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,95400,,,CZ-64,Hodonin Mesto 2,tx,48.86,17.11,0.1,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,95400,,,CZ-63,Jihlava,tx,49.22,15.34,19.95,,,,3,cz-ctu,2026-12-28
+cz-602bc,2B04,E2,,95400,,,CZ-80,Frydek Mistek,tx,49.68,18.34,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2D3C,E2,,95400,,,CZ-71,Prerov,tx,49.46,17.44,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,95500,,,CZ-72,Zlin-Priluky,tx,49.23,17.71,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,95500,,,CZ-51,Liberec-Javornik,tx,50.69,15.08,0.199,,,,3,cz-ctu,2026-12-28
+cz-bqgpc,2415,E2,,95500,,,CZ-53,Usti Nad Orlici,tx,49.96,16.37,0.1,,,,3,cz-ctu,2026-12-28
+cz-j7yxq,24B2,E2,,95500,,,CZ-31,C Budejovice V,tx,49.00,14.48,0.079,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2537,E2,,95500,,,CZ-51,Liberec-Javornik,tx,50.69,15.08,0.199,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,95500,,,CZ-64,Brno Barvicova,tx,49.20,16.57,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2C04,E2,,95500,,,CZ-72,Zlin-Priluky,tx,49.23,17.71,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2037,E2,,95600,,,CZ-72,Uhersky Brod Vodarna,tx,49.01,17.62,0.1,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,95600,,,CZ-32,Plzen,tx,50.00,13.08,89.12,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,95600,,,CZ-64,Znojmo,tx,48.89,16.10,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,95600,,,CZ-64,Boskovice,tx,49.50,16.63,0.099,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,95600,,,CZ-72,Vsetin Skyvarka,tx,49.33,18.02,0.099,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,239F,E2,,95600,,,CZ-71,Olomouc-Centrum,tx,49.59,17.24,0.251,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,95600,,,CZ-64,Znojmo,tx,48.89,16.10,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,95600,,,CZ-64,Boskovice,tx,49.50,16.63,0.099,,,,3,cz-ctu,2026-12-28
+cz-a098v,2B53,E2,,95600,,,CZ-72,Vsetin Skyvarka,tx,49.33,18.02,0.099,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,2B9F,E2,,95600,,,CZ-71,Olomouc-Centrum,tx,49.59,17.24,0.251,,,,3,cz-ctu,2026-12-28
+cz-2j6jg,2311,E2,,95700,,,CZ-10,Praha Pankrac,tx,50.05,14.44,0.794,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,95700,,,CZ-52,Hradec Kralove Hotel,tx,50.24,15.81,0.151,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,95700,,,CZ-31,Strakonice Mesto 1,tx,49.26,13.92,0.1,,,,3,cz-ctu,2026-12-28
+cz-2j6jg,2511,E2,,95700,,,CZ-10,Praha Pankrac,tx,50.05,14.44,0.794,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2637,E2,,95700,,,CZ-52,Hradec Kralove Hotel,tx,50.24,15.81,0.151,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,95800,,,CZ-72,Uherske Hradiste,tx,49.07,17.41,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,95800,,,CZ-20,Benesov Mesto 3,tx,49.78,14.69,0.05,,,,3,cz-ctu,2026-12-28
+cz-sk2t3,2608,E2,,95800,,,CZ-32,Zelezna Ruda,tx,49.18,13.25,0.199,,,,3,cz-ctu,2026-12-28
+cz-s3bwx,27EE,E2,,95800,,,CZ-42,Most-Mesto,tx,50.52,13.63,0.501,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,95800,,,CZ-71,Sumperk Haj,tx,49.95,16.97,0.151,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,95800,,,CZ-64,Vyskov 3,tx,49.27,17.02,0.151,,,,3,cz-ctu,2026-12-28
+cz-mva7d,2A2A,E2,,95800,,,CZ-63,Trebic-Konesin,tx,49.21,16.03,1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2C04,E2,,95800,,,CZ-72,Uherske Hradiste,tx,49.07,17.41,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,95800,,,CZ-20,Benesov Mesto 3,tx,49.78,14.69,0.05,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,95900,,,CZ-51,Liberec,tx,50.73,14.98,19.95,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,239F,E2,,95900,,,CZ-80,Novy Jicin,tx,49.59,18.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,95900,,,CZ-64,Brno Barvicova,tx,49.20,16.57,0.05,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,95900,,,CZ-80,Bruntal,tx,50.00,17.47,0.1,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,2C9F,E2,,95900,,,CZ-80,Novy Jicin,tx,49.59,18.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,96000,,,CZ-71,Olomouc - Mesto,tx,49.58,17.23,0.501,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,96000,,,CZ-63,Zdar Nad Sazavou 1,tx,49.55,15.95,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,96000,,,CZ-80,Trinec I,tx,49.67,18.68,0.199,,,,3,cz-ctu,2026-12-28
+cz-dwq1j,24F8,E2,,96000,,,CZ-80,Opava Mesto,tx,49.93,17.90,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2B35,E2,,96000,,,CZ-71,Olomouc - Mesto,tx,49.58,17.23,0.501,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,96100,,,CZ-31,C.Budejovice - Kluk,tx,48.93,14.32,39.81,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,96100,,,CZ-52,Pec P Snez Horizont,tx,50.70,15.74,0.05,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,96100,,,CZ-71,Slavic,tx,49.55,17.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,96100,,,CZ-64,Holubice,tx,49.18,16.81,0.05,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,283C,E2,,96100,,,CZ-52,Pec P Snez Horizont,tx,50.70,15.74,0.05,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,96100,,,CZ-72,Vsetin 2,tx,49.33,18.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,96200,,,CZ-10,Praha-Bohnice,tx,50.13,14.42,1,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,96200,,,CZ-52,Hradec Kralove I,tx,50.22,15.82,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,96200,,,CZ-71,Mohelnice 2,tx,49.78,16.89,0.199,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,96200,,,CZ-64,Znojmo Mesto,tx,48.85,16.06,0.309,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,96200,,,CZ-32,Tachov,tx,49.75,12.80,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2AA0,E2,,96200,,,CZ-71,Mohelnice 2,tx,49.78,16.89,0.199,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,96200,,,CZ-64,Boskovice,tx,49.50,16.63,0.299,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,96200,,,CZ-80,Rymarov 2,tx,49.93,17.27,0.05,,,,3,cz-ctu,2026-12-28
+cz-2g0r5,2BC1,E2,,96200,,,CZ-72,Uhersky Brod,tx,49.00,17.61,1,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2D80,E2,,96200,,,CZ-52,Hradec Kralove I,tx,50.22,15.82,0.199,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,96300,,,CZ-64,Breclav,tx,48.76,16.89,0.199,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,96300,,,CZ-42,Chomutov,tx,50.55,13.46,10,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,96300,,,CZ-41,As Mesto Ii,tx,50.21,12.20,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,96300,,,CZ-32,Plzen Stadion,tx,49.75,13.38,0.199,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,96300,,,CZ-20,Krivsoudov,tx,49.64,15.11,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,96300,,,CZ-52,Trutnov I,tx,50.56,15.90,0.149,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,96300,,,CZ-53,Svitavy Komin,tx,49.76,16.47,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,263C,E2,,96300,,,CZ-32,Plzen Stadion,tx,49.75,13.38,0.199,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,96300,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,96300,,,CZ-52,Trutnov I,tx,50.56,15.90,0.149,,,,3,cz-ctu,2026-12-28
+cz-brr4v,,,,96400,,,CZ-20,Pribram Mesto,tx,49.68,13.98,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,96400,,,CZ-51,Liberec-Vysina I,tx,50.78,15.09,0.501,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,96400,,,CZ-64,Brno Mesto 2,tx,49.22,16.63,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,96400,,,CZ-52,Jicin Silo,tx,50.44,15.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,96400,,,CZ-64,Vyskov 2,tx,49.27,17.01,0.181,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,239F,E2,,96400,,,CZ-80,Ostrava,tx,49.86,18.21,3.467,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,96400,,,CZ-63,Velka Bites Cikov,tx,49.26,16.14,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2537,E2,,96400,,,CZ-52,Jicin Silo,tx,50.44,15.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,96400,,,CZ-72,Kromeriz,tx,49.31,17.40,0.158,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,299F,E2,,96400,,,CZ-80,Ostrava,tx,49.86,18.21,3.467,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,96400,,,CZ-63,Velka Bites Cikov,tx,49.26,16.14,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2A35,E2,,96400,,,CZ-64,Brno Mesto 2,tx,49.22,16.63,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,96400,,,CZ-64,Vyskov 2,tx,49.27,17.01,0.181,,,,3,cz-ctu,2026-12-28
+cz-9r299,2E05,E2,,96400,,,CZ-51,Liberec-Vysina I,tx,50.78,15.09,0.501,,,,3,cz-ctu,2026-12-28
+cz-brr4v,,,,96500,,,CZ-41,Sokolov Ii,tx,50.17,12.68,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,96500,,,CZ-71,Sumperk-Haj,tx,49.89,16.94,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,96500,,,CZ-72,Uherske Hradiste,tx,49.07,17.41,0.05,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,96500,,,CZ-51,Novy Bor,tx,50.76,14.55,0.1,,,,3,cz-ctu,2026-12-28
+cz-s3bwx,27EE,E2,,96500,,,CZ-42,Teplice,tx,50.62,13.82,0.099,,,,3,cz-ctu,2026-12-28
+cz-wn42x,280A,E2,,96500,,,CZ-52,Rychnov Nad Kneznou-Mesto,tx,50.15,16.27,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2AA0,E2,,96500,,,CZ-71,Sumperk-Haj,tx,49.89,16.94,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2BA0,E2,,96500,,,CZ-72,Uherske Hradiste,tx,49.07,17.41,0.05,,,,3,cz-ctu,2026-12-28
+cz-3w4cm,2D09,E2,,96500,,,CZ-63,Bystrice Nad Pernstejnem,tx,49.52,16.27,0.1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,96600,,,CZ-10,Praha - Mesto,tx,50.08,14.45,5.011,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,96600,,,CZ-72,Vsetin,tx,49.33,17.99,0.199,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,96600,,,CZ-41,Marianske Lazne,tx,49.95,12.71,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,96600,,,CZ-64,Boskovice 1,tx,49.50,16.63,0.151,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,96600,,,CZ-31,Pisek 3,tx,49.30,14.13,0.199,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2A60,E2,,96600,,,CZ-41,Marianske Lazne,tx,49.95,12.71,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2C04,E2,,96600,,,CZ-72,Vsetin,tx,49.33,17.99,0.199,,,,3,cz-ctu,2026-12-28
+cz-zgqch,210E,E2,,96700,,,CZ-63,Jihlava Mesto,tx,49.47,15.45,5.011,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,96700,,,CZ-72,Uhersky Brod Mesto,tx,49.03,17.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,96700,,,CZ-42,Decin Letna,tx,50.77,14.18,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,25F8,E2,,96700,,,CZ-42,Decin Letna,tx,50.77,14.18,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2B3C,E2,,96700,,,CZ-72,Uhersky Brod Mesto,tx,49.03,17.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-wp10x,2E0B,E2,,96700,,,CZ-41,As,tx,50.23,12.20,0.199,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,96800,,,CZ-80,Valasske Mezirici,tx,49.49,18.22,7.244,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,96800,,,CZ-64,Brno Hady,tx,49.13,16.54,1,,,,3,cz-ctu,2026-12-28
+cz-j7yxq,24B2,E2,,96800,,,CZ-31,Hamr Kosky,tx,48.95,14.88,0.1,,,,3,cz-ctu,2026-12-28
+cz-s3bwx,27EE,E2,,96800,,,CZ-42,Louny,tx,50.38,13.79,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2837,E2,,96800,,,CZ-64,Brno Hady,tx,49.13,16.54,1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,96900,,,CZ-53,Pardubice Tkb,tx,50.04,15.77,1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,96900,,,CZ-41,Sokolov Ii,tx,50.17,12.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-5dc5j,2429,E2,,96900,,,CZ-72,Uh Hradiste Jalubi,tx,49.09,17.43,0.1,,,,3,cz-ctu,2026-12-28
+cz-rsjwb,2430,E2,,96900,,,CZ-51,Ceska Lipa-I,tx,50.70,14.55,0.316,,,,3,cz-ctu,2026-12-28
+cz-rsjwb,2430,E2,,96900,,,CZ-42,Usti Nad Labem I,tx,50.67,14.04,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,96900,,,CZ-20,Benesov-Marianovice,tx,49.76,14.68,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,96900,,,CZ-41,Sokolov Ii,tx,50.17,12.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2637,E2,,96900,,,CZ-53,Pardubice Tkb,tx,50.04,15.77,1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,,,,97000,,,CZ-31,Pisek,tx,49.31,14.19,1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2037,E2,,97000,,,CZ-64,Blansko 3,tx,49.37,16.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,97000,,,CZ-64,Blansko 3,tx,49.37,16.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,97000,,,CZ-42,Lovosice,tx,50.51,14.06,0.1,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,97000,,,CZ-20,Beroun Sucha Louka,tx,49.97,14.09,0.1,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,97000,,,CZ-52,Trutnov-Sibenicni V. 2,tx,50.56,15.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,97000,,,CZ-42,Lovosice,tx,50.51,14.06,0.1,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2880,E2,,97000,,,CZ-52,Trutnov-Sibenicni V. 2,tx,50.56,15.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-ja6pj,2CFF,E2,,97000,,,CZ-51,Turnov 1,tx,50.59,15.14,0.125,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,97100,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,97100,,,CZ-32,Plzen Stadion 1,tx,49.75,13.38,0.181,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,97100,,,CZ-51,Liberec Vysina,tx,50.78,15.09,0.501,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,97100,,,CZ-71,Olomouc - Pohorany,tx,49.68,17.39,5.011,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,97100,,,CZ-42,Chomutov Mesto,tx,50.47,13.40,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,97100,,,CZ-42,Decin Mesto 2,tx,50.77,14.19,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,24A0,E2,,97100,,,CZ-42,Chomutov Mesto,tx,50.47,13.40,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,24A0,E2,,97100,,,CZ-42,Decin Mesto 2,tx,50.77,14.19,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2535,E2,,97100,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2535,E2,,97100,,,CZ-32,Plzen Stadion 1,tx,49.75,13.38,0.181,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2537,E2,,97100,,,CZ-51,Liberec Vysina,tx,50.78,15.09,0.501,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2D3C,E2,,97100,,,CZ-71,Olomouc - Pohorany,tx,49.68,17.39,5.011,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,97200,,,CZ-10,Praha-Ladvi,tx,50.14,14.46,1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,97200,,,CZ-31,Tabor Mesto 2,tx,49.41,14.69,0.158,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,97200,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,97200,,,CZ-41,Marianske Lazne Mesto,tx,49.95,12.71,0.199,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,97200,,,CZ-32,Zelezna Ruda,tx,49.18,13.25,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2435,E2,,97200,,,CZ-10,Praha-Ladvi,tx,50.14,14.46,1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,97200,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,97200,,,CZ-41,Marianske Lazne Mesto,tx,49.95,12.71,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2535,E2,,97200,,,CZ-31,Tabor Mesto 2,tx,49.41,14.69,0.158,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2660,E2,,97200,,,CZ-32,Zelezna Ruda,tx,49.18,13.25,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,97300,,,CZ-31,C.Budejovice Iii,tx,48.99,14.50,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,97300,,,CZ-80,Opava Mesto 3,tx,49.95,17.90,0.05,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,97300,,,CZ-71,Slavic,tx,49.55,17.65,0.199,,,,3,cz-ctu,2026-12-28
+cz-0rzyw,243A,E2,,97300,,,CZ-20,Pribram Mesto 3,tx,49.67,13.99,0.05,,,,3,cz-ctu,2026-12-28
+cz-a098v,2553,E2,,97300,,,CZ-31,C.Budejovice Iii,tx,48.99,14.50,0.199,,,,3,cz-ctu,2026-12-28
+cz-63t47,2A0F,E2,,97300,,,CZ-64,Znojmo I,tx,48.88,16.09,3.019,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2AA0,E2,,97300,,,CZ-71,Slavic,tx,49.55,17.65,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2B53,E2,,97300,,,CZ-80,Opava Mesto 3,tx,49.95,17.90,0.05,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,97400,,,CZ-53,Pardubice,tx,49.82,15.74,100,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,97400,,,CZ-80,Trinec-Godula,tx,49.65,18.55,0.398,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,97400,,,CZ-64,Breclav Mesto,tx,48.76,16.89,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,97400,,,CZ-32,Domazlice-Vavrinec,tx,49.42,12.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,97400,,,CZ-42,Teplice I,tx,50.66,13.85,0.1,,,,3,cz-ctu,2026-12-28
+cz-x4st1,2434,E2,,97400,,,CZ-20,Rakovnik Loustin,tx,50.16,13.79,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,24A0,E2,,97400,,,CZ-42,Teplice I,tx,50.66,13.85,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,26A0,E2,,97400,,,CZ-32,Domazlice-Vavrinec,tx,49.42,12.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-b4qmy,2706,E2,,97400,,,CZ-51,Frydlant,tx,50.94,15.08,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2737,E2,,97400,,,CZ-80,Trinec-Godula,tx,49.65,18.55,0.398,,,,3,cz-ctu,2026-12-28
+cz-9r299,2805,E2,,97400,,,CZ-53,Pardubice,tx,49.82,15.74,100,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,97400,,,CZ-64,Breclav Mesto,tx,48.76,16.89,0.1,,,,3,cz-ctu,2026-12-28
+cz-k59gy,2339,E2,,97500,,,CZ-32,Plzen Centrum,tx,49.75,13.38,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,97500,,,CZ-42,Lovosice,tx,50.51,14.06,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,97500,,,CZ-32,Susice 5,tx,49.25,13.52,0.1,,,,3,cz-ctu,2026-12-28
+cz-x4st1,2434,E2,,97500,,,CZ-20,Beroun Centrum,tx,49.97,14.06,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,97500,,,CZ-51,Jablonec Nad Nisou 3,tx,50.71,15.18,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,25F8,E2,,97500,,,CZ-51,Jablonec Nad Nisou 3,tx,50.71,15.18,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,26A0,E2,,97500,,,CZ-32,Susice 5,tx,49.25,13.52,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,27A0,E2,,97500,,,CZ-42,Lovosice,tx,50.51,14.06,0.1,,,,3,cz-ctu,2026-12-28
+cz-7q8xg,2E02,E2,,97500,,,CZ-72,Zlin,tx,49.21,17.65,5.495,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,,,,97600,,,CZ-41,Marianske Lazne-Dylen,tx,49.97,12.50,1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,97600,,,CZ-64,Brno Mesto 1,tx,49.19,16.61,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,97600,,,CZ-63,Trebic Komin,tx,49.21,15.86,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,2AF8,E2,,97600,,,CZ-63,Trebic Komin,tx,49.21,15.86,0.1,,,,3,cz-ctu,2026-12-28
+cz-ja6pj,2CFF,E2,,97600,,,CZ-42,Decin Chlum,tx,50.76,14.23,0.199,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,97700,,,CZ-64,Hodonin Mesto 2,tx,48.86,17.11,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,97700,,,CZ-80,Ostrava Slezska Ostrava,tx,49.85,18.31,0.501,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,97700,,,CZ-20,Praha,tx,49.60,14.67,50.12,,,,3,cz-ctu,2026-12-28
+cz-602bc,2904,E2,,97700,,,CZ-80,Ostrava Slezska Ostrava,tx,49.85,18.31,0.501,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,97700,,,CZ-64,Blansko Mesto,tx,49.37,16.66,0.199,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,97700,,,CZ-64,Moravsky Krumlov,tx,49.05,16.29,0.1,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,97800,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,97800,,,CZ-71,Mohelnice 2,tx,49.78,16.89,0.398,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,97800,,,CZ-63,Velke Mezirici 8,tx,49.36,16.01,0.05,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,2AF8,E2,,97800,,,CZ-63,Velke Mezirici 8,tx,49.36,16.01,0.05,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,97800,,,CZ-64,Vyskov 1,tx,49.27,17.01,0.099,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,97900,,,CZ-32,Susice 3,tx,49.23,13.53,0.1,,,,3,cz-ctu,2026-12-28
+cz-b4qmy,2706,E2,,97900,,,CZ-51,Liberec,tx,50.73,14.98,19.95,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,97900,,,CZ-71,Hranice,tx,49.54,17.73,0.099,,,,3,cz-ctu,2026-12-28
+cz-5dc5j,2029,E2,,98000,,,CZ-72,Zlin 4,tx,49.24,17.67,0.141,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,98000,,,CZ-32,Domazlice,tx,49.47,12.78,10,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,98000,,,CZ-63,Jihlava Bedrichov,tx,49.42,15.61,0.251,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,98000,,,CZ-63,Zdar Nad Sazavou 2,tx,49.56,15.96,0.151,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,98000,,,CZ-31,C Budejovice Cra,tx,49.00,14.48,0.1,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,98000,,,CZ-31,Prachatice 2,tx,49.01,13.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2C3C,E2,,98000,,,CZ-63,Jihlava Bedrichov,tx,49.42,15.61,0.251,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2C3C,E2,,98000,,,CZ-63,Zdar Nad Sazavou 2,tx,49.56,15.96,0.151,,,,3,cz-ctu,2026-12-28
+cz-2j6jg,2311,E2,,98100,,,CZ-64,Brno Nebovid,tx,49.13,16.54,0.501,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,98100,,,CZ-42,Chomutov,tx,50.55,13.46,1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,98100,,,CZ-72,Luhacovice I,tx,49.10,17.76,0.05,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,98100,,,CZ-10,Praha Petrin I,tx,50.08,14.38,1.995,,,,3,cz-ctu,2026-12-28
+cz-cst10,2735,E2,,98100,,,CZ-42,Chomutov,tx,50.55,13.46,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,27A0,E2,,98100,,,CZ-10,Praha Petrin I,tx,50.08,14.38,1.995,,,,3,cz-ctu,2026-12-28
+cz-2j6jg,2811,E2,,98100,,,CZ-64,Brno Nebovid,tx,49.13,16.54,0.501,,,,3,cz-ctu,2026-12-28
+cz-a098v,2B53,E2,,98100,,,CZ-72,Luhacovice I,tx,49.10,17.76,0.05,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,98200,,,CZ-80,Jesenik,tx,50.08,17.23,19.95,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,98200,,,CZ-32,Plzen Centrum,tx,49.75,13.38,0.199,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,98200,,,CZ-31,Cesky Krumlov 2,tx,48.81,14.33,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,26A0,E2,,98200,,,CZ-32,Plzen Centrum,tx,49.75,13.38,0.199,,,,3,cz-ctu,2026-12-28
+cz-wp10x,2E0B,E2,,98200,,,CZ-41,Sokolov Na Ovcarne,tx,50.18,12.66,0.398,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,98300,,,CZ-72,Vsetin,tx,49.33,17.99,0.079,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,98300,,,CZ-42,Litomerice I,tx,50.54,14.09,0.501,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,98300,,,CZ-20,Beroun Sucha Louka,tx,49.97,14.09,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,98300,,,CZ-72,Uherske Hradiste,tx,49.07,17.41,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,98300,,,CZ-63,Moravske Budejovice 2,tx,49.05,15.82,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,98300,,,CZ-32,Tachov I,tx,49.79,12.64,0.099,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,98300,,,CZ-20,Beroun Sucha Louka,tx,49.97,14.09,0.1,,,,3,cz-ctu,2026-12-28
+cz-z4paa,2550,E2,,98300,,,CZ-63,Pelhrimov,tx,49.43,15.21,1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2735,E2,,98300,,,CZ-42,Litomerice I,tx,50.54,14.09,0.501,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2837,E2,,98300,,,CZ-72,Uherske Hradiste,tx,49.07,17.41,0.1,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,98300,,,CZ-80,Trinec,tx,49.63,18.63,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,98300,,,CZ-63,Moravske Budejovice 2,tx,49.05,15.82,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2A60,E2,,98300,,,CZ-32,Tachov I,tx,49.79,12.64,0.099,,,,3,cz-ctu,2026-12-28
+cz-brr4v,,,,98400,,,CZ-32,Kasperske Hory,tx,49.14,13.65,5.011,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,98400,,,CZ-52,Trutnov,tx,50.65,15.74,10,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,98400,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,98400,,,CZ-64,Vyskov Mesto,tx,49.28,16.98,0.05,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2737,E2,,98400,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2805,E2,,98400,,,CZ-52,Trutnov,tx,50.65,15.74,10,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,98400,,,CZ-64,Vyskov Mesto,tx,49.28,16.98,0.05,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,98500,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,98500,,,CZ-20,Rakovnik I,tx,50.13,13.50,0.1,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,98500,,,CZ-20,Benesov Marianovice,tx,49.76,14.68,0.199,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,98500,,,CZ-31,Dacice Mesto,tx,49.08,15.45,0.251,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,98500,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,98500,,,CZ-20,Rakovnik I,tx,50.13,13.50,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,98500,,,CZ-63,Jihlava Centrum,tx,49.40,15.58,0.1,,,,3,cz-ctu,2026-12-28
+cz-pw9kn,2709,E2,,98500,,,CZ-42,Varnsdorf,tx,50.86,14.56,0.199,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,2AF8,E2,,98500,,,CZ-63,Jihlava Centrum,tx,49.40,15.58,0.1,,,,3,cz-ctu,2026-12-28
+cz-96ta1,,,,98600,,,CZ-32,Plzen - Krkavec,tx,49.78,13.35,1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,,,,98600,,,CZ-42,Usti N/Labem-Stribrniky,tx,50.67,14.04,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,98600,,,CZ-63,Trebic-Mesto,tx,49.21,15.87,0.501,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,98600,,,CZ-31,Tabor Iii,tx,49.38,14.63,0.151,,,,3,cz-ctu,2026-12-28
+cz-phgzm,2442,E2,,98600,,,CZ-41,Karlovy Vary Mesto 2,tx,50.24,12.83,0.199,,,,3,cz-ctu,2026-12-28
+cz-kyt6f,280C,E2,,98600,,,CZ-53,Usti Nad Orlici,tx,49.96,16.37,1,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,98600,,,CZ-64,Blansko,tx,49.36,16.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,98600,,,CZ-71,Prerov 2,tx,49.49,17.43,0.501,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2C3C,E2,,98600,,,CZ-63,Trebic-Mesto,tx,49.21,15.87,0.501,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,98700,,,CZ-71,Sumperk Mesto,tx,49.98,16.98,0.199,,,,3,cz-ctu,2026-12-28
+cz-k59gy,2339,E2,,98700,,,CZ-51,Liberec Mesto Ii,tx,50.77,15.05,0.1,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,239F,E2,,98700,,,CZ-80,Trinec,tx,49.63,18.63,1,,,,3,cz-ctu,2026-12-28
+cz-rsjwb,2430,E2,,98700,,,CZ-31,"C Budejovice 4 98,7",tx,48.99,14.50,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,98700,,,CZ-63,Zdar Nad Sazavou 1,tx,49.55,15.95,0.1,,,,3,cz-ctu,2026-12-28
+cz-gb9vt,244A,E2,,98700,,,CZ-10,Praha Mesto,tx,50.05,14.44,5.011,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,299F,E2,,98700,,,CZ-80,Trinec,tx,49.63,18.63,1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,98800,,,CZ-41,Marianske Lazne Mesto,tx,49.95,12.71,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,98800,,,CZ-72,Zlin Priluky,tx,49.23,17.71,0.199,,,,3,cz-ctu,2026-12-28
+cz-ja6pj,2CFF,E2,,98800,,,CZ-51,Turnov,tx,50.59,15.14,0.199,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,,,,98900,,,CZ-31,Pisek,tx,49.31,14.19,1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,98900,,,CZ-42,Chomutov,tx,50.55,13.46,10,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,98900,,,CZ-72,Uhersky Brod-Vodarna,tx,49.01,17.62,0.099,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,98900,,,CZ-52,Jicin Silo,tx,50.42,15.37,0.05,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,98900,,,CZ-53,Svitavy 1,tx,49.74,16.47,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2BA0,E2,,98900,,,CZ-72,Uhersky Brod-Vodarna,tx,49.01,17.62,0.099,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,99000,,,CZ-63,Jihlava Hosov 1,tx,49.39,15.54,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,99000,,,CZ-41,Sokolov Na Ovcarne,tx,50.18,12.65,0.05,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,99000,,,CZ-32,Domazlice Vavrinec,tx,49.42,12.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-9dqv9,243F,E2,,99000,,,CZ-20,Benesov-Kozmice,tx,49.80,14.78,1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2535,E2,,99000,,,CZ-41,Sokolov Na Ovcarne,tx,50.18,12.65,0.05,,,,3,cz-ctu,2026-12-28
+cz-mmhy7,290D,E2,,99000,,,CZ-80,Valasske Mezirici,tx,49.49,18.22,10,,,,3,cz-ctu,2026-12-28
+cz-cst10,2A35,E2,,99000,,,CZ-63,Jihlava Hosov 1,tx,49.39,15.54,0.199,,,,3,cz-ctu,2026-12-28
+cz-6j98e,2AC2,E2,,99000,,,CZ-64,Brno Hady,tx,49.22,16.58,1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,,,,99100,,,CZ-41,As-Mesto I,tx,50.22,12.18,0.099,,,,3,cz-ctu,2026-12-28
+cz-zgqch,210E,E2,,99100,,,CZ-53,Pardubice-Opatovice I,tx,50.13,15.79,2.511,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,99100,,,CZ-51,Ceska Lipa Mesto,tx,50.69,14.53,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,99100,,,CZ-31,Jindrichuv Hradec 1,tx,49.16,14.94,0.398,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,99100,,,CZ-64,Breclav I,tx,48.75,16.89,0.05,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,25A0,E2,,99100,,,CZ-31,Jindrichuv Hradec 1,tx,49.16,14.94,0.398,,,,3,cz-ctu,2026-12-28
+cz-a098v,2753,E2,,99100,,,CZ-51,Ceska Lipa Mesto,tx,50.69,14.53,0.199,,,,3,cz-ctu,2026-12-28
+cz-7q8xg,2E0F,E2,,99100,,,CZ-72,Uherske Hradiste,tx,49.09,17.43,0.199,,,,3,cz-ctu,2026-12-28
+cz-zgqch,210E,E2,,99200,,,CZ-51,Liberec Prosec,tx,50.74,15.13,1,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,99200,,,CZ-64,Znojmo I,tx,48.88,16.09,3.019,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,99200,,,CZ-32,Plzen - Mesto,tx,49.82,13.67,10,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,99300,,,CZ-80,Jesenik,tx,50.08,17.23,10,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,99300,,,CZ-52,Spindleruv Mlyn,tx,50.73,15.61,0.05,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,99300,,,CZ-42,Usti Nad Labem Stribrniky,tx,50.68,14.04,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,99300,,,CZ-31,Cesky Krumlov,tx,48.81,14.33,1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,99300,,,CZ-42,Decin Mesto 2,tx,50.77,14.19,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,25A0,E2,,99300,,,CZ-31,Cesky Krumlov,tx,48.81,14.33,1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2753,E2,,99300,,,CZ-42,Usti Nad Labem Stribrniky,tx,50.68,14.04,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2B04,E2,,99300,,,CZ-80,Jesenik,tx,50.08,17.23,10,,,,3,cz-ctu,2026-12-28
+cz-602bc,2E04,E2,,99300,,,CZ-52,Spindleruv Mlyn,tx,50.73,15.61,0.05,,,,3,cz-ctu,2026-12-28
+cz-phgzm,2442,E2,,99400,,,CZ-64,Brno Mesto 1,tx,49.19,16.61,0.199,,,,3,cz-ctu,2026-12-28
+cz-j7yxq,24B2,E2,,99400,,,CZ-31,Pisek Hradiste,tx,49.30,14.12,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,99400,,,CZ-80,Trinec Nemocnice,tx,49.67,18.69,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,25F8,E2,,99400,,,CZ-80,Trinec Nemocnice,tx,49.67,18.69,0.1,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,99400,,,CZ-63,Jihlava Rudny,tx,49.44,15.61,0.794,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,99500,,,CZ-53,Pardubice Opatovice Ii,tx,50.13,15.79,0.794,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,99500,,,CZ-72,Zlin,tx,49.21,17.65,5.495,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,99500,,,CZ-20,Pribram-I,tx,49.68,13.95,0.398,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,99500,,,CZ-31,Jindrichuv Hradec M,tx,49.14,15.02,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,99500,,,CZ-63,Trebic,tx,49.21,15.86,0.199,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,99500,,,CZ-80,Ostrava Mesto 2,tx,49.83,18.28,0.05,,,,3,cz-ctu,2026-12-28
+cz-a098v,2553,E2,,99500,,,CZ-20,Pribram-I,tx,49.68,13.95,0.398,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,25F8,E2,,99500,,,CZ-80,Ostrava Mesto 2,tx,49.83,18.28,0.05,,,,3,cz-ctu,2026-12-28
+cz-s3bwx,27EE,E2,,99500,,,CZ-42,Litomerice I,tx,50.54,14.09,0.501,,,,3,cz-ctu,2026-12-28
+cz-602bc,2804,E2,,99500,,,CZ-53,Pardubice Opatovice Ii,tx,50.13,15.79,0.794,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,99600,,,CZ-20,Benesov Mesto 2,tx,49.79,14.70,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,99600,,,CZ-64,Breclav,tx,48.76,16.89,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,99600,,,CZ-52,Pec Pod Snezkou,tx,50.70,15.74,0.05,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,99600,,,CZ-63,Pelhrimov,tx,49.43,15.21,0.1,,,,3,cz-ctu,2026-12-28
+cz-s3bwx,27EE,E2,,99600,,,CZ-42,Most-Spicak,tx,50.51,13.64,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2B53,E2,,99600,,,CZ-64,Breclav,tx,48.76,16.89,0.1,,,,3,cz-ctu,2026-12-28
+cz-ja6pj,2CFF,E2,,99600,,,CZ-51,Zelezny Brod,tx,50.64,15.25,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,99600,,,CZ-52,Pec Pod Snezkou,tx,50.70,15.74,0.05,,,,3,cz-ctu,2026-12-28
+cz-rsjwb,,,,99700,,,CZ-10,Praha-Zeleny Pruh,tx,50.04,14.43,5.011,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,99700,,,CZ-63,Velka Bites,tx,49.27,16.26,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,99700,,,CZ-63,Havlickuv Brod 2,tx,49.58,15.58,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,99700,,,CZ-31,C Budejovice Vcelna,tx,48.91,14.45,1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,99700,,,CZ-52,Nachod 3,tx,50.42,16.17,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,99700,,,CZ-41,Karlovy Vary,tx,50.23,12.89,1,,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,99700,,,CZ-53,Svitavy Mesto,tx,49.76,16.48,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2553,E2,,99700,,,CZ-31,C Budejovice Vcelna,tx,48.91,14.45,1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2A04,E2,,99700,,,CZ-63,Velka Bites,tx,49.27,16.26,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2A35,E2,,99700,,,CZ-63,Havlickuv Brod 2,tx,49.58,15.58,0.199,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2A60,E2,,99700,,,CZ-41,Karlovy Vary,tx,50.23,12.89,1,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,99700,,,CZ-71,Mohelnice 2,tx,49.78,16.89,0.501,,,,3,cz-ctu,2026-12-28
+cz-ja6pj,2CFF,E2,,99700,,,CZ-51,Jablonec Nad Nisou 4,tx,50.72,15.16,0.05,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,99700,,,CZ-52,Nachod 3,tx,50.42,16.17,0.1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,99800,,,CZ-32,Klatovy,tx,49.38,13.40,10,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,99800,,,CZ-71,Jesenik Mesto 4,tx,50.23,17.21,0.1,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,239F,E2,,99800,,,CZ-72,Valasske Mezirici-M,tx,49.48,17.94,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,99800,,,CZ-42,Usti N/Labem-Stribrniky,tx,50.68,14.04,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2737,E2,,99800,,,CZ-71,Jesenik Mesto 4,tx,50.23,17.21,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,27A0,E2,,99800,,,CZ-42,Usti N/Labem-Stribrniky,tx,50.68,14.04,0.199,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,2C9F,E2,,99800,,,CZ-72,Valasske Mezirici-M,tx,49.48,17.94,1,,,,3,cz-ctu,2026-12-28
+cz-2j6jg,2311,E2,,99900,,,CZ-20,Melnik Mesto 1,tx,50.34,14.49,0.1,,,,3,cz-ctu,2026-12-28
+cz-2j6jg,2411,E2,,99900,,,CZ-20,Melnik Mesto 1,tx,50.34,14.49,0.1,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,99900,,,CZ-80,Ostrava Mesto,tx,49.83,18.28,0.1,,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,99900,,,CZ-72,Kromeriz Mesto,tx,49.30,17.40,0.05,,,,3,cz-ctu,2026-12-28
+cz-dwq1j,24F8,E2,,99900,,,CZ-31,Tabor Mesto 4,tx,49.42,14.65,0.199,,,,3,cz-ctu,2026-12-28
+cz-ja6pj,2CFF,E2,,99900,,,CZ-51,Ceska Lipa,tx,50.70,14.55,1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,100000,,,CZ-42,Litomerice,tx,50.52,14.14,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,100000,,,CZ-32,Tachov Iii,tx,49.80,12.64,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,100000,,,CZ-80,Opava Mesto 2,tx,49.93,17.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,100000,,,CZ-72,Uherske Hradiste 3,tx,49.07,17.41,0.199,,,,3,cz-ctu,2026-12-28
+cz-9dqv9,243F,E2,,100000,,,CZ-20,Pribram Drahlin,tx,49.68,13.95,1,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,24B3,E2,,100000,,,CZ-71,Olomouc Centrum 2,tx,49.58,17.23,0.151,1,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,100000,,,CZ-71,Sumperk Ii,tx,49.96,16.98,0.199,1,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,100000,,,CZ-31,Cesky Krumlov 4,tx,48.82,14.33,0.05,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,100000,,,CZ-32,Tachov Iii,tx,49.80,12.64,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2AA0,E2,,100000,,,CZ-80,Opava Mesto 2,tx,49.93,17.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,100100,,,CZ-53,Pardubice,tx,49.82,15.74,100,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,100100,,,CZ-42,Chomutov Mesto,tx,50.47,13.40,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,100100,,,CZ-41,Sokolov Ii,tx,50.17,12.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,100100,,,CZ-42,Chomutov Mesto,tx,50.47,13.40,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,100100,,,CZ-41,Sokolov Ii,tx,50.17,12.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,,,,100200,,,CZ-71,Prostejov Drzovice,tx,49.49,17.15,0.501,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,100200,,,CZ-64,Brno Mesto 3,tx,49.22,16.64,0.05,,,,3,cz-ctu,2026-12-28
+cz-k59gy,2339,E2,,100200,,,CZ-31,C Budejovice Hotel,tx,48.98,14.47,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,100200,,,CZ-31,Pisek Mesto,tx,49.31,14.15,0.05,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,100200,,,CZ-20,Beroun-Zahrabska,tx,49.97,14.11,0.398,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,100200,,,CZ-42,Usti N L Predlice,tx,50.68,13.95,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,253C,E2,,100200,,,CZ-31,Pisek Mesto,tx,49.31,14.15,0.05,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,25F8,E2,,100200,,,CZ-42,Usti N L Predlice,tx,50.68,13.95,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2660,E2,,100200,,,CZ-20,Beroun-Zahrabska,tx,49.97,14.11,0.398,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,100300,,,CZ-63,Jihlava,tx,49.22,15.34,10,,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,100300,,,CZ-71,Zabreh,tx,49.86,16.86,0.1,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,100400,,,CZ-64,Hodonin,tx,49.02,17.06,9.12,,,,3,cz-ctu,2026-12-28
+cz-rsjwb,2430,E2,,100400,,,CZ-31,Strakonice 3,tx,49.27,13.90,0.1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,,,,100500,,,CZ-80,Valasske Mezirici,tx,49.49,18.22,10,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,100500,,,CZ-41,Sokolov Ii,tx,50.17,12.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-phgzm,2442,E2,,100500,,,CZ-32,Plzen Cernice,tx,49.70,13.43,0.05,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,100600,,,CZ-32,Klatovy Mesto,tx,49.39,13.29,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,100600,,,CZ-42,Teplice,tx,50.62,13.82,1.995,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,100600,,,CZ-41,As Mesto Ii,tx,50.21,12.20,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,100600,,,CZ-63,Velke Mezirici,tx,49.36,16.03,0.301,,,,3,cz-ctu,2026-12-28
+cz-cst10,2535,E2,,100600,,,CZ-32,Klatovy Mesto,tx,49.39,13.29,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,273C,E2,,100600,,,CZ-42,Teplice,tx,50.62,13.82,1.995,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,100600,,,CZ-64,Znojmo 3,tx,48.87,16.08,0.158,,,,3,cz-ctu,2026-12-28
+cz-6j98e,2AC2,E2,,100600,,,CZ-64,Blansko Mesto 1,tx,49.37,16.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-ja6pj,2CFF,E2,,100600,,,CZ-51,Liberec Vratislavice,tx,50.76,15.07,0.199,,,,3,cz-ctu,2026-12-28
+cz-9dqv9,243F,E2,,100700,,,CZ-20,Praha - Cukrak,tx,49.94,14.36,50.12,,,,3,cz-ctu,2026-12-28
+cz-prmw9,20A3,E2,,100800,,,CZ-31,C Budejovice Vi,tx,49.00,14.56,0.398,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,100800,,,CZ-42,Decin,tx,50.77,14.18,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,100800,,,CZ-31,Slavonice,tx,49.04,15.41,1,,,,3,cz-ctu,2026-12-28
+cz-6j98e,2AC2,E2,,100800,,,CZ-64,Brno Barvicova,tx,49.20,16.57,0.1,,,,3,cz-ctu,2026-12-28
+cz-wp10x,2E0B,E2,,100800,,,CZ-41,Marianske Lazne-Dylen,tx,49.97,12.50,1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,100900,,,CZ-80,Jesenik,tx,50.08,17.23,19.95,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,100900,,,CZ-51,Turnov 2,tx,50.59,15.14,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,26A0,E2,,100900,,,CZ-51,Turnov 2,tx,50.59,15.14,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,101000,,,CZ-32,Domazlice Mesto,tx,49.44,12.92,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,101000,,,CZ-42,Zatec,tx,50.32,13.53,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,101000,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,101000,,,CZ-31,Jindrichuv Hradec 1,tx,49.16,14.94,0.398,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,263C,E2,,101000,,,CZ-32,Domazlice Mesto,tx,49.44,12.92,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,26A0,E2,,101000,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2753,E2,,101000,,,CZ-42,Zatec,tx,50.32,13.53,0.199,,,,3,cz-ctu,2026-12-28
+cz-kyt6f,280C,E2,,101000,,,CZ-53,Pardubice Tkb,tx,50.04,15.77,1,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,101000,,,CZ-63,Velka Bites Mesto,tx,49.27,16.22,0.05,,,,3,cz-ctu,2026-12-28
+cz-2g0r5,2BC1,E2,,101000,,,CZ-72,Uh. Hradiste Jalubi,tx,49.09,17.43,0.199,,,,3,cz-ctu,2026-12-28
+cz-zgqch,210E,E2,,101100,,,CZ-10,Praha Strahov,tx,50.08,14.39,3.019,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,101100,,,CZ-64,Boskovice 2,tx,49.50,16.63,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,101100,,,CZ-80,Frydek M-Kubankov,tx,49.63,18.26,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,101100,,,CZ-64,Hodonin Doly,tx,48.84,17.13,0.1,,,,3,cz-ctu,2026-12-28
+cz-p97e3,2491,E2,,101100,,,CZ-63,Jihlava Hosov,tx,49.39,15.54,0.63,,,,3,cz-ctu,2026-12-28
+cz-j7yxq,24B2,E2,,101100,,,CZ-31,Strakonice 3,tx,49.27,13.90,0.199,,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,101100,,,CZ-64,Vyskov 2,tx,49.27,17.01,0.05,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2837,E2,,101100,,,CZ-64,Boskovice 2,tx,49.50,16.63,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,101100,,,CZ-64,Hodonin Doly,tx,48.84,17.13,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2AA0,E2,,101100,,,CZ-80,Frydek M-Kubankov,tx,49.63,18.26,1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,101200,,,CZ-64,Znojmo I,tx,48.88,16.09,1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,101200,,,CZ-31,C.Budejovice-Mesto,tx,48.98,14.47,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,101200,,,CZ-52,Nachod 2,tx,50.43,16.17,0.199,,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,101200,,,CZ-72,Zlin 7,tx,49.22,17.63,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,25A0,E2,,101200,,,CZ-63,Pelhrimov,tx,49.43,15.21,0.1,,,,3,cz-ctu,2026-12-28
+cz-zgqch,210E,E2,,101300,,,CZ-64,Brno - Mesto - Hady,tx,49.22,16.67,0.158,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,101300,,,CZ-32,Plzen - Mesto,tx,49.82,13.67,10,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,101300,,,CZ-41,Sokolov Na Ovcarne,tx,50.18,12.66,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,101300,,,CZ-53,Usti Nad Orlici 3,tx,49.97,16.41,0.05,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,25F8,E2,,101300,,,CZ-53,Usti Nad Orlici 3,tx,49.97,16.41,0.05,,,,3,cz-ctu,2026-12-28
+cz-602bc,2604,E2,,101300,,,CZ-32,Plzen - Mesto,tx,49.82,13.67,10,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,101300,,,CZ-71,Olomouc Slavonin 2,tx,49.57,17.22,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,101300,,,CZ-63,Havlickuv Brod 3,tx,49.56,15.63,0.1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,101400,,,CZ-80,Ostrava,tx,49.86,18.21,42.66,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,101400,,,CZ-63,Velka Bites Cikov,tx,49.26,16.14,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,101400,,,CZ-51,Liberec,tx,50.73,14.98,19.95,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,101400,,,CZ-72,Uherske Hradiste 4,tx,49.07,17.47,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,101400,,,CZ-31,Prachatice Mesto,tx,49.01,14.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-5dc5j,2429,E2,,101400,,,CZ-64,Breclav Mesto,tx,48.76,16.89,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,25A0,E2,,101400,,,CZ-31,Prachatice Mesto,tx,49.01,14.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2837,E2,,101400,,,CZ-63,Velka Bites Cikov,tx,49.26,16.14,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2B3C,E2,,101400,,,CZ-72,Uherske Hradiste 4,tx,49.07,17.47,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2C3C,E2,,101400,,,CZ-51,Liberec,tx,50.73,14.98,19.95,,,,3,cz-ctu,2026-12-28
+cz-brr4v,,,,101500,,,CZ-20,Beroun Mesto,tx,49.97,14.06,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2037,E2,,101500,,,CZ-31,Pisek Mesto 2,tx,49.30,14.13,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,101500,,,CZ-63,Zdar Nad Sazavou 2,tx,49.56,15.96,0.199,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,101500,,,CZ-64,Velke Opatovice,tx,49.62,16.67,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2D04,E2,,101500,,,CZ-63,Zdar Nad Sazavou 2,tx,49.56,15.96,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,101600,,,CZ-31,Cesky Krumlov 2,tx,48.81,14.33,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,101600,,,CZ-64,Hodonin Doly,tx,48.84,17.13,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,101600,,,CZ-20,Krivsoudov,tx,49.64,15.11,0.501,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,101600,,,CZ-31,Cesky Krumlov 2,tx,48.81,14.33,0.199,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,101600,,,CZ-64,Blansko Mesto 2,tx,49.37,16.65,0.05,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,101600,,,CZ-10,Praha Strahov I,tx,50.08,14.39,0.1,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,26F8,E2,,101600,,,CZ-10,Praha Strahov I,tx,50.08,14.39,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,101600,,,CZ-64,Hodonin Doly,tx,48.84,17.13,0.1,,,,3,cz-ctu,2026-12-28
+cz-tfvwx,2B07,E2,,101600,,,CZ-71,Hulin,tx,49.39,17.50,1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,101700,,,CZ-80,Opava-Chlebicov,tx,49.96,17.96,1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,101700,,,CZ-32,Plzen,tx,50.00,13.08,89.12,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,239F,E2,,101700,,,CZ-72,Vsetin-Skyvarka,tx,49.33,18.02,0.099,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,101700,,,CZ-63,Trebic,tx,49.23,15.90,0.199,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,2C9F,E2,,101700,,,CZ-72,Vsetin-Skyvarka,tx,49.33,18.02,0.099,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2037,E2,,101800,,,CZ-20,Benesov Marianovice,tx,49.76,14.68,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,101800,,,CZ-31,Dacice,tx,49.04,15.41,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,101800,,,CZ-31,Tabor Iii,tx,49.38,14.63,0.501,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,101800,,,CZ-72,Zlin 8,tx,49.23,17.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,101800,,,CZ-31,Dacice,tx,49.04,15.41,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,101800,,,CZ-31,Tabor Iii,tx,49.38,14.63,0.501,,,,3,cz-ctu,2026-12-28
+cz-7q8xg,2E0F,E2,,101800,,,CZ-72,Valas Klobouky 2,tx,49.16,18.01,0.1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,101900,,,CZ-80,Ostrava Čsad,tx,49.83,18.28,0.501,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,101900,,,CZ-31,Ceske Budejovice Komin,tx,48.99,14.50,0.1,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,101900,,,CZ-52,Trutnov,tx,50.65,15.74,10,,,,3,cz-ctu,2026-12-28
+cz-cst10,2535,E2,,101900,,,CZ-31,Ceske Budejovice Komin,tx,48.99,14.50,0.1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,102000,,,CZ-42,Usti Nad Labem,tx,50.67,14.23,100,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,102000,,,CZ-64,Brno,tx,49.37,16.82,83.18,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,102000,,,CZ-31,Strakonice 2,tx,49.27,13.90,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,25A0,E2,,102000,,,CZ-31,Strakonice 2,tx,49.27,13.90,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,102100,,,CZ-41,Sokolov Iii,tx,50.18,12.66,0.199,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,102100,,,CZ-80,Bruntal 1,tx,49.99,17.46,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,102100,,,CZ-32,Plzen Bory 2,tx,49.75,13.38,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,102100,,,CZ-32,Plzen Bory 2,tx,49.75,13.38,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2605,E2,,102100,,,CZ-41,Sokolov Iii,tx,50.18,12.66,0.199,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,,,,102200,,,CZ-31,Nove Hrady,tx,48.74,14.73,1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,,,,102200,,,CZ-20,Pribram,tx,49.68,13.95,0.398,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,102200,,,CZ-20,Kutna Hora - Vysoka,tx,49.94,15.19,1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,102300,,,CZ-51,Liberec Vratislavice I,tx,50.76,15.08,1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,102300,,,CZ-72,Zlin,tx,49.21,17.65,10,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,102300,,,CZ-63,Trebic Mesto 2,tx,49.21,15.89,0.158,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,102300,,,CZ-63,Jihlava Hosov,tx,49.39,15.54,0.199,,,,3,cz-ctu,2026-12-28
+cz-wb671,243B,E2,,102400,,,CZ-64,Brno Mesto 1,tx,49.19,16.61,0.1,,,,3,cz-ctu,2026-12-28
+cz-sk2t3,2608,E2,,102400,,,CZ-32,Klatovy,tx,49.38,13.40,10,,,,3,cz-ctu,2026-12-28
+cz-kyt6f,280C,E2,,102400,,,CZ-53,Svitavy,tx,49.74,16.57,1,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,102400,,,CZ-80,Frydek Mistek,tx,49.68,18.34,0.158,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,102500,,,CZ-31,Cesky Krumlov 2,tx,48.81,14.33,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,102500,,,CZ-10,Praha - Mesto,tx,50.08,14.45,5.011,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,102500,,,CZ-71,Hranice 1,tx,49.55,17.75,0.1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2405,E2,,102500,,,CZ-10,Praha - Mesto,tx,50.08,14.45,5.011,,,,3,cz-ctu,2026-12-28
+cz-602bc,2504,E2,,102500,,,CZ-31,Cesky Krumlov 2,tx,48.81,14.33,0.199,,,,3,cz-ctu,2026-12-28
+cz-2g0r5,2BC1,E2,,102500,,,CZ-72,Vsetin - Skyvarka,tx,49.33,18.02,0.099,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2D3C,E2,,102500,,,CZ-71,Hranice 1,tx,49.55,17.75,0.1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,,,,102600,,,CZ-41,Karlovy Vary,tx,50.23,12.89,0.099,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2037,E2,,102600,,,CZ-42,Most 2,tx,50.49,13.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,102600,,,CZ-51,Ceska Lipa Mesto,tx,50.69,14.53,0.199,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,102600,,,CZ-64,Vyskov,tx,49.27,17.01,0.501,,,,3,cz-ctu,2026-12-28
+cz-9dqv9,243F,E2,,102600,,,CZ-80,Opava Chlebicov,tx,49.96,17.96,0.501,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,24A0,E2,,102600,,,CZ-51,Ceska Lipa Mesto,tx,50.69,14.53,0.199,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,102600,,,CZ-42,Rumburk,tx,50.95,14.55,0.1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,102700,,,CZ-42,Decin Mesto I,tx,50.77,14.19,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,102700,,,CZ-20,Beroun-Zahrabska 1,tx,49.97,14.11,0.199,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,102700,,,CZ-53,Pardubice,tx,49.82,15.74,100,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,102700,,,CZ-80,Havirov,tx,49.78,18.43,0.039,,,,3,cz-ctu,2026-12-28
+cz-9r299,2705,E2,,102700,,,CZ-20,Beroun-Zahrabska 1,tx,49.97,14.11,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2737,E2,,102700,,,CZ-80,Havirov,tx,49.78,18.43,0.039,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,102700,,,CZ-72,Uherske Hradiste 7,tx,49.07,17.43,0.158,,,,3,cz-ctu,2026-12-28
+cz-6j98e,2AC2,E2,,102700,,,CZ-64,Znojmo 4,tx,48.86,16.04,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,102800,,,CZ-71,Prostejov,tx,49.47,17.12,0.099,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,102800,,,CZ-80,Novy Jicin,tx,49.59,18.00,0.199,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,102800,,,CZ-41,Marian. Lazne - Podhora,tx,49.97,12.77,5.011,,,,3,cz-ctu,2026-12-28
+cz-s3bwx,27EE,E2,,102800,,,CZ-42,Usti N/Labem-Stribrniky,tx,50.68,14.04,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,293C,E2,,102800,,,CZ-80,Novy Jicin,tx,49.59,18.00,0.199,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2A60,E2,,102800,,,CZ-41,Marian. Lazne - Podhora,tx,49.97,12.77,5.011,,,,3,cz-ctu,2026-12-28
+cz-cst10,2B35,E2,,102800,,,CZ-71,Prostejov,tx,49.47,17.12,0.099,,,,3,cz-ctu,2026-12-28
+cz-gqjjt,2017,E2,,102900,,,CZ-71,Sumperk Ii,tx,49.96,16.98,0.1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,102900,,,CZ-31,C.Budejovice,tx,48.87,14.28,61.66,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,102900,,,CZ-72,Vsetin,tx,49.33,17.99,0.099,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,102900,,,CZ-72,Zlin 5,tx,49.23,17.65,0.173,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,102900,,,CZ-41,Sokolov I,tx,50.17,12.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-hzndw,2401,E2,,102900,,,CZ-10,Praha Jinonice,tx,50.06,14.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2A60,E2,,102900,,,CZ-41,Sokolov I,tx,50.17,12.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,102900,,,CZ-80,Bruntal Mesto,tx,50.00,17.47,0.099,,,,3,cz-ctu,2026-12-28
+cz-cst10,2B35,E2,,102900,,,CZ-72,Zlin 5,tx,49.23,17.65,0.173,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,103000,,,CZ-64,Brno Mesto Hady,tx,49.22,16.67,5.754,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,103000,,,CZ-51,Turnov 1,tx,50.59,15.14,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,103100,,,CZ-52,Nachod 2,tx,50.43,16.17,0.099,,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,103100,,,CZ-71,Slavic,tx,49.55,17.65,0.316,,,,3,cz-ctu,2026-12-28
+cz-pw9kn,2709,E2,,103100,,,CZ-42,Chomutov,tx,50.55,13.46,10,,,,3,cz-ctu,2026-12-28
+cz-9r299,2805,E2,,103100,,,CZ-52,Nachod 2,tx,50.43,16.17,0.099,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,103100,,,CZ-71,Mohelnice,tx,49.76,16.92,0.199,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,103200,,,CZ-20,Praha,tx,49.60,14.67,93.33,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,103200,,,CZ-53,Svitavy 1,tx,49.74,16.47,0.1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,103300,,,CZ-31,Slavonice,tx,48.99,15.35,1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,103300,,,CZ-51,Ceska Lipa-Mesto,tx,50.69,14.53,0.199,,,,3,cz-ctu,2026-12-28
+cz-27z4e,2414,E2,,103300,,,CZ-72,Kromeriz 2,tx,49.30,17.42,0.05,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,103300,,,CZ-32,Klatovy Stepanovice,tx,49.43,13.30,0.398,,,,3,cz-ctu,2026-12-28
+cz-wb671,243B,E2,,103300,,,CZ-51,Liberec Hanychov,tx,50.74,15.01,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2537,E2,,103300,,,CZ-51,Ceska Lipa-Mesto,tx,50.69,14.53,0.199,,,,3,cz-ctu,2026-12-28
+cz-kyt6f,280C,E2,,103300,,,CZ-53,Zamberk,tx,50.09,16.46,0.1,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,103300,,,CZ-71,Sumperk,tx,49.96,16.98,0.099,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,103300,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.99,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,103400,,,CZ-64,Brno - Hady,tx,49.22,16.67,5.011,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,103400,,,CZ-52,Hradec Kralove Hod,tx,50.16,15.82,1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,103400,,,CZ-71,Olomouc,tx,49.59,17.23,0.199,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,103400,,,CZ-80,Opava Mesto 2,tx,49.93,17.91,0.1,,,,3,cz-ctu,2026-12-28
+cz-x4st1,2434,E2,,103400,,,CZ-20,Kralupy,tx,50.23,14.32,0.199,,,,3,cz-ctu,2026-12-28
+cz-b4qmy,2706,E2,,103400,,,CZ-51,Semily,tx,50.60,15.31,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,283C,E2,,103400,,,CZ-52,Hradec Kralove Hod,tx,50.16,15.82,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,103400,,,CZ-64,Brno - Hady,tx,49.22,16.67,5.011,,,,3,cz-ctu,2026-12-28
+cz-a098v,2B53,E2,,103400,,,CZ-71,Olomouc,tx,49.59,17.23,0.199,,,,3,cz-ctu,2026-12-28
+cz-wp10x,2E0B,E2,,103400,,,CZ-41,Jachymov,tx,50.40,12.97,1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,103500,,,CZ-20,Mlada Boleslav Bradlec,tx,50.45,14.92,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,103500,,,CZ-20,Mlada Boleslav Bradlec,tx,50.45,14.92,0.199,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,,,,103600,,,CZ-80,Vrbno Pod Pradedem,tx,50.07,17.38,1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2037,E2,,103600,,,CZ-52,Nachod 2,tx,50.43,16.17,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,103600,,,CZ-31,Pisek Mesto,tx,49.31,14.15,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,103600,,,CZ-63,Chotebor,tx,49.68,15.70,1,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,103600,,,CZ-20,Pribram Brezove Hory,tx,49.69,14.00,0.05,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,103600,,,CZ-42,Teplice Letna,tx,50.64,13.83,0.1,,,,3,cz-ctu,2026-12-28
+cz-5y6b4,24C7,E2,,103600,,,CZ-80,Ostrava Slezska Ostrava,tx,49.82,18.28,0.05,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,103600,,,CZ-31,Jindrichuv Hradec Polikno,tx,49.12,14.96,0.316,,,,3,cz-ctu,2026-12-28
+cz-602bc,2504,E2,,103600,,,CZ-31,Pisek Mesto,tx,49.31,14.15,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2637,E2,,103600,,,CZ-63,Chotebor,tx,49.68,15.70,1,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,103600,,,CZ-72,Veseli Nad Moravou,tx,48.97,17.40,0.1,,,,3,cz-ctu,2026-12-28
+cz-gqjjt,2017,E2,,103700,,,CZ-71,Mohelnice 2,tx,49.78,16.89,0.1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,103700,,,CZ-31,C.Budejovice - Vcelna,tx,48.91,14.45,1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,103700,,,CZ-53,Litomysl Nedosin,tx,49.89,16.28,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,103700,,,CZ-41,Sokolov Na Ovcarne,tx,50.18,12.65,0.05,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,103700,,,CZ-10,Praha Strahov Ii,tx,50.08,14.39,1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,103700,,,CZ-63,Trebic,tx,49.21,15.87,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2453,E2,,103700,,,CZ-10,Praha Strahov Ii,tx,50.08,14.39,1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2637,E2,,103700,,,CZ-53,Litomysl Nedosin,tx,49.89,16.28,0.199,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,2996,E2,,103700,,,CZ-72,Zlin 2,tx,49.24,17.67,0.301,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,103700,,,CZ-41,Sokolov Na Ovcarne,tx,50.18,12.65,0.05,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,103700,,,CZ-63,Trebic,tx,49.21,15.87,0.1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,103800,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,10,,,,3,cz-ctu,2026-12-28
+cz-9r299,2605,E2,,103800,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,10,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,103900,,,CZ-51,Liberec,tx,50.73,14.98,19.95,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,239F,E2,,103900,,,CZ-80,Valasske Mezirici,tx,49.49,18.22,3.019,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,103900,,,CZ-64,Kurim Cebinka,tx,49.32,16.48,0.199,,,,3,cz-ctu,2026-12-28
+cz-8dksf,250D,E2,,103900,,,CZ-31,Tabor,tx,49.38,14.64,0.1,,,,3,cz-ctu,2026-12-28
+cz-fc5c6,299F,E2,,103900,,,CZ-80,Valasske Mezirici,tx,49.49,18.22,3.019,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,104000,,,CZ-20,Benesov Mesto,tx,49.78,14.69,0.1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,104100,,,CZ-32,Plzen,tx,50.00,13.08,67.61,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,104100,,,CZ-52,Hradec Kralove Hotel,tx,50.24,15.81,0.199,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,104100,,,CZ-63,Jihlava Holy Vrch,tx,49.36,15.62,0.299,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,104100,,,CZ-72,Uhersky Brod,tx,49.00,17.61,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,104100,,,CZ-64,Blansko,tx,49.37,16.65,0.099,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,104100,,,CZ-64,Vyskov,tx,49.23,17.03,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2605,E2,,104100,,,CZ-32,Plzen,tx,50.00,13.08,67.61,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,104100,,,CZ-64,Blansko,tx,49.37,16.65,0.099,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,104100,,,CZ-64,Vyskov,tx,49.23,17.03,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2B53,E2,,104100,,,CZ-72,Uhersky Brod,tx,49.00,17.61,0.1,,,,3,cz-ctu,2026-12-28
+cz-xpfm3,,,,104200,,,CZ-72,Valasske Klobouky,tx,49.14,18.05,0.099,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,104200,,,CZ-80,Trinec Mesto,tx,49.67,18.68,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,104200,,,CZ-64,Znojmo I,tx,48.89,16.00,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,104200,,,CZ-64,Znojmo I,tx,48.89,16.00,1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2B04,E2,,104200,,,CZ-80,Trinec Mesto,tx,49.67,18.68,0.1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,104300,,,CZ-51,Jablonec Nad Nisou,tx,50.73,15.16,0.1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,104300,,,CZ-80,Jesenik,tx,50.08,17.23,19.95,,,,3,cz-ctu,2026-12-28
+cz-z4paa,2550,E2,,104300,,,CZ-31,C Budejovice,tx,48.87,14.28,31.62,,,,3,cz-ctu,2026-12-28
+cz-9r299,2B05,E2,,104300,,,CZ-80,Jesenik,tx,50.08,17.23,19.95,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2037,E2,,104400,,,CZ-52,Trutnov 2,tx,50.52,15.83,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,104500,,,CZ-64,Brno,tx,49.37,16.82,66.99,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,104500,,,CZ-42,Usti Nad Labem,tx,50.67,14.23,100,,,,3,cz-ctu,2026-12-28
+cz-9r299,2A05,E2,,104500,,,CZ-64,Brno,tx,49.37,16.82,66.99,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,104600,,,CZ-41,Cheb - Spitalsky Vrch,tx,50.09,12.36,0.099,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,104600,,,CZ-72,Valas Klobouky 2,tx,49.16,18.01,0.1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2605,E2,,104600,,,CZ-41,Cheb - Spitalsky Vrch,tx,50.09,12.36,0.099,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,104700,,,CZ-72,Vsetin-Skyvarka,tx,49.33,18.02,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,104700,,,CZ-31,Cesky Krumlov 3,tx,48.83,14.33,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,104700,,,CZ-32,Plzen - Mesto,tx,49.82,13.67,10,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,253C,E2,,104700,,,CZ-31,Cesky Krumlov 3,tx,48.83,14.33,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,263C,E2,,104700,,,CZ-32,Plzen - Mesto,tx,49.82,13.67,10,,,,3,cz-ctu,2026-12-28
+cz-kyt6f,280C,E2,,104700,,,CZ-53,Pardubice,tx,49.82,15.74,7.943,,,,3,cz-ctu,2026-12-28
+cz-cst10,2B35,E2,,104700,,,CZ-72,Vsetin-Skyvarka,tx,49.33,18.02,0.1,,,,3,cz-ctu,2026-12-28
+cz-p53fg,,,,104800,,,CZ-80,Ostrava,tx,49.86,18.21,42.66,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,104800,,,CZ-31,Strakonice Mesto 1,tx,49.26,13.91,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,104800,,,CZ-63,Trebic Komin,tx,49.21,15.86,0.1,,,,3,cz-ctu,2026-12-28
+cz-phgzm,2442,E2,,104800,,,CZ-31,C Budejovice V,tx,48.97,14.47,0.05,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,253C,E2,,104800,,,CZ-31,Strakonice Mesto 1,tx,49.26,13.91,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2C3C,E2,,104800,,,CZ-63,Trebic Komin,tx,49.21,15.86,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,104900,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,0.099,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,104900,,,CZ-64,Znojmo 4,tx,48.86,16.04,0.151,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,104900,,,CZ-42,Usti N/Labem-Stribrniky,tx,50.68,14.04,0.199,,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,104900,,,CZ-64,Boskovice Habri,tx,49.50,16.63,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,263C,E2,,104900,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,0.099,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,104900,,,CZ-64,Znojmo 4,tx,48.86,16.04,0.151,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,105000,,,CZ-72,Zlin,tx,49.21,17.65,10,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,105000,,,CZ-10,Praha - Mesto,tx,50.08,14.45,5.011,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,105000,,,CZ-42,Varnsdorf-Mesto,tx,50.92,14.64,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2C05,E2,,105000,,,CZ-72,Zlin,tx,49.21,17.65,10,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2C3C,E2,,105000,,,CZ-42,Varnsdorf-Mesto,tx,50.92,14.64,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,105100,,,CZ-63,Jihlava-Rudny,tx,49.44,15.58,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,105100,,,CZ-31,Jindrichuv Hradec,tx,49.13,15.00,0.05,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,105100,,,CZ-42,Most 2,tx,50.49,13.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-bqgpc,2415,E2,,105100,,,CZ-52,Hradec Kralove 3,tx,50.21,15.84,0.05,,,,3,cz-ctu,2026-12-28
+cz-5dc5j,2429,E2,,105100,,,CZ-64,Brno Kohoutovice 2,tx,49.21,16.66,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,253C,E2,,105100,,,CZ-31,Jindrichuv Hradec,tx,49.13,15.00,0.05,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,27A0,E2,,105100,,,CZ-42,Most 2,tx,50.49,13.65,0.1,,,,3,cz-ctu,2026-12-28
+cz-qr7yy,2B16,E2,,105100,,,CZ-53,Moravska Trebova,tx,49.76,16.67,0.199,,,,3,cz-ctu,2026-12-28
+cz-ja6pj,2CFF,E2,,105100,,,CZ-51,Jablonec Nad Nisou 3,tx,50.71,15.17,0.05,,,,3,cz-ctu,2026-12-28
+cz-602bc,2D04,E2,,105100,,,CZ-63,Jihlava-Rudny,tx,49.44,15.58,0.199,,,,3,cz-ctu,2026-12-28
+cz-p53fg,,,,105200,,,CZ-31,Pisek,tx,49.31,14.19,1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,105200,,,CZ-72,Valasske Mezirici M4,tx,49.48,17.96,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,105200,,,CZ-41,Sokolov Ii,tx,50.17,12.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2653,E2,,105200,,,CZ-41,Sokolov Ii,tx,50.17,12.67,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2B35,E2,,105200,,,CZ-72,Valasske Mezirici M4,tx,49.48,17.96,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,105300,,,CZ-71,Prerov,tx,49.46,17.44,0.099,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,105300,,,CZ-52,Trutnov,tx,50.65,15.74,3.019,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,105300,,,CZ-42,Teplice I,tx,50.66,13.85,0.1,,,,3,cz-ctu,2026-12-28
+cz-sk2t3,2608,E2,,105300,,,CZ-32,Domazlice,tx,49.47,12.78,10,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2880,E2,,105300,,,CZ-52,Trutnov,tx,50.65,15.74,3.019,,,,3,cz-ctu,2026-12-28
+cz-mmhy7,290D,E2,,105300,,,CZ-80,Trinec,tx,49.63,18.63,1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2B35,E2,,105300,,,CZ-71,Prerov,tx,49.46,17.44,0.099,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,105400,,,CZ-42,Lovosice,tx,50.51,14.06,0.1,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,105400,,,CZ-42,Decin,tx,50.77,14.18,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,105400,,,CZ-80,Vrbno Pod Pradedem,tx,50.07,17.38,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,105400,,,CZ-71,Zabreh,tx,49.86,16.86,0.099,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,105400,,,CZ-72,Zlin 3,tx,49.22,17.66,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2704,E2,,105400,,,CZ-42,Lovosice,tx,50.51,14.06,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2B3C,E2,,105400,,,CZ-72,Zlin 3,tx,49.22,17.66,0.199,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2D3C,E2,,105400,,,CZ-80,Vrbno Pod Pradedem,tx,50.07,17.38,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2D3C,E2,,105400,,,CZ-71,Zabreh,tx,49.86,16.86,0.099,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,105500,,,CZ-64,Brno-Hady,tx,49.22,16.67,1.584,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,105500,,,CZ-20,Praha,tx,49.60,14.67,93.33,,,,3,cz-ctu,2026-12-28
+cz-602bc,2404,E2,,105500,,,CZ-20,Praha,tx,49.60,14.67,93.33,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,105500,,,CZ-80,Novy Jicin Silo,tx,49.60,18.01,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2A04,E2,,105500,,,CZ-64,Brno-Hady,tx,49.22,16.67,1.584,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,105600,,,CZ-64,Hodonin Doly,tx,48.84,17.13,0.1,,,,3,cz-ctu,2026-12-28
+cz-2j6jg,2311,E2,,105700,,,CZ-20,Mlada Boleslav-Doubek,tx,50.39,14.94,1,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,105700,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,105700,,,CZ-72,Vsetin,tx,49.33,17.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,105700,,,CZ-63,Velke Mezirici 7,tx,49.35,15.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-2j6jg,2411,E2,,105700,,,CZ-20,Mlada Boleslav-Doubek,tx,50.39,14.94,1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,105700,,,CZ-20,Rakovnik 1,tx,50.13,13.50,0.1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2837,E2,,105700,,,CZ-72,Vsetin,tx,49.33,17.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2C3C,E2,,105700,,,CZ-63,Velke Mezirici 7,tx,49.35,15.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-gqjjt,2017,E2,,105800,,,CZ-71,Zabreh,tx,49.86,16.86,0.1,,,,3,cz-ctu,2026-12-28
+cz-zgqch,210E,E2,,105800,,,CZ-42,Usti N/L - Klise,tx,50.68,14.00,0.794,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,105800,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,105800,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,10,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,24F8,E2,,105800,,,CZ-72,Zlin 6,tx,49.22,17.66,0.05,,,,3,cz-ctu,2026-12-28
+cz-a098v,2653,E2,,105800,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2660,E2,,105800,,,CZ-32,Klatovy-Doubrava,tx,49.43,13.20,10,,,,3,cz-ctu,2026-12-28
+cz-6sx5e,27F8,E2,,105800,,,CZ-72,Zlin 6,tx,49.22,17.66,0.05,,,,3,cz-ctu,2026-12-28
+cz-5vqwc,,,,105900,,,CZ-80,Frenstat P.Radhostem,tx,49.53,18.16,1,,,,3,cz-ctu,2026-12-28
+cz-94b2e,,,,105900,,,CZ-10,Praha-Radlice,tx,50.13,14.42,0.501,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,105900,,,CZ-31,Kaplice,tx,48.75,14.42,0.199,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,106000,,,CZ-53,Pardubice,tx,49.82,15.74,79.43,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,106000,,,CZ-31,Pisek Svimberk,tx,49.33,14.12,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,106000,,,CZ-80,Opava Mesto 2,tx,49.93,17.91,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,106100,,,CZ-42,Roudnice N L,tx,50.42,14.25,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,106100,,,CZ-32,Plzen - Kosutka,tx,49.78,13.35,3.162,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,106100,,,CZ-71,Olomouc-Radikov,tx,49.59,17.28,0.436,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,106100,,,CZ-80,Trinec Osuvky,tx,49.67,18.68,0.199,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2660,E2,,106100,,,CZ-32,Plzen - Kosutka,tx,49.78,13.35,3.162,,,,3,cz-ctu,2026-12-28
+cz-a098v,2753,E2,,106100,,,CZ-42,Roudnice N L,tx,50.42,14.25,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2AA0,E2,,106100,,,CZ-71,Olomouc-Radikov,tx,49.59,17.28,0.436,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,2AA0,E2,,106100,,,CZ-80,Trinec Osuvky,tx,49.67,18.68,0.199,,,,3,cz-ctu,2026-12-28
+cz-ja6pj,2CFF,E2,,106100,,,CZ-51,Liberec Hanychov,tx,50.74,15.01,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,106200,,,CZ-63,Trebic,tx,49.21,15.87,0.1,,,,3,cz-ctu,2026-12-28
+cz-9r299,2205,E2,,106200,,,CZ-20,Benesov-Marianovice,tx,49.76,14.68,0.501,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,106200,,,CZ-41,Cheb,tx,50.07,12.31,1,,,,3,cz-ctu,2026-12-28
+cz-cz2r7,232F,E2,,106200,,,CZ-64,Hodonin,tx,49.02,17.06,9.12,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,106200,,,CZ-20,Mlada Boleslav 1,tx,50.44,14.93,0.199,,,,3,cz-ctu,2026-12-28
+cz-9r299,2405,E2,,106200,,,CZ-20,Benesov-Marianovice,tx,49.76,14.68,0.501,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,106200,,,CZ-20,Mlada Boleslav 1,tx,50.44,14.93,0.199,,,,3,cz-ctu,2026-12-28
+cz-0rzyw,243A,E2,,106200,,,CZ-32,Susice 5,tx,49.25,13.52,0.05,,,,3,cz-ctu,2026-12-28
+cz-s3bwx,27EE,E2,,106200,,,CZ-42,Usti N/L Svadov,tx,50.66,14.11,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2D04,E2,,106200,,,CZ-63,Trebic,tx,49.21,15.87,0.1,,,,3,cz-ctu,2026-12-28
+cz-zgqch,210E,E2,,106300,,,CZ-80,Ostrava Slezska Ostrava,tx,49.83,18.28,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,106300,,,CZ-20,Beroun Zahrabska I,tx,49.97,14.11,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,106300,,,CZ-20,Melnik Mesto 1,tx,50.34,14.49,0.1,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,106300,,,CZ-72,Valas Klobouky 2,tx,49.16,18.01,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,24A0,E2,,106300,,,CZ-20,Melnik Mesto 1,tx,50.34,14.49,0.1,,,,3,cz-ctu,2026-12-28
+cz-sk2t3,2608,E2,,106300,,,CZ-32,Tachov Ii,tx,49.78,12.63,0.398,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,27A0,E2,,106300,,,CZ-20,Beroun Zahrabska I,tx,49.97,14.11,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,106400,,,CZ-52,Vrchlabi - Zaly,tx,50.66,15.57,1,,,,3,cz-ctu,2026-12-28
+cz-8dksf,250D,E2,,106400,,,CZ-31,C.Budejovice,tx,48.87,14.28,77.62,,,,3,cz-ctu,2026-12-28
+cz-602bc,2E04,E2,,106400,,,CZ-52,Vrchlabi - Zaly,tx,50.66,15.57,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,106500,,,CZ-42,Chomutov,tx,50.55,13.46,10,,,,3,cz-ctu,2026-12-28
+cz-5y6b4,24C7,E2,,106500,,,CZ-80,Trinec I,tx,49.67,18.67,0.05,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,273C,E2,,106500,,,CZ-42,Chomutov,tx,50.55,13.46,10,,,,3,cz-ctu,2026-12-28
+cz-63t47,2A0F,E2,,106500,,,CZ-64,Brno,tx,49.37,16.82,67.61,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,106600,,,CZ-53,Kutna Hora-Kank,tx,50.03,15.45,1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,106600,,,CZ-41,Cheb Spitalsky Vrch,tx,50.09,12.36,0.199,,,,3,cz-ctu,2026-12-28
+cz-cst10,2435,E2,,106600,,,CZ-53,Kutna Hora-Kank,tx,50.03,15.45,1,,,,3,cz-ctu,2026-12-28
+cz-ja6pj,2CFF,E2,,106600,,,CZ-51,Hodkovice Nad Mohelkou,tx,50.67,15.09,0.05,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,106700,,,CZ-64,Znojmo Deblinek,tx,48.89,16.10,1,,,,3,cz-ctu,2026-12-28
+cz-wb671,243B,E2,,106700,,,CZ-63,Jihlava Hosov,tx,49.39,15.54,0.199,,,,3,cz-ctu,2026-12-28
+cz-pgxch,2497,E2,,106700,,,CZ-72,Vsetin 2,tx,49.33,18.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-sk2t3,2608,E2,,106700,,,CZ-32,Plzen - Mesto,tx,49.82,13.67,10,,,,3,cz-ctu,2026-12-28
+cz-602bc,2D04,E2,,106700,,,CZ-64,Znojmo Deblinek,tx,48.89,16.10,1,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,106800,,,CZ-20,Ostredek,tx,49.84,14.83,0.025,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,106800,,,CZ-42,Usti N/Labem Stribrniky,tx,50.68,14.04,0.199,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,106800,,,CZ-31,C Budejovice Hotel,tx,48.98,14.47,0.05,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,106800,,,CZ-31,Tabor Kotnov,tx,49.41,14.69,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,106800,,,CZ-41,Karlovy Vary Hory,tx,50.21,12.79,0.398,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,106800,,,CZ-42,Usti N/Labem Stribrniky,tx,50.68,14.04,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2553,E2,,106800,,,CZ-31,Tabor Kotnov,tx,49.41,14.69,0.199,,,,3,cz-ctu,2026-12-28
+cz-tfvwx,2B07,E2,,106800,,,CZ-80,Jesenik,tx,50.08,17.23,19.95,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,,,,106900,,,CZ-51,Jicin,tx,50.51,15.37,1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,,,,107000,,,CZ-42,Louny,tx,50.38,13.79,0.1,,,,3,cz-ctu,2026-12-28
+cz-gqjjt,2017,E2,,107000,,,CZ-71,Hranice 1,tx,49.55,17.75,0.1,,,,3,cz-ctu,2026-12-28
+cz-q69f9,20A1,E2,,107000,,,CZ-64,Brno Kohoutovice 2,tx,49.21,16.66,0.199,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,107000,,,CZ-20,Pribram Drahlin,tx,49.68,13.95,1,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,107000,,,CZ-32,Klatovy Stepanovice,tx,49.43,13.30,0.199,,,,3,cz-ctu,2026-12-28
+cz-27z4e,2424,E2,,107000,,,CZ-72,Zlin 7,tx,49.22,17.63,0.199,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2437,E2,,107000,,,CZ-32,Klatovy Stepanovice,tx,49.43,13.30,0.199,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,107100,,,CZ-63,Jihlava Mesto,tx,49.47,15.45,10,,,,3,cz-ctu,2026-12-28
+cz-cst10,2335,E2,,107100,,,CZ-51,Ceska Lipa Sever,tx,50.70,14.54,0.158,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,107100,,,CZ-72,Roznov P. Radhostem,tx,49.47,18.15,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,107100,,,CZ-72,Vsetin,tx,49.33,17.99,0.199,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,107100,,,CZ-64,Breclav Mesto,tx,48.76,16.89,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,107100,,,CZ-52,Nachod 2,tx,50.43,16.17,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,24A0,E2,,107100,,,CZ-52,Nachod 2,tx,50.43,16.17,0.1,,,,3,cz-ctu,2026-12-28
+cz-cst10,2735,E2,,107100,,,CZ-51,Ceska Lipa Sever,tx,50.70,14.54,0.158,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,107100,,,CZ-64,Breclav Mesto,tx,48.76,16.89,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2B3C,E2,,107100,,,CZ-72,Roznov P. Radhostem,tx,49.47,18.15,0.1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2B3C,E2,,107100,,,CZ-72,Vsetin,tx,49.33,17.99,0.199,,,,3,cz-ctu,2026-12-28
+cz-9bn98,2F1A,E2,,107100,,,CZ-10,Praha Letna,tx,50.10,14.42,0.199,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,107200,,,CZ-42,Usti N/L-Naklerov Iii,tx,50.67,14.04,1,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,107200,,,CZ-32,Kasperske Hory,tx,49.14,13.65,0.501,,,,3,cz-ctu,2026-12-28
+cz-q9jmc,2424,E2,,107200,,,CZ-71,Olomouc Pohorany,tx,49.68,17.39,1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2704,E2,,107200,,,CZ-42,Usti N/L-Naklerov Iii,tx,50.67,14.04,1,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2380,E2,,107300,,,CZ-51,Jicin,tx,50.51,15.37,0.398,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107300,,,CZ-32,Plzen Bory,tx,49.72,13.37,0.199,,,,3,cz-ctu,2026-12-28
+cz-vnfph,2480,E2,,107300,,,CZ-51,Jicin,tx,50.51,15.37,0.398,,,,3,cz-ctu,2026-12-28
+cz-mmhy7,290D,E2,,107300,,,CZ-80,Ostrava,tx,49.86,18.21,2.818,,,,3,cz-ctu,2026-12-28
+cz-7q8xg,2E02,E2,,107300,,,CZ-72,Uhersky Brod,tx,49.00,17.61,1,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,107400,,,CZ-51,Liberec Vratislavice,tx,50.76,15.07,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,107400,,,CZ-41,Jachymov,tx,50.39,12.97,0.398,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107400,,,CZ-53,M Trebova Dubina,tx,49.78,16.68,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107400,,,CZ-20,Pribram Kozicin,tx,49.68,13.95,0.354,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2A60,E2,,107400,,,CZ-41,Jachymov,tx,50.39,12.97,0.398,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2C3C,E2,,107400,,,CZ-51,Liberec Vratislavice,tx,50.76,15.07,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,107500,,,CZ-32,Klatovy Centrum,tx,49.40,13.29,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107500,,,CZ-80,Bruntal Mesto,tx,50.00,17.47,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107500,,,CZ-20,Kladno Vodojem,tx,50.14,14.08,0.089,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107500,,,CZ-20,Kutna Hora Kank,tx,49.97,15.28,0.199,,,,3,cz-ctu,2026-12-28
+cz-ds5zs,24B3,E2,,107500,,,CZ-72,Valasske Mezirici Stepanov,tx,49.46,17.99,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2604,E2,,107500,,,CZ-32,Klatovy Centrum,tx,49.40,13.29,0.1,,,,3,cz-ctu,2026-12-28
+cz-xpfm3,2AA1,E2,,107500,,,CZ-64,Brno-Mesto-Hady,tx,49.22,16.67,2.884,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107600,,,CZ-32,Rokycany,tx,49.74,13.61,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107600,,,CZ-52,Rychnov Nad Kneznou-Mesto,tx,50.14,16.27,0.398,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107600,,,CZ-71,Sumperk Kolsov,tx,49.90,16.94,0.501,,,,3,cz-ctu,2026-12-28
+cz-wb671,243B,E2,,107600,,,CZ-42,Usti Nad Labem I,tx,50.67,14.04,0.05,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,107700,,,CZ-72,Zlin,tx,49.24,17.65,5.011,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2337,E2,,107700,,,CZ-80,Novy Jicin Silo,tx,49.60,18.01,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,107700,,,CZ-52,Jicin 1,tx,50.44,15.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,23A0,E2,,107700,,,CZ-63,Jihlava Holy Vrch,tx,49.36,15.62,0.501,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107700,,,CZ-20,Beroun-Zahrabska I,tx,49.97,14.11,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107700,,,CZ-71,Jesenik Mesto 4,tx,50.23,17.21,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107700,,,CZ-42,Lovosice,tx,50.51,14.06,0.151,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107700,,,CZ-31,Strakonice 2,tx,49.27,13.90,0.398,,,,3,cz-ctu,2026-12-28
+cz-hedpk,2737,E2,,107700,,,CZ-80,Novy Jicin Silo,tx,49.60,18.01,0.1,,,,3,cz-ctu,2026-12-28
+cz-5v7t5,29A0,E2,,107700,,,CZ-63,Jihlava Holy Vrch,tx,49.36,15.62,0.501,,,,3,cz-ctu,2026-12-28
+cz-a098v,2E53,E2,,107700,,,CZ-52,Jicin 1,tx,50.44,15.36,0.1,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,107800,,,CZ-52,Trutnov,tx,50.56,15.91,0.099,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,107800,,,CZ-64,Hodonin,tx,49.02,17.06,2.818,,,,3,cz-ctu,2026-12-28
+cz-ntj6x,232E,E2,,107800,,,CZ-80,Trinec,tx,49.67,18.69,0.199,,,,3,cz-ctu,2026-12-28
+cz-jeqyq,2343,E2,,107800,,,CZ-31,Tabor Iii,tx,49.38,14.63,0.1,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2360,E2,,107800,,,CZ-32,Domazlice,tx,49.42,12.91,0.099,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107800,,,CZ-51,Ceska Lipa Vodarna,tx,50.69,14.53,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107800,,,CZ-51,Liberec Vysina I,tx,50.78,15.09,0.199,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107800,,,CZ-20,Melnik Mesto 1,tx,50.34,14.49,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107800,,,CZ-53,Pardubice Polabiny,tx,50.05,15.76,0.1,,,,3,cz-ctu,2026-12-28
+cz-wb671,243B,E2,,107800,,,CZ-31,C Budejovice Hotel,tx,48.96,14.47,0.05,,,,3,cz-ctu,2026-12-28
+cz-d5rj2,2660,E2,,107800,,,CZ-32,Domazlice,tx,49.42,12.91,0.099,,,,3,cz-ctu,2026-12-28
+cz-602bc,2E04,E2,,107800,,,CZ-52,Trutnov,tx,50.56,15.91,0.099,,,,3,cz-ctu,2026-12-28
+cz-brr4v,2203,E2,,107900,,,CZ-20,Psare Exit,tx,49.75,15.02,0.025,,,,3,cz-ctu,2026-12-28
+cz-602bc,2204,E2,,107900,,,CZ-52,Nachod 2,tx,50.43,16.17,0.05,,,,3,cz-ctu,2026-12-28
+cz-p53fg,232D,E2,,107900,,,CZ-71,Slavic,tx,49.55,17.65,0.316,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,233C,E2,,107900,,,CZ-41,As,tx,50.22,12.19,0.038,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,107900,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2353,E2,,107900,,,CZ-42,Most,tx,50.52,13.62,0.501,,,,3,cz-ctu,2026-12-28
+cz-cb5bq,23A2,E2,,107900,,,CZ-63,Moravske Budejovice,tx,49.06,15.81,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107900,,,CZ-31,Prachatice Mesto,tx,49.01,14.00,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107900,,,CZ-42,Rumburk,tx,50.95,14.55,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107900,,,CZ-32,Susice 5,tx,49.25,13.52,0.1,,,,3,cz-ctu,2026-12-28
+cz-qac3r,2431,E2,,107900,,,CZ-53,Svitavy Opatov,tx,49.82,16.51,0.199,,,,3,cz-ctu,2026-12-28
+cz-a098v,2653,E2,,107900,,,CZ-41,Karlovy Vary Sidliste,tx,50.24,12.87,0.199,,,,3,cz-ctu,2026-12-28
+cz-arqdp,2661,E2,,107900,,,CZ-20,Pribram Mesto,tx,49.68,13.98,0.199,,,,3,cz-ctu,2026-12-28
+cz-b4qmy,2706,E2,,107900,,,CZ-51,Harrachov 1,tx,50.76,15.43,0.1,,,,3,cz-ctu,2026-12-28
+cz-a098v,2753,E2,,107900,,,CZ-42,Most,tx,50.52,13.62,0.501,,,,3,cz-ctu,2026-12-28
+cz-602bc,2804,E2,,107900,,,CZ-52,Nachod 2,tx,50.43,16.17,0.05,,,,3,cz-ctu,2026-12-28
+cz-hh4fq,2A3C,E2,,107900,,,CZ-41,As,tx,50.22,12.19,0.038,,,,3,cz-ctu,2026-12-28

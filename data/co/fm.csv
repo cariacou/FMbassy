@@ -1,0 +1,1518 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+co-v3c49,,,,88100,HJJ73,,CO-CES,Aguachica,town,8.31,-73.62,,,,,3,co-mintic,2026-12-28
+co-8nt02,,,,88100,HKI92,,CO-NAR,Arboleda,,,,,,,,3,co-mintic,2026-12-28
+co-q253e,,,,88100,HKB79,,CO-ATL,Baranoa,town,10.79,-74.92,,,,,3,co-mintic,2026-12-28
+co-ay72a,,,,88100,HKE43,,CO-CAQ,Belén de los Andaquíes,,,,,,,,3,co-mintic,2026-12-28
+co-dv8mr,,,,88100,HJLZ,,CO-VAC,Buenaventura,town,3.58,-77,,,,,3,co-mintic,2026-12-28
+co-mw58b,,,,88100,HJL54,,CO-CUN,Fusagasugá,town,4.34,-74.36,,,,,3,co-mintic,2026-12-28
+co-ghqvw,,,,88100,HJPQ,,CO-VAC,Guacarí,town,3.76,-76.33,,,,,3,co-mintic,2026-12-28
+co-fn4ws,,,,88100,HKA82,,CO-ANT,Guarne,town,6.28,-75.44,,,,,3,co-mintic,2026-12-28
+co-9etpy,,,,88100,HJOO,,CO-CUN,La Calera,town,4.72,-73.97,,,,,3,co-mintic,2026-12-28
+co-eja00,,,,88100,HKE49,,CO-CAQ,La Montañita,,,,,,,,3,co-mintic,2026-12-28
+co-jft92,,,,88100,HKJ41,,CO-NAR,Leiva,town,1.93,-77.31,,,,,3,co-mintic,2026-12-28
+co-4dxm4,,,,88100,HKJ43,,CO-NAR,Los Andes,,,,,,,,3,co-mintic,2026-12-28
+co-yja1b,,,,88100,HKJ45,,CO-NAR,Mallama,,,,,,,,3,co-mintic,2026-12-28
+co-3sxk8,,,,88100,HKB87,,CO-ATL,Palmar de Varela,town,10.74,-74.75,,,,,3,co-mintic,2026-12-28
+co-16cjx,,,,88100,HJU86,,CO-NAR,Pasto,town,1.21,-77.28,,,,,3,co-mintic,2026-12-28
+co-d8g8n,,,,88100,HJW60,,CO-CAU,Páez,,,,,,,,3,co-mintic,2026-12-28
+co-q3v2d,,,,88100,HJP71,,CO-SUC,San Benito Abad,town,8.93,-75.03,,,,,3,co-mintic,2026-12-28
+co-r741x,,,,88100,HKE53,,CO-CAQ,San José del Fragua,,,,,,,,3,co-mintic,2026-12-28
+co-byskm,,,,88100,HKJ60,,CO-NAR,San Pablo,town,1.67,-77.01,,,,,3,co-mintic,2026-12-28
+co-30b8n,,,,88100,HKJ61,,CO-NAR,Sandoná,town,1.29,-77.47,,,,,3,co-mintic,2026-12-28
+co-8wfbq,,,,88100,HJB24,,CO-ANT,Santa Rosa de Osos,town,6.65,-75.46,,,,,3,co-mintic,2026-12-28
+co-71hvn,,,,88100,HJU65,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-ys6s6,,,,88100,HJW79,,CO-BOY,Sogamoso,town,5.71,-72.93,,,,,3,co-mintic,2026-12-28
+co-bytwg,,,,88100,HKB97,,CO-ATL,Soledad,town,10.92,-74.76,,,,,3,co-mintic,2026-12-28
+co-0tdd4,,,,88200,HJS63,,CO-LAG,Albania,town,11.16,-72.59,,,,,3,co-mintic,2026-12-28
+co-4qcdv,,,,88200,HKK90,,CO-SAN,Confines,,,,,,,,3,co-mintic,2026-12-28
+co-47wxs,,,,88200,HKK91,,CO-SAN,Contratación,,,,,,,,3,co-mintic,2026-12-28
+co-yp61p,,,,88200,HKF43,,CO-CES,Curumaní,town,9.2,-73.54,,,,,3,co-mintic,2026-12-28
+co-x74hs,,,,88200,HKK94,,CO-SAN,El Carmen de Chucurí,town,6.7,-73.51,,,,,3,co-mintic,2026-12-28
+co-f6bdj,,,,88200,HKF44,,CO-CES,El Copey,town,10.15,-73.96,,,,,3,co-mintic,2026-12-28
+co-yj5nd,,,,88200,HKF45,,CO-CES,El Paso,town,9.66,-73.75,,,,,3,co-mintic,2026-12-28
+co-rgac1,,,,88200,HKK97,,CO-SAN,El Playón,town,7.47,-73.2,,,,,3,co-mintic,2026-12-28
+co-h3axz,,,,88200,HKJ84,,CO-NSA,El Tarra,,,,,,,,3,co-mintic,2026-12-28
+co-8d7c4,,,,88200,HKK98,,CO-SAN,Encino,,,,,,,,3,co-mintic,2026-12-28
+co-cee5a,,,,88200,HKH70,,CO-LAG,Fonseca,town,10.89,-72.85,,,,,3,co-mintic,2026-12-28
+co-621g7,,,,88200,HKL24,,CO-SAN,Girón,town,7.07,-73.17,,,,,3,co-mintic,2026-12-28
+co-qy43j,,,,88200,HKL25,,CO-SAN,Guaca,,,,,,,,3,co-mintic,2026-12-28
+co-pdktx,,,,88200,HKL28,,CO-SAN,Guavatá,,,,,,,,3,co-mintic,2026-12-28
+co-vfwgg,,,,88200,HKF50,,CO-CES,La Paz,town,10.38,-73.17,,,,,3,co-mintic,2026-12-28
+co-q2bf7,,,,88200,HKJ91,,CO-NSA,Los Patios,town,7.84,-72.5,,,,,3,co-mintic,2026-12-28
+co-7fb7m,,,,88200,HKL39,,CO-SAN,Málaga,town,6.7,-72.73,,,,,3,co-mintic,2026-12-28
+co-z3bnz,,,,88200,HJS40,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-0c2rs,,,,88200,HKL52,,CO-SAN,Puerto Parra,,,,,,,,3,co-mintic,2026-12-28
+co-q4h77,,,,88200,HKJ97,,CO-NSA,Ragonvalia,,,,,,,,3,co-mintic,2026-12-28
+co-mak5y,,,,88200,HKF54,,CO-CES,Río de Oro,town,8.29,-73.38,,,,,3,co-mintic,2026-12-28
+co-ky2nf,,,,88200,HKJ98,,CO-NSA,Salazar,,,,,,,,3,co-mintic,2026-12-28
+co-t4bze,,,,88200,HKK22,,CO-NSA,Sardinata,town,8.08,-72.8,,,,,3,co-mintic,2026-12-28
+co-b5z7j,,,,88200,HKF58,,CO-CES,Tamalameque,,,,,,,,3,co-mintic,2026-12-28
+co-7seq4,,,,88200,HKK26,,CO-NSA,Toledo,town,7.31,-72.48,,,,,3,co-mintic,2026-12-28
+co-8xjnj,,,,88200,HKL70,,CO-SAN,Tona,,,,,,,,3,co-mintic,2026-12-28
+co-phxmn,,,,88200,HKH76,,CO-LAG,Uribia,town,11.72,-72.27,,,,,3,co-mintic,2026-12-28
+co-s9vx7,,,,88200,HKH78,,CO-LAG,Villanueva,town,10.61,-72.98,,,,,3,co-mintic,2026-12-28
+co-pvqfn,,,,88300,HJE22,,CO-MET,Acacías,town,3.99,-73.76,,,,,3,co-mintic,2026-12-28
+co-bfjk3,,,,88300,HKB72,,CO-ARA,Arauquita,town,7.03,-71.43,,,,,3,co-mintic,2026-12-28
+co-d8rxn,,,,88300,HKF63,,CO-CHO,Bahía Solano,town,6.23,-77.4,,,,,3,co-mintic,2026-12-28
+co-rjxzp,,,,88300,HKG44,,CO-CUN,Choachí,,,,,,,,3,co-mintic,2026-12-28
+co-x5djm,,,,88300,HKG46,,CO-CUN,Cogua,,,,,,,,3,co-mintic,2026-12-28
+co-v0arh,,,,88300,HKK29,,CO-PUT,Colón,,,,,,,,3,co-mintic,2026-12-28
+co-xyf47,,,,88300,HKF67,,CO-CHO,Condoto,town,5.09,-76.65,,,,,3,co-mintic,2026-12-28
+co-yb0qk,,,,88300,HJC36,,CO-HUI,Garzón,town,2.2,-75.63,,,,,3,co-mintic,2026-12-28
+co-j8z49,,,,88300,HKG63,,CO-CUN,Guaduas,town,5.07,-74.59,,,,,3,co-mintic,2026-12-28
+co-cvfek,,,,88300,HKG64,,CO-CUN,Guasca,,,,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,88300,HJRJ,,CO-TOL,Ibagué,town,4.44,-75.2,,,,,3,co-mintic,2026-12-28
+co-3d07z,,,,88300,HKF71,,CO-CHO,Lloró,,,,,,,,3,co-mintic,2026-12-28
+co-7qjjk,,,,88300,HKG79,,CO-CUN,Madrid,town,4.73,-74.26,,,,,3,co-mintic,2026-12-28
+co-fw258,,,,88300,HKG80,,CO-CUN,Manta,,,,,,,,3,co-mintic,2026-12-28
+co-sg3pk,,,,88300,HKL89,,CO-SUC,Sampués,town,9.18,-75.38,,,,,3,co-mintic,2026-12-28
+co-gy3bj,,,,88300,HJJ64,,CO-PUT,San Miguel,,,,,,,,3,co-mintic,2026-12-28
+co-xtg2v,,,,88300,HKB76,,CO-ARA,Saravena,,,,,,,,3,co-mintic,2026-12-28
+co-9fvc6,,,,88300,HKH24,,CO-CUN,Sibaté,town,4.49,-74.26,,,,,3,co-mintic,2026-12-28
+co-hwttb,,,,88300,HKH26,,CO-CUN,Simijaca,,,,,,,,3,co-mintic,2026-12-28
+co-6wprn,,,,88300,HKH36,,CO-CUN,Sutatausa,,,,,,,,3,co-mintic,2026-12-28
+co-wyhhx,,,,88300,HKH37,,CO-CUN,Tabio,,,,,,,,3,co-mintic,2026-12-28
+co-sr7h6,,,,88300,HKB77,,CO-ARA,Tame,town,6.46,-71.74,,,,,3,co-mintic,2026-12-28
+co-6pngf,,,,88300,HKH52,,CO-CUN,Vergara,,,,,,,,3,co-mintic,2026-12-28
+co-gyxpp,,,,88300,HKK40,,CO-PUT,Villagarzón,town,1.04,-76.63,,,,,3,co-mintic,2026-12-28
+co-w8mrv,,,,88400,HKI41,,CO-MAG,Ariguaní,,,,,,,,3,co-mintic,2026-12-28
+co-ff0kd,,,,88400,HKE80,,CO-CAU,Balboa,town,2.04,-77.22,,,,,3,co-mintic,2026-12-28
+co-ehjbc,,,,88400,HKA44,,CO-ANT,Barbosa,town,6.44,-75.33,,,,,3,co-mintic,2026-12-28
+co-bc55d,,,,88400,HJU51,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-wzpfh,,,,88400,HJU56,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-t4gmp,,,,88400,HKI44,,CO-MAG,Ciénaga,town,11.01,-74.25,,,,,3,co-mintic,2026-12-28
+co-0wckh,,,,88400,HJAO,,CO-ANT,El Bagre,town,7.6,-74.81,,,,,3,co-mintic,2026-12-28
+co-ddrmz,,,,88400,HKI45,,CO-MAG,El Banco,town,9,-73.98,,,,,3,co-mintic,2026-12-28
+co-pyhy1,,,,88400,HKA60,,CO-ANT,El Carmen de Viboral,town,6.08,-75.34,,,,,3,co-mintic,2026-12-28
+co-3vq7z,,,,88400,HJJ59,,CO-MAG,El Retén,town,10.61,-74.27,,,,,3,co-mintic,2026-12-28
+co-bp4jk,,,,88400,HKG67,,CO-CUN,Guayabal de Síquima,,,,,,,,3,co-mintic,2026-12-28
+co-b3ddj,,,,88400,HKE94,,CO-CAU,López de Micay,,,,,,,,3,co-mintic,2026-12-28
+co-yh7b2,,,,88400,HJU60,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-ze1wz,,,,88400,HJU58,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-bx69x,,,,88400,HJA89,,CO-CHO,Medio Baudó,,,,,,,,3,co-mintic,2026-12-28
+co-e6srw,,,,88400,HKA95,,CO-ANT,Montebello,town,6.34,-75.56,,,,,3,co-mintic,2026-12-28
+co-mf1j0,,,,88400,HKI50,,CO-MAG,Pivijay,town,10.46,-74.62,,,,,3,co-mintic,2026-12-28
+co-vx1ww,,,,88400,HKE99,,CO-CAU,Páez,,,,,,,,3,co-mintic,2026-12-28
+co-r125c,,,,88400,HKF25,,CO-CAU,Rosas,town,2.26,-76.74,,,,,3,co-mintic,2026-12-28
+co-mrqga,,,,88400,HKB37,,CO-ANT,San Luis,,,,,,,,3,co-mintic,2026-12-28
+co-dydqf,,,,88400,HKB47,,CO-ANT,San Pedro de Urabá,town,8.28,-76.38,,,,,3,co-mintic,2026-12-28
+co-tfa9x,,,,88400,HKB38,,CO-ANT,San Pedro de los Milagros,,,,,,,,3,co-mintic,2026-12-28
+co-nwmkx,,,,88400,HJA23,,CO-MAG,Santa Bárbara de Pinto,,,,,,,,3,co-mintic,2026-12-28
+co-eddh8,,,,88500,HJJL,,CO-BOL,Cartagena de Indias,,,,,,,,3,co-mintic,2026-12-28
+co-0chsg,,,,88500,HKA63,,CO-ANT,Chigorodó,town,7.67,-76.68,,,,,3,co-mintic,2026-12-28
+co-hj1w9,,,,88500,HKA49,,CO-ANT,Ciudad Bolívar,town,5.85,-76.03,,,,,3,co-mintic,2026-12-28
+co-varzm,,,,88500,HJQA,,CO-NAR,Pasto,town,1.21,-77.28,,,,,3,co-mintic,2026-12-28
+co-acep4,,,,88500,HKB34,,CO-ANT,San Carlos,town,7.79,-74.77,,,,,3,co-mintic,2026-12-28
+co-1m7pq,,,,88500,HKJ65,,CO-NAR,San Pedro de Cartago,,,,,,,,3,co-mintic,2026-12-28
+co-wzwnm,,,,88500,HKB41,,CO-ANT,San Vicente Ferrer,,,,,,,,3,co-mintic,2026-12-28
+co-dbdh7,,,,88500,HJSA,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-e1021,,,,88600,HJH25,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-1z0xz,,,,88600,HKF51,,CO-CES,Manaure Balcón del Cesar,town,10.39,-73.03,,,,,3,co-mintic,2026-12-28
+co-dja94,,,,88600,HJL67,,CO-CUN,Nilo,town,4.31,-74.62,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,88600,HJB41,,CO-BOY,Tibasosa,,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,88700,HJD62,,CO-SAN,Barrancabermeja,town,7.07,-73.85,,,,,3,co-mintic,2026-12-28
+co-7sm4e,,,,88700,HJZ83,,CO-NAR,Cumbal,town,0.91,-77.79,,,,,3,co-mintic,2026-12-28
+co-576rq,,,,88700,HJD41,,CO-NAR,Guachucal,,,,,,,,3,co-mintic,2026-12-28
+co-hdtf4,,,,88700,HKE63,,CO-CAS,Maní,town,4.82,-72.28,,,,,3,co-mintic,2026-12-28
+co-6xaf8,,,,88700,HKE64,,CO-CAS,Monterrey,town,4.88,-72.9,,,,,3,co-mintic,2026-12-28
+co-zn1a3,,,,88700,HKE67,,CO-CAS,Paz de Ariporo,town,5.88,-71.89,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,88700,HJB23,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,88700,HJM29,,CO-LAG,Riohacha,town,11.54,-72.91,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,88700,HJO35,,CO-NSA,San José de Cúcuta,town,7.91,-72.5,,,,,3,co-mintic,2026-12-28
+co-av64v,,,,88700,HKF57,,CO-CES,San Martín,town,8,-73.51,,,,,3,co-mintic,2026-12-28
+co-wtsmr,,,,88700,HKE72,,CO-CAS,Sácama,,,,,,,,3,co-mintic,2026-12-28
+co-5gf49,,,,88700,HKE75,,CO-CAS,Trinidad,town,5.41,-71.66,,,,,3,co-mintic,2026-12-28
+co-ky3vy,,,,88700,HJU76,,CO-CES,Valledupar,town,10.47,-73.25,,,,,3,co-mintic,2026-12-28
+co-vpdrn,,,,88700,HKE76,,CO-CAS,Villanueva,town,5.28,-71.97,,,,,3,co-mintic,2026-12-28
+co-jvjse,,,,88800,HKI61,,CO-MET,Acacías,town,3.99,-73.76,,,,,3,co-mintic,2026-12-28
+co-jv6cn,,,,88800,HKK71,,CO-SAN,Aratoca,,,,,,,,3,co-mintic,2026-12-28
+co-nsvt8,,,,88800,HJS53,,CO-SAN,Barbosa,town,5.93,-73.62,,,,,3,co-mintic,2026-12-28
+co-x7mjb,,,,88800,HKK78,,CO-SAN,Cabrera,,,,,,,,3,co-mintic,2026-12-28
+co-nyp7z,,,,88800,HJS57,,CO-SAN,Floridablanca,town,7.06,-73.09,,,,,3,co-mintic,2026-12-28
+co-bcn4s,,,,88800,HKL20,,CO-SAN,Florián,,,,,,,,3,co-mintic,2026-12-28
+co-dc6sn,,,,88800,HKH92,,CO-HUI,Garzón,town,2.2,-75.63,,,,,3,co-mintic,2026-12-28
+co-s2fwh,,,,88800,HJU98,,CO-TOL,Ibagué,town,4.44,-75.2,,,,,3,co-mintic,2026-12-28
+co-s7eg8,,,,88800,HKH98,,CO-HUI,La Argentina,,,,,,,,3,co-mintic,2026-12-28
+co-kzjpf,,,,88800,HKI23,,CO-HUI,Paicol,,,,,,,,3,co-mintic,2026-12-28
+co-jy2c6,,,,88800,HKI24,,CO-HUI,Palermo,town,2.89,-75.43,,,,,3,co-mintic,2026-12-28
+co-1tjp9,,,,88800,HKI79,,CO-MET,Puerto Lleras,town,3.02,-73.4,,,,,3,co-mintic,2026-12-28
+co-f7vbp,,,,88800,HKI80,,CO-MET,Puerto López,town,4.1,-72.96,,,,,3,co-mintic,2026-12-28
+co-0qc6v,,,,88800,HKI29,,CO-HUI,Saladoblanco,town,1.99,-76.04,,,,,3,co-mintic,2026-12-28
+co-6gkj2,,,,88800,HKI30,,CO-HUI,San Agustín,town,1.88,-76.27,,,,,3,co-mintic,2026-12-28
+co-z0h61,,,,88800,HJU96,,CO-SUC,Sincelejo,town,9.3,-75.39,,,,,3,co-mintic,2026-12-28
+co-z7gm7,,,,88800,HKI32,,CO-HUI,Suaza,,,,,,,,3,co-mintic,2026-12-28
+co-1we7j,,,,88800,HKI73,,CO-MET,Uribe,,,,,,,,3,co-mintic,2026-12-28
+co-4h502,,,,88800,HKI39,,CO-HUI,Yaguará,town,2.66,-75.52,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,88900,HJHG,,CO-ARA,Arauquita,town,7.03,-71.43,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,88900,HJHR,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-55znt,,,,88900,HJG38,,CO-ANT,Copacabana,town,6.35,-75.51,,,,,3,co-mintic,2026-12-28
+co-107z1,,,,88900,HKE90,,CO-CAU,Inzá,,,,,,,,3,co-mintic,2026-12-28
+co-6g7sg,,,,88900,HKE92,,CO-CAU,La Sierra,town,2.18,-76.76,,,,,3,co-mintic,2026-12-28
+co-64wkj,,,,88900,HJG48,,CO-ANT,Liborina,town,6.68,-75.81,,,,,3,co-mintic,2026-12-28
+co-s94zh,,,,88900,HKE95,,CO-CAU,Mercaderes,town,1.8,-77.17,,,,,3,co-mintic,2026-12-28
+co-j88pv,,,,88900,HKF27,,CO-CAU,Santa Rosa,,,,,,,,3,co-mintic,2026-12-28
+co-v20sd,,,,88900,HKF32,,CO-CAU,Timbío,,,,,,,,3,co-mintic,2026-12-28
+co-rgmce,,,,89000,HKM70,,CO-VAC,Bolívar,,,,,,,,3,co-mintic,2026-12-28
+co-sea8z,,,,89000,HKF81,,CO-COR,Buenavista,town,9.05,-76,,,,,3,co-mintic,2026-12-28
+co-r1pj6,,,,89000,HKM77,,CO-VAC,Cartago,town,4.75,-75.91,,,,,3,co-mintic,2026-12-28
+co-abkzk,,,,89000,HKF85,,CO-COR,Chinú,town,9.11,-75.4,,,,,3,co-mintic,2026-12-28
+co-05cwn,,,,89000,HKF86,,CO-COR,Ciénaga de Oro,town,8.87,-75.62,,,,,3,co-mintic,2026-12-28
+co-4ct3g,,,,89000,HJJ49,,CO-COR,Cotorra,town,9.04,-75.79,,,,,3,co-mintic,2026-12-28
+co-wapf4,,,,89000,HKC28,,CO-BOL,El Carmen de Bolívar,town,9.72,-75.12,,,,,3,co-mintic,2026-12-28
+co-6rg13,,,,89000,HKC32,,CO-BOL,Margarita,town,9.16,-74.27,,,,,3,co-mintic,2026-12-28
+co-nmmg0,,,,89000,HJU78,,CO-COR,Montería,town,8.75,-75.88,,,,,3,co-mintic,2026-12-28
+co-3bjt0,,,,89000,HKF92,,CO-COR,Moñitos,town,8.25,-76.05,,,,,3,co-mintic,2026-12-28
+co-4brnt,,,,89000,HKC36,,CO-BOL,Pinillos,town,8.92,-74.47,,,,,3,co-mintic,2026-12-28
+co-1ksjm,,,,89000,HJSM,,CO-MAG,Plato,town,9.79,-74.78,,,,,3,co-mintic,2026-12-28
+co-egj67,,,,89000,HKF97,,CO-COR,Purísima de la Concepción,town,9.24,-75.72,,,,,3,co-mintic,2026-12-28
+co-v69yx,,,,89000,HKM94,,CO-VAC,Restrepo,town,3.82,-76.52,,,,,3,co-mintic,2026-12-28
+co-8d0jw,,,,89000,HKC37,,CO-BOL,Río Viejo,town,8.59,-73.84,,,,,3,co-mintic,2026-12-28
+co-askzm,,,,89000,HKC43,,CO-BOL,Simití,town,7.96,-73.94,,,,,3,co-mintic,2026-12-28
+co-2zbn5,,,,89000,HKN21,,CO-VAC,Tuluá,town,4.08,-76.2,,,,,3,co-mintic,2026-12-28
+co-zbqbv,,,,89000,HKC50,,CO-BOL,Turbaco,town,10.33,-75.41,,,,,3,co-mintic,2026-12-28
+co-9z152,,,,89100,HKH61,,CO-GUA,Barrancominas,,,,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,89100,HJCF,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-06ex1,,,,89100,HJN55,,CO-NAR,Belén,,,,,,,,3,co-mintic,2026-12-28
+co-8pnr4,,,,89100,HKAZ,,CO-CAL,Chinchiná,town,4.98,-75.6,,,,,3,co-mintic,2026-12-28
+co-xdzah,,,,89100,HKI66,,CO-MET,Cumaral,town,4.27,-73.49,,,,,3,co-mintic,2026-12-28
+co-838a6,,,,89100,HKC77,,CO-BOY,Cómbita,,,,,,,,3,co-mintic,2026-12-28
+co-370c8,,,,89100,HJB29,,CO-NAR,Ipiales,town,0.83,-77.64,,,,,3,co-mintic,2026-12-28
+co-akp8w,,,,89100,HKE23,,CO-CAL,La Dorada,town,5.45,-74.66,,,,,3,co-mintic,2026-12-28
+co-y7n7k,,,,89100,HKG75,,CO-CUN,La Peña,,,,,,,,3,co-mintic,2026-12-28
+co-x8khc,,,,89100,HJA53,,CO-LAG,Maicao,town,11.38,-72.24,,,,,3,co-mintic,2026-12-28
+co-myxcn,,,,89100,HKI76,,CO-MET,Mesetas,town,3.38,-74.04,,,,,3,co-mintic,2026-12-28
+co-7bqe2,,,,89100,HJR68,,CO-ANT,Peque,town,7.02,-75.91,,,,,3,co-mintic,2026-12-28
+co-w6r52,,,,89100,HJB68,,CO-CAU,Santander de Quilichao,town,3.01,-76.48,,,,,3,co-mintic,2026-12-28
+co-218ss,,,,89100,HKH38,,CO-CUN,Tausa,,,,,,,,3,co-mintic,2026-12-28
+co-taeep,,,,89200,HKF37,,CO-CES,Agustín Codazzi,town,10.04,-73.24,,,,,3,co-mintic,2026-12-28
+co-zpdyk,,,,89200,HJA48,,CO-ANT,Angostura,,,,,,,,3,co-mintic,2026-12-28
+co-hwskg,,,,89200,HKF38,,CO-CES,Astrea,town,9.5,-73.98,,,,,3,co-mintic,2026-12-28
+co-79m78,,,,89200,HKF46,,CO-CES,Gamarra,town,8.32,-73.74,,,,,3,co-mintic,2026-12-28
+co-zsd1r,,,,89200,HJQ56,,CO-VAC,La Unión,town,4.53,-76.1,,,,,3,co-mintic,2026-12-28
+co-5y4tz,,,,89200,HKF52,,CO-CES,Pailitas,town,8.96,-73.62,,,,,3,co-mintic,2026-12-28
+co-vf5sg,,,,89200,HKF53,,CO-CES,Pelaya,town,8.69,-73.66,,,,,3,co-mintic,2026-12-28
+co-4x51a,,,,89200,HJJ62,,CO-NSA,Puerto Santander,town,8.36,-72.41,,,,,3,co-mintic,2026-12-28
+co-7cs6j,,,,89200,HJD64,,CO-CAS,Yopal,town,5.34,-72.39,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,89300,HJC85,,CO-ARA,Arauca,town,7.08,-70.76,,,,,3,co-mintic,2026-12-28
+co-v27ev,,,,89300,HJPR,,CO-ATL,Campo de la Cruz,town,10.38,-74.88,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,89300,HJYN,,CO-ANT,Chigorodó,town,7.67,-76.68,,,,,3,co-mintic,2026-12-28
+co-sf3qe,,,,89300,HJL52,,CO-CUN,Chocontá,town,5.14,-73.69,,,,,3,co-mintic,2026-12-28
+co-yk95q,,,,89300,HJM52,,CO-HUI,Gigante,town,2.39,-75.55,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,89300,HJB27,,CO-CUN,Girardot,,,,,,,,3,co-mintic,2026-12-28
+co-aanjy,,,,89300,HJB98,,CO-MET,Granada,town,3.55,-73.71,,,,,3,co-mintic,2026-12-28
+co-bsk3q,,,,89300,HJO66,,CO-PUT,Mocoa,town,1.15,-76.65,,,,,3,co-mintic,2026-12-28
+co-8nb15,,,,89300,HKD28,,CO-BOY,Moniquirá,town,5.88,-73.57,,,,,3,co-mintic,2026-12-28
+co-hy3k2,,,,89300,HJU92,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-40kny,,,,89300,HKK64,,CO-RIS,Quinchía,town,5.34,-75.73,,,,,3,co-mintic,2026-12-28
+co-296mq,,,,89300,HJA98,,CO-LAG,Riohacha,town,11.54,-72.91,,,,,3,co-mintic,2026-12-28
+co-y4trw,,,,89300,HJH21,,CO-ARA,Saravena,,,,,,,,3,co-mintic,2026-12-28
+co-4a66q,,,,89400,HKA31,,CO-ANT,Alejandría,,,,,,,,3,co-mintic,2026-12-28
+co-b6q70,,,,89400,HJB92,,CO-MAG,Algarrobo,town,10.19,-74.58,,,,,3,co-mintic,2026-12-28
+co-jdbxs,,,,89400,HKA43,,CO-ANT,Armenia,,,,,,,,3,co-mintic,2026-12-28
+co-jg2gr,,,,89400,HKA58,,CO-ANT,Caramanta,,,,,,,,3,co-mintic,2026-12-28
+co-yrmra,,,,89400,HKA61,,CO-ANT,Carolina,,,,,,,,3,co-mintic,2026-12-28
+co-q94n3,,,,89400,HKA62,,CO-ANT,Caucasia,town,7.99,-75.19,,,,,3,co-mintic,2026-12-28
+co-pjhv4,,,,89400,HKA68,,CO-ANT,Copacabana,town,6.35,-75.51,,,,,3,co-mintic,2026-12-28
+co-p58bp,,,,89400,HKB43,,CO-ANT,El Santuario,town,6.14,-75.26,,,,,3,co-mintic,2026-12-28
+co-3xe4g,,,,89400,HKE87,,CO-CAU,El Tambo,town,2.45,-76.81,,,,,3,co-mintic,2026-12-28
+co-csexg,,,,89400,HKE89,,CO-CAU,Guapi,town,2.57,-77.89,,,,,3,co-mintic,2026-12-28
+co-6jp56,,,,89400,HKA88,,CO-ANT,Jericó,town,5.79,-75.79,,,,,3,co-mintic,2026-12-28
+co-804m9,,,,89400,HKE93,,CO-CAU,La Vega,,,,,,,,3,co-mintic,2026-12-28
+co-ntvwt,,,,89400,HKB25,,CO-ANT,Puerto Berrío,town,6.49,-74.4,,,,,3,co-mintic,2026-12-28
+co-d6bww,,,,89400,HKB28,,CO-ANT,Remedios,town,7.03,-74.69,,,,,3,co-mintic,2026-12-28
+co-a0y6g,,,,89400,HKB29,,CO-ANT,Retiro,town,6.06,-75.5,,,,,3,co-mintic,2026-12-28
+co-c6w5c,,,,89400,HKB32,,CO-ANT,Salgar,town,5.97,-75.97,,,,,3,co-mintic,2026-12-28
+co-rk7jq,,,,89400,HKB35,,CO-ANT,San Francisco,,,,,,,,3,co-mintic,2026-12-28
+co-gay14,,,,89400,HKB36,,CO-ANT,San Jerónimo,town,6.44,-75.73,,,,,3,co-mintic,2026-12-28
+co-ksvwn,,,,89400,HJU82,,CO-MAG,Santa Marta,town,11.24,-74.19,,,,,3,co-mintic,2026-12-28
+co-6m86m,,,,89400,HKB59,,CO-ANT,Urrao,town,6.32,-76.13,,,,,3,co-mintic,2026-12-28
+co-fsg3j,,,,89400,HKB63,,CO-ANT,Venecia,town,5.96,-75.74,,,,,3,co-mintic,2026-12-28
+co-z1530,,,,89400,HKB65,,CO-ANT,Yalí,,,,,,,,3,co-mintic,2026-12-28
+co-z6mwj,,,,89400,HKB67,,CO-ANT,Yolombó,town,6.6,-75.01,,,,,3,co-mintic,2026-12-28
+co-63a6z,,,,89500,HJH38,,CO-BOL,Cartagena de Indias,,,,,,,,3,co-mintic,2026-12-28
+co-3h6bd,,,,89500,HJP83,,CO-TOL,Chaparral,town,3.72,-75.48,,,,,3,co-mintic,2026-12-28
+co-kv45h,,,,89500,HJB89,,CO-LAG,Maicao,town,11.38,-72.24,,,,,3,co-mintic,2026-12-28
+co-pvqfn,,,,89500,HJB52,,CO-VAC,Palmira,town,3.53,-76.3,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,89500,HJN85,,CO-NAR,Pasto,town,1.21,-77.28,,,,,3,co-mintic,2026-12-28
+co-pq0h1,,,,89500,HJA60,,CO-BOY,Puerto Boyacá,town,5.98,-74.59,,,,,3,co-mintic,2026-12-28
+co-403pj,,,,89600,HJD44,,CO-CHO,Atrato,,,,,,,,3,co-mintic,2026-12-28
+co-5djv3,,,,89600,HJU64,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-6ppg1,,,,89600,HKG36,,CO-CUN,Cachipay,,,,,,,,3,co-mintic,2026-12-28
+co-f9z72,,,,89600,HKC68,,CO-BOY,Chinavita,,,,,,,,3,co-mintic,2026-12-28
+co-0xwsm,,,,89600,HKC74,,CO-BOY,Chivatá,,,,,,,,3,co-mintic,2026-12-28
+co-bqrgh,,,,89600,HJE81,,CO-CUN,Guasca,,,,,,,,3,co-mintic,2026-12-28
+co-9g5jk,,,,89600,HKC95,,CO-BOY,Güicán de la Sierra,,,,,,,,3,co-mintic,2026-12-28
+co-yrgn0,,,,89600,HKD20,,CO-BOY,La Uvita,,,,,,,,3,co-mintic,2026-12-28
+co-abbxn,,,,89600,HKD40,,CO-BOY,Pauna,town,5.66,-73.98,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,89600,HJW38,,CO-CHO,Riosucio,town,7.44,-77.12,,,,,3,co-mintic,2026-12-28
+co-3ed3c,,,,89600,HKD72,,CO-BOY,Sotaquirá,,,,,,,,3,co-mintic,2026-12-28
+co-vzv0j,,,,89700,HJF58,,CO-ARA,Arauquita,town,7.03,-71.43,,,,,3,co-mintic,2026-12-28
+co-fewbv,,,,89700,HKH80,,CO-GUV,El Retorno,town,2.33,-72.63,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,89700,HJI41,,CO-CAL,Manizales,town,5.07,-75.51,,,,,3,co-mintic,2026-12-28
+co-19hkb,,,,89700,HKH81,,CO-GUV,Miraflores,town,1.34,-71.95,,,,,3,co-mintic,2026-12-28
+co-gwd2n,,,,89700,HJM61,,CO-HUI,Neiva,town,2.93,-75.28,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,89700,HJO36,,CO-NSA,San José de Cúcuta,town,7.91,-72.5,,,,,3,co-mintic,2026-12-28
+co-pkc0v,,,,89700,HJK75,,CO-CES,Valledupar,town,10.47,-73.25,,,,,3,co-mintic,2026-12-28
+co-xte1p,,,,89700,HJI91,,CO-CAS,Yopal,town,5.34,-72.39,,,,,3,co-mintic,2026-12-28
+co-wycw1,,,,89800,HJE54,,CO-PUT,Mocoa,town,1.15,-76.65,,,,,3,co-mintic,2026-12-28
+co-pvqfn,,,,89900,HJCK,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-xbcxv,,,,89900,HJRT,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-gdfs9,,,,90000,HJC25,,CO-COR,Montería,town,8.75,-75.88,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,90000,HJA56,,CO-VAC,Palmira,town,3.53,-76.3,,,,,3,co-mintic,2026-12-28
+co-fnved,,,,90000,HJB35,,CO-BOL,Santa Rosa del Sur,town,7.96,-74.05,,,,,3,co-mintic,2026-12-28
+co-yb0qk,,,,90100,HJQU,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-f69nw,,,,90100,HKE20,,CO-CAL,Belalcázar,town,4.99,-75.81,,,,,3,co-mintic,2026-12-28
+co-ds40r,,,,90100,HKI98,,CO-NAR,Consacá,,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,90100,HJA86,,CO-BOY,Duitama,town,5.82,-73.03,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,90100,HJXI,,CO-CAU,El Tambo,town,2.45,-76.81,,,,,3,co-mintic,2026-12-28
+co-hfzks,,,,90100,HKK46,,CO-QUI,Filandia,town,4.67,-75.66,,,,,3,co-mintic,2026-12-28
+co-rh9fp,,,,90100,HKJ30,,CO-NAR,Guachucal,,,,,,,,3,co-mintic,2026-12-28
+co-0mrk7,,,,90100,HKJ34,,CO-NAR,Imués,,,,,,,,3,co-mintic,2026-12-28
+co-4qn41,,,,90100,HJI64,,CO-CAQ,La Montañita,,,,,,,,3,co-mintic,2026-12-28
+co-z4eyb,,,,90100,HJR71,,CO-LAG,Maicao,town,11.38,-72.24,,,,,3,co-mintic,2026-12-28
+co-5mbd5,,,,90100,HKE28,,CO-CAL,Marquetalia,town,5.3,-75.05,,,,,3,co-mintic,2026-12-28
+co-5kjry,,,,90100,HKK60,,CO-RIS,Marsella,town,4.94,-75.74,,,,,3,co-mintic,2026-12-28
+co-8wre2,,,,90100,HKE36,,CO-CAL,Salamina,town,5.41,-75.49,,,,,3,co-mintic,2026-12-28
+co-4asts,,,,90100,HJJ42,,CO-CAL,San José,,,,,,,,3,co-mintic,2026-12-28
+co-ccgej,,,,90200,HJK57,,CO-CES,Bosconia,town,9.97,-73.89,,,,,3,co-mintic,2026-12-28
+co-7re8w,,,,90200,HJZ80,,CO-LAG,Uribia,town,11.72,-72.27,,,,,3,co-mintic,2026-12-28
+co-9fjp6,,,,90300,HJL43,,CO-CUN,Agua de Dios,town,4.38,-74.67,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,90300,HJG93,,CO-ARA,Arauca,town,7.08,-70.76,,,,,3,co-mintic,2026-12-28
+co-rz4xx,,,,90300,HJR84,,CO-MAG,Ciénaga,town,11.01,-74.25,,,,,3,co-mintic,2026-12-28
+co-gwge5,,,,90300,HJZ74,,CO-ANT,Jardín,town,5.6,-75.82,,,,,3,co-mintic,2026-12-28
+co-0e2h5,,,,90300,HJU72,,CO-CAL,Manizales,town,5.07,-75.51,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,90300,HJPE,,CO-HUI,Neiva,town,2.93,-75.28,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,90300,HJA85,,CO-ANT,Puerto Berrío,town,6.49,-74.4,,,,,3,co-mintic,2026-12-28
+co-7dncj,,,,90300,HJF36,,CO-LAG,Riohacha,town,11.54,-72.91,,,,,3,co-mintic,2026-12-28
+co-dm8t7,,,,90300,HJE27,,CO-ANT,Sabaneta,town,6.15,-75.62,,,,,3,co-mintic,2026-12-28
+co-1bard,,,,90300,HJC43,,CO-PUT,San Francisco,,,,,,,,3,co-mintic,2026-12-28
+co-8727t,,,,90300,HJC77,,CO-PUT,San Miguel,,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,90300,HJD63,,CO-NSA,Tibú,town,8.64,-72.74,,,,,3,co-mintic,2026-12-28
+co-7b8bx,,,,90300,HJB99,,CO-CHO,Unión Panamericana,,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,90300,HJC49,,CO-MET,Uribe,,,,,,,,3,co-mintic,2026-12-28
+co-wp9ny,,,,90300,HJQ68,,CO-VAC,Versalles,,,,,,,,3,co-mintic,2026-12-28
+co-xb3ae,,,,90300,HJQF,,CO-MET,Villavicencio,town,4.13,-73.63,,,,,3,co-mintic,2026-12-28
+co-2azc9,,,,90400,HJUD,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-gyabs,,,,90400,HJG31,,CO-ANT,Cañasgordas,town,6.75,-76.03,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,90500,HJQW,,CO-BOL,Cartagena de Indias,,,,,,,,3,co-mintic,2026-12-28
+co-82zwz,,,,90500,HJP92,,CO-TOL,Honda,town,5.21,-74.74,,,,,3,co-mintic,2026-12-28
+co-7d1ey,,,,90500,HJA52,,CO-ANT,Marinilla,town,6.17,-75.34,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,90500,HJIY,,CO-COR,Montería,town,8.75,-75.88,,,,,3,co-mintic,2026-12-28
+co-qkshs,,,,90500,HJH47,,CO-BOL,Santa Cruz de Mompox,,,,,,,,3,co-mintic,2026-12-28
+co-8sx8m,,,,90500,HJAF,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-b0mqp,,,,90500,HJJ70,,CO-CAS,Yopal,town,5.34,-72.39,,,,,3,co-mintic,2026-12-28
+co-jkbmj,,,,90600,HJF26,,CO-CES,Agustín Codazzi,town,10.04,-73.24,,,,,3,co-mintic,2026-12-28
+co-nme17,,,,90600,HKC57,,CO-BOY,Belén,town,5.99,-72.91,,,,,3,co-mintic,2026-12-28
+co-2cbfg,,,,90600,HKC61,,CO-BOY,Boyacá,,,,,,,,3,co-mintic,2026-12-28
+co-r0ved,,,,90600,HKC63,,CO-BOY,Buenavista,,,,,,,,3,co-mintic,2026-12-28
+co-ht71p,,,,90600,HKC84,,CO-BOY,Duitama,town,5.82,-73.03,,,,,3,co-mintic,2026-12-28
+co-4s7cp,,,,90600,HKC90,,CO-BOY,Gámeza,,,,,,,,3,co-mintic,2026-12-28
+co-6fz3y,,,,90600,HKD22,,CO-BOY,Labranzagrande,,,,,,,,3,co-mintic,2026-12-28
+co-4p4by,,,,90600,HKD43,,CO-BOY,Pesca,town,5.55,-73.05,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,90600,HJV91,,CO-GUV,San José del Guaviare,town,2.57,-72.64,,,,,3,co-mintic,2026-12-28
+co-02v8g,,,,90600,HJA95,,CO-NAR,Sandoná,town,1.29,-77.47,,,,,3,co-mintic,2026-12-28
+co-tj9x1,,,,90600,HJC39,,CO-ANT,Santa Fé de Antioquia,town,6.56,-75.83,,,,,3,co-mintic,2026-12-28
+co-2bg4b,,,,90600,HKD78,,CO-BOY,Tenza,,,,,,,,3,co-mintic,2026-12-28
+co-y3x5z,,,,90600,HKD81,,CO-BOY,Tinjacá,,,,,,,,3,co-mintic,2026-12-28
+co-s3htp,,,,90600,HKD88,,CO-BOY,Tununguá,,,,,,,,3,co-mintic,2026-12-28
+co-a42y3,,,,90600,HKD96,,CO-BOY,Zetaquira,,,,,,,,3,co-mintic,2026-12-28
+co-77102,,,,90600,HKD92,,CO-BOY,Úmbita,,,,,,,,3,co-mintic,2026-12-28
+co-e1021,,,,90700,HJCQ,,CO-QUI,Armenia,town,4.54,-75.67,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,90700,HJA63,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,90700,HJQ72,,CO-SAN,Bucaramanga,town,7.12,-73.12,,,,,3,co-mintic,2026-12-28
+co-q6em7,,,,90700,HKJ20,,CO-NAR,Córdoba,,,,,,,,3,co-mintic,2026-12-28
+co-v1wzw,,,,90700,HJZ99,,CO-CAQ,Milán,town,1.29,-75.51,,,,,3,co-mintic,2026-12-28
+co-6ygc7,,,,90700,HJZ87,,CO-CAU,Puracé,,,,,,,,3,co-mintic,2026-12-28
+co-xgbx3,,,,90700,HJZ71,,CO-CES,Valledupar,town,10.47,-73.25,,,,,3,co-mintic,2026-12-28
+co-adpjw,,,,90700,HKL72,,CO-SAN,Vélez,town,6.01,-73.67,,,,,3,co-mintic,2026-12-28
+co-00sa8,,,,90800,HJM44,,CO-HUI,Acevedo,,,,,,,,3,co-mintic,2026-12-28
+co-r8xr1,,,,90800,HJD65,,CO-CHO,Quibdó,town,5.69,-76.66,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,90900,HJYY,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-xb3ae,,,,90900,HJE72,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-tan6c,,,,90900,HJU45,,CO-NAR,Samaniego,town,1.34,-77.6,,,,,3,co-mintic,2026-12-28
+co-rhyz9,,,,91000,HJJ31,,CO-BOL,Arenal,town,8.46,-73.94,,,,,3,co-mintic,2026-12-28
+co-dbn05,,,,91000,HJJ32,,CO-BOL,Cantagallo,town,7.38,-73.92,,,,,3,co-mintic,2026-12-28
+co-zz6a2,,,,91000,HJL25,,CO-COR,Ciénaga de Oro,town,8.87,-75.62,,,,,3,co-mintic,2026-12-28
+co-yd9d5,,,,91000,HJJ35,,CO-BOL,El Peñón,town,8.99,-73.95,,,,,3,co-mintic,2026-12-28
+co-2va5h,,,,91000,HJQ55,,CO-VAC,Guacarí,town,3.76,-76.33,,,,,3,co-mintic,2026-12-28
+co-jjgd4,,,,91000,HJJ37,,CO-BOL,Montecristo,town,8.3,-74.47,,,,,3,co-mintic,2026-12-28
+co-a55vz,,,,91000,HJJ41,,CO-BOL,Tiquisio,town,8.56,-74.26,,,,,3,co-mintic,2026-12-28
+co-g1rsh,,,,91100,HJE85,,CO-CAQ,Belén de los Andaquíes,,,,,,,,3,co-mintic,2026-12-28
+co-33cap,,,,91100,HJXB,,CO-BOL,Cartagena de Indias,,,,,,,,3,co-mintic,2026-12-28
+co-fb4d7,,,,91100,HJD43,,CO-ANT,Concepción,,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,91100,HJS46,,CO-MET,Granada,town,3.55,-73.71,,,,,3,co-mintic,2026-12-28
+co-6qkzh,,,,91100,HJB43,,CO-NAR,San Andrés de Tumaco,town,1.79,-78.79,,,,,3,co-mintic,2026-12-28
+co-0y0qp,,,,91100,HJZ91,,CO-NAR,Túquerres,town,1.09,-77.62,,,,,3,co-mintic,2026-12-28
+co-7cv4a,,,,91200,HKK70,,CO-SAN,Albania,,,,,,,,3,co-mintic,2026-12-28
+co-gwrfh,,,,91200,HKK74,,CO-SAN,Barrancabermeja,town,7.07,-73.85,,,,,3,co-mintic,2026-12-28
+co-s7kwp,,,,91200,HJO28,,CO-NSA,Bochalema,,,,,,,,3,co-mintic,2026-12-28
+co-s6he5,,,,91200,HKL36,,CO-SAN,Lebrija,town,7.11,-73.22,,,,,3,co-mintic,2026-12-28
+co-erw82,,,,91200,HKL44,,CO-SAN,Oiba,,,,,,,,3,co-mintic,2026-12-28
+co-vweav,,,,91200,HKL45,,CO-SAN,Onzaga,,,,,,,,3,co-mintic,2026-12-28
+co-ak41m,,,,91200,HKL64,,CO-SAN,San Vicente de Chucurí,town,6.88,-73.41,,,,,3,co-mintic,2026-12-28
+co-3tve7,,,,91200,HKL66,,CO-SAN,Santa Helena del Opón,,,,,,,,3,co-mintic,2026-12-28
+co-snd6n,,,,91200,HKL62,,CO-SAN,Simacota,,,,,,,,3,co-mintic,2026-12-28
+co-gef39,,,,91200,HKL71,,CO-SAN,Valle de San José,,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,91300,HJG94,,CO-ARA,Arauca,town,7.08,-70.76,,,,,3,co-mintic,2026-12-28
+co-nexdw,,,,91300,HKI63,,CO-MET,Cabuyaro,,,,,,,,3,co-mintic,2026-12-28
+co-6qkzh,,,,91300,HJG35,,CO-ANT,Caucasia,town,7.99,-75.19,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,91300,HJB88,,CO-ANT,Fredonia,town,5.93,-75.67,,,,,3,co-mintic,2026-12-28
+co-021m5,,,,91300,HKK48,,CO-QUI,La Tebaida,town,4.45,-75.79,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,91300,HJQ73,,CO-VAU,Mitú,town,1.26,-70.24,,,,,3,co-mintic,2026-12-28
+co-ttbsf,,,,91300,HJO73,,CO-PUT,Puerto Asís,town,0.51,-76.5,,,,,3,co-mintic,2026-12-28
+co-rsyd0,,,,91300,HJG63,,CO-ANT,Puerto Nare,,,,,,,,3,co-mintic,2026-12-28
+co-9vmxg,,,,91300,HJR50,,CO-GUV,San José del Guaviare,town,2.57,-72.64,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,91300,HJD93,,CO-BOY,Villa de Leyva,town,5.63,-73.52,,,,,3,co-mintic,2026-12-28
+co-4gznq,,,,91400,HKE78,,CO-CAU,Almaguer,,,,,,,,3,co-mintic,2026-12-28
+co-zt2ea,,,,91400,HJDB,,CO-CUN,Facatativá,town,4.81,-74.35,,,,,3,co-mintic,2026-12-28
+co-rt11z,,,,91400,HJL63,,CO-CUN,Junín,,,,,,,,3,co-mintic,2026-12-28
+co-649hh,,,,91400,HKF33,,CO-CAU,Timbiquí,town,2.77,-77.67,,,,,3,co-mintic,2026-12-28
+co-qcd4p,,,,91500,HJA90,,CO-NAR,Chachagüí,,,,,,,,3,co-mintic,2026-12-28
+co-45es6,,,,91500,HJW55,,CO-LAG,Fonseca,town,10.89,-72.85,,,,,3,co-mintic,2026-12-28
+co-pvqfn,,,,91500,HJSU,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-hj9zf,,,,91600,HKG39,,CO-CUN,Cáqueza,town,4.41,-73.95,,,,,3,co-mintic,2026-12-28
+co-rev8d,,,,91600,HKG58,,CO-CUN,Gachancipá,town,4.99,-73.87,,,,,3,co-mintic,2026-12-28
+co-j38nz,,,,91600,HKG61,,CO-CUN,Girardot,,,,,,,,3,co-mintic,2026-12-28
+co-yna1m,,,,91600,HJJ52,,CO-CUN,Granada,,,,,,,,3,co-mintic,2026-12-28
+co-5ckw0,,,,91600,HJB79,,CO-ATL,Malambo,town,10.86,-74.77,,,,,3,co-mintic,2026-12-28
+co-x7qg4,,,,91600,HKG92,,CO-CUN,Pasca,,,,,,,,3,co-mintic,2026-12-28
+co-c6afd,,,,91600,HKH28,,CO-CUN,San Juan de Rioseco,,,,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,91700,HJO93,,CO-SAN,Bucaramanga,town,7.12,-73.12,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,91700,HJC86,,CO-BOL,El Carmen de Bolívar,town,9.72,-75.12,,,,,3,co-mintic,2026-12-28
+co-qtyd3,,,,91700,HJSL,,CO-MAG,Fundación,town,10.52,-74.19,,,,,3,co-mintic,2026-12-28
+co-6qkzh,,,,91700,HJB56,,CO-COR,Lorica,town,9.24,-75.81,,,,,3,co-mintic,2026-12-28
+co-e1021,,,,91700,HJHC,,CO-CAL,Manizales,town,5.07,-75.51,,,,,3,co-mintic,2026-12-28
+co-rs5ds,,,,91700,HJI40,,CO-CAU,Popayán,town,2.44,-76.61,,,,,3,co-mintic,2026-12-28
+co-m1a7x,,,,91700,HKK51,,CO-QUI,Quimbaya,town,4.62,-75.76,,,,,3,co-mintic,2026-12-28
+co-9x8hz,,,,91700,HJM30,,CO-LAG,Riohacha,town,11.54,-72.91,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,91700,HJBE,,CO-NSA,San José de Cúcuta,town,7.91,-72.5,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,91700,HJM43,,CO-GUV,San José del Guaviare,town,2.57,-72.64,,,,,3,co-mintic,2026-12-28
+co-yvn1a,,,,91700,HJN97,,CO-NAR,San Pablo,town,1.67,-77.01,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,91700,HJI93,,CO-CAS,Yopal,town,5.34,-72.39,,,,,3,co-mintic,2026-12-28
+co-w8nr3,,,,91800,HJD68,,CO-ANT,Betania,,,,,,,,3,co-mintic,2026-12-28
+co-6vrqd,,,,91800,HJB50,,CO-CHO,Medio Baudó,,,,,,,,3,co-mintic,2026-12-28
+co-rgq04,,,,91800,HJM64,,CO-HUI,Paicol,,,,,,,,3,co-mintic,2026-12-28
+co-yb0qk,,,,91800,HJM65,,CO-HUI,Palermo,town,2.89,-75.43,,,,,3,co-mintic,2026-12-28
+co-2583g,,,,91800,HJW70,,CO-BOY,Villa de Leyva,town,5.63,-73.52,,,,,3,co-mintic,2026-12-28
+co-gnm3h,,,,91800,HJU84,,CO-MET,Villavicencio,town,4.13,-73.63,,,,,3,co-mintic,2026-12-28
+co-7xjj6,,,,91900,HJKZ,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-8ba4b,,,,91900,HJTO,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-q2q4c,,,,91900,HJF48,,CO-NAR,San Andrés de Tumaco,town,1.79,-78.79,,,,,3,co-mintic,2026-12-28
+co-fhwzd,,,,91900,HJX22,,CO-CAQ,San Vicente del Caguán,,,,,,,,3,co-mintic,2026-12-28
+co-p3r9b,,,,91900,HJS39,,CO-MAG,Santa Marta,town,11.24,-74.19,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,92000,HJQ60,,CO-VAC,Florida,town,3.32,-76.23,,,,,3,co-mintic,2026-12-28
+co-6hfqn,,,,92100,HKK54,,CO-RIS,Balboa,,,,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,92100,HJOJ,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,92100,HJB51,,CO-VAC,Buenaventura,town,3.58,-77,,,,,3,co-mintic,2026-12-28
+co-1x6r9,,,,92100,HKI95,,CO-NAR,Buesaco,town,1.38,-77.16,,,,,3,co-mintic,2026-12-28
+co-1dbe2,,,,92100,HJH69,,CO-BOY,Cubará,,,,,,,,3,co-mintic,2026-12-28
+co-0yfaf,,,,92100,HKK56,,CO-RIS,Dosquebradas,town,4.84,-75.67,,,,,3,co-mintic,2026-12-28
+co-cv03e,,,,92100,HKE46,,CO-CAQ,El Doncello,town,1.68,-75.28,,,,,3,co-mintic,2026-12-28
+co-nbnbk,,,,92100,HKI70,,CO-MET,Granada,town,3.55,-73.71,,,,,3,co-mintic,2026-12-28
+co-gqqcm,,,,92100,HKJ40,,CO-NAR,La Unión,town,1.6,-77.13,,,,,3,co-mintic,2026-12-28
+co-yrz3h,,,,92100,HKJ42,,CO-NAR,Linares,town,1.35,-77.52,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,92100,HJA32,,CO-BOY,Moniquirá,town,5.88,-73.57,,,,,3,co-mintic,2026-12-28
+co-s240x,,,,92100,HKJ46,,CO-NAR,Mosquera,town,2.51,-78.45,,,,,3,co-mintic,2026-12-28
+co-q8vwj,,,,92100,HJW62,,CO-CAU,Piendamó - Tunía,,,,,,,,3,co-mintic,2026-12-28
+co-kbqps,,,,92100,HKK50,,CO-QUI,Pijao,town,4.33,-75.7,,,,,3,co-mintic,2026-12-28
+co-p9qz7,,,,92100,HJF34,,CO-CHO,Quibdó,town,5.69,-76.66,,,,,3,co-mintic,2026-12-28
+co-eadjz,,,,92100,HKK52,,CO-QUI,Salento,,,,,,,,3,co-mintic,2026-12-28
+co-d3jq0,,,,92100,HKE37,,CO-CAL,Samaná,,,,,,,,3,co-mintic,2026-12-28
+co-ypj8y,,,,92100,HKH22,,CO-CUN,Sasaima,town,4.97,-74.44,,,,,3,co-mintic,2026-12-28
+co-x16dp,,,,92100,HKE41,,CO-CAL,Viterbo,town,5.06,-75.87,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,92200,HJF83,,CO-LAG,Fonseca,town,10.89,-72.85,,,,,3,co-mintic,2026-12-28
+co-tc7nj,,,,92200,HJZ85,,CO-CAU,Silvia,town,2.62,-76.38,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,92300,HJPG,,CO-ARA,Arauca,town,7.08,-70.76,,,,,3,co-mintic,2026-12-28
+co-kgt8e,,,,92300,HJPN,,CO-TOL,Ibagué,town,4.44,-75.2,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,92300,HJYE,,CO-GUA,Inírida,town,3.87,-67.92,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,92300,HJG45,,CO-ANT,Ituango,town,7.17,-75.76,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,92300,HJZM,,CO-SAN,Lebrija,town,7.11,-73.22,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,92300,HJO67,,CO-PUT,Mocoa,town,1.15,-76.65,,,,,3,co-mintic,2026-12-28
+co-33cap,,,,92300,HJZN,,CO-SAN,Málaga,town,6.7,-72.73,,,,,3,co-mintic,2026-12-28
+co-2xpyy,,,,92300,HJC38,,CO-VID,Puerto Carreño,town,6.19,-67.48,,,,,3,co-mintic,2026-12-28
+co-a3wcv,,,,92300,HKJ64,,CO-NAR,Sapuyes,,,,,,,,3,co-mintic,2026-12-28
+co-669t8,,,,92300,HJC45,,CO-HUI,Timaná,town,1.97,-75.93,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,92400,HJL77,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-jpcm1,,,,92400,HJA94,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,92500,HJC52,,CO-TOL,Chaparral,town,3.72,-75.48,,,,,3,co-mintic,2026-12-28
+co-p997d,,,,92500,HKJ33,,CO-NAR,Iles,,,,,,,,3,co-mintic,2026-12-28
+co-a5k2f,,,,92500,HJZ78,,CO-COR,San Andrés de Sotavento,,,,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,92500,HJXR,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-btrp8,,,,92500,HJH54,,CO-BOL,Simití,town,7.96,-73.94,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,92600,HJJM,,CO-HUI,Algeciras,town,2.52,-75.32,,,,,3,co-mintic,2026-12-28
+co-j99hf,,,,92600,HKG28,,CO-CUN,Anapoima,,,,,,,,3,co-mintic,2026-12-28
+co-pymkt,,,,92600,HJB93,,CO-BOY,Chiquinquirá,town,5.62,-73.82,,,,,3,co-mintic,2026-12-28
+co-152qs,,,,92600,HJC97,,CO-BOY,Jenesano,,,,,,,,3,co-mintic,2026-12-28
+co-bfp0r,,,,92600,HJW63,,CO-CAU,Mercaderes,town,1.8,-77.17,,,,,3,co-mintic,2026-12-28
+co-xb3ae,,,,92600,HJH34,,CO-ATL,Puerto Colombia,town,10.99,-74.95,,,,,3,co-mintic,2026-12-28
+co-1erjf,,,,92700,HKM24,,CO-TOL,Armero,,,,,,,,3,co-mintic,2026-12-28
+co-pvaw6,,,,92700,HJM37,,CO-GUV,Calamar,,,,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,92700,HJXF,,CO-CAL,Manzanares,town,5.25,-75.15,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,92700,HJD30,,CO-PUT,Valle del Guamuez,town,0.45,-76.92,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,92700,HJK76,,CO-CES,Valledupar,town,10.47,-73.25,,,,,3,co-mintic,2026-12-28
+co-eddh8,,,,92700,HJO64,,CO-NSA,Villa del Rosario,town,7.83,-72.47,,,,,3,co-mintic,2026-12-28
+co-a544j,,,,92800,HKM67,,CO-VAC,Andalucía,town,4.17,-76.17,,,,,3,co-mintic,2026-12-28
+co-r8xr1,,,,92800,HJD59,,CO-CHO,Quibdó,town,5.69,-76.66,,,,,3,co-mintic,2026-12-28
+co-sna9z,,,,92900,HJST,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,92900,HJA87,,CO-SAN,Bucaramanga,town,7.12,-73.12,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,92900,HJRY,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,92900,HJO23,,CO-NAR,San Andrés de Tumaco,town,1.79,-78.79,,,,,3,co-mintic,2026-12-28
+co-22c5f,,,,93000,HKC30,,CO-BOL,Magangué,town,9.24,-74.75,,,,,3,co-mintic,2026-12-28
+co-szcqk,,,,93000,HJQ28,,CO-TOL,Roncesvalles,town,4.01,-75.6,,,,,3,co-mintic,2026-12-28
+co-vhdrr,,,,93000,HKC34,,CO-BOL,Santa Cruz de Mompox,,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,93000,HJA59,,CO-COR,Tierralta,town,8.17,-76.06,,,,,3,co-mintic,2026-12-28
+co-h4f8d,,,,93100,HKD97,,CO-CAL,Aguadas,town,5.61,-75.46,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,93100,HJDX,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-9zftb,,,,93100,HKK43,,CO-QUI,Calarcá,town,4.53,-75.64,,,,,3,co-mintic,2026-12-28
+co-4557j,,,,93100,HJGW,,CO-BOY,Duitama,town,5.82,-73.03,,,,,3,co-mintic,2026-12-28
+co-29czt,,,,93100,HJN65,,CO-NAR,El Rosario,town,1.74,-77.33,,,,,3,co-mintic,2026-12-28
+co-v8wky,,,,93100,HJI61,,CO-CAQ,Florencia,town,1.62,-75.6,,,,,3,co-mintic,2026-12-28
+co-snttf,,,,93100,HKK47,,CO-QUI,Génova,town,4.32,-75.77,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,93100,HJB57,,CO-VAC,Jamundí,town,3.26,-76.54,,,,,3,co-mintic,2026-12-28
+co-b3m63,,,,93100,HKE24,,CO-CAL,La Merced,,,,,,,,3,co-mintic,2026-12-28
+co-h4sc5,,,,93100,HKE30,,CO-CAL,Neira,town,5.17,-75.52,,,,,3,co-mintic,2026-12-28
+co-bjwh3,,,,93100,HKE33,,CO-CAL,Pensilvania,town,5.38,-75.16,,,,,3,co-mintic,2026-12-28
+co-dy8mn,,,,93100,HKJ63,,CO-NAR,Santacruz,,,,,,,,3,co-mintic,2026-12-28
+co-b5qkc,,,,93100,HJW80,,CO-PUT,Valle del Guamuez,town,0.45,-76.92,,,,,3,co-mintic,2026-12-28
+co-mkjgf,,,,93200,HJR91,,CO-LAG,San Juan del Cesar,town,10.77,-73,,,,,3,co-mintic,2026-12-28
+co-rxves,,,,93200,HJSS,,CO-MET,Villavicencio,town,4.13,-73.63,,,,,3,co-mintic,2026-12-28
+co-cyvn2,,,,93300,HKM28,,CO-TOL,Casabianca,town,5.08,-75.12,,,,,3,co-mintic,2026-12-28
+co-p81wv,,,,93300,HJB32,,CO-SUC,Coveñas,,,,,,,,3,co-mintic,2026-12-28
+co-jqs0q,,,,93300,HKK31,,CO-PUT,Orito,town,0.67,-76.87,,,,,3,co-mintic,2026-12-28
+co-bkqs4,,,,93300,HKK34,,CO-PUT,Puerto Leguízamo,town,-0.19,-74.78,,,,,3,co-mintic,2026-12-28
+co-jav5n,,,,93300,HJUP,,CO-ANT,Rionegro,town,6.16,-75.37,,,,,3,co-mintic,2026-12-28
+co-0eepe,,,,93300,HKK36,,CO-PUT,San Francisco,,,,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,93300,HJV73,,CO-CAQ,San Vicente del Caguán,,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,93400,HJL78,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-7sryc,,,,93400,HJU94,,CO-SAN,Bucaramanga,town,7.12,-73.12,,,,,3,co-mintic,2026-12-28
+co-b8neq,,,,93400,HJB61,,CO-MAG,Nueva Granada,town,9.8,-74.39,,,,,3,co-mintic,2026-12-28
+co-1rr4v,,,,93400,HJD67,,CO-CHO,Quibdó,town,5.69,-76.66,,,,,3,co-mintic,2026-12-28
+co-zjs7p,,,,93400,HKI54,,CO-MAG,Salamina,town,10.49,-74.79,,,,,3,co-mintic,2026-12-28
+co-39x5r,,,,93400,HKI55,,CO-MAG,San Zenón,town,9.24,-74.5,,,,,3,co-mintic,2026-12-28
+co-yv2nx,,,,93500,HKM29,,CO-TOL,Chaparral,town,3.72,-75.48,,,,,3,co-mintic,2026-12-28
+co-7tpaa,,,,93500,HKM37,,CO-TOL,Fresno,town,5.15,-75.04,,,,,3,co-mintic,2026-12-28
+co-619s9,,,,93500,HKM44,,CO-TOL,Líbano,town,4.92,-75.06,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,93500,HJJ63,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,93500,HJYV,,CO-NAR,Pasto,town,1.21,-77.28,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,93500,HJD61,,CO-GUV,San José del Guaviare,town,2.57,-72.64,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,93600,HJB58,,CO-TOL,Flandes,town,4.29,-74.82,,,,,3,co-mintic,2026-12-28
+co-5nxzm,,,,93600,HJAB,,CO-HUI,Garzón,town,2.2,-75.63,,,,,3,co-mintic,2026-12-28
+co-2k34p,,,,93600,HJD38,,CO-CAU,Santander de Quilichao,town,3.01,-76.48,,,,,3,co-mintic,2026-12-28
+co-hj2gn,,,,93600,HJZ84,,CO-CAU,Totoró,,,,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,93600,HJI29,,CO-BOY,Tunja,town,5.54,-73.36,,,,,3,co-mintic,2026-12-28
+co-0etwk,,,,93700,HJK53,,CO-CES,Aguachica,town,8.31,-73.62,,,,,3,co-mintic,2026-12-28
+co-2ntdm,,,,93700,HJW76,,CO-BOL,Magangué,town,9.24,-74.75,,,,,3,co-mintic,2026-12-28
+co-e1021,,,,93700,HJRE,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-6qkzh,,,,93700,HJVF,,CO-LAG,Riohacha,town,11.54,-72.91,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,93700,HJP41,,CO-SAN,San Gil,town,6.56,-73.14,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,93700,HJC50,,CO-NSA,San José de Cúcuta,town,7.91,-72.5,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,93700,HJSE,,CO-CES,Valledupar,town,10.47,-73.25,,,,,3,co-mintic,2026-12-28
+co-19k2q,,,,93700,HJI54,,CO-CAL,Victoria,,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,93700,HJA55,,CO-CAS,Yopal,town,5.34,-72.39,,,,,3,co-mintic,2026-12-28
+co-wfr86,,,,93800,HJU80,,CO-HUI,Neiva,town,2.93,-75.28,,,,,3,co-mintic,2026-12-28
+co-mg5ev,,,,93800,HJPI,,CO-VAC,Palmira,town,3.53,-76.3,,,,,3,co-mintic,2026-12-28
+co-h4gn1,,,,93800,HJU68,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-pmjcc,,,,93800,HJM75,,CO-HUI,Tesalia,,,,,,,,3,co-mintic,2026-12-28
+co-r8erc,,,,93900,HJVC,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-0m8hs,,,,93900,HJI99,,CO-CAU,Caldono,,,,,,,,3,co-mintic,2026-12-28
+co-yb0qk,,,,93900,HJF90,,CO-AMA,Leticia,town,-4.21,-69.94,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,93900,HJSX,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,94000,HJF82,,CO-NSA,Convención,,,,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,94000,HJU43,,CO-MET,Mesetas,town,3.38,-74.04,,,,,3,co-mintic,2026-12-28
+co-jnphj,,,,94000,HJC82,,CO-COR,Tuchín,,,,,,,,3,co-mintic,2026-12-28
+co-5p9th,,,,94100,HKC56,,CO-BOY,Arcabuco,,,,,,,,3,co-mintic,2026-12-28
+co-czmdk,,,,94100,HJBA,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-57ybb,,,,94100,HJQ43,,CO-VAC,Bugalagrande,town,4.21,-76.16,,,,,3,co-mintic,2026-12-28
+co-6axb9,,,,94100,HKC65,,CO-BOY,Caldas,,,,,,,,3,co-mintic,2026-12-28
+co-6sycw,,,,94100,HJI57,,CO-CAQ,Cartagena del Chairá,town,1.33,-74.84,,,,,3,co-mintic,2026-12-28
+co-aa2qy,,,,94100,HKC76,,CO-BOY,Ciénega,,,,,,,,3,co-mintic,2026-12-28
+co-qkkfx,,,,94100,HKC88,,CO-BOY,Floresta,,,,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,94100,HJB78,,CO-GUA,Inírida,town,3.87,-67.92,,,,,3,co-mintic,2026-12-28
+co-xtn60,,,,94100,HKD27,,CO-BOY,Monguí,,,,,,,,3,co-mintic,2026-12-28
+co-1jc0h,,,,94100,HKD38,,CO-BOY,Pajarito,,,,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,94100,HJRC,,CO-NAR,Pasto,town,1.21,-77.28,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,94100,HJK37,,CO-CAU,Popayán,town,2.44,-76.61,,,,,3,co-mintic,2026-12-28
+co-98t1p,,,,94100,HJD20,,CO-CUN,Puerto Salgar,town,5.46,-74.65,,,,,3,co-mintic,2026-12-28
+co-mc4rt,,,,94100,HKD64,,CO-BOY,San Pablo de Borbur,town,5.65,-74.07,,,,,3,co-mintic,2026-12-28
+co-rbh14,,,,94100,HKD66,,CO-BOY,Socha,,,,,,,,3,co-mintic,2026-12-28
+co-gsm2h,,,,94100,HKD76,,CO-BOY,Sutatenza,,,,,,,,3,co-mintic,2026-12-28
+co-gamng,,,,94100,HKD51,,CO-BOY,Sáchica,,,,,,,,3,co-mintic,2026-12-28
+co-2cdmj,,,,94100,HKD89,,CO-BOY,Turmequé,,,,,,,,3,co-mintic,2026-12-28
+co-gxc9f,,,,94100,HKD90,,CO-BOY,Tuta,,,,,,,,3,co-mintic,2026-12-28
+co-4d90n,,,,94200,HJU93,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,94300,HJYT,,CO-HUI,Agrado,,,,,,,,3,co-mintic,2026-12-28
+co-xb3ae,,,,94300,HKL77,,CO-SUC,Caimito,,,,,,,,3,co-mintic,2026-12-28
+co-n7xx8,,,,94300,HKL81,,CO-SUC,Galeras,town,9.16,-75.05,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,94300,HJP93,,CO-TOL,Ibagué,town,4.44,-75.2,,,,,3,co-mintic,2026-12-28
+co-x20e6,,,,94300,HKL86,,CO-SUC,Morroa,,,,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,94300,HJXK,,CO-HUI,Neiva,town,2.93,-75.28,,,,,3,co-mintic,2026-12-28
+co-maqk7,,,,94300,HJG62,,CO-ANT,Puerto Berrío,town,6.49,-74.4,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,94300,HJYL,,CO-VID,Puerto Carreño,town,6.19,-67.48,,,,,3,co-mintic,2026-12-28
+co-zf2qj,,,,94300,HKL92,,CO-SUC,San Pedro,town,9.4,-75.06,,,,,3,co-mintic,2026-12-28
+co-b33z5,,,,94400,HJU52,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-qrkjw,,,,94400,HJU57,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-hz1mz,,,,94400,HKG37,,CO-CUN,Cajicá,town,4.92,-74.03,,,,,3,co-mintic,2026-12-28
+co-n8zmf,,,,94400,HKG40,,CO-CUN,Carmen de Carupa,,,,,,,,3,co-mintic,2026-12-28
+co-edb2e,,,,94400,HKG41,,CO-CUN,Chaguaní,,,,,,,,3,co-mintic,2026-12-28
+co-hvq2c,,,,94400,HKG51,,CO-CUN,Facatativá,town,4.81,-74.35,,,,,3,co-mintic,2026-12-28
+co-qw2k5,,,,94400,HKG54,,CO-CUN,Funza,town,4.72,-74.21,,,,,3,co-mintic,2026-12-28
+co-k6zn9,,,,94400,HKG56,,CO-CUN,Fusagasugá,town,4.34,-74.36,,,,,3,co-mintic,2026-12-28
+co-9400y,,,,94400,HKG59,,CO-CUN,Gachetá,,,,,,,,3,co-mintic,2026-12-28
+co-s9t88,,,,94400,HJG42,,CO-ANT,Girardota,,,,,,,,3,co-mintic,2026-12-28
+co-z0dcr,,,,94400,HKG77,,CO-CUN,Lenguazaque,,,,,,,,3,co-mintic,2026-12-28
+co-xzpqm,,,,94400,HKG88,,CO-CUN,Pacho,town,5.13,-74.16,,,,,3,co-mintic,2026-12-28
+co-56hrn,,,,94400,HKG91,,CO-CUN,Paratebueno,,,,,,,,3,co-mintic,2026-12-28
+co-sg279,,,,94400,HKH32,,CO-CUN,Subachoque,,,,,,,,3,co-mintic,2026-12-28
+co-cwhg3,,,,94400,HKH33,,CO-CUN,Suesca,,,,,,,,3,co-mintic,2026-12-28
+co-h3411,,,,94400,HKH40,,CO-CUN,Tenjo,,,,,,,,3,co-mintic,2026-12-28
+co-8m0xn,,,,94400,HKH44,,CO-CUN,Tocancipá,town,4.97,-73.91,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,94500,HJOS,,CO-BOL,Cartagena de Indias,,,,,,,,3,co-mintic,2026-12-28
+co-fx0wp,,,,94500,HKM35,,CO-TOL,Falan,town,5.12,-74.95,,,,,3,co-mintic,2026-12-28
+co-ap7p6,,,,94500,HKM36,,CO-TOL,Flandes,town,4.29,-74.82,,,,,3,co-mintic,2026-12-28
+co-33cap,,,,94500,HJXU,,CO-VAC,Guadalajara de Buga,town,3.9,-76.3,,,,,3,co-mintic,2026-12-28
+co-8wgy9,,,,94500,HKM47,,CO-TOL,Murillo,,,,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,94500,HJA91,,CO-SAP,San Andrés,town,12.58,-81.7,,,,,3,co-mintic,2026-12-28
+co-pk6wr,,,,94500,HJH53,,CO-BOL,San Pablo,town,10.05,-75.27,,,,,3,co-mintic,2026-12-28
+co-vrbr2,,,,94500,HJE29,,CO-COR,Tierralta,town,8.17,-76.06,,,,,3,co-mintic,2026-12-28
+co-npg6e,,,,94700,HJJ71,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-phg42,,,,94700,HKM42,,CO-TOL,Icononzo,town,4.18,-74.53,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,94700,HJI39,,CO-CAL,La Dorada,town,5.45,-74.66,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,94700,HJC27,,CO-PUT,Mocoa,town,1.15,-76.65,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,94700,HJGF,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-00q34,,,,94700,HJLW,,CO-ATL,Sabanagrande,town,10.79,-74.76,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,94700,HJAE,,CO-NSA,San José de Cúcuta,town,7.91,-72.5,,,,,3,co-mintic,2026-12-28
+co-mqc4p,,,,94700,HJM33,,CO-LAG,San Juan del Cesar,town,10.77,-73,,,,,3,co-mintic,2026-12-28
+co-c48rw,,,,94700,HJI88,,CO-CAS,Tauramena,town,5.02,-72.75,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,94700,HJXT,,CO-NSA,Ábrego,town,8.08,-73.22,,,,,3,co-mintic,2026-12-28
+co-8ye2w,,,,94800,HKI68,,CO-MET,El Castillo,,,,,,,,3,co-mintic,2026-12-28
+co-prv78,,,,94800,HKI71,,CO-MET,Guamal,town,3.88,-73.77,,,,,3,co-mintic,2026-12-28
+co-eddh8,,,,94800,HJM49,,CO-HUI,Neiva,town,2.93,-75.28,,,,,3,co-mintic,2026-12-28
+co-0c9f3,,,,94800,HKI82,,CO-MET,Restrepo,town,4.26,-73.56,,,,,3,co-mintic,2026-12-28
+co-z3kx0,,,,94800,HKI85,,CO-MET,San Carlos de Guaroa,town,3.71,-73.24,,,,,3,co-mintic,2026-12-28
+co-3s06h,,,,94900,HJMO,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-zpqjm,,,,94900,HJZ70,,CO-VAC,Buenaventura,town,3.58,-77,,,,,3,co-mintic,2026-12-28
+co-e1021,,,,94900,HJDW,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-credx,,,,94900,HJK31,,CO-CAU,Miranda,town,3.25,-76.23,,,,,3,co-mintic,2026-12-28
+co-jzxxt,,,,94900,HJF89,,CO-NSA,Pamplona,town,7.38,-72.65,,,,,3,co-mintic,2026-12-28
+co-gmks7,,,,95000,HKM86,,CO-VAC,Guacarí,town,3.76,-76.33,,,,,3,co-mintic,2026-12-28
+co-7ejzr,,,,95000,HKM54,,CO-TOL,Rioblanco,town,3.53,-75.65,,,,,3,co-mintic,2026-12-28
+co-sj44x,,,,95100,HJWP,,CO-VAC,Cartago,town,4.75,-75.91,,,,,3,co-mintic,2026-12-28
+co-whfgg,,,,95100,HKM32,,CO-TOL,Cunday,town,4.06,-74.69,,,,,3,co-mintic,2026-12-28
+co-64qkw,,,,95100,HJI59,,CO-CAQ,El Doncello,town,1.68,-75.28,,,,,3,co-mintic,2026-12-28
+co-kmbev,,,,95100,HKM34,,CO-TOL,Espinal,town,4.15,-74.88,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,95100,HJL95,,CO-GUA,Inírida,town,3.87,-67.92,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,95100,HJK38,,CO-CAU,Popayán,town,2.44,-76.61,,,,,3,co-mintic,2026-12-28
+co-s3mgj,,,,95100,HKD47,,CO-BOY,Ramiriquí,town,5.4,-73.34,,,,,3,co-mintic,2026-12-28
+co-eddh8,,,,95100,HJI50,,CO-CAL,Riosucio,town,5.42,-75.7,,,,,3,co-mintic,2026-12-28
+co-33cap,,,,95100,HJXL,,CO-MAG,Santa Marta,town,11.24,-74.19,,,,,3,co-mintic,2026-12-28
+co-t5rrh,,,,95200,HJO50,,CO-NSA,Ocaña,town,8.24,-73.36,,,,,3,co-mintic,2026-12-28
+co-489p3,,,,95200,HJC23,,CO-NSA,San José de Cúcuta,town,7.91,-72.5,,,,,3,co-mintic,2026-12-28
+co-k957h,,,,95300,HKK55,,CO-RIS,Belén de Umbría,town,5.2,-75.87,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,95300,HJP77,,CO-SUC,Coveñas,,,,,,,,3,co-mintic,2026-12-28
+co-3zvnk,,,,95300,HJE60,,CO-HUI,Neiva,town,2.93,-75.28,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,95300,HJXD,,CO-BOY,Saboyá,,,,,,,,3,co-mintic,2026-12-28
+co-r2jvz,,,,95300,HJG67,,CO-ANT,San Andrés de Cuerquía,,,,,,,,3,co-mintic,2026-12-28
+co-nbkdj,,,,95300,HJI92,,CO-CAS,Yopal,town,5.34,-72.39,,,,,3,co-mintic,2026-12-28
+co-ajk6w,,,,95400,HKA45,,CO-ANT,Bello,town,6.34,-75.56,,,,,3,co-mintic,2026-12-28
+co-676gy,,,,95400,HKA46,,CO-ANT,Belmira,,,,,,,,3,co-mintic,2026-12-28
+co-wz2b2,,,,95400,HKA54,,CO-ANT,Caldas,town,6.09,-75.64,,,,,3,co-mintic,2026-12-28
+co-vxj43,,,,95400,HKA70,,CO-ANT,Donmatías,town,6.49,-75.39,,,,,3,co-mintic,2026-12-28
+co-16br3,,,,95400,HKA84,,CO-ANT,Heliconia,,,,,,,,3,co-mintic,2026-12-28
+co-dqrz6,,,,95400,HJJ28,,CO-ANT,La Pintada,town,5.75,-75.61,,,,,3,co-mintic,2026-12-28
+co-cerfg,,,,95400,HKB39,,CO-ANT,San Rafael,town,6.29,-75.03,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,95400,HJYQ,,CO-CUN,Zipacón,,,,,,,,3,co-mintic,2026-12-28
+co-4fnez,,,,95500,HJU54,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-r5jgp,,,,95500,HJH43,,CO-BOL,Cartagena de Indias,,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,95500,HJB82,,CO-NAR,Ipiales,town,0.83,-77.64,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,95500,HKR74,,CO-AMA,Leticia,town,-4.21,-69.94,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,95500,HJL29,,CO-COR,Montería,town,8.75,-75.88,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,95500,HJMQ,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-9y3qt,,,,95600,HKG29,,CO-CUN,Anolaima,town,4.76,-74.46,,,,,3,co-mintic,2026-12-28
+co-ptv57,,,,95600,HKI64,,CO-MET,Castilla la Nueva,,,,,,,,3,co-mintic,2026-12-28
+co-4pmx5,,,,95600,HKJ27,,CO-CAU,El Tambo,town,2.45,-76.81,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,95600,HJD45,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,95600,HJH35,,CO-ATL,Santo Tomás,town,10.76,-74.75,,,,,3,co-mintic,2026-12-28
+co-4sxyg,,,,95600,HJD50,,CO-CUN,Sopó,town,4.91,-73.94,,,,,3,co-mintic,2026-12-28
+co-qq0s5,,,,95600,HJI30,,CO-BOY,Tunja,town,5.54,-73.36,,,,,3,co-mintic,2026-12-28
+co-b165m,,,,95700,HKF40,,CO-CES,Bosconia,town,9.97,-73.89,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,95700,HJNH,,CO-SAN,Bucaramanga,town,7.12,-73.12,,,,,3,co-mintic,2026-12-28
+co-f28ad,,,,95700,HJC83,,CO-TOL,Cajamarca,town,4.44,-75.43,,,,,3,co-mintic,2026-12-28
+co-qxy91,,,,95700,HKF41,,CO-CES,Chimichagua,town,9.26,-73.81,,,,,3,co-mintic,2026-12-28
+co-z18ny,,,,95700,HJO32,,CO-NSA,Chinácota,town,7.61,-72.6,,,,,3,co-mintic,2026-12-28
+co-vd30r,,,,95700,HKF49,,CO-CES,La Jagua de Ibirico,town,9.56,-73.33,,,,,3,co-mintic,2026-12-28
+co-gmq0y,,,,95700,HJI76,,CO-CAS,La Salina,,,,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,95700,HJRV,,CO-CAL,Manizales,town,5.07,-75.51,,,,,3,co-mintic,2026-12-28
+co-pnwhj,,,,95700,HJS60,,CO-NAR,Samaniego,town,1.34,-77.6,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,95700,HJA43,,CO-SUC,Sincelejo,town,9.3,-75.39,,,,,3,co-mintic,2026-12-28
+co-3e5q0,,,,95700,HJU77,,CO-CES,Valledupar,town,10.47,-73.25,,,,,3,co-mintic,2026-12-28
+co-rs4tr,,,,95800,HKH89,,CO-HUI,Campoalegre,town,2.68,-75.32,,,,,3,co-mintic,2026-12-28
+co-wa7nh,,,,95800,HKH93,,CO-HUI,Gigante,town,2.39,-75.55,,,,,3,co-mintic,2026-12-28
+co-pqez4,,,,95800,HKH97,,CO-HUI,Isnos,town,1.94,-76.24,,,,,3,co-mintic,2026-12-28
+co-dtzzs,,,,95800,HKH99,,CO-HUI,La Plata,town,2.39,-75.89,,,,,3,co-mintic,2026-12-28
+co-zccvc,,,,95800,HJL70,,CO-CUN,Paratebueno,,,,,,,,3,co-mintic,2026-12-28
+co-e3xfj,,,,95800,HKI31,,CO-HUI,Santa María,,,,,,,,3,co-mintic,2026-12-28
+co-zf351,,,,95800,HKI33,,CO-HUI,Tarqui,town,2.11,-75.82,,,,,3,co-mintic,2026-12-28
+co-v28pm,,,,95800,HKH96,,CO-HUI,Íquira,town,2.65,-75.63,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,95900,HJIN,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-qjkjz,,,,95900,HKZ49,,CO-SAN,Capitanejo,,,,,,,,3,co-mintic,2026-12-28
+co-n82vy,,,,95900,HJUC,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-mrg8d,,,,96000,HKM78,,CO-VAC,Dagua,town,3.66,-76.69,,,,,3,co-mintic,2026-12-28
+co-aepgv,,,,96000,HKM84,,CO-VAC,Florida,town,3.32,-76.23,,,,,3,co-mintic,2026-12-28
+co-065fe,,,,96000,HKM92,,CO-VAC,Palmira,town,3.53,-76.3,,,,,3,co-mintic,2026-12-28
+co-72jas,,,,96000,HJL37,,CO-COR,Sahagún,town,8.95,-75.44,,,,,3,co-mintic,2026-12-28
+co-3fcmy,,,,96000,HJU66,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-h4gn1,,,,96000,HJU69,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-6hvb7,,,,96000,HJS37,,CO-CAU,Villa Rica,town,2.51,-76.85,,,,,3,co-mintic,2026-12-28
+co-eddh8,,,,96100,HJRO,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,96100,HJO83,,CO-QUI,Quimbaya,town,4.62,-75.76,,,,,3,co-mintic,2026-12-28
+co-5dmw4,,,,96100,HJI21,,CO-BOY,Sogamoso,town,5.71,-72.93,,,,,3,co-mintic,2026-12-28
+co-kx67g,,,,96100,HJB66,,CO-VAC,Tuluá,town,4.08,-76.2,,,,,3,co-mintic,2026-12-28
+co-stmrh,,,,96200,HJB91,,CO-SAN,Bucaramanga,town,7.12,-73.12,,,,,3,co-mintic,2026-12-28
+co-9pa7n,,,,96200,HJU88,,CO-NSA,San José de Cúcuta,town,7.91,-72.5,,,,,3,co-mintic,2026-12-28
+co-0bcnt,,,,96300,HJK81,,CO-CHO,Bajo Baudó,,,,,,,,3,co-mintic,2026-12-28
+co-9vkeq,,,,96300,HJB96,,CO-ANT,Caucasia,town,7.99,-75.19,,,,,3,co-mintic,2026-12-28
+co-sqwa4,,,,96300,HJW94,,CO-MAG,El Banco,town,9,-73.98,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,96300,HJXG,,CO-CAQ,Florencia,town,1.62,-75.6,,,,,3,co-mintic,2026-12-28
+co-7s5h7,,,,96300,HJG99,,CO-ARA,Fortul,,,,,,,,3,co-mintic,2026-12-28
+co-nsbep,,,,96300,HJF39,,CO-MAG,Fundación,town,10.52,-74.19,,,,,3,co-mintic,2026-12-28
+co-qhxc0,,,,96300,HJL60,,CO-CUN,Guaduas,town,5.07,-74.59,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,96300,HJB81,,CO-TOL,Ibagué,town,4.44,-75.2,,,,,3,co-mintic,2026-12-28
+co-njdyh,,,,96300,HJI42,,CO-CAL,Manizales,town,5.07,-75.51,,,,,3,co-mintic,2026-12-28
+co-95qnm,,,,96300,HKJ53,,CO-NAR,Puerres,,,,,,,,3,co-mintic,2026-12-28
+co-t919v,,,,96300,HKK35,,CO-PUT,Puerto Asís,town,0.51,-76.5,,,,,3,co-mintic,2026-12-28
+co-5ngcv,,,,96300,HKK32,,CO-PUT,Puerto Caicedo,,,,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,96300,HJYG,,CO-GUV,San José del Guaviare,town,2.57,-72.64,,,,,3,co-mintic,2026-12-28
+co-he546,,,,96300,HJN42,,CO-MET,San Martín,town,3.7,-73.7,,,,,3,co-mintic,2026-12-28
+co-e3chd,,,,96300,HJE31,,CO-CUN,Zipaquirá,town,5.02,-74,,,,,3,co-mintic,2026-12-28
+co-dg6rd,,,,96400,HJA62,,CO-CUN,Madrid,town,4.73,-74.26,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,96400,HJG52,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-r0y4a,,,,96500,HJV90,,CO-ANT,Jardín,town,5.6,-75.82,,,,,3,co-mintic,2026-12-28
+co-3tnhp,,,,96500,HJSQ,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-2xeak,,,,96600,HJU62,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-bw5ar,,,,96600,HKB83,,CO-ATL,Juan de Acosta,town,10.83,-75.03,,,,,3,co-mintic,2026-12-28
+co-23rrs,,,,96600,HKD32,,CO-BOY,Nuevo Colón,,,,,,,,3,co-mintic,2026-12-28
+co-5q4ja,,,,96600,HKD37,,CO-BOY,Paipa,town,5.78,-73.12,,,,,3,co-mintic,2026-12-28
+co-w2j8z,,,,96600,HKD39,,CO-BOY,Panqueba,,,,,,,,3,co-mintic,2026-12-28
+co-9fpd4,,,,96600,HKB89,,CO-ATL,Polonuevo,town,10.78,-74.85,,,,,3,co-mintic,2026-12-28
+co-v458p,,,,96600,HKB92,,CO-ATL,Repelón,town,10.5,-75.12,,,,,3,co-mintic,2026-12-28
+co-mzx5v,,,,96600,HKD63,,CO-BOY,San Miguel de Sema,,,,,,,,3,co-mintic,2026-12-28
+co-kcjnz,,,,96600,HKD56,,CO-BOY,Santa Sofía,,,,,,,,3,co-mintic,2026-12-28
+co-ywtgr,,,,96600,HKD57,,CO-BOY,Santana,,,,,,,,3,co-mintic,2026-12-28
+co-12zxk,,,,96600,HKD65,,CO-BOY,Soatá,town,6.33,-72.68,,,,,3,co-mintic,2026-12-28
+co-t4y9g,,,,96600,HKD67,,CO-BOY,Socotá,,,,,,,,3,co-mintic,2026-12-28
+co-dk98a,,,,96600,HKD91,,CO-BOY,Tutazá,,,,,,,,3,co-mintic,2026-12-28
+co-tb4fc,,,,96600,HJW77,,CO-HUI,Villavieja,,,,,,,,3,co-mintic,2026-12-28
+co-r1bjt,,,,96600,HJC44,,CO-MAG,Zona Bananera,,,,,,,,3,co-mintic,2026-12-28
+co-77jc0,,,,96700,HKF36,,CO-CES,Aguachica,town,8.31,-73.62,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,96700,HJOF,,CO-QUI,Armenia,town,4.54,-75.67,,,,,3,co-mintic,2026-12-28
+co-44e55,,,,96700,HJK56,,CO-CES,Becerril,town,9.7,-73.28,,,,,3,co-mintic,2026-12-28
+co-5gwy0,,,,96700,HJO97,,CO-SAN,Cimitarra,town,6.31,-73.95,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,96700,HJIC,,CO-CAU,El Tambo,town,2.45,-76.81,,,,,3,co-mintic,2026-12-28
+co-h5tmh,,,,96700,HJD56,,CO-NAR,Iles,,,,,,,,3,co-mintic,2026-12-28
+co-7t6g9,,,,96700,HJK67,,CO-CES,Manaure Balcón del Cesar,town,10.39,-73.03,,,,,3,co-mintic,2026-12-28
+co-wj6g8,,,,96700,HJI44,,CO-CAL,Manizales,town,5.07,-75.51,,,,,3,co-mintic,2026-12-28
+co-wc531,,,,96700,HKE70,,CO-CAS,San Luis de Palenque,,,,,,,,3,co-mintic,2026-12-28
+co-8zefc,,,,96700,HKE73,,CO-CAS,Támara,,,,,,,,3,co-mintic,2026-12-28
+co-0qr27,,,,96800,HJM58,,CO-HUI,La Plata,town,2.39,-75.89,,,,,3,co-mintic,2026-12-28
+co-8hea5,,,,96800,HKC45,,CO-BOL,San Martín de Loba,,,,,,,,3,co-mintic,2026-12-28
+co-kkx30,,,,96800,HKC51,,CO-BOL,Turbaná,town,10.27,-75.44,,,,,3,co-mintic,2026-12-28
+co-f5err,,,,96900,HJMD,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-fnwvb,,,,96900,HKW23,,CO-SAN,Bucaramanga,town,7.12,-73.12,,,,,3,co-mintic,2026-12-28
+co-rakv5,,,,96900,HJIK,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,96900,HJZC,,CO-NSA,San José de Cúcuta,town,7.91,-72.5,,,,,3,co-mintic,2026-12-28
+co-0e5ar,,,,96900,HJK46,,CO-CAU,Santander de Quilichao,town,3.01,-76.48,,,,,3,co-mintic,2026-12-28
+co-g9sgs,,,,97000,HKM82,,CO-VAC,El Cerrito,town,3.69,-76.31,,,,,3,co-mintic,2026-12-28
+co-f5kg9,,,,97000,HKM72,,CO-VAC,Guadalajara de Buga,town,3.9,-76.3,,,,,3,co-mintic,2026-12-28
+co-q6121,,,,97000,HJW65,,CO-NAR,Santacruz,,,,,,,,3,co-mintic,2026-12-28
+co-yc58a,,,,97100,HJW91,,CO-VAC,Buenaventura,town,3.58,-77,,,,,3,co-mintic,2026-12-28
+co-enq80,,,,97100,HKG48,,CO-CUN,Cucunubá,,,,,,,,3,co-mintic,2026-12-28
+co-am6na,,,,97100,HJX25,,CO-TOL,Espinal,town,4.15,-74.88,,,,,3,co-mintic,2026-12-28
+co-0t4mf,,,,97100,HJW75,,CO-HUI,Garzón,town,2.2,-75.63,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,97100,HJD32,,CO-NAR,Pasto,town,1.21,-77.28,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,97100,HJDP,,CO-MAG,Santa Marta,town,11.24,-74.19,,,,,3,co-mintic,2026-12-28
+co-5qzjw,,,,97200,HKE32,,CO-CAL,Palestina,town,5.02,-75.62,,,,,3,co-mintic,2026-12-28
+co-3mpsd,,,,97200,HJF38,,CO-LAG,Villanueva,town,10.61,-72.98,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,97300,HJXE,,CO-BOY,Duitama,town,5.82,-73.03,,,,,3,co-mintic,2026-12-28
+co-24r23,,,,97300,HJW66,,CO-CAU,El Tambo,town,2.45,-76.81,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,97300,HJV84,,CO-MAG,Fundación,town,10.52,-74.19,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,97300,HJYJ,,CO-ANT,La Ceja,town,6.03,-75.43,,,,,3,co-mintic,2026-12-28
+co-eddh8,,,,97300,HJP61,,CO-SUC,Morroa,,,,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,97300,HJM60,,CO-HUI,Neiva,town,2.93,-75.28,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,97300,HJC79,,CO-VID,Puerto Carreño,town,6.19,-67.48,,,,,3,co-mintic,2026-12-28
+co-r8xr1,,,,97300,HJUM,,CO-CHO,Quibdó,town,5.69,-76.66,,,,,3,co-mintic,2026-12-28
+co-yb0qk,,,,97300,HJM70,,CO-HUI,San Agustín,town,1.88,-76.27,,,,,3,co-mintic,2026-12-28
+co-pkjhb,,,,97300,HJO77,,CO-PUT,Villagarzón,town,1.04,-76.63,,,,,3,co-mintic,2026-12-28
+co-42b3e,,,,97300,HJC33,,CO-MET,Villavicencio,town,4.13,-73.63,,,,,3,co-mintic,2026-12-28
+co-e1021,,,,97400,HJL80,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,97500,HJG20,,CO-ANT,Andes,town,5.66,-75.88,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,97500,HJB37,,CO-BOL,Arjona,town,10.25,-75.34,,,,,3,co-mintic,2026-12-28
+co-vrkgw,,,,97500,HKA55,,CO-ANT,Campamento,,,,,,,,3,co-mintic,2026-12-28
+co-3dmnr,,,,97500,HJD40,,CO-NAR,Cuaspud Carlosama,,,,,,,,3,co-mintic,2026-12-28
+co-2vb52,,,,97500,HKA71,,CO-ANT,Ebéjico,town,6.33,-75.77,,,,,3,co-mintic,2026-12-28
+co-6qkzh,,,,97500,HJB75,,CO-COR,Planeta Rica,town,8.41,-75.59,,,,,3,co-mintic,2026-12-28
+co-e1021,,,,97500,HJC76,,CO-TOL,Purificación,town,3.86,-74.93,,,,,3,co-mintic,2026-12-28
+co-q070x,,,,97500,HJLU,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-bs18b,,,,97600,HJH26,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-5msfz,,,,97600,HKA74,,CO-ANT,Envigado,town,6.18,-75.59,,,,,3,co-mintic,2026-12-28
+co-tr5z5,,,,97600,HKA83,,CO-ANT,Guatapé,town,6.23,-75.16,,,,,3,co-mintic,2026-12-28
+co-myj0v,,,,97700,HJO42,,CO-NSA,El Zulia,town,7.93,-72.6,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,97700,HJP23,,CO-SAN,Floridablanca,town,7.06,-73.09,,,,,3,co-mintic,2026-12-28
+co-v013g,,,,97700,HJB44,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-m2tj9,,,,97700,HJN96,,CO-NAR,San Lorenzo,town,1.5,-77.22,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,97700,HJXJ,,CO-CES,Valledupar,town,10.47,-73.25,,,,,3,co-mintic,2026-12-28
+co-mb2kz,,,,97800,HKL83,,CO-SUC,La Unión,,,,,,,,3,co-mintic,2026-12-28
+co-enw0k,,,,97800,HKL85,,CO-SUC,Majagual,town,8.54,-74.63,,,,,3,co-mintic,2026-12-28
+co-j327w,,,,97800,HKL87,,CO-SUC,Ovejas,town,9.53,-75.23,,,,,3,co-mintic,2026-12-28
+co-bqaem,,,,97800,HKL93,,CO-SUC,San Luis de Sincé,town,9.24,-75.15,,,,,3,co-mintic,2026-12-28
+co-nsq9g,,,,97900,HKG31,,CO-CUN,Arbeláez,town,4.27,-74.42,,,,,3,co-mintic,2026-12-28
+co-pvqfn,,,,97900,HJD78,,CO-ANT,Bello,town,6.34,-75.56,,,,,3,co-mintic,2026-12-28
+co-57gpv,,,,97900,HJJK,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-3ssqd,,,,97900,HJC32,,CO-AMA,Leticia,town,-4.21,-69.94,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,97900,HJXO,,CO-NSA,Pamplona,town,7.38,-72.65,,,,,3,co-mintic,2026-12-28
+co-6qkzh,,,,98000,HJQ53,,CO-VAC,Florida,town,3.32,-76.23,,,,,3,co-mintic,2026-12-28
+co-nz9j4,,,,98000,HJZ90,,CO-TOL,Ortega,town,3.93,-75.22,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,98100,HJXV,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-6r9gt,,,,98100,HJI62,,CO-CAQ,Florencia,town,1.62,-75.6,,,,,3,co-mintic,2026-12-28
+co-hvckz,,,,98100,HJC29,,CO-NAR,Nariño,,,,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,98100,HJK40,,CO-CAU,Popayán,town,2.44,-76.61,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,98100,HJC89,,CO-MET,Puerto López,town,4.1,-72.96,,,,,3,co-mintic,2026-12-28
+co-xdrta,,,,98100,HJZ69,,CO-CAL,Riosucio,town,5.42,-75.7,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,98100,HJI24,,CO-BOY,Santa Rosa de Viterbo,town,5.87,-72.98,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,98200,HJB48,,CO-SAN,Barbosa,town,5.93,-73.62,,,,,3,co-mintic,2026-12-28
+co-mxmkm,,,,98200,HKJ77,,CO-NSA,Chinácota,town,7.61,-72.6,,,,,3,co-mintic,2026-12-28
+co-xqyvd,,,,98200,HKJ79,,CO-NSA,Convención,,,,,,,,3,co-mintic,2026-12-28
+co-608bv,,,,98200,HKJ90,,CO-NSA,Labateca,,,,,,,,3,co-mintic,2026-12-28
+co-z6x26,,,,98200,HKK28,,CO-NSA,Villa del Rosario,town,7.83,-72.47,,,,,3,co-mintic,2026-12-28
+co-69cm7,,,,98300,HJN61,,CO-NAR,Cuaspud Carlosama,,,,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,98300,HJZJ,,CO-PUT,Mocoa,town,1.15,-76.65,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,98300,HJB39,,CO-HUI,Rivera,town,2.78,-75.26,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,98300,HJH22,,CO-ARA,Saravena,,,,,,,,3,co-mintic,2026-12-28
+co-20bj4,,,,98300,HKD71,,CO-BOY,Soracá,,,,,,,,3,co-mintic,2026-12-28
+co-xpd63,,,,98300,HJQY,,CO-MET,Villavicencio,town,4.13,-73.63,,,,,3,co-mintic,2026-12-28
+co-cspjc,,,,98400,HJA96,,CO-ANT,Rionegro,town,6.16,-75.37,,,,,3,co-mintic,2026-12-28
+co-pc47p,,,,98400,HKB55,,CO-ANT,Titiribí,town,6.06,-75.79,,,,,3,co-mintic,2026-12-28
+co-yxxn2,,,,98400,HKB57,,CO-ANT,Turbo,town,8.09,-76.73,,,,,3,co-mintic,2026-12-28
+co-96cxx,,,,98500,HJUN,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,98500,HJS67,,CO-CHO,Bojayá,,,,,,,,3,co-mintic,2026-12-28
+co-jwg9j,,,,98500,HJA99,,CO-TOL,Cajamarca,town,4.44,-75.43,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,98500,HJYP,,CO-COR,Ciénaga de Oro,town,8.87,-75.62,,,,,3,co-mintic,2026-12-28
+co-45bz5,,,,98500,HKA78,,CO-ANT,Girardota,,,,,,,,3,co-mintic,2026-12-28
+co-5crnz,,,,98500,HJA67,,CO-NAR,La Llanada,,,,,,,,3,co-mintic,2026-12-28
+co-dct55,,,,98500,HJDE,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-dftq8,,,,98600,HKC72,,CO-BOY,Chita,,,,,,,,3,co-mintic,2026-12-28
+co-86064,,,,98600,HKC70,,CO-BOY,Chíquiza,,,,,,,,3,co-mintic,2026-12-28
+co-rnsjx,,,,98600,HKC78,,CO-BOY,Coper,,,,,,,,3,co-mintic,2026-12-28
+co-eq1ee,,,,98600,HKC87,,CO-BOY,Firavitoba,,,,,,,,3,co-mintic,2026-12-28
+co-ssqp9,,,,98600,HKC93,,CO-BOY,Guateque,town,5.01,-73.47,,,,,3,co-mintic,2026-12-28
+co-1jbq7,,,,98600,HKD25,,CO-BOY,Miraflores,town,5.2,-73.15,,,,,3,co-mintic,2026-12-28
+co-wn7zy,,,,98600,HKD33,,CO-BOY,Oicatá,,,,,,,,3,co-mintic,2026-12-28
+co-g71a7,,,,98600,HJH33,,CO-ATL,Palmar de Varela,town,10.74,-74.75,,,,,3,co-mintic,2026-12-28
+co-j487n,,,,98600,HKD42,,CO-BOY,Paz de Río,,,,,,,,3,co-mintic,2026-12-28
+co-p0c96,,,,98600,HKD50,,CO-BOY,Saboyá,,,,,,,,3,co-mintic,2026-12-28
+co-hn4m3,,,,98600,HKD73,,CO-BOY,Santa Rosa de Viterbo,town,5.87,-72.98,,,,,3,co-mintic,2026-12-28
+co-091c7,,,,98600,HKD95,,CO-BOY,Viracachá,,,,,,,,3,co-mintic,2026-12-28
+co-1s65r,,,,98700,HJD66,,CO-TOL,Alvarado,town,4.57,-74.95,,,,,3,co-mintic,2026-12-28
+co-4tmme,,,,98700,HKA24,,CO-SAN,Barrancabermeja,town,7.07,-73.85,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,98700,HJC80,,CO-GUV,Calamar,,,,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,98700,HJZK,,CO-QUI,Calarcá,town,4.53,-75.64,,,,,3,co-mintic,2026-12-28
+co-awvdr,,,,98700,HKK87,,CO-SAN,Chipatá,,,,,,,,3,co-mintic,2026-12-28
+co-74h5q,,,,98700,HJI49,,CO-CAL,Pensilvania,town,5.38,-75.16,,,,,3,co-mintic,2026-12-28
+co-e8neg,,,,98700,HKL65,,CO-SAN,Socorro,town,6.47,-73.26,,,,,3,co-mintic,2026-12-28
+co-070xy,,,,98800,HKH85,,CO-HUI,Aipe,town,3.22,-75.24,,,,,3,co-mintic,2026-12-28
+co-m14ka,,,,98800,HKH90,,CO-HUI,Colombia,town,3.38,-74.8,,,,,3,co-mintic,2026-12-28
+co-9v2dv,,,,98800,HKH95,,CO-HUI,Hobo,,,,,,,,3,co-mintic,2026-12-28
+co-cfygm,,,,98800,HKI20,,CO-HUI,Nátaga,,,,,,,,3,co-mintic,2026-12-28
+co-rjzt1,,,,98800,HKI22,,CO-HUI,Oporapa,town,2.02,-76,,,,,3,co-mintic,2026-12-28
+co-yyqyt,,,,98800,HKI26,,CO-HUI,Pital,town,2.27,-75.8,,,,,3,co-mintic,2026-12-28
+co-4xw8c,,,,98800,HKI27,,CO-HUI,Pitalito,town,1.85,-76.05,,,,,3,co-mintic,2026-12-28
+co-y0vqt,,,,98800,HKI28,,CO-HUI,Rivera,town,2.78,-75.26,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,98900,HJVJ,,CO-ANT,Envigado,town,6.18,-75.59,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,98900,HJF91,,CO-AMA,Leticia,town,-4.21,-69.94,,,,,3,co-mintic,2026-12-28
+co-qz9zn,,,,98900,HJZ81,,CO-CAU,Morales,town,2.75,-76.63,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,98900,HJC98,,CO-ANT,Turbo,town,8.09,-76.73,,,,,3,co-mintic,2026-12-28
+co-dpmpw,,,,99100,HJEX,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-weyt6,,,,99100,HJI56,,CO-CAQ,Belén de los Andaquíes,,,,,,,,3,co-mintic,2026-12-28
+co-33cap,,,,99100,HJYM,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-21vg6,,,,99100,HKC80,,CO-BOY,Covarachía,,,,,,,,3,co-mintic,2026-12-28
+co-6gkx9,,,,99100,HKC81,,CO-BOY,Cubará,,,,,,,,3,co-mintic,2026-12-28
+co-cewdh,,,,99100,HJB67,,CO-VAC,El Cerrito,town,3.69,-76.31,,,,,3,co-mintic,2026-12-28
+co-dadw3,,,,99100,HKC85,,CO-BOY,El Cocuy,,,,,,,,3,co-mintic,2026-12-28
+co-f64g2,,,,99100,HKC94,,CO-BOY,Guayatá,,,,,,,,3,co-mintic,2026-12-28
+co-4s2nw,,,,99100,HKD30,,CO-BOY,Muzo,town,5.54,-74.11,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,99100,HJO88,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-mtac3,,,,99100,HKD44,,CO-BOY,Pisba,,,,,,,,3,co-mintic,2026-12-28
+co-a92ra,,,,99100,HKD48,,CO-BOY,Ráquira,,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,99100,HJB55,,CO-CAQ,San Vicente del Caguán,,,,,,,,3,co-mintic,2026-12-28
+co-vg0qv,,,,99100,HKD68,,CO-BOY,Sogamoso,town,5.71,-72.93,,,,,3,co-mintic,2026-12-28
+co-d61yt,,,,99200,HJJ57,,CO-LAG,Hatonuevo,town,11.07,-72.77,,,,,3,co-mintic,2026-12-28
+co-yb0qk,,,,99200,HJP29,,CO-SAN,Lebrija,town,7.11,-73.22,,,,,3,co-mintic,2026-12-28
+co-zsp7n,,,,99200,HKH71,,CO-LAG,Maicao,town,11.38,-72.24,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,99200,HJO37,,CO-NSA,San José de Cúcuta,town,7.91,-72.5,,,,,3,co-mintic,2026-12-28
+co-d79hr,,,,99300,HJK86,,CO-CHO,Istmina,town,5.16,-76.69,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,99300,HJS25,,CO-VID,Puerto Carreño,town,6.19,-67.48,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,99300,HJS48,,CO-PUT,Puerto Leguízamo,town,-0.19,-74.78,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,99300,HJCW,,CO-BOY,Tunja,town,5.54,-73.36,,,,,3,co-mintic,2026-12-28
+co-bzpa7,,,,99300,HJN49,,CO-MET,Vistahermosa,,,,,,,,3,co-mintic,2026-12-28
+co-bmf1x,,,,99400,HKE79,,CO-CAU,Argelia,,,,,,,,3,co-mintic,2026-12-28
+co-ng4tm,,,,99400,HKE81,,CO-CAU,Bolívar,,,,,,,,3,co-mintic,2026-12-28
+co-77gn1,,,,99400,HKE83,,CO-CAU,Cajibío,,,,,,,,3,co-mintic,2026-12-28
+co-dnrgr,,,,99400,HKM76,,CO-VAC,Candelaria,town,3.41,-76.35,,,,,3,co-mintic,2026-12-28
+co-bvf9t,,,,99400,HKM83,,CO-VAC,El Dovio,town,4.51,-76.24,,,,,3,co-mintic,2026-12-28
+co-4ftps,,,,99400,HJG53,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-jgtmm,,,,99400,HKM91,,CO-VAC,Obando,town,4.57,-75.97,,,,,3,co-mintic,2026-12-28
+co-rt67n,,,,99400,HKF20,,CO-CAU,Patía,town,2.07,-77.05,,,,,3,co-mintic,2026-12-28
+co-p986b,,,,99400,HJU75,,CO-CAU,Popayán,town,2.44,-76.61,,,,,3,co-mintic,2026-12-28
+co-v6kg2,,,,99400,HKM96,,CO-VAC,Roldanillo,town,4.41,-76.15,,,,,3,co-mintic,2026-12-28
+co-jncnq,,,,99400,HKF30,,CO-CAU,Sotará - Paispamba,,,,,,,,3,co-mintic,2026-12-28
+co-6fd1p,,,,99400,HKF34,,CO-CAU,Toribío,,,,,,,,3,co-mintic,2026-12-28
+co-6txbp,,,,99400,HKN20,,CO-VAC,Trujillo,town,4.21,-76.32,,,,,3,co-mintic,2026-12-28
+co-b4kr1,,,,99500,HJA97,,CO-BOL,Cartagena de Indias,,,,,,,,3,co-mintic,2026-12-28
+co-f0gy5,,,,99500,HKI96,,CO-NAR,Chachagüí,,,,,,,,3,co-mintic,2026-12-28
+co-1mtm2,,,,99500,HJE78,,CO-CUN,Gachancipá,town,4.99,-73.87,,,,,3,co-mintic,2026-12-28
+co-7gz3y,,,,99500,HKJ37,,CO-NAR,La Florida,,,,,,,,3,co-mintic,2026-12-28
+co-bshtk,,,,99500,HKG73,,CO-CUN,La Mesa,town,5.27,-73.92,,,,,3,co-mintic,2026-12-28
+co-n61zv,,,,99500,HKJ54,,CO-NAR,Pupiales,town,0.87,-77.64,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,99500,HJXP,,CO-SAP,San Andrés,town,12.58,-81.7,,,,,3,co-mintic,2026-12-28
+co-1vbpw,,,,99500,HJP99,,CO-TOL,San Sebastián de Mariquita,town,5.2,-74.89,,,,,3,co-mintic,2026-12-28
+co-nkynx,,,,99500,HJU67,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-mv7m8,,,,99500,HKK65,,CO-RIS,Santuario,town,5.07,-75.96,,,,,3,co-mintic,2026-12-28
+co-gbqgq,,,,99600,HJH32,,CO-ATL,Juan de Acosta,town,10.83,-75.03,,,,,3,co-mintic,2026-12-28
+co-3s06h,,,,99700,HJDY,,CO-SAN,Bucaramanga,town,7.12,-73.12,,,,,3,co-mintic,2026-12-28
+co-9q0y2,,,,99700,HKK49,,CO-QUI,Montenegro,town,4.57,-75.75,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,99700,HJA84,,CO-HUI,Neiva,town,2.93,-75.28,,,,,3,co-mintic,2026-12-28
+co-2qeve,,,,99700,HJI81,,CO-CAS,Paz de Ariporo,town,5.88,-71.89,,,,,3,co-mintic,2026-12-28
+co-3s06h,,,,99700,HJB65,,CO-CAL,Villamaría,town,5.05,-75.51,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,99800,HJP55,,CO-SUC,Corozal,town,9.32,-75.29,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,99900,HJS54,,CO-ANT,Apartadó,town,7.88,-76.63,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,99900,HJLN,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-v2fh5,,,,99900,HJK24,,CO-CAU,Guapi,town,2.57,-77.89,,,,,3,co-mintic,2026-12-28
+co-33cap,,,,99900,HJXA,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,99900,HJO65,,CO-NSA,Villa del Rosario,town,7.83,-72.47,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,100000,HJP95,,CO-TOL,Ibagué,town,4.44,-75.2,,,,,3,co-mintic,2026-12-28
+co-r46cv,,,,100000,HJB47,,CO-BOL,Simití,town,7.96,-73.94,,,,,3,co-mintic,2026-12-28
+co-52rb2,,,,100100,HJI36,,CO-CAL,Aguadas,town,5.61,-75.46,,,,,3,co-mintic,2026-12-28
+co-pvqfn,,,,100100,HJH27,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,100100,HJXN,,CO-MET,El Calvario,,,,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,100100,HJA58,,CO-CAQ,Florencia,town,1.62,-75.6,,,,,3,co-mintic,2026-12-28
+co-0j9ta,,,,100100,HJH84,,CO-BOY,Moniquirá,town,5.88,-73.57,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,100100,HJN86,,CO-NAR,Pasto,town,1.21,-77.28,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,100100,HJXS,,CO-CAU,Popayán,town,2.44,-76.61,,,,,3,co-mintic,2026-12-28
+co-pr9y6,,,,100200,HKE60,,CO-CAS,Chámeza,,,,,,,,3,co-mintic,2026-12-28
+co-brmxg,,,,100200,HKE65,,CO-CAS,Nunchía,,,,,,,,3,co-mintic,2026-12-28
+co-syk1h,,,,100200,HJC92,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-wyr9c,,,,100300,HJB46,,CO-ARA,Arauca,town,7.08,-70.76,,,,,3,co-mintic,2026-12-28
+co-yrvzn,,,,100300,HJA70,,CO-NAR,Córdoba,,,,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,100300,HJIV,,CO-HUI,Neiva,town,2.93,-75.28,,,,,3,co-mintic,2026-12-28
+co-6qkzh,,,,100300,HJWI,,CO-NSA,Ocaña,town,8.24,-73.36,,,,,3,co-mintic,2026-12-28
+co-smtd5,,,,100300,HJO70,,CO-PUT,Orito,town,0.67,-76.87,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,100300,HJJ20,,CO-PUT,Puerto Leguízamo,town,-0.19,-74.78,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,100300,HJK93,,CO-CHO,Quibdó,town,5.69,-76.66,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,100300,HJP69,,CO-SUC,Sincelejo,town,9.3,-75.39,,,,,3,co-mintic,2026-12-28
+co-wp95v,,,,100400,HJS55,,CO-ANT,Apartadó,town,7.88,-76.63,,,,,3,co-mintic,2026-12-28
+co-xb3ae,,,,100400,HJL81,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-1sj80,,,,100400,HJG51,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-77dxe,,,,100500,HKC22,,CO-BOL,Arjona,town,10.25,-75.34,,,,,3,co-mintic,2026-12-28
+co-qtasg,,,,100500,HJW51,,CO-CES,Becerril,town,9.7,-73.28,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,100500,HJC75,,CO-VAC,Candelaria,town,3.41,-76.35,,,,,3,co-mintic,2026-12-28
+co-j335q,,,,100500,HJU79,,CO-COR,Montería,town,8.75,-75.88,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,100500,HJN25,,CO-SAP,San Andrés,town,12.58,-81.7,,,,,3,co-mintic,2026-12-28
+co-adzw6,,,,100500,HKC40,,CO-BOL,San Jacinto,town,9.83,-75.12,,,,,3,co-mintic,2026-12-28
+co-nnj95,,,,100500,HKC48,,CO-BOL,Santa Rosa del Sur,town,7.96,-74.05,,,,,3,co-mintic,2026-12-28
+co-y8m5t,,,,100600,HKC58,,CO-BOY,Berbeo,,,,,,,,3,co-mintic,2026-12-28
+co-6tk7n,,,,100600,HKC67,,CO-BOY,Cerinza,,,,,,,,3,co-mintic,2026-12-28
+co-bkb7s,,,,100600,HKC86,,CO-BOY,El Espino,,,,,,,,3,co-mintic,2026-12-28
+co-sb3ce,,,,100600,HKD26,,CO-BOY,Mongua,,,,,,,,3,co-mintic,2026-12-28
+co-xhz7v,,,,100600,HKD45,,CO-BOY,Puerto Boyacá,town,5.98,-74.59,,,,,3,co-mintic,2026-12-28
+co-8nefb,,,,100600,HKD52,,CO-BOY,Samacá,,,,,,,,3,co-mintic,2026-12-28
+co-e9gb2,,,,100600,HKD60,,CO-BOY,Siachoque,,,,,,,,3,co-mintic,2026-12-28
+co-e6tfn,,,,100600,HKD69,,CO-BOY,Somondoco,,,,,,,,3,co-mintic,2026-12-28
+co-hv3ft,,,,100600,HKD75,,CO-BOY,Sutamarchán,,,,,,,,3,co-mintic,2026-12-28
+co-2hj0h,,,,100600,HKD80,,CO-BOY,Tibasosa,,,,,,,,3,co-mintic,2026-12-28
+co-d4mbf,,,,100600,HKD82,,CO-BOY,Tipacoque,,,,,,,,3,co-mintic,2026-12-28
+co-rcx93,,,,100700,HJN50,,CO-NAR,Albán,,,,,,,,3,co-mintic,2026-12-28
+co-qcn6v,,,,100700,HJC95,,CO-SAN,Bucaramanga,town,7.12,-73.12,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,100700,HJC26,,CO-CES,La Paz,town,10.38,-73.17,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,100700,HJVN,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-sa0za,,,,100700,HJL72,,CO-CUN,Ricaurte,town,4.28,-74.76,,,,,3,co-mintic,2026-12-28
+co-5a70n,,,,100700,HJC47,,CO-LAG,Riohacha,town,11.54,-72.91,,,,,3,co-mintic,2026-12-28
+co-e1021,,,,100700,HJQH,,CO-NSA,San José de Cúcuta,town,7.91,-72.5,,,,,3,co-mintic,2026-12-28
+co-gb92q,,,,100700,HJM41,,CO-GUV,San José del Guaviare,town,2.57,-72.64,,,,,3,co-mintic,2026-12-28
+co-c9bhm,,,,100700,HJS61,,CO-CAU,Sucre,,,,,,,,3,co-mintic,2026-12-28
+co-16xqn,,,,100700,HJI90,,CO-CAS,Villanueva,town,5.28,-71.97,,,,,3,co-mintic,2026-12-28
+co-1xv7z,,,,100800,HJC94,,CO-HUI,Baraya,,,,,,,,3,co-mintic,2026-12-28
+co-kf53b,,,,100800,HJE88,,CO-ANT,Caucasia,town,7.99,-75.19,,,,,3,co-mintic,2026-12-28
+co-ba9fw,,,,100800,HKF68,,CO-CHO,El Carmen de Atrato,,,,,,,,3,co-mintic,2026-12-28
+co-8twrg,,,,100800,HJP70,,CO-SUC,Sincelejo,town,9.3,-75.39,,,,,3,co-mintic,2026-12-28
+co-p4jyc,,,,100800,HKF78,,CO-CHO,Tadó,town,5.26,-76.56,,,,,3,co-mintic,2026-12-28
+co-zf69w,,,,100800,HKI37,,CO-HUI,Timaná,town,1.97,-75.93,,,,,3,co-mintic,2026-12-28
+co-2r6x9,,,,100900,HJB90,,CO-ANT,Andes,town,5.66,-75.88,,,,,3,co-mintic,2026-12-28
+co-dadx7,,,,100900,HJD25,,CO-ANT,Apartadó,town,7.88,-76.63,,,,,3,co-mintic,2026-12-28
+co-yb0qk,,,,100900,HJGL,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-xj2z4,,,,100900,HJQO,,CO-ANT,Envigado,town,6.18,-75.59,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,100900,HJC88,,CO-CAU,Guapi,town,2.57,-77.89,,,,,3,co-mintic,2026-12-28
+co-6j1dh,,,,100900,HJW69,,CO-ATL,Santo Tomás,town,10.76,-74.75,,,,,3,co-mintic,2026-12-28
+co-44yk6,,,,101000,HJSV,,CO-MET,Granada,town,3.55,-73.71,,,,,3,co-mintic,2026-12-28
+co-ty3t8,,,,101000,HJZ88,,CO-CAU,Santander de Quilichao,town,3.01,-76.48,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,101100,HJEP,,CO-VAC,Buenaventura,town,3.58,-77,,,,,3,co-mintic,2026-12-28
+co-xj0a4,,,,101100,HJYB,,CO-CAQ,Florencia,town,1.62,-75.6,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,101100,HKC26,,CO-TOL,Ibagué,town,4.44,-75.2,,,,,3,co-mintic,2026-12-28
+co-j355r,,,,101100,HJN87,,CO-NAR,Pasto,town,1.21,-77.28,,,,,3,co-mintic,2026-12-28
+co-cw9cb,,,,101100,HKB42,,CO-ANT,Santa Bárbara,town,5.87,-75.57,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,101100,HJA79,,CO-MAG,Santa Marta,town,11.24,-74.19,,,,,3,co-mintic,2026-12-28
+co-eyz26,,,,101100,HKD87,,CO-BOY,Tunja,town,5.54,-73.36,,,,,3,co-mintic,2026-12-28
+co-5w233,,,,101200,HJB25,,CO-CAL,Manizales,town,5.07,-75.51,,,,,3,co-mintic,2026-12-28
+co-w1qqw,,,,101200,HJO52,,CO-NSA,Pamplonita,,,,,,,,3,co-mintic,2026-12-28
+co-2w3qv,,,,101200,HJW85,,CO-COR,San Bernardo del Viento,town,9.35,-75.95,,,,,3,co-mintic,2026-12-28
+co-ntgvp,,,,101300,HKG45,,CO-CUN,Chocontá,town,5.14,-73.69,,,,,3,co-mintic,2026-12-28
+co-2pdpg,,,,101300,HJE86,,CO-CHO,El Litoral del San Juan,,,,,,,,3,co-mintic,2026-12-28
+co-0z5bz,,,,101300,HKG55,,CO-CUN,Fúquene,,,,,,,,3,co-mintic,2026-12-28
+co-b5kyw,,,,101300,HKG72,,CO-CUN,La Calera,town,4.72,-73.97,,,,,3,co-mintic,2026-12-28
+co-a85vc,,,,101300,HJM62,,CO-HUI,Neiva,town,2.93,-75.28,,,,,3,co-mintic,2026-12-28
+co-rbd42,,,,101300,HJN38,,CO-MET,Puerto López,town,4.1,-72.96,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,101300,HJH24,,CO-ARA,Tame,town,6.46,-71.74,,,,,3,co-mintic,2026-12-28
+co-dmab8,,,,101300,HJXC,,CO-CUN,Villeta,town,5.01,-74.47,,,,,3,co-mintic,2026-12-28
+co-8bb60,,,,101300,HJA30,,CO-NSA,Ábrego,town,8.08,-73.22,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,101400,HJO78,,CO-QUI,Armenia,town,4.54,-75.67,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,101400,HJL87,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-dsjzm,,,,101400,HJE52,,CO-ANT,Girardota,,,,,,,,3,co-mintic,2026-12-28
+co-94zzj,,,,101400,HKL23,,CO-SAN,Gámbita,,,,,,,,3,co-mintic,2026-12-28
+co-3kke1,,,,101400,HJS22,,CO-ANT,Jardín,town,5.6,-75.82,,,,,3,co-mintic,2026-12-28
+co-k6e1r,,,,101400,HJU61,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-m79bh,,,,101400,HKL51,,CO-SAN,Puente Nacional,town,5.88,-73.68,,,,,3,co-mintic,2026-12-28
+co-pc6j8,,,,101400,HKL74,,CO-SAN,Villanueva,,,,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,101500,HJQ20,,CO-TOL,Melgar,town,4.2,-74.64,,,,,3,co-mintic,2026-12-28
+co-3y30w,,,,101500,HJJ26,,CO-ANT,Sabaneta,town,6.15,-75.62,,,,,3,co-mintic,2026-12-28
+co-655p6,,,,101500,HJVT,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,101500,HJVM,,CO-SUC,Sincelejo,town,9.3,-75.39,,,,,3,co-mintic,2026-12-28
+co-vbcrj,,,,101500,HKK39,,CO-PUT,Valle del Guamuez,town,0.45,-76.92,,,,,3,co-mintic,2026-12-28
+co-6057y,,,,101600,HJU63,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-30et6,,,,101600,HKB80,,CO-ATL,Campo de la Cruz,town,10.38,-74.88,,,,,3,co-mintic,2026-12-28
+co-7s84n,,,,101600,HJU71,,CO-BOL,Cartagena de Indias,,,,,,,,3,co-mintic,2026-12-28
+co-cb87t,,,,101600,HKB91,,CO-ATL,Puerto Colombia,town,10.99,-74.95,,,,,3,co-mintic,2026-12-28
+co-34rd0,,,,101600,HKB94,,CO-ATL,Sabanalarga,town,10.63,-74.92,,,,,3,co-mintic,2026-12-28
+co-36j25,,,,101700,HJC31,,CO-CES,Aguachica,town,8.31,-73.62,,,,,3,co-mintic,2026-12-28
+co-1enca,,,,101700,HJC99,,CO-SAN,Bucaramanga,town,7.12,-73.12,,,,,3,co-mintic,2026-12-28
+co-2ab62,,,,101700,HJO38,,CO-NSA,Cucutilla,,,,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,101700,HJB62,,CO-CAL,Manizales,town,5.07,-75.51,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,101700,HJP43,,CO-SAN,San Vicente de Chucurí,town,6.88,-73.41,,,,,3,co-mintic,2026-12-28
+co-5y3ax,,,,101800,HJR59,,CO-BOL,Magangué,town,9.24,-74.75,,,,,3,co-mintic,2026-12-28
+co-amb0a,,,,101800,HJM68,,CO-HUI,Pitalito,town,1.85,-76.05,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,101800,HJN45,,CO-MET,Villavicencio,town,4.13,-73.63,,,,,3,co-mintic,2026-12-28
+co-7f2s7,,,,101900,HJPU,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-teddq,,,,101900,HJM82,,CO-MAG,Ciénaga,town,11.01,-74.25,,,,,3,co-mintic,2026-12-28
+co-twvgp,,,,101900,HJE51,,CO-CHO,Lloró,,,,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,101900,HJC90,,CO-BOL,Mahates,town,10.23,-75.19,,,,,3,co-mintic,2026-12-28
+co-ax87y,,,,101900,HJB84,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,102000,HJL30,,CO-COR,Montería,town,8.75,-75.88,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,102000,HKE58,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-jvvrg,,,,102100,HJO79,,CO-QUI,Armenia,town,4.54,-75.67,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,102100,HJQ42,,CO-VAC,Buenaventura,town,3.58,-77,,,,,3,co-mintic,2026-12-28
+co-10ntx,,,,102100,HJN57,,CO-NAR,Colón,,,,,,,,3,co-mintic,2026-12-28
+co-khb2p,,,,102100,HKH63,,CO-GUA,Inírida,town,3.87,-67.92,,,,,3,co-mintic,2026-12-28
+co-pfnav,,,,102100,HJW73,,CO-LAG,Maicao,town,11.38,-72.24,,,,,3,co-mintic,2026-12-28
+co-8hw7f,,,,102100,HJA81,,CO-NSA,Ocaña,town,8.24,-73.36,,,,,3,co-mintic,2026-12-28
+co-5f195,,,,102100,HJU74,,CO-CAU,Popayán,town,2.44,-76.61,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,102100,HJI31,,CO-BOY,Tunja,town,5.54,-73.36,,,,,3,co-mintic,2026-12-28
+co-jkh1z,,,,102300,HJC34,,CO-ARA,Arauca,town,7.08,-70.76,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,102300,HJB76,,CO-CHO,Bahía Solano,town,6.23,-77.4,,,,,3,co-mintic,2026-12-28
+co-485er,,,,102300,HJD76,,CO-ANT,Caldas,town,6.09,-75.64,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,102300,HJN24,,CO-MET,Cumaral,town,4.27,-73.49,,,,,3,co-mintic,2026-12-28
+co-b34wj,,,,102300,HJN70,,CO-NAR,Guachucal,,,,,,,,3,co-mintic,2026-12-28
+co-g8jkd,,,,102300,HJA92,,CO-CUN,La Mesa,town,5.27,-73.92,,,,,3,co-mintic,2026-12-28
+co-ydtze,,,,102300,HJQG,,CO-HUI,Pitalito,town,1.85,-76.05,,,,,3,co-mintic,2026-12-28
+co-yb0qk,,,,102300,HJYA,,CO-GUV,San José del Guaviare,town,2.57,-72.64,,,,,3,co-mintic,2026-12-28
+co-3av71,,,,102300,HJO74,,CO-PUT,Santiago,town,1.15,-77,,,,,3,co-mintic,2026-12-28
+co-8bjx7,,,,102300,HJG82,,CO-ANT,Turbo,town,8.09,-76.73,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,102300,HJC81,,CO-CES,Valledupar,town,10.47,-73.25,,,,,3,co-mintic,2026-12-28
+co-r7pep,,,,102400,HJA80,,CO-CUN,Choachí,,,,,,,,3,co-mintic,2026-12-28
+co-9a4x3,,,,102400,HJB40,,CO-CUN,Tausa,,,,,,,,3,co-mintic,2026-12-28
+co-pkrrh,,,,102500,HKM20,,CO-TOL,Alpujarra,,,,,,,,3,co-mintic,2026-12-28
+co-e8wnv,,,,102500,HKD98,,CO-CAL,Anserma,,,,,,,,3,co-mintic,2026-12-28
+co-gc242,,,,102500,HKM25,,CO-TOL,Ataco,town,3.59,-75.38,,,,,3,co-mintic,2026-12-28
+co-kbcyk,,,,102500,HJL20,,CO-COR,Ayapel,town,8.31,-75.14,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,102500,HJQ66,,CO-SAN,Bucaramanga,town,7.12,-73.12,,,,,3,co-mintic,2026-12-28
+co-6qkzh,,,,102500,HJMW,,CO-BOL,Cartagena de Indias,,,,,,,,3,co-mintic,2026-12-28
+co-nj0t1,,,,102500,HKI87,,CO-MET,Granada,town,3.55,-73.71,,,,,3,co-mintic,2026-12-28
+co-x2q75,,,,102500,HJU99,,CO-TOL,Ibagué,town,4.44,-75.2,,,,,3,co-mintic,2026-12-28
+co-tqaet,,,,102500,HJA27,,CO-BOY,Macanal,,,,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,102500,HJC87,,CO-BOL,Magangué,town,9.24,-74.75,,,,,3,co-mintic,2026-12-28
+co-cb29s,,,,102500,HJZ68,,CO-NAR,Policarpa,town,1.63,-77.46,,,,,3,co-mintic,2026-12-28
+co-p6rzg,,,,102500,HKM53,,CO-TOL,Purificación,town,3.86,-74.93,,,,,3,co-mintic,2026-12-28
+co-5c0wj,,,,102500,HJWQ,,CO-VAC,Yumbo,town,3.58,-76.49,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,102600,HJH30,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-5zgw9,,,,102600,HKG99,,CO-CUN,San Bernardo,,,,,,,,3,co-mintic,2026-12-28
+co-gnbv0,,,,102600,HJB83,,CO-BOY,Tunja,town,5.54,-73.36,,,,,3,co-mintic,2026-12-28
+co-3trw4,,,,102700,HJRS,,CO-SAN,Barrancabermeja,town,7.07,-73.85,,,,,3,co-mintic,2026-12-28
+co-z1h1c,,,,102700,HJK59,,CO-CES,Chiriguaná,town,9.36,-73.6,,,,,3,co-mintic,2026-12-28
+co-3s06h,,,,102700,HJZT,,CO-NSA,Los Patios,town,7.84,-72.5,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,102700,HJO89,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,102700,HJD28,,CO-PUT,Puerto Leguízamo,town,-0.19,-74.78,,,,,3,co-mintic,2026-12-28
+co-facz3,,,,102700,HJZ89,,CO-CAU,Páez,,,,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,102700,HJF84,,CO-BOL,San Jacinto,town,9.83,-75.12,,,,,3,co-mintic,2026-12-28
+co-fz6g1,,,,102700,HKF28,,CO-CAU,Santander de Quilichao,town,3.01,-76.48,,,,,3,co-mintic,2026-12-28
+co-ekqfg,,,,102700,HJF59,,CO-ARA,Saravena,,,,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,102700,HJW42,,CO-COR,Tierralta,town,8.17,-76.06,,,,,3,co-mintic,2026-12-28
+co-bpn3y,,,,102800,HKH87,,CO-HUI,Altamira,,,,,,,,3,co-mintic,2026-12-28
+co-c6rm6,,,,102800,HJR95,,CO-LAG,Villanueva,town,10.61,-72.98,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,102900,HJRX,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-gyjp4,,,,102900,HJM86,,CO-MAG,Fundación,town,10.52,-74.19,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,102900,HJE71,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,102900,HJD27,,CO-AMA,Puerto Nariño,,,,,,,,3,co-mintic,2026-12-28
+co-ta4qb,,,,102900,HJBG,,CO-NAR,Yacuanquer,town,1.12,-77.4,,,,,3,co-mintic,2026-12-28
+co-0n9mv,,,,103000,HKF83,,CO-COR,Cereté,town,8.88,-75.79,,,,,3,co-mintic,2026-12-28
+co-rcs8r,,,,103000,HJJ50,,CO-COR,La Apartada,,,,,,,,3,co-mintic,2026-12-28
+co-5w3jr,,,,103000,HKF87,,CO-COR,Lorica,town,9.24,-75.81,,,,,3,co-mintic,2026-12-28
+co-zfg7t,,,,103000,HKF93,,CO-COR,Planeta Rica,town,8.41,-75.59,,,,,3,co-mintic,2026-12-28
+co-jmvf1,,,,103000,HJS69,,CO-CAL,Riosucio,town,5.42,-75.7,,,,,3,co-mintic,2026-12-28
+co-jt7yk,,,,103000,HKG22,,CO-COR,San Andrés de Sotavento,,,,,,,,3,co-mintic,2026-12-28
+co-pvqfn,,,,103100,HJM47,,CO-HUI,Algeciras,town,2.52,-75.32,,,,,3,co-mintic,2026-12-28
+co-2tnbk,,,,103100,HJVQ,,CO-ATL,Barranquilla,town,10.97,-74.78,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,103100,HJI63,,CO-CAQ,Florencia,town,1.62,-75.6,,,,,3,co-mintic,2026-12-28
+co-7zwxq,,,,103100,HJKP,,CO-VAC,Guadalajara de Buga,town,3.9,-76.3,,,,,3,co-mintic,2026-12-28
+co-pvqfn,,,,103100,HJH87,,CO-BOY,Paipa,town,5.78,-73.12,,,,,3,co-mintic,2026-12-28
+co-c32yp,,,,103100,HJK69,,CO-CES,Pelaya,town,8.69,-73.66,,,,,3,co-mintic,2026-12-28
+co-v10mv,,,,103200,HKK72,,CO-SAN,Barbosa,town,5.93,-73.62,,,,,3,co-mintic,2026-12-28
+co-eeqnc,,,,103200,HKK73,,CO-SAN,Barichara,,,,,,,,3,co-mintic,2026-12-28
+co-6qnzz,,,,103200,HKM74,,CO-VAC,Caicedonia,town,4.33,-75.83,,,,,3,co-mintic,2026-12-28
+co-w7kwx,,,,103200,HKK79,,CO-SAN,California,,,,,,,,3,co-mintic,2026-12-28
+co-bb47b,,,,103200,HKK81,,CO-SAN,Carcasí,,,,,,,,3,co-mintic,2026-12-28
+co-49vzz,,,,103200,HKK83,,CO-SAN,Cerrito,,,,,,,,3,co-mintic,2026-12-28
+co-svfv8,,,,103200,HKK84,,CO-SAN,Charalá,,,,,,,,3,co-mintic,2026-12-28
+co-gba71,,,,103200,HKK86,,CO-SAN,Chima,,,,,,,,3,co-mintic,2026-12-28
+co-z8mvz,,,,103200,HKK93,,CO-SAN,Curití,town,6.61,-73.07,,,,,3,co-mintic,2026-12-28
+co-kc5nj,,,,103200,HKJ76,,CO-NSA,Cácota,,,,,,,,3,co-mintic,2026-12-28
+co-2ea03,,,,103200,HKJ82,,CO-NSA,Durania,,,,,,,,3,co-mintic,2026-12-28
+co-eqgaj,,,,103200,HKL31,,CO-SAN,Jesús María,,,,,,,,3,co-mintic,2026-12-28
+co-efszs,,,,103200,HKL34,,CO-SAN,La Paz,,,,,,,,3,co-mintic,2026-12-28
+co-6jzjr,,,,103200,HKL41,,CO-SAN,Mogotes,town,6.48,-72.97,,,,,3,co-mintic,2026-12-28
+co-1z4qx,,,,103200,HKL42,,CO-SAN,Molagavita,,,,,,,,3,co-mintic,2026-12-28
+co-6atak,,,,103200,HKJ93,,CO-NSA,Mutiscua,,,,,,,,3,co-mintic,2026-12-28
+co-ayphj,,,,103200,HKL54,,CO-SAN,Rionegro,,,,,,,,3,co-mintic,2026-12-28
+co-aqbqj,,,,103200,HJU89,,CO-NSA,San José de Cúcuta,town,7.91,-72.5,,,,,3,co-mintic,2026-12-28
+co-7546e,,,,103200,HKK25,,CO-NSA,Tibú,town,8.64,-72.74,,,,,3,co-mintic,2026-12-28
+co-xv1cd,,,,103200,HKL75,,CO-SAN,Zapatoca,town,6.82,-73.27,,,,,3,co-mintic,2026-12-28
+co-bfedg,,,,103200,HKJ71,,CO-NSA,Ábrego,town,8.08,-73.22,,,,,3,co-mintic,2026-12-28
+co-58zt7,,,,103300,HJB70,,CO-ANT,Apartadó,town,7.88,-76.63,,,,,3,co-mintic,2026-12-28
+co-2bwt0,,,,103300,HJF37,,CO-LAG,Dibulla,,,,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,103300,HJB53,,CO-CUN,Fusagasugá,town,4.34,-74.36,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,103300,HJB60,,CO-CUN,Villapinzón,town,5.22,-73.59,,,,,3,co-mintic,2026-12-28
+co-vp4af,,,,103400,HKM66,,CO-VAC,Alcalá,town,4.67,-75.78,,,,,3,co-mintic,2026-12-28
+co-rbz22,,,,103400,HKI40,,CO-MAG,Aracataca,town,10.59,-74.19,,,,,3,co-mintic,2026-12-28
+co-rrnaa,,,,103400,HJL47,,CO-CUN,Cajicá,town,4.92,-74.03,,,,,3,co-mintic,2026-12-28
+co-9fbv1,,,,103400,HJG34,,CO-ANT,El Carmen de Viboral,town,6.08,-75.34,,,,,3,co-mintic,2026-12-28
+co-4wr5d,,,,103400,HKI48,,CO-MAG,Guamal,town,9.14,-74.22,,,,,3,co-mintic,2026-12-28
+co-1ksjm,,,,103400,HKI51,,CO-MAG,Plato,town,9.79,-74.78,,,,,3,co-mintic,2026-12-28
+co-82tk7,,,,103400,HJJ60,,CO-MAG,Santa Ana,town,9.32,-74.57,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,103500,HJE80,,CO-TOL,Chaparral,town,3.72,-75.48,,,,,3,co-mintic,2026-12-28
+co-wazf4,,,,103500,HJP98,,CO-TOL,Líbano,town,4.92,-75.06,,,,,3,co-mintic,2026-12-28
+co-kc2vx,,,,103500,HJN89,,CO-NAR,Potosí,town,0.81,-77.57,,,,,3,co-mintic,2026-12-28
+co-yb0qk,,,,103500,HJL40,,CO-COR,San Andrés de Sotavento,,,,,,,,3,co-mintic,2026-12-28
+co-n4g7c,,,,103500,HJZ96,,CO-PUT,Santiago,town,1.15,-77,,,,,3,co-mintic,2026-12-28
+co-dn681,,,,103500,HJG98,,CO-ARA,Tame,town,6.46,-71.74,,,,,3,co-mintic,2026-12-28
+co-ma806,,,,103500,HKJ69,,CO-NAR,Túquerres,town,1.09,-77.62,,,,,3,co-mintic,2026-12-28
+co-er13c,,,,103700,HKG27,,CO-CUN,Albán,,,,,,,,3,co-mintic,2026-12-28
+co-tk8h2,,,,103700,HKJ23,,CO-NAR,Cumbitara,town,1.65,-77.58,,,,,3,co-mintic,2026-12-28
+co-06vjz,,,,103700,HJE82,,CO-MET,El Dorado,,,,,,,,3,co-mintic,2026-12-28
+co-6qkzh,,,,103700,HJA83,,CO-SAN,Girón,town,7.07,-73.17,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,103700,HJM27,,CO-LAG,Maicao,town,11.38,-72.24,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,103700,HJI43,,CO-CAL,Manizales,town,5.07,-75.51,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,103700,HJC51,,CO-NSA,Ocaña,town,8.24,-73.36,,,,,3,co-mintic,2026-12-28
+co-cmrmn,,,,103700,HJI87,,CO-CAS,Támara,,,,,,,,3,co-mintic,2026-12-28
+co-95sxr,,,,103800,HKM79,,CO-VAC,Calima,,,,,,,,3,co-mintic,2026-12-28
+co-12jaw,,,,103800,HKM89,,CO-VAC,La Unión,town,4.53,-76.1,,,,,3,co-mintic,2026-12-28
+co-z2440,,,,103800,HJK88,,CO-CHO,Lloró,,,,,,,,3,co-mintic,2026-12-28
+co-rt9t7,,,,103800,HKM95,,CO-VAC,Riofrío,town,4.16,-76.29,,,,,3,co-mintic,2026-12-28
+co-h4cmp,,,,103800,HKL96,,CO-SUC,San Juan de Betulia,town,9.27,-75.24,,,,,3,co-mintic,2026-12-28
+co-kqn9z,,,,103800,HKL97,,CO-SUC,Sucre,town,8.81,-74.72,,,,,3,co-mintic,2026-12-28
+co-qwr0k,,,,103900,HKM68,,CO-VAC,Ansermanuevo,town,4.8,-75.99,,,,,3,co-mintic,2026-12-28
+co-0tr4t,,,,103900,HJVU,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-68tab,,,,103900,HJF43,,CO-NAR,Ipiales,town,0.83,-77.64,,,,,3,co-mintic,2026-12-28
+co-8yppf,,,,103900,HJA50,,CO-LAG,La Jagua del Pilar,,,,,,,,3,co-mintic,2026-12-28
+co-jesr3,,,,103900,HJG54,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-6k5rv,,,,103900,HJM97,,CO-MAG,Sitionuevo,town,10.78,-74.72,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,103900,HJS41,,CO-CAQ,Solano,town,0.7,-75.25,,,,,3,co-mintic,2026-12-28
+co-hw73t,,,,103900,HJB30,,CO-PUT,Valle del Guamuez,town,0.45,-76.92,,,,,3,co-mintic,2026-12-28
+co-xb3ae,,,,104000,HJK41,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-gvrka,,,,104100,HKD99,,CO-CAL,Aranzazu,town,5.27,-75.49,,,,,3,co-mintic,2026-12-28
+co-b0kdh,,,,104100,HJH31,,CO-ATL,Campo de la Cruz,town,10.38,-74.88,,,,,3,co-mintic,2026-12-28
+co-8raxb,,,,104100,HKE21,,CO-CAL,Chinchiná,town,4.98,-75.6,,,,,3,co-mintic,2026-12-28
+co-4xgd5,,,,104100,HKK44,,CO-QUI,Circasia,town,4.62,-75.64,,,,,3,co-mintic,2026-12-28
+co-jd9sx,,,,104100,HKI97,,CO-NAR,Colón,,,,,,,,3,co-mintic,2026-12-28
+co-wp94a,,,,104100,HKJ24,,CO-NAR,El Charco,town,2.48,-78.11,,,,,3,co-mintic,2026-12-28
+co-zfskt,,,,104100,HJS24,,CO-NAR,El Peñol,,,,,,,,3,co-mintic,2026-12-28
+co-n8pt3,,,,104100,HKE48,,CO-CAQ,Florencia,town,1.62,-75.6,,,,,3,co-mintic,2026-12-28
+co-wncs7,,,,104100,HKJ28,,CO-NAR,Francisco Pizarro,,,,,,,,3,co-mintic,2026-12-28
+co-rcefd,,,,104100,HKJ31,,CO-NAR,Guaitarilla,town,1.13,-77.55,,,,,3,co-mintic,2026-12-28
+co-wy3pw,,,,104100,HKK57,,CO-RIS,Guática,,,,,,,,3,co-mintic,2026-12-28
+co-qq9g1,,,,104100,HKK59,,CO-RIS,La Virginia,town,4.9,-75.88,,,,,3,co-mintic,2026-12-28
+co-9hmdk,,,,104100,HKE26,,CO-CAL,Manzanares,town,5.25,-75.15,,,,,3,co-mintic,2026-12-28
+co-21x7n,,,,104100,HJU87,,CO-NAR,Pasto,town,1.21,-77.28,,,,,3,co-mintic,2026-12-28
+co-z4s83,,,,104100,HKJ50,,CO-NAR,Policarpa,town,1.63,-77.46,,,,,3,co-mintic,2026-12-28
+co-16g39,,,,104100,HJC20,,CO-CAU,Popayán,town,2.44,-76.61,,,,,3,co-mintic,2026-12-28
+co-d70sf,,,,104100,HKE52,,CO-CAQ,Puerto Rico,town,1.91,-75.16,,,,,3,co-mintic,2026-12-28
+co-nvxvs,,,,104100,HKE35,,CO-CAL,Risaralda,town,5.16,-75.77,,,,,3,co-mintic,2026-12-28
+co-zqk9g,,,,104100,HKJ57,,CO-NAR,Samaniego,town,1.34,-77.6,,,,,3,co-mintic,2026-12-28
+co-kq84e,,,,104100,HKJ68,,CO-NAR,San Andrés de Tumaco,town,1.79,-78.79,,,,,3,co-mintic,2026-12-28
+co-7g35k,,,,104100,HKK66,,CO-RIS,Santa Rosa de Cabal,town,4.87,-75.62,,,,,3,co-mintic,2026-12-28
+co-h38kk,,,,104100,HJI32,,CO-BOY,Tunja,town,5.54,-73.36,,,,,3,co-mintic,2026-12-28
+co-fv1kd,,,,104100,HKN22,,CO-VAC,Ulloa,,,,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,104300,HJB38,,CO-HUI,Campoalegre,town,2.68,-75.32,,,,,3,co-mintic,2026-12-28
+co-pdgdm,,,,104300,HKJ32,,CO-NAR,Gualmatán,,,,,,,,3,co-mintic,2026-12-28
+co-55wwb,,,,104300,HJS65,,CO-TOL,Ibagué,town,4.44,-75.2,,,,,3,co-mintic,2026-12-28
+co-pjm45,,,,104300,HJTD,,CO-ANT,La Estrella,town,6.16,-75.64,,,,,3,co-mintic,2026-12-28
+co-rra33,,,,104300,HJM26,,CO-LAG,Maicao,town,11.38,-72.24,,,,,3,co-mintic,2026-12-28
+co-gtzvt,,,,104300,HKN29,,CO-VAU,Mitú,town,1.26,-70.24,,,,,3,co-mintic,2026-12-28
+co-9n12t,,,,104300,HJR54,,CO-PUT,Mocoa,town,1.15,-76.65,,,,,3,co-mintic,2026-12-28
+co-9fgm0,,,,104300,HKN36,,CO-VID,Puerto Carreño,town,6.19,-67.48,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,104300,HJK94,,CO-CHO,Quibdó,town,5.69,-76.66,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,104300,HJXY,,CO-MET,Villavicencio,town,4.13,-73.63,,,,,3,co-mintic,2026-12-28
+co-qqvgn,,,,104400,HKA34,,CO-ANT,Andes,town,5.66,-75.88,,,,,3,co-mintic,2026-12-28
+co-vfvs3,,,,104400,HKA48,,CO-ANT,Betulia,town,6.11,-75.98,,,,,3,co-mintic,2026-12-28
+co-3nc84,,,,104400,HJL82,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-jd2wj,,,,104400,HKA59,,CO-ANT,Carepa,town,7.76,-76.65,,,,,3,co-mintic,2026-12-28
+co-wprqy,,,,104400,HKA56,,CO-ANT,Cañasgordas,town,6.75,-76.03,,,,,3,co-mintic,2026-12-28
+co-053kw,,,,104400,HKA69,,CO-ANT,Dabeiba,town,7,-76.27,,,,,3,co-mintic,2026-12-28
+co-1bp51,,,,104400,HKA73,,CO-ANT,Entrerríos,town,6.57,-75.52,,,,,3,co-mintic,2026-12-28
+co-treg7,,,,104400,HKA80,,CO-ANT,Granada,town,6.14,-75.19,,,,,3,co-mintic,2026-12-28
+co-p969m,,,,104400,HKA79,,CO-ANT,Gómez Plata,town,6.68,-75.22,,,,,3,co-mintic,2026-12-28
+co-gf92f,,,,104400,HKA86,,CO-ANT,Ituango,town,7.17,-75.76,,,,,3,co-mintic,2026-12-28
+co-5ynt8,,,,104400,HJO86,,CO-RIS,Marsella,town,4.94,-75.74,,,,,3,co-mintic,2026-12-28
+co-v2e1p,,,,104400,HKB20,,CO-ANT,Necoclí,town,8.43,-76.79,,,,,3,co-mintic,2026-12-28
+co-tzeyh,,,,104400,HKB30,,CO-ANT,Rionegro,town,6.16,-75.37,,,,,3,co-mintic,2026-12-28
+co-scq9w,,,,104400,HKB31,,CO-ANT,Sabanalarga,,,,,,,,3,co-mintic,2026-12-28
+co-k6mc8,,,,104400,HKB40,,CO-ANT,San Roque,town,6.49,-75.02,,,,,3,co-mintic,2026-12-28
+co-8e5q2,,,,104400,HKA38,,CO-ANT,Santa Fé de Antioquia,town,6.56,-75.83,,,,,3,co-mintic,2026-12-28
+co-aehqc,,,,104400,HKB48,,CO-ANT,Sonsón,town,5.71,-75.31,,,,,3,co-mintic,2026-12-28
+co-d2dev,,,,104400,HKB60,,CO-ANT,Valdivia,town,7.29,-75.39,,,,,3,co-mintic,2026-12-28
+co-ecza4,,,,104400,HKB62,,CO-ANT,Vegachí,town,6.76,-74.79,,,,,3,co-mintic,2026-12-28
+co-rpa6v,,,,104400,HKB69,,CO-ANT,Zaragoza,town,7.49,-74.87,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,104500,HJD37,,CO-CAU,Bolívar,,,,,,,,3,co-mintic,2026-12-28
+co-551z9,,,,104500,HJQR,,CO-NAR,El Tablón de Gómez,,,,,,,,3,co-mintic,2026-12-28
+co-eddh8,,,,104500,HJSC,,CO-COR,Montería,town,8.75,-75.88,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,104500,HJUL,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-9b7dt,,,,104600,HKC69,,CO-BOY,Chiquinquirá,town,5.62,-73.82,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,104600,HJV85,,CO-NAR,San Andrés de Tumaco,town,1.79,-78.79,,,,,3,co-mintic,2026-12-28
+co-qpmye,,,,104600,HJJ89,,CO-ATL,Soledad,town,10.92,-74.76,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,104700,HJB64,,CO-QUI,Calarcá,town,4.53,-75.64,,,,,3,co-mintic,2026-12-28
+co-e1021,,,,104700,HJYF,,CO-SAN,Floridablanca,town,7.06,-73.09,,,,,3,co-mintic,2026-12-28
+co-6qkzh,,,,104700,HJN73,,CO-NAR,Ipiales,town,0.83,-77.64,,,,,3,co-mintic,2026-12-28
+co-tmgax,,,,104700,HJZ97,,CO-PUT,Mocoa,town,1.15,-76.65,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,104700,HJS42,,CO-CUN,Nilo,town,4.31,-74.62,,,,,3,co-mintic,2026-12-28
+co-5ffj2,,,,104700,HKL48,,CO-SAN,Páramo,,,,,,,,3,co-mintic,2026-12-28
+co-xvbtq,,,,104700,HJP64,,CO-SUC,Sampués,town,9.18,-75.38,,,,,3,co-mintic,2026-12-28
+co-gnygk,,,,104700,HKH82,,CO-GUV,San José del Guaviare,town,2.57,-72.64,,,,,3,co-mintic,2026-12-28
+co-r7s0h,,,,104700,HJW50,,CO-MAG,Santa Marta,town,11.24,-74.19,,,,,3,co-mintic,2026-12-28
+co-dpz03,,,,104900,HJZ86,,CO-CAU,Almaguer,,,,,,,,3,co-mintic,2026-12-28
+co-mp8rb,,,,104900,HJVD,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,104900,HJZ31,,CO-VAC,Buenaventura,town,3.58,-77,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,104900,HJFK,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-83xrq,,,,105000,HJB72,,CO-CHO,Cértegui,,,,,,,,3,co-mintic,2026-12-28
+co-e8ft5,,,,105000,HJA37,,CO-HUI,Guadalupe,town,2.02,-75.76,,,,,3,co-mintic,2026-12-28
+co-dfqc2,,,,105000,HKF88,,CO-COR,Los Córdobas,,,,,,,,3,co-mintic,2026-12-28
+co-mha2n,,,,105000,HKF89,,CO-COR,Momil,town,9.24,-75.67,,,,,3,co-mintic,2026-12-28
+co-yqnj0,,,,105000,HKF98,,CO-COR,Sahagún,town,8.95,-75.44,,,,,3,co-mintic,2026-12-28
+co-veh1k,,,,105000,HKG23,,CO-COR,San Bernardo del Viento,town,9.35,-75.95,,,,,3,co-mintic,2026-12-28
+co-4neaq,,,,105000,HKG21,,CO-COR,San Pelayo,town,8.96,-75.84,,,,,3,co-mintic,2026-12-28
+co-nc6tc,,,,105000,HKG24,,CO-COR,Tierralta,town,8.17,-76.06,,,,,3,co-mintic,2026-12-28
+co-e84v3,,,,105100,HJU95,,CO-SAN,Bucaramanga,town,7.12,-73.12,,,,,3,co-mintic,2026-12-28
+co-app2j,,,,105100,HJK39,,CO-CAU,Popayán,town,2.44,-76.61,,,,,3,co-mintic,2026-12-28
+co-rwca0,,,,105200,HKJ72,,CO-NSA,Arboledas,,,,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,105200,HJZZ,,CO-RIS,Dosquebradas,town,4.84,-75.67,,,,,3,co-mintic,2026-12-28
+co-qcq94,,,,105200,HKJ85,,CO-NSA,El Zulia,town,7.93,-72.6,,,,,3,co-mintic,2026-12-28
+co-ewqna,,,,105200,HJJ61,,CO-NSA,La Esperanza,,,,,,,,3,co-mintic,2026-12-28
+co-dzr3b,,,,105200,HKJ96,,CO-NSA,Pamplonita,,,,,,,,3,co-mintic,2026-12-28
+co-4q3yz,,,,105200,HJB80,,CO-CES,Pueblo Bello,,,,,,,,3,co-mintic,2026-12-28
+co-7zx2d,,,,105200,HJR52,,CO-LAG,Riohacha,town,11.54,-72.91,,,,,3,co-mintic,2026-12-28
+co-hsf6b,,,,105200,HKK23,,CO-NSA,Silos,,,,,,,,3,co-mintic,2026-12-28
+co-0m1k7,,,,105200,HJF60,,CO-ARA,Tame,town,6.46,-71.74,,,,,3,co-mintic,2026-12-28
+co-fg620,,,,105300,HJF25,,CO-CES,Aguachica,town,8.31,-73.62,,,,,3,co-mintic,2026-12-28
+co-6jbxz,,,,105300,HJI72,,CO-CAS,Aguazul,town,5.17,-72.55,,,,,3,co-mintic,2026-12-28
+co-0znb2,,,,105300,HJG39,,CO-ANT,Dabeiba,town,7,-76.27,,,,,3,co-mintic,2026-12-28
+co-mf8x9,,,,105300,HJZ98,,CO-CAQ,San José del Fragua,,,,,,,,3,co-mintic,2026-12-28
+co-5ayq4,,,,105300,HKK37,,CO-PUT,Santiago,town,1.15,-77,,,,,3,co-mintic,2026-12-28
+co-3mfjv,,,,105300,HJC37,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,105300,HJG73,,CO-ANT,Segovia,town,7.08,-74.7,,,,,3,co-mintic,2026-12-28
+co-5qpyw,,,,105300,HJB42,,CO-CUN,Tocaima,town,4.46,-74.63,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,105300,HJN46,,CO-MET,Villavicencio,town,4.13,-73.63,,,,,3,co-mintic,2026-12-28
+co-bmxzv,,,,105400,HKA32,,CO-ANT,Amagá,town,6.04,-75.7,,,,,3,co-mintic,2026-12-28
+co-26g06,,,,105400,HKA37,,CO-ANT,Anorí,,,,,,,,3,co-mintic,2026-12-28
+co-8wvz9,,,,105400,HKA42,,CO-ANT,Argelia,,,,,,,,3,co-mintic,2026-12-28
+co-97kxz,,,,105400,HKA47,,CO-ANT,Betania,,,,,,,,3,co-mintic,2026-12-28
+co-wh0t2,,,,105400,HJL83,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-qh103,,,,105400,HKA50,,CO-ANT,Briceño,,,,,,,,3,co-mintic,2026-12-28
+co-xk7ct,,,,105400,HKA51,,CO-ANT,Buriticá,,,,,,,,3,co-mintic,2026-12-28
+co-n709c,,,,105400,HJA57,,CO-ANT,Caracolí,,,,,,,,3,co-mintic,2026-12-28
+co-xrtf1,,,,105400,HKA64,,CO-ANT,Cisneros,town,6.54,-75.09,,,,,3,co-mintic,2026-12-28
+co-7h42r,,,,105400,HKA52,,CO-ANT,Cáceres,,,,,,,,3,co-mintic,2026-12-28
+co-g7ds7,,,,105400,HJW46,,CO-CHO,Istmina,town,5.16,-76.69,,,,,3,co-mintic,2026-12-28
+co-vg9sx,,,,105400,HJJ24,,CO-ANT,Itagüí,town,6.18,-75.6,,,,,3,co-mintic,2026-12-28
+co-gncs1,,,,105400,HKA89,,CO-ANT,La Ceja,town,6.03,-75.43,,,,,3,co-mintic,2026-12-28
+co-9etr2,,,,105400,HKA97,,CO-ANT,Mutatá,town,7.24,-76.44,,,,,3,co-mintic,2026-12-28
+co-19nq7,,,,105400,HKB45,,CO-ANT,San José de la Montaña,,,,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,105400,HJM95,,CO-MAG,Santa Marta,town,11.24,-74.19,,,,,3,co-mintic,2026-12-28
+co-z0t50,,,,105400,HKB50,,CO-ANT,Santa Rosa de Osos,town,6.65,-75.46,,,,,3,co-mintic,2026-12-28
+co-pe4zj,,,,105400,HKB49,,CO-ANT,Sopetrán,,,,,,,,3,co-mintic,2026-12-28
+co-fp6p6,,,,105400,HJD34,,CO-BOY,Tunja,town,5.54,-73.36,,,,,3,co-mintic,2026-12-28
+co-txmk3,,,,105500,HJJ95,,CO-ANT,El Santuario,town,6.14,-75.26,,,,,3,co-mintic,2026-12-28
+co-mcr8n,,,,105500,HJA51,,CO-NAR,Guachucal,,,,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,105500,HJN48,,CO-SAP,San Andrés,town,12.58,-81.7,,,,,3,co-mintic,2026-12-28
+co-jcfge,,,,105600,HKB82,,CO-ATL,Galapa,town,10.9,-74.89,,,,,3,co-mintic,2026-12-28
+co-v4fqf,,,,105600,HKI77,,CO-MET,Puerto Concordia,town,2.62,-72.76,,,,,3,co-mintic,2026-12-28
+co-j9a8t,,,,105600,HKB96,,CO-ATL,Santo Tomás,town,10.76,-74.75,,,,,3,co-mintic,2026-12-28
+co-hf59j,,,,105600,HJQ63,,CO-VAC,Sevilla,town,4.27,-75.93,,,,,3,co-mintic,2026-12-28
+co-ky9ed,,,,105600,HKC20,,CO-ATL,Usiacurí,town,10.74,-74.98,,,,,3,co-mintic,2026-12-28
+co-dny5w,,,,105700,HJA71,,CO-HUI,La Argentina,,,,,,,,3,co-mintic,2026-12-28
+co-svgqs,,,,105700,HJP31,,CO-SAN,Málaga,town,6.7,-72.73,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,105700,HJE64,,CO-CAL,Neira,town,5.17,-75.52,,,,,3,co-mintic,2026-12-28
+co-am8x1,,,,105700,HJRU,,CO-BOL,San Martín de Loba,,,,,,,,3,co-mintic,2026-12-28
+co-ns1g7,,,,105700,HJO62,,CO-NSA,Toledo,town,7.31,-72.48,,,,,3,co-mintic,2026-12-28
+co-f4xj8,,,,105700,HJC24,,CO-CES,Valledupar,town,10.47,-73.25,,,,,3,co-mintic,2026-12-28
+co-nvae3,,,,105800,HKF64,,CO-CHO,Bajo Baudó,,,,,,,,3,co-mintic,2026-12-28
+co-pzq68,,,,105800,HKF73,,CO-CHO,Nuquí,,,,,,,,3,co-mintic,2026-12-28
+co-d15ft,,,,105800,HKF23,,CO-CAU,Puerto Tejada,town,3.23,-76.42,,,,,3,co-mintic,2026-12-28
+co-jy7an,,,,105900,HJIT,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-m92rp,,,,105900,HJC91,,CO-VAC,Buenaventura,town,3.58,-77,,,,,3,co-mintic,2026-12-28
+co-ybm09,,,,105900,HKJ35,,CO-NAR,Ipiales,town,0.83,-77.64,,,,,3,co-mintic,2026-12-28
+co-eddh8,,,,105900,HJG55,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,105900,HJD29,,CO-PUT,San Miguel,,,,,,,,3,co-mintic,2026-12-28
+co-6562z,,,,106000,HJH41,,CO-BOL,Cartagena de Indias,,,,,,,,3,co-mintic,2026-12-28
+co-pjs5k,,,,106000,HKM48,,CO-TOL,Natagaima,town,3.62,-75.09,,,,,3,co-mintic,2026-12-28
+co-3t428,,,,106000,HKM51,,CO-TOL,Planadas,town,3.2,-75.65,,,,,3,co-mintic,2026-12-28
+co-nk2n9,,,,106000,HKM57,,CO-TOL,Saldaña,town,3.93,-75.02,,,,,3,co-mintic,2026-12-28
+co-brncb,,,,106000,HKM58,,CO-TOL,San Antonio,town,3.91,-75.48,,,,,3,co-mintic,2026-12-28
+co-ws098,,,,106100,HJC46,,CO-MAG,El Banco,town,9,-73.98,,,,,3,co-mintic,2026-12-28
+co-m82sc,,,,106100,HKJ26,,CO-NAR,El Tablón de Gómez,,,,,,,,3,co-mintic,2026-12-28
+co-k7ac4,,,,106100,HJB77,,CO-VAC,Guadalajara de Buga,town,3.9,-76.3,,,,,3,co-mintic,2026-12-28
+co-vjbes,,,,106100,HKJ36,,CO-NAR,La Cruz,town,1.6,-76.97,,,,,3,co-mintic,2026-12-28
+co-9320h,,,,106100,HJE63,,CO-CAU,Popayán,town,2.44,-76.61,,,,,3,co-mintic,2026-12-28
+co-6qkzh,,,,106100,HJI22,,CO-BOY,Sogamoso,town,5.71,-72.93,,,,,3,co-mintic,2026-12-28
+co-c3jma,,,,106100,HKJ66,,CO-NAR,Taminango,,,,,,,,3,co-mintic,2026-12-28
+co-ymv23,,,,106200,HJZ79,,CO-LAG,Fonseca,town,10.89,-72.85,,,,,3,co-mintic,2026-12-28
+co-s5kww,,,,106200,HJK71,,CO-CES,San Alberto,town,7.76,-73.39,,,,,3,co-mintic,2026-12-28
+co-1rbsq,,,,106300,HJW40,,CO-CES,Agustín Codazzi,town,10.04,-73.24,,,,,3,co-mintic,2026-12-28
+co-rz4xx,,,,106300,HJF79,,CO-MAG,Ciénaga,town,11.01,-74.25,,,,,3,co-mintic,2026-12-28
+co-5bde4,,,,106300,HJB59,,CO-SUC,Corozal,town,9.32,-75.29,,,,,3,co-mintic,2026-12-28
+co-fjw84,,,,106300,HJG40,,CO-ANT,El Bagre,town,7.6,-74.81,,,,,3,co-mintic,2026-12-28
+co-2g80n,,,,106300,HJA74,,CO-ANT,Guarne,town,6.28,-75.44,,,,,3,co-mintic,2026-12-28
+co-hzjqz,,,,106300,HJSF,,CO-TOL,Ibagué,town,4.44,-75.2,,,,,3,co-mintic,2026-12-28
+co-z7j5p,,,,106300,HJB34,,CO-CHO,Istmina,town,5.16,-76.69,,,,,3,co-mintic,2026-12-28
+co-vam56,,,,106300,HJB45,,CO-PUT,Mocoa,town,1.15,-76.65,,,,,3,co-mintic,2026-12-28
+co-d42kw,,,,106300,HJL68,,CO-CUN,Pacho,town,5.13,-74.16,,,,,3,co-mintic,2026-12-28
+co-djrvt,,,,106300,HJN47,,CO-MET,Villavicencio,town,4.13,-73.63,,,,,3,co-mintic,2026-12-28
+co-yb0qk,,,,106300,HJB20,,CO-CAS,Yopal,town,5.34,-72.39,,,,,3,co-mintic,2026-12-28
+co-tdx6f,,,,106400,HJU55,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-pt6hj,,,,106400,HKG42,,CO-CUN,Chía,town,4.86,-74.06,,,,,3,co-mintic,2026-12-28
+co-pyh69,,,,106400,HJO81,,CO-QUI,Circasia,town,4.62,-75.64,,,,,3,co-mintic,2026-12-28
+co-8e10t,,,,106400,HKG52,,CO-CUN,Fómeque,town,4.49,-73.9,,,,,3,co-mintic,2026-12-28
+co-sa52k,,,,106400,HKG57,,CO-CUN,Gachalá,,,,,,,,3,co-mintic,2026-12-28
+co-t6xec,,,,106400,HKG62,,CO-CUN,Guachetá,,,,,,,,3,co-mintic,2026-12-28
+co-qs60h,,,,106400,HKG66,,CO-CUN,Guatavita,,,,,,,,3,co-mintic,2026-12-28
+co-v521k,,,,106400,HKG69,,CO-CUN,Gutiérrez,,,,,,,,3,co-mintic,2026-12-28
+co-163vx,,,,106400,HKG82,,CO-CUN,Mosquera,town,4.71,-74.23,,,,,3,co-mintic,2026-12-28
+co-329mg,,,,106400,HKB18,,CO-MAG,Pijiño del Carmen,town,9.33,-74.45,,,,,3,co-mintic,2026-12-28
+co-e7ea4,,,,106400,HJR62,,CO-BOL,San Pablo,town,10.05,-75.27,,,,,3,co-mintic,2026-12-28
+co-822ev,,,,106400,HKH25,,CO-CUN,Silvania,town,4.4,-74.39,,,,,3,co-mintic,2026-12-28
+co-c317e,,,,106400,HKH53,,CO-CUN,Vianí,,,,,,,,3,co-mintic,2026-12-28
+co-rc7yc,,,,106400,HKH56,,CO-CUN,Villeta,town,5.01,-74.47,,,,,3,co-mintic,2026-12-28
+co-ewzxc,,,,106500,HJU22,,CO-ANT,Caldas,town,6.09,-75.64,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,106500,HJD35,,CO-ANT,Ituango,town,7.17,-75.76,,,,,3,co-mintic,2026-12-28
+co-e1021,,,,106500,HJQ46,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-d6a6q,,,,106600,HKC55,,CO-BOY,Aquitania,town,5.52,-72.88,,,,,3,co-mintic,2026-12-28
+co-40v63,,,,106600,HKM69,,CO-VAC,Argelia,,,,,,,,3,co-mintic,2026-12-28
+co-80txx,,,,106600,HKM71,,CO-VAC,Buenaventura,town,3.58,-77,,,,,3,co-mintic,2026-12-28
+co-0vaec,,,,106600,HKC71,,CO-BOY,Chiscas,,,,,,,,3,co-mintic,2026-12-28
+co-3yzbq,,,,106600,HKC91,,CO-BOY,Garagoa,town,5.08,-73.36,,,,,3,co-mintic,2026-12-28
+co-emprr,,,,106600,HKM88,,CO-VAC,La Cumbre,,,,,,,,3,co-mintic,2026-12-28
+co-y22bw,,,,106600,HKM90,,CO-VAC,La Victoria,town,4.52,-76.04,,,,,3,co-mintic,2026-12-28
+co-whv8x,,,,106600,HKD29,,CO-BOY,Motavita,,,,,,,,3,co-mintic,2026-12-28
+co-brhz9,,,,106600,HKD31,,CO-BOY,Nobsa,,,,,,,,3,co-mintic,2026-12-28
+co-4m9vf,,,,106600,HKD34,,CO-BOY,Otanche,town,5.66,-74.18,,,,,3,co-mintic,2026-12-28
+co-r712f,,,,106600,HKD53,,CO-BOY,San Eduardo,,,,,,,,3,co-mintic,2026-12-28
+co-sh6gb,,,,106600,HKH21,,CO-CUN,San Francisco,,,,,,,,3,co-mintic,2026-12-28
+co-64y1p,,,,106600,HKM98,,CO-VAC,Sevilla,town,4.27,-75.93,,,,,3,co-mintic,2026-12-28
+co-tt6dn,,,,106600,HJS56,,CO-ATL,Soledad,town,10.92,-74.76,,,,,3,co-mintic,2026-12-28
+co-mvwcm,,,,106600,HKD77,,CO-BOY,Tasco,,,,,,,,3,co-mintic,2026-12-28
+co-dbwbf,,,,106600,HKD83,,CO-BOY,Toca,,,,,,,,3,co-mintic,2026-12-28
+co-s0xqj,,,,106600,HKD93,,CO-BOY,Ventaquemada,,,,,,,,3,co-mintic,2026-12-28
+co-wp9zy,,,,106600,HKN27,,CO-VAC,Zarzal,town,4.4,-76.07,,,,,3,co-mintic,2026-12-28
+co-a9sxy,,,,106700,HJZ92,,CO-NAR,Aldana,town,0.88,-77.7,,,,,3,co-mintic,2026-12-28
+co-h57an,,,,106700,HKM46,,CO-TOL,Melgar,town,4.2,-74.64,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,106700,HJYC,,CO-SAN,Piedecuesta,town,6.99,-73.05,,,,,3,co-mintic,2026-12-28
+co-cwzvk,,,,106700,HJF63,,CO-PUT,Puerto Asís,town,0.51,-76.5,,,,,3,co-mintic,2026-12-28
+co-y5h94,,,,106700,HJF41,,CO-MET,Puerto Gaitán,town,4.31,-72.08,,,,,3,co-mintic,2026-12-28
+co-zm5dq,,,,106700,HJG23,,CO-ANT,Santa Fé de Antioquia,town,6.56,-75.83,,,,,3,co-mintic,2026-12-28
+co-qafp7,,,,106700,HJO92,,CO-RIS,Santuario,town,5.07,-75.96,,,,,3,co-mintic,2026-12-28
+co-eddh8,,,,106700,HJM36,,CO-LAG,Villanueva,town,10.61,-72.98,,,,,3,co-mintic,2026-12-28
+co-ad4ef,,,,106800,HJQJ,,CO-ARA,Arauca,town,7.08,-70.76,,,,,3,co-mintic,2026-12-28
+co-ybyd0,,,,106800,HJE96,,CO-CAQ,Florencia,town,1.62,-75.6,,,,,3,co-mintic,2026-12-28
+co-p1y4s,,,,106800,HKF69,,CO-CHO,Istmina,town,5.16,-76.69,,,,,3,co-mintic,2026-12-28
+co-ysrmn,,,,106800,HKF74,,CO-CHO,Quibdó,town,5.69,-76.66,,,,,3,co-mintic,2026-12-28
+co-m7vwk,,,,106800,HKF77,,CO-CHO,San José del Palmar,,,,,,,,3,co-mintic,2026-12-28
+co-prbff,,,,106900,HJU91,,CO-QUI,Armenia,town,4.54,-75.67,,,,,3,co-mintic,2026-12-28
+co-khspc,,,,106900,HJUT,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-fhwfg,,,,106900,HKK42,,CO-QUI,Buenavista,,,,,,,,3,co-mintic,2026-12-28
+co-rqspk,,,,106900,HJD39,,CO-BOY,Campohermoso,,,,,,,,3,co-mintic,2026-12-28
+co-y4h3p,,,,106900,HJD36,,CO-TOL,Ibagué,town,4.44,-75.2,,,,,3,co-mintic,2026-12-28
+co-3s06h,,,,106900,HJUU,,CO-ANT,Itagüí,town,6.18,-75.6,,,,,3,co-mintic,2026-12-28
+co-ft2ba,,,,106900,HKA23,,CO-AMA,Leticia,town,-4.21,-69.94,,,,,3,co-mintic,2026-12-28
+co-faqjf,,,,106900,HKM97,,CO-VAC,San Pedro,town,3.99,-76.23,,,,,3,co-mintic,2026-12-28
+co-6qkzh,,,,106900,HJM96,,CO-MAG,Santa Marta,town,11.24,-74.19,,,,,3,co-mintic,2026-12-28
+co-e1021,,,,106900,HJK47,,CO-CAU,Silvia,town,2.62,-76.38,,,,,3,co-mintic,2026-12-28
+co-4j74t,,,,107000,HKF80,,CO-COR,Ayapel,town,8.31,-75.14,,,,,3,co-mintic,2026-12-28
+co-gxrnm,,,,107000,HKM87,,CO-VAC,Jamundí,town,3.26,-76.54,,,,,3,co-mintic,2026-12-28
+co-m8msc,,,,107000,HKC35,,CO-BOL,Morales,town,8.28,-73.87,,,,,3,co-mintic,2026-12-28
+co-zf1zs,,,,107000,HKM93,,CO-VAC,Pradera,town,3.42,-76.24,,,,,3,co-mintic,2026-12-28
+co-t4fk7,,,,107000,HKF95,,CO-COR,Puerto Libertador,,,,,,,,3,co-mintic,2026-12-28
+co-8qpsr,,,,107000,HKF99,,CO-COR,San Antero,town,9.37,-75.76,,,,,3,co-mintic,2026-12-28
+co-eq8jq,,,,107000,HKG20,,CO-COR,San Carlos,town,8.8,-75.7,,,,,3,co-mintic,2026-12-28
+co-xnmh2,,,,107000,HKC44,,CO-BOL,San Juan Nepomuceno,town,9.95,-75.08,,,,,3,co-mintic,2026-12-28
+co-vkff7,,,,107000,HKC41,,CO-BOL,San Pablo,town,10.05,-75.27,,,,,3,co-mintic,2026-12-28
+co-z0h61,,,,107000,HJU97,,CO-SUC,Sincelejo,town,9.3,-75.39,,,,,3,co-mintic,2026-12-28
+co-cxdtx,,,,107000,HKN26,,CO-VAC,Yumbo,town,3.58,-76.49,,,,,3,co-mintic,2026-12-28
+co-fr0tr,,,,107000,HKC53,,CO-BOL,Zambrano,town,9.75,-74.82,,,,,3,co-mintic,2026-12-28
+co-zptzn,,,,107100,HJO84,,CO-RIS,Belén de Umbría,town,5.2,-75.87,,,,,3,co-mintic,2026-12-28
+co-djw0s,,,,107100,HKE47,,CO-CAQ,El Paujíl,town,1.57,-75.33,,,,,3,co-mintic,2026-12-28
+co-kdt1t,,,,107100,HKG74,,CO-CUN,La Palma,,,,,,,,3,co-mintic,2026-12-28
+co-z4gzd,,,,107100,HKJ47,,CO-NAR,Olaya Herrera,town,1.25,-77.49,,,,,3,co-mintic,2026-12-28
+co-nfrb2,,,,107100,HKJ52,,CO-NAR,Providencia,,,,,,,,3,co-mintic,2026-12-28
+co-c0nv9,,,,107100,HJZ82,,CO-NAR,Ricaurte,,,,,,,,3,co-mintic,2026-12-28
+co-mk28h,,,,107100,HKJ59,,CO-NAR,San Lorenzo,town,1.5,-77.22,,,,,3,co-mintic,2026-12-28
+co-d6c8n,,,,107100,HKE54,,CO-CAQ,San Vicente del Caguán,,,,,,,,3,co-mintic,2026-12-28
+co-gymxm,,,,107100,HKE56,,CO-CAQ,Solita,,,,,,,,3,co-mintic,2026-12-28
+co-pxrq9,,,,107100,HJX23,,CO-CES,Valledupar,town,10.47,-73.25,,,,,3,co-mintic,2026-12-28
+co-8s6e2,,,,107100,HKJ70,,CO-NAR,Yacuanquer,town,1.12,-77.4,,,,,3,co-mintic,2026-12-28
+co-h175r,,,,107200,HKK75,,CO-SAN,Betulia,,,,,,,,3,co-mintic,2026-12-28
+co-qqye5,,,,107200,HKJ73,,CO-NSA,Bochalema,,,,,,,,3,co-mintic,2026-12-28
+co-q10x1,,,,107200,HKK76,,CO-SAN,Bolívar,town,5.99,-73.77,,,,,3,co-mintic,2026-12-28
+co-9n789,,,,107200,HKJ78,,CO-NSA,Chitagá,,,,,,,,3,co-mintic,2026-12-28
+co-m4g60,,,,107200,HKJ75,,CO-NSA,Cáchira,,,,,,,,3,co-mintic,2026-12-28
+co-5hc8a,,,,107200,HKJ87,,CO-NSA,Hacarí,town,8.32,-73.15,,,,,3,co-mintic,2026-12-28
+co-p7mnp,,,,107200,HKL30,,CO-SAN,Hato,,,,,,,,3,co-mintic,2026-12-28
+co-vam2k,,,,107200,HKL33,,CO-SAN,La Belleza,,,,,,,,3,co-mintic,2026-12-28
+co-rqd0x,,,,107200,HKL35,,CO-SAN,Landázuri,town,6.22,-73.81,,,,,3,co-mintic,2026-12-28
+co-svedr,,,,107200,HKL43,,CO-SAN,Ocamonte,,,,,,,,3,co-mintic,2026-12-28
+co-nxsfv,,,,107200,HKJ94,,CO-NSA,Ocaña,town,8.24,-73.36,,,,,3,co-mintic,2026-12-28
+co-z7m8h,,,,107200,HKJ95,,CO-NSA,Pamplona,town,7.38,-72.65,,,,,3,co-mintic,2026-12-28
+co-af4n7,,,,107200,HKL53,,CO-SAN,Puerto Wilches,town,7.35,-73.9,,,,,3,co-mintic,2026-12-28
+co-b9zdh,,,,107200,HKL58,,CO-SAN,San Gil,town,6.56,-73.14,,,,,3,co-mintic,2026-12-28
+co-5yagq,,,,107200,HKK24,,CO-NSA,Teorama,,,,,,,,3,co-mintic,2026-12-28
+co-x5em2,,,,107300,HKB71,,CO-ARA,Arauca,town,7.08,-70.76,,,,,3,co-mintic,2026-12-28
+co-r81nr,,,,107300,HJV77,,CO-BOL,Arenal,town,8.46,-73.94,,,,,3,co-mintic,2026-12-28
+co-61mhz,,,,107300,HJJ56,,CO-LAG,Distracción,town,10.9,-72.89,,,,,3,co-mintic,2026-12-28
+co-dwctx,,,,107300,HKB74,,CO-ARA,Fortul,,,,,,,,3,co-mintic,2026-12-28
+co-cjvap,,,,107300,HJB73,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-yb0qk,,,,107300,HJB86,,CO-BOY,Nobsa,,,,,,,,3,co-mintic,2026-12-28
+co-1c4aa,,,,107300,HJJ66,,CO-TOL,Palocabildo,town,5.12,-75.02,,,,,3,co-mintic,2026-12-28
+co-7nrcq,,,,107300,HKM50,,CO-TOL,Piedras,town,4.54,-74.88,,,,,3,co-mintic,2026-12-28
+co-77njx,,,,107300,HKK33,,CO-PUT,Puerto Guzmán,,,,,,,,3,co-mintic,2026-12-28
+co-b10ss,,,,107300,HKH73,,CO-LAG,Riohacha,town,11.54,-72.91,,,,,3,co-mintic,2026-12-28
+co-wz51v,,,,107300,HKK38,,CO-PUT,Sibundoy,town,1.2,-76.92,,,,,3,co-mintic,2026-12-28
+co-2a8zs,,,,107300,HKE40,,CO-CAL,Villamaría,town,5.05,-75.51,,,,,3,co-mintic,2026-12-28
+co-2m7j1,,,,107400,HKA29,,CO-ANT,Abejorral,town,5.79,-75.43,,,,,3,co-mintic,2026-12-28
+co-7tk7t,,,,107400,HKA33,,CO-ANT,Amalfi,town,6.91,-75.08,,,,,3,co-mintic,2026-12-28
+co-wneh1,,,,107400,HKA35,,CO-ANT,Angelópolis,,,,,,,,3,co-mintic,2026-12-28
+co-t6tvw,,,,107400,HKA40,,CO-ANT,Apartadó,town,7.88,-76.63,,,,,3,co-mintic,2026-12-28
+co-meysc,,,,107400,HKA41,,CO-ANT,Arboletes,town,8.85,-76.43,,,,,3,co-mintic,2026-12-28
+co-8aarr,,,,107400,HJF27,,CO-CES,Bosconia,town,9.97,-73.89,,,,,3,co-mintic,2026-12-28
+co-s12d0,,,,107400,HJF56,,CO-VAC,Buenaventura,town,3.58,-77,,,,,3,co-mintic,2026-12-28
+co-jncs0,,,,107400,HKA53,,CO-ANT,Caicedo,,,,,,,,3,co-mintic,2026-12-28
+co-ys6ex,,,,107400,HKG38,,CO-CUN,Caparrapí,town,5.35,-74.49,,,,,3,co-mintic,2026-12-28
+co-4aaec,,,,107400,HKI43,,CO-MAG,Chivolo,town,10.03,-74.62,,,,,3,co-mintic,2026-12-28
+co-bv1nt,,,,107400,HKA65,,CO-ANT,Cocorná,town,6.06,-75.19,,,,,3,co-mintic,2026-12-28
+co-995v2,,,,107400,HKG47,,CO-CUN,Cota,town,4.81,-74.1,,,,,3,co-mintic,2026-12-28
+co-wrr81,,,,107400,HKG49,,CO-CUN,El Colegio,,,,,,,,3,co-mintic,2026-12-28
+co-desw1,,,,107400,HKG50,,CO-CUN,El Peñón,,,,,,,,3,co-mintic,2026-12-28
+co-77dps,,,,107400,HJJ51,,CO-CUN,El Rosal,town,4.85,-74.26,,,,,3,co-mintic,2026-12-28
+co-cc6zd,,,,107400,HKA75,,CO-ANT,Fredonia,town,5.93,-75.67,,,,,3,co-mintic,2026-12-28
+co-1fj4n,,,,107400,HKA85,,CO-ANT,Hispania,,,,,,,,3,co-mintic,2026-12-28
+co-qbj6r,,,,107400,HKE91,,CO-CAU,Jambaló,,,,,,,,3,co-mintic,2026-12-28
+co-matmr,,,,107400,HKA90,,CO-ANT,La Unión,town,5.97,-75.36,,,,,3,co-mintic,2026-12-28
+co-ng623,,,,107400,HKA92,,CO-ANT,Maceo,,,,,,,,3,co-mintic,2026-12-28
+co-kc32w,,,,107400,HKA93,,CO-ANT,Marinilla,town,6.17,-75.34,,,,,3,co-mintic,2026-12-28
+co-sdad1,,,,107400,HJU59,,CO-ANT,Medellín,town,6.25,-75.57,,,,,3,co-mintic,2026-12-28
+co-z050a,,,,107400,HKA98,,CO-ANT,Nariño,,,,,,,,3,co-mintic,2026-12-28
+co-bwbsr,,,,107400,HKA99,,CO-ANT,Nechí,town,8.09,-74.78,,,,,3,co-mintic,2026-12-28
+co-mn0f8,,,,107400,HKG87,,CO-CUN,Nocaima,,,,,,,,3,co-mintic,2026-12-28
+co-00j3r,,,,107400,HKB51,,CO-ANT,Santo Domingo,town,6.47,-75.17,,,,,3,co-mintic,2026-12-28
+co-73rwb,,,,107400,HKB44,,CO-ANT,Segovia,town,7.08,-74.7,,,,,3,co-mintic,2026-12-28
+co-4bg1j,,,,107400,HKH23,,CO-CUN,Sesquilé,,,,,,,,3,co-mintic,2026-12-28
+co-pa49a,,,,107400,HKH29,,CO-CUN,Soacha,town,4.58,-74.22,,,,,3,co-mintic,2026-12-28
+co-ckwv5,,,,107400,HJB71,,CO-CAU,Sotará - Paispamba,,,,,,,,3,co-mintic,2026-12-28
+co-m8k9h,,,,107400,HKB53,,CO-ANT,Tarazá,,,,,,,,3,co-mintic,2026-12-28
+co-xnh39,,,,107400,HKH41,,CO-CUN,Tibacuy,,,,,,,,3,co-mintic,2026-12-28
+co-ba0jy,,,,107400,HKB52,,CO-ANT,Támesis,town,5.66,-75.71,,,,,3,co-mintic,2026-12-28
+co-scg5w,,,,107400,HKH48,,CO-CUN,Villa de San Diego de Ubaté,town,5.31,-73.82,,,,,3,co-mintic,2026-12-28
+co-dn9ct,,,,107400,HKH55,,CO-CUN,Villapinzón,town,5.22,-73.59,,,,,3,co-mintic,2026-12-28
+co-rve21,,,,107400,HKB66,,CO-ANT,Yarumal,town,6.96,-75.42,,,,,3,co-mintic,2026-12-28
+co-as20s,,,,107400,HKB68,,CO-ANT,Yondó,town,7.01,-73.91,,,,,3,co-mintic,2026-12-28
+co-pfz2s,,,,107400,HKH60,,CO-CUN,Zipaquirá,town,5.02,-74,,,,,3,co-mintic,2026-12-28
+co-0kspc,,,,107500,HJFU,,CO-CAU,Argelia,,,,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,107500,HJA21,,CO-COR,Cereté,town,8.88,-75.79,,,,,3,co-mintic,2026-12-28
+co-522mp,,,,107500,HJXM,,CO-TOL,Espinal,town,4.15,-74.88,,,,,3,co-mintic,2026-12-28
+co-kmxwh,,,,107500,HJW71,,CO-NAR,Nariño,,,,,,,,3,co-mintic,2026-12-28
+co-4m1rn,,,,107500,HJC42,,CO-VAC,Santiago de Cali,town,3.43,-76.52,,,,,3,co-mintic,2026-12-28
+co-ft8sz,,,,107500,HJA25,,CO-BOL,Turbaco,town,10.33,-75.41,,,,,3,co-mintic,2026-12-28
+co-p400g,,,,107600,HKG34,,CO-CUN,Bojacá,,,,,,,,3,co-mintic,2026-12-28
+co-4trc3,,,,107600,HKB85,,CO-ATL,Malambo,town,10.86,-74.77,,,,,3,co-mintic,2026-12-28
+co-5qemq,,,,107600,HKB90,,CO-ATL,Ponedera,town,10.64,-74.75,,,,,3,co-mintic,2026-12-28
+co-4wdh9,,,,107600,HKB98,,CO-ATL,Suan,town,10.33,-74.88,,,,,3,co-mintic,2026-12-28
+co-ywdz6,,,,107600,HKB99,,CO-ATL,Tubará,town,10.88,-74.98,,,,,3,co-mintic,2026-12-28
+co-g9xsy,,,,107700,HKE59,,CO-CAS,Aguazul,town,5.17,-72.55,,,,,3,co-mintic,2026-12-28
+co-1ywbb,,,,107700,HJE92,,CO-BOL,Arenal,town,8.46,-73.94,,,,,3,co-mintic,2026-12-28
+co-ek8kk,,,,107700,HJO80,,CO-QUI,Armenia,town,4.54,-75.67,,,,,3,co-mintic,2026-12-28
+co-7hbxv,,,,107700,HKH68,,CO-LAG,Barrancas,town,10.96,-72.79,,,,,3,co-mintic,2026-12-28
+co-9xtsd,,,,107700,HKH79,,CO-GUV,Calamar,,,,,,,,3,co-mintic,2026-12-28
+co-07wga,,,,107700,HKF42,,CO-CES,Chiriguaná,town,9.36,-73.6,,,,,3,co-mintic,2026-12-28
+co-bv79a,,,,107700,HKK88,,CO-SAN,Cimitarra,town,6.31,-73.95,,,,,3,co-mintic,2026-12-28
+co-f55x6,,,,107700,HKK92,,CO-SAN,Coromoro,,,,,,,,3,co-mintic,2026-12-28
+co-jgyty,,,,107700,HJJ55,,CO-LAG,Dibulla,,,,,,,,3,co-mintic,2026-12-28
+co-5vwn7,,,,107700,HKL21,,CO-SAN,Floridablanca,town,7.06,-73.09,,,,,3,co-mintic,2026-12-28
+co-n2f5p,,,,107700,HKL26,,CO-SAN,Guadalupe,,,,,,,,3,co-mintic,2026-12-28
+co-56ewr,,,,107700,HKE61,,CO-CAS,Hato Corozal,,,,,,,,3,co-mintic,2026-12-28
+co-mrnha,,,,107700,HKE62,,CO-CAS,La Salina,,,,,,,,3,co-mintic,2026-12-28
+co-1a786,,,,107700,HKL40,,CO-SAN,Matanza,,,,,,,,3,co-mintic,2026-12-28
+co-q2g3m,,,,107700,HKE66,,CO-CAS,Orocué,,,,,,,,3,co-mintic,2026-12-28
+co-zpmn3,,,,107700,HKE68,,CO-CAS,Pore,,,,,,,,3,co-mintic,2026-12-28
+co-ydjw7,,,,107700,HKL55,,CO-SAN,Sabana de Torres,town,7.39,-73.5,,,,,3,co-mintic,2026-12-28
+co-08qg8,,,,107700,HKL67,,CO-SAN,Suaita,,,,,,,,3,co-mintic,2026-12-28
+co-5ya4d,,,,107700,HKE74,,CO-CAS,Tauramena,town,5.02,-72.75,,,,,3,co-mintic,2026-12-28
+co-0msbc,,,,107700,HKE77,,CO-CAS,Yopal,town,5.34,-72.39,,,,,3,co-mintic,2026-12-28
+co-rx7st,,,,107800,HKH83,,CO-HUI,Acevedo,,,,,,,,3,co-mintic,2026-12-28
+co-dh1kx,,,,107800,HKH84,,CO-HUI,Agrado,,,,,,,,3,co-mintic,2026-12-28
+co-95c8m,,,,107800,HKH86,,CO-HUI,Algeciras,town,2.52,-75.32,,,,,3,co-mintic,2026-12-28
+co-r7nx8,,,,107800,HKL80,,CO-SUC,Corozal,town,9.32,-75.29,,,,,3,co-mintic,2026-12-28
+co-fgm97,,,,107800,HKI65,,CO-MET,Cubarral,,,,,,,,3,co-mintic,2026-12-28
+co-7yb61,,,,107800,HJB28,,CO-CAU,Guachené,,,,,,,,3,co-mintic,2026-12-28
+co-tvj41,,,,107800,HKH94,,CO-HUI,Guadalupe,town,2.02,-75.76,,,,,3,co-mintic,2026-12-28
+co-d557b,,,,107800,HKL82,,CO-SUC,Guaranda,,,,,,,,3,co-mintic,2026-12-28
+co-k1664,,,,107800,HKG76,,CO-CUN,La Vega,town,5,-74.34,,,,,3,co-mintic,2026-12-28
+co-mtbp3,,,,107800,HJU81,,CO-HUI,Neiva,town,2.93,-75.28,,,,,3,co-mintic,2026-12-28
+co-tse06,,,,107800,HKG84,,CO-CUN,Nemocón,town,5.07,-73.88,,,,,3,co-mintic,2026-12-28
+co-pvn8v,,,,107800,HKI25,,CO-HUI,Palestina,town,1.72,-76.13,,,,,3,co-mintic,2026-12-28
+co-q4wv1,,,,107800,HKI78,,CO-MET,Puerto Gaitán,town,4.31,-72.08,,,,,3,co-mintic,2026-12-28
+co-3cb2m,,,,107800,HKL95,,CO-SUC,San Benito Abad,town,8.93,-75.03,,,,,3,co-mintic,2026-12-28
+co-m2wyw,,,,107800,HKI86,,CO-MET,San Juan de Arama,,,,,,,,3,co-mintic,2026-12-28
+co-pqy17,,,,107800,HKL90,,CO-SUC,San Marcos,town,8.66,-75.13,,,,,3,co-mintic,2026-12-28
+co-4xwwr,,,,107800,HKL91,,CO-SUC,San Onofre,town,9.74,-75.53,,,,,3,co-mintic,2026-12-28
+co-kqs0f,,,,107800,HKL99,,CO-SUC,Santiago de Tolú,town,9.52,-75.58,,,,,3,co-mintic,2026-12-28
+co-khpj0,,,,107800,HKH35,,CO-CUN,Susa,,,,,,,,3,co-mintic,2026-12-28
+co-n186r,,,,107800,HKI35,,CO-HUI,Teruel,,,,,,,,3,co-mintic,2026-12-28
+co-0y9s3,,,,107800,HKH43,,CO-CUN,Tocaima,town,4.46,-74.63,,,,,3,co-mintic,2026-12-28
+co-gvanw,,,,107800,HKH46,,CO-CUN,Ubalá,,,,,,,,3,co-mintic,2026-12-28
+co-n6ksv,,,,107800,HJU85,,CO-MET,Villavicencio,town,4.13,-73.63,,,,,3,co-mintic,2026-12-28
+co-c65nc,,,,107800,HKH58,,CO-CUN,Yacopí,town,5.46,-74.34,,,,,3,co-mintic,2026-12-28
+co-r9p46,,,,107900,HJF57,,CO-ARA,Arauca,town,7.08,-70.76,,,,,3,co-mintic,2026-12-28
+co-4kp0n,,,,107900,HJXW,,CO-ANT,Bello,town,6.34,-75.56,,,,,3,co-mintic,2026-12-28
+co-c69a2,,,,107900,HJVV,,CO-DC,"Bogotá, D.C",,,,,,,,3,co-mintic,2026-12-28
+co-e76bv,,,,107900,HKI46,,CO-MAG,El Piñón,town,10.4,-74.82,,,,,3,co-mintic,2026-12-28
+co-a71ks,,,,107900,HKI47,,CO-MAG,Fundación,town,10.52,-74.19,,,,,3,co-mintic,2026-12-28
+co-6ew9n,,,,107900,HKJ29,,CO-NAR,Funes,,,,,,,,3,co-mintic,2026-12-28
+co-ryvb5,,,,107900,HJF31,,CO-COR,Montelíbano,town,7.98,-75.42,,,,,3,co-mintic,2026-12-28
+co-f7zft,,,,107900,HJA66,,CO-RIS,Pereira,town,4.81,-75.69,,,,,3,co-mintic,2026-12-28
+co-b11k8,,,,107900,HKJ51,,CO-NAR,Potosí,town,0.81,-77.57,,,,,3,co-mintic,2026-12-28
+co-qqazy,,,,107900,HJD33,,CO-NAR,Samaniego,town,1.34,-77.6,,,,,3,co-mintic,2026-12-28
+co-ck406,,,,107900,HJR47,,CO-COR,San Antero,town,9.37,-75.76,,,,,3,co-mintic,2026-12-28
+co-6hywt,,,,107900,HJF64,,CO-GUV,San José del Guaviare,town,2.57,-72.64,,,,,3,co-mintic,2026-12-28
+co-gy6wz,,,,107900,HKB46,,CO-ANT,San Juan de Urabá,town,8.76,-76.53,,,,,3,co-mintic,2026-12-28
+co-g78ad,,,,107900,HKI59,,CO-MAG,San Sebastián de Buenavista,,,,,,,,3,co-mintic,2026-12-28
+co-54p8e,,,,107900,HKC47,,CO-BOL,Santa Catalina,town,10.6,-75.29,,,,,3,co-mintic,2026-12-28

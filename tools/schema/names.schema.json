@@ -1,0 +1,90 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "names.csv",
+ "description": "Every name of a station but the one in stations.csv: brands, official names in other languages and scripts, former names, call signs, short forms. One object per CSV row; every value is a string, an empty cell is left out before validating. A file has every column of x-columns, in that order.",
+ "type": "object",
+ "properties": {
+  "station": {
+   "type": "string",
+   "description": "id of a station of this country (stations.csv)",
+   "pattern": "^[a-z]{2}-[0-9a-hjkmnp-tv-z]{5}$"
+  },
+  "kind": {
+   "type": "string",
+   "enum": [
+    "official",
+    "brand",
+    "former",
+    "callsign",
+    "short",
+    "other"
+   ],
+   "description": "official: as the broadcaster or regulator writes it, in the language of `lang`; brand: as listeners know it (102.7 KIIS FM), takes the place of a call sign in stations.csv; former: a name it no longer uses; callsign; short: at most 16 characters, for a small display; other: another spelling in use"
+  },
+  "lang": {
+   "type": "string",
+   "description": "BCP 47 tag: en, ja-Latn, zh-Hans; empty when not known",
+   "pattern": "^[a-z]{2,3}(-[A-Z][a-z]{3})?(-[A-Z]{2})?$"
+  },
+  "name": {
+   "type": "string",
+   "maxLength": 80
+  },
+  "until": {
+   "type": "string",
+   "description": "a former name: when it was given up, as far as known",
+   "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+  },
+  "conf": {
+   "type": "string",
+   "description": "3 regulator or the broadcaster itself; 2 two independent sources agree; 1 one other source (not in the default pack)",
+   "enum": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "src": {
+   "type": "string",
+   "description": "file name of data/_sources/<id>.yaml",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "src2": {
+   "type": "string",
+   "description": "the second source that says the same",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "seen": {
+   "type": "string",
+   "description": "when this row last changed, YYYY-MM-DD; when its source was last read says `fetched` in data/_sources/<id>.yaml",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  }
+ },
+ "required": [
+  "station",
+  "kind",
+  "name",
+  "conf",
+  "src",
+  "seen"
+ ],
+ "additionalProperties": false,
+ "x-columns": [
+  "station",
+  "kind",
+  "lang",
+  "name",
+  "until",
+  "conf",
+  "src",
+  "src2",
+  "seen"
+ ],
+ "x-sort": [
+  "station",
+  "kind",
+  "lang",
+  "name",
+  "conf"
+ ]
+}

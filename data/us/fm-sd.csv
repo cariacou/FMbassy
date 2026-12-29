@@ -1,0 +1,212 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-8dhps,,,,88100,KFCA,768640,US-SD,Aberdeen,tx,45.47,-98.50,0.4,,,,3,us-fcc-lms,2026-12-28
+us-wanv7,,,,88100,K201AP,62384,US-SD,Belle Fourche,tx,44.66,-103.85,0.009,,,,3,us-fcc-lms,2026-12-28
+us-wanv7,,,,88100,K201AQ,62386,US-SD,Hot Springs,tx,43.44,-103.46,0.047,,,,3,us-fcc-lms,2026-12-28
+us-4ysqz,,,,88100,KGRH,177168,US-SD,Loomis,tx,43.70,-98.06,0.35,,,,3,us-fcc-lms,2026-12-28
+us-621ve,,,,88100,KOYA,173502,US-SD,Rosebud,tx,43.22,-100.79,51,,,,3,us-fcc-lms,2026-12-28
+us-xc5wp,,,,88100,KRSD,42909,US-SD,Sioux Falls,tx,43.53,-96.74,2,,,,3,us-fcc-lms,2026-12-28
+us-8hkmc,,,,88300,KESD,58359,US-SD,Brookings,tx,44.34,-97.23,50,,,,3,us-fcc-lms,2026-12-28
+us-vsyvm,,,,88300,KCVP,767764,US-SD,Pierre,tx,44.31,-100.35,26,,,,3,us-fcc-lms,2026-12-28
+us-4d70y,,,,88300,KLMP,88452,US-SD,Rapid City,tx,44.09,-103.25,2.3,,,,3,us-fcc-lms,2026-12-28
+us-gc057,,,,88500,K203BN,62403,US-SD,Pringle,tx,43.75,-103.48,0.047,,,,3,us-fcc-lms,2026-12-28
+us-88vsk,,,,88700,KVCH,172376,US-SD,Huron,tx,44.19,-98.32,60,,,,3,us-fcc-lms,2026-12-28
+us-wanv7,,,,88700,K204GC,62445,US-SD,Lead,tx,44.33,-103.84,0.033,,,,3,us-fcc-lms,2026-12-28
+us-eqc96,,,,88700,KVKR,176132,US-SD,Pine Ridge,tx,42.83,-102.65,4,,,,3,us-fcc-lms,2026-12-28
+us-mt12q,,,,88700,K204FB,122161,US-SD,Rapid City,tx,44.11,-103.24,0.034,,,,3,us-fcc-lms,2026-12-28
+us-tafkb,,,,88700,KLRK,767513,US-SD,Yankton,tx,42.87,-97.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jvhp5,,,,88900,KGGY,767462,US-SD,Gregory,tx,43.39,-99.42,8.5,,,,3,us-fcc-lms,2026-12-28
+us-wp2wj,,,,88900,KSJP,174859,US-SD,Ipswich,tx,45.45,-98.80,3.3,,,,3,us-fcc-lms,2026-12-28
+us-88vsk,,,,89100,K206EQ,149588,US-SD,Brookings,tx,44.34,-96.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7dt8q,,,,89100,KWSD,762343,US-SD,Mitchell,tx,43.70,-98.05,14.5,,,,3,us-fcc-lms,2026-12-28
+us-r3sns,,,,89100,KVFL,90845,US-SD,Pierre,tx,44.43,-100.36,0.4,,,,3,us-fcc-lms,2026-12-28
+us-3q6rz,,,,89100,KAUR,3239,US-SD,Sioux Falls,tx,43.53,-96.74,0.68,,,,3,us-fcc-lms,2026-12-28
+us-tp4sr,,,,89100,KBHU-FM,5472,US-SD,Spearfish,tx,44.50,-103.87,0.1,,,,3,us-fcc-lms,2026-12-28
+us-any2d,,,,89100,KPGT,93041,US-SD,Watertown,tx,44.90,-97.11,0.2,,,,3,us-fcc-lms,2026-12-28
+us-qh5rg,,,,89300,KGRL,767459,US-SD,Miller,tx,44.48,-99.19,3.8,,,,3,us-fcc-lms,2026-12-28
+us-wanv7,,,,89300,KBHE-FM,58327,US-SD,Rapid City,tx,44.05,-103.24,9.8,,,,3,us-fcc-lms,2026-12-28
+us-etnvp,,,,89500,K208EX,77977,US-SD,Brandon,tx,43.62,-96.59,0.1,,,,3,us-fcc-lms,2026-12-28
+us-c204f,,,,89500,KDKO,172838,US-SD,Lake Andes,tx,43.08,-98.47,0.8,,,,3,us-fcc-lms,2026-12-28
+us-y6z6q,,,,89500,KLND,59762,US-SD,Little Eagle,tx,45.75,-100.81,100,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,89500,K208FM,82017,US-SD,Pierre,tx,44.42,-100.35,0.092,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89700,K209FR,92651,US-SD,Aberdeen,tx,45.47,-98.34,0.205,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,89700,K209DX,94117,US-SD,Brookings,tx,44.34,-96.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8c35k,,,,89700,KLUV,767500,US-SD,Huron,tx,44.34,-98.24,0.65,,,,3,us-fcc-lms,2026-12-28
+us-zpxfy,,,,89700,K209FX,91908,US-SD,Mitchell,tx,43.70,-98.00,0.06,,,,3,us-fcc-lms,2026-12-28
+us-q0w9d,,,,89700,KUSD,58426,US-SD,Vermillion,tx,43.05,-96.79,32,,,,3,us-fcc-lms,2026-12-28
+us-jw47v,,,,89900,KGRJ,172515,US-SD,Chamberlain,tx,43.80,-99.32,21.5,,,,3,us-fcc-lms,2026-12-28
+us-y1g79,,,,89900,KJRC,90517,US-SD,Rapid City,tx,44.33,-103.83,25,,,,3,us-fcc-lms,2026-12-28
+us-9cm09,,,,89900,KXSW,171940,US-SD,Sisseton,tx,45.56,-97.06,1,,,,3,us-fcc-lms,2026-12-28
+us-rbvnc,,,,90100,KEEA,122026,US-SD,Aberdeen,tx,45.47,-98.50,1,,,,3,us-fcc-lms,2026-12-28
+us-v83gb,,,,90100,K211GF,146399,US-SD,Brookings,tx,44.34,-96.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,90100,K211FQ,65966,US-SD,Gettysburg,tx,44.99,-99.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,90100,K211GE,93575,US-SD,Mitchell,tx,43.70,-97.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mt12q,,,,90100,KILI,36443,US-SD,Porcupine,tx,43.18,-102.32,100,,,,3,us-fcc-lms,2026-12-28
+us-sshrm,,,,90100,KSFS,87828,US-SD,Sioux Falls,tx,43.55,-96.76,18,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,90100,K211EC,93573,US-SD,Watertown,tx,44.86,-97.11,0.1,,,,3,us-fcc-lms,2026-12-28
+us-h6gqz,,,,90300,KSLP,174271,US-SD,Fort Pierre,tx,44.37,-100.41,2,,,,3,us-fcc-lms,2026-12-28
+us-p94ef,,,,90300,KASD,88804,US-SD,Rapid City,tx,44.07,-103.25,3,,,,3,us-fcc-lms,2026-12-28
+us-qdscf,,,,90300,KJSD,171810,US-SD,Watertown,tx,45.02,-96.95,10.5,,,,3,us-fcc-lms,2026-12-28
+us-pcdkb,,,,90500,KVCF,92640,US-SD,Freeman,tx,43.49,-97.44,9,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,90500,K213CL,88553,US-SD,Huron,tx,44.36,-98.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r80px,,,,90700,KSDJ,61073,US-SD,Brookings,tx,44.32,-96.78,1,,,,3,us-fcc-lms,2026-12-28
+us-wanv7,,,,90700,K214BN,62400,US-SD,Edgemont,tx,43.37,-103.73,0.04,,,,3,us-fcc-lms,2026-12-28
+us-y233p,,,,90700,KGHW,177344,US-SD,Onida,tx,44.71,-100.07,0.125,,,,3,us-fcc-lms,2026-12-28
+us-jextm,,,,90700,KJKT,92516,US-SD,Spearfish,tx,44.33,-103.83,0.7,,,,3,us-fcc-lms,2026-12-28
+us-84re7,,,,90700,K214FC,93574,US-SD,Yankton,tx,42.91,-97.54,0.092,,,,3,us-fcc-lms,2026-12-28
+us-mxrn9,,,,90900,KWRC,90500,US-SD,Hermosa,tx,43.74,-103.48,0.4,,,,3,us-fcc-lms,2026-12-28
+us-q0w9d,,,,90900,K215AI,62102,US-SD,Mitchell,tx,43.70,-98.05,0.009,,,,3,us-fcc-lms,2026-12-28
+us-3es3x,,,,90900,KDSD-FM,58324,US-SD,Pierpont,tx,45.50,-97.68,70,,,,3,us-fcc-lms,2026-12-28
+us-pwf68,,,,90900,KCSD,60485,US-SD,Sioux Falls,tx,43.57,-96.66,6,,,,3,us-fcc-lms,2026-12-28
+us-ga3bd,,,,91100,KTSD-FM,58326,US-SD,Reliance,tx,43.97,-99.60,100,,,,3,us-fcc-lms,2026-12-28
+us-pw4nq,,,,91100,KAOR,66605,US-SD,Vermillion,tx,42.78,-96.92,0.12,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91300,K217GQ,92767,US-SD,Aberdeen,tx,45.47,-98.34,0.205,,,,3,us-fcc-lms,2026-12-28
+us-s5zbd,,,,91300,KSTJ,175622,US-SD,Hartford,tx,43.49,-97.44,41,,,,3,us-fcc-lms,2026-12-28
+us-8hkmc,,,,91300,K217CE,58360,US-SD,Huron,tx,44.36,-98.23,0.007,,,,3,us-fcc-lms,2026-12-28
+us-msbw3,,,,91300,KTEQ-FM,172663,US-SD,Rapid City,tx,44.09,-103.25,0.5,,,,3,us-fcc-lms,2026-12-28
+us-3es3x,,,,91700,K219CM,58385,US-SD,Aberdeen,tx,45.45,-98.53,0.029,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,91700,K219LD,122160,US-SD,Rapid City,tx,44.11,-103.24,0.034,,,,3,us-fcc-lms,2026-12-28
+us-cf7bp,,,,91900,KQSD-FM,58325,US-SD,Lowry,tx,45.28,-99.99,100,,,,3,us-fcc-lms,2026-12-28
+us-sdhpx,,,,91900,KYSD,174496,US-SD,Spearfish,tx,44.48,-103.89,6,,,,3,us-fcc-lms,2026-12-28
+us-etnvp,,,,91900,K220IT,138402,US-SD,Watertown,tx,44.91,-97.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b8k9j,,,,91900,K220FV,81221,US-SD,Yankton,tx,42.91,-97.54,0.14,,,,3,us-fcc-lms,2026-12-28
+us-0gptx,,,,92100,KORN-FM,15267,US-SD,Parkston,tx,43.70,-98.00,100,,,,3,us-fcc-lms,2026-12-28
+us-b8k9j,,,,92300,K222AL,86756,US-SD,Platte,tx,43.30,-98.87,0.075,,,,3,us-fcc-lms,2026-12-28
+us-fspry,,,,92300,KQRQ,78167,US-SD,Rapid City,tx,44.07,-103.25,100,,,,3,us-fcc-lms,2026-12-28
+us-epxxz,,,,92500,KTWB,41972,US-SD,Sioux Falls,tx,43.50,-96.58,4,,,,3,us-fcc-lms,2026-12-28
+us-tat7p,,,,92500,K223BT,153466,US-SD,Spearfish,tx,44.49,-103.84,0.053,,,,3,us-fcc-lms,2026-12-28
+us-xhzfg,,,,92700,KJFP-LP,196386,US-SD,Hot Springs,tx,43.42,-103.46,0.1,,,,3,us-fcc-lms,2026-12-28
+us-mqccy,,,,92700,KGFX-FM,56818,US-SD,Pierre,tx,44.31,-100.35,50,,,,3,us-fcc-lms,2026-12-28
+us-s7gag,,,,92900,KJCD-LP,194128,US-SD,Pine Ridge,tx,43.03,-102.65,0.027,,,,3,us-fcc-lms,2026-12-28
+us-w04bd,,,,92900,KRWH-LP,194864,US-SD,Sioux Falls,tx,43.53,-96.64,0.1,,,,3,us-fcc-lms,2026-12-28
+us-whsx9,,,,92900,KSDR-FM,20433,US-SD,Watertown,tx,44.90,-97.11,100,,,,3,us-fcc-lms,2026-12-28
+us-4s848,,,,93100,KRCS,9668,US-SD,Sturgis,tx,44.33,-103.54,100,,,,3,us-fcc-lms,2026-12-28
+us-je051,,,,93100,KKYA,60863,US-SD,Yankton,tx,42.73,-97.40,100,,,,3,us-fcc-lms,2026-12-28
+us-tyyd6,,,,93300,K227CZ,94138,US-SD,Sioux Falls,tx,43.56,-96.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1tchx,,,,93300,KJRV,89615,US-SD,Wessington Springs,tx,44.19,-98.32,65,,,,3,us-fcc-lms,2026-12-28
+us-3mzt2,,,,93500,KIPI,199400,US-SD,Eagle Butte,tx,45.03,-101.24,100,,,,3,us-fcc-lms,2026-12-28
+us-zg749,,,,93700,KBRK-FM,15261,US-SD,Brookings,tx,44.38,-97.12,100,,,,3,us-fcc-lms,2026-12-28
+us-f4sy3,,,,93700,K229BK,139165,US-SD,North Sioux City,tx,42.51,-96.46,0.12,,,,3,us-fcc-lms,2026-12-28
+us-xwnn6,,,,93700,KVAR,164093,US-SD,Pine Ridge,tx,42.83,-102.65,12,,,,3,us-fcc-lms,2026-12-28
+us-w2738,,,,93700,KWYR-FM,42109,US-SD,Winner,tx,43.30,-99.87,100,,,,3,us-fcc-lms,2026-12-28
+us-tat7p,,,,93900,KKMK,61325,US-SD,Rapid City,tx,44.05,-103.25,100,,,,3,us-fcc-lms,2026-12-28
+us-k5ry1,,,,94100,KSDN-FM,25118,US-SD,Aberdeen,tx,45.42,-98.52,70,,,,3,us-fcc-lms,2026-12-28
+us-f4sy3,,,,94100,K231AR,139171,US-SD,Mitchell,tx,43.72,-98.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-m1f35,,,,94500,K233BN,146394,US-SD,Aberdeen,tx,45.42,-98.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1c0fc,,,,94500,KHFJ-LP,779412,US-SD,Hermosa,tx,43.85,-103.20,0.1,,,,3,us-fcc-lms,2026-12-28
+us-dv65b,,,,94500,KPLO-FM,40635,US-SD,Reliance,tx,43.97,-99.60,100,,,,3,us-fcc-lms,2026-12-28
+us-v83gb,,,,94500,KGWD,60487,US-SD,Sioux Falls,tx,43.64,-96.61,25,,,,3,us-fcc-lms,2026-12-28
+us-y1g79,,,,94700,K234BR,153441,US-SD,Rapid City,tx,44.05,-103.25,0.034,,,,3,us-fcc-lms,2026-12-28
+us-jwtjd,,,,94900,KLRJ,9672,US-SD,Aberdeen,tx,45.11,-97.89,100,,,,3,us-fcc-lms,2026-12-28
+us-mp624,,,,95100,KSQY,3041,US-SD,Deadwood,tx,44.33,-103.84,100,,,,3,us-fcc-lms,2026-12-28
+us-3d3ym,,,,95100,K236CU,200514,US-SD,Milbank,tx,45.19,-96.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mp624,,,,95100,KSQY-FM1,137498,US-SD,Rapid City,tx,44.02,-103.26,17,,,,3,us-fcc-lms,2026-12-28
+us-d9kse,,,,95300,K237EL,148215,US-SD,Huron,tx,44.30,-98.16,0.17,,,,3,us-fcc-lms,2026-12-28
+us-905w7,,,,95300,KLXS-FM,60860,US-SD,Pierre,tx,44.31,-100.35,100,,,,3,us-fcc-lms,2026-12-28
+us-328zj,,,,95500,K238AX,142001,US-SD,Brookings,tx,44.32,-96.78,0.05,,,,3,us-fcc-lms,2026-12-28
+us-0x35q,,,,95500,K238BA,148217,US-SD,Mitchell,tx,43.70,-98.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1ahw8,,,,95700,KELO-FM,76903,US-SD,Dell Rapids,tx,43.54,-96.73,0.97,,,,3,us-fcc-lms,2026-12-28
+us-ejxgq,,,,95900,KZZI,38630,US-SD,Belle Fourche,tx,44.33,-103.84,100,,,,3,us-fcc-lms,2026-12-28
+us-06h01,,,,96100,KIXX,60861,US-SD,Watertown,tx,44.87,-97.11,100,,,,3,us-fcc-lms,2026-12-28
+us-ga3bd,,,,96300,K242CH,58386,US-SD,Pierre,tx,44.38,-100.34,0.048,,,,3,us-fcc-lms,2026-12-28
+us-ejxgq,,,,96300,K242BK,158530,US-SD,Rapid City,tx,44.07,-103.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7evgm,,,,96500,KZZE-LP,196435,US-SD,Fort Thompson,tx,44.07,-99.44,0.1,,,,3,us-fcc-lms,2026-12-28
+us-f4sy3,,,,96500,KNWC-FM,49776,US-SD,Sioux Falls,tx,43.52,-96.54,2,,,,3,us-fcc-lms,2026-12-28
+us-48tah,,,,96700,KZMX-FM,46712,US-SD,Hot Springs,tx,43.44,-103.46,1.4,,,,3,us-fcc-lms,2026-12-28
+us-3cvgj,,,,96900,K245BD,142015,US-SD,Spearfish,tx,44.49,-103.84,0.053,,,,3,us-fcc-lms,2026-12-28
+us-jj2se,,,,96900,KDLO-FM,60865,US-SD,Watertown,tx,44.97,-97.59,100,,,,3,us-fcc-lms,2026-12-28
+us-6s2fx,,,,96900,K245DA,202251,US-SD,Yankton,tx,42.91,-97.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3m4b2,,,,97100,KPSD-FM,62385,US-SD,Faith,tx,45.02,-102.04,100,,,,3,us-fcc-lms,2026-12-28
+us-k1s6y,,,,97300,KKRC-FM,64711,US-SD,Sioux Falls,tx,43.60,-96.64,18,,,,3,us-fcc-lms,2026-12-28
+us-m0fxp,,,,97500,K248BT,85678,US-SD,Rapid City,tx,44.05,-103.25,0.18,,,,3,us-fcc-lms,2026-12-28
+us-2xsy5,,,,97500,K248DI,202099,US-SD,Winner,tx,43.30,-99.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mgw1r,,,,97700,KNBZ,84240,US-SD,Redfield,tx,45.21,-98.67,100,,,,3,us-fcc-lms,2026-12-28
+us-xdpna,,,,97900,KVPC-FM1,158780,US-SD,Rapid City,tx,44.09,-103.25,2.4,,,,3,us-fcc-lms,2026-12-28
+us-xdpna,,,,97900,KVPC,21637,US-SD,Rapid City,tx,44.33,-103.83,100,,,,3,us-fcc-lms,2026-12-28
+us-aa2ca,,,,98100,K251CX,149609,US-SD,Milbank,tx,45.10,-96.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gy5w5,,,,98100,K251BH,77798,US-SD,Sioux Falls,tx,43.50,-96.58,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e7ted,,,,98300,KUQL,42113,US-SD,Ethan,tx,43.76,-98.41,100,,,,3,us-fcc-lms,2026-12-28
+us-85ac6,,,,98300,K252GD,202299,US-SD,Hot Springs,tx,43.46,-103.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7k0xd,,,,98300,KFND-LP,132282,US-SD,Rapid City,tx,44.04,-103.24,0.008,,,,3,us-fcc-lms,2026-12-28
+us-scfdx,,,,98300,K252DN,9660,US-SD,Spearfish,tx,44.49,-103.84,0.053,,,,3,us-fcc-lms,2026-12-28
+us-vdsc6,,,,98500,K253AB,72908,US-SD,Aberdeen,tx,45.42,-98.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vwwec,,,,98700,KOUT,14642,US-SD,Rapid City,tx,44.08,-103.23,100,,,,3,us-fcc-lms,2026-12-28
+us-q14df,,,,98900,K255DE,200636,US-SD,Pierre,tx,44.31,-100.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nb2t0,,,,99100,KSOO-FM,162271,US-SD,Lennox,tx,43.38,-96.81,25,,,,3,us-fcc-lms,2026-12-28
+us-4s5mm,,,,99100,KXLG,15262,US-SD,Milbank,tx,45.07,-96.82,37,,,,3,us-fcc-lms,2026-12-28
+us-jaz8x,,,,99500,KRKI,89114,US-SD,Keystone,tx,43.86,-103.76,100,,,,3,us-fcc-lms,2026-12-28
+us-pcdkb,,,,99500,K258AG,83352,US-SD,Mitchell,tx,43.70,-98.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qz5x5,,,,99500,KOLY-FM,43329,US-SD,Mobridge,tx,45.53,-100.34,100,,,,3,us-fcc-lms,2026-12-28
+us-jaz8x,,,,99500,KRKI-FM1,164915,US-SD,Rapid City,tx,44.09,-103.25,0.55,,,,3,us-fcc-lms,2026-12-28
+us-8v27b,,,,99500,KJKQ,183354,US-SD,Sisseton,tx,45.67,-97.17,25,,,,3,us-fcc-lms,2026-12-28
+us-mxrn9,,,,99900,K260BT,154792,US-SD,Rapid City,tx,44.11,-103.24,0.034,,,,3,us-fcc-lms,2026-12-28
+us-bre2v,,,,99900,K260DG,200464,US-SD,Redfield,tx,44.90,-98.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5m973,,,,99900,K260BO,154848,US-SD,Yankton,tx,42.91,-97.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yqxqh,,,,100100,KXRB-FM,166031,US-SD,Brandon,tx,43.52,-96.54,2.15,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,100100,K261CH,72909,US-SD,Carpenter,tx,44.63,-98.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v9rn6,,,,100100,KJBI,164144,US-SD,Fort Pierre,tx,44.31,-100.35,51,,,,3,us-fcc-lms,2026-12-28
+us-xxbf3,,,,100300,K262CK,93977,US-SD,Milbank,tx,45.22,-96.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3cvgj,,,,100300,KFXS,66821,US-SD,Rapid City,tx,44.07,-103.25,100,,,,3,us-fcc-lms,2026-12-28
+us-dv65b,,,,100500,K263AW,41559,US-SD,Pierre,tx,44.31,-100.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-90dg6,,,,100500,KIKN-FM,61328,US-SD,Salem,tx,43.49,-97.44,100,,,,3,us-fcc-lms,2026-12-28
+us-5n4gd,,,,100700,KMLO,30210,US-SD,Lowry,tx,45.33,-99.98,100,,,,3,us-fcc-lms,2026-12-28
+us-p9w7a,,,,100700,K264CP,143016,US-SD,Rapid City,tx,44.07,-103.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jk4nh,,,,100900,KXIN,166079,US-SD,Wagner,tx,43.13,-98.45,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gbky3,,,,101100,KDDX,17689,US-SD,Spearfish,tx,44.33,-103.84,100,,,,3,us-fcc-lms,2026-12-28
+us-x830v,,,,101300,K267CN,200638,US-SD,Mitchell,tx,43.70,-98.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wpdz7,,,,101500,KVCX,73060,US-SD,Gregory,tx,43.13,-99.43,100,,,,3,us-fcc-lms,2026-12-28
+us-q021x,,,,101500,K268DP,201285,US-SD,Vermillion,tx,42.92,-97.07,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w4jpr,,,,101900,KFMH,40636,US-SD,Belle Fourche,tx,44.33,-103.84,100,,,,3,us-fcc-lms,2026-12-28
+us-53vt9,,,,101900,K270CU,202152,US-SD,Mobridge,tx,45.53,-100.34,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w4jpr,,,,101900,KFMH-FM1,164913,US-SD,Rapid City,tx,44.09,-103.25,1,,,,3,us-fcc-lms,2026-12-28
+us-z2b6a,,,,101900,KQSF,34950,US-SD,Sioux Falls,tx,43.54,-96.73,1.5,,,,3,us-fcc-lms,2026-12-28
+us-sx6xm,,,,102100,K271CN,142013,US-SD,Aberdeen,tx,45.42,-98.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h075q,,,,102100,K271CW,200679,US-SD,Yankton,tx,42.87,-97.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6vamf,,,,102300,K272FZ,201094,US-SD,Sioux Falls,tx,43.48,-96.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0bb4e,,,,102300,K272CS,62448,US-SD,Spearfish,tx,44.37,-103.73,0.04,,,,3,us-fcc-lms,2026-12-28
+us-y20d5,,,,102300,KKQQ,9663,US-SD,Volga,tx,44.26,-96.96,25,,,,3,us-fcc-lms,2026-12-28
+us-bc5bv,,,,102500,KZSD-FM,59466,US-SD,Martin,tx,43.17,-101.74,100,,,,3,us-fcc-lms,2026-12-28
+us-98yw6,,,,102700,KXMZ,164109,US-SD,Box Elder,tx,44.09,-103.25,50,,,,3,us-fcc-lms,2026-12-28
+us-50m6a,,,,102700,KYBB,15308,US-SD,Canton,tx,43.48,-96.63,50,,,,3,us-fcc-lms,2026-12-28
+us-zk97r,,,,102900,KBWS-FM,36355,US-SD,Sisseton,tx,45.61,-97.41,100,,,,3,us-fcc-lms,2026-12-28
+us-3qrsq,,,,103100,KMZM,39578,US-SD,Madison,tx,43.99,-97.13,33,,,,3,us-fcc-lms,2026-12-28
+us-gdfj1,,,,103100,K276GT,202151,US-SD,Pierre,tx,44.31,-100.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fxbpn,,,,103500,K278BJ,142012,US-SD,Mitchell,tx,43.70,-98.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-scyf6,,,,103500,K278AM,67365,US-SD,Spearfish,tx,44.33,-103.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-88vsk,,,,103500,K278BK,153473,US-SD,Watertown,tx,44.87,-97.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gbky3,,,,103700,K279DF,17677,US-SD,Rapid City,tx,44.07,-103.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0hhw4,,,,103700,KGIM-FM,70081,US-SD,Redfield,tx,45.21,-98.67,100,,,,3,us-fcc-lms,2026-12-28
+us-df1wx,,,,103700,KRRO,59814,US-SD,Sioux Falls,tx,43.50,-96.58,3.5,,,,3,us-fcc-lms,2026-12-28
+us-4s848,,,,103900,K280AJ,9659,US-SD,Hill City,tx,43.93,-103.57,0.008,,,,3,us-fcc-lms,2026-12-28
+us-y4qgh,,,,104100,KIQK,67310,US-SD,Rapid City,tx,44.03,-103.26,100,,,,3,us-fcc-lms,2026-12-28
+us-3hs9t,,,,104100,WNAX-FM,57839,US-SD,Yankton,tx,42.91,-97.32,0.255,,,,3,us-fcc-lms,2026-12-28
+us-ysa5b,,,,104300,KKSD,63598,US-SD,Milbank,tx,45.17,-96.99,100,,,,3,us-fcc-lms,2026-12-28
+us-jvesd,,,,104500,KCCR-FM,190370,US-SD,Blunt,tx,44.31,-100.35,100,,,,3,us-fcc-lms,2026-12-28
+us-81x0r,,,,104700,K284BA,153445,US-SD,Rapid City,tx,44.05,-103.25,0.099,,,,3,us-fcc-lms,2026-12-28
+us-ffej1,,,,104700,KKLS-FM,61324,US-SD,Sioux Falls,tx,43.73,-97.09,100,,,,3,us-fcc-lms,2026-12-28
+us-bpgyz,,,,104900,K285HH,203216,US-SD,Lemmon,tx,45.92,-102.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rbyap,,,,105100,KPGN-LP,132351,US-SD,Pierre,tx,44.37,-100.34,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ds5z8,,,,105100,K286CN,21594,US-SD,Sioux Falls,tx,43.54,-96.73,0.25,,,,3,us-fcc-lms,2026-12-28
+us-f4sy3,,,,105500,K288EV,72915,US-SD,Brookings,tx,44.31,-96.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4zf3k,,,,105500,KMOM,164208,US-SD,Roscoe,tx,45.45,-98.80,100,,,,3,us-fcc-lms,2026-12-28
+us-etnvp,,,,105500,K288GA,138081,US-SD,Sioux Falls,tx,43.49,-96.78,0.22,,,,3,us-fcc-lms,2026-12-28
+us-m993h,,,,105500,K288HB,200213,US-SD,Sturgis,tx,44.42,-103.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vw43v,,,,105700,K289AI,5473,US-SD,Rapid City,tx,44.02,-103.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zg8zd,,,,105900,KMIT,43239,US-SD,Mitchell,tx,43.69,-98.01,100,,,,3,us-fcc-lms,2026-12-28
+us-hhgqx,,,,106300,KZLK,76967,US-SD,Rapid City,tx,44.07,-103.25,100,,,,3,us-fcc-lms,2026-12-28
+us-ma278,,,,106300,KVHT,14708,US-SD,Vermillion,tx,42.98,-96.92,50,,,,3,us-fcc-lms,2026-12-28
+us-pcdkb,,,,106500,K293BQ,138726,US-SD,Sioux Falls,tx,43.54,-96.76,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c2ar4,,,,106700,KBFO,9670,US-SD,Aberdeen,tx,45.47,-98.34,100,,,,3,us-fcc-lms,2026-12-28
+us-vsnw1,,,,106700,K294DL,29892,US-SD,Hot Springs,tx,43.44,-103.46,0.08,,,,3,us-fcc-lms,2026-12-28
+us-203d3,,,,106700,K294BT,141264,US-SD,Rapid City,tx,44.07,-103.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-f0js5,,,,106900,K295AR,139933,US-SD,Firesteel,tx,45.42,-101.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gzdxp,,,,107100,K296FW,141996,US-SD,Aberdeen,tx,45.42,-98.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wcqxy,,,,107100,KDBX,87411,US-SD,Clear Lake,tx,44.59,-96.66,9.9,,,,3,us-fcc-lms,2026-12-28
+us-f0js5,,,,107100,K296FK,144846,US-SD,Mobridge,tx,45.54,-100.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vsnw1,,,,107100,KSLT,5475,US-SD,Spearfish,tx,44.09,-103.25,3.254,,,,3,us-fcc-lms,2026-12-28
+us-cg7wp,,,,107300,KQRN,35503,US-SD,Mitchell,tx,43.70,-98.00,100,,,,3,us-fcc-lms,2026-12-28
+us-gdfj1,,,,107300,K297CF,149245,US-SD,Pierre,tx,44.37,-100.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kb704,,,,107500,K298CY,202254,US-SD,Sioux Falls,tx,43.49,-96.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-an899,,,,107700,KABD,164222,US-SD,Ipswich,tx,45.44,-98.68,51,,,,3,us-fcc-lms,2026-12-28
+us-v9rn6,,,,107900,K300AN,138415,US-SD,Chamberlain,tx,43.79,-99.32,0.14,,,,3,us-fcc-lms,2026-12-28
+us-t95tc,,,,107900,KELQ,36933,US-SD,Flandreau,tx,43.97,-96.82,21,,,,3,us-fcc-lms,2026-12-28
+us-ch9yg,,,,107900,KXZT,164201,US-SD,Newell,tx,44.33,-103.84,4.8,,,,3,us-fcc-lms,2026-12-28

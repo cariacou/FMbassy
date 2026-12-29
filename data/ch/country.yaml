@@ -1,0 +1,15 @@
+code: CH
+name: Switzerland
+rds: yes
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: most
+fm_as_of: 2026-12-28
+fm_basis: BAKOM's map of radio and television transmitters: name, frequency, site; small ones may be missing. SRG's own table of the transmitters on air again since 12 November 2026
+am_level: none
+dab_level: national
+dab_as_of: 2026-12-28
+dab_basis: SRG's programmes with the service ids of its DAB licence; all multiplexes and transmitters of BAKOM's list, whose ensemble ids are not published
+notes: PI and power are from BAKOM's FM coordination file of December 2022, taken only where programme, frequency and place agree. Private DAB stations are here by name and area when their own site or Romandie Médias says so; no open list of their service ids. The lists of SwissMediaCast, digris and dabplus.ch ask for consent.

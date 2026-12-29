@@ -1,0 +1,21 @@
+code: CA
+name: Canada
+rds: yes
+fm_total: 2600
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://open.canada.ca/data/en/dataset/508040d7-6fa9-46e4-afbc-aa61f3ca317e
+fm_total_note: FM entries in operation in the regulator's extract, counted there, HD Radio entries left out
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 10
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: Every transmitter in operation in ISED's broadcast authorization extract
+am_level: complete
+am_as_of: 2026-12-28
+am_basis: Every transmitter in operation in ISED's broadcast authorization extract
+dab_level: n/a
+notes: Names are call signs; -FM stays in the name where an AM station may have the same letters.

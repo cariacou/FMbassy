@@ -1,0 +1,11 @@
+code,name,name_latin,neighbours,anchors
+SR-BR,Brokopondo,,SR-PR SR-SI,"5.06,-54.98"
+SR-CM,Commewijne,,SR-MA SR-PM SR-PR SR-WA,"5.81,-55.14"
+SR-CR,Coronie,,SR-NI SR-PR SR-SA SR-SI,"5.88,-56.33"
+SR-MA,Marowijne,,FR-GF SR-CM SR-PR SR-SI,"5.61,-54.40 5.50,-54.06"
+SR-NI,Nickerie,,GY-MA SR-CR SR-SI,"5.93,-56.97"
+SR-PM,Paramaribo,,SR-CM SR-SA SR-WA,"5.87,-55.17"
+SR-PR,Para,,SR-BR SR-CM SR-CR SR-MA SR-SA SR-SI SR-WA,"5.59,-55.19"
+SR-SA,Saramacca,,SR-CR SR-PM SR-PR SR-SI SR-WA,"5.81,-55.33"
+SR-SI,Sipaliwini,,BR-AP BR-PA FR-GF GY-MA SR-BR SR-CR SR-MA SR-NI SR-PR SR-SA,"3.76,-56.11 5.15,-54.41 2.53,-54.41 4.84,-57.81 1.91,-56.28 5.31,-56.28 3.46,-57.64 3.76,-54.75"
+SR-WA,Wanica,,SR-CM SR-PM SR-PR SR-SA,"5.79,-55.21"

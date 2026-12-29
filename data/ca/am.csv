@@ -1,0 +1,168 @@
+station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+ca-tcccd,530,CHLO,,CA-ON,Brampton,tx,43.59,-79.88,1,0.25,,,3,ca-ised-tafl,2026-12-28
+ca-d7a73,540,CBKO,,CA-BC,Coal Harbour,tx,50.61,-127.57,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-jj51k,540,CBK,,CA-SK,Watrous,tx,51.68,-105.45,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-vr8pm,540,CBYW,,CA-BC,Wells,tx,53.11,-121.55,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-2365h,560,CBDN,,CA-YT,Dawson,tx,64.06,-139.41,0.4,0.4,,,3,ca-ised-tafl,2026-12-28
+ca-3bb0q,560,CFOS,,CA-ON,Owen Sound,tx,44.54,-80.90,7.5,1,,,3,ca-ised-tafl,2026-12-28
+ca-sd271,570,CFCB,,CA-NL,Corner Brook,tx,48.94,-57.99,10,1,,,3,ca-ised-tafl,2026-12-28
+ca-7dxdw,570,CKGL,,CA-ON,Kitchener,tx,43.29,-80.35,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-ws8tc,570,CKSW,,CA-SK,Swift Current,tx,50.16,-107.82,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-f4sht,570,CKWL,,CA-BC,Williams Lake,tx,52.09,-122.18,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-mvr52,580,CHAH,,CA-AB,Edmonton,tx,53.32,-113.45,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-98vmr,580,CFRA,,CA-ON,Ottawa,tx,45.20,-75.72,50,30,,,3,ca-ised-tafl,2026-12-28
+ca-vdkg8,580,CKWW,,CA-ON,Windsor,tx,42.17,-83.05,0.5,0.5,,,3,ca-ised-tafl,2026-12-28
+ca-kgr65,590,CFAR,,CA-MB,Flin Flon,tx,54.80,-101.85,10,1,,,3,ca-ised-tafl,2026-12-28
+ca-eeq8s,590,VOCM,,CA-NL,St. John's,tx,47.54,-52.78,20,20,,,3,ca-ised-tafl,2026-12-28
+ca-wyzfv,590,CJCW,,CA-NB,Sussex,tx,45.69,-65.52,1,0.25,,,3,ca-ised-tafl,2026-12-28
+ca-aqkxp,590,CFTK,,CA-BC,Terrace,tx,54.50,-128.52,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-1f81e,590,CJCL,,CA-ON,Toronto,tx,43.15,-79.53,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-gp86z,600,CFQR,,CA-QC,Montreal,tx,45.39,-73.70,10,5,,,3,ca-ised-tafl,2026-12-28
+ca-bnzhq,600,CKAT,,CA-ON,North Bay,tx,46.18,-79.46,10,5,,,3,ca-ised-tafl,2026-12-28
+ca-wdvbr,600,CJWW,,CA-SK,Saskatoon,tx,52.07,-106.81,25,8,,,3,ca-ised-tafl,2026-12-28
+ca-kbvy3,600,CKSP,,CA-BC,Vancouver,tx,49.16,-122.73,50,20,,,3,ca-ised-tafl,2026-12-28
+ca-fbkv9,610,CHNL,,CA-BC,Kamloops,tx,50.65,-120.27,25,5,,,3,ca-ised-tafl,2026-12-28
+ca-ppvwe,610,CKTB,,CA-ON,St Catharines,tx,43.04,-79.17,10,5,,,3,ca-ised-tafl,2026-12-28
+ca-bqvnb,610,CHTM,,CA-MB,Thompson,tx,55.70,-97.88,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-pbs9q,620,CKCM,,CA-NL,Grand Falls,tx,48.94,-55.64,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-kjca0,620,CKRM,,CA-SK,Regina,tx,50.33,-104.62,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-vydyw,630,CHQT,,CA-AB,Edmonton,tx,53.40,-113.40,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-2peyr,630,CBKU,,CA-BC,Sayward,tx,50.39,-125.96,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-bz4dm,640,CBIA,,CA-NU,Gjoa Haven,tx,68.63,-95.86,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-mq4n1,640,CFIQ,,CA-ON,Richmond Hill,tx,43.18,-79.43,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-mrymf,640,CBN,,CA-NL,St. John's,tx,47.57,-52.81,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-241aj,650,CKGA,,CA-NL,Gander,tx,48.96,-54.66,5,5,,,3,ca-ised-tafl,2026-12-28
+ca-nhvf9,650,CISL,,CA-BC,Richmond,tx,49.17,-123.02,20,4,,,3,ca-ised-tafl,2026-12-28
+ca-bmgjg,650,CKOM,,CA-SK,Saskatoon,tx,52.08,-106.51,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-yt2bn,660,CFFR,,CA-AB,Calgary,tx,50.76,-114.06,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-t1w8k,680,CFTR,,CA-ON,Toronto,tx,43.21,-79.61,50,,,,3,ca-ised-tafl,2026-12-28
+ca-8w3mp,680,CJOB,,CA-MB,Winnipeg,tx,49.65,-97.19,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-wzaer,690,CBDM,,CA-YT,Beaver Creek,tx,62.38,-140.88,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-1e95v,690,CBKF-1,,CA-SK,Gravelbourg,tx,49.87,-106.47,5,5,,,3,ca-ised-tafl,2026-12-28
+ca-5d03w,690,CBES,,CA-ON,Ignace,tx,49.41,-91.66,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-38k81,690,CKGM,,CA-QC,Montréal,tx,45.30,-73.72,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-m7qzc,690,CBU,,CA-BC,Vancouver,tx,49.14,-123.20,25,25,,,3,ca-ised-tafl,2026-12-28
+ca-d41ch,700,CJLI,,CA-AB,Calgary,tx,50.70,-114.24,50,20,,,3,ca-ised-tafl,2026-12-28
+ca-kmyxr,710,CKVO,,CA-NL,Clarenville,tx,48.14,-53.96,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-g8w1d,730,CKDM,,CA-MB,Dauphin,tx,51.15,-100.23,10,5,,,3,ca-ised-tafl,2026-12-28
+ca-97w1n,730,CKAC,,CA-QC,Montréal,tx,45.51,-73.97,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-kyhm0,740,CBX,,CA-AB,Edmonton,tx,53.32,-113.45,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-1smzp,740,CBUN,,CA-BC,Salmo,tx,49.19,-117.28,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-apva7,740,CFZM,,CA-ON,Toronto,tx,43.58,-79.82,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-t47v4,750,CBGY,,CA-NL,Bonavista Bay,tx,48.67,-53.77,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-812wc,750,CKJH,,CA-SK,Melfort,tx,52.61,-104.50,25,25,,,3,ca-ised-tafl,2026-12-28
+ca-99v3r,760,CFLD,,CA-BC,Burns Lake,tx,54.26,-125.76,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-aban8,770,CHQR,,CA-AB,Calgary,tx,50.82,-114.05,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-f26vf,800,CJBQ,,CA-ON,Belleville,tx,43.97,-77.42,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-h6414,800,CJAD,,CA-QC,Montréal,tx,45.25,-73.52,50,,,,3,ca-ised-tafl,2026-12-28
+ca-8ktte,800,CHAB,,CA-SK,Moose Jaw,tx,50.38,-105.39,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-0bac0,800,CKOR,,CA-BC,Penticton,tx,49.42,-119.57,10,0.5,,,3,ca-ised-tafl,2026-12-28
+ca-jx7ab,800,VOWR,,CA-NL,St. John's,tx,47.57,-52.75,10,2.5,,,3,ca-ised-tafl,2026-12-28
+ca-jkkn2,800,CKLW,,CA-ON,Windsor,tx,42.06,-83.00,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-4bg30,820,CHAM,,CA-ON,Hamilton,tx,43.12,-79.78,50,10,,,3,ca-ised-tafl,2026-12-28
+ca-n665c,840,CKBX,,CA-BC,100 Mile House,tx,51.67,-121.29,1,0.5,,,3,ca-ised-tafl,2026-12-28
+ca-axtac,840,CFCW,,CA-AB,Camrose,tx,52.96,-112.96,50,40,,,3,ca-ised-tafl,2026-12-28
+ca-fcscb,860,CBKM,,CA-BC,Blue River,tx,52.11,-119.31,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-yz666,860,CBKZ,,CA-BC,Clearwater,tx,51.64,-120.04,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-e2dem,860,CBTG,,CA-BC,Gold Bridge,tx,50.84,-122.86,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-gmfdq,860,CBKJ,,CA-BC,Gold River,tx,49.77,-126.05,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-dna1w,860,CHAK,,CA-NT,Inuvik,tx,68.34,-133.69,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-2ef4w,860,CBUG,,CA-BC,Kaslo,tx,49.91,-116.90,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-gy9a9,860,CBUP,,CA-BC,Merritt,tx,50.11,-120.80,0.04,,,,3,ca-ised-tafl,2026-12-28
+ca-v4anw,860,CFPR,,CA-BC,Prince Rupert,tx,54.29,-130.38,10,2.5,,,3,ca-ised-tafl,2026-12-28
+ca-1e95v,860,CBKF-2,,CA-SK,Saskatoon,tx,52.25,-106.66,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-220h0,860,CKSB-2,,CA-MB,St-Lazare,tx,50.45,-101.29,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-e2g75,860,CJBC,,CA-ON,Toronto,tx,43.58,-79.82,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-fr9kh,870,CKIR,,CA-BC,Invermere,tx,50.52,-116.05,1,0.25,,,3,ca-ised-tafl,2026-12-28
+ca-pe151,870,CFBV,,CA-BC,Smithers,tx,54.80,-127.20,1,0.5,,,3,ca-ised-tafl,2026-12-28
+ca-42sb3,870,CFSX,,CA-NL,Stephenville,tx,48.53,-58.49,0.5,0.5,,,3,ca-ised-tafl,2026-12-28
+ca-fems5,880,CHED,,CA-AB,Edmonton,tx,53.37,-113.32,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-v490m,890,CJDC,,CA-BC,Dawson Creek,tx,55.77,-120.22,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-kffdd,900,CBRK,,CA-BC,Kimberley,tx,49.68,-115.98,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-q81wb,900,CKBI,,CA-SK,Prince Albert,tx,53.06,-105.83,10,2.8,,,3,ca-ised-tafl,2026-12-28
+ca-e4sef,920,CFRY,,CA-MB,Portage La Prairie,tx,49.97,-98.38,25,15,,,3,ca-ised-tafl,2026-12-28
+ca-hdr22,920,CKNX,,CA-ON,Wingham,tx,43.84,-81.35,10,1,,,3,ca-ised-tafl,2026-12-28
+ca-v09gt,930,CJCA,,CA-AB,Edmonton,tx,53.31,-113.72,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-gjhka,930,CFBC,,CA-NB,Saint John,tx,45.23,-66.10,2,0.15,,,3,ca-ised-tafl,2026-12-28
+ca-6s14w,930,CJYQ,,CA-NL,St. John's,tx,47.54,-52.78,25,3.5,,,3,ca-ised-tafl,2026-12-28
+ca-g8nzx,940,CFNV,,CA-QC,Montreal,tx,45.39,-73.70,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-e4xf1,940,CBDK,,CA-YT,Teslin,tx,60.17,-132.73,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-j673v,940,CJGX,,CA-SK,Yorkton,tx,51.21,-102.34,50,0.69,,,3,ca-ised-tafl,2026-12-28
+ca-yaat2,950,CFAM,,CA-MB,Altona,tx,49.03,-97.95,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-6zskf,960,CFAC,,CA-AB,Calgary,tx,50.99,-113.84,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-d1afx,960,CKNT,,CA-ON,Mississauga,tx,43.65,-79.68,1.25,0.175,,,3,ca-ised-tafl,2026-12-28
+ca-8321x,980,CFPL,,CA-ON,London,tx,42.89,-81.20,10,5,,,3,ca-ised-tafl,2026-12-28
+ca-vryxg,980,CJME,,CA-SK,Regina,tx,50.35,-104.62,10,5,,,3,ca-ised-tafl,2026-12-28
+ca-hjmc4,990,CBY,,CA-NL,Corner Brook,tx,48.93,-57.91,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-c1tcm,990,CBQJ,,CA-YT,Ross River,tx,61.98,-132.46,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-kktgy,990,CBKN,,CA-BC,Shalalth,tx,50.73,-122.24,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-pyhx9,990,CBDB,,CA-YT,Watson Lake,tx,60.07,-128.72,0.4,0.165,,,3,ca-ised-tafl,2026-12-28
+ca-9amxc,990,CBW,,CA-MB,Winnipeg,tx,49.84,-97.51,50,46,,,3,ca-ised-tafl,2026-12-28
+ca-aveeb,1010,CBR,,CA-AB,Calgary,tx,51.04,-113.65,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-hsh4t,1010,CFRB,,CA-ON,Toronto,tx,43.50,-79.63,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-26qsy,1050,CJNB,,CA-SK,North Battleford,tx,52.84,-108.31,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-kqs15,1050,CHUM,,CA-ON,Toronto,tx,43.49,-79.62,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-89819,1070,CHOK,,CA-ON,Sarnia,tx,42.89,-82.32,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-a0d57,1070,CFAX,,CA-BC,Victoria,tx,48.40,-123.31,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-nm9fr,1090,CBON-12,,CA-ON,Mattawa,tx,46.31,-78.72,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-6attp,1130,CKWX,,CA-BC,Vancouver,tx,49.16,-123.07,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-ctpfk,1140,CHRB,,CA-AB,High River,tx,50.92,-113.83,50,46,,,3,ca-ised-tafl,2026-12-28
+ca-8scb9,1140,CBI,,CA-NS,Sydney,tx,46.14,-60.27,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-smakh,1150,CJSL,,CA-SK,Estevan,tx,49.06,-102.99,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-kbqnx,1150,CKOC,,CA-ON,Hamilton,tx,43.05,-79.81,50,20,,,3,ca-ised-tafl,2026-12-28
+ca-get42,1150,CKFR,,CA-BC,Kelowna,tx,49.85,-119.47,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-66wzd,1150,CBXA,,CA-BC,Mica Creek,tx,52.01,-118.56,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-e57eq,1170,CBRH,,CA-BC,New Hazelton,tx,55.25,-127.58,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-z2dcs,1190,CFSL,,CA-SK,Weyburn,tx,49.47,-103.84,10,5,,,3,ca-ised-tafl,2026-12-28
+ca-teyc1,1200,CFGO,,CA-ON,Ottawa,tx,45.22,-75.77,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-abfww,1200,CJRJ,,CA-BC,Vancouver,tx,49.18,-123.06,25,25,,,3,ca-ised-tafl,2026-12-28
+ca-fqj2c,1210,CFYM,,CA-SK,Kindersley,tx,51.45,-109.15,1,0.25,,,3,ca-ised-tafl,2026-12-28
+ca-aekf6,1220,CJRB,,CA-MB,Boissevain,tx,49.26,-100.06,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-x04h6,1220,CFAJ,,CA-ON,St. Catharines,tx,43.06,-79.22,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-ghr9w,1230,CHFC,,CA-MB,Churchill,tx,58.76,-94.09,0.25,0.25,,,3,ca-ised-tafl,2026-12-28
+ca-cjws5,1240,CBLE,,CA-ON,Beardmore,tx,49.60,-87.96,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-q2zen,1240,CBLO,,CA-ON,Mattawa,tx,46.31,-78.72,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-012fw,1240,CJOR,,CA-BC,Osoyoos,tx,49.08,-119.52,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-deyz3,1240,CFNI,,CA-BC,Port Hardy,tx,50.71,-127.44,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-w94qz,1240,CJAR,,CA-MB,The Pas,tx,53.81,-101.28,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-zt1e8,1250,CJYE,,CA-ON,Oakville,tx,43.46,-79.75,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-77bjw,1250,CHSM,,CA-MB,Steinbach,tx,49.50,-96.98,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-mz79p,1260,CKHJ,,CA-NB,Fredericton,tx,46.00,-66.69,10,0.032,,,3,ca-ised-tafl,2026-12-28
+ca-23th2,1270,CJCB,,CA-NS,Sydney,tx,46.18,-60.19,10,1.35,,,3,ca-ised-tafl,2026-12-28
+ca-e4wga,1280,CFMB,,CA-QC,Montréal,tx,45.33,-73.55,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-fgyfr,1280,CJTM,,CA-ON,Toronto,tx,43.64,-79.34,0.099,0.099,,,3,ca-ised-tafl,2026-12-28
+ca-883nx,1280,CBQG,,CA-NT,Wrigley,tx,63.22,-123.44,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-j9rg2,1290,CJRC,,CA-MB,Winnipeg,tx,49.80,-97.28,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-442s3,1320,CJMR,,CA-ON,Oakville,tx,43.46,-79.75,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-znbcp,1320,CHMB,,CA-BC,Vancouver,tx,49.16,-123.04,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-qyt81,1330,CJYM,,CA-SK,Rosetown,tx,51.46,-107.99,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-25s0f,1340,CFKC,,CA-BC,Creston,tx,49.09,-116.53,0.25,0.25,,,3,ca-ised-tafl,2026-12-28
+ca-y6p9a,1350,CBRZ,,CA-BC,Bralorne,tx,50.78,-122.82,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-13sjy,1350,CIRF,,CA-ON,Brampton,tx,43.70,-79.73,1,0.045,,,3,ca-ised-tafl,2026-12-28
+ca-3wa1q,1350,CBKY,,CA-BC,Keremeos,tx,49.20,-119.82,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-84me1,1350,CKAD,,CA-NS,Middleton,tx,44.99,-65.02,1,0.4,,,3,ca-ised-tafl,2026-12-28
+ca-3atve,1400,CBG,,CA-NL,Gander,tx,48.97,-54.65,4,4,,,3,ca-ised-tafl,2026-12-28
+ca-afv1n,1400,CIOR,,CA-BC,Princeton,tx,49.45,-120.51,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-mn6bz,1410,CJWI,,CA-QC,St Constant,tx,45.37,-73.62,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-9q9e8,1430,CHKT,,CA-ON,Toronto,tx,43.62,-79.38,50,,,,3,ca-ised-tafl,2026-12-28
+ca-9b60p,1440,CKJR,,CA-AB,Wetaskiwin,tx,52.96,-113.45,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-h7tfk,1450,CBLF,,CA-ON,Foleyet,tx,48.24,-82.43,0.04,0.04,,,3,ca-ised-tafl,2026-12-28
+ca-k154k,1450,CHOU,,CA-QC,Montréal,tx,45.50,-73.74,2,1,,,3,ca-ised-tafl,2026-12-28
+ca-a083k,1450,CHMO,,CA-ON,Moosonee,tx,51.28,-80.64,0.05,0.05,,,3,ca-ised-tafl,2026-12-28
+ca-2fa11,1450,CFAB,,CA-NS,Windsor,tx,44.99,-64.12,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-d1zh0,1460,CJOY,,CA-ON,Guelph,tx,43.49,-80.25,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-81hat,1470,CJVB,,CA-BC,Vancouver,tx,49.19,-123.02,50,50,,,3,ca-ised-tafl,2026-12-28
+ca-gajg3,1490,CFNC,,CA-MB,Cross Lake,tx,54.62,-97.78,0.05,0.05,,,3,ca-ised-tafl,2026-12-28
+ca-tdxp2,1490,CJSN,,CA-SK,Shaunavon,tx,49.64,-108.49,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-95k0q,1540,CHIN,,CA-ON,Toronto,tx,43.62,-79.38,50,30,,,3,ca-ised-tafl,2026-12-28
+ca-mbm7b,1550,CBEF,,CA-ON,Windsor,tx,42.22,-82.92,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-7nyxd,1570,CJLV,,CA-QC,Laval,tx,45.53,-73.84,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-3xqf3,1580,CKDO,,CA-ON,Oshawa,tx,43.87,-78.76,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-g88gd,1580,CBPK,,CA-BC,Revelstoke,tx,50.99,-118.22,0.05,0.05,,,3,ca-ised-tafl,2026-12-28
+ca-dmanm,1610,CHRN,,CA-QC,Montreal,tx,45.46,-73.71,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-5eaf2,1610,CHHA,,CA-ON,Toronto,tx,43.64,-79.34,10,10,,,3,ca-ised-tafl,2026-12-28
+ca-d4q41,1650,CINA,,CA-ON,Mississauga,tx,43.63,-79.63,5,0.68,,,3,ca-ised-tafl,2026-12-28
+ca-v14sf,1650,CKZW,,CA-QC,Montréal,tx,45.49,-73.67,3,1,,,3,ca-ised-tafl,2026-12-28
+ca-vskfv,1670,CJEU,,CA-QC,Gatineau,tx,45.51,-75.69,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-s5w5c,1690,CJLO,,CA-QC,Montréal,tx,45.45,-73.66,1,1,,,3,ca-ised-tafl,2026-12-28
+ca-a0qak,1690,CHTO,,CA-ON,Toronto,tx,43.71,-79.32,6,1,,,3,ca-ised-tafl,2026-12-28

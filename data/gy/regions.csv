@@ -1,0 +1,11 @@
+code,name,name_latin,neighbours,anchors
+GY-BA,Barima-Waini,,GY-CU GY-PM VE-F VE-Y,"8.20,-59.78"
+GY-CU,Cuyuni-Mazaruni,,GY-BA GY-DE GY-PM,"7.27,-58.48"
+GY-DE,Demerara-Mahaica,,GY-CU GY-EB GY-PM GY-UT,"6.88,-58.34"
+GY-EB,East Berbice-Corentyne,,GY-DE GY-ES GY-UT,"6.80,-58.16"
+GY-ES,Essequibo Islands-West Demerara,,GY-EB GY-MA GY-UT,"6.27,-57.54"
+GY-MA,Mahaica-Berbice,,BR-PA GY-ES GY-PT GY-UD GY-UT SR-NI SR-SI,"6.25,-57.52 5.93,-57.15"
+GY-PM,Pomeroon-Supenaam,,BR-RR GY-BA GY-CU GY-DE GY-PT GY-UT VE-F,"6.41,-58.62"
+GY-PT,Potaro-Siparuni,,BR-RR GY-MA GY-PM GY-UD GY-UT,"5.28,-59.15"
+GY-UD,Upper Demerara-Berbice,,BR-PA BR-RR GY-MA GY-PT,"3.37,-59.80"
+GY-UT,Upper Takutu-Upper Essequibo,,GY-DE GY-EB GY-ES GY-MA GY-PM GY-PT,"6.01,-58.31"

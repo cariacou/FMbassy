@@ -1,0 +1,7 @@
+code,name,name_latin,neighbours,anchors
+KW-AH,محافظة الأحمدي,Al Ahmadi,KW-FA,"29.08,48.08 28.64,47.93"
+KW-FA,محافظة الفروانية,Farwaniya,KW-AH KW-MU,"29.28,47.96"
+KW-HA,محافظة حولي,Hawalli,KW-KU KW-MU,"29.33,48.03"
+KW-JA,محافظة الجهراء,Al Jahra,IQ-BA SA-04,"29.34,47.66 30.04,47.72"
+KW-KU,محافظة العاصمة,Capital,KW-HA,"29.37,47.97 29.44,48.27"
+KW-MU,محافظة مبارك الكبير,Mubarak Al-Kabeer,KW-FA KW-HA,"29.26,48.06"

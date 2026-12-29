@@ -1,0 +1,27 @@
+name: Wrong or missing frequency
+description: A station is on another frequency, has another code, is missing or has closed
+title: "Frequency: "
+labels: [data]
+body:
+  - type: input
+    id: country
+    attributes: {label: Country and town, placeholder: "Austria, Graz"}
+    validations: {required: true}
+  - type: input
+    id: station
+    attributes: {label: Station, description: Its name, or its id if you know it, placeholder: Radio Example}
+    validations: {required: true}
+  - type: dropdown
+    id: what
+    attributes:
+      label: What is wrong?
+      options: [Another frequency, A frequency is missing, Another RDS or DAB code, The station is missing, It is no longer on the air, Something else]
+    validations: {required: true}
+  - type: input
+    id: right
+    attributes: {label: What is right?, description: "Frequency, and if you know it the RDS code (PI) or DAB service id", placeholder: "98.7MHz, PI A5E3"}
+    validations: {required: true}
+  - type: input
+    id: proof
+    attributes: {label: Where can we see it?, description: The page of the station or the regulator. Heard it yourself? Then say so, placeholder: "https://"}
+    validations: {required: true}

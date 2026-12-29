@@ -1,0 +1,143 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+br-15tjw,,,,87100,ZYN458,80929,BR-RO,Porto Velho,,,,14.3759,,,,3,br-mcom,2026-12-28
+br-jq0y5,,,,87900,ZYU311,rc1749130,BR-RO,Alto Paraíso,tx,-9.71,-63.32,0.025,,,,3,br-mcom,2026-12-28
+br-5b0ya,,,,87900,ZYN459,rc3671339,BR-RO,Alvorada D'Oeste,tx,-11.34,-62.3,0.025,,,,3,br-mcom,2026-12-28
+br-h8wcx,,,,87900,ZYL989,rc47371,BR-RO,Ariquemes,tx,-9.9,-63.03,0.025,,,,3,br-mcom,2026-12-28
+br-13xpv,,,,87900,ZYU313,rc1781027,BR-RO,Buritis,tx,-10.21,-63.84,0.025,,,,3,br-mcom,2026-12-28
+br-q9f18,,,,87900,ZYW309,rc2553163,BR-RO,Campo Novo de Rondônia,tx,-10.57,-63.62,0.025,,,,3,br-mcom,2026-12-28
+br-gh0t8,,,,87900,ZYT303,rc47375,BR-RO,Chupinguaia,tx,-12.56,-60.91,0.025,,,,3,br-mcom,2026-12-28
+br-df23w,,,,87900,ZYU306,rc1571543,BR-RO,Cujubim,tx,-9.37,-62.58,0.025,,,,3,br-mcom,2026-12-28
+br-g9rnn,,,,87900,ZYL977,rc47378,BR-RO,Espigão D'Oeste,tx,-11.53,-61.02,0.025,,,,3,br-mcom,2026-12-28
+br-2p09x,,,,87900,ZYN457,rc3670563,BR-RO,Guajará-Mirim,tx,-10.8,-65.28,0.025,,,,3,br-mcom,2026-12-28
+br-axpvr,,,,87900,ZYU305,rc1337970,BR-RO,Itapuã do Oeste,tx,-9.19,-63.18,0.025,,,,3,br-mcom,2026-12-28
+br-0g0hn,,,,87900,ZYL983,rc47381,BR-RO,Machadinho D'Oeste,tx,-9.42,-62.01,0.025,,,,3,br-mcom,2026-12-28
+br-t8msf,,,,87900,ZYU302,rc48730,BR-RO,Mirante da Serra,tx,-11.03,-62.67,0.025,,,,3,br-mcom,2026-12-28
+br-9jyt9,,,,87900,ZYW308,rc2508505,BR-RO,Nova Mamoré,tx,-10.41,-65.33,0.025,,,,3,br-mcom,2026-12-28
+br-8wbvw,,,,87900,ZYL982,rc47383,BR-RO,Pimenta Bueno,tx,-11.67,-61.19,0.025,,,,3,br-mcom,2026-12-28
+br-kavf1,,,,87900,ZYL990,rc47385,BR-RO,Presidente Médici,tx,-11.17,-61.91,0.025,,,,3,br-mcom,2026-12-28
+br-5q5yy,,,,87900,ZYU312,rc1765849,BR-RO,Seringueiras,tx,-11.8,-63.03,0.025,,,,3,br-mcom,2026-12-28
+br-x5wxp,,,,87900,ZYL985,rc47388,BR-RO,São Miguel do Guaporé,tx,-11.71,-62.71,0.025,,,,3,br-mcom,2026-12-28
+br-mer8a,,,,87900,ZYU315,rc1798970,BR-RO,Vale do Anari,tx,-9.86,-62.18,0.025,,,,3,br-mcom,2026-12-28
+br-anxw5,,,,87900,ZYW306,rc2357747,BR-RO,Vilhena,tx,-12.72,-60.14,0.025,,,,3,br-mcom,2026-12-28
+br-82bcd,,,,88300,ZYU317,33747,BR-RO,Nova Brasilândia D'Oeste,tx,-11.72,-62.33,0.841,,,,3,br-mcom,2026-12-28
+br-jgzyh,,,,88500,ZYN868,33718,BR-RO,Cabixi,tx,-13.5,-60.55,2.4062,,,,3,br-mcom,2026-12-28
+br-x2gv5,,,,88500,ZYW322,33734,BR-RO,Governador Jorge Teixeira,tx,-10.53,-62.64,1.5143,,,,3,br-mcom,2026-12-28
+br-kvzda,,,,88500,ZYN866,33748,BR-RO,Nova Mamoré,tx,-10.4,-65.33,0.2438,,,,3,br-mcom,2026-12-28
+br-g8trx,,,,88700,ZYW323,60582,BR-RO,Guajará-Mirim,tx,-10.79,-65.33,8.0964,,,,3,br-mcom,2026-12-28
+br-e239f,,,,88700,,33767,BR-RO,Rio Crespo,tx,-9.71,-62.9,0.14,,,,3,br-mcom,2026-12-28
+br-m1qfg,,,,88700,ZYW321,33772,BR-RO,São Francisco do Guaporé,tx,-12.05,-63.57,10.5165,,,,3,br-mcom,2026-12-28
+br-xhh81,,,,88700,ZYW329,33777,BR-RO,Urupá,tx,-11.14,-62.36,0.5867,,,,3,br-mcom,2026-12-28
+br-9qyrg,,,,89100,,33719,BR-RO,Cacaulândia,tx,-10.34,-62.9,0.0385,,,,3,br-mcom,2026-12-28
+br-5afyp,,,,89100,,75820,BR-RO,Ji-Paraná,,,,4.6776,,,,3,br-mcom,2026-12-28
+br-0bn7m,,,,89300,,83491,BR-RO,Machadinho D'Oeste,,,,1.382,,,,3,br-mcom,2026-12-28
+br-f1qxy,,,,89300,,75533,BR-RO,São Francisco do Guaporé,,,,0.0814,,,,3,br-mcom,2026-12-28
+br-q9nfj,,,,89500,,75815,BR-RO,Cacoal,,,,0.6121,,,,3,br-mcom,2026-12-28
+br-xa64z,,,,89700,,75814,BR-RO,Ariquemes,,,,16.2728,,,,3,br-mcom,2026-12-28
+br-h3sa7,,,,89700,ZYW317,60595,BR-RO,Vilhena,tx,-12.74,-60.14,5.0453,,,,3,br-mcom,2026-12-28
+br-6fkce,,,,89900,ZYW331,33726,BR-RO,Cerejeiras,tx,-13.19,-60.81,4.5073,,,,3,br-mcom,2026-12-28
+br-dkq67,,,,89900,ZYL971,33735,BR-RO,Guajará-Mirim,tx,-10.78,-65.34,1.5971,,,,3,br-mcom,2026-12-28
+br-3pat0,,,,89900,ZYN452,60583,BR-RO,Jaru,tx,-10.43,-62.48,0.0702,,,,3,br-mcom,2026-12-28
+br-zsprg,,,,89900,,75821,BR-RO,Machadinho D'Oeste,,,,1.298,,,,3,br-mcom,2026-12-28
+br-k5z9b,,,,90300,ZYD547,33720,BR-RO,Cacoal,tx,-11.44,-61.43,1.652,,,,3,br-mcom,2026-12-28
+br-vncn1,,,,90500,,75819,BR-RO,Jaru,,,,4.9141,,,,3,br-mcom,2026-12-28
+br-sfy85,,,,90500,,80314,BR-RO,Vilhena,,,,3.632,,,,3,br-mcom,2026-12-28
+br-255ta,,,,90700,ZYW335,60578,BR-RO,Ariquemes,tx,-9.91,-63.03,2.0694,,,,3,br-mcom,2026-12-28
+br-yrx77,,,,90700,ZYW327,60585,BR-RO,Ji-Paraná,tx,-10.88,-61.93,16.147,,,,3,br-mcom,2026-12-28
+br-7j136,,,,90700,ZYN867,60588,BR-RO,Pimenta Bueno,tx,-11.67,-61.2,0.5293,,,,3,br-mcom,2026-12-28
+br-039ha,,,,90900,ZYN865,33730,BR-RO,Corumbiara,tx,-12.96,-60.89,7.1907,,,,3,br-mcom,2026-12-28
+br-cdr75,,,,91100,ZYL996,33738,BR-RO,Jaru,tx,-10.44,-62.47,0.1949,,,,3,br-mcom,2026-12-28
+br-b624g,,,,91100,ZYW305,33750,BR-RO,Novo Horizonte do Oeste,tx,-11.72,-62,3.9844,,,,3,br-mcom,2026-12-28
+br-rzb84,,,,91300,ZYW315,60581,BR-RO,Espigão D'Oeste,tx,-11.53,-61.01,11.9089,,,,3,br-mcom,2026-12-28
+br-8aqnz,,,,91300,ZYL999,33781,BR-RO,Vilhena,tx,-12.74,-60.15,0.4389,,,,3,br-mcom,2026-12-28
+br-bx5z3,,,,91500,ZYL974,33751,BR-RO,Ouro Preto do Oeste,tx,-10.72,-62.24,8.3528,,,,3,br-mcom,2026-12-28
+br-hdtax,,,,91500,ZYW330,60590,BR-RO,Porto Velho,tx,-8.76,-63.9,17.0805,,,,3,br-mcom,2026-12-28
+br-ejwrr,,,,91900,ZYL975,33763,BR-RO,Presidente Médici,tx,-11.17,-61.91,1.6357,,,,3,br-mcom,2026-12-28
+br-339ag,,,,91900,,75535,BR-RO,Vilhena,,,,2.5489,,,,3,br-mcom,2026-12-28
+br-dfb8q,,,,92300,ZYD544,33715,BR-RO,Ariquemes,tx,-9.9,-63.03,4.203,,,,3,br-mcom,2026-12-28
+br-mh6wj,,,,92300,ZYW314,33770,BR-RO,Santa Luzia D'Oeste,tx,-11.9,-61.78,28.7185,,,,3,br-mcom,2026-12-28
+br-frhdg,,,,92500,,75775,BR-RO,Vilhena,,,,1.4973,,,,3,br-mcom,2026-12-28
+br-q3fkq,,,,92700,ZYL991,33764,BR-RO,Presidente Médici,tx,-11.18,-61.89,3.1328,,,,3,br-mcom,2026-12-28
+br-t9g75,,,,92900,,75478,BR-RO,Ariquemes,,,,1.5945,,,,3,br-mcom,2026-12-28
+br-2c993,,,,93100,ZYL970,33768,BR-RO,Rolim de Moura,tx,-11.68,-61.73,6.4639,,,,3,br-mcom,2026-12-28
+br-7361a,,,,93300,ZYD541,33756,BR-RO,Porto Velho,tx,-8.75,-63.92,12.6014,,,,3,br-mcom,2026-12-28
+br-mvyrc,,,,93500,ZYN454,60587,BR-RO,Ouro Preto do Oeste,tx,-10.72,-62.26,0.4601,,,,3,br-mcom,2026-12-28
+br-55xpa,,,,93500,ZYD546,33754,BR-RO,Pimenta Bueno,tx,-11.67,-61.18,,,,,3,br-mcom,2026-12-28
+br-5rd0k,,,,93700,ZYL995,33736,BR-RO,Guajará-Mirim,tx,-10.78,-65.33,7.0021,,,,3,br-mcom,2026-12-28
+br-6ex7y,,,,93700,ZYD543,33741,BR-RO,Ji-Paraná,tx,-10.91,-61.93,3.7728,,,,3,br-mcom,2026-12-28
+br-10awb,,,,94100,ZYD545,33729,BR-RO,Colorado do Oeste,tx,-13.11,-60.54,1.5781,,,,3,br-mcom,2026-12-28
+br-6s023,,,,94100,ZYD549,33739,BR-RO,Jaru,tx,-10.44,-62.49,3.6503,,,,3,br-mcom,2026-12-28
+br-pt4wq,,,,94100,ZYD548,33757,BR-RO,Porto Velho,tx,-8.78,-63.87,11.4671,,,,3,br-mcom,2026-12-28
+br-cn49b,,,,94500,ZYL998,33769,BR-RO,Rolim de Moura,tx,-11.71,-61.79,11.1316,,,,3,br-mcom,2026-12-28
+br-wkkpa,,,,94900,ZYL973,33740,BR-RO,Jaru,tx,-10.44,-62.48,5.1894,,,,3,br-mcom,2026-12-28
+br-m0f3t,,,,94900,ZYU319,33780,BR-RO,Vilhena,tx,-12.72,-60.13,6.2054,,,,3,br-mcom,2026-12-28
+br-z9zw2,,,,95100,ZYL972,33723,BR-RO,Candeias do Jamari,tx,-8.79,-63.7,16.3832,,,,3,br-mcom,2026-12-28
+br-jtrej,,,,95300,,80588,BR-RO,Ariquemes,,,,9.1059,,,,3,br-mcom,2026-12-28
+br-f9xcy,,,,95300,,33745,BR-RO,Mirante da Serra,tx,-10.98,-62.65,,,,,3,br-mcom,2026-12-28
+br-ageeg,,,,95700,ZYW336,33742,BR-RO,Ji-Paraná,tx,-10.88,-61.94,3.7063,,,,3,br-mcom,2026-12-28
+br-z8464,,,,95900,,83499,BR-RO,São Miguel do Guaporé,,,,1.6266,,,,3,br-mcom,2026-12-28
+br-cj9rh,,,,96500,ZYW325,33721,BR-RO,Cacoal,tx,-11.44,-61.45,0.2105,,,,3,br-mcom,2026-12-28
+br-mh7tw,,,,96900,ZYU318,33733,BR-RO,Espigão D'Oeste,tx,-11.53,-61.01,9.8096,,,,3,br-mcom,2026-12-28
+br-gyecb,,,,96900,ZYD542,33758,BR-RO,Porto Velho,tx,-8.75,-63.92,43.1922,,,,3,br-mcom,2026-12-28
+br-1n3pk,,,,97300,ZYW319,60584,BR-RO,Ji-Paraná,tx,-10.88,-61.93,4.5706,,,,3,br-mcom,2026-12-28
+br-d1jt0,,,,97500,,80312,BR-RO,Cacoal,,,,4.7405,,,,3,br-mcom,2026-12-28
+br-s2e1m,,,,97900,ZYW337,33711,BR-RO,Alta Floresta D Oeste,tx,-11.94,-61.91,0.1356,,,,3,br-mcom,2026-12-28
+br-cdek5,,,,97900,,83490,BR-RO,Ji-Paraná,,,,3.9282,,,,3,br-mcom,2026-12-28
+br-d3ez4,,,,97900,ZYL997,33743,BR-RO,Machadinho D'Oeste,tx,-9.43,-62.01,7.7883,,,,3,br-mcom,2026-12-28
+br-63j9y,,,,98100,,83487,BR-RO,Guajará-Mirim,,,,9.611,,,,3,br-mcom,2026-12-28
+br-6x9aj,,,,98100,ZYD540,33759,BR-RO,Porto Velho,tx,-8.75,-63.82,14.3932,,,,3,br-mcom,2026-12-28
+br-fyzqz,,,,98300,ZYU316,33714,BR-RO,Alvorada D'Oeste,tx,-11.35,-62.28,13.041,,,,3,br-mcom,2026-12-28
+br-atk6q,,,,98900,,83498,BR-RO,São Francisco do Guaporé,,,,0.6194,,,,3,br-mcom,2026-12-28
+br-syt6y,,,,99100,ZYW301,33765,BR-RO,Presidente Médici,tx,-11.17,-61.91,25.8483,,,,3,br-mcom,2026-12-28
+br-wv50k,,,,99300,ZYN863,60616,BR-RO,Cacoal,tx,-11.43,-61.46,4.7273,,,,3,br-mcom,2026-12-28
+br-3626t,,,,99500,,80586,BR-RO,Ariquemes,,,,9.8655,,,,3,br-mcom,2026-12-28
+br-ewwd4,,,,99500,ZYW332,33731,BR-RO,Costa Marques,tx,-12.45,-64.23,0.2256,,,,3,br-mcom,2026-12-28
+br-9y952,,,,99700,ZYW303,33773,BR-RO,São Miguel do Guaporé,tx,-11.69,-62.72,7.2689,,,,3,br-mcom,2026-12-28
+br-yhjkm,,,,99900,ZYW300,33713,BR-RO,Alto Paraíso,tx,-9.74,-63.32,0.6,,,,3,br-mcom,2026-12-28
+br-sc0kr,,,,99900,,75825,BR-RO,Rolim de Moura,,,,7.8793,,,,3,br-mcom,2026-12-28
+br-sab9t,,,,100700,ZYW333,33752,BR-RO,Ouro Preto do Oeste,tx,-10.75,-62.22,0.2265,,,,3,br-mcom,2026-12-28
+br-y7y3r,,,,100900,ZYW328,33728,BR-RO,Colorado do Oeste,tx,-13.12,-60.54,25.2744,,,,3,br-mcom,2026-12-28
+br-vk050,,,,100900,ZYW326,60594,BR-RO,Rolim de Moura,tx,-11.73,-61.77,1.4094,,,,3,br-mcom,2026-12-28
+br-73wj2,,,,101500,,75532,BR-RO,Rolim de Moura,,,,26.6498,,,,3,br-mcom,2026-12-28
+br-2d63f,,,,101700,ZYW316,60586,BR-RO,Ji-Paraná,tx,-10.87,-61.93,7.4566,,,,3,br-mcom,2026-12-28
+br-r0qbc,,,,101900,ZYW318,60591,BR-RO,Porto Velho,tx,-8.76,-63.9,6.9115,,,,3,br-mcom,2026-12-28
+br-2we6h,,,,102500,ZYN869,60592,BR-RO,Porto Velho,tx,-8.76,-63.9,16.1946,,,,3,br-mcom,2026-12-28
+br-0yrhj,,,,102700,ZYN450,60589,BR-RO,Pimenta Bueno,tx,-11.67,-61.2,1.6804,,,,3,br-mcom,2026-12-28
+br-7g3mq,,,,103100,ZYW320,60593,BR-RO,Porto Velho,tx,-8.76,-63.9,15.9298,,,,3,br-mcom,2026-12-28
+br-tksry,,,,103700,ZYW334,33760,BR-RO,Porto Velho,tx,-8.76,-63.9,11.3149,,,,3,br-mcom,2026-12-28
+br-xt8by,,,,103900,ZYW324,33716,BR-RO,Ariquemes,tx,-9.91,-63.04,5.3394,,,,3,br-mcom,2026-12-28
+br-tzx1e,,,,104500,ZYL992,33761,BR-RO,Porto Velho,tx,-8.75,-63.82,20.8046,,,,3,br-mcom,2026-12-28
+br-g8fgg,,,,104900,ZYL986,rc47370,BR-RO,Alta Floresta D'Oeste,tx,-11.93,-61.99,0.025,,,,3,br-mcom,2026-12-28
+br-83h2z,,,,104900,ZYW302,rc1876607,BR-RO,Alto Alegre dos Parecis,tx,-12.14,-61.86,0.025,,,,3,br-mcom,2026-12-28
+br-f71wj,,,,104900,ZYU300,rc47372,BR-RO,Cabixi,tx,-13.5,-60.55,0.025,,,,3,br-mcom,2026-12-28
+br-w27t9,,,,104900,ZYL979,rc47373,BR-RO,Cacoal,tx,-11.44,-61.44,0.025,,,,3,br-mcom,2026-12-28
+br-qrhv3,,,,104900,ZYU310,rc1611685,BR-RO,Castanheiras,tx,-11.43,-61.95,0.025,,,,3,br-mcom,2026-12-28
+br-vrz9b,,,,104900,ZYW311,rc2592775,BR-RO,Cerejeiras,tx,-13.19,-60.83,0.025,,,,3,br-mcom,2026-12-28
+br-t2zxy,,,,104900,ZYL988,rc47377,BR-RO,Corumbiara,tx,-13,-60.94,0.025,,,,3,br-mcom,2026-12-28
+br-8p6cb,,,,104900,ZYU314,rc1791625,BR-RO,Ji-Paraná,tx,-10.86,-61.98,0.025,,,,3,br-mcom,2026-12-28
+br-g8ec0,,,,104900,ZYL993,rc47380,BR-RO,Ji-Paraná,tx,-10.89,-61.93,0.025,,,,3,br-mcom,2026-12-28
+br-df4kz,,,,104900,ZYN460,rc3671342,BR-RO,Nova Brasilândia D'Oeste,tx,-11.73,-62.32,0.025,,,,3,br-mcom,2026-12-28
+br-b9626,,,,104900,ZYU309,rc1601583,BR-RO,Nova União,tx,-10.9,-62.56,0.025,,,,3,br-mcom,2026-12-28
+br-864s9,,,,104900,ZYL981,rc47382,BR-RO,Ouro Preto do Oeste,tx,-10.71,-62.26,0.025,,,,3,br-mcom,2026-12-28
+br-czy4e,,,,104900,ZYW310,rc2602034,BR-RO,Rolim de Moura,tx,-11.72,-61.56,0.025,,,,3,br-mcom,2026-12-28
+br-fdwhr,,,,104900,ZYW312,rc2780036,BR-RO,Rolim de Moura,tx,-11.74,-61.78,0.025,,,,3,br-mcom,2026-12-28
+br-w1f09,,,,104900,ZYL976,rc47386,BR-RO,Rolim de Moura,tx,-11.81,-61.79,0.025,,,,3,br-mcom,2026-12-28
+br-1p1mv,,,,104900,ZYU301,rc47387,BR-RO,Santa Luzia D'Oeste,tx,-11.91,-61.8,0.025,,,,3,br-mcom,2026-12-28
+br-j32fd,,,,104900,ZYU303,rc1074181,BR-RO,São Felipe D'Oeste,tx,-11.91,-61.51,0.025,,,,3,br-mcom,2026-12-28
+br-n7ep3,,,,104900,ZYU307,rc1596692,BR-RO,Urupá,tx,-11.13,-62.37,0.025,,,,3,br-mcom,2026-12-28
+br-tcfx1,,,,104900,ZYU308,rc1596683,BR-RO,Vale do Paraíso,tx,-10.43,-62.13,0.025,,,,3,br-mcom,2026-12-28
+br-y5gww,,,,104900,ZYN864,60596,BR-RO,Vilhena,tx,-12.74,-60.14,0.1085,,,,3,br-mcom,2026-12-28
+br-ka8zd,,,,105900,ZYL987,rc47376,BR-RO,Colorado do Oeste,tx,-13.1,-60.52,0.025,,,,3,br-mcom,2026-12-28
+br-n87tm,,,,105900,ZYN453,rc3663114,BR-RO,Colorado do Oeste,tx,-13.13,-60.51,0.025,,,,3,br-mcom,2026-12-28
+br-ek3jf,,,,105900,ZYL984,rc47379,BR-RO,Jaru,tx,-10.43,-62.47,0.025,,,,3,br-mcom,2026-12-28
+br-en84e,,,,105900,ZYW338,rc3632950,BR-RO,Jaru,tx,-10.85,-62.79,0.025,,,,3,br-mcom,2026-12-28
+br-axsvw,,,,105900,ZYL978,rc47384,BR-RO,Porto Velho,tx,-8.75,-63.89,0.025,,,,3,br-mcom,2026-12-28
+br-cs845,,,,105900,ZYW307,rc2398759,BR-RO,Porto Velho,tx,-9.77,-66.36,0.025,,,,3,br-mcom,2026-12-28
+br-jmt6z,,,,105900,ZYN455,rc3668098,BR-RO,Porto Velho,tx,-8.78,-63.82,0.025,,,,3,br-mcom,2026-12-28
+br-jzy9t,,,,105900,ZYU304,rc1244578,BR-RO,Porto Velho,tx,-8.8,-63.89,0.025,,,,3,br-mcom,2026-12-28
+br-n26g3,,,,105900,ZYW304,rc1963985,BR-RO,Porto Velho,tx,-8.8,-63.76,0.025,,,,3,br-mcom,2026-12-28
+br-pnkf8,,,,105900,ZYN451,rc3660146,BR-RO,Porto Velho,tx,-8.73,-63.81,0.025,,,,3,br-mcom,2026-12-28
+br-v1dsh,,,,105900,ZYN456,rc3668192,BR-RO,Porto Velho,tx,-9.72,-64.53,0.025,,,,3,br-mcom,2026-12-28
+br-qtc71,,,,106100,ZYW339,60617,BR-RO,Cacoal,tx,-11.43,-61.46,0.6124,,,,3,br-mcom,2026-12-28
+br-g5jj9,,,,106300,ZYL980,rc47374,BR-RO,Candeias do Jamari,tx,-8.8,-63.69,0.025,,,,3,br-mcom,2026-12-28
+br-40kz4,,,,107900,,75479,BR-RO,Cacoal,,,,8.8532,,,,3,br-mcom,2026-12-28
+br-kzc5p,,,,107900,ZYW313,33762,BR-RO,Porto Velho,tx,-8.78,-63.84,11.6169,,,,3,br-mcom,2026-12-28

@@ -1,0 +1,21 @@
+code: PY
+name: Paraguay
+rds: partial
+fm_total: 541
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.conatel.gov.py/wp-content/uploads/2026/08/RNST-Sonora-de-Pequena-y-Mediana-Cobertura-08.2026.pdf
+fm_total_note: 306 community stations in the regulator's register of August 2026, 231 commercial ones in that of August 2020 (the newest found), and 4 that only their own pages name
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 10
+fm_level: complete
+fm_as_of: 2025-01-15
+fm_basis: CONATEL registers of commercial (2020) and community (2026) FM
+am_level: most
+am_as_of: 2025-01-15
+am_basis: CONATEL register of AM, 15 January 2025
+dab_level: none
+notes: The regulator's registers: commercial FM of August 2020, community FM of August 2026, AM of January 2025. FM names may have changed since.

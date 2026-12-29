@@ -1,0 +1,5 @@
+id,kind,name,lang,name_latin,network,regional,website,wikidata,since,until,replaced_by,genre,languages,owner,area,conf,src,seen
+gb-00001,station,Radio One,en,,,,,,,,,,,,,3,x-test,2026-12-01
+gb-00002,station,Radio Two,en,,,,,,,,,,,,,3,x-test,2026-12-01
+gb-00003,station,Rumour FM,en,,,,,,,,,,,,,1,x-test,2026-12-01
+gb-00004,station,Radio One North,en,,gb-00001,,,,,,,,,,,3,x-test,2026-12-01

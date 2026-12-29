@@ -1,0 +1,11 @@
+id: jp-geolonia
+title: Geolonia 住所データ (Japanese addresses)
+publisher: Geolonia
+url: https://geolonia.github.io/japanese-addresses/
+kind: open-data
+licence: CC-BY-4.0
+attribution: Geolonia 住所データ (CC BY 4.0), from 国土交通省位置参照情報 and 日本郵便 postal codes
+terms: CC BY 4.0. Only used for the position of each municipality (the middle of its quarters).
+redistribute: yes
+fetched: 2026-12-28
+obtained: program

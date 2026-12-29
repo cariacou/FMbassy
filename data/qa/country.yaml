@@ -1,0 +1,11 @@
+code: QA
+name: Qatar
+rds: partial
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: some
+am_level: none
+dab_level: none
+notes: Two stations only, whose listing in Radio-Browser carries the frequency; the one list that was found is under all rights reserved and was taken out. RDS is not settled. WorldDAB (September 2023): one regular DAB+ multiplex with 10 services, all simulcast on FM, 100% of the population; no source names block, ids or services.

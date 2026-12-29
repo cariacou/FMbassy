@@ -1,0 +1,11 @@
+id: jp-musen
+title: 無線局等情報検索 (licence search, broadcasting stations)
+publisher: 総務省 電波利用ポータル (Radio Use Portal of the Ministry of Internal Affairs and Communications)
+url: https://www.tele.soumu.go.jp/j/musen/webapi/
+kind: regulator
+licence: LicenseRef-PDL-1.0
+attribution: 出典：総務省電波利用ポータル（https://www.tele.soumu.go.jp/）。「無線局等情報検索」（総務省電波利用ポータル）（https://www.tele.soumu.go.jp/j/musen/webapi/）を加工して FMbassy が作成。このサービスは、総務省 電波利用ポータルのWeb-API 機能を利用して取得した情報をもとに作成しているが、サービスの内容は総務省によって保証されたものではない
+terms: Public Data License 1.0, compatible with CC BY 4.0 (1.7), commercial use allowed. Show the whole credit: the source, that FMbassy edited the data, and the sentence article 3 of the Web API terms asks of every service built on it. Never present it as the ministry's unedited data. Saved by hand: the host refuses programs.
+redistribute: yes
+fetched: 2026-12-28
+obtained: hand

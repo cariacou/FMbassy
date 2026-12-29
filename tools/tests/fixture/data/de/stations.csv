@@ -1,0 +1,13 @@
+id,kind,name,lang,name_latin,network,regional,website,wikidata,since,until,replaced_by,genre,languages,owner,area,conf,src,seen
+de-00001,network,Netz Eins,de,,,1,,,,,,,,,,3,x-test,2026-12-01
+de-00002,station,Netz Eins Nord,de,,de-00001,,,,,,,,,,,3,x-test,2026-12-01
+de-00003,station,Netz Eins Süd,de,,de-00001,,,,,,,,,,,3,x-test,2026-12-01
+de-00004,station,Lokalfunk A,de,,,,,,,,,,,,,3,x-test,2026-12-01
+de-00005,station,Lokalfunk B,de,,,,,,,,,,,,,3,x-test,2026-12-01
+de-00006,station,Alt,de,,,,,,,,,,,,,3,x-test,2026-12-01
+de-00007,station,Doppel A,de,,,,,,,,,,,,,3,x-test,2026-12-01
+de-00008,station,Doppel B,de,,,,,,,,,,,,,3,x-test,2026-12-01
+de-00009,network,Netz Zwei,de,,,1,,,,,,,,,,3,x-test,2026-12-01
+de-0000a,station,Netz Zwei West,de,,de-00009,,,,,,,,,,,3,x-test,2026-12-01
+de-0000b,network,Netz Drei,de,,,1,,,,,,,,,,3,x-test,2026-12-01
+de-0000c,station,Netz Drei Ost,de,,de-0000b,,,,,,,,,,,3,x-test,2026-12-01

@@ -1,0 +1,21 @@
+code: PL
+name: Poland
+rds: yes
+fm_total: 1154
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://bip.uke.gov.pl/pozwolenia-radiowe/
+fm_total_note: FM permits in force in the regulator's list, counted there; temporary ones left out
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: Every FM permit in force in UKE's list of 2026-12-13, temporary ones left out
+am_level: complete
+am_as_of: 2026-12-28
+am_basis: UKE's medium and long wave permits of 2026-12-13
+dab_level: none
+notes: The table has no PI. Its DAB permits name only the multiplex, no services. Names are the permits' own, cleaned; a station may use a newer brand on the air.

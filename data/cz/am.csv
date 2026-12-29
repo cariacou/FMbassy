@@ -1,0 +1,5 @@
+station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+cz-j7yxq,792,,,CZ-52,Hradec Kralove,tx,50.23,15.74,5.011,,,,3,cz-ctu,2026-12-28
+cz-hedpk,954,,,CZ-31,Ceske Budejovice,tx,48.99,14.49,5.011,,,,3,cz-ctu,2026-12-28
+cz-95yhj,981,,,CZ-20,Libeznice,tx,50.19,14.48,10,,,,3,cz-ctu,2026-12-28
+cz-j7yxq,1260,,,CZ-20,Libeznice,tx,50.19,14.48,10,,,,3,cz-ctu,2026-12-28

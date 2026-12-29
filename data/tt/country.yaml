@@ -1,0 +1,19 @@
+code: TT
+name: Trinidad and Tobago
+rds: partial
+fm_total: 37
+fm_total_unit: transmitters
+fm_total_year: 2025
+fm_total_kind: official
+fm_total_source: https://tatt.org.tt/wp-content/uploads/2025/04/Concessions-Granted-at-31st-March-2025-FOR-PUBLICATION-Final.pdf
+fm_total_note: FM concessions of the regulator's list of 31 March 2025, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 10
+fm_level: complete
+fm_as_of: 2025-03-31
+fm_basis: TATT concessions of 31 March 2025 joined with Wikipedia
+am_level: some
+dab_level: none
+notes: The regulator's concessions give company and frequency; the names come from Wikipedia and Radio-Browser.

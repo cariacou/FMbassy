@@ -1,0 +1,5 @@
+code,name,name_latin,neighbours,anchors
+SL-E,Eastern,,GN-FA GN-GU LR-CM LR-LO SL-N SL-S,"7.88,-11.19 8.64,-10.97 7.99,-10.95 8.28,-10.57 8.19,-11.13 8.35,-11.33"
+SL-N,Northern,,GN-DB GN-FA GN-FO GN-GU GN-KD GN-MM SL-E SL-S SL-W,"8.89,-12.04 8.77,-12.79 8.68,-12.53 9.59,-11.55 8.47,-12.21 9.13,-12.92 9.50,-12.24 9.40,-12.66"
+SL-S,Southern,,LR-CM SL-E SL-N SL-W,"7.96,-11.74 8.23,-12.02 7.56,-11.69 7.53,-12.51 7.60,-12.17 8.16,-12.43 7.25,-11.53"
+SL-W,Western,,SL-N SL-S,"8.49,-13.24"

@@ -1,0 +1,19 @@
+code: GH
+name: Ghana
+rds: partial
+fm_total: 571
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://nca.org.gh/wp-content/uploads/2026/08/Q2-2026-FM-DATA-1.pdf
+fm_total_note: Stations in operation by the regulator's own summary, second quarter of 2026; 793 are authorised
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: major
+fm_as_of: 2026-12-28
+fm_basis: NCA list of authorised FM stations, Q2 2026
+am_level: none
+dab_level: none
+notes: The regulator's list of June 2026: stations marked ON AIR and named there; those it lists by company only are left out. RDS is in use, no list of codes found.

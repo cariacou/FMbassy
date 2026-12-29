@@ -1,0 +1,1397 @@
+ecc,eid,mux,block,region,site,site_kind,lat,lon,erp_kw,tii,since,until,conf,src,seen
+E1,C181,,11D,GB-ABC,ARMAGH,tx,54.34,-6.63,5,19 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HRY,Alexandra Palace,tx,51.59,-0.13,2,0B 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-STS,Alsagers Bank,tx,53.03,-2.28,2,35 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-GWN,Arfon,tx,53.02,-4.27,1.857,05 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BKM,Aylesbury ATE,tx,51.82,-0.81,0.03,16 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-TOB,BRIXHAM,tx,50.40,-3.52,0.03,0E 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WOR,BROMSGROVE,tx,52.36,-2.08,1.466,1C 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WSM,BT Tower,tx,51.52,-0.14,0.8,08 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-AND,Bangor,tx,54.66,-5.68,0.024,19 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HAM,Basingstoke,tx,51.23,-1.08,1,03 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BAS,Bath,tx,51.39,-2.33,0.9772,23 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-TOB,Beacon Hill North,tx,50.45,-3.61,2.893,0E 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LDS,Beecroft Hill,tx,53.81,-1.64,0.9772,3A 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LIN,Belmont,tx,53.34,-0.17,4.456,32 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ESS,Benfleet,tx,51.55,0.58,0.08912,06 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NYK,Bilsdale,tx,54.36,-1.15,5,3B 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DOR,Bincombe Hill,tx,50.66,-2.44,1.564,0D 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BPL,Blackpool - Princess Street,tx,53.81,-3.05,0.03631,2C 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CGN,Blaenplwyf,tx,52.36,-4.10,1.4,28 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KEN,Bluebell Hill (TV),tx,51.32,0.52,8.2,01 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WIL,Blunsdon DAB,tx,51.61,-1.79,3.981,1A 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SFK,Blythburgh Water Tower,tx,52.31,1.60,0.1,31 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LIN,Boston Wyberton,tx,52.96,-0.02,0.03,32 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-MIK,Bow Brickhill,tx,52.00,-0.67,2.371,16 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HRT,Brookmans Park,tx,51.73,-0.18,1.29,0B 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-FMO,Brougher Mountain,tx,54.42,-7.46,3.2,19 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ERY,Buckton Barn,tx,54.12,-0.22,1.2,2F 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WSX,Burton Down,tx,50.91,-0.63,0.1266,0A 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BKM,CHEPPING WYCOMBE,tx,51.61,-0.73,0.6,03 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BKM,CHESHAM,tx,51.70,-0.62,0.1,16 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NFK,Caister Ormesby Road,tx,52.66,1.72,0.025,33 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CMA,Caldbeck,tx,54.77,-3.09,2.782,07 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NMD,Camlough,tx,54.16,-6.39,3,19 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CON,Caradon Hill,tx,50.51,-4.44,2,04 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CMN,Carmel,tx,51.82,-4.07,1,27 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ANN,Carnmoney Hill,tx,54.68,-5.93,1,19 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SRY,Caterham Old Park Wood,tx,51.26,-0.09,0.14,08 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KEN,Chartham,tx,51.27,1.01,0.4,01 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DBY,Chesterfield,tx,53.28,-1.43,1,2D 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CAM,Cheveley,tx,52.21,0.46,0.1,15 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-IOW,Chillerton Down,tx,50.65,-1.33,5,02 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NWP,Christchurch,tx,51.60,-2.94,2,24 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-GLS,Churchdown Hill,tx,51.87,-2.18,3.06,1B 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-GLS,Cirencester UHF,tx,51.75,-1.99,0.035,1B 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ESS,Clacton,tx,51.80,1.16,0.012,06 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NTT,Clarborough,tx,53.35,-0.89,0.07,2D 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SOM,Coker Hill,tx,50.92,-2.70,2,21 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ESS,Colchester,tx,51.92,0.93,0.4437,06 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BEN,Colindale House,tx,51.58,-0.25,0.3,08 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BRC,Coppid Beech,tx,51.41,-0.80,0.4886,03 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LEC,Copt Oak,tx,52.71,-1.29,1.5,41 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-COV,Coventry - Samuel Vale House,tx,52.41,-1.51,0.5,18 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HAM,Crabwood Farm,tx,51.06,-1.36,0.6,02 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BRY,Crystal Palace,tx,51.42,-0.07,6.16,0B 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ESS,Danbury,tx,51.72,0.58,2,06 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.00001,,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BBD,Darwen,tx,53.70,-2.44,0.02818,2C 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WNH,Daventry,tx,52.25,-1.14,9.263,17 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BFS,Divis A,tx,54.61,-6.01,9.55,19 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DNC,Doncaster - Shaftesbury House,tx,53.53,-1.09,0.022,2D 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KEN,Dover,tx,51.11,1.25,1.445,01 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NFK,Downham Market ESS,tx,52.61,0.37,0.0337,33 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BST,Dundry East,tx,51.39,-2.63,2,23 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KEN,Dunkirk,tx,51.29,0.98,2,01 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DUR,Durham,tx,54.78,-1.59,0.03,34 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CAM,ELY WT,tx,52.41,0.28,0.04,15 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ESX,Eastbourne DAB Cavendish Hotel,tx,50.76,0.29,1,0A 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-RCT,Eglwysilan,tx,51.61,-3.30,0.6,24 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KIR,Emley Moor,tx,53.61,-1.66,6.026,2E 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SRY,Esher TE,tx,51.36,-0.35,0.3,08 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DEV,Exeter (St Thomas),tx,50.72,-3.56,3.75,0E 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KEN,FAVERSHAM,tx,51.31,0.87,0.6918,01 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NET,Fenham,tx,54.98,-1.66,1.4,34 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NTT,Fishpond Hill,tx,53.14,-1.23,1,30 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-POR,Fort Widley,tx,50.85,-1.07,0.5,02 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HAM,Freeth Allotments,tx,50.88,-1.28,0.03,02 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NFK,GREAT YARMOUTH,tx,52.60,1.72,0.4,33 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CON,GULVAL,tx,50.13,-5.53,0.013,04 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DBY,Glossop,tx,53.46,-1.96,0.05012,2B 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NFK,Great Massingham,tx,52.77,0.65,1.25,33 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SRY,Guildford,tx,51.23,-0.61,4.886,0C 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HAM,Hannington,tx,51.31,-1.24,5,03 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ESS,Harlow - Rye Hill,tx,51.74,0.10,0.25,06 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HRT,Harrow Weald,tx,51.62,-0.36,0.3,08 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ESX,Hastings,tx,50.86,0.57,1,0A 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-PEM,Haverfordwest,tx,51.90,-4.87,1,28 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NFK,Heacham Bottom Farm,tx,52.89,0.50,0.06,33 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WOR,Headless Cross GSC,tx,52.29,-1.95,0.011,13 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ESX,Heathfield,tx,50.98,0.23,2.2,0A 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-OXF,Hemdean,tx,51.48,-0.98,1,03 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HRT,Hemel Hempstead (Pimlico),tx,51.73,-0.43,3.127,16 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SND,Hendon,tx,54.89,-1.36,0.7943,34 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ERY,High Hunsley,tx,53.80,-0.57,2,2F 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DEV,Holcombe Down,tx,50.57,-3.51,0.5,0E 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KIR,Holme Moss,tx,53.53,-1.86,4.68,3A 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WSX,Horsham TE,tx,51.06,-0.32,0.025,0A 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LEC,Houghton-on-the-Hill,tx,52.63,-1.00,1.2,41 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SRY,Hungry Hill,tx,51.23,-0.82,1,0C 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DEV,Huntshaw Cross,tx,50.98,-4.10,4.55,0E 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BRD,Idle,tx,53.83,-1.75,1,2E 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BRD,Keighley,tx,53.90,-1.90,3,3A 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CMA,Kendal,tx,54.31,-2.71,2.9,07 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NET,Kenton TE,tx,55.00,-1.67,0.01,34 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WOR,Kidderminster,tx,52.36,-2.28,0.087,1C 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SWA,Kilvey Hill,tx,51.63,-3.92,1,27 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LAN,Lancaster,tx,54.09,-2.78,1.954,2C 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-GLS,Lark Stoke,tx,52.08,-1.73,3.236,18 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SRY,Leatherhead Stoke dAbernon,tx,51.32,-0.37,1.5,08 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LCE,Leicester Cardinal,tx,52.64,-1.13,0.03,41 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HRT,Letchworth,tx,51.98,-0.20,0.025,16 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CCG,Limavady,tx,55.11,-6.89,6.3,19 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LIN,Lincoln Clayton Road,tx,53.21,-0.55,0.06,32 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-AGY,Llanddona,tx,53.31,-4.13,0.9772,05 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DRS,Londonderry,tx,55.00,-7.37,6.2,19 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CAM,Madingley,tx,52.22,0.04,1,15 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WNM,Maidenhead Hyde Farm,tx,51.55,-0.78,0.025,03 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WIL,Malmesbury WT,tx,51.59,-2.09,0.02,1A 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-MAN,Manchester - City Tower,tx,53.48,-2.24,0.5,2B 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ESS,Manningtree,tx,51.92,1.09,1,06 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NTT,Mapperley Ridge,tx,52.98,-1.13,1,30 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SHR,Market Drayton,tx,52.91,-2.49,0.03388,37 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WIL,Marlborough,tx,51.42,-1.70,0.2,1A 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SOM,Mendip,tx,51.24,-2.63,4.886,23 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SFK,Mendlesham,tx,52.23,1.11,1,31 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WSX,Midhurst,tx,51.02,-0.70,1.8,0A 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-FLN,Moel y Parc,tx,53.22,-3.31,9.5,29 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CMA,Morecambe Bay,tx,54.20,-3.17,2.8,07 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LDS,Morley,tx,53.74,-1.57,1,3A 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HRT,Mount Vernon,tx,51.62,-0.45,0.1,0B 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-AND,NEWTOWNARDS,tx,54.59,-5.68,0.015,19 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NTT,NOTTINGHAM,tx,52.99,-1.25,0.03,30 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WIL,Naish Hill,tx,51.42,-2.08,1.91,1D 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NET,Newcastle upon Tyne - Cale Cross House,tx,54.97,-1.61,0.025,34 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ESX,Newhaven,tx,50.79,0.04,0.9772,0A 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DOR,Nine Barrow Down,tx,50.63,-1.99,1,0D 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DEV,North Hessary Tor,tx,50.55,-4.01,3.2,22 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HAM,Odiham,tx,51.24,-0.95,1,0C 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NYK,Olivers Mount,tx,54.27,-0.40,2,2E 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SFK,Oulton,tx,52.49,1.72,0.5012,33 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-OXF,Oxford,tx,51.79,-1.18,7.401,12 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LAN,Pendle Forest,tx,53.84,-2.27,2.029,2C 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CMA,Penrith - Beacon Hill,tx,54.67,-2.73,2,07 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CAM,Peterborough,tx,52.51,-0.34,4.886,1E 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HRT,Pin Green,tx,51.92,-0.18,0.06,16 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-PLY,Plympton,tx,50.38,-4.07,1.954,22 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DUR,Pontop Pike,tx,54.87,-1.77,6.016,34 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-PEM,Presely,tx,51.94,-4.66,1.698,28 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SGC,Pur Down,tx,51.49,-2.56,1,23 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SFK,Puttocks Hill,tx,52.29,0.78,1.8,31 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CON,Redruth,tx,50.21,-5.24,1.29,04 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SRY,Reigate,tx,51.25,-0.20,0.955,0B 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-RIC,Richmond Hill,tx,51.45,-0.30,0.3,08 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HEF,Ridge Hill,tx,52.00,-2.54,5,1C 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DEV,SIDMOUTH,tx,50.68,-3.22,0.0302,0E 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SGC,SISTON,tx,51.47,-2.48,0.02,23 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ESX,ST MARKS VP,tx,51.11,0.26,0.02,01 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SFK,SUDBURY,tx,52.00,0.78,2.399,06 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-OLD,Saddleworth,tx,53.54,-2.02,0.6,2B 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WIL,Salisbury,tx,51.06,-1.81,1.9,1D 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CBF,Sandy Heath,tx,52.13,-0.24,4.593,16 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NLN,Scunthorpe - Trent View House,tx,53.57,-0.67,0.077,32 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DUD,Sedgley Beacon Lane,tx,52.55,-2.12,0.6,37 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-ESS,Sewards End,tx,52.03,0.29,1,15 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SHF,Sheffield,tx,53.38,-1.51,2.692,2D 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LEC,Shepshed Nook,tx,52.76,-1.28,0.06,41 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SOS,Southend TE,tx,51.54,0.70,0.024,06 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LIN,Spalding Drove,tx,52.77,-0.14,0.07,1E 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LIV,St Johns Beacon,tx,53.41,-2.98,0.5,2A 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SRY,Staines,tx,51.44,-0.51,0.3,08 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-RUT,Stamford Old Quarry,tx,52.66,-0.50,0.036,1E 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DEV,Stockland Hill,tx,50.81,-3.10,2,0E 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NFK,Stoke Holy Cross,tx,52.57,1.33,1.075,33 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-DRS,Strabane,tx,54.80,-7.39,1.6,19 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-STS,Sutton Coldfield,tx,52.60,-1.83,8.73,13 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NFK,Swaffham,tx,52.63,0.72,0.17,33 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KEN,Swingate,tx,51.14,1.34,1,01 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KEN,TURNPIKE HILL,tx,51.07,1.07,0.01,01 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NFK,Tacolneston,tx,52.52,1.14,2.832,33 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SOM,Taunton DAB,tx,51.06,-3.07,1,21 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KEN,Thanet,tx,51.36,1.40,0.382,01 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SHR,The Wrekin,tx,52.67,-2.55,7.818,37 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-HAM,Toot Hill,tx,50.96,-1.45,0.5,02 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CON,Torpoint Withnoe Lane,tx,50.35,-4.24,0.6,22 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WSX,Truleigh Hill,tx,50.88,-0.26,1.8,0A 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KEN,Tunbridge Wells,tx,51.17,0.30,1.46,01 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SAW,Turners Hill A,tx,52.50,-2.05,9.55,13 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NFK,WEST LYNN DAB,tx,52.74,0.38,0.03,33 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CMA,WORKINGTON,tx,54.64,-3.55,1,07 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LEC,Waltham,tx,52.80,-0.80,8.404,41 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-SFK,Warren Heath,tx,52.04,1.20,1.2,31 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NNH,Wellingborough,tx,52.30,-0.68,0.02,17 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-VGL,Wenvoe,tx,51.46,-3.28,8.795,24 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-WIL,Westwood,tx,51.34,-2.26,0.0978,1D 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LAN,Whalley,tx,53.81,-2.41,0.03,2C 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NYK,Whitby Business Park,tx,54.47,-0.60,1,2E 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CMA,Whitehaven,tx,54.50,-3.56,1.95,07 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-BNH,Whitehawk Hill,tx,50.82,-0.11,0.871,0A 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-NTY,Whitley Bay,tx,55.04,-1.45,0.01,34 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-LAN,Winter Hill,tx,53.63,-2.51,10,2B 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CAM,Wisbech,tx,52.66,0.16,0.015,1E 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KEN,Wrotham,tx,51.32,0.29,4.5,01 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-KEN,Wye,tx,51.19,0.96,0.5,01 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,11D,GB-CBF,Zouches Farm,tx,51.88,-0.48,3.127,16 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-ANS,Angus,tx,56.56,-2.99,10,3C 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-ANS,Ardovie Quarry,tx,56.71,-2.67,0.045,3C 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-EDH,Braid Hills,tx,55.91,-3.20,0.9772,43 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-SAY,Brown Carrick Hill,tx,55.41,-4.70,2.4,40 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-GLG,Cathcart,tx,55.83,-4.29,0.01,39 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-FIF,Craigkelly,tx,56.07,-3.23,6.75,3F 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-EAY,Darvel,tx,55.58,-4.29,7,40 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-ABD,Durris,tx,57.00,-2.39,10,3E 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-STG,Earls Hill - DAB,tx,56.07,-4.06,2,3F 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-GLG,GLASGOW GLENFINNAN ROAD,tx,55.89,-4.29,0.01,39 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-GLG,Glasgow - William Street,tx,55.86,-4.27,0.3,39 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-NLK,Kirk O'Shotts,tx,55.85,-3.83,4.775,3F 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-PKN,Kirkton Mailer,tx,56.37,-3.45,1.906,3C 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-HLD,Mounteagle,tx,57.59,-4.28,10,38 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-ABD,Redmoss,tx,57.11,-2.10,1.2,3E 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-AGB,Rosneath,tx,55.99,-4.79,0.6,39 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-SCB,Selkirk,tx,55.56,-2.79,9.772,44 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C181,,12A,GB-RFW,Sergeant Law,tx,55.81,-4.47,0.913,39 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C182,,11C,GB-NLK,Black Hill,tx,55.86,-3.87,4.23,39 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C182,,11C,GB-GLG,Cathcart,tx,55.83,-4.29,0.1,39 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C182,,11C,GB-EAY,Darvel,tx,55.58,-4.29,1,39 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C182,,11C,GB-STG,Earls Hill - DAB,tx,56.07,-4.06,2,39 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C182,,11C,GB-GLG,GLASGOW GLENFINNAN ROAD,tx,55.89,-4.29,0.1,39 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C182,,11C,GB-GLG,Glasgow - William Street,tx,55.86,-4.27,0.3,39 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C182,,11C,GB-AGB,Millburn Muir,tx,55.98,-4.60,0.4,39 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C182,,11C,GB-AGB,Rosneath,tx,55.99,-4.79,1.8,39 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C182,,11C,GB-AGB,Rothesay,tx,55.88,-5.00,1,39 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C182,,11C,GB-RFW,Sergeant Law,tx,55.81,-4.47,0.886,39 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C183,,11C,GB-BIR,Birmingham - Metropolitan House,tx,52.47,-1.92,0.3,13 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C183,,11C,GB-WOR,Headless Cross GSC,tx,52.29,-1.95,0.3,13 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C183,,11C,GB-STS,Lichfield,tx,52.64,-1.76,2.5,13 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C183,,11C,GB-WOR,Lickey Hills,tx,52.38,-2.01,1,13 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C183,,11C,GB-DUD,Sedgley Beacon Lane,tx,52.55,-2.12,0.3,13 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C183,,11C,GB-SAW,Turners Hill A,tx,52.50,-2.05,2,13 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C184,,12C,GB-RCH,LITTLEBOROUGH,tx,53.65,-2.08,0.6,2B 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C184,,12C,GB-MAN,Manchester - City Tower,tx,53.48,-2.24,0.5,2B 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C184,,12C,GB-OLD,Saddleworth,tx,53.54,-2.02,0.6,2B 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C184,,12C,GB-CHE,Sutton Common,tx,53.21,-2.10,1,2B 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C184,,12C,GB-LAN,Winter Hill,tx,53.63,-2.51,4,2B 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-HRY,Alexandra Palace,tx,51.59,-0.13,0.7938,0B 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-WSM,BT Tower,tx,51.52,-0.14,0.8,08 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-KEN,Bluebell Hill (TV),tx,51.32,0.52,1,0B 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-SRY,Caterham Old Park Wood,tx,51.26,-0.09,0.14,08 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-CRY,Croydon,tx,51.41,-0.09,5,0B 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.00001,,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-SRY,Guildford,tx,51.23,-0.61,0.9772,0B 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-HRT,Hemel Hempstead (Pimlico),tx,51.73,-0.43,0.3909,0B 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-BKM,High Wycombe,tx,51.64,-0.76,0.01,16 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-SRY,Hungry Hill,tx,51.23,-0.82,0.08,03 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-CRY,Kenley,tx,51.32,-0.09,0.00808,0B 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-SRY,Leatherhead Stoke dAbernon,tx,51.32,-0.37,0.01,08 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-WNM,Maidenhead Hyde Farm,tx,51.55,-0.78,0.07943,08 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-HRT,Pin Green,tx,51.92,-0.18,0.06,0B 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-SRY,Reigate,tx,51.25,-0.20,1.23,0B 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-KEN,Wrotham,tx,51.32,0.29,4.5,08 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C185,,12C,GB-CBF,Zouches Farm,tx,51.88,-0.48,0.4886,03 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-HRY,Alexandra Palace,tx,51.59,-0.13,1.047,0B 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-BNE,Arkley,tx,51.65,-0.24,0.25,0B 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-WSM,BT Tower,tx,51.52,-0.14,0.71,08 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-KEN,Bluebell Hill (TV),tx,51.32,0.52,2,0B 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-SRY,Caterham Old Park Wood,tx,51.26,-0.09,0.14,08 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-BEN,Colindale House,tx,51.58,-0.25,0.003,08 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-CRY,Croydon,tx,51.41,-0.09,2,0B 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-BRY,Crystal Palace,tx,51.42,-0.07,2.884,0B 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.00001,,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-SRY,Guildford,tx,51.23,-0.61,1.661,0B 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-ESS,Harlow - Rye Hill,tx,51.74,0.10,0.1,0B 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-HRT,Harrow Weald,tx,51.62,-0.36,0.003,08 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-HRT,Hemel Hempstead (Pimlico),tx,51.73,-0.43,0.25,0B 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-BKM,High Wycombe,tx,51.64,-0.76,0.01,16 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-SRY,Hungry Hill,tx,51.23,-0.82,0.08,03 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-CRY,Kenley,tx,51.32,-0.09,0.0081,0B 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-SRY,Leatherhead Stoke dAbernon,tx,51.32,-0.37,0.01,08 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-WSX,Little Prestwood Farm,tx,51.13,-0.24,0.1173,08 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-WNM,Maidenhead Hyde Farm,tx,51.55,-0.78,0.07943,08 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-HRT,Mount Vernon,tx,51.62,-0.45,0.1,0B 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-HRT,Pin Green,tx,51.92,-0.18,0.06,0B 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-SRY,Reigate,tx,51.25,-0.20,1.442,0B 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-RIC,Richmond Hill,tx,51.45,-0.30,0.003,08 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-SRY,Staines,tx,51.44,-0.51,0.003,08 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-KEN,Wrotham,tx,51.32,0.29,4.5,08 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C186,,12A,GB-CBF,Zouches Farm,tx,51.88,-0.48,0.342,03 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C187,,11C,GB-BNS,Ardsley,tx,53.55,-1.41,2,2D 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C187,,11C,GB-DBY,Chesterfield,tx,53.28,-1.43,1,2D 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C187,,11C,GB-NTT,Clarborough,tx,53.35,-0.89,1.2,2D 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C187,,11C,GB-DNC,Clifton,tx,53.46,-1.22,1,2D 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C187,,11C,GB-DNC,Doncaster - Shaftesbury House,tx,53.53,-1.09,0.6,2D 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C187,,11C,GB-SHF,Sheffield,tx,53.38,-1.51,1.1,2D 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C188,,11C,GB-DUR,Burnhope,tx,54.82,-1.71,4.38,34 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C188,,11C,GB-DUR,Durham,tx,54.78,-1.59,0.3,34 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C188,,11C,GB-NET,Fenham,tx,54.98,-1.66,1.5,34 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C188,,11C,GB-SND,Hendon,tx,54.89,-1.36,0.8,34 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C188,,11C,GB-NET,Kenton TE,tx,55.00,-1.67,0.1,34 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C188,,11C,GB-NBL,MORPETH,tx,55.17,-1.66,1.1,34 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C188,,11C,GB-NET,Newcastle upon Tyne - Cale Cross House,tx,54.97,-1.61,0.3,34 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C188,,11C,GB-NBL,Newton,tx,54.98,-1.95,0.6,34 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C188,,11C,GB-NBL,Peppermoor Farm,tx,55.43,-1.65,1.2,34 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C188,,11C,GB-NBL,SHOTLEYFIELD,tx,54.87,-1.90,0.3,34 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C188,,11C,GB-DUR,Weardale,tx,54.74,-1.96,1,34 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C188,,11C,GB-NTY,Whitley Bay,tx,55.04,-1.45,0.1,34 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-RCT,Aberdare,tx,51.70,-3.40,0.36,24 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-MON,Abergavenny,tx,51.81,-3.10,0.342,24 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-BGW,Abertillery,tx,51.71,-3.12,0.6,24 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-NWP,Christchurch,tx,51.60,-2.94,2,24 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-BGW,Ebbw Vale,tx,51.77,-3.22,0.36,24 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-RCT,Eglwysilan,tx,51.61,-3.30,1.2,24 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-MTY,Heolgerrig,tx,51.74,-3.42,1,24 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-CAY,MYNYDD MACHEN,tx,51.60,-3.12,0.4,24 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-SOM,Mendip,tx,51.24,-2.63,1.501,24 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-CAY,Pontllanfraith,tx,51.63,-3.15,0.6,24 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-TOF,Pontypool,tx,51.69,-3.04,0.5,24 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-RCT,Rhondda,tx,51.63,-3.46,0.6,24 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-CAY,Rhymney,tx,51.73,-3.27,0.6,24 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-VGL,St Hilary,tx,51.46,-3.40,2,24 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C189,,12C,GB-VGL,Wenvoe,tx,51.46,-3.28,3.82,24 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C18A,,12D,GB-ELN,Athelstaneford,tx,55.97,-2.78,1,43 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C18A,,12D,GB-NLK,Black Hill,tx,55.86,-3.87,2.4,43 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C18A,,12D,GB-EDH,Braid Hills,tx,55.91,-3.20,0.9772,43 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C18A,,12D,GB-FIF,Craigkelly,tx,56.07,-3.23,6,43 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C18A,,12D,GB-EDH,EDINBURGH CASTLE,tx,55.95,-3.20,0.0272,43 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C18A,,12D,GB-STG,Earls Hill - DAB,tx,56.07,-4.06,0.74,43 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C18A,,12D,GB-FIF,Knock Hill,tx,56.13,-3.52,1.58,43 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C18A,,12D,GB-MLN,Pencuik,tx,55.82,-3.19,2.5,43 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C18B,,11B,GB-STS,Badgers Hill Woods,tx,52.73,-2.02,0.6,37 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C18B,,11B,GB-SHR,Hazler Hill,tx,52.53,-2.79,0.64,37 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C18B,,11B,GB-SHR,Market Drayton,tx,52.91,-2.49,0.5548,37 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C18B,,11B,GB-SHR,Rhosfach Farm,tx,52.88,-3.09,0.64,37 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C18B,,11B,GB-DUD,Sedgley Beacon Lane,tx,52.55,-2.12,0.6,37 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C18B,,11B,GB-SHR,The Wrekin,tx,52.67,-2.55,1.954,37 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C18B,,11B,GB-SAW,Turners Hill A,tx,52.50,-2.05,4,37 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C18C,,11B,GB-NSM,BACKWELL,tx,51.44,-2.72,0.3,23 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C18C,,11B,GB-BST,BRISTOL KINGS WESTON,tx,51.49,-2.65,0.3,23 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C18C,,11B,GB-BAS,Bath,tx,51.39,-2.33,0.9772,23 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C18C,,11B,GB-BST,Dundry East,tx,51.39,-2.63,4,23 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C18C,,11B,GB-NSM,Hutton,tx,51.33,-2.92,2,23 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C18C,,11B,GB-SGC,Milbury Heath,tx,51.61,-2.48,1.202,23 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C18C,,11B,GB-SGC,Pur Down,tx,51.49,-2.56,1,23 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C18C,,11B,GB-SGC,SISTON,tx,51.47,-2.48,0.6,23 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C18D,,10C,GB-WGN,Billinge Hill,tx,53.51,-2.72,1.6,2A 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C18D,,10C,GB-FLN,Hope Mountain,tx,53.11,-3.05,0.89,2A 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C18D,,10C,GB-FLN,Moel y Parc,tx,53.22,-3.31,1.2,2A 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C18D,,10C,GB-LIV,St Johns Beacon,tx,53.41,-2.98,0.6,2A 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C18D,,10C,GB-LAN,Winter Hill,tx,53.63,-2.51,3,2A 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C18E,,12D,GB-LEC,Barwell,tx,52.57,-1.33,0.5031,18 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C18E,,12D,GB-COV,Coventry - Samuel Vale House,tx,52.41,-1.51,0.5,18 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C18E,,12D,GB-WNH,Daventry,tx,52.25,-1.14,1,18 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C18E,,12D,GB-GLS,Ilmington,tx,52.08,-1.72,2,18 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C18E,,12D,GB-WAR,Leamington Spa,tx,52.29,-1.52,0.5,18 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C18E,,12D,GB-WAR,Meriden DAB,tx,52.46,-1.62,0.5,18 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C18E,,12D,GB-WAR,Nuneaton - Hartshill Quarry,tx,52.54,-1.50,0.5,18 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C18E,,12D,GB-WAR,Shilton,tx,52.45,-1.40,0.5,18 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C18F,,12D,GB-LDS,Beecroft Hill,tx,53.81,-1.64,0.9772,3A 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C18F,,12D,GB-KIR,Emley Moor,tx,53.61,-1.66,5,3A 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C18F,,12D,GB-NYK,Hunters Stone,tx,53.96,-1.68,1.1,3A 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C18F,,12D,GB-LDS,Morley,tx,53.74,-1.57,1,3A 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C190,,11B,GB-NYK,Ashbourne House,tx,54.34,-1.39,0.6,3B 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C190,,11B,GB-NYK,Bilsdale,tx,54.36,-1.15,3,3B 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C190,,11B,GB-DUR,Brusselton,tx,54.62,-1.68,1,3B 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C190,,11B,GB-DUR,Constantine Farm,tx,54.70,-1.74,0.3,3B 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C190,,11B,GB-RCC,Eston Nab,tx,54.56,-1.12,4,3B 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C190,,11B,GB-DUR,ROMALDKIRK,tx,54.59,-2.04,1,3B 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C191,,11D,GB-EDH,Braid Hills,tx,55.91,-3.20,0.9772,3F 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C191,,11D,GB-GLG,Cathcart,tx,55.83,-4.29,0.01,39 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C191,,11D,GB-FIF,Craigkelly,tx,56.07,-3.23,0.78,3F 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C191,,11D,GB-EAY,Darvel,tx,55.58,-4.29,0.5,3F 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C191,,11D,GB-STG,Earls Hill - DAB,tx,56.07,-4.06,0.73,3F 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C191,,11D,GB-GLG,GLASGOW GLENFINNAN ROAD,tx,55.89,-4.29,0.01,39 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C191,,11D,GB-GLG,Glasgow - William Street,tx,55.86,-4.27,0.3,3F 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C191,,11D,GB-NLK,Kirk O'Shotts,tx,55.85,-3.83,1.795,3F 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C191,,11D,GB-RFW,Sergeant Law,tx,55.81,-4.47,0.948,3F 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C193,,12D,GB-ABC,ARMAGH,tx,54.34,-6.63,5,19 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C193,,12D,GB-AND,Bangor,tx,54.66,-5.68,0.024,19 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C193,,12D,GB-BFS,Black Mountain,tx,54.59,-6.02,7,19 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C193,,12D,GB-FMO,Brougher Mountain,tx,54.42,-7.46,4.35,19 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C193,,12D,GB-NMD,Camlough,tx,54.16,-6.39,3,19 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C193,,12D,GB-ANN,Colinward,tx,54.65,-5.96,1,19 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C193,,12D,GB-CCG,Limavady,tx,55.11,-6.89,6.2,19 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C193,,12D,GB-DRS,Londonderry,tx,55.00,-7.37,6.31,19 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C193,,12D,GB-AND,NEWTOWNARDS,tx,54.59,-5.68,0.015,19 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C193,,12D,GB-NMD,Newcastle,tx,54.20,-5.91,2,19 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C193,,12D,GB-DRS,Strabane,tx,54.80,-7.39,3.3,19 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C195,,12A,GB-BPL,Blackpool - Princess Street,tx,53.81,-3.05,1.2,2C 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C195,,12A,GB-BBD,Darwen,tx,53.70,-2.44,0.6,2C 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C195,,12A,GB-LAN,Lancaster,tx,54.09,-2.78,1.5,2C 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C195,,12A,GB-LAN,Pendle Forest,tx,53.84,-2.27,2.951,2C 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C195,,12A,GB-LAN,Winter Hill,tx,53.63,-2.51,2.932,2C 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C198,,10D,GB-ERY,Buckton Barn,tx,54.12,-0.22,1.585,2F 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C198,,10D,GB-ERY,Garrowby Hill,tx,54.00,-0.76,1.2,2F 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C198,,10D,GB-NEL,Grimsby- ATE,tx,53.57,-0.08,0.2,2F 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C198,,10D,GB-ERY,High Hunsley,tx,53.80,-0.57,5,2F 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C198,,10D,GB-KHL,Hull Clough Road,tx,53.77,-0.34,0.2,2F 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C198,,10D,GB-ERY,Patrington,tx,53.68,0.04,0.6,2F 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C198,,10D,GB-NLN,Scunthorpe - Trent View House,tx,53.57,-0.67,1,2F 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-HRY,Alexandra Palace,tx,51.59,-0.13,0.7,0B 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-WSM,BT Tower,tx,51.52,-0.14,0.8,08 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-KEN,Bluebell Hill (S),tx,51.32,0.52,0.9,0B 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-BKM,CHEPPING WYCOMBE,tx,51.61,-0.73,0.6,03 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-SRY,Caterham Old Park Wood,tx,51.26,-0.09,0.14,08 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-CRY,Croydon,tx,51.41,-0.09,2.5,0B 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.00001,,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-HRT,Epping Green,tx,51.74,-0.13,1,08 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-SRY,Guildford,tx,51.23,-0.61,0.7818,0B 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-HRT,Hemel Hempstead (Pimlico),tx,51.73,-0.43,0.2443,0B 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-SRY,Leatherhead Stoke dAbernon,tx,51.32,-0.37,0.01,08 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-WNM,Maidenhead Hyde Farm,tx,51.55,-0.78,0.025,08 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-HRT,Pin Green,tx,51.92,-0.18,0.06,0B 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-SRY,Reigate,tx,51.25,-0.20,0.382,0B 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-KEN,Wrotham,tx,51.32,0.29,4.5,08 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C199,,11B,GB-CBF,Zouches Farm,tx,51.88,-0.48,0.4266,03 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C19A,,11C,GB-ABD,Durris,tx,57.00,-2.39,2,3E 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C19A,,11C,GB-ABD,Meldrum,tx,57.39,-2.40,8.51,3E 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C19A,,11C,GB-ABD,Mormond Hill DAB,tx,57.60,-2.03,1,3E 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C19A,,11C,GB-ABD,Redmoss,tx,57.11,-2.10,1.2,3E 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C19B,,11B,GB-SAY,Brown Carrick Hill,tx,55.41,-4.70,4,40 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C19B,,11B,GB-EAY,Darvel,tx,55.58,-4.29,0.76,40 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C19B,,11B,GB-SAY,Girvan,tx,55.24,-4.81,2,40 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C19B,,11B,GB-NAY,West Kilbride,tx,55.70,-4.84,1.51,40 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C19C,,12D,GB-ESS,Bakers Wood,tx,51.71,0.40,1,06 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C19C,,12D,GB-ESS,Benfleet,tx,51.55,0.58,1.2,06 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C19C,,12D,GB-ESS,Braintree Grid,tx,51.87,0.58,0.5,06 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C19C,,12D,GB-ESS,Clacton,tx,51.80,1.16,0.12,06 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C19C,,12D,GB-ESS,Colchester,tx,51.92,0.93,0.5,06 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C19C,,12D,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.00001,,,,3,gb-ofcom-tx,2026-12-23
+E1,C19C,,12D,GB-ESS,Great Braxted,tx,51.80,0.71,0.5,06 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C19C,,12D,GB-ESS,Harlow - Rye Hill,tx,51.74,0.10,0.25,06 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C19C,,12D,GB-ESS,Manningtree,tx,51.92,1.09,0.25,06 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C19C,,12D,GB-SFK,SUDBURY,tx,52.00,0.78,1,06 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C19C,,12D,GB-SOS,Southend TE,tx,51.54,0.70,1,06 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C19C,,12D,GB-ESS,Westley Heights,tx,51.55,0.42,0.1,06 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C19D,,11B,GB-DOR,Bincombe Hill,tx,50.66,-2.44,0.9772,0D 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C19D,,11B,GB-DOR,Nine Barrow Down,tx,50.63,-1.99,1,0D 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C19D,,11B,GB-BCP,Poole,tx,50.73,-1.95,0.6938,0D 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C19D,,11B,GB-DOR,Shaftesbury DAB,tx,51.03,-2.19,0.5,0D 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C19D,,11B,GB-DOR,St Catherines Hill,tx,50.76,-1.80,1,0D 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C19D,,11B,GB-DOR,WINTERBORNE STICKLAND,tx,50.85,-2.23,1.202,0D 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C19E,,11B,GB-ANS,Angus,tx,56.56,-2.99,3,3C 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C19E,,11B,GB-PKN,Fŕire Mhňr,tx,56.71,-3.65,1.5,3C 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C19E,,11B,GB-PKN,Kirkton Mailer,tx,56.37,-3.45,1.446,3C 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C19E,,11B,GB-FIF,Purin Hill,tx,56.24,-3.21,1.49,3C 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,10C,GB-DEV,BRAUNTON,tx,51.11,-4.15,0.6,0E 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,10C,GB-DEV,Barnstaple,tx,51.04,-4.14,0.6,0E 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,10C,GB-DEV,Huntshaw Cross,tx,50.98,-4.10,3.909,0E 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,10C,GB-DEV,Ilfracombe,tx,51.20,-4.14,0.3,0E 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,10C,GB-DEV,Okehampton,tx,50.75,-4.01,0.3,0E 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,11C,GB-DEV,ASHBURTON,tx,50.51,-3.75,0.1,0E 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,11C,GB-TOB,BRIXHAM,tx,50.40,-3.52,0.3,0E 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,11C,GB-DEV,BUDLEIGH SALTERTON,tx,50.63,-3.35,0.6,0E 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,11C,GB-TOB,Beacon Hill North,tx,50.45,-3.61,5,0E 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,11C,GB-DEV,Exeter (St Thomas),tx,50.72,-3.56,1,0E 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,11C,GB-DEV,Holcombe Down,tx,50.57,-3.51,0.5,0E 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,11C,GB-DEV,Kingswear,tx,50.35,-3.57,0.4,0E 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,11C,GB-DEV,SIDMOUTH,tx,50.68,-3.22,0.3,0E 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,11C,GB-DEV,Stockland Hill,tx,50.81,-3.10,5,0E 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C19F,,11C,GB-DEV,TIVERTON,tx,50.90,-3.51,0.3,0E 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A0,,11B,GB-KIR,Ainley Top,tx,53.67,-1.81,1,3A 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A0,,11B,GB-KIR,Emley Moor,tx,53.61,-1.66,0.06999,2E 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A0,,11B,GB-KIR,Holme Moss,tx,53.53,-1.86,0.1995,3A 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A0,,11B,GB-BRD,Idle,tx,53.83,-1.75,0.3,3A 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A0,,11B,GB-BRD,Keighley,tx,53.90,-1.90,1,3A 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A0,,11B,GB-CLD,Luddenden,tx,53.72,-1.93,1,3A 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A0,,11B,GB-BRD,Westgate Hill,tx,53.76,-1.69,1.61,3A 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A1,,12D,GB-CAM,HORSEWAY - ALLPRESS FARM,tx,52.46,0.10,1.2,1E 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A1,,12D,GB-CAM,Hinchingbrooke,tx,52.33,-0.20,0.25,1E 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A1,,12D,GB-LIN,Holbeach,tx,52.82,0.03,0.3,1E 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A1,,12D,GB-LIN,Kirkby Underwood,tx,52.83,-0.43,0.5,1E 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A1,,12D,GB-CAM,Peterborough,tx,52.51,-0.34,6.3,1E 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A1,,12D,GB-NNH,Peterborough Stoke Doyle,tx,52.48,-0.50,0.6,1E 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A1,,12D,GB-LIN,Spalding Drove,tx,52.77,-0.14,1.2,1E 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A1,,12D,GB-RUT,Stamford Old Quarry,tx,52.66,-0.50,1.2,1E 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A1,,12D,GB-CAM,Wisbech,tx,52.66,0.16,0.3,1E 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A2,,11B,GB-LEC,Bardon Hill,tx,52.71,-1.32,0.6,41 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A2,,11B,GB-LEC,Copt Oak,tx,52.71,-1.29,1.8,41 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A2,,11B,GB-LEC,Houghton-on-the-Hill,tx,52.63,-1.00,1.2,41 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A2,,11B,GB-LCE,Leicester Cardinal,tx,52.64,-1.13,0.3,41 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A2,,11B,GB-LEC,Shepshed Nook,tx,52.76,-1.28,0.6005,41 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A2,,11B,GB-LEC,Waltham,tx,52.80,-0.80,1.146,41 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A3,,11C,GB-IOW,Chillerton Down,tx,50.65,-1.33,5,02 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A3,,11C,GB-HAM,Crabwood Farm,tx,51.06,-1.36,1.5,02 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A3,,11C,GB-POR,Fort Widley,tx,50.85,-1.07,0.5,02 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A3,,11C,GB-HAM,Freeth Allotments,tx,50.88,-1.28,0.6,02 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A3,,11C,GB-WSX,The Trundle,tx,50.89,-0.76,0.4,02 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A3,,11C,GB-HAM,Toot Hill,tx,50.96,-1.45,1,02 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A3,,11C,GB-IOW,Ventnor,tx,50.60,-1.20,0.3,02 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A4,,11C,GB-WIL,Blunsdon DAB,tx,51.61,-1.79,2.5,1A 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A4,,11C,GB-GLS,Cirencester UHF,tx,51.75,-1.99,0.6,1A 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A4,,11C,GB-WIL,Malmesbury WT,tx,51.59,-2.09,1,1A 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A4,,11C,GB-WIL,Marlborough,tx,51.42,-1.70,0.5012,1A 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A4,,11C,GB-WBK,Membury,tx,51.48,-1.56,1,1A 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A5,,10D,GB-BAS,Bath,tx,51.39,-2.33,0.4886,1D 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A5,,10D,GB-WIL,CROCKERTON,tx,51.18,-2.18,0.5,1D 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A5,,10D,GB-WIL,Naish Hill,tx,51.42,-2.08,0.764,1D 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A5,,10D,GB-WIL,Westwood,tx,51.34,-2.26,1,1D 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A6,,11B,GB-MRY,Knockmore,tx,57.53,-3.14,5,38 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A6,,11B,GB-HLD,Mounteagle,tx,57.59,-4.28,10,38 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A7,,10B,GB-NFK,Caister Ormesby Road,tx,52.66,1.72,0.5,33 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A7,,10B,GB-NFK,Daffy Green,tx,52.65,0.87,1.2,33 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A7,,10B,GB-NFK,GREAT YARMOUTH,tx,52.60,1.72,0.25,33 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A7,,10B,GB-NFK,Hickling Stubb Rd,tx,52.75,1.58,0.3,33 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A7,,10B,GB-SFK,Mendlesham,tx,52.23,1.11,2,33 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A7,,10B,GB-NFK,NORWICH CENTRAL,tx,52.64,1.31,0.3,33 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A7,,10B,GB-NFK,North Walsham,tx,52.83,1.38,0.07,33 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A7,,10B,GB-SFK,Oulton,tx,52.49,1.72,0.25,33 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A7,,10B,GB-NFK,Stoke Holy Cross,tx,52.57,1.33,1.173,33 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A7,,10B,GB-NFK,Thetford DAB,tx,52.42,0.74,0.25,33 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A7,,10B,GB-NFK,West Runton,tx,52.92,1.25,0.2,33 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A9,,10B,GB-WSX,Burton Down,tx,50.91,-0.63,0.8307,0A 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A9,,10B,GB-ESX,Eastbourne DAB Cavendish Hotel,tx,50.76,0.29,0.25,0A 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A9,,10B,GB-WSX,Findon,tx,50.85,-0.41,0.28,0A 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A9,,10B,GB-ESX,Hastings,tx,50.86,0.57,0.92,0A 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A9,,10B,GB-ESX,Heathfield,tx,50.98,0.23,2,0A 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A9,,10B,GB-WSX,Horsham TE,tx,51.06,-0.32,0.3,0A 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A9,,10B,GB-WSX,Little Prestwood Farm,tx,51.13,-0.24,1.173,0A 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A9,,10B,GB-WSX,Midhurst,tx,51.02,-0.70,0.6,0A 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A9,,10B,GB-ESX,Newhaven,tx,50.79,0.04,0.4886,0A 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A9,,10B,GB-ESX,RYE,tx,50.95,0.71,0.6,0A 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A9,,10B,GB-WSX,Truleigh Hill,tx,50.88,-0.26,1.8,0A 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1A9,,10B,GB-BNH,Whitehawk Hill,tx,50.82,-0.11,1,0A 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AA,,12A,GB-CMN,Carmarthen,tx,51.87,-4.31,0.6,27 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AA,,12A,GB-CMN,Carmel,tx,51.82,-4.07,1.954,27 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AA,,12A,GB-SWA,Kilvey Hill,tx,51.63,-3.92,2,27 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AA,,12A,GB-CMN,Mynydd Sylen,tx,51.75,-4.15,1.2,28 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AA,,12A,GB-VGL,St Hilary,tx,51.46,-3.40,1,27 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-ESS,Benfleet,tx,51.55,0.58,1.2,01 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-KEN,Bluebell Hill (S),tx,51.32,0.52,1.954,01 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-KEN,Charing Hill,tx,51.22,0.81,2,01 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-KEN,Chartham,tx,51.27,1.01,0.5,01 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-KEN,Creteway Down,tx,51.10,1.18,0.0209,01 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.00001,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-KEN,Dunkirk,tx,51.29,0.98,2,01 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-KEN,Etchinghill - Tolsford Hill,tx,51.11,1.08,1.2,01 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-ESX,ST MARKS VP,tx,51.11,0.26,0.2,01 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-KEN,Swingate,tx,51.14,1.34,0.34,01 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-KEN,TURNPIKE HILL,tx,51.07,1.07,0.1,01 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-KEN,Thanet,tx,51.36,1.40,0.1167,01 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-KEN,Tunbridge Wells,tx,51.17,0.30,1,01 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-KEN,Wrotham,tx,51.32,0.29,2,01 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AB,,11C,GB-KEN,Wye,tx,51.19,0.96,1,01 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AC,,12D,GB-STS,Alsagers Bank,tx,53.03,-2.28,0.64,35 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AC,,12D,GB-CHE,Mow Cop,tx,53.12,-2.21,2,35 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AC,,12D,GB-STS,Pye Green,tx,52.73,-2.02,0.85,35 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AC,,12D,GB-STS,Staffordshire_HQ_STFS,tx,52.88,-2.14,0.3,35 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AC,,12D,GB-CHE,Sutton Common,tx,53.21,-2.10,0.5,35 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AC,,12D,GB-STS,Tick Hill,tx,53.00,-2.06,1.954,35 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AD,,12D,GB-HAM,Basingstoke,tx,51.23,-1.08,1,03 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AD,,12D,GB-BRC,Coppid Beech,tx,51.41,-0.80,0.9772,03 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AD,,12D,GB-HAM,Dorking Cobbetts Lane,tx,51.33,-0.81,0.3,03 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AD,,12D,GB-HAM,Hannington,tx,51.31,-1.24,1,03 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AD,,12D,GB-OXF,Hemdean,tx,51.48,-0.98,0.98,03 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AD,,12D,GB-HAM,Ibthorpe,tx,51.28,-1.49,0.4,03 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AD,,12D,GB-WNM,Maidenhead Hyde Farm,tx,51.55,-0.78,1,03 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AD,,12D,GB-WBK,Membury,tx,51.48,-1.56,1,03 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AD,,12D,GB-WBK,Newbury,tx,51.41,-1.29,1,03 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AE,,12C,GB-NTT,Fishpond Hill,tx,53.14,-1.23,1,30 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AE,,12C,GB-NTT,Mapperley Ridge,tx,52.98,-1.13,1,30 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AE,,12C,GB-NTT,NOTTINGHAM,tx,52.99,-1.25,0.6,30 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AE,,12C,GB-LEC,Waltham,tx,52.80,-0.80,4,30 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AF,,11C,GB-CAM,Cheveley,tx,52.21,0.46,2.4,15 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AF,,11C,GB-CAM,ELY WT,tx,52.41,0.28,1,15 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AF,,11C,GB-CAM,Madingley,tx,52.22,0.04,2,15 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AF,,11C,GB-CBF,Sandy Heath,tx,52.13,-0.24,1.223,15 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1AF,,11C,GB-ESS,Sewards End,tx,52.03,0.29,1,15 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B0,,11B,GB-CON,Bude,tx,50.83,-4.53,0.2932,04 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B0,,11B,GB-CON,Caradon Hill,tx,50.51,-4.44,5,04 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B0,,11B,GB-CON,GULVAL,tx,50.13,-5.53,0.3,04 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B0,,11B,GB-CON,HELSTON,tx,50.10,-5.29,1,04 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B0,,11B,GB-CON,Newquay Hillcrest,tx,50.40,-5.05,0.5,04 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B0,,11B,GB-DEV,North Hessary Tor,tx,50.55,-4.01,3.2,04 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B0,,11B,GB-CON,Penaligon Downs,tx,50.48,-4.78,1.2,04 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B0,,11B,GB-CON,Redruth,tx,50.21,-5.24,4.886,04 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B0,,11B,GB-CON,ST AUSTELL,tx,50.35,-4.80,0.9,04 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B0,,11B,GB-CON,ST JUST,tx,50.14,-5.66,0.6,04 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B0,,11B,GB-CON,St Mawes Water Tower,tx,50.17,-5.02,0.5,04 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B0,,11B,GB-CON,TRURO,tx,50.26,-5.04,0.5,04 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B1,,12D,GB-DEV,Ivybridge,tx,50.37,-3.93,0.3,22 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B1,,12D,GB-DEV,Kingsbridge,tx,50.27,-3.79,0.2,22 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B1,,12D,GB-DEV,North Hessary Tor,tx,50.55,-4.01,3.2,22 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B1,,12D,GB-PLY,Plympton,tx,50.38,-4.07,2.932,22 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B1,,12D,GB-CON,Torpoint Withnoe Lane,tx,50.35,-4.24,0.4,22 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B2,,10D,GB-BKM,Aylesbury ATE,tx,51.82,-0.81,0.6,16 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B2,,10D,GB-MIK,Bow Brickhill,tx,52.00,-0.67,2.736,16 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B2,,10D,GB-BKM,CHEPPING WYCOMBE,tx,51.61,-0.73,0.5941,16 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B2,,10D,GB-HRT,Epping Green,tx,51.74,-0.13,2,16 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B2,,10D,GB-HRT,Hemel Hempstead (Pimlico),tx,51.73,-0.43,3.909,16 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B2,,10D,GB-HRT,Letchworth,tx,51.98,-0.20,0.025,16 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B2,,10D,GB-HRT,Pin Green,tx,51.92,-0.18,0.06,16 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B2,,10D,GB-CBF,Sandy Heath,tx,52.13,-0.24,4.898,16 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B2,,10D,GB-CBF,Zouches Farm,tx,51.88,-0.48,0.4886,16 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B3,,10D,GB-FLN,Moel y Parc,tx,53.22,-3.31,3.55,29 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B3,,10D,GB-LIV,St Johns Beacon,tx,53.41,-2.98,1.5,29 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B3,,10D,GB-WRX,Wrexham Rhos,tx,53.08,-3.05,3,29 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B4,,12A,GB-WOR,BROMSGROVE,tx,52.36,-2.08,0.5333,1C 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B4,,12A,GB-HEF,HEREFORD,tx,52.02,-2.69,0.6,1C 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B4,,12A,GB-WOR,Kidderminster,tx,52.36,-2.28,1,1C 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B4,,12A,GB-WOR,Malvern,tx,52.12,-2.33,5,1C 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B4,,12A,GB-HEF,Ridge Hill,tx,52.00,-2.54,4,1C 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B5,,10B,GB-OXF,Boars Hill A,tx,51.72,-1.30,1.2,12 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B5,,10B,GB-WNH,Farthinghoe,tx,52.04,-1.22,1,12 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B5,,10B,GB-OXF,OVER NORTON,tx,51.95,-1.55,0.3,12 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B5,,10B,GB-OXF,Oxford,tx,51.79,-1.18,4.775,12 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B5,,10B,GB-OXF,Woodcote,tx,51.53,-1.07,0.6,12 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B6,,10C,GB-NYK,Acklam Wold,tx,54.05,-0.79,2,2E 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B6,,10C,GB-NYK,Bilsdale,tx,54.36,-1.15,10,2E 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B6,,10C,GB-NYK,Harrogate - Hildebrand,tx,54.00,-1.59,2,2E 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B6,,10C,GB-NYK,Olivers Mount,tx,54.27,-0.40,2,2E 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B7,,10C,GB-GLS,Churchdown Hill,tx,51.87,-2.18,2,1B 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B7,,10C,GB-GLS,Cirencester UHF,tx,51.75,-1.99,1.5,1B 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B7,,10C,GB-GLS,ICOMB HILL,tx,51.90,-1.71,1,1B 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B7,,10C,GB-GLS,Stockend Wood,tx,51.78,-2.23,1.2,1B 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B8,,12A,GB-LIN,Belmont,tx,53.34,-0.17,4.011,32 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B8,,12A,GB-LIN,Grantham Newgate,tx,52.92,-0.59,0.6,32 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B8,,12A,GB-ERY,High Hunsley,tx,53.80,-0.57,5,32 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B8,,12A,GB-LIN,Lincoln Clayton Road,tx,53.21,-0.55,0.6,32 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B9,,12D,GB-CMN,Carmarthen,tx,51.87,-4.31,0.6,28 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B9,,12D,GB-CMN,Carmel,tx,51.82,-4.07,5,28 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B9,,12D,GB-PEM,Fishguard,tx,52.01,-5.00,0.9772,28 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B9,,12D,GB-PEM,GREENHILL,tx,51.67,-5.00,1,28 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B9,,12D,GB-SWA,Kilvey Hill,tx,51.63,-3.92,1.16,28 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C1B9,,12D,GB-PEM,Presely,tx,51.94,-4.66,5,28 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BB,,10C,GB-WNH,Daventry,tx,52.25,-1.14,1.2,17 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BB,,10C,GB-NNH,Ecton Hall Estate,tx,52.27,-0.78,0.3,17 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BB,,10C,GB-NNH,Geddington,tx,52.45,-0.67,5,17 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BB,,10C,GB-WNH,Northampton,tx,52.28,-0.89,1.2,17 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BB,,10C,GB-WNH,Towcester Potcote Farm,tx,52.17,-1.03,0.25,17 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BB,,10C,GB-NNH,Wellingborough,tx,52.30,-0.68,0.3,17 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BC,,10C,GB-SRY,Caterham Old Park Wood,tx,51.26,-0.09,1.2,08 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BC,,10C,GB-BRY,Crystal Palace,tx,51.42,-0.07,3,0C 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BC,,10C,GB-SRY,Dorking,tx,51.22,-0.33,0.6,0C 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BC,,10C,GB-SRY,Guildford,tx,51.23,-0.61,0.5863,0C 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BC,,10C,GB-SRY,Hungry Hill,tx,51.23,-0.82,0.6,0C 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BC,,10C,GB-SRY,Leatherhead Stoke dAbernon,tx,51.32,-0.37,1,0C 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BC,,10C,GB-SRY,Reigate,tx,51.25,-0.20,0.955,0C 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BD,,10B,GB-DBY,BOLEHILL,tx,53.09,-1.56,0.6,20 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BD,,10B,GB-STS,Lichfield,tx,52.64,-1.76,5,20 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BD,,10B,GB-DBY,Quarndon,tx,52.97,-1.51,3,20 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BD,,10B,GB-DBY,Stanton Moor,tx,53.17,-1.63,1.6,20 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BE,,10B,GB-SOM,Coker Hill,tx,50.92,-2.70,2,21 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BE,,10B,GB-NSM,Hutton,tx,51.33,-2.92,2,21 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BE,,10B,GB-SOM,Mendip,tx,51.24,-2.63,3.127,21 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BE,,10B,GB-SOM,Taunton DAB,tx,51.06,-3.07,1,21 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BF,,10D,GB-AGY,Amlwch Nebo,tx,53.39,-4.30,0.6,05 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BF,,10D,GB-GWN,Arfon,tx,53.02,-4.27,4.886,05 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BF,,10D,GB-AGY,Holyhead South Stack,tx,53.31,-4.68,1,05 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BF,,10D,GB-AGY,Llanddona,tx,53.31,-4.13,3.549,05 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BF,,12D,GB-CWY,Conwy,tx,53.27,-3.83,0.5,05 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BF,,12D,GB-DEN,Gwaenysgor,tx,53.32,-3.39,0.6469,05 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1BF,,12D,GB-CWY,Penmaen Rhos,tx,53.29,-3.68,0.6138,05 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C2,,10C,GB-SFK,Felixstowe Walton Avenue,tx,51.95,1.33,0.6,31 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C2,,10C,GB-SFK,Mendlesham,tx,52.23,1.11,2.1,31 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C2,,10C,GB-SFK,Puttocks Hill,tx,52.29,0.78,2,31 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C2,,10C,GB-SFK,Warren Heath,tx,52.04,1.20,1,31 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C3,,11B,GB-CMA,Broughton Moor,tx,54.68,-3.46,1.4,07 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C3,,11B,GB-CMA,Caldbeck,tx,54.77,-3.09,5,07 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C3,,11B,GB-CMA,KESWICK,tx,54.59,-3.12,1.2,07 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C3,,11B,GB-CMA,Penrith - Beacon Hill,tx,54.67,-2.73,1,07 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C3,,11B,GB-CMA,Whitehaven,tx,54.50,-3.56,1,07 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C4,,9C,GB-CAM,Cambridge - Coldham's Road,tx,52.21,0.15,0.1,15 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C4,,9C,GB-CAM,Gog Magog,tx,52.16,0.18,0.15,15 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C5,,7D,GB-BNH,Sussex Heights,tx,50.82,-0.15,0.0002,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C6,,9B,GB-SWK,Greystead Road Lewisham,tx,51.45,-0.06,0.09,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C6,,9B,GB-KEC,Notting Hill Gate - Camden Hill Towers,tx,51.51,-0.20,0.125,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C6,,9B,GB-ISL,Peregrine House,tx,51.53,-0.10,0.4,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C6,,9B,GB-BNE,Southgate - Urban House,tx,51.63,-0.13,0.3,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C6,,9B,GB-HRY,Southwood Park Highgate,tx,51.57,-0.15,0.09,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C6,,9B,GB-NWM,Stratford - Henniker Point,tx,51.55,0.00,0.2,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C9,,9A,GB-BIR,Birmingham - Barry Jackson Tower,tx,52.50,-1.89,0.08,13 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C9,,9A,GB-SOL,Birmingham - Cheshunt House,tx,52.48,-1.74,0.08,13 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C9,,9A,GB-BIR,Birmingham - Redway Court,tx,52.56,-1.81,0.08,13 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1C9,,9A,GB-BIR,Birmingham - Topcliffe Tower,tx,52.52,-1.79,0.08,13 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CA,,10B,GB-GLG,Glasgow - Dundasvale Court - Block 22,tx,55.87,-4.26,0.1,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CB,,9C,GB-NFK,Norwich - County Hall Norfolk,tx,52.61,1.31,0.2,0F 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CB,,9C,GB-NFK,Norwich - Markham Tower,tx,52.65,1.27,0.1,0F 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CD,,8B,GB-POR,Fort Widley,tx,50.85,-1.07,0.1938,02 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-HRY,Alexandra Palace,tx,51.59,-0.13,1.5,0B 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-STS,Alsagers Bank,tx,53.03,-2.28,5,35 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-ANS,Angus,tx,56.56,-2.99,10,3C 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-BKM,Aylesbury ATE,tx,51.82,-0.81,0.03,16 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-WSM,BT Tower,tx,51.52,-0.14,0.8,08 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-TOB,Beacon Hill North,tx,50.45,-3.61,5,0E 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-LIN,Belmont,tx,53.34,-0.17,4.189,32 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-NYK,Bilsdale,tx,54.36,-1.15,5,3B 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-DOR,Bincombe Hill,tx,50.66,-2.44,0.2345,0D 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-NLK,Black Hill,tx,55.86,-3.87,9.528,3F 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-KEN,Bluebell Hill (S),tx,51.32,0.52,1.955,01 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-WIL,Blunsdon DAB,tx,51.61,-1.79,2.5,1A 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-MIK,Bow Brickhill,tx,52.00,-0.67,2.736,16 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-CON,Caradon Hill,tx,50.51,-4.44,2.5,04 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-GLG,Cathcart,tx,55.83,-4.29,0.01,39 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-IOW,Chillerton Down,tx,50.65,-1.33,5,02 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-GLS,Churchdown Hill,tx,51.87,-2.18,4,1B 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-ESS,Colchester,tx,51.92,0.93,1,06 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-FIF,Craigkelly,tx,56.07,-3.23,5,3F 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-BRY,Crystal Palace,tx,51.42,-0.07,5.73,0B 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-ESS,Danbury,tx,51.72,0.58,3.5,06 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.00001,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-EAY,Darvel,tx,55.58,-4.29,6.685,40 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-WNH,Daventry,tx,52.25,-1.14,4.775,17 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-BFS,Divis A,tx,54.61,-6.01,9.55,19 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-DNC,Doncaster - Shaftesbury House,tx,53.53,-1.09,0.022,2D 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-KEN,Dunkirk,tx,51.29,0.98,0.9,01 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-CAM,ELY WT,tx,52.41,0.28,0.04,15 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-RCT,Eglwysilan,tx,51.61,-3.30,1.2,24 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-KIR,Emley Moor,tx,53.61,-1.66,7.413,2E 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-DEV,Exeter (St Thomas),tx,50.72,-3.56,1.014,0E 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-GLG,GLASGOW GLENFINNAN ROAD,tx,55.89,-4.29,0.01,39 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-GLG,Glasgow - William Street,tx,55.86,-4.27,0.3,39 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-SRY,Guildford,tx,51.23,-0.61,4.886,0C 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-HAM,Hannington,tx,51.31,-1.24,4.6,03 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-ESX,Hastings,tx,50.86,0.57,0.2,0A 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-HRT,Hemel Hempstead (Pimlico),tx,51.73,-0.43,3.127,16 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-ERY,High Hunsley,tx,53.80,-0.57,3.8,2F 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-GLS,ICOMB HILL,tx,51.90,-1.71,0.139,1B 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-SWA,Kilvey Hill,tx,51.63,-3.92,5,27 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-NTT,Mapperley Ridge,tx,52.98,-1.13,1.55,30 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-SHR,Market Drayton,tx,52.91,-2.49,0.01867,37 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-SOM,Mendip,tx,51.24,-2.63,4.886,23 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-SFK,Mendlesham,tx,52.23,1.11,2.266,31 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-FLN,Moel y Parc,tx,53.22,-3.31,10,29 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-WIL,Naish Hill,tx,51.42,-2.08,1.91,1D 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-NET,Newcastle upon Tyne - Cale Cross House,tx,54.97,-1.61,0.025,34 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-OXF,OVER NORTON,tx,51.95,-1.55,0.112,12 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-OXF,Oxford,tx,51.79,-1.18,9.55,12 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-CAM,Peterborough,tx,52.51,-0.34,8.697,1E 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-PLY,Plympton,tx,50.38,-4.07,2.443,22 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-DUR,Pontop Pike,tx,54.87,-1.77,19.1,34 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-BCP,Poole,tx,50.73,-1.95,0.3909,0D 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-SGC,Pur Down,tx,51.49,-2.56,2,23 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-SFK,Puttocks Hill,tx,52.29,0.78,0.6,31 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-ABD,Redmoss,tx,57.11,-2.10,1.2,3E 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-CON,Redruth,tx,50.21,-5.24,1.815,04 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-SRY,Reigate,tx,51.25,-0.20,0.955,0B 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-HEF,Ridge Hill,tx,52.00,-2.54,2,1C 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-CBF,Sandy Heath,tx,52.13,-0.24,7.622,16 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-SHF,Sheffield,tx,53.38,-1.51,2.8,2D 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-SOS,Southend TE,tx,51.54,0.70,0.024,06 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-NFK,Stoke Holy Cross,tx,52.57,1.33,0.3909,33 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-STS,Sutton Coldfield,tx,52.60,-1.83,20,13 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-SHR,The Wrekin,tx,52.67,-2.55,3.909,37 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-HAM,Toot Hill,tx,50.96,-1.45,1,02 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-WSX,Truleigh Hill,tx,50.88,-0.26,2.4,0A 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-SAW,Turners Hill A,tx,52.50,-2.05,8.117,13 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-LEC,Waltham,tx,52.80,-0.80,9.55,41 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-VGL,Wenvoe,tx,51.46,-3.28,8.795,24 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-BNH,Whitehawk Hill,tx,50.82,-0.11,0.6,0A 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-LAN,Winter Hill,tx,53.63,-2.51,20,2B 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-KEN,Wrotham,tx,51.32,0.29,25,01 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-KEN,Wye,tx,51.19,0.96,1,01 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CE,,11A,GB-CBF,Zouches Farm,tx,51.88,-0.48,3.323,16 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CF,,12A,,FORT ALBERT,tx,49.73,-2.19,0.2,1F 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CF,,12A,,Les Platons,tx,49.25,-2.10,2,10 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1CF,,12A,,Les Touillets,tx,49.46,-2.58,0.5,11 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D0,,11B,GB-CMA,Kendal,tx,54.31,-2.71,1.155,07 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D0,,11B,GB-LAN,Lancaster,tx,54.09,-2.78,1.5,2C 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D0,,11B,GB-CMA,Morecambe Bay,tx,54.20,-3.17,1,07 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D0,,11B,GB-CMA,Windermere,tx,54.37,-2.95,1,07 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D1,,9B,GB-STY,Cleadon WT,tx,54.97,-1.40,0.2,34 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D2,,8A,GB-NET,Blakelaw,tx,55.00,-1.67,0.175,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D2,,8A,GB-GAT,Gateshead - QE Hospital,tx,54.94,-1.58,0.236,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D3,,9B,GB-BST,Bristol - Clifton Heights,tx,51.46,-2.61,0.018,23 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D3,,9B,GB-BST,Bristol - Jubilee Pool,tx,51.43,-2.56,0.03,23 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D3,,9B,GB-BAS,Burnett Business Park,tx,51.39,-2.48,0.05796,23 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D4,,12D,GB-BST,BRISTOL KINGS WESTON,tx,51.49,-2.65,0.07982,24 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D4,,12D,GB-SGC,Bristol - UWE Business School,tx,51.50,-2.55,0.1,24 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D5,,9A,GB-LDS,Leeds - Clyde Grange,tx,53.79,-1.57,0.08,3A 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D5,,9A,GB-LDS,Leeds - Holborn Towers,tx,53.81,-1.55,0.05,3A 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D5,,9A,GB-LDS,Leeds - Potternewton Heights,tx,53.83,-1.54,0.0391,3A 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D6,,9C,GB-HAM,Winchester - Flagstaff Stables,tx,51.06,-1.36,0.3913,02 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D7,,9C,GB-ROT,Rotherham,tx,53.42,-1.35,0.1982,2D 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D7,,9C,GB-SHF,Sheffield,tx,53.38,-1.51,0.06,2D 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D8,,8A,GB-WIL,Bulford Camp,tx,51.19,-1.72,0.05,1D 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D8,,8A,GB-WIL,Camp Hill,tx,51.10,-1.84,0.2,1D 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D9,,9B,GB-EDH,Braid Hills,tx,55.91,-3.20,0.1094,43 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1D9,,9B,GB-EDH,Corstorphine Hill,tx,55.95,-3.27,0.08,43 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1DA,,9A,GB-DEV,Cranbrook Education Campus,tx,50.76,-3.40,0.101,0E 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1DA,,9A,GB-DEV,Exeter - Hilltop Riding School,tx,50.75,-3.53,0.1,0E 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1DA,,9A,GB-DEV,Exeter College - Tower Building,tx,50.73,-3.54,0.1,0E 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C1DB,,8A,GB-DUD,Brierley Hill - St Michaels,tx,52.48,-2.12,0.12,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1DB,,8A,GB-DUD,Dudley - King Street,tx,52.51,-2.09,0.05,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1DC,,8B,GB-BPL,Blackpool Tower,tx,53.82,-3.06,0.1446,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1DD,,8B,GB-BRD,Baildon,tx,53.84,-1.78,0.05,3A 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1DD,,8B,GB-BRD,Northcote,tx,53.81,-1.73,0.1,3A 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C1DD,,8B,GB-BRD,Undercliffe,tx,53.80,-1.74,0.1,3A 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C1DE,,11C,GB-DRS,Evish Road,tx,54.82,-7.44,0.1,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1DE,,11C,GB-DRS,Sherriffs Road Hazelbank Cre,tx,55.00,-7.37,0.2,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1DF,,8B,GB-HAM,Broadmere - St Andrew's Church,tx,51.22,-1.11,0.3,03 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E0,,10D,GB-VGL,Barry - Awbery House,tx,51.41,-3.28,0.14,24 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E0,,10D,GB-CRF,Cardiff - University Hall,tx,51.51,-3.17,0.14,24 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E0,,10D,GB-CAY,MYNYDD MACHEN,tx,51.60,-3.12,0.05,24 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E1,,9C,GB-NFK,King's Lynn - College of West Anglia,tx,52.76,0.41,0.05,0F 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E1,,9C,GB-NFK,King's Lynn - Gayton Road,tx,52.76,0.61,0.1,0F 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E3,,9B,GB-COV,Coventry - William Batchelor House,tx,52.41,-1.51,0.06,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E4,,8A,GB-STE,Kidgrove - Goldenhill,tx,53.08,-2.22,0.022,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E4,,8A,GB-STS,Newcastle-UL - Hanchurch Wood,tx,52.96,-2.24,0.1,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E4,,8A,GB-STS,Stoke - Wetley Common,tx,53.03,-2.10,0.2,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E5,,9B,GB-LCE,Leicester - Maxfield House,tx,52.63,-1.11,0.035,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E6,,9A,GB-STS,Biddulph Moor - Rails Farm,tx,53.12,-2.13,0.19,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E7,,7D,GB-CHE,South Cheshire College,tx,53.09,-2.46,0.2,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E8,,11C,,Douglas Head,tx,54.14,-4.47,1.48,09 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E9,,9C,GB-BIR,Birmingham - Metropolitan House,tx,52.47,-1.92,0.1493,13 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1E9,,9C,GB-BIR,Solihull - Wharf Lane,tx,52.43,-1.77,0.1991,13 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EA,,8B,GB-CHE,Bowstone Gate Farm,tx,53.33,-2.04,0.09954,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EA,,8B,GB-DBY,Buxton Palace Hotel,tx,53.26,-1.92,0.01,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EA,,8B,GB-DBY,Dove Holes,tx,53.29,-1.91,0.04977,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EA,,8B,GB-DBY,Glossop - Hilltop House,tx,53.45,-1.96,,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EB,,7D,GB-SWA,Swansea - Townhill,tx,51.63,-3.97,0.1,27 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EB,,7D,GB-SWA,Tircoed,tx,51.68,-4.00,0.15,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EC,,7D,GB-TAM,Manchester - Bickerdike Court,tx,53.45,-2.19,0.07167,2B 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EC,,7D,GB-SLF,Manchester - Charter House,tx,53.48,-2.34,0.1,2B 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EC,,7D,GB-RCH,Manchester - Somerton Court,tx,53.53,-2.19,0.07098,2B 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EC,,7D,GB-MAN,Manchester One,tx,53.48,-2.24,0.02,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1ED,,8B,GB-WRT,Lymm Tennis Club,tx,53.38,-2.48,0.08,2A 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C1ED,,8B,GB-HAL,Runcorn - St Mary's Church,tx,53.33,-2.70,0.1,2A 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C1ED,,8B,GB-WRT,Warrington - Fairclough Mill,tx,53.39,-2.61,0.24,2A 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EE,,7D,GB-WLV,Wolverhampton - Mander House,tx,52.59,-2.13,0.115,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EF,,9B,GB-DUR,Bishop Auckland - Grange Hill Farm,tx,54.66,-1.64,0.12,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1EF,,9B,GB-DAL,Darlington - Memorial Hospital,tx,54.53,-1.56,0.1,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F0,,8A,GB-RCC,Dunsdale - Park Farm,tx,54.57,-1.07,0.28,3B 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F0,,8A,GB-RCC,Nunthorpe - Ormesby Bank,tx,54.54,-1.16,0.07729,3B 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F1,,8A,GB-TAM,Hyde Werneth Low Cricket Club,tx,53.43,-2.06,0.04,2B 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F1,,8A,GB-SKP,Stockport - Ratcliffe Towers,tx,53.41,-2.16,0.084,2B 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F2,,9A,GB-LAN,Chorley - Whitehouse Farm,tx,53.65,-2.60,0.1995,2C 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F2,,9A,GB-LAN,Preston - Sandown Court,tx,53.76,-2.70,0.1,2C 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F3,,8B,GB-DEV,Bishopsteignton - Teignmouth GC,tx,50.57,-3.53,0.2032,0F 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F3,,8B,GB-DEV,Bovey Tracey-Bottor Rock Fm,tx,50.61,-3.66,0.19,0F 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F3,,8B,GB-TOB,Torquay - Alpine Lodge,tx,50.47,-3.52,0.16,0F 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F4,,8B,GB-OXF,Oxford - Evenlode Tower,tx,51.72,-1.20,0.1,12 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F4,,8B,GB-OXF,Oxford - Plowman Tower,tx,51.77,-1.22,0.15,12 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F5,,10B,GB-BOL,Bolton - Dove Mill,tx,53.57,-2.46,0.06,0F 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F5,,10B,GB-BUR,Tottington - Four Lane Ends,tx,53.61,-2.36,0.1,0F 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F6,,7D,GB-WNH,Northampton - Moulton Park,tx,52.27,-0.88,0.2,17 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F7,,9B,GB-STH,Dumbleton Tower - Southampton,tx,50.90,-1.33,0.16,02 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F7,,9B,GB-HAM,Romsey Golf Club Romsey Road,tx,50.95,-1.47,,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F8,,9C,GB-ABC,Banbridge - Thornhill,tx,54.34,-6.28,0.071,25 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F8,,9C,GB-NMD,Castlewellan,tx,54.26,-5.94,0.01,25 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F8,,9C,GB-NMD,Cloughoge,tx,54.14,-6.35,0.01,25 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F8,,9C,GB-NMD,Corrinshingo,tx,54.17,-6.38,0.05,25 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F8,,9C,GB-NMD,Crossmaglen,tx,54.08,-6.61,0.01,25 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F8,,9C,GB-NMD,Forkhill,tx,54.07,-6.44,0.04,25 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F8,,9C,GB-NMD,Kilkeel - Moor Road,tx,54.06,-5.99,0.01,25 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F8,,9C,GB-NMD,Rathfriland,tx,54.24,-6.16,0.02,25 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F8,,9C,GB-NMD,Tullyhappy,tx,54.23,-6.41,0.09977,25 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F8,,9C,GB-NMD,Warrenpoint - Havelock Place,tx,54.10,-6.25,0.025,25 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F9,,9C,GB-STG,Earls Hill,tx,56.07,-4.06,0.2564,3F 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1F9,,9C,GB-STG,Stirling - Springkerse Ind Est,tx,56.11,-3.92,0.05,3F 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C1FA,,8A,GB-LAN,Accrington,tx,53.76,-2.38,0.03,2C 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C1FA,,8A,GB-BBD,Blackburn - Hospital,tx,53.74,-2.46,0.1,2C 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C1FA,,8A,GB-LAN,Burnley,tx,53.84,-2.26,0.101,2C 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C1FB,,9B,GB-OLD,Oldham - Hathershaw,tx,53.53,-2.10,0.05,2B 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C1FB,,9B,GB-OLD,Oldham - Rountree House,tx,53.54,-2.13,0.07,2B 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C1FB,,9B,GB-RCH,Rochdale - Roch Valley Radio Studio,tx,53.59,-2.17,0.033,2B 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C1FC,,10B,GB-CHW,Northwich Youth Centre,tx,53.26,-2.52,,,,,3,gb-ofcom-tx,2026-12-23
+E1,C1FD,,7D,GB-LIV,Liverpool - 31 Reservoir Road,tx,53.38,-2.88,0.1,2A 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1FD,,7D,GB-LIV,St Johns Beacon,tx,53.41,-2.98,0.1,2A 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C1FE,,11C,GB-CHE,Sutton Common,tx,53.21,-2.10,0.09016,2B 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C1FE,,11C,GB-MAN,Wythenshawe,tx,53.38,-2.26,0.1,2B 02,,,3,gb-ofcom-tx,2026-12-23
+E1,C1FF,,7D,GB-PTE,Peterborough - Cumberland House,tx,52.57,-0.24,0.2,1E 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C200,,9C,GB-ABE,Aberdeen - Stewart Park Court,tx,57.16,-2.14,0.085,,,,3,gb-ofcom-tx,2026-12-23
+E1,C201,,9B,GB-WRX,Wrexham -Ty Pawb,tx,53.05,-2.99,0.05,,,,3,gb-ofcom-tx,2026-12-23
+E1,C203,,9C,GB-PLY,Plymouth - Marine Academy,tx,50.41,-4.18,0.05,22 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C203,,9C,GB-PLY,Plymouth - Staddon Heights,tx,50.35,-4.12,0.2,22 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C205,,9C,GB-BDF,Bedford - Murdock Road,tx,52.15,-0.48,0.15,,,,3,gb-ofcom-tx,2026-12-23
+E1,C206,,9A,GB-BFS,Belfast - Grand Central,tx,54.60,-5.93,0.15,19 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C206,,9A,GB-LBC,Mullaghglass,tx,54.55,-6.08,0.05,19 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C207,,8A,GB-DNC,Doncaster - Shaftesbury House,tx,53.53,-1.09,0.18,2D 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C207,,8A,GB-DNC,Thorne - Bridge Street,tx,53.61,-0.96,0.0285,2D 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C209,,8A,GB-BKM,Aylesbury - Council Offices,tx,51.81,-0.81,0.2,16 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C209,,8A,GB-BKM,Buckingham Garden Centre,tx,51.99,-1.02,0.2,16 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C20A,,9C,GB-WIL,Bradford-on-Avon Community Centre,tx,51.34,-2.25,0.02,1D 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C20A,,9C,GB-WIL,Devizes - Gypsy Lane,tx,51.35,-1.97,0.3982,1D 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C20A,,9C,GB-WIL,Warminster - West Wilts Golf Club,tx,51.21,-2.18,0.15,1D 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C20B,,8B,GB-WIL,Marlborough Community Centre,tx,51.42,-1.72,0.0202,1A 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C20B,,8B,GB-SWD,Swindon - Brunel Tower,tx,51.56,-1.79,0.12,1A 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C20C,,9B,GB-KHL,Hull - Royal Infirmary,tx,53.74,-0.36,0.4,2F 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C20E,,7D,GB-NTT,Mapperley,tx,52.98,-1.13,,,,,3,gb-ofcom-tx,2026-12-23
+E1,C20F,,8B,GB-YOR,University of York,tx,53.95,-1.05,0.02,2E 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C20F,,8B,GB-YOR,York - Hospital,tx,53.97,-1.08,0.1,2E 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C211,,9C,GB-RUT,Brooke,tx,52.64,-0.75,0.2,41 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C211,,9C,GB-RUT,Stamford - Tinwell Business Park,tx,52.65,-0.53,0.2,41 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C212,,9B,GB-CBF,Leighton Buzzard - Page's Park Station,tx,51.91,-0.65,0.03,16 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C212,,9B,GB-MIK,Milton Keynes - YMCA,tx,52.04,-0.76,0.1493,16 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C213,,9B,GB-SHR,Cleehill,tx,52.38,-2.60,0.3136,37 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C215,,9A,GB-SGC,Thornbury,tx,51.61,-2.49,0.5972,23 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C216,,8B,GB-MON,Chepstow - Gaer Hill Farm,tx,51.68,-2.70,0.001,24 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C216,,8B,GB-TOF,Cwmbran - The Tower,tx,51.65,-3.02,0.05,24 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C216,,8B,GB-NWP,Newport - Hillview Flats,tx,51.58,-3.02,0.13,24 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C216,,8B,GB-CAY,Pontllanfraith B,tx,51.63,-3.15,0.0512,24 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C217,,9A,GB-PEM,Allansbank,tx,51.78,-4.74,0.2993,28 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C217,,9A,GB-PEM,Angle,tx,51.69,-5.09,1.001,28 07,,,3,gb-ofcom-tx,2026-12-23
+E1,C217,,9A,GB-CMN,Carmarthen - Penlan,tx,51.87,-4.31,0.6,28 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C218,,8A,GB-PEM,Arnold's Hill,tx,51.80,-4.88,1,28 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C218,,8A,GB-PEM,Brawdy,tx,51.87,-5.14,1,28 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C219,,8B,GB-WDU,Bonhill,tx,55.98,-4.56,,39 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C219,,8B,GB-AGB,Dunoon,tx,55.94,-4.94,0.03,39 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C219,,8B,GB-IVC,Greenock - Whinhill GC,tx,55.94,-4.76,0.2,39 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C219,,8B,GB-WDU,Kilbowie,tx,55.91,-4.40,0.02,39 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C21A,,9C,GB-HRT,St Albans - St Peters Church,tx,51.76,-0.34,0.36,16 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C21A,,9C,GB-HRT,Watford YMCA,tx,51.66,-0.40,0.186,16 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C21B,,8B,GB-NBL,Longhoughton Quarry,tx,55.43,-1.63,0.6,34 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C21B,,8B,GB-NBL,Shotton,tx,55.10,-1.63,0.5,34 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C21C,,8A,GB-BAS,Bath University,tx,51.38,-2.33,0.1,23 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C21C,,8A,GB-BAS,Clandown,tx,51.31,-2.46,0.15,23 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C21D,,9B,GB-SOS,Southend University Hospital,tx,51.55,0.69,0.2,,,,3,gb-ofcom-tx,2026-12-23
+E1,C21E,,8B,GB-LIN,Boston - Riverside Ind. Estate,tx,52.96,-0.01,0.5,32 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C21E,,8B,GB-LIN,Old Bolingbroke - Highfield Farm,tx,53.17,0.03,2.5,32 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C21F,,8B,GB-SRY,Egham - RHUL Campus,tx,51.43,-0.57,0.2,14 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C21F,,8B,GB-HRW,Harrow Campus (UofW),tx,51.58,-0.32,0.16,14 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C21F,,8B,GB-HIL,Hillingdon Hospital,tx,51.53,-0.46,,14 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C21F,,8B,GB-HNS,Isleworth - Easedale House,tx,51.46,-0.34,0.2,36 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C21F,,8B,GB-WSM,Marylebone Campus (UofW),tx,51.52,-0.16,0.2,14 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C221,,9A,GB-ESS,Colchester - Hospital,tx,51.91,0.90,1,,,,3,gb-ofcom-tx,2026-12-23
+E1,C222,,9C,GB-DOR,Nine Barrow Down,tx,50.63,-1.99,0.3987,0D 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C223,,9C,GB-CGN,Llanbadarn Fawr,tx,52.41,-4.06,0.15,28 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C224,,9A,GB-RCT,Aberdare - Leisure Centre,tx,51.71,-3.44,0.2051,36 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C224,,9A,GB-RCT,Ferndale Shooting Club,tx,51.66,-3.44,,36 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C224,,9A,GB-RCT,Mountain Ash GC,tx,51.69,-3.39,,36 04,,,3,gb-ofcom-tx,2026-12-23
+E1,C224,,9A,GB-RCT,Ystrad - Nant y Gwyddon landfill,tx,51.64,-3.47,,36 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C225,,9A,GB-CRY,Croydon Town,tx,51.37,-0.09,0.25,36 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C225,,9A,GB-HNS,Isleworth - Easedale House,tx,51.46,-0.34,0.09954,36 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C225,,9A,GB-WSM,Marylebone Campus (UofW),tx,51.52,-0.16,0.1493,14 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C225,,9A,GB-GRE,Shooters Hill,tx,51.47,0.07,0.1493,0B 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,C226,,8A,GB-HAM,Liphook,tx,51.07,-0.79,0.12,0A 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C226,,8A,GB-HAM,Petersfield,tx,51.01,-0.93,0.125,02 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C227,,9B,GB-NNH,Corby,tx,52.49,-0.70,,17 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C227,,9B,GB-NNH,Kettering - Riley Road,tx,52.41,-0.74,,17 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C228,,9B,GB-WLL,Preston House - Walsall,tx,52.58,-1.97,0.18,,,,3,gb-ofcom-tx,2026-12-23
+E1,C229,,8A,GB-KIR,Huddersfield - Royal Infirmary,tx,53.66,-1.82,0.139,2E 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C22A,,8A,GB-LEC,Loughborough - University,tx,52.77,-1.22,0.2,,,,3,gb-ofcom-tx,2026-12-23
+E1,C22B,,9C,GB-CLD,Halifax - Calderdale College,tx,53.72,-1.87,0.2,,,,3,gb-ofcom-tx,2026-12-23
+E1,C22D,,9C,GB-LDS,Wetherby Westgate,tx,53.93,-1.39,0.02,0F 05,,,3,gb-ofcom-tx,2026-12-23
+E1,C22E,,9C,GB-BEX,Bexley Heath,tx,51.46,0.14,0.4,,,,3,gb-ofcom-tx,2026-12-23
+E1,C22E,,9C,GB-KEN,Gravesend - Cyclopark,tx,51.42,0.35,0.3,,,,3,gb-ofcom-tx,2026-12-23
+E1,C22E,,9C,GB-GRE,Shooters Hill - Shrewsbury Hse,tx,51.47,0.07,0.12,,,,3,gb-ofcom-tx,2026-12-23
+E1,C22F,,8A,GB-ESS,Brentwood - Gibraltar House,tx,51.60,0.30,0.125,14 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C22F,,8A,GB-RDB,Ilford Hill,tx,51.56,0.07,0.2,25 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C22F,,8A,GB-HAV,Romford - Mercury House,tx,51.58,0.18,0.1261,14 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C230,,9B,GB-KEN,Broadstairs,tx,51.36,1.41,0.1,14 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C230,,9B,GB-KEN,Guston,tx,51.14,1.32,1,14 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C230,,9B,GB-KEN,Hythe - Sene Valley GC,tx,51.08,1.10,0.2,14 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C231,,9A,GB-WNH,Cold Ashby,tx,52.39,-1.06,0.9616,,,,3,gb-ofcom-tx,2026-12-23
+E1,C232,,7D,GB-KEN,Canterbury - Maxted Street,tx,51.16,1.04,0.2,14 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C232,,7D,GB-KEN,Canterbury - Neal's Place Farm,tx,51.29,1.05,0.15,14 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C232,,7D,GB-KEN,Whitstable - Wraik Hill,tx,51.34,1.01,0.1,14 11,,,3,gb-ofcom-tx,2026-12-23
+E1,C235,,8B,GB-KEN,Boxley - Harp Farm,tx,51.31,0.55,,25 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C235,,8B,GB-KEN,Tonbridge - St Julians,tx,51.25,0.21,0.2,25 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C235,,8B,GB-KEN,Tunbridge Wells - Royal Wells Hotel,tx,51.13,0.26,0.101,25 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C236,,8B,GB-DOR,St Catherine's Hill B,tx,50.76,-1.80,,0D 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C237,,7D,GB-RFW,Paisley - Oliphant Court,tx,55.82,-4.47,0.15,,,,3,gb-ofcom-tx,2026-12-23
+E1,C238,,9A,GB-MDW,Gillingham DAB,tx,51.37,0.56,0.1,01 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C238,,9A,GB-KEN,Minster,tx,51.42,0.83,,01 01,,,3,gb-ofcom-tx,2026-12-23
+E1,C239,,7D,GB-LUT,Luton - Farley Hill,tx,51.88,-0.44,0.1,16 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,C23A,,7D,GB-ESX,Hastings Ridge,tx,50.88,0.59,,,,,3,gb-ofcom-tx,2026-12-23
+E1,C23B,,7D,GB-ESS,Chelmsford - City Sound,tx,51.72,0.47,,,,,3,gb-ofcom-tx,2026-12-23
+E1,C23C,,9C,GB-DEV,Awliscombe - Honiton,tx,50.81,-3.22,0.2,36 10,,,3,gb-ofcom-tx,2026-12-23
+E1,C23C,,9C,GB-DEV,Sidmouth - Stowford CC,tx,50.70,-3.25,0.1,36 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C23D,,8B,GB-HRT,Bishop's Stortford,tx,51.88,0.14,0.3,16 13,,,3,gb-ofcom-tx,2026-12-23
+E1,C23D,,8B,GB-ESS,Harlow - Willowfield Tower,tx,51.76,0.10,0.3,06 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C23E,,7D,GB-DOR,Cranevalley Golf Club,tx,50.88,-1.90,0.4,,,,3,gb-ofcom-tx,2026-12-23
+E1,C23F,,9B,GB-NAY,Baidlandhill Farm,tx,55.72,-4.77,0.15,40 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,C23F,,9B,GB-NAY,Largs - Routenburn Golf Club,tx,55.81,-4.87,0.2,40 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C240,,9A,GB-IOW,Bembridge Fort,tx,50.67,-1.12,0.15,02 15,,,3,gb-ofcom-tx,2026-12-23
+E1,C240,,9A,GB-IOW,Newport Golf Course,tx,50.68,-1.28,0.2,02 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C241,,9B,GB-NYK,Ilkley - Upper Austby Farm,tx,53.95,-1.85,0.15,3A 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,C241,,9B,GB-BRD,Keighley - Middlemoor Farm,tx,53.89,-1.88,0.075,3A 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C241,,9B,GB-NYK,Sutton-in-Craven - Valley Farm,tx,53.89,-1.98,0.15,3A 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C242,,9C,GB-WGN,Wigan - Billinge,tx,53.51,-2.72,0.295,2A 03,,,3,gb-ofcom-tx,2026-12-23
+E1,C243,,9B,GB-SLK,East Kilbride - Clyde Tower,tx,55.76,-4.16,,39 16,,,3,gb-ofcom-tx,2026-12-23
+E1,C243,,9B,GB-SLK,Hamilton - SLC HQ,tx,55.78,-4.05,,39 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C243,,9B,GB-SLK,Strathaven Hotel,tx,55.68,-4.06,,39 14,,,3,gb-ofcom-tx,2026-12-23
+E1,C248,,9A,GB-CAM,Huntingdon - King's Bush Farm,tx,52.30,-0.15,0.5,15 12,,,3,gb-ofcom-tx,2026-12-23
+E1,C248,,9A,GB-CAM,Paxton Hill,tx,52.25,-0.23,0.5,15 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,C249,,7D,GB-SND,Hastings Hill,tx,54.88,-1.45,0.13,34 06,,,3,gb-ofcom-tx,2026-12-23
+E1,C249,,7D,GB-SND,Hendon,tx,54.89,-1.36,0.8,34 09,,,3,gb-ofcom-tx,2026-12-23
+E1,C24A,,9C,GB-SHR,The Wrekin,tx,52.67,-2.55,0.2,,,,3,gb-ofcom-tx,2026-12-23
+E1,C24C,,7D,GB-WOR,Worcester - Perry Wood School,tx,52.19,-2.19,0.149,,,,3,gb-ofcom-tx,2026-12-23
+E1,C24E,,8A,GB-ABC,Bleary,tx,54.42,-6.36,0.12,19 17,,,3,gb-ofcom-tx,2026-12-23
+E1,C251,,9A,GB-SAY,Alloway - Balig Farm,tx,55.42,-4.68,0.3,40 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,C255,,9C,GB-CMA,Dalton-in-Furness - High Haume Farm,tx,54.17,-3.19,0.2,07 08,,,3,gb-ofcom-tx,2026-12-23
+E1,C257,,9A,GB-SOM,Yeovil - Huish Park,tx,50.95,-2.67,0.15,21 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HAM,ALTON,tx,51.14,-0.97,0.05,0C 13,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ABC,ARMAGH,tx,54.34,-6.63,5,19 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DBY,ASHBOURNE,tx,53.01,-1.73,0.5,20 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,ASHBURTON,tx,50.51,-3.75,0.3,0E 17,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-RCT,Aberdare,tx,51.70,-3.40,0.2,24 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-MON,Abergavenny,tx,51.81,-3.10,0.4886,24 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BGW,Abertillery,tx,51.71,-3.12,1,24 15,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NYK,Acklam Wold,tx,54.05,-0.79,2,2E 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KIR,Ainley Top,tx,53.67,-1.81,0.6,3A 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SFK,Aldeburgh,tx,52.18,1.57,1.8,31 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HRY,Alexandra Palace,tx,51.59,-0.13,3.2,0B 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-STS,Alsagers Bank,tx,53.03,-2.28,2.5,35 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-AGY,Amlwch Nebo,tx,53.39,-4.30,0.6,05 16,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ANS,Angus,tx,56.56,-2.99,10,3C 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ANS,Ardovie Quarry,tx,56.71,-2.67,1,3C 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GWN,Arfon,tx,53.02,-4.27,3.909,05 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ELN,Athelstaneford,tx,55.97,-2.78,1,43 15,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BKM,Aylesbury ATE,tx,51.82,-0.81,0.6,16 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GWN,BALA,tx,52.92,-3.54,0.3,29 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,BAMPTON,tx,51.00,-3.47,0.6,0E 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DGY,BARSKEOCH HILL,tx,54.93,-3.86,2,42 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,BEER,tx,50.70,-3.09,0.05,0E 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SLK,BIGGAR,tx,55.58,-3.56,0.6,44 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DBY,BIRCH VALE,tx,53.37,-1.96,0.05,2B 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DBY,BOLEHILL,tx,53.09,-1.56,0.3,20 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-TOB,BRIXHAM,tx,50.40,-3.52,0.3,0E 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WOR,BROMSGROVE,tx,52.36,-2.08,1.954,1C 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WSM,BT Tower,tx,51.52,-0.14,0.8,08 17,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,BUDLEIGH SALTERTON,tx,50.63,-3.35,0.6,0E 13,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,BURNHAM,tx,52.95,0.67,0.9772,33 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ABE,Balgownie,tx,57.18,-2.12,0.3,3E 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CCG,Ballycastle Forest,tx,55.19,-6.25,0.1,19 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-AND,Bangor,tx,54.66,-5.68,0.4,19 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMA,Barrow,tx,54.13,-3.20,0.6,07 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HAM,Basingstoke,tx,51.23,-1.08,1,03 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BAS,Bath,tx,51.39,-2.33,1.954,23 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-TOB,Beacon Hill North,tx,50.45,-3.61,4.666,0E 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SFK,Beccles South Road,tx,52.45,1.56,0.05,33 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LDS,Beecroft Hill,tx,53.81,-1.64,1.857,3A 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LIN,Belmont,tx,53.34,-0.17,4.456,32 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-STG,Ben Gullipen,tx,56.21,-4.26,2,3D 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CWY,Betws Y Coed,tx,53.11,-3.76,0.6,05 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NYK,Bilsdale,tx,54.36,-1.15,5,3B 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DOR,Bincombe Hill,tx,50.66,-2.44,0.9772,0D 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BPL,Blackpool - Princess Street,tx,53.81,-3.05,0.12,2C 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CGN,Blaenplwyf,tx,52.36,-4.10,4.666,28 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KEN,Bluebell Hill (TV),tx,51.32,0.52,6.3,01 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WIL,Blunsdon DAB,tx,51.61,-1.79,4,1A 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SFK,Blythburgh Water Tower,tx,52.31,1.60,1.2,31 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-OXF,Boars Hill C,tx,51.72,-1.30,1.2,12 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LIN,Boston Wyberton,tx,52.96,-0.02,0.3,32 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-MIK,Bow Brickhill,tx,52.00,-0.67,1.824,16 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-EDH,Braid Hills,tx,55.91,-3.20,0.9772,43 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ESS,Braintree Grid,tx,51.87,0.58,0.1,06 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,Brandon E,tx,52.45,0.59,1.2,31 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-POW,Brecon VHF,tx,51.96,-3.41,0.5,28 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ZET,Bressay,tx,60.13,-1.10,4.5,45 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DOR,Bridport,tx,50.72,-2.78,0.2,0E 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-FMO,Brougher Mountain,tx,54.42,-7.46,3.2,19 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMA,Broughton Moor,tx,54.68,-3.46,1.3,07 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SAY,Brown Carrick Hill,tx,55.41,-4.70,2.4,40 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ERY,Buckton Barn,tx,54.12,-0.22,1.5,2F 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,Bude,tx,50.83,-4.53,0.2932,04 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SFK,Bungay Manor Farm,tx,52.44,1.45,0.05,31 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WSX,Burton Down,tx,50.91,-0.63,0.1222,0A 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DBY,Buxton,tx,53.28,-1.91,0.9772,20 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DBY,CALVER PEAK,tx,53.27,-1.65,1,20 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BKM,CHEPPING WYCOMBE,tx,51.61,-0.73,0.6012,03 16,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BKM,CHESHAM,tx,51.70,-0.62,0.1,16 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HLD,COW HILL,tx,56.81,-5.09,1,3D 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WIL,CROCKERTON,tx,51.18,-2.18,0.5,1D 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,Caister Ormesby Road,tx,52.66,1.72,0.025,33 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DGY,Cambret Hill,tx,54.89,-4.30,2.4,42 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NMD,Camlough,tx,54.16,-6.39,3,19 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-AGB,Campbeltown,tx,55.41,-5.62,0.6,3D 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,Caradon Hill,tx,50.51,-4.44,2.387,04 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMN,Carmarthen,tx,51.87,-4.31,0.6,27 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMN,Carmel,tx,51.82,-4.07,4.886,27 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ANN,Carnmoney Hill,tx,54.68,-5.93,1,19 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SRY,Caterham Old Park Wood,tx,51.26,-0.09,2.4,08 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GLG,Cathcart,tx,55.83,-4.29,0.01,39 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SOM,Chard,tx,50.87,-2.91,0.6,21 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KEN,Charing Hill,tx,51.22,0.81,2,01 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KEN,Chartham,tx,51.27,1.01,1,01 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NBL,Chatton,tx,55.53,-1.83,3.2,34 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DBY,Chesterfield,tx,53.28,-1.43,1,2D 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NWP,Christchurch,tx,51.60,-2.94,2,24 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GLS,Churchdown Hill,tx,51.87,-2.18,2,1B 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ESS,Clacton,tx,51.80,1.16,0.012,06 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ELS,Clettraval,tx,57.62,-7.44,1.954,3D 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DNC,Clifton,tx,53.46,-1.22,2,2D 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SHR,Clun,tx,52.41,-2.99,0.6,37 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-POW,Clyro,tx,52.08,-3.16,1.2,28 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SOM,Coker Hill,tx,50.92,-2.70,2,21 16,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,Colkirk,tx,52.80,0.84,0.2443,33 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CWY,Conwy,tx,53.27,-3.83,0.5,05 13,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BRC,Coppid Beech,tx,51.41,-0.80,0.9772,03 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LEC,Copt Oak,tx,52.71,-1.29,1.5,41 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-COV,Coventry - Samuel Vale House,tx,52.41,-1.51,0.5,18 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HAM,Crabwood Farm,tx,51.06,-1.36,1.5,02 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-FIF,Craigkelly,tx,56.07,-3.23,5,3F 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KEN,Creteway Down,tx,51.10,1.18,0.25,01 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-PKN,Crieff,tx,56.36,-3.92,0.6,3C 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SCB,Crumhaugh Hill,tx,55.41,-2.81,1,44 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BRY,Crystal Palace,tx,51.42,-0.07,9.55,0B 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DGY,DUMFRIES SOUTH,tx,55.05,-3.61,1,42 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GLS,DURSLEY,tx,51.67,-2.31,0.25,23 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,Daffy Green,tx,52.65,0.87,1.2,33 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ESS,Danbury,tx,51.72,0.58,2,06 16,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.00001,,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-EAY,Darvel,tx,55.58,-4.29,9.55,40 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BBD,Darwen,tx,53.70,-2.44,0.1,2C 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WNH,Daventry,tx,52.25,-1.14,9.55,17 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GWN,Deiniolen,tx,53.14,-4.13,0.3,05 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BFS,Divis A,tx,54.61,-6.01,9.55,19 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GWN,Dolgellau,tx,52.75,-3.89,0.65,05 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DNC,Doncaster - Shaftesbury House,tx,53.53,-1.09,0.022,2D 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SRY,Dorking,tx,51.22,-0.33,0.2,0C 15,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,,Douglas,tx,54.14,-4.49,5,09 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KEN,Dover,tx,51.11,1.25,1.91,01 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,Downham Market ESS,tx,52.61,0.37,0.3,33 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-FIF,Drumcarrow Craig,tx,56.31,-2.87,1.2,3C 17,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KEN,Dunkirk,tx,51.29,0.98,2,01 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ABD,Durris,tx,57.00,-2.39,10,3E 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WSX,EAST GRINSTEAD,tx,51.11,-0.02,0.65,0A 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-FMO,ENNISKILLEN,tx,54.36,-7.64,0.5,19 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-STG,Earls Hill - DAB,tx,56.07,-4.06,2,3F 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ESX,Eastbourne DAB Cavendish Hotel,tx,50.76,0.29,0.3,0A 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BGW,Ebbw Vale,tx,51.77,-3.22,0.5,24 13,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-RCT,Eglwysilan,tx,51.61,-3.30,1.2,24 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ELS,Eitshal,tx,58.18,-6.58,5,3D 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KIR,Emley Moor,tx,53.61,-1.66,7.413,2E 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HRT,Epping Green,tx,51.74,-0.13,2,16 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-RCC,Eston Nab,tx,54.56,-1.12,1,3B 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,Exeter (St Thomas),tx,50.72,-3.56,4,0E 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SCB,Eyemouth,tx,55.83,-2.09,2,44 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WNH,Farthinghoe,tx,52.04,-1.22,1.2,12 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SFK,Felixstowe Walton Avenue,tx,51.95,1.33,0.72,31 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NET,Fenham,tx,54.98,-1.66,1.995,34 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WSX,Findon,tx,50.85,-0.41,0.28,0A 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-PEM,Fishguard,tx,52.01,-5.00,0.1954,28 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NTT,Fishpond Hill,tx,53.14,-1.23,1,30 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NTL,Foel Fynyddau,tx,51.63,-3.76,1,27 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-POR,Fort Widley,tx,50.85,-1.07,1,02 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HAM,Freeth Allotments,tx,50.88,-1.28,0.033,02 13,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ABD,GARTLEY MOOR,tx,57.38,-2.76,1.7,3E 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GLG,GLASGOW GLENFINNAN ROAD,tx,55.89,-4.29,0.01,39 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,GREAT YARMOUTH,tx,52.60,1.72,0.5,33 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-PEM,GREENHILL,tx,51.67,-5.00,1,28 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,GULVAL,tx,50.13,-5.53,0.013,04 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NNH,Geddington,tx,52.45,-0.67,5,17 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SAY,Girvan,tx,55.24,-4.81,0.6,40 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GLG,Glasgow - William Street,tx,55.86,-4.27,0.3,39 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DBY,Glossop,tx,53.46,-1.96,0.5,2B 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LIN,Grantham Newgate,tx,52.92,-0.59,0.8,32 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HLD,Grantown,tx,57.32,-3.66,1.2,38 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,Great Massingham,tx,52.77,0.65,5,33 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SRY,Guildford,tx,51.23,-0.61,4.886,0C 16,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NBL,HAYDON BRIDGE,tx,54.96,-2.30,0.3,34 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,HELSTON,tx,50.10,-5.29,1,04 16,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NYK,HEYSHAW,tx,54.06,-1.74,0.25,2E 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HAM,Hannington,tx,51.31,-1.24,5,03 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ESS,Harlow - Rye Hill,tx,51.74,0.10,1,06 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NYK,Harrogate - Hildebrand,tx,54.00,-1.59,1.2,2E 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SRY,Haslemere,tx,51.09,-0.74,0.63,0C 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LAN,Haslingden,tx,53.71,-2.31,1,2C 15,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ESX,Hastings,tx,50.86,0.57,3,0A 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-PEM,Haverfordwest,tx,51.90,-4.87,1,28 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SHR,Hazler Hill,tx,52.53,-2.79,0.65,37 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,Heacham Bottom Farm,tx,52.89,0.50,0.6,33 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WOR,Headless Cross GSC,tx,52.29,-1.95,0.0152,13 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ESX,Heathfield,tx,50.98,0.23,5,0A 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CLD,Hebden Bridge,tx,53.74,-2.02,0.2,3A 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-OXF,Hemdean,tx,51.48,-0.98,0.5,03 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HRT,Hemel Hempstead (Pimlico),tx,51.73,-0.43,4,16 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SND,Hendon,tx,54.89,-1.36,0.8,34 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-MTY,Heolgerrig,tx,51.74,-3.42,1,24 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ERY,High Hunsley,tx,53.80,-0.57,2,2F 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BKM,High Wycombe,tx,51.64,-0.76,0.2,16 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,Holcombe Down,tx,50.57,-3.51,0.5,0E 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KIR,Holme Moss,tx,53.53,-1.86,2,3A 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-AGY,Holyhead South Stack,tx,53.31,-4.68,1,05 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-FLN,Holywell Brynford Hill,tx,53.27,-3.22,0.3,2A 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WSX,Horsham TE,tx,51.06,-0.32,0.024,0A 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SRY,Hungry Hill,tx,51.23,-0.82,0.08,0C 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,Huntshaw Cross,tx,50.98,-4.10,2.443,0E 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NSM,Hutton,tx,51.33,-2.92,0.6,23 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GLS,ICOMB HILL,tx,51.90,-1.71,1,1B 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BRD,Idle,tx,53.83,-1.75,0.3,2E 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SCB,Innerleithen,tx,55.62,-3.07,0.3,43 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,Ivybridge,tx,50.37,-3.93,0.25,22 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SCB,JEDBURGH,tx,55.49,-2.54,0.1,44 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMA,KESWICK,tx,54.59,-3.12,1,07 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ORK,Keelylang Hill B,tx,58.98,-3.08,10,45 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BRD,Keighley,tx,53.90,-1.90,2,3A 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMA,Kendal,tx,54.31,-2.71,3.2,07 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CRY,Kenley,tx,51.32,-0.09,0.05,0B 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NET,Kenton TE,tx,55.00,-1.67,0.01,34 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WOR,Kidderminster,tx,52.36,-2.28,0.092,1C 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SWA,Kilvey Hill,tx,51.63,-3.92,4.1,27 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,Kings Lynn,tx,52.82,0.49,0.6,33 13,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,Kingsbridge,tx,50.27,-3.79,0.5,22 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,Kingswear,tx,50.35,-3.57,0.4,0E 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HLD,Kingussie,tx,57.06,-4.03,0.5863,38 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NLK,Kirk O'Shotts,tx,55.85,-3.83,9.55,3F 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LIN,Kirkby Underwood,tx,52.83,-0.43,1.2,32 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DGY,Kirkconnel,tx,55.41,-3.98,1,42 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-PKN,Kirkton Mailer,tx,56.37,-3.45,3.981,3C 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-MRY,Knockmore,tx,57.53,-3.14,5,38 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMA,Knott Hall,tx,54.38,-2.59,1,07 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DBY,LADDER HILL,tx,53.31,-1.96,0.2512,20 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DGY,LANGHOLM,tx,55.14,-3.01,0.5,42 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-STS,LEEK,tx,53.10,-2.00,0.6,35 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-RCH,LITTLEBOROUGH,tx,53.65,-2.08,0.6,2B 17,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-POW,LLanidloes,tx,52.45,-3.55,0.3,05 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LAN,Lancaster,tx,54.09,-2.78,4.886,2C 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GLS,Lark Stoke,tx,52.08,-1.73,3,18 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-MEA,Larne,tx,54.86,-5.83,0.2,19 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WAR,Leamington Spa,tx,52.29,-1.52,0.1,18 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SRY,Leatherhead Stoke dAbernon,tx,51.32,-0.37,0.05,0C 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LCE,Leicester Cardinal,tx,52.64,-1.13,0.3,41 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,,Les Platons,tx,49.25,-2.10,2,10 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,,Les Touillets,tx,49.46,-2.58,0.475,11 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HRT,Letchworth,tx,51.98,-0.20,0.6,16 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WOR,Lickey Hills,tx,52.38,-2.01,1,13 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CCG,Limavady,tx,55.11,-6.89,6.3,19 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LIN,Lincoln Clayton Road,tx,53.21,-0.55,0.6,32 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WSX,Little Prestwood Farm,tx,51.13,-0.24,1.173,0A 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-AGY,Llanddona,tx,53.31,-4.13,5,05 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GWN,Llandecwyn,tx,52.91,-4.02,0.5,05 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-POW,Llandinam,tx,52.48,-3.40,2,05 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-POW,Llandrindod Wells,tx,52.26,-3.44,5,28 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CGN,Llandyfriog,tx,52.05,-4.41,1,28 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMN,Llanelli,tx,51.70,-4.16,0.6,27 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WRX,Llangollen Pennant Farm,tx,52.95,-3.12,0.4,29 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEN,Llangollen VHF,tx,53.03,-3.18,5,29 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DRS,Londonderry,tx,55.00,-7.37,6.3,19 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-POW,Long Mountain,tx,52.64,-3.09,1,05 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CLD,Luddenden,tx,53.72,-1.93,0.3,3A 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SHR,Ludlow,tx,52.36,-2.74,1.2,37 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DOR,Lyme Regis,tx,50.74,-2.93,0.4,0E 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NTL,MAESTEG,tx,51.61,-3.67,0.3,27 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NBL,MORPETH,tx,55.17,-1.66,1.1,34 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CAY,MYNYDD MACHEN,tx,51.60,-3.12,1,24 17,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GWN,Machynlleth,tx,52.59,-3.89,0.5,05 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CCG,Maddybenny More,tx,55.18,-6.67,1.5,19 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CAM,Madingley,tx,52.22,0.04,4,15 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WNM,Maidenhead Hyde Farm,tx,51.55,-0.78,1,03 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WOR,Malvern,tx,52.12,-2.33,5,1C 15,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-MAN,Manchester - City Tower,tx,53.48,-2.24,0.5,2B 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ESS,Manningtree,tx,51.92,1.09,5,06 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NTT,Mapperley Ridge,tx,52.98,-1.13,1,30 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SHR,Market Drayton,tx,52.91,-2.49,0.03388,37 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ABD,Meldrum,tx,57.39,-2.40,10,3E 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HLD,Melvaig,tx,57.84,-5.78,1.5,3D 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WBK,Membury,tx,51.48,-1.56,5,1A 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SOM,Mendip,tx,51.24,-2.63,5.863,23 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SFK,Mendlesham,tx,52.23,1.11,4.3,31 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WSX,Midhurst,tx,51.02,-0.70,6.016,0A 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-AGB,Millburn Muir,tx,55.98,-4.60,0.4,39 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-FLN,Moel y Parc,tx,53.22,-3.31,10,29 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DGY,Moffat North,tx,55.34,-3.47,0.3,42 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-MON,Monmouth,tx,51.81,-2.69,0.23,24 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMA,Morecambe Bay,tx,54.20,-3.17,5,07 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ABD,Mormond Hill DAB,tx,57.60,-2.03,2,3E 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HLD,Mounteagle,tx,57.59,-4.28,10,38 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CHE,Mow Cop,tx,53.12,-2.21,2,35 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BGE,Mynydd Baedan,tx,51.56,-3.63,0.75,27 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMN,Mynydd Pencarreg,tx,52.07,-4.08,1,28 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMN,Mynydd Sylen,tx,51.75,-4.15,1.2,28 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-AND,NEWTOWNARDS,tx,54.59,-5.68,0.45,19 13,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NTT,NOTTINGHAM,tx,52.99,-1.25,0.032,30 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WIL,Naish Hill,tx,51.42,-2.08,1.91,1D 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NMD,Newcastle,tx,54.20,-5.91,2,19 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NET,Newcastle upon Tyne - Cale Cross House,tx,54.97,-1.61,0.025,34 15,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ESX,Newhaven,tx,50.79,0.04,0.9792,0A 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,Newquay Hillcrest,tx,50.40,-5.05,0.5,04 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NBL,Newton,tx,54.98,-1.95,1,34 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DOR,Nine Barrow Down,tx,50.63,-1.99,1.5,0D 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,North Hessary Tor,tx,50.55,-4.01,3.2,22 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,North Walsham,tx,52.83,1.38,0.07,33 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WNH,Northampton,tx,52.28,-0.89,2,17 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WAR,Nuneaton - Hartshill Quarry,tx,52.54,-1.50,0.5,18 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-AGB,Oban,tx,56.40,-5.49,1.173,3D 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BGE,Ogmore Vale,tx,51.59,-3.55,0.6,27 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,Okehampton,tx,50.75,-4.01,0.6,0E 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NYK,Olivers Mount,tx,54.27,-0.40,2,2E 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SFK,Oulton,tx,52.49,1.72,0.95,33 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-OXF,Oxford,tx,51.79,-1.18,9.55,12 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SCB,Peebles,tx,55.66,-3.23,0.3,43 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,Penaligon Downs,tx,50.48,-4.78,1.2,04 13,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-MLN,Pencuik,tx,55.82,-3.19,1,3F 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LAN,Pendle Forest,tx,53.84,-2.27,4.886,2C 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CWY,Penmaen Rhos,tx,53.29,-3.68,0.6,05 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMA,Penrith - Beacon Hill,tx,54.67,-2.73,4,07 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CAM,Peterborough,tx,52.51,-0.34,4.886,1E 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HRT,Pin Green,tx,51.92,-0.18,1.2,16 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-PKN,Pitlochry,tx,56.69,-3.76,1,3C 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-PLY,Plympton,tx,50.38,-4.07,1.954,22 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DUR,Pontop Pike,tx,54.87,-1.77,7.64,34 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-TOF,Pontypool,tx,51.69,-3.04,0.5,24 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BCP,Poole,tx,50.73,-1.95,1.954,0D 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-AGB,Port Ellen,tx,55.63,-6.23,1,3D 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,,Port St Mary,tx,54.08,-4.74,0.4,09 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-PEM,Presely,tx,51.94,-4.66,5,28 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SGC,Pur Down,tx,51.49,-2.56,1,23 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SFK,Puttocks Hill,tx,52.29,0.78,2,31 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-STS,Pye Green,tx,52.73,-2.02,1.75,35 13,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DBY,Quarndon,tx,52.97,-1.51,3,20 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DUR,ROMALDKIRK,tx,54.59,-2.04,1,3B 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ESX,RYE,tx,50.95,0.71,0.2,0A 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,,Ramsey UHF,tx,54.31,-4.38,0.2,09 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ABD,Redmoss,tx,57.11,-2.10,1.2,3E 13,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,Redruth,tx,50.21,-5.24,1.954,04 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SRY,Reigate,tx,51.25,-0.20,0.955,0B 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NTL,Rheola,tx,51.74,-3.68,0.6,27 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-RCT,Rhondda,tx,51.63,-3.46,1,24 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SHR,Rhosfach Farm,tx,52.88,-3.09,0.25,37 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CAY,Rhymney,tx,51.73,-3.27,1,24 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HEF,Ridge Hill,tx,52.00,-2.54,10,1C 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-AGB,Rosneath,tx,55.99,-4.79,1.8,39 0C,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-AGB,Rothesay,tx,55.88,-5.00,1,39 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-IOW,Rowridge,tx,50.68,-1.37,5,02 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HLD,Rumster Forest,tx,58.33,-3.37,10,38 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ZET,SCALLOWAY,tx,60.14,-1.28,0.1,45 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,SIDMOUTH,tx,50.68,-3.22,0.1,0E 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SGC,SISTON,tx,51.47,-2.48,0.0182,23 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NYK,SKIPTON UHF,tx,53.96,-2.14,1.6,2E 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,SLAPTON,tx,50.26,-3.66,0.3,22 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,ST AUSTELL,tx,50.35,-4.80,0.9,04 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,ST JUST,tx,50.14,-5.66,0.6,04 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ESX,ST MARKS VP,tx,51.11,0.26,0.02,01 13,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SHF,STOCKSBRIDGE,tx,53.49,-1.59,1.2,2D 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SFK,SUDBURY,tx,52.00,0.78,2.4,06 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-OLD,Saddleworth,tx,53.54,-2.02,0.6,2B 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WIL,Salisbury,tx,51.06,-1.81,2,1D 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMA,Sandale,tx,54.75,-3.14,9.55,07 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CBF,Sandy Heath,tx,52.13,-0.24,4.886,16 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NLN,Scunthorpe - Trent View House,tx,53.57,-0.67,0.6,32 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DUD,Sedgley Beacon Lane,tx,52.55,-2.12,0.006,37 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SCB,Selkirk,tx,55.56,-2.79,9.772,44 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-RFW,Sergeant Law,tx,55.81,-4.47,1,39 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ESS,Sewards End,tx,52.03,0.29,1,15 17,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DOR,Shaftesbury DAB,tx,51.03,-2.19,2,0D 15,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SHF,Sheffield,tx,53.38,-1.51,4,2D 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LEC,Shepshed Nook,tx,52.76,-1.28,0.06,41 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NBL,Shilbottle,tx,55.37,-1.70,0.95,34 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LIN,Skegness Candlesbury,tx,53.19,0.18,2,32 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-RCC,Skinninggrove,tx,54.56,-0.90,0.3,3B 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HLD,Skriaig,tx,57.39,-6.24,5,3D 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-AGB,South Knapdale,tx,55.92,-5.46,5,3D 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SOS,Southend TE,tx,51.54,0.70,0.024,06 13,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LIN,Spalding Drove,tx,52.77,-0.14,0.069,1E 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DOR,St Catherines Hill,tx,50.76,-1.80,0.6,0D 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,St Erth Canons Town,tx,50.17,-5.44,0.1,04 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LIV,St Johns Beacon,tx,53.41,-2.98,0.5,2A 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,St Mawes Water Tower,tx,50.17,-5.02,0.5,04 15,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-RUT,Stamford Old Quarry,tx,52.66,-0.50,0.15,1E 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DBY,Stanton Moor,tx,53.17,-1.63,1.5,20 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GLS,Stockend Wood,tx,51.78,-2.23,1.2,1B 16,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,Stockland Hill,tx,50.81,-3.10,5,0E 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,Stoke Holy Cross,tx,52.57,1.33,4.886,33 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DRS,Strabane,tx,54.80,-7.39,1.6,19 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DGY,Stranraer,tx,54.93,-4.95,0.8,42 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-STS,Sutton Coldfield,tx,52.60,-1.83,10,13 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,Swaffham,tx,52.63,0.72,4,33 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KEN,Swingate,tx,51.14,1.34,1,01 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-PEM,TENBY,tx,51.66,-4.74,0.6,28 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DGY,THORNHILL,tx,55.18,-3.80,0.6,42 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DEV,TIVERTON,tx,50.90,-3.51,0.2,0E 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,TRURO,tx,50.26,-5.04,0.5,04 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KEN,TURNPIKE HILL,tx,51.07,1.07,0.1,01 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,Tacolneston,tx,52.52,1.14,3.54,33 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SOM,Taunton DAB,tx,51.06,-3.07,1,21 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-FIF,Tay Bridge,tx,56.44,-2.93,0.6,3C 16,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KEN,Thanet,tx,51.36,1.40,0.6685,01 0A,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SHR,The Wrekin,tx,52.67,-2.55,4.886,37 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,Thetford DAB,tx,52.42,0.74,0.25,33 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-STS,Tick Hill,tx,53.00,-2.06,1.954,35 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SHR,Titterstone Cleehill,tx,52.40,-2.59,2,37 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CLD,Todmorden,tx,53.71,-2.07,1,2C 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-HAM,Toot Hill,tx,50.96,-1.45,1,02 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CON,Torpoint Withnoe Lane,tx,50.35,-4.24,0.6,22 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WSX,Truleigh Hill,tx,50.88,-0.26,1.8,0A 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-ABD,Tullich,tx,57.07,-3.03,0.6,3E 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-MEA,Tully Quarry,tx,54.84,-6.19,0.6,19 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KEN,Tunbridge Wells,tx,51.17,0.30,3.1,01 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SAW,Turners Hill A,tx,52.50,-2.05,9.55,13 0F,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NTL,Varteg Hill,tx,51.75,-3.77,0.6,27 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-IOW,Ventnor,tx,50.60,-1.20,0.6,02 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,WELLS NEXT THE SEA,tx,52.94,0.95,2,33 14,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,WEST LYNN DAB,tx,52.74,0.38,0.6,33 12,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-RCH,WHITWORTH,tx,53.68,-2.17,0.1,2C 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-GLS,WINCHCOMBE,tx,51.96,-1.95,0.1,1B 02,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DOR,WINTERBORNE STICKLAND,tx,50.85,-2.23,0.6,0D 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SFK,WOODBRIDGE,tx,52.10,1.32,0.5,31 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LEC,Waltham,tx,52.80,-0.80,4.775,41 10,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SFK,Warren Heath,tx,52.04,1.20,1.2,31 03,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-DUR,Weardale,tx,54.74,-1.96,0.8,34 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NNH,Wellingborough,tx,52.30,-0.68,0.017,17 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-VGL,Wenvoe,tx,51.46,-3.28,7.818,24 01,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NFK,West Runton,tx,52.92,1.25,1,33 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LAN,Whalley,tx,53.81,-2.41,0.3,2C 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NYK,Wharfedale,tx,53.93,-1.70,1,3A 16,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NYK,Whitby Business Park,tx,54.47,-0.60,0.9333,2E 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMA,Whitehaven,tx,54.50,-3.56,2,07 04,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-BNH,Whitehawk Hill,tx,50.82,-0.11,2,0A 0E,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-NTY,Whitley Bay,tx,55.04,-1.45,0.01,34 05,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-SFK,Wickhambrook,tx,52.19,0.55,10,31 08,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CMA,Windermere,tx,54.37,-2.95,0.9772,07 0B,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-LAN,Winter Hill,tx,53.63,-2.51,10,2B 11,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CAM,Wisbech,tx,52.66,0.16,0.1,1E 0D,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-WRX,Wrexham Rhos,tx,53.08,-3.05,1,29 06,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KEN,Wrotham,tx,51.32,0.29,10,01 07,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-KEN,Wye,tx,51.19,0.96,0.5,01 09,,,3,gb-ofcom-tx,2026-12-23
+E1,CE15,,12B,GB-CBF,Zouches Farm,tx,51.88,-0.48,4.007,16 0E,,,3,gb-ofcom-tx,2026-12-23

@@ -1,0 +1,21 @@
+code: LU
+name: Luxembourg
+rds: yes
+fm_total: 66
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.ilr.lu/publications/liste-des-emetteurs-de-programmes-de-radio/
+fm_total_note: FM entries of the regulator's list, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: The regulator's list of every transmitter of 2026-11-04 with place and power; codes of Radio 100,7 from its RadioDNS file, of the other networks from RadioDNS name records with our own list of names
+am_level: none
+dab_level: some
+dab_as_of: 2026-12-28
+dab_basis: The regulator's list of the one national multiplex; Radio 100,7 and Opus from the RadioDNS file
+notes: The regulator's list may be reused for non-commercial purposes only. A row with a place has no code, the station's code stands in the row of the same frequency. Missing: PI codes of L'essentiel Radio, RTL Today Radio and the local stations, the service ids of nine of the eleven DAB programmes.

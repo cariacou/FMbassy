@@ -1,0 +1,5 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+cd-2xp8t,,,,95300,,,CD-SK,Bukavu,town,-2.49,28.84,,,,,3,cd-radiookapi-net,2026-12-28
+cd-2xp8t,,,,95500,,,CD-NK,Goma,town,-1.67,29.23,,,,,3,cd-radiookapi-net,2026-12-28
+cd-2xp8t,,,,103500,,,CD-KN,Kinshasa,town,-4.33,15.31,,,,,3,cd-radiookapi-net,2026-12-28
+cd-2xp8t,,,,104800,,,CD-IT,Bunia,town,1.56,30.25,,,,,3,cd-radiookapi-net,2026-12-28

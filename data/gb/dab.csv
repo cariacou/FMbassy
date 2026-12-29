@@ -1,0 +1,2338 @@
+station,sid,ecc,eid,label,short_label,since,until,conf,src,seen
+gb-4vrqp,C020,E1,C1CF,BBC JerseyXtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-ptypp,C021,E1,C1CF,BBC GuernseyXtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-bm0rr,C03E,E1,C222,Hot Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-bm0rr,C03E,E1,C236,HOT RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-bm0rr,C03E,E1,C23E,HOT Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-kfhrh,C03F,E1,C222,Forest FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-kfhrh,C03F,E1,C236,Forest FM Dorset,,,,3,gb-ofcom-tx,2026-12-23
+gb-kfhrh,C03F,E1,C23E,Forest FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-etydr,C040,E1,C207,Coast & County,,,,3,gb-ofcom-tx,2026-12-23
+gb-etydr,C040,E1,C20C,Coast & Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-zcbbp,C046,E1,C1D3,Thornbury Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-zcbbp,C046,E1,C1D4,Thornbury Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-zcbbp,C046,E1,C215,Thornbury Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-r9mtc,C047,E1,C1F6,FLEX FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-sbrr6,C048,E1,C20F,Jorvik Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-a3prw,C04B,E1,C1FD,LCR FM LIVERPOOL,,,,3,gb-ofcom-tx,2026-12-23
+gb-k7bn6,C04D,E1,C1CA,Quality,,,,3,gb-ofcom-tx,2026-12-23
+gb-k7bn6,C04D,E1,C237,Quality Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-z9af7,C053,E1,C1D1,Radio Tyneside,,,,3,gb-ofcom-tx,2026-12-23
+gb-z9af7,C053,E1,C1D2,Radio Tyneside,,,,3,gb-ofcom-tx,2026-12-23
+gb-r9mtc,C055,E1,C1C5,FLEX FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-r9mtc,C055,E1,C21F,Flex FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-r9mtc,C055,E1,C225,Flex FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-zn06b,C058,E1,C1F4,BFBSBrizeNorton,,,,3,gb-ofcom-tx,2026-12-23
+gb-zyne8,C05B,E1,C1C5,CPR FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-zyne8,C05B,E1,C1E7,CPR FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-zyne8,C05B,E1,C22D,Cinque Ports Rad,,,,3,gb-ofcom-tx,2026-12-23
+gb-zyne8,C05B,E1,C230,CPR FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-zyne8,C05B,E1,C232,CPR FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-zyne8,C05B,E1,C235,CPR FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-zyne8,C05B,E1,C238,CPR UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-zyne8,C05B,E1,C23A,CPR FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-zyne8,C05B,E1,C242,CPR North,,,,3,gb-ofcom-tx,2026-12-23
+gb-zyne8,C05B,E1,C24A,CPR FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-hcxte,C05D,E1,C1D6,Winchester Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-bnaps,C064,E1,C1D9,Awaz FM Glasgow,,,,3,gb-ofcom-tx,2026-12-23
+gb-x6pgq,C07A,E1,C235,West Kent Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jkm9q,C07D,E1,C1F4,WRFM,,,,3,gb-ofcom-tx,2026-12-23
+gb-dc40b,C07E,E1,C1D3,SWU FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-dc40b,C07E,E1,C1D4,SWU FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-dc40b,C07E,E1,C215,SWU FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-tnsaf,C080,E1,C1C6,ASIAN STAR RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-9bnx7,C081,E1,C1D3,Somer Valley,,,,3,gb-ofcom-tx,2026-12-23
+gb-9bnx7,C081,E1,C1D4,Somer Valley,,,,3,gb-ofcom-tx,2026-12-23
+gb-9bnx7,C081,E1,C21C,Somer Valley,,,,3,gb-ofcom-tx,2026-12-23
+gb-qwrem,C084,E1,C1C4,ZackFM,,,,3,gb-ofcom-tx,2026-12-23
+gb-qwrem,C084,E1,C1CB,ZackFM,,,,3,gb-ofcom-tx,2026-12-23
+gb-v47yf,C085,E1,C1EC,North Manchester,,,,3,gb-ofcom-tx,2026-12-23
+gb-kv50e,C089,E1,C1E9,Ambur Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-kv50e,C089,E1,C1EE,AMBUR RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-kv50e,C089,E1,C228,Ambur Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-vqcng,C08B,E1,C1D7,Link FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-e4b90,C08B,E1,C206,Belfast 89,,,,3,gb-ofcom-tx,2026-12-23
+gb-e4b90,C08B,E1,C24E,Belfast 89,,,,3,gb-ofcom-tx,2026-12-23
+gb-nkjrx,C08D,E1,C1DF,GLOW RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-pexek,C090,E1,C193,Q Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-k1xcr,C091,E1,C1C5,Radio Reverb,,,,3,gb-ofcom-tx,2026-12-23
+gb-pn9cr,C092,E1,C1C6,LGR,,,,3,gb-ofcom-tx,2026-12-23
+gb-pn9cr,C092,E1,C1C9,L Greek Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-pn9cr,C092,E1,C23D,LondonGreekRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-29th6,C094,E1,C238,Sheppey FM 92.2,,,,3,gb-ofcom-tx,2026-12-23
+gb-gkn6k,C096,E1,C1C9,Unity FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-gkn6k,C096,E1,C1E9,Unity FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-gkn6k,C096,E1,C1EE,Unity FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-gkn6k,C096,E1,C228,Unity FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-qwbmm,C09C,E1,C207,Radio Sangam,,,,3,gb-ofcom-tx,2026-12-23
+gb-qwbmm,C09C,E1,C229,Radio Sangam,,,,3,gb-ofcom-tx,2026-12-23
+gb-bbb85,C09F,E1,C1F5,Bolton FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-4w2d6,C0A3,E1,C225,Croydon FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-x3ghr,C0A5,E1,C1F7,Fiesta FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-99k4d,C0A9,E1,C222,Radio Wimborne,,,,3,gb-ofcom-tx,2026-12-23
+gb-xm117,C0AE,E1,C21D,1037 DCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-xm117,C0AE,E1,C221,1037 DCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-xm117,C0AE,E1,C23D,1037 DCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-dtpn8,C0B1,E1,C22B,Phoenix Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-zpv07,C0B9,E1,C1F1,Wythenshawe FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-b5ya8,C0BB,E1,C1F6,Horizon Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ndnt3,C0BC,E1,C22E,Maritime Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-5zqcn,C0BE,E1,C21B,Lionheart Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-xd0j0,C0BF,E1,C1F7,Awaaz FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,C0C0,E1,C181,talkSPORT,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,C0C0,E1,C1CF,TALKSport,,,,3,gb-ofcom-tx,2026-12-23
+gb-kg44h,C0C1,E1,C1E1,Radio West Norfk,,,,3,gb-ofcom-tx,2026-12-23
+gb-fb57r,C0C2,E1,C181,LBC,,,,3,gb-ofcom-tx,2026-12-23
+gb-fb57r,C0C2,E1,C1CF,LBC,,,,3,gb-ofcom-tx,2026-12-23
+gb-87ype,C0C3,E1,C1F9,Central FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-1nced,C0C4,E1,C255,CANDOFM,,,,3,gb-ofcom-tx,2026-12-23
+gb-zgt8m,C0C5,E1,C199,Classic FM Xmas,,,,3,gb-ofcom-tx,2026-12-23
+gb-12xrg,C0C6,E1,C181,Magic Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-j52dm,C0C7,E1,C1ED,Retro Music Radi,,,,3,gb-ofcom-tx,2026-12-23
+gb-ca2kv,C0C8,E1,C219,Lomand Christmas,,,,3,gb-ofcom-tx,2026-12-23
+gb-ca2kv,C0C8,E1,C23F,Lomand Christmas,,,,3,gb-ofcom-tx,2026-12-23
+gb-ca2kv,C0C8,E1,C243,Lomand Christmas,,,,3,gb-ofcom-tx,2026-12-23
+gb-j5rqk,C0C9,E1,C23B,Essex Estuary Ra,,,,3,gb-ofcom-tx,2026-12-23
+gb-4xjtv,C0CB,E1,C19E,Tay FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-9hyej,C0CE,E1,C1B2,MKFM,,,,3,gb-ofcom-tx,2026-12-23
+gb-amdzs,C0D2,E1,C1A5,Smooth Wiltshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-d14q7,C0D3,E1,C1A9,Smooth Sussex,,,,3,gb-ofcom-tx,2026-12-23
+gb-y367t,C0D8,E1,C19A,Times Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-y367t,C0D8,E1,C1CE,Times Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-y367t,C0D8,E1,C1CF,Times Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-d8pb9,C0DA,E1,C1B3,Love80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-mqsr3,C0DB,E1,C1C9,RC 24,,,,3,gb-ofcom-tx,2026-12-23
+gb-j6beb,C0DF,E1,C181,Magic Xmas,,,,3,gb-ofcom-tx,2026-12-23
+gb-gnv0j,C0E0,E1,C1E3,Ghost Service,,,,3,gb-ofcom-tx,2026-12-23
+gb-gnv0j,C0E0,E1,C1E5,Ghost Service,,,,3,gb-ofcom-tx,2026-12-23
+gb-gnv0j,C0E0,E1,C1EA,Ghost Service,,,,3,gb-ofcom-tx,2026-12-23
+gb-gnv0j,C0E0,E1,C1F6,Ghost Service,,,,3,gb-ofcom-tx,2026-12-23
+gb-gnv0j,C0E0,E1,C22A,Ghost Service,,,,3,gb-ofcom-tx,2026-12-23
+gb-gnv0j,C0E0,E1,C231,Ghost Service,,,,3,gb-ofcom-tx,2026-12-23
+gb-gnv0j,C0E0,E1,C24A,Ghost Service,,,,3,gb-ofcom-tx,2026-12-23
+gb-gnv0j,C0E0,E1,C257,Ghost Service,,,,3,gb-ofcom-tx,2026-12-23
+gb-v0q79,C0E1,E1,C1EA,Cataltic Convert,,,,3,gb-ofcom-tx,2026-12-23
+gb-v0q79,C0E1,E1,C22A,Cataltic Convert,,,,3,gb-ofcom-tx,2026-12-23
+gb-v0q79,C0E1,E1,C231,Cataltic Convert,,,,3,gb-ofcom-tx,2026-12-23
+gb-v0q79,C0E1,E1,C24A,Cataltic Covert,,,,3,gb-ofcom-tx,2026-12-23
+gb-t646b,C0E3,E1,C19F,Hits Radio Devon,,,,3,gb-ofcom-tx,2026-12-23
+gb-0fbt8,C0E5,E1,C185,Grt Hits London,,,,3,gb-ofcom-tx,2026-12-23
+gb-d8j5r,C0E6,E1,C1A4,Grt Hits Swindon,,,,3,gb-ofcom-tx,2026-12-23
+gb-2vv54,C0EE,E1,C1AF,Hits Radio Cambs,,,,3,gb-ofcom-tx,2026-12-23
+gb-jkm9q,C0F1,E1,C1F4,WRFM+,,,,3,gb-ofcom-tx,2026-12-23
+gb-e3sjq,C0F3,E1,C215,Windrush Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-e3sjq,C0FE,E1,C1F4,Windrush Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-21cqq,C140,E1,C206,Blast Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-21cqq,C140,E1,C24E,Blast Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-fpqea,C141,E1,C1B3,InDemandDecades,,,,3,gb-ofcom-tx,2026-12-23
+gb-tgm17,C142,E1,C18B,Lyca Radio Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-tgm17,C142,E1,C18E,Lyca Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tgm17,C142,E1,C1A2,Lyca Radio Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-tgm17,C142,E1,C1BD,Lyca Radio Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-tgm17,C142,E1,C1C9,Lyca Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-m87tt,C143,E1,C1DA,AccessAllAerials,,,,3,gb-ofcom-tx,2026-12-23
+gb-a23e3,C144,E1,C1D6,OUTREACH CLASSIC,,,,3,gb-ofcom-tx,2026-12-23
+gb-a23e3,C144,E1,C1DF,OUTREACH CLASSIC,,,,3,gb-ofcom-tx,2026-12-23
+gb-a23e3,C144,E1,C1F7,OUTREACH CLASSIC,,,,3,gb-ofcom-tx,2026-12-23
+gb-xctew,C147,E1,C217,Pure West Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-xctew,C147,E1,C218,Pure West Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ybxzx,C148,E1,C206,LAGAN RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-6s329,C14A,E1,C1D2,Affinity Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ny9ss,C14B,E1,C19D,Nation Easy,,,,3,gb-ofcom-tx,2026-12-23
+gb-6ggvf,C14C,E1,C1D2,Max 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-gg81k,C14F,E1,C1F1,Nifty Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-x3vct,C152,E1,C222,Bournemouth One,,,,3,gb-ofcom-tx,2026-12-23
+gb-x3vct,C152,E1,C236,Bournemouth One,,,,3,gb-ofcom-tx,2026-12-23
+gb-zhapy,C153,E1,C1D7,Top Rizz Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-zhapy,C153,E1,C1E3,Top Rizz Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ne5yd,C154,E1,C1FD,MDFR,,,,3,gb-ofcom-tx,2026-12-23
+gb-x784q,C155,E1,C1E9,Asian Air Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eeka8,C156,E1,C1F8,Coast FM NI,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,C157,E1,C185,KISS Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-f8n9q,C159,E1,C21A,Radio Dacorum,,,,3,gb-ofcom-tx,2026-12-23
+gb-65cy8,C15A,E1,C21A,WelwynHatfield R,,,,3,gb-ofcom-tx,2026-12-23
+gb-wcr28,C15C,E1,C1C6,Hellas Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-wcr28,C15C,E1,C21A,Hellas Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-fd57d,C15D,E1,C21A,MissionRadio90.6,,,,3,gb-ofcom-tx,2026-12-23
+gb-9qyhz,C15E,E1,C20C,Great Outdoors,,,,3,gb-ofcom-tx,2026-12-23
+gb-3ay1a,C15F,E1,C1B2,1047 SUBJAM,,,,3,gb-ofcom-tx,2026-12-23
+gb-3ay1a,C15F,E1,C1D1,1074 SUBJAM,,,,3,gb-ofcom-tx,2026-12-23
+gb-3ay1a,C15F,E1,C225,1047 Subjam,,,,3,gb-ofcom-tx,2026-12-23
+gb-1yp3z,C1C0,E1,C181,Absolute Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-a0bk3,C1C1,E1,C184,Grt Hits MCR&NW,,,,3,gb-ofcom-tx,2026-12-23
+gb-qqa4t,C1C2,E1,C1A0,Absolute 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-qqa4t,C1C2,E1,C1AA,Absolut 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-qqa4t,C1C2,E1,C1AC,Absolute 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-fj3j8,C1C3,E1,C255,CANDO L.A.M.,,,,3,gb-ofcom-tx,2026-12-23
+gb-twx9b,C1C4,E1,C1C9,Fun Kids PopHits,,,,3,gb-ofcom-tx,2026-12-23
+gb-xr4v9,C1C5,E1,C1CD,OUTREACH DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-xr4v9,C1C5,E1,C1D6,OUTREACH DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-xr4v9,C1C5,E1,C1DF,OUTREACH DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-xr4v9,C1C5,E1,C1F7,OUTREACH DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-gker2,C1C7,E1,C190,Hits Radio NEast,,,,3,gb-ofcom-tx,2026-12-23
+gb-1nf0x,C1C9,E1,C19A,Grt Hits NE Scot,,,,3,gb-ofcom-tx,2026-12-23
+gb-6ykgd,C1CA,E1,C19B,UWS Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-kkn0e,C1CB,E1,C19E,Grt Hits Tayside,,,,3,gb-ofcom-tx,2026-12-23
+gb-7c3px,C1CF,E1,C1AC,Grt Hits S+C,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfyzw,C1D0,E1,C1BC,Polish Radio Ldn,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfyzw,C1D0,E1,C1C4,Polish Radio PRL,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfyzw,C1D0,E1,C1C6,PolishRadioLondn,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfyzw,C1D0,E1,C1CB,Polish Radio Ldn,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfyzw,C1D0,E1,C1D9,PRL DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfyzw,C1D0,E1,C1E1,Polish Radio PRL,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfyzw,C1D0,E1,C1F8,PRL DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfyzw,C1D0,E1,C1FF,Polish Radio PRL,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfyzw,C1D0,E1,C20E,PRL DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfyzw,C1D0,E1,C21A,PRL DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfyzw,C1D0,E1,C239,Polish Radio PRL,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfyzw,C1D0,E1,C23D,Polish Radio Ldn,,,,3,gb-ofcom-tx,2026-12-23
+gb-f1abt,C1D2,E1,C19D,Smooth Dorset,,,,3,gb-ofcom-tx,2026-12-23
+gb-amdzs,C1D3,E1,C1A4,Smooth Wiltshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-tgyas,C1D5,E1,C1C5,Starpoint Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-tgyas,C1D5,E1,C1C6,Starpoint soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-tgyas,C1D5,E1,C1CD,Starpoint Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-vjvmd,C1D8,E1,C19A,talkSPORT 2,,,,3,gb-ofcom-tx,2026-12-23
+gb-vjvmd,C1D8,E1,C1CE,talkSPORT2,,,,3,gb-ofcom-tx,2026-12-23
+gb-51mhh,C1D9,E1,C1DC,DUNE RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-51mhh,C1D9,E1,C1ED,Dune Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-51mhh,C1D9,E1,C1F2,Dune Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-51mhh,C1D9,E1,C1FD,Dune Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-51mhh,C1D9,E1,C242,Dune Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6dtk2,C1DA,E1,C1CB,News Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6dtk2,C1DA,E1,C1D2,News Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6dtk2,C1DA,E1,C1E0,News Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6dtk2,C1DA,E1,C22E,News Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6dtk2,C1DA,E1,C230,News Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6dtk2,C1DA,E1,C232,News Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6dtk2,C1DA,E1,C235,News Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6dtk2,C1DA,E1,C238,News Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6dtk2,C1DA,E1,C23B,News Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6dtk2,C1DA,E1,C23E,NEWS Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-sgbh7,C1DB,E1,C199,Bloomberg Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8syv4,C1DC,E1,C181,Heart 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-10k46,C1DE,E1,C1F1,STRAWBERRY RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-10k46,C1DE,E1,C1FE,STRAWBERRY,,,,3,gb-ofcom-tx,2026-12-23
+gb-svxks,C1E2,E1,C1A3,Hits Radio South,,,,3,gb-ofcom-tx,2026-12-23
+gb-jqmhb,C1E5,E1,C1AE,Grt Hits E Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-31ye6,C1E6,E1,C1A5,Grt Hits Wilts,,,,3,gb-ofcom-tx,2026-12-23
+gb-v9eyh,C1E7,E1,C1C9,Hope FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-v9eyh,C1E7,E1,C1E9,Hope FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-mpjnz,C1EB,E1,C186,Virgin 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-6m8kg,C1EE,E1,C1B6,YorkMix,,,,3,gb-ofcom-tx,2026-12-23
+gb-jnn28,C1EF,E1,C207,Doncaster Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ck17d,C1F2,E1,C1D1,Durham OnAir,,,,3,gb-ofcom-tx,2026-12-23
+gb-ck17d,C1F2,E1,C1D2,DurhamOnAir,,,,3,gb-ofcom-tx,2026-12-23
+gb-ck17d,C1F2,E1,C1EF,Durham OnAir,,,,3,gb-ofcom-tx,2026-12-23
+gb-ck17d,C1F2,E1,C249,Durham On Air,,,,3,gb-ofcom-tx,2026-12-23
+gb-smn5j,C1F3,E1,C1CA,Like RETRO,,,,3,gb-ofcom-tx,2026-12-23
+gb-20h5n,C1F3,E1,C1F1,MIXTAPE Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-smn5j,C1F3,E1,C201,Like RETRO,,,,3,gb-ofcom-tx,2026-12-23
+gb-smn5j,C1F3,E1,C206,Like RETRO,,,,3,gb-ofcom-tx,2026-12-23
+gb-smn5j,C1F3,E1,C216,Like RETRO,,,,3,gb-ofcom-tx,2026-12-23
+gb-20h5n,C1F3,E1,C24E,Mixtape Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-4ew7z,C1F8,E1,C1CA,Like COUNTRY,,,,3,gb-ofcom-tx,2026-12-23
+gb-4fmdr,C1F8,E1,C1EB,AMP Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-4fmdr,C1F8,E1,C1F1,The AMP,,,,3,gb-ofcom-tx,2026-12-23
+gb-4ew7z,C1F8,E1,C201,Like COUNTRY,,,,3,gb-ofcom-tx,2026-12-23
+gb-4ew7z,C1F8,E1,C206,Like COUNTRY,,,,3,gb-ofcom-tx,2026-12-23
+gb-4ew7z,C1F8,E1,C216,Like COUNTRY,,,,3,gb-ofcom-tx,2026-12-23
+gb-4fmdr,C1F8,E1,C24E,AMP Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-20h5n,C1FE,E1,C1EB,Mixtape Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-h2vr9,C221,E1,CE15,BBC Radio 1,,,,3,gb-ofcom-tx,2026-12-23
+gb-sxgq8,C222,E1,CE15,BBC Radio 2,,,,3,gb-ofcom-tx,2026-12-23
+gb-s2b3b,C223,E1,CE15,BBC Radio 3,,,,3,gb-ofcom-tx,2026-12-23
+gb-wgy2d,C224,E1,CE15,BBC Radio 4,,,,3,gb-ofcom-tx,2026-12-23
+gb-0x1y6,C225,E1,CE15,Radio 5 Live,,,,3,gb-ofcom-tx,2026-12-23
+gb-qw6nz,C228,E1,CE15,Radio 5 Extra,,,,3,gb-ofcom-tx,2026-12-23
+gb-2kgvr,C229,E1,CE15,BBC Radio1Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-np6d8,C22A,E1,CE15,BBC Radio 1Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-d6m43,C22B,E1,CE15,BBC Radio 6Music,,,,3,gb-ofcom-tx,2026-12-23
+gb-885kp,C22C,E1,CE15,BBC Radio 4Extra,,,,3,gb-ofcom-tx,2026-12-23
+gb-nebm9,C22D,E1,CE15,BBC Radio1Anthms,,,,3,gb-ofcom-tx,2026-12-23
+gb-h389q,C22E,E1,CE15,BBC Radio3Unwind,,,,3,gb-ofcom-tx,2026-12-23
+gb-bzhw5,C236,E1,CE15,BBC AsianNetwork,,,,3,gb-ofcom-tx,2026-12-23
+gb-p6221,C238,E1,CE15,BBC WorldService,,,,3,gb-ofcom-tx,2026-12-23
+gb-5s5bz,C243,E1,C181,Grt Hits Rad 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-fnnph,C244,E1,C181,Grt Hits Rad 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-4t7dd,C245,E1,C181,Hits Radio 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-rr5fz,C246,E1,C181,Hits Radio 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-mp2kz,C248,E1,C186,Virgin 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-mp2kz,C248,E1,C191,Virgin 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-mp2kz,C248,E1,C19B,Virgin 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3xwat,C249,E1,C21D,Congregation22,,,,3,gb-ofcom-tx,2026-12-23
+gb-3xwat,C249,E1,C225,Congregation 22,,,,3,gb-ofcom-tx,2026-12-23
+gb-3xwat,C249,E1,C22F,CONGREGATION 22,,,,3,gb-ofcom-tx,2026-12-23
+gb-6vxea,C24A,E1,C19B,NowAyrshireRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6vxea,C24A,E1,C219,NowAyrshireRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-3f1w0,C24B,E1,C1FA,Burnely Colleger,,,,3,gb-ofcom-tx,2026-12-23
+gb-5nvyy,C24C,E1,C1F8,Energy 106,,,,3,gb-ofcom-tx,2026-12-23
+gb-5nvyy,C24C,E1,C206,Energy 106,,,,3,gb-ofcom-tx,2026-12-23
+gb-5nvyy,C24C,E1,C24E,Energy 106,,,,3,gb-ofcom-tx,2026-12-23
+gb-2pf87,C24D,E1,C1DD,Bfd Asian Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-4739g,C24E,E1,C1BC,ENERGY,,,,3,gb-ofcom-tx,2026-12-23
+gb-jk763,C250,E1,C1CD,Cyndicut Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jk763,C250,E1,C1D6,Cyndicut,,,,3,gb-ofcom-tx,2026-12-23
+gb-jk763,C250,E1,C1DF,Cyndicut,,,,3,gb-ofcom-tx,2026-12-23
+gb-jk763,C250,E1,C1F7,Cyndicut,,,,3,gb-ofcom-tx,2026-12-23
+gb-jk763,C250,E1,C20B,Cyndicut Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jk763,C250,E1,C21D,Cyndicut Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jk763,C250,E1,C221,Cyndicut Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jk763,C250,E1,C222,Cyndicut Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jk763,C250,E1,C226,Cyndicut Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jk763,C250,E1,C22F,Cydicut Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jk763,C250,E1,C236,Cyndicut Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jk763,C250,E1,C23B,Cyndicut Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-gdsr7,C251,E1,C1A9,Nation Sussex,,,,3,gb-ofcom-tx,2026-12-23
+gb-gkk9d,C253,E1,C222,DorsetCoastRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-gkk9d,C253,E1,C236,DorsetCoastRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-j2shg,C254,E1,C1C6,House FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-fbgrb,C255,E1,C1E6,Blue sky DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-fbgrb,C255,E1,C1E7,Blue Sky DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-f6ps4,C256,E1,C1D7,Castlegate Festi,,,,3,gb-ofcom-tx,2026-12-23
+gb-7stgc,C257,E1,C1F6,Embrace,,,,3,gb-ofcom-tx,2026-12-23
+gb-7stgc,C257,E1,C211,Embrace,,,,3,gb-ofcom-tx,2026-12-23
+gb-7stgc,C257,E1,C227,Embrace,,,,3,gb-ofcom-tx,2026-12-23
+gb-x6nza,C25A,E1,C1BE,Nation Somerset,,,,3,gb-ofcom-tx,2026-12-23
+gb-jwfhb,C25D,E1,C1C6,Soho Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-4bfab,C25E,E1,C21A,DIVINE RADIO LDN,,,,3,gb-ofcom-tx,2026-12-23
+gb-4bfab,C25E,E1,C22A,Divine Radio LDN,,,,3,gb-ofcom-tx,2026-12-23
+gb-qcjfm,C25F,E1,C1D7,African Voices,,,,3,gb-ofcom-tx,2026-12-23
+gb-csyfs,C2A1,E1,C181,Classic FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-csyfs,C2A1,E1,C1CF,Classic FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-a615r,C2C1,E1,C1D8,Salisbury Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-a615r,C2C1,E1,C23E,Salisbury Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-hcm81,C2C3,E1,C1CD,Tomorrowland OWR,,,,3,gb-ofcom-tx,2026-12-23
+gb-1ajse,C2C4,E1,C1A3,Nation South,,,,3,gb-ofcom-tx,2026-12-23
+gb-1ajse,C2C4,E1,C1AD,Nation South,,,,3,gb-ofcom-tx,2026-12-23
+gb-1ajse,C2C5,E1,C19D,Nation South,,,,3,gb-ofcom-tx,2026-12-23
+gb-tcf5t,C2C7,E1,C190,Grt Hits N East,,,,3,gb-ofcom-tx,2026-12-23
+gb-qc8dz,C2CF,E1,C1B3,ChesterDeeRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-k646s,C2D2,E1,C18C,Smooth Bristol,,,,3,gb-ofcom-tx,2026-12-23
+gb-by8t4,C2D3,E1,C18B,Grt Hits BC & SH,,,,3,gb-ofcom-tx,2026-12-23
+gb-5s4vk,C2D4,E1,C186,CountryLineRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jqx1g,C2D6,E1,C20C,Pop Hits,,,,3,gb-ofcom-tx,2026-12-23
+gb-5ky8d,C2D7,E1,C207,YO1 Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-5ky8d,C2D7,E1,C20F,YO1 Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-erbth,C2DC,E1,C1D9,1 GERONIMO,,,,3,gb-ofcom-tx,2026-12-23
+gb-erbth,C2DC,E1,C225,1 Geronimo,,,,3,gb-ofcom-tx,2026-12-23
+gb-erbth,C2DC,E1,C235,1 GERONIMO,,,,3,gb-ofcom-tx,2026-12-23
+gb-pjrfr,C2DF,E1,C1B3,Heart NWales,,,,3,gb-ofcom-tx,2026-12-23
+gb-jqmhb,C2E5,E1,C1BD,Grt Hits E Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-ashzy,C2E6,E1,C19F,Grt Hits Devon,,,,3,gb-ofcom-tx,2026-12-23
+gb-hhv0b,C2E7,E1,C1D8,Nation Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-mpjnz,C2EB,E1,C191,Virgin 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-mpjnz,C2EB,E1,C19B,Virgin 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3a7n8,C2EC,E1,C1D8,Nation Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C186,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C189,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C1B9,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C1BF,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C1C2,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C1CA,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C1CD,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C1D8,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C1DA,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C1F7,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C201,Nation 70's,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C203,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C223,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C230,Nation 70's,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C232,Nation 70's,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C235,Nation 70's,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C238,Nation 70's,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C249,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-3jmnh,C2ED,E1,C251,Nation 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-z8aa5,C2EE,E1,C19F,Radio EXE Devon,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C186,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C189,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C18B,Naion 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C18C,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C18E,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C191,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C19B,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C19C,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C19D,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C19F,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1A1,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1A3,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1A4,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1A5,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1A7,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1A9,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1AB,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1AD,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1AE,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1AF,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1B0,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1B1,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1B2,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1B3,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1B5,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1B9,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1BB,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1BD,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1BF,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1C2,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1CA,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1D0,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1D1,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C1D2,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C20C,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C21B,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C223,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,C2EF,E1,C249,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-a6vrc,C2F0,E1,C1C5,Southdown Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-g71b4,C2F2,E1,C1D1,Frisk Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-g71b4,C2F2,E1,C1D2,Frisk Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-g71b4,C2F2,E1,C1EF,Frisk Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-g71b4,C2F2,E1,C1F0,Frisk Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-g71b4,C2F2,E1,C1FA,Frisk Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-g71b4,C2F2,E1,C21B,Frisk Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-g71b4,C2F2,E1,C249,Frisk Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-akvnp,C2F5,E1,C1DC,RED ROSE RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-akvnp,C2F5,E1,C1F2,RED ROSE RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-akvnp,C2F5,E1,C242,Red Rose Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-w1y04,C2F6,E1,C1D7,Essentials,,,,3,gb-ofcom-tx,2026-12-23
+gb-w1y04,C2F6,E1,C207,SY Essentials,,,,3,gb-ofcom-tx,2026-12-23
+gb-jhven,C2F9,E1,C1D1,Nation Xmas,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C186,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C189,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C18B,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C18C,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C19C,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C19D,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C19F,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1A3,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1A5,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1AB,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1AD,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1AE,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1B0,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1B1,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1B2,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1B3,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1B9,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1BD,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1BF,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1C2,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1CA,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1D0,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C1D1,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C201,Nation Xmas,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C20C,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C223,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C249,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,C2FA,E1,C251,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q8m3s,C2FB,E1,C1CD,Nation Rocks,,,,3,gb-ofcom-tx,2026-12-23
+gb-q8m3s,C2FB,E1,C1D8,Nation Rocks,,,,3,gb-ofcom-tx,2026-12-23
+gb-dqgsz,C2FC,E1,C1D8,BFBS Ghurka,,,,3,gb-ofcom-tx,2026-12-23
+gb-dqgsz,C2FC,E1,C221,BFBS Gurkha,,,,3,gb-ofcom-tx,2026-12-23
+gb-qbxc3,C2FD,E1,C1D8,Nation 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-n66az,C336,E1,C191,BBC RNanGaidheal,,,,3,gb-ofcom-tx,2026-12-23
+gb-n66az,C336,E1,C19A,BBC RNanGaidheal,,,,3,gb-ofcom-tx,2026-12-23
+gb-n66az,C336,E1,C19B,BBC RNanGaidheal,,,,3,gb-ofcom-tx,2026-12-23
+gb-n66az,C336,E1,C19E,BBCNanGaidheal,,,,3,gb-ofcom-tx,2026-12-23
+gb-n66az,C336,E1,C1A6,BBCRNanGaidheal,,,,3,gb-ofcom-tx,2026-12-23
+gb-0e2s0,C339,E1,C193,BBC Ulster,,,,3,gb-ofcom-tx,2026-12-23
+gb-6fmyd,C342,E1,C1FA,Burnley Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-2357p,C345,E1,C239,Diverse FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-kxk6p,C347,E1,C1F1,Heartland Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6ky2f,C348,E1,C1E9,Pump Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6ky2f,C348,E1,C20E,Pump Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6ky2f,C348,E1,C22A,Pump Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-gaj2q,C349,E1,C243,Avondale Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-j9gw6,C34A,E1,C243,Shire Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-r02ah,C34B,E1,C229,Huddle Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-dzrq7,C34C,E1,C1B4,Wyvern Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-dzrq7,C34C,E1,C24C,Wyvern Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-7zgz6,C34D,E1,C22A,Derby ONE,,,,3,gb-ofcom-tx,2026-12-23
+gb-t7qyp,C34E,E1,C24E,Sunshine 1049,,,,3,gb-ofcom-tx,2026-12-23
+gb-7w8dx,C34F,E1,C206,TBA2,,,,3,gb-ofcom-tx,2026-12-23
+gb-b9c02,C354,E1,C191,Nation Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-b9c02,C354,E1,C19B,Nation Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-dpq5b,C356,E1,C219,Lomond Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-dpq5b,C356,E1,C23F,Lomond Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-dpq5b,C356,E1,C243,Lomond Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-4myxa,C360,E1,C21A,Heart Herts,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C361,E1,C1AD,Heart Berkshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C362,E1,C1AB,Heart Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C363,E1,C1B2,Heart 4 Counties,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C364,E1,C19C,Heart Essex,,,,3,gb-ofcom-tx,2026-12-23
+gb-7hj2z,C365,E1,C1A3,Heart Hampshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C366,E1,C1A4,Heart Swindon,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C368,E1,C1A9,Heart Sussex,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C369,E1,C19F,Heart Devon,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C36A,E1,C1AF,Heart Cambridge,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C36B,E1,C18C,Heart Bristol,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C36C,E1,C1A7,Heart Norfolk,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C36D,E1,C1B0,Heart Cornwall,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C36E,E1,C1B7,Heart,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C370,E1,C187,Capital Yorks,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C370,E1,C18F,Capital Yorks,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C370,E1,C1A0,Capital Yorks,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C370,E1,C1B6,Capital Yorks,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C371,E1,C188,Capital NE,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C372,E1,C182,Capital Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C373,E1,C1B3,Capital NW,,,,3,gb-ofcom-tx,2026-12-23
+gb-pekbh,C375,E1,C18D,Capital Lpool,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C377,E1,C1AE,Capital Est Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C37A,E1,C189,Capital S Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-1kprz,C37B,E1,C181,Capital XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C3A0,E1,C188,Smooth North Eas,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C3A2,E1,C1A2,Smooth E Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C3A2,E1,C1AE,Smooth E Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-47xq1,C3A3,E1,C189,Heart Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C3A4,E1,C187,Heart Yorkshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C3A4,E1,C18F,Heart Yorkshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C3A4,E1,C1A0,Heart Yorkshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C3A7,E1,C184,Smooth NW,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C3A7,E1,C18D,Smooth NW,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C3A7,E1,C195,Smooth NW,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C3A8,E1,C188,Heart North East,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C3A9,E1,C182,Heart Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-ctb6m,C3AB,E1,C1A2,Hits Radio EMids,,,,3,gb-ofcom-tx,2026-12-23
+gb-ctb6m,C3AB,E1,C1AE,HITS RADIO EMids,,,,3,gb-ofcom-tx,2026-12-23
+gb-ctb6m,C3AB,E1,C1BD,Hits Radio EMids,,,,3,gb-ofcom-tx,2026-12-23
+gb-n7srr,C3AD,E1,C1A3,Grt Hits S Coast,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C3AE,E1,C184,Heart North west,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C3AE,E1,C18D,Heart North West,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C3AE,E1,C195,Heart North West,,,,3,gb-ofcom-tx,2026-12-23
+gb-jesn9,C3BE,E1,C1E8,Manx Radio FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-6w206,C3C1,E1,C1E3,Radio Plus,,,,3,gb-ofcom-tx,2026-12-23
+gb-peafn,C3C2,E1,C18A,Grt Hits Ednbrgh,,,,3,gb-ofcom-tx,2026-12-23
+gb-tcf5t,C3C3,E1,C188,Grt Hits N East,,,,3,gb-ofcom-tx,2026-12-23
+gb-djxqh,C3C6,E1,C1DF,HRB,,,,3,gb-ofcom-tx,2026-12-23
+gb-01kzj,C3CB,E1,C19E,Shared Access,,,,3,gb-ofcom-tx,2026-12-23
+gb-kwg8p,C3D0,E1,C19C,Radio Essex,,,,3,gb-ofcom-tx,2026-12-23
+gb-vjmgt,C3D3,E1,C183,Grt Hits Bham,,,,3,gb-ofcom-tx,2026-12-23
+gb-ygt8z,C3D8,E1,C19A,Virgin Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ygt8z,C3D8,E1,C1CE,Virgin Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ygt8z,C3D8,E1,C1CF,Virgin Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-qh9jz,C3D9,E1,C1A6,Magic Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-qh9jz,C3D9,E1,C1C3,Magic Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-qh9jz,C3D9,E1,C1CE,Magic Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-a2vyt,C3DC,E1,C191,GO Radio Glasgow,,,,3,gb-ofcom-tx,2026-12-23
+gb-ppdy8,C3DD,E1,C1DB,Skylab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ppdy8,C3DD,E1,C1E9,Skylab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ppdy8,C3DD,E1,C1EE,Skylab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ppdy8,C3DD,E1,C1F1,Skylab,,,,3,gb-ofcom-tx,2026-12-23
+gb-ppdy8,C3DD,E1,C1FE,Skylab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ppdy8,C3DD,E1,C228,Skylab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ppdy8,C3DD,E1,C24A,Skylab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-wj1er,C3E3,E1,C189,HITS RADIO S Wls,,,,3,gb-ofcom-tx,2026-12-23
+gb-jqmhb,C3E5,E1,C1A2,Grt Hits E Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-80q6n,C3E6,E1,C18C,Grt Hits Bristol,,,,3,gb-ofcom-tx,2026-12-23
+gb-fzrm1,C3EC,E1,C1BE,Gr Hits Somerst,,,,3,gb-ofcom-tx,2026-12-23
+gb-x20rv,C3EE,E1,C1CD,OUTREACH RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-x20rv,C3EE,E1,C1D6,OUTREACH RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-x20rv,C3EE,E1,C1DF,OUTREACH RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-x20rv,C3EE,E1,C1F7,OUTREACH RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-x20rv,C3EE,E1,C226,OUTREACH1- RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-x20rv,C3EE,E1,C240,Outreach Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-41281,C3F0,E1,C1C5,Regency Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-41281,C3F0,E1,C23A,Regency Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-41281,C3F0,E1,C240,Regency Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-v7dyx,C3F2,E1,C1C4,GlitterBeam,,,,3,gb-ofcom-tx,2026-12-23
+gb-v7dyx,C3F2,E1,C1C5,Glitterbeam,,,,3,gb-ofcom-tx,2026-12-23
+gb-v7dyx,C3F2,E1,C1CB,GlitterBeam,,,,3,gb-ofcom-tx,2026-12-23
+gb-v7dyx,C3F2,E1,C1D7,GlitterBeam,,,,3,gb-ofcom-tx,2026-12-23
+gb-v7dyx,C3F2,E1,C1FF,Glitterbeam,,,,3,gb-ofcom-tx,2026-12-23
+gb-v7dyx,C3F2,E1,C20F,Glitterbeam,,,,3,gb-ofcom-tx,2026-12-23
+gb-v7dyx,C3F2,E1,C22E,GlitterBeam,,,,3,gb-ofcom-tx,2026-12-23
+gb-v7dyx,C3F2,E1,C230,GlitterBeam,,,,3,gb-ofcom-tx,2026-12-23
+gb-v7dyx,C3F2,E1,C232,GlitterBeam,,,,3,gb-ofcom-tx,2026-12-23
+gb-v7dyx,C3F2,E1,C235,GlitterBeam,,,,3,gb-ofcom-tx,2026-12-23
+gb-v7dyx,C3F2,E1,C238,GlitterBeam,,,,3,gb-ofcom-tx,2026-12-23
+gb-e0drx,C3F3,E1,C1D1,Pride Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-e0drx,C3F3,E1,C1D2,Pride Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-1ch26,C3F5,E1,C1E9,Brumside Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-d9y9d,C3F6,E1,C1C3,HITS RADIO CUMBR,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C182,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C187,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C188,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C18A,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C18D,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C18F,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C190,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C195,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C198,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C19E,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C1A0,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C1A6,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C1AA,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C3F8,E1,C1AC,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-dex5c,C3FB,E1,C193,Absolute C Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-dex5c,C3FB,E1,C1C3,Absolute C Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-gm1bb,C3FD,E1,C1A6,Magic Classical,,,,3,gb-ofcom-tx,2026-12-23
+gb-nwws6,C3FF,E1,C1F5,Cresent Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-nwws6,C3FF,E1,C1FB,Crescent Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-7v2yp,C417,E1,C1CF,BBC Jersey,,,,3,gb-ofcom-tx,2026-12-23
+gb-p01jc,C41C,E1,C1DC,BLACKPOOL RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-5c89n,C432,E1,C18C,BBC Bristol,,,,3,gb-ofcom-tx,2026-12-23
+gb-eyp2f,C433,E1,C183,BBC Radio WM,,,,3,gb-ofcom-tx,2026-12-23
+gb-wnfhp,C434,E1,C184,BBC Manchester,,,,3,gb-ofcom-tx,2026-12-23
+gb-60ev0,C435,E1,C182,BBC Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-60ev0,C435,E1,C18A,BBC Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-60ev0,C435,E1,C19B,BBC Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-60ev0,C435,E1,C19E,BBC Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-hwr1p,C438,E1,C189,BBC Radio Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-acs36,C439,E1,C193,BBC Radio Foyle,,,,3,gb-ofcom-tx,2026-12-23
+gb-fa8wz,C43A,E1,C1AF,BBC Radio Cambs,,,,3,gb-ofcom-tx,2026-12-23
+gb-43qby,C43B,E1,C189,BBC Radio Cymru,,,,3,gb-ofcom-tx,2026-12-23
+gb-v893q,C43F,E1,C1F1,Your FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-k68xt,C441,E1,C20E,Radio Dawn,,,,3,gb-ofcom-tx,2026-12-23
+gb-f9ezb,C443,E1,C240,Wight Visitor,,,,3,gb-ofcom-tx,2026-12-23
+gb-qt130,C444,E1,C242,NPhR,,,,3,gb-ofcom-tx,2026-12-23
+gb-0erg7,C446,E1,C21C,World Record,,,,3,gb-ofcom-tx,2026-12-23
+gb-ed04t,C447,E1,C22A,Radio Newsprings,,,,3,gb-ofcom-tx,2026-12-23
+gb-3gn8v,C448,E1,C22F,Pure FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-6csrc,C449,E1,C1B0,Rewind Retro,,,,3,gb-ofcom-tx,2026-12-23
+gb-qhav3,C44A,E1,C186,GB Music Raio,,,,3,gb-ofcom-tx,2026-12-23
+gb-qhav3,C44A,E1,C249,GB Music Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-s8vb4,C44B,E1,C230,NonStop OLDIES,,,,3,gb-ofcom-tx,2026-12-23
+gb-s8vb4,C44B,E1,C232,NonStop OLDIES,,,,3,gb-ofcom-tx,2026-12-23
+gb-s8vb4,C44B,E1,C235,NonStop OLDIES,,,,3,gb-ofcom-tx,2026-12-23
+gb-s8vb4,C44B,E1,C238,NonStop OLDIES,,,,3,gb-ofcom-tx,2026-12-23
+gb-p8w4m,C44D,E1,C226,TOURIST RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-jwq2y,C44E,E1,C1ED,Juice Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jwq2y,C44E,E1,C242,Juice Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0q4r0,C44F,E1,C1EB,XL:UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-jw6nv,C455,E1,C1A7,Broadland Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-bf8jr,C457,E1,C1BC,TFS Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-g6gbw,C458,E1,C1EC,Radio Diamond,,,,3,gb-ofcom-tx,2026-12-23
+gb-zhe98,C459,E1,C1BF,Grt Hits N Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-s8yz3,C45A,E1,C1BF,Hits Radio N Wal,,,,3,gb-ofcom-tx,2026-12-23
+gb-999tb,C45B,E1,C206,Best City Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-yeyf7,C45C,E1,C200,Mearns FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-6kvr3,C45E,E1,C21A,BorehamWood,,,,3,gb-ofcom-tx,2026-12-23
+gb-v51k8,C45F,E1,C1E5,Satsang Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-v51k8,C45F,E1,C22A,Satsang,,,,3,gb-ofcom-tx,2026-12-23
+gb-v51k8,C45F,E1,C231,Satsang,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C460,E1,C185,Heart London,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C467,E1,C183,Heart West Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C467,E1,C18B,Heart West Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C467,E1,C18E,Heart West Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C473,E1,C1BF,Capital Cymru,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C479,E1,C185,Capital London,,,,3,gb-ofcom-tx,2026-12-23
+gb-avtx3,C47F,E1,C1B8,Capital UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-dtpn8,C480,E1,C21D,Phoenix FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-dtpn8,C480,E1,C22F,Phoenix FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-dtpn8,C480,E1,C23D,Phoenix FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-gker2,C481,E1,C18D,HITS RADIO Lpool,,,,3,gb-ofcom-tx,2026-12-23
+gb-6t1mb,C483,E1,C185,KISS London,,,,3,gb-ofcom-tx,2026-12-23
+gb-1ajse,C485,E1,C1D8,Nation South,,,,3,gb-ofcom-tx,2026-12-23
+gb-7w536,C48F,E1,C1AC,Hits Radio Staff,,,,3,gb-ofcom-tx,2026-12-23
+gb-d76jf,C491,E1,C1CA,Awaz FM Glasgow,,,,3,gb-ofcom-tx,2026-12-23
+gb-4xene,C493,E1,C240,Angel Radio IW D,,,,3,gb-ofcom-tx,2026-12-23
+gb-tqz5j,C497,E1,C206,BFBS Lisburn,,,,3,gb-ofcom-tx,2026-12-23
+gb-gker2,C49F,E1,C19D,HITS RADIO BMTH,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C4A2,E1,C182,Smooth Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C4A2,E1,C18A,Smooth Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-k02kp,C4B0,E1,C188,HITS RADIO NE,,,,3,gb-ofcom-tx,2026-12-23
+gb-q3arw,C4B0,E1,C1B4,Hits Radio H&W,,,,3,gb-ofcom-tx,2026-12-23
+gb-g6qrt,C4B1,E1,C18A,Forth One,,,,3,gb-ofcom-tx,2026-12-23
+gb-p1bdd,C4B9,E1,C1B8,Hits Radio Lincs,,,,3,gb-ofcom-tx,2026-12-23
+gb-v1t7e,C4C4,E1,C1F1,Panacea Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-v1t7e,C4C4,E1,C1F5,Panacea Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-3y1b2,C4C7,E1,C236,Xtra Hot,,,,3,gb-ofcom-tx,2026-12-23
+gb-y7r31,C4CA,E1,C181,UCB 1,,,,3,gb-ofcom-tx,2026-12-23
+gb-y7r31,C4CA,E1,C1CF,UCB1,,,,3,gb-ofcom-tx,2026-12-23
+gb-1nkch,C4CD,E1,C181,Radio X,,,,3,gb-ofcom-tx,2026-12-23
+gb-1nkch,C4CD,E1,C1CF,Radio X,,,,3,gb-ofcom-tx,2026-12-23
+gb-2gfqd,C4CF,E1,C1AB,kmfm,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C4D0,E1,C1C5,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-56htg,C4D2,E1,C189,Smooth S Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-f7ewd,C4D4,E1,C1D4,Hub Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-1qmmg,C4D7,E1,C189,Dragon Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-1qmmg,C4D7,E1,C1B9,Dragon Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-egzcz,C4D7,E1,C1BF,RETUNE,,,,3,gb-ofcom-tx,2026-12-23
+gb-jc3c3,C4DC,E1,C199,Athavan Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jc3c3,C4DC,E1,C1C9,Athavan Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jc3c3,C4DC,E1,C1E0,Athavan Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jc3c3,C4DC,E1,C1E9,Athavan Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jc3c3,C4DC,E1,C20E,Athavan Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-1py6c,C4E0,E1,C1E5,EAVA FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-w0arh,C4E2,E1,C1AD,Hits Radio Berks,,,,3,gb-ofcom-tx,2026-12-23
+gb-052mp,C4E3,E1,C1B1,Hits Radio Plym,,,,3,gb-ofcom-tx,2026-12-23
+gb-j4ekz,C4E6,E1,C1B0,Grt Hits Crnwall,,,,3,gb-ofcom-tx,2026-12-23
+gb-0byq0,C4E7,E1,C1C5,Passion Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0byq0,C4E7,E1,C1CD,Passion Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-x0cv1,C4E9,E1,C1D3,Noods Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-x0cv1,C4E9,E1,C1D4,Noods Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-a6tdd,C4EC,E1,C1B7,Grt Hits Glos,,,,3,gb-ofcom-tx,2026-12-23
+gb-b8sdr,C4ED,E1,C181,Heart Xmas,,,,3,gb-ofcom-tx,2026-12-23
+gb-3vec0,C4EF,E1,C1CB,Eruption Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-3vec0,C4EF,E1,C22F,Eruption Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-bmcx4,C4F0,E1,C181,GB News Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-bmcx4,C4F0,E1,C1CF,GB News,,,,3,gb-ofcom-tx,2026-12-23
+gb-5p0nn,C4F1,E1,C1D8,BFBS Edge,,,,3,gb-ofcom-tx,2026-12-23
+gb-6s329,C4F2,E1,C1D1,Affinity Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-nntha,C4F4,E1,C1EC,Heritage Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-nntha,C4F4,E1,C1F1,Heritage Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-nntha,C4F4,E1,C1FB,Heritage Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C199,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C19C,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C19F,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C1A1,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C1A2,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C1A4,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C1A7,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C1AB,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C1AD,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C1AE,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C1AF,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C1B1,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqp7h,C4F6,E1,C1BB,Capital Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-nbz4j,C4F7,E1,C1EC,ALL FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-0v65p,C4F8,E1,C1E0,Rookwood Sound,,,,3,gb-ofcom-tx,2026-12-23
+gb-gkqpn,C4FA,E1,C1D3,Fun Kids Party,,,,3,gb-ofcom-tx,2026-12-23
+gb-v1kcy,C4FB,E1,C181,Smooth Relax,,,,3,gb-ofcom-tx,2026-12-23
+gb-xv6z8,C4FD,E1,C1F8,Lisburn Live,,,,3,gb-ofcom-tx,2026-12-23
+gb-xv6z8,C4FD,E1,C206,Lisburn Live,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C1BC,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C1C9,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C1CA,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C1DB,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C1E3,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C1E5,DabarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C1E9,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C1EE,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C1F1,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C228,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C22A,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C22E,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C22F,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mty30,C4FE,E1,C231,DarbarSahibRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-kqbkg,C4FF,E1,C1E4,6 Towns Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-sdba1,C517,E1,C1CF,BBC Guernsey,,,,3,gb-ofcom-tx,2026-12-23
+gb-vrwfp,C531,E1,C1B4,BBCHereford&Worc,,,,3,gb-ofcom-tx,2026-12-23
+gb-eyp2f,C533,E1,C18B,BBC Radio WM,,,,3,gb-ofcom-tx,2026-12-23
+gb-gv2ns,C534,E1,C195,BBC Lancashire,,,,3,gb-ofcom-tx,2026-12-23
+gb-hwr1p,C538,E1,C1AA,BBC Radio Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-fa8wz,C53A,E1,C1A1,BBC Cambs (Pbro),,,,3,gb-ofcom-tx,2026-12-23
+gb-43qby,C53B,E1,C1AA,BBC Radio Cymru,,,,3,gb-ofcom-tx,2026-12-23
+gb-1sccv,C541,E1,C230,EKR GOLD,,,,3,gb-ofcom-tx,2026-12-23
+gb-1sccv,C541,E1,C232,EKR GOLD,,,,3,gb-ofcom-tx,2026-12-23
+gb-1sccv,C541,E1,C235,EKR GOLD,,,,3,gb-ofcom-tx,2026-12-23
+gb-1sccv,C541,E1,C238,EKR GOLD,,,,3,gb-ofcom-tx,2026-12-23
+gb-cnfjq,C542,E1,C24E,City Groove,,,,3,gb-ofcom-tx,2026-12-23
+gb-9xqrd,C543,E1,C257,Radio Ninespring,,,,3,gb-ofcom-tx,2026-12-23
+gb-qpk6s,C545,E1,C20B,210GO!,,,,3,gb-ofcom-tx,2026-12-23
+gb-y7han,C550,E1,C1E3,Coventry SSDAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-770ep,C550,E1,C1EA,Peak DAB Info,,,,3,gb-ofcom-tx,2026-12-23
+gb-epg3r,C550,E1,C21E,East Lincs DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-pf29p,C550,E1,C22A,Loughborugh DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-dd9j9,C550,E1,C231,Rugby+Daventry,,,,3,gb-ofcom-tx,2026-12-23
+gb-y7han,C550,E1,C24A,Shropshire SSDAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-bbpgm,C554,E1,C219,Rock.Scot,,,,3,gb-ofcom-tx,2026-12-23
+gb-bbpgm,C554,E1,C23F,Rock.Scot,,,,3,gb-ofcom-tx,2026-12-23
+gb-bbpgm,C554,E1,C243,Rock.Scot,,,,3,gb-ofcom-tx,2026-12-23
+gb-39wxk,C555,E1,C1E3,Pure Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-39wxk,C555,E1,C1EA,Pure Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-39wxk,C555,E1,C212,Pure Dance Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-39wxk,C555,E1,C21A,PURE DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-39wxk,C555,E1,C22A,Pure Dance Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-39wxk,C555,E1,C231,Pure Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-6za1v,C556,E1,C21B,Radio Northumber,,,,3,gb-ofcom-tx,2026-12-23
+gb-gm5qd,C557,E1,C200,North East Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cpn23,C558,E1,C1FC,Cheshire ONE+,,,,3,gb-ofcom-tx,2026-12-23
+gb-xdfe3,C559,E1,C1B8,Lincs Sound,,,,3,gb-ofcom-tx,2026-12-23
+gb-sdmb4,C55A,E1,C1BC,Liberty Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-sdmb4,C55A,E1,C1C6,Liberty Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-arsye,C55C,E1,C1CD,Angel Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-arsye,C55C,E1,C226,Angel Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-arsye,C55C,E1,C23A,Angel Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-cfhfe,C560,E1,C1B8,Heart UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C566,E1,C1A5,Heart Wiltshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C56A,E1,C1A1,Heart P'boro,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C56C,E1,C1C2,Heart Suffolk,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C570,E1,C198,CapitalYorkshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C571,E1,C190,Capital NE,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C572,E1,C18A,Capital,,,,3,gb-ofcom-tx,2026-12-23
+gb-47xq1,C573,E1,C1B9,Heart Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C573,E1,C1BF,Capital N Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C57C,E1,C195,Capital Lancs,,,,3,gb-ofcom-tx,2026-12-23
+gb-asw57,C580,E1,C1C9,BRMB,,,,3,gb-ofcom-tx,2026-12-23
+gb-asw57,C580,E1,C1E9,BRMB,,,,3,gb-ofcom-tx,2026-12-23
+gb-v9eyh,C580,E1,C222,Hope FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-v9eyh,C580,E1,C236,Hope FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-asw57,C580,E1,C24C,BRMB,,,,3,gb-ofcom-tx,2026-12-23
+gb-g09g1,C583,E1,C193,U105,,,,3,gb-ofcom-tx,2026-12-23
+gb-gker2,C584,E1,C184,HITS RADIO MCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-t5jnk,C586,E1,C1CF,Channel 103,,,,3,gb-ofcom-tx,2026-12-23
+gb-hz70r,C591,E1,C1CA,BFBS Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-hz70r,C591,E1,C1D9,BFBS SCOTLAND,,,,3,gb-ofcom-tx,2026-12-23
+gb-hz70r,C591,E1,C219,BFBS Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-4jf5q,C591,E1,C238,BRFM,,,,3,gb-ofcom-tx,2026-12-23
+gb-66179,C596,E1,C1DD,Drystone Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-66179,C596,E1,C1FA,Drystone Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-66179,C596,E1,C241,Drystone Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C59A,E1,C18E,Capital Coventry,,,,3,gb-ofcom-tx,2026-12-23
+gb-031m2,C59F,E1,C189,Bridge FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C5A0,E1,C190,Smooth,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C5A2,E1,C183,Smooth West Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C5A2,E1,C18B,Smooth Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C5A2,E1,C18E,Smooth west Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C5A8,E1,C190,Heart North East,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C5A9,E1,C18A,Heart,,,,3,gb-ofcom-tx,2026-12-23
+gb-gker2,C5B0,E1,C187,HITS RADIO S Yor,,,,3,gb-ofcom-tx,2026-12-23
+gb-fz57p,C5B1,E1,C182,Clyde 1,,,,3,gb-ofcom-tx,2026-12-23
+gb-3xk5s,C5B2,E1,C193,Cool FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-pg8yh,C5B3,E1,C1B9,Radio Carms,,,,3,gb-ofcom-tx,2026-12-23
+gb-wj1er,C5B5,E1,C1AA,HITS RADIO S Wls,,,,3,gb-ofcom-tx,2026-12-23
+gb-wkraf,C5C0,E1,C181,Kiss,,,,3,gb-ofcom-tx,2026-12-23
+gb-m155d,C5C1,E1,C183,Lyca Radio Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-m155d,C5C1,E1,C184,Lyca Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-m155d,C5C1,E1,C1A0,Lyca Radio Bdfd,,,,3,gb-ofcom-tx,2026-12-23
+gb-jg8yp,C5C2,E1,C199,LBC London News,,,,3,gb-ofcom-tx,2026-12-23
+gb-5yj1c,C5C4,E1,C1CA,Jambo! Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-kra4t,C5C5,E1,C193,Downtown Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-2c28w,C5C6,E1,C1D5,CultureCityRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-2c28w,C5C6,E1,C1DD,CultureCityRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-2c28w,C5C6,E1,C22B,Culture City Rad,,,,3,gb-ofcom-tx,2026-12-23
+gb-hg7a8,C5C8,E1,C195,Grt Hits Lancs,,,,3,gb-ofcom-tx,2026-12-23
+gb-7dejz,C5CB,E1,C1A6,Grt Hits NSctlnd,,,,3,gb-ofcom-tx,2026-12-23
+gb-9tm7c,C5CC,E1,C1A2,Sabras Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-9tm7c,C5CC,E1,C1C9,Sabras Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-9tm7c,C5CC,E1,C1E3,Sabras Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-9tm7c,C5CC,E1,C1E9,Sabras Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-9tm7c,C5CC,E1,C231,Sabras Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-9tm7c,C5CC,E1,C24A,Sabras Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-1wb6a,C5CE,E1,C191,talkSPORT Scot,,,,3,gb-ofcom-tx,2026-12-23
+gb-v1f14,C5D1,E1,C18F,Lyca Radio Leeds,,,,3,gb-ofcom-tx,2026-12-23
+gb-tx1vr,C5D2,E1,C18E,Grt Hits C&W,,,,3,gb-ofcom-tx,2026-12-23
+gb-r8pn2,C5D3,E1,C1BC,Grt Hits Surrey,,,,3,gb-ofcom-tx,2026-12-23
+gb-a8x5v,C5D7,E1,C1C5,1BTN,,,,3,gb-ofcom-tx,2026-12-23
+gb-vqr7k,C5D8,E1,C1A6,Mellow Magic,,,,3,gb-ofcom-tx,2026-12-23
+gb-vqr7k,C5D8,E1,C1C3,Mellow Magic,,,,3,gb-ofcom-tx,2026-12-23
+gb-vqr7k,C5D8,E1,C1CE,Mellow Magic,,,,3,gb-ofcom-tx,2026-12-23
+gb-84ndy,C5D9,E1,C20C,Great Yorkshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-avtx3,C5DA,E1,C181,Capital UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-avtx3,C5DA,E1,C1CF,Capital FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-g3kbm,C5DD,E1,C1B3,Nation Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-g3kbm,C5DD,E1,C1BF,Nation Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-g3kbm,C5DD,E1,C223,Nation Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-d3w2n,C5E0,E1,C1CE,BFBS UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-mzcrw,C5E2,E1,C1A9,Hits Radio Sussx,,,,3,gb-ofcom-tx,2026-12-23
+gb-gker2,C5E3,E1,C185,Hits Radio Londo,,,,3,gb-ofcom-tx,2026-12-23
+gb-90jwb,C5E6,E1,C189,Grt Hits S Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-gvq34,C5E7,E1,C1C5,80s Rhythm,,,,3,gb-ofcom-tx,2026-12-23
+gb-gvq34,C5E7,E1,C1CD,80s Rhythm,,,,3,gb-ofcom-tx,2026-12-23
+gb-rq88y,C5ED,E1,C1B3,In Demand,,,,3,gb-ofcom-tx,2026-12-23
+gb-cdfks,C5EF,E1,C1CE,Boom Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-cdfks,C5EF,E1,C1CF,Boom Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jgwmh,C5F2,E1,C1D1,Nation Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jgwmh,C5F2,E1,C1D2,Nation Radio NE,,,,3,gb-ofcom-tx,2026-12-23
+gb-7h33d,C5F2,E1,C1EF,Sun FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-jgwmh,C5F2,E1,C1F0,Nation Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jgwmh,C5F2,E1,C21B,Nation Radio NE,,,,3,gb-ofcom-tx,2026-12-23
+gb-jgwmh,C5F2,E1,C249,Nation NorthEast,,,,3,gb-ofcom-tx,2026-12-23
+gb-j0w5p,C5F3,E1,C1EF,Aycliffe Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-2ffy1,C5F4,E1,C1D8,Grt Hits S'bury,,,,3,gb-ofcom-tx,2026-12-23
+gb-ggw3p,C5F6,E1,C1CE,Radio X Class Rk,,,,3,gb-ofcom-tx,2026-12-23
+gb-rjtey,C5F7,E1,C1ED,Radio Warrington,,,,3,gb-ofcom-tx,2026-12-23
+gb-qfbwn,C5FA,E1,C1FD,Flame CCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmvzw,C5FB,E1,C1F0,Zetland FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-k40bf,C5FC,E1,C1D4,Fun Kids Jr NStp,,,,3,gb-ofcom-tx,2026-12-23
+gb-p1myv,C5FD,E1,C1EC,XS Manchester,,,,3,gb-ofcom-tx,2026-12-23
+gb-hyh6k,C5FE,E1,C1C4,LASER588,,,,3,gb-ofcom-tx,2026-12-23
+gb-hyh6k,C5FE,E1,C1CB,Laser558,,,,3,gb-ofcom-tx,2026-12-23
+gb-hyh6k,C5FE,E1,C1E1,LASER588,,,,3,gb-ofcom-tx,2026-12-23
+gb-hyh6k,C5FE,E1,C1FF,LASER558,,,,3,gb-ofcom-tx,2026-12-23
+gb-7n5av,C5FF,E1,C211,Rutland&Stamford,,,,3,gb-ofcom-tx,2026-12-23
+gb-evkt6,C631,E1,C1AB,BBC Radio Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-zkj6v,C632,E1,C19D,BBC Radio Solent,,,,3,gb-ofcom-tx,2026-12-23
+gb-prdv7,C634,E1,C18D,BBC Merseyside,,,,3,gb-ofcom-tx,2026-12-23
+gb-60ev0,C635,E1,C19A,BBC Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-eddf7,C637,E1,C1B2,BBC 3CR,,,,3,gb-ofcom-tx,2026-12-23
+gb-hwr1p,C638,E1,C1B9,BBC Radio Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-hwr1p,C638,E1,C223,BBC Radio Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-43qby,C63B,E1,C1B9,BBC Radio Cymru,,,,3,gb-ofcom-tx,2026-12-23
+gb-43qby,C63B,E1,C223,BBC Radio Cymru,,,,3,gb-ofcom-tx,2026-12-23
+gb-j21qx,C653,E1,C21A,SugarKayneRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-j21qx,C653,E1,C22F,SugarKayneRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-crj3d,C654,E1,C1E3,Radio LEAR,,,,3,gb-ofcom-tx,2026-12-23
+gb-crj3d,C654,E1,C1E5,Radio LEAR,,,,3,gb-ofcom-tx,2026-12-23
+gb-crj3d,C654,E1,C22A,Radio LEAR,,,,3,gb-ofcom-tx,2026-12-23
+gb-crj3d,C654,E1,C231,Radio LEAR,,,,3,gb-ofcom-tx,2026-12-23
+gb-crj3d,C654,E1,C24A,Radio LEAR,,,,3,gb-ofcom-tx,2026-12-23
+gb-d8800,C657,E1,C21F,Backstage Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-67w2z,C658,E1,C1C5,TTNS,,,,3,gb-ofcom-tx,2026-12-23
+gb-yrry4,C659,E1,C221,BFBS Colchester,,,,3,gb-ofcom-tx,2026-12-23
+gb-4xw0y,C65A,E1,C191,STV radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-5ajw3,C65D,E1,C21F,Westside,,,,3,gb-ofcom-tx,2026-12-23
+gb-5ajw3,C65D,E1,C225,Westside,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C661,E1,C1B5,Heart Oxford,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C663,E1,C1BB,Heart Northants,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C665,E1,C19D,Heart Dorset,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C66B,E1,C1A5,Heart Bath,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C670,E1,C183,Capital,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C670,E1,C18B,Capital,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C671,E1,C184,Capital Manc,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C675,E1,C1A9,Capital Brighton,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C677,E1,C1BD,Capital Est Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-g3kbm,C682,E1,C1B9,Nation Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-5f2k9,C686,E1,C195,HITS RADIO Lancs,,,,3,gb-ofcom-tx,2026-12-23
+gb-qcqj1,C688,E1,C20A,Warminster CR,,,,3,gb-ofcom-tx,2026-12-23
+gb-6v1a8,C691,E1,C1DA,PHONIC,,,,3,gb-ofcom-tx,2026-12-23
+gb-6v1a8,C691,E1,C203,Phonic FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-6v1a8,C691,E1,C23C,PHONIC,,,,3,gb-ofcom-tx,2026-12-23
+gb-gca20,C69B,E1,C1E6,Cheshire's Silk,,,,3,gb-ofcom-tx,2026-12-23
+gb-gca20,C69B,E1,C1E7,Cheshire's Silk,,,,3,gb-ofcom-tx,2026-12-23
+gb-gca20,C69B,E1,C1FE,Cheshire's Silk,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C6A2,E1,C1BD,Smooth Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C6A7,E1,C1D0,Smooth Lake Dist,,,,3,gb-ofcom-tx,2026-12-23
+gb-9mdte,C6B1,E1,C18B,HITS RADIO BC&Sh,,,,3,gb-ofcom-tx,2026-12-23
+gb-vbjjj,C6B2,E1,C1CF,Island FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-h7m8e,C6B5,E1,C186,Sunrise Hits,,,,3,gb-ofcom-tx,2026-12-23
+gb-cr3cj,C6C0,E1,C181,Smooth UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-cr3cj,C6C0,E1,C1CF,Smooth FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-rjmfe,C6C1,E1,C1E8,Manx Radio AM,,,,3,gb-ofcom-tx,2026-12-23
+gb-c2b76,C6C2,E1,C1DE,Drive105,,,,3,gb-ofcom-tx,2026-12-23
+gb-pa92f,C6C3,E1,C1D5,Sunrise Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-pa92f,C6C3,E1,C1DD,Sunrise Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-pa92f,C6C3,E1,C1FA,Sunrise Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-pa92f,C6C3,E1,C22B,Sunrise Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-pa92f,C6C3,E1,C241,Sunrise Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-a31a5,C6C4,E1,C1DC,HousePartyRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-a31a5,C6C4,E1,C1ED,HousePartyRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-a31a5,C6C4,E1,C1FD,HousePartyRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-a31a5,C6C4,E1,C255,HousePartyRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-n1y66,C6C5,E1,C18F,Grt Hits Leeds,,,,3,gb-ofcom-tx,2026-12-23
+gb-1wb6a,C6CE,E1,C19A,talkSPORT Scot,,,,3,gb-ofcom-tx,2026-12-23
+gb-ytjgj,C6CF,E1,C193,Kerrang!,,,,3,gb-ofcom-tx,2026-12-23
+gb-ytjgj,C6CF,E1,C1A6,Kerrang!,,,,3,gb-ofcom-tx,2026-12-23
+gb-ytjgj,C6CF,E1,C1C3,Kerrang!,,,,3,gb-ofcom-tx,2026-12-23
+gb-ytjgj,C6CF,E1,C1CE,Kerrang!,,,,3,gb-ofcom-tx,2026-12-23
+gb-wtjga,C6D2,E1,C19F,Smooth SouthWest,,,,3,gb-ofcom-tx,2026-12-23
+gb-ban62,C6D4,E1,C1D3,BCfm,,,,3,gb-ofcom-tx,2026-12-23
+gb-ban62,C6D4,E1,C1D4,BCfm,,,,3,gb-ofcom-tx,2026-12-23
+gb-ban62,C6D4,E1,C21C,BCfm,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C1C4,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C1C5,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C1C6,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C1C9,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C1CB,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C1CD,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C1E1,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C1E4,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C1F8,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C1FF,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C206,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C226,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C230,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C232,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C235,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C238,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C239,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C23A,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C23D,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,C6D6,E1,C23E,Radio Caroline,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C199,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C1C9,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C1CA,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C1D5,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C1D9,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C1DD,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C1DE,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C1E0,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C1E3,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C1E9,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C1EC,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C1F1,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-rz65s,C6D7,E1,C206,Voice of Islam,,,,3,gb-ofcom-tx,2026-12-23
+gb-ydq1g,C6DA,E1,C1C2,Smooth Suffolk,,,,3,gb-ofcom-tx,2026-12-23
+gb-pmj7g,C6E0,E1,C1CB,TheMusicMachine2,,,,3,gb-ofcom-tx,2026-12-23
+gb-tr0n0,C6E1,E1,C182,Hits Radio Gla,,,,3,gb-ofcom-tx,2026-12-23
+gb-m9kxs,C6E2,E1,C19C,Hits Radio Essex,,,,3,gb-ofcom-tx,2026-12-23
+gb-a0nap,C6E3,E1,C186,88.3 CENTREFORCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-a0nap,C6E3,E1,C1B3,88.3 CENTREFORCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-a0nap,C6E3,E1,C1D9,88.3 CENTREFORCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-a0nap,C6E3,E1,C1E0,88.3 CENTREFORCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-a0nap,C6E3,E1,C1ED,88.3 CENTREFORCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-a0nap,C6E3,E1,C1EE,88.3 CENTREFORCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-a0nap,C6E3,E1,C1F2,88.3 CENTREFORCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-a0nap,C6E3,E1,C1FE,88.3 CENTREFORCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-a0nap,C6E3,E1,C20E,88.3 CENTREFORCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-ams7q,C6E5,E1,C1AD,Grt Hits Berks,,,,3,gb-ofcom-tx,2026-12-23
+gb-qscwe,C6E7,E1,C19A,Original 106,,,,3,gb-ofcom-tx,2026-12-23
+gb-f5wec,C6EC,E1,C225,Riverside Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-qgkhf,C6ED,E1,C1B6,Hits Radio N Yks,,,,3,gb-ofcom-tx,2026-12-23
+gb-ryq6j,C6F2,E1,C1D2,Together,,,,3,gb-ofcom-tx,2026-12-23
+gb-ryq6j,C6F2,E1,C1EF,Together Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ryq6j,C6F2,E1,C21B,Together Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0ekb5,C6F3,E1,C1C9,Rajo Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-vn45q,C6F4,E1,C1C2,GenX Suffolk,,,,3,gb-ofcom-tx,2026-12-23
+gb-36fxc,C6F5,E1,C1D2,COG Grand Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-36fxc,C6F5,E1,C1F0,COG Grand Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-36fxc,C6F5,E1,C24A,COG Grand Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-n1dst,C6F8,E1,C203,H R P,,,,3,gb-ofcom-tx,2026-12-23
+gb-kngrq,C6F9,E1,C19A,Original106GOLD,,,,3,gb-ofcom-tx,2026-12-23
+gb-sg10t,C6F9,E1,C1B3,FK Soundtracks,,,,3,gb-ofcom-tx,2026-12-23
+gb-v89rn,C6FA,E1,C1EF,The Red,,,,3,gb-ofcom-tx,2026-12-23
+gb-v89rn,C6FA,E1,C1F0,The Red,,,,3,gb-ofcom-tx,2026-12-23
+gb-m5bt8,C6FB,E1,C19D,Grt Hits DORSET,,,,3,gb-ofcom-tx,2026-12-23
+gb-2k55y,C6FE,E1,C1F0,CVFM Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-e1gpb,C6FF,E1,C19F,The Voice 2,,,,3,gb-ofcom-tx,2026-12-23
+gb-6jp60,C732,E1,C1B0,BBC Cornwall,,,,3,gb-ofcom-tx,2026-12-23
+gb-v5hhj,C733,E1,C1AE,BBC Nottingham,,,,3,gb-ofcom-tx,2026-12-23
+gb-hwr1p,C738,E1,C1B3,BBC Radio Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-43qby,C73B,E1,C1B3,BBC Radio Cymru,,,,3,gb-ofcom-tx,2026-12-23
+gb-4xw0y,C754,E1,C19A,STV Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-4xw0y,C755,E1,C19E,STV Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-4xw0y,C756,E1,C19B,STV Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-f507m,C757,E1,C21D,*All Hit Radio*,,,,3,gb-ofcom-tx,2026-12-23
+gb-f507m,C757,E1,C22E,*All Hit Radio*,,,,3,gb-ofcom-tx,2026-12-23
+gb-f507m,C757,E1,C22F,*All Hit Radio*,,,,3,gb-ofcom-tx,2026-12-23
+gb-f507m,C757,E1,C23B,*All Hit Radio*,,,,3,gb-ofcom-tx,2026-12-23
+gb-f507m,C757,E1,C23D,*All Hit Radio*,,,,3,gb-ofcom-tx,2026-12-23
+gb-7wn35,C758,E1,C1C6,Persian Mix Radi,,,,3,gb-ofcom-tx,2026-12-23
+gb-7wn35,C758,E1,C21F,PersianMixRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-7wn35,C758,E1,C225,PersianMixRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-4xw0y,C759,E1,C1A6,STV Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-2xxge,C75A,E1,C213,Sunshine Xmas,,,,3,gb-ofcom-tx,2026-12-23
+gb-r7qf7,C75B,E1,C227,Retro Rewind,,,,3,gb-ofcom-tx,2026-12-23
+gb-4c8vg,C75D,E1,C1F8,Your FM Digital,,,,3,gb-ofcom-tx,2026-12-23
+gb-4c8vg,C75D,E1,C206,Your FM Digital,,,,3,gb-ofcom-tx,2026-12-23
+gb-4c8vg,C75D,E1,C24E,Your FM Digital,,,,3,gb-ofcom-tx,2026-12-23
+gb-xmfbp,C75E,E1,C21E,107 Endeavour FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-t89km,C75F,E1,C1EE,KIC Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-t89km,C75F,E1,C228,KIC Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C768,E1,C1BC,Heart Surrey,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C76B,E1,C1BE,Heart Somerset,,,,3,gb-ofcom-tx,2026-12-23
+gb-6rje9,C777,E1,C1A2,Capital EastMids,,,,3,gb-ofcom-tx,2026-12-23
+gb-63dcs,C781,E1,C1E0,GTFM,,,,3,gb-ofcom-tx,2026-12-23
+gb-63dcs,C781,E1,C224,GTFM,,,,3,gb-ofcom-tx,2026-12-23
+gb-g3kbm,C782,E1,C189,Nation Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-w3myd,C784,E1,C1B9,Swasea Bay Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkr6h,C787,E1,C185,Smooth Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-wpfn2,C788,E1,C185,Magic Radio Ldn,,,,3,gb-ofcom-tx,2026-12-23
+gb-1wvj3,C78C,E1,C1E7,The Cat,,,,3,gb-ofcom-tx,2026-12-23
+gb-gzbgj,C791,E1,C1C4,Cambs 105 Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-gzbgj,C791,E1,C1CB,Cambridge Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-gzbgj,C791,E1,C1E1,Cambridge Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-2fm50,C792,E1,C205,In2Beats Bedford,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C7A3,E1,C1D0,Heart N Lancs,,,,3,gb-ofcom-tx,2026-12-23
+gb-gker2,C7B0,E1,C198,HITS RADIO E Yks,,,,3,gb-ofcom-tx,2026-12-23
+gb-39axv,C7C1,E1,C1D3,Fun Kids Naps,,,,3,gb-ofcom-tx,2026-12-23
+gb-t48yv,C7C4,E1,C1DE,EIREWAVE,,,,3,gb-ofcom-tx,2026-12-23
+gb-t48yv,C7C4,E1,C1F8,EIREWAVE,,,,3,gb-ofcom-tx,2026-12-23
+gb-t48yv,C7C4,E1,C206,EIREWAVE,,,,3,gb-ofcom-tx,2026-12-23
+gb-rfv5v,C7C9,E1,C1A6,Absolute Classic,,,,3,gb-ofcom-tx,2026-12-23
+gb-rfv5v,C7C9,E1,C1CE,Absolute Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-mxj9b,C7CC,E1,C1A2,Sanskar Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mxj9b,C7CC,E1,C1E3,Sanskar Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mxj9b,C7CC,E1,C231,Sanskar Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mxj9b,C7CC,E1,C24A,Sanskar Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6659p,C7CD,E1,C186,Mi-Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-w58zw,C7D0,E1,C1B6,Grt Hits N Yorks,,,,3,gb-ofcom-tx,2026-12-23
+gb-p59r1,C7D2,E1,C1AB,Smooth Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-7gv5s,C7D5,E1,C1C5,Atmosphere.Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-7gv5s,C7D5,E1,C1CD,Atmosphere.Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6659p,C7D7,E1,C1C5,Mi-Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-n55cc,C7D7,E1,C21D,Radio Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C7D8,E1,C193,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C7D8,E1,C1C3,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-5h62s,C7D8,E1,C1CE,Planet Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-7cnrp,C7D9,E1,C1C6,Rainbow Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8jtz3,C7DB,E1,C1FD,Zest Liverpool,,,,3,gb-ofcom-tx,2026-12-23
+gb-8jtz3,C7DB,E1,C242,Zest. Liverpool,,,,3,gb-ofcom-tx,2026-12-23
+gb-n55cc,C7DC,E1,C1C4,Radio Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-n55cc,C7DC,E1,C1E1,Radio Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-n55cc,C7DC,E1,C22F,Radio Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-n55cc,C7DC,E1,C23D,Radio Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-4f440,C7DE,E1,C1DB,Gorgeous,,,,3,gb-ofcom-tx,2026-12-23
+gb-4f440,C7DE,E1,C1EE,Gorgeous Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-4f440,C7DE,E1,C228,Gorgeous Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-qcgev,C7E1,E1,C18A,Hits Radio Edi,,,,3,gb-ofcom-tx,2026-12-23
+gb-9m049,C7E2,E1,C1B2,Hits Radio BBH,,,,3,gb-ofcom-tx,2026-12-23
+gb-4jvcz,C7E5,E1,C1A9,Grt Hits Sussex,,,,3,gb-ofcom-tx,2026-12-23
+gb-9jbg1,C7E6,E1,C1CE,Virgin Legends,,,,3,gb-ofcom-tx,2026-12-23
+gb-vgx1e,C7E9,E1,C1B3,Fun Kids Junior,,,,3,gb-ofcom-tx,2026-12-23
+gb-vgx1e,C7E9,E1,C1BC,Fun Junior,,,,3,gb-ofcom-tx,2026-12-23
+gb-djv7a,C7EA,E1,C1C9,Club Asia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-djv7a,C7EA,E1,C1E3,Club Asia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-djv7a,C7EA,E1,C1E9,Club Asia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-bdv4n,C7EB,E1,C1DE,PODCAST RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-gsf56,C7EC,E1,C186,Colourful,,,,3,gb-ofcom-tx,2026-12-23
+gb-8rypj,C7EE,E1,C1BC,Sami Swoi polski,,,,3,gb-ofcom-tx,2026-12-23
+gb-8rypj,C7EE,E1,C1D2,Sami Swoi,,,,3,gb-ofcom-tx,2026-12-23
+gb-8rypj,C7EE,E1,C1D9,Sami Swoi Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8rypj,C7EE,E1,C1E3,Sami Swoi Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8rypj,C7EE,E1,C1EC,Sami Swoi Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C7EF,E1,C185,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-248ve,C7F0,E1,C1CF,Bailiwick Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-s07kp,C7F1,E1,C1BC,Lite Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-k6dxp,C7F2,E1,C1E4,xRhythms,,,,3,gb-ofcom-tx,2026-12-23
+gb-82hxr,C7F4,E1,C1C6,Love Life,,,,3,gb-ofcom-tx,2026-12-23
+gb-82hxr,C7F4,E1,C21A,Love Life Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-82hxr,C7F4,E1,C22A,Love Life,,,,3,gb-ofcom-tx,2026-12-23
+gb-82hxr,C7F4,E1,C231,Love Life,,,,3,gb-ofcom-tx,2026-12-23
+gb-82hxr,C7F4,E1,C24A,Love Life,,,,3,gb-ofcom-tx,2026-12-23
+gb-nnc6m,C7F6,E1,C1DB,Blk Ctry XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-nnc6m,C7F6,E1,C1EE,Blk Ctry Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-nnc6m,C7F6,E1,C228,Blk Ctry Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-nnc6m,C7F6,E1,C24A,Black Ctry Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C1BC,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C1C9,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C1CA,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C1DB,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C1DD,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C1E3,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C1E5,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C1E9,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C1EC,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C1EE,BritAsiaRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C20E,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C228,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C22A,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C22E,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C22F,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eph0z,C7F7,E1,C231,BritAsia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-em5p3,C7F8,E1,C1EA,High Peak 1,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmwnw,C7F9,E1,C205,Bedford Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-95yks,C7FA,E1,C1CA,Lomond Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-95yks,C7FA,E1,C219,Lomond Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-95yks,C7FA,E1,C23F,Lomond Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-95yks,C7FA,E1,C243,Lomond Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-06dsm,C7FB,E1,C1C9,Omega Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-06dsm,C7FB,E1,C1E3,Omega Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-06dsm,C7FB,E1,C1EA,Omega Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-06dsm,C7FB,E1,C1EE,Omega Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-06dsm,C7FB,E1,C20E,Omega Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-06dsm,C7FB,E1,C22A,Omega Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-06dsm,C7FB,E1,C231,Omega Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tmj24,C7FC,E1,C1DA,Devoncast Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tmj24,C7FC,E1,C203,Devoncast Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tmj24,C7FC,E1,C23C,Devoncast Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-pny3z,C7FD,E1,C1F5,RochValleyRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-pny3z,C7FD,E1,C1FB,Roch ValleyRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8wg20,C7FF,E1,C20B,Funky Corner Rad,,,,3,gb-ofcom-tx,2026-12-23
+gb-xhf75,C832,E1,C19F,BBC Radio Devon,,,,3,gb-ofcom-tx,2026-12-23
+gb-xhf75,C832,E1,C1B1,BBC Radio Devon,,,,3,gb-ofcom-tx,2026-12-23
+gb-wf4bk,C833,E1,C18E,BBC Cov & Warks,,,,3,gb-ofcom-tx,2026-12-23
+gb-61fw5,C837,E1,C1C3,BBC Cumbria,,,,3,gb-ofcom-tx,2026-12-23
+gb-61fw5,C837,E1,C1D0,BBC RadioCumbria,,,,3,gb-ofcom-tx,2026-12-23
+gb-hwr1p,C838,E1,C1BF,BBC Radio Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-43qby,C83B,E1,C1BF,BBC Radio Cymru,,,,3,gb-ofcom-tx,2026-12-23
+gb-qp705,C850,E1,C237,Radio West Fife,,,,3,gb-ofcom-tx,2026-12-23
+gb-hp33z,C854,E1,C226,Shine Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0dyhj,C855,E1,C23B,City Sound,,,,3,gb-ofcom-tx,2026-12-23
+gb-d4he4,C857,E1,C237,Johnstone Sound,,,,3,gb-ofcom-tx,2026-12-23
+gb-whh8j,C858,E1,C24A,Shropshire Live,,,,3,gb-ofcom-tx,2026-12-23
+gb-xecn7,C859,E1,C1E3,History 16,,,,3,gb-ofcom-tx,2026-12-23
+gb-xecn7,C859,E1,C1E5,History 16,,,,3,gb-ofcom-tx,2026-12-23
+gb-xecn7,C859,E1,C1EA,History16,,,,3,gb-ofcom-tx,2026-12-23
+gb-xecn7,C859,E1,C22A,History16,,,,3,gb-ofcom-tx,2026-12-23
+gb-xecn7,C859,E1,C231,History 16,,,,3,gb-ofcom-tx,2026-12-23
+gb-xecn7,C859,E1,C24A,History 16,,,,3,gb-ofcom-tx,2026-12-23
+gb-43g0p,C85A,E1,C20E,RadioFaza97.1FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-hqz2w,C85B,E1,C230,Atomix UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-hqz2w,C85B,E1,C232,Atomix UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-hqz2w,C85B,E1,C235,Atomix UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-hqz2w,C85B,E1,C238,Atomix UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-wwdye,C85C,E1,C22F,Bedrock Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0ym0p,C85D,E1,C1E0,THE VIP LOUNGE,,,,3,gb-ofcom-tx,2026-12-23
+gb-bm2vb,C85E,E1,C230,Broadstairs DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-g95z8,C85F,E1,C21F,Radio Hillingdon,,,,3,gb-ofcom-tx,2026-12-23
+gb-jn08a,C869,E1,C1B1,Heart Plymouth,,,,3,gb-ofcom-tx,2026-12-23
+gb-fngac,C870,E1,C19D,Capital S Coast,,,,3,gb-ofcom-tx,2026-12-23
+gb-fngac,C870,E1,C1A3,Capital S Coast,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C879,E1,C1D5,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-rvdrr,C881,E1,C1FB,Oldham Com Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-80t78,C887,E1,C207,TMCR FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-3n7m9,C891,E1,C1D6,Unity 101 Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-3n7m9,C891,E1,C1DF,Unity 101 Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-3n7m9,C891,E1,C1F7,Unity 101 Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-fjcfg,C896,E1,C1D7,Sine FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-fjcfg,C896,E1,C207,Sine FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-fjcfg,C896,E1,C20F,Sine FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-fjcfg,C896,E1,C229,Sine FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1C9,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1D2,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1D3,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1D4,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1D7,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1D9,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1DB,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1E0,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1E9,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1EC,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1F1,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1F5,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1FB,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C897,E1,C1FD,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-2wnx5,C8B1,E1,C19A,Northsound 1,,,,3,gb-ofcom-tx,2026-12-23
+gb-5n418,C8C2,E1,C1DC,Central Radio NW,,,,3,gb-ofcom-tx,2026-12-23
+gb-5n418,C8C2,E1,C1F2,Central Radio NW,,,,3,gb-ofcom-tx,2026-12-23
+gb-5n418,C8C2,E1,C1FA,Central Radio NW,,,,3,gb-ofcom-tx,2026-12-23
+gb-5n418,C8C2,E1,C242,Central Radio NW,,,,3,gb-ofcom-tx,2026-12-23
+gb-8r2kr,C8C3,E1,C1D5,Apni Awaz,,,,3,gb-ofcom-tx,2026-12-23
+gb-8r2kr,C8C3,E1,C1DD,Apni Awaz,,,,3,gb-ofcom-tx,2026-12-23
+gb-8r2kr,C8C3,E1,C1E3,Radio Apni Awaz,,,,3,gb-ofcom-tx,2026-12-23
+gb-8r2kr,C8C3,E1,C1E9,Radio Apni Awaz,,,,3,gb-ofcom-tx,2026-12-23
+gb-xyst4,C8C4,E1,C198,Grt Hits E Yorks,,,,3,gb-ofcom-tx,2026-12-23
+gb-prenj,C8C5,E1,C1D5,Dance Asia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-prenj,C8C5,E1,C1DD,Dance Asia,,,,3,gb-ofcom-tx,2026-12-23
+gb-prenj,C8C5,E1,C1F0,Dance Asia Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-5v1wk,C8CC,E1,C1B2,Smooth 3Counties,,,,3,gb-ofcom-tx,2026-12-23
+gb-90jwb,C8CE,E1,C1AA,Grt Hits S Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-j74tg,C8D3,E1,C185,Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-e0mcp,C8D4,E1,C1C4,Resonance Extra,,,,3,gb-ofcom-tx,2026-12-23
+gb-e0mcp,C8D4,E1,C1C5,Resonance Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-e0mcp,C8D4,E1,C1C6,Resonance Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-e0mcp,C8D4,E1,C1CB,Resonance Extra,,,,3,gb-ofcom-tx,2026-12-23
+gb-e0mcp,C8D4,E1,C1E1,Resonance Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-e0mcp,C8D4,E1,C1FF,Resonance Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-5gf3r,C8D8,E1,C193,Absolute 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-5gf3r,C8D8,E1,C1A6,Absolute 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-5gf3r,C8D8,E1,C1C3,Absolute 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-5gf3r,C8D8,E1,C1CE,Absolute 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-d70z3,C8D9,E1,C186,Nation London,,,,3,gb-ofcom-tx,2026-12-23
+gb-m3swj,C8E0,E1,C1A9,MORE RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-p0xb8,C8E1,E1,C19E,Hits Radio Tay,,,,3,gb-ofcom-tx,2026-12-23
+gb-1381h,C8E2,E1,C1AB,Hits Radio Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-ptrvb,C8E4,E1,C21D,Actual Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ptrvb,C8E4,E1,C221,Actual Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-r3qcw,C8E5,E1,C19C,Grt Hits Essex,,,,3,gb-ofcom-tx,2026-12-23
+gb-yv33q,C8E6,E1,C1CE,Virgin Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-ne7wr,C8E7,E1,C1D3,Signature Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ne7wr,C8E7,E1,C1D4,Signature Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ne7wr,C8E7,E1,C215,Signature Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-yz1pz,C8EA,E1,C181,LBC News,,,,3,gb-ofcom-tx,2026-12-23
+gb-gc1z3,C8F0,E1,C1CD,Soleil Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-gc1z3,C8F0,E1,C1CF,Soleil Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-pwjwv,C8F3,E1,C1D2,Spice Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-kdv3f,C8F4,E1,C1D5,Akash Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-kdv3f,C8F4,E1,C1DD,Akash Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-kdv3f,C8F4,E1,C24A,Akash Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8hc12,C8F5,E1,C1EC,Reform Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-e3zdw,C8F6,E1,C1EC,BUZZ MCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-e3zdw,C8F6,E1,C1F1,BUZZ MCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-e3zdw,C8F6,E1,C1FB,Buzz MCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-f7xjq,C8F7,E1,C1F9,Radio Royal,,,,3,gb-ofcom-tx,2026-12-23
+gb-kbm4m,C8F8,E1,C200,Shmu FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-0j861,C8FB,E1,C1E3,All 80s Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0j861,C8FB,E1,C1EA,All 80s Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0j861,C8FB,E1,C1F4,All 80s Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0j861,C8FB,E1,C22A,All 80s Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0j861,C8FB,E1,C231,All 80s Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0j861,C8FB,E1,C23B,All 80s Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0j861,C8FB,E1,C24A,All 80s Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-m5gzm,C8FC,E1,C1DD,Spice Digital,,,,3,gb-ofcom-tx,2026-12-23
+gb-m5gzm,C8FC,E1,C1FA,Spice Digital,,,,3,gb-ofcom-tx,2026-12-23
+gb-sqx20,C8FD,E1,C1EC,Atlantic 252,,,,3,gb-ofcom-tx,2026-12-23
+gb-sqx20,C8FD,E1,C1ED,Atlantic 252,,,,3,gb-ofcom-tx,2026-12-23
+gb-sqx20,C8FD,E1,C1F1,Atlantic 252,,,,3,gb-ofcom-tx,2026-12-23
+gb-sqx20,C8FD,E1,C1F5,Atlantic 252,,,,3,gb-ofcom-tx,2026-12-23
+gb-sqx20,C8FD,E1,C1FB,Atlantic 252,,,,3,gb-ofcom-tx,2026-12-23
+gb-sqx20,C8FD,E1,C1FD,Atlantic 252,,,,3,gb-ofcom-tx,2026-12-23
+gb-sqx20,C8FD,E1,C242,Atlantic 252,,,,3,gb-ofcom-tx,2026-12-23
+gb-k6vnc,C8FE,E1,C1E0,Radio Wigwam,,,,3,gb-ofcom-tx,2026-12-23
+gb-k6vnc,C8FE,E1,C1EA,Radio Wigwam,,,,3,gb-ofcom-tx,2026-12-23
+gb-c0c8n,C931,E1,C1A7,BBCRadioNorfolk,,,,3,gb-ofcom-tx,2026-12-23
+gb-c0c8n,C931,E1,C1E1,BBCRadioNorfolk,,,,3,gb-ofcom-tx,2026-12-23
+gb-zkj6v,C932,E1,C1A3,BBC Radio Solent,,,,3,gb-ofcom-tx,2026-12-23
+gb-y604h,C933,E1,C1A2,BBC Leicester,,,,3,gb-ofcom-tx,2026-12-23
+gb-60ev0,C935,E1,C1A6,BBC Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-v3k0s,C937,E1,C1BD,BBC Radio Derby,,,,3,gb-ofcom-tx,2026-12-23
+gb-38q6z,C939,E1,C1B5,BBC Radio Oxford,,,,3,gb-ofcom-tx,2026-12-23
+gb-dk68k,C952,E1,C1AE,Heart Nottingham,,,,3,gb-ofcom-tx,2026-12-23
+gb-nd94e,C953,E1,C1A2,Heart East Mids,,,,3,gb-ofcom-tx,2026-12-23
+gb-a82fs,C954,E1,C1BD,Heart Derby,,,,3,gb-ofcom-tx,2026-12-23
+gb-78k75,C956,E1,C22D,TEMPO FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-40amk,C957,E1,C1CD,OUTREACH GOLD,,,,3,gb-ofcom-tx,2026-12-23
+gb-40amk,C957,E1,C1D6,OUTREACH GOLD,,,,3,gb-ofcom-tx,2026-12-23
+gb-40amk,C957,E1,C1DF,OUTREACH GOLD,,,,3,gb-ofcom-tx,2026-12-23
+gb-40amk,C957,E1,C1F7,OUTREACH GOLD,,,,3,gb-ofcom-tx,2026-12-23
+gb-40amk,C957,E1,C226,OUTREACH2=GOLD,,,,3,gb-ofcom-tx,2026-12-23
+gb-1qmmg,C958,E1,C1B3,Dragon Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-1qmmg,C958,E1,C1BF,Dragon Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-1qmmg,C958,E1,C223,Dragon Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-gx71e,C959,E1,C236,Information,,,,3,gb-ofcom-tx,2026-12-23
+gb-xz9de,C95A,E1,C22F,WaveUp Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-whb7f,C95B,E1,C1B8,Magna Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-whb7f,C95B,E1,C20E,Magna Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-whb7f,C95B,E1,C211,Magna Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-wzv00,C95C,E1,C1B8,Magna Mix,,,,3,gb-ofcom-tx,2026-12-23
+gb-wzv00,C95C,E1,C211,Magna Mix,,,,3,gb-ofcom-tx,2026-12-23
+gb-2s5t1,C95E,E1,C1C4,Boomerange Cambs,,,,3,gb-ofcom-tx,2026-12-23
+gb-2s5t1,C95E,E1,C1FF,Boomerang Pboro,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah0sr,C95F,E1,C1D1,NUFC Talk Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah0sr,C95F,E1,C1D2,NUFC Talk Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ejpt0,C980,E1,C20B,Swindon 105.5,,,,3,gb-ofcom-tx,2026-12-23
+gb-k0kbm,C987,E1,C1D3,Bradley Stoke,,,,3,gb-ofcom-tx,2026-12-23
+gb-k0kbm,C987,E1,C1D4,Bradley Stoke,,,,3,gb-ofcom-tx,2026-12-23
+gb-k0kbm,C987,E1,C215,Bradley Stoke,,,,3,gb-ofcom-tx,2026-12-23
+gb-zvh69,C991,E1,C1D8,BFBS Salisbury,,,,3,gb-ofcom-tx,2026-12-23
+gb-b8165,C996,E1,C1FF,PCR FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-gker2,C9B0,E1,C1A0,HITS RADIO W Yks,,,,3,gb-ofcom-tx,2026-12-23
+gb-8qdb0,C9B1,E1,C1B1,Grt Hits Plymth,,,,3,gb-ofcom-tx,2026-12-23
+gb-c8q6y,C9B2,E1,C1B8,Grt Hits Lincs,,,,3,gb-ofcom-tx,2026-12-23
+gb-nt0fz,C9B3,E1,C1C3,Grt Hits Cumbria,,,,3,gb-ofcom-tx,2026-12-23
+gb-gqmfn,C9C0,E1,C182,Grt Hits Glasgow,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C186,Boom Light,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C1C9,BOOM LIGHT,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C1D2,Boom Lt,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C1D3,BOOM LIGHT,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C1D4,BOOM LIGHT,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C1D5,Boom Light,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C1D9,Boom Light,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C1E0,Boom Light,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C1E9,BOOM LIGHT,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C1EC,Boom Light,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C1FD,Boom Light,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C20A,BOOM LIGHT,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C20E,BOOM LIGHT,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C222,Boom Light,,,,3,gb-ofcom-tx,2026-12-23
+gb-0g8hb,C9C2,E1,C236,BOOM LIGHT,,,,3,gb-ofcom-tx,2026-12-23
+gb-4jb5e,C9C3,E1,C21F,Boom Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-4jb5e,C9C3,E1,C225,Boom Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-w5t23,C9C4,E1,C1D8,BFBS BestBritish,,,,3,gb-ofcom-tx,2026-12-23
+gb-m9qe8,C9C5,E1,C1D8,BFBS Rewind,,,,3,gb-ofcom-tx,2026-12-23
+gb-7vkgj,C9C6,E1,C1DE,R-Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-dbza7,C9C8,E1,C199,Premier Gospel,,,,3,gb-ofcom-tx,2026-12-23
+gb-dbza7,C9C8,E1,C1C9,Premiere Gospel,,,,3,gb-ofcom-tx,2026-12-23
+gb-dbza7,C9C8,E1,C1E9,Premier Gospel,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C9C9,E1,C199,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tfhyz,C9C9,E1,C1CA,Gaydio,,,,3,gb-ofcom-tx,2026-12-23
+gb-j74tg,C9CE,E1,C1BD,Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-exvq7,C9D0,E1,C1BF,Smooth N Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-nc1v8,C9D2,E1,C1A7,Smooth Norfolk,,,,3,gb-ofcom-tx,2026-12-23
+gb-tpqc8,C9D3,E1,C1B4,Grt Hits H&W,,,,3,gb-ofcom-tx,2026-12-23
+gb-07318,C9D4,E1,C1C5,URF,,,,3,gb-ofcom-tx,2026-12-23
+gb-rpfz6,C9D6,E1,C1C5,Platform B,,,,3,gb-ofcom-tx,2026-12-23
+gb-ay9yf,C9D8,E1,C1CE,Sunrise Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-b64kx,C9D9,E1,C1EC,Love 80s MCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-b64kx,C9D9,E1,C1FE,Love 80s MCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-q7aws,C9DD,E1,C1CB,Weather 24/7,,,,3,gb-ofcom-tx,2026-12-23
+gb-j4yk8,C9E1,E1,C1A6,HITS RADIO NScot,,,,3,gb-ofcom-tx,2026-12-23
+gb-gker2,C9E2,E1,C1A7,HITS RADIO NFLK,,,,3,gb-ofcom-tx,2026-12-23
+gb-gker2,C9E2,E1,C1E1,HITS RADIO NFLK,,,,3,gb-ofcom-tx,2026-12-23
+gb-pd96h,C9E3,E1,C1C2,Nation Suffolk,,,,3,gb-ofcom-tx,2026-12-23
+gb-bdk54,C9E5,E1,C1B2,Grt Hits BBH,,,,3,gb-ofcom-tx,2026-12-23
+gb-9zfpm,C9E6,E1,C21F,Brooklands Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-sbwq4,C9E8,E1,C193,Grt Hits NI,,,,3,gb-ofcom-tx,2026-12-23
+gb-zghrx,C9E9,E1,C1FB,Mom's Spaghetti,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C186,Radio Maria Eng,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C191,Radio Maria Eng,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C19A,Radio Maria Eng,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1C4,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1C9,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1CB,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1D3,Radio Maria UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1D4,Radio Maria UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1DB,Radio Maria Engl,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1E0,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1E1,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1E9,Radio Maria Eng,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1ED,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1EE,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1F1,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1FC,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1FD,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1FE,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C1FF,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C21C,Radio Maria UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-412w5,C9EA,E1,C228,Radio Maria,,,,3,gb-ofcom-tx,2026-12-23
+gb-pcsp0,C9EB,E1,C181,Smooth Chill,,,,3,gb-ofcom-tx,2026-12-23
+gb-9ksvs,C9ED,E1,C181,Capital DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-vb3bc,C9EE,E1,C1B4,Wyvern,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C182,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C183,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C184,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C187,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C188,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C18A,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C18D,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C18F,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C190,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C193,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C195,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C198,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C19E,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C1A0,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C1A6,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C1AA,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C1AC,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-0zbym,C9EF,E1,C1C3,Absolute 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-5ky8d,C9F0,E1,C1B6,YO1 Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eh1j0,C9F3,E1,C181,Heart 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-5b2hw,C9F4,E1,C1EC,LMR-Manchester,,,,3,gb-ofcom-tx,2026-12-23
+gb-5b2hw,C9F4,E1,C21F,LondonMusicRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-5b2hw,C9F4,E1,C225,LondonMusicRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-p10n7,C9F5,E1,C1D9,Edge 2,,,,3,gb-ofcom-tx,2026-12-23
+gb-p10n7,C9F5,E1,C1F9,Edge 2,,,,3,gb-ofcom-tx,2026-12-23
+gb-s46sw,C9F7,E1,C186,Virgin Xmas,,,,3,gb-ofcom-tx,2026-12-23
+gb-8r7yj,C9F8,E1,C1CA,Beat106Scotland,,,,3,gb-ofcom-tx,2026-12-23
+gb-mvmm0,C9F9,E1,C201,Wrexham City Rad,,,,3,gb-ofcom-tx,2026-12-23
+gb-85j5c,C9FA,E1,C209,Bucks Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-fzcky,C9FB,E1,C216,Newport City Rad,,,,3,gb-ofcom-tx,2026-12-23
+gb-2cjbs,C9FC,E1,C216,Gwent Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-m2w0v,C9FD,E1,C1BC,93 Fresh Soundz,,,,3,gb-ofcom-tx,2026-12-23
+gb-m2w0v,C9FD,E1,C1C5,FreshsoundzRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-m2w0v,C9FD,E1,C21A,93 Fresh Soundz,,,,3,gb-ofcom-tx,2026-12-23
+gb-m2w0v,C9FD,E1,C21D,93 Fresh Soundz,,,,3,gb-ofcom-tx,2026-12-23
+gb-m2w0v,C9FD,E1,C22E,93 Fresh Soundz,,,,3,gb-ofcom-tx,2026-12-23
+gb-m2w0v,C9FD,E1,C22F,FreshSoundzRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-m2w0v,C9FD,E1,C230,93 Fresh Soundz,,,,3,gb-ofcom-tx,2026-12-23
+gb-m2w0v,C9FD,E1,C232,93 Fresh soundz,,,,3,gb-ofcom-tx,2026-12-23
+gb-m2w0v,C9FD,E1,C235,93 Fresh Soundz,,,,3,gb-ofcom-tx,2026-12-23
+gb-m2w0v,C9FD,E1,C238,93 Fresh Soundz,,,,3,gb-ofcom-tx,2026-12-23
+gb-8cz2c,C9FE,E1,C1C5,CodeSouth.FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-8cz2c,C9FE,E1,C240,Code South FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-erbth,C9FF,E1,C1C5,1 GERONIMO,,,,3,gb-ofcom-tx,2026-12-23
+gb-b29pc,CA31,E1,C1C2,BBC Suffolk,,,,3,gb-ofcom-tx,2026-12-23
+gb-fyp6f,CA32,E1,C1A4,BBC Wilts (Swin),,,,3,gb-ofcom-tx,2026-12-23
+gb-a8xvg,CA33,E1,C18B,BBC Shropshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-a9xwg,CA34,E1,C188,BBC Newcastle,,,,3,gb-ofcom-tx,2026-12-23
+gb-wjj1j,CA37,E1,C1B7,BBC Gloucester,,,,3,gb-ofcom-tx,2026-12-23
+gb-spb9r,CA39,E1,C1BE,BBC Radio Soms,,,,3,gb-ofcom-tx,2026-12-23
+gb-sbe83,CA50,E1,C23D,CHitsForestRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-q5ahn,CA51,E1,C19F,Nation Devon,,,,3,gb-ofcom-tx,2026-12-23
+gb-vrjqn,CA52,E1,C18E,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-vrjqn,CA52,E1,C1B0,Nation Cornwall,,,,3,gb-ofcom-tx,2026-12-23
+gb-2b36d,CA53,E1,C225,Smooth Jazz24/7,,,,3,gb-ofcom-tx,2026-12-23
+gb-6vzm2,CA54,E1,C228,Devote Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6vzm2,CA54,E1,C24A,Devote Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-azkgd,CA55,E1,C1D6,OUTREACH XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-azkgd,CA55,E1,C1DF,OUTREACH XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-azkgd,CA55,E1,C1F7,OUTREACH XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-pz7xq,CA56,E1,C22E,EastLondon Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6yqtb,CA57,E1,C1E0,Radio Glamorgan,,,,3,gb-ofcom-tx,2026-12-23
+gb-bp52d,CA58,E1,C22E,EKR Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-bp52d,CA58,E1,C230,EKR ROCK Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-bp52d,CA58,E1,C232,EKR ROCK Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-bp52d,CA58,E1,C235,EKR ROCK Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-bp52d,CA58,E1,C238,EKR ROCK Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-9vfff,CA59,E1,C206,Wild Country NI,,,,3,gb-ofcom-tx,2026-12-23
+gb-cwb9f,CA5A,E1,C1C5,Heritage Chart R,,,,3,gb-ofcom-tx,2026-12-23
+gb-cwb9f,CA5A,E1,C230,Heritage Chart,,,,3,gb-ofcom-tx,2026-12-23
+gb-cwb9f,CA5A,E1,C232,Heritage Chart,,,,3,gb-ofcom-tx,2026-12-23
+gb-cwb9f,CA5A,E1,C235,Heritage Chart,,,,3,gb-ofcom-tx,2026-12-23
+gb-cwb9f,CA5A,E1,C238,Heritage Chart,,,,3,gb-ofcom-tx,2026-12-23
+gb-cwb9f,CA5A,E1,C240,Heritage Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-syk91,CA5B,E1,C225,FG Chic London,,,,3,gb-ofcom-tx,2026-12-23
+gb-mz03a,CA5C,E1,C1EE,Radio Imaan One,,,,3,gb-ofcom-tx,2026-12-23
+gb-mz03a,CA5C,E1,C228,Radio Imaan One,,,,3,gb-ofcom-tx,2026-12-23
+gb-2q2sv,CA5D,E1,C230,Digital Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-2q2sv,CA5D,E1,C232,Digital Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-2q2sv,CA5D,E1,C235,Digital soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-2q2sv,CA5D,E1,C238,Digital Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-jc9sc,CA80,E1,C1E8,Energy FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-yddwd,CA81,E1,C1D7,Sheffield Live!,,,,3,gb-ofcom-tx,2026-12-23
+gb-yddwd,CA81,E1,C207,Sheffield Live!,,,,3,gb-ofcom-tx,2026-12-23
+gb-g3kbm,CA82,E1,C1B6,Nation Yorkshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-g3kbm,CA82,E1,C1B8,Nations Yorkshir,,,,3,gb-ofcom-tx,2026-12-23
+gb-4mdhx,CA86,E1,C18F,Hits Radio W Yks,,,,3,gb-ofcom-tx,2026-12-23
+gb-22eg4,CA89,E1,C231,NLive,,,,3,gb-ofcom-tx,2026-12-23
+gb-122ae,CA91,E1,C1C6,Nagrecha Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-21veh,CA94,E1,C1CD,Express FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-1e305,CA96,E1,C21D,Gateway 97.8,,,,3,gb-ofcom-tx,2026-12-23
+gb-1e305,CA96,E1,C22F,Gateway,,,,3,gb-ofcom-tx,2026-12-23
+gb-d62c0,CA99,E1,C1EA,Grt Hits D'shire,,,,3,gb-ofcom-tx,2026-12-23
+gb-gker2,CAB2,E1,C183,HITS RADIO Bham,,,,3,gb-ofcom-tx,2026-12-23
+gb-veymd,CAC1,E1,C1D9,Edge 1,,,,3,gb-ofcom-tx,2026-12-23
+gb-veymd,CAC1,E1,C1F9,Edge 1,,,,3,gb-ofcom-tx,2026-12-23
+gb-aq12z,CAC2,E1,C1A6,Absolute 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-aq12z,CAC2,E1,C1C3,Absolute 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-aq12z,CAC2,E1,C1CE,Absolute 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-j91wr,CAC3,E1,C1D5,LDC Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-j91wr,CAC3,E1,C1DD,LDC Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-qscwe,CAC4,E1,C191,Original 106,,,,3,gb-ofcom-tx,2026-12-23
+gb-cr3cj,CACE,E1,C187,Smooth UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-cr3cj,CACE,E1,C18F,Smooth UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-cr3cj,CACE,E1,C1B6,Smooth UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-cr3cj,CACE,E1,C1B8,Smooth UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-bd7qb,CACF,E1,C1B0,HITS RADIO Crn,,,,3,gb-ofcom-tx,2026-12-23
+gb-2q071,CAD3,E1,C1CD,60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-2q071,CAD3,E1,C226,60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-2q071,CAD3,E1,C23A,60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-2q071,CAD3,E1,C240,60's,,,,3,gb-ofcom-tx,2026-12-23
+gb-8dgph,CAD4,E1,C1C5,Slack City,,,,3,gb-ofcom-tx,2026-12-23
+gb-8dgph,CAD4,E1,C1C6,Slack City Londo,,,,3,gb-ofcom-tx,2026-12-23
+gb-8dgph,CAD4,E1,C1CB,Slack City Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8dgph,CAD4,E1,C1CD,Slack City,,,,3,gb-ofcom-tx,2026-12-23
+gb-yp1jw,CAD6,E1,C1C6,Resonance FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-76zdn,CAD7,E1,C1A6,Jazz FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-76zdn,CAD7,E1,C1C3,Jazz FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-76zdn,CAD7,E1,C1CE,Jazz FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-kqxhe,CADA,E1,C1CD,Flash,,,,3,gb-ofcom-tx,2026-12-23
+gb-kqxhe,CADA,E1,C226,Flash,,,,3,gb-ofcom-tx,2026-12-23
+gb-9x8y8,CAE1,E1,C193,HITS RADIO N IRE,,,,3,gb-ofcom-tx,2026-12-23
+gb-qa4ch,CAE2,E1,C1BB,Hits Radio Nhnts,,,,3,gb-ofcom-tx,2026-12-23
+gb-rse9t,CAE3,E1,C18C,Hits Radio West,,,,3,gb-ofcom-tx,2026-12-23
+gb-p8asx,CAE5,E1,C1AB,Grt Hits Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-6c7j6,CAE9,E1,C181,Heart 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-wzv2f,CAEA,E1,C1A6,Magic Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-wzv2f,CAEA,E1,C1C3,Magic Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-wzv2f,CAEA,E1,C1CE,Magic Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-cjpwa,CAEB,E1,C1CE,Talk,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C182,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C183,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C184,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C185,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C187,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C188,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C189,Hits Radio Price,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C18A,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C18B,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C18C,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C18D,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C18E,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C18F,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C190,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C193,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C195,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C198,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C19C,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C19D,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C19E,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C19F,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1A0,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1A1,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1A2,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1A3,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1A4,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1A5,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1A7,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1A9,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1AA,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1AB,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1AC,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1AD,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1AE,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1AF,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1B0,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1B1,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1B2,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1B4,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1B5,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1B6,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1B7,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1B8,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1BB,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1BC,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1BD,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1BE,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1C2,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CAEC,E1,C1C3,HITS RADIO PRIDE,,,,3,gb-ofcom-tx,2026-12-23
+gb-0cnmt,CAED,E1,C1D6,Hot Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-0cnmt,CAED,E1,C1DF,Hot Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-0cnmt,CAED,E1,C1F7,Hot Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-0cnmt,CAED,E1,C222,Hot Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-0cnmt,CAED,E1,C236,Hot Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-0cnmt,CAED,E1,C23E,HOT GOLD,,,,3,gb-ofcom-tx,2026-12-23
+gb-0cnmt,CAED,E1,C240,Hot Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-s55dd,CAEE,E1,C1B5,Get Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-e46me,CAF3,E1,C1D7,Rotherham Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mbf9w,CAF4,E1,C1D5,Rangoli Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-f4ea8,CAF5,E1,C1EF,Prince Bishops H,,,,3,gb-ofcom-tx,2026-12-23
+gb-v9748,CAF6,E1,C1C9,Switch Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-v9748,CAF6,E1,C1DB,Switch Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-v9748,CAF6,E1,C1E9,Switch Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-tzgaj,CAF7,E1,C1F9,ForthValleyRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-1d980,CAF8,E1,C1F8,Bounce Digital,,,,3,gb-ofcom-tx,2026-12-23
+gb-nt2nr,CAF9,E1,C1F8,WILD Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-nt2nr,CAF9,E1,C23F,Wild Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-nt2nr,CAF9,E1,C24E,Wild Country NI,,,,3,gb-ofcom-tx,2026-12-23
+gb-zzzgt,CAFA,E1,C1F8,The Wave,,,,3,gb-ofcom-tx,2026-12-23
+gb-ekgz7,CAFB,E1,C1CE,Smooth 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-vednb,CAFC,E1,C1CE,Capital Anthems,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C183,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C18C,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C198,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C199,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C19C,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C19F,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1A1,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1A2,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1A4,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1A5,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1A7,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1A9,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1AB,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1AD,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1AE,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1AF,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1B0,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1B1,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1B2,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1B5,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1BB,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-ssvwm,CAFE,E1,C1BD,Heart 10s,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C183,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C184,Classic FM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C189,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C18C,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C18E,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C198,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C199,Classic FM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C19C,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C19D,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C19F,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1A1,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1A2,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1A3,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1A4,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1A5,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1A7,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1A9,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1AB,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1AD,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1AE,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1AF,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1B0,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1B1,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1B2,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1B5,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1BB,Classic FM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-dmc5t,CAFF,E1,C1BD,ClassicFM Calm,,,,3,gb-ofcom-tx,2026-12-23
+gb-bensp,CB33,E1,C1B8,BBC Lincolnshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-2se6z,CB34,E1,C190,BBC Tees,,,,3,gb-ofcom-tx,2026-12-23
+gb-bbtkp,CB37,E1,C1BC,BBC Surrey,,,,3,gb-ofcom-tx,2026-12-23
+gb-a44jr,CB3B,E1,C189,BBC R Cymru 2,,,,3,gb-ofcom-tx,2026-12-23
+gb-a44jr,CB3B,E1,C1AA,BBC R Cymru 2,,,,3,gb-ofcom-tx,2026-12-23
+gb-a44jr,CB3B,E1,C1B3,BBC R Cymru 2,,,,3,gb-ofcom-tx,2026-12-23
+gb-a44jr,CB3B,E1,C1B9,BBC R Cymru 2,,,,3,gb-ofcom-tx,2026-12-23
+gb-a44jr,CB3B,E1,C1BF,BBC R Cymru 2,,,,3,gb-ofcom-tx,2026-12-23
+gb-a44jr,CB3B,E1,C223,BBC R Cymru 2,,,,3,gb-ofcom-tx,2026-12-23
+gb-6w0h5,CB51,E1,C225,CHDABUK,,,,3,gb-ofcom-tx,2026-12-23
+gb-1ra47,CB53,E1,C1D3,KTCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-kbsd7,CB54,E1,C221,Shore Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-aemq0,CB55,E1,C1DA,Sid Valley Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-aemq0,CB55,E1,C23C,Sid Valley Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-q4tra,CB56,E1,C1D8,Nation 80s,,,,3,gb-ofcom-tx,2026-12-23
+gb-zsts7,CB57,E1,C1D8,Nation 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-q5ahn,CB5D,E1,C1B1,Nation Devon,,,,3,gb-ofcom-tx,2026-12-23
+gb-rcxy6,CB5E,E1,C22E,MadeInKent Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-rcxy6,CB5E,E1,C230,Made In Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-rcxy6,CB5E,E1,C232,Made In Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-rcxy6,CB5E,E1,C235,Made In Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-rcxy6,CB5E,E1,C238,Made In Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-93sbm,CB5F,E1,C20A,West Wilts Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-hvtbq,CB81,E1,C1C9,Black Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-hvtbq,CB81,E1,C1DB,Black Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-hvtbq,CB81,E1,C1EE,Black Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-nktzj,CB81,E1,C21A,Mix 92.6 Herts,,,,3,gb-ofcom-tx,2026-12-23
+gb-hvtbq,CB81,E1,C228,Black Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-hvtbq,CB81,E1,C24A,Black Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-54bze,CB83,E1,C1B4,Sunshine FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-54bze,CB83,E1,C1B7,Sunshine,,,,3,gb-ofcom-tx,2026-12-23
+gb-bt1vb,CB90,E1,C1E0,Bro Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-s33rt,CB91,E1,C1EE,WCR FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-jwq2y,CB91,E1,C1F2,Juice Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jwq2y,CB91,E1,C1FD,Juice Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-s33rt,CB91,E1,C228,WCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-s33rt,CB91,E1,C24A,WCR FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-dv4e7,CB97,E1,C1CD,Voice FM Music,,,,3,gb-ofcom-tx,2026-12-23
+gb-dv4e7,CB97,E1,C1D6,Voice FM Music,,,,3,gb-ofcom-tx,2026-12-23
+gb-dv4e7,CB97,E1,C1F7,Voice FM Music,,,,3,gb-ofcom-tx,2026-12-23
+gb-2888b,CBB1,E1,C1A6,MFR,,,,3,gb-ofcom-tx,2026-12-23
+gb-fc5m8,CBB2,E1,C1B9,Radio Pembs,,,,3,gb-ofcom-tx,2026-12-23
+gb-c36az,CBC2,E1,C1EC,Slack City MCR,,,,3,gb-ofcom-tx,2026-12-23
+gb-ze2gm,CBC3,E1,C1DD,Marefa Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6frha,CBC4,E1,C1DC,Coastal Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0yznx,CBCC,E1,C1CA,DanceLand,,,,3,gb-ofcom-tx,2026-12-23
+gb-0yznx,CBCC,E1,C1EB,Danceland,,,,3,gb-ofcom-tx,2026-12-23
+gb-0yznx,CBCC,E1,C1F1,DanceLand,,,,3,gb-ofcom-tx,2026-12-23
+gb-0yznx,CBCC,E1,C201,DanceLand,,,,3,gb-ofcom-tx,2026-12-23
+gb-0yznx,CBCC,E1,C206,Danceland,,,,3,gb-ofcom-tx,2026-12-23
+gb-0yznx,CBCC,E1,C20C,DanceLand,,,,3,gb-ofcom-tx,2026-12-23
+gb-0yznx,CBCC,E1,C216,DanceLand,,,,3,gb-ofcom-tx,2026-12-23
+gb-0yznx,CBCC,E1,C24E,Danceland,,,,3,gb-ofcom-tx,2026-12-23
+gb-jrw1b,CBCD,E1,C1CA,DanceLandAnthem,,,,3,gb-ofcom-tx,2026-12-23
+gb-jrw1b,CBCD,E1,C1EB,DancelandAnthem,,,,3,gb-ofcom-tx,2026-12-23
+gb-jrw1b,CBCD,E1,C1F1,DancelandAnthems,,,,3,gb-ofcom-tx,2026-12-23
+gb-jrw1b,CBCD,E1,C201,DanceLandANTHEM,,,,3,gb-ofcom-tx,2026-12-23
+gb-jrw1b,CBCD,E1,C206,DancelandANTHEM,,,,3,gb-ofcom-tx,2026-12-23
+gb-jrw1b,CBCD,E1,C20C,DanceLandAnthem,,,,3,gb-ofcom-tx,2026-12-23
+gb-jrw1b,CBCD,E1,C216,DanceLandAnthem,,,,3,gb-ofcom-tx,2026-12-23
+gb-jrw1b,CBCD,E1,C24E,DanceLandAnthem,,,,3,gb-ofcom-tx,2026-12-23
+gb-bayb5,CBCE,E1,C1E3,Pie Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-bayb5,CBCE,E1,C1F1,Pie Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C1C4,Select Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C1C5,Select,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C1C6,Select Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C1CB,Select Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C1E1,Select Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C1FF,Select Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C21A,Select,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C225,Select Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C22E,Select Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C22F,Select Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C232,Select,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C235,Select,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C238,Select,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2pzq,CBD4,E1,C23D,Select Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-sgjd6,CBD5,E1,C1C4,CarolineFlashbak,,,,3,gb-ofcom-tx,2026-12-23
+gb-sgjd6,CBD5,E1,C1CB,Caroline Flashba,,,,3,gb-ofcom-tx,2026-12-23
+gb-sgjd6,CBD5,E1,C1E1,CarolineFlashbak,,,,3,gb-ofcom-tx,2026-12-23
+gb-sgjd6,CBD5,E1,C1F8,CarolineFlashBak,,,,3,gb-ofcom-tx,2026-12-23
+gb-sgjd6,CBD5,E1,C1FF,Caroline Flashba,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dnv3,CBD6,E1,C1C4,Future Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dnv3,CBD6,E1,C1CB,Future Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dnv3,CBD6,E1,C1E1,Future Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-556sf,CBD8,E1,C181,UCB 2,,,,3,gb-ofcom-tx,2026-12-23
+gb-556sf,CBD8,E1,C1CF,UCB2,,,,3,gb-ofcom-tx,2026-12-23
+gb-h002m,CBDE,E1,C186,ADVENTIST RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-s7vt7,CBE2,E1,C1B5,Hits Radio Oxfd,,,,3,gb-ofcom-tx,2026-12-23
+gb-2gerj,CBE5,E1,C1A7,Grt Hits Norfolk,,,,3,gb-ofcom-tx,2026-12-23
+gb-j9v9b,CBE9,E1,C181,Heart 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-z6a4g,CBEC,E1,C1A5,Radio Bath,,,,3,gb-ofcom-tx,2026-12-23
+gb-sbpfj,CBF1,E1,C1D1,Nation Hits,,,,3,gb-ofcom-tx,2026-12-23
+gb-ny9ss,CBF2,E1,C1D8,Nation Easy,,,,3,gb-ofcom-tx,2026-12-23
+gb-wtg89,CBF5,E1,C1E6,Cheshire MIX56,,,,3,gb-ofcom-tx,2026-12-23
+gb-wtg89,CBF5,E1,C1E7,Cheshire MIX56,,,,3,gb-ofcom-tx,2026-12-23
+gb-wtg89,CBF5,E1,C1ED,Cheshire's MIX56,,,,3,gb-ofcom-tx,2026-12-23
+gb-wtg89,CBF5,E1,C1F1,Cheshire's Mix56,,,,3,gb-ofcom-tx,2026-12-23
+gb-wtg89,CBF5,E1,C1FE,Cheshire's MIX56,,,,3,gb-ofcom-tx,2026-12-23
+gb-sqjzn,CBFC,E1,C1B7,Hits Radio Glos,,,,3,gb-ofcom-tx,2026-12-23
+gb-hw9p4,CBFD,E1,C1BC,Hits Radio Surr,,,,3,gb-ofcom-tx,2026-12-23
+gb-rse9t,CBFE,E1,C1BE,Hits Radio West,,,,3,gb-ofcom-tx,2026-12-23
+gb-ds7gz,CBFF,E1,C1C2,Hits Radio Suflk,,,,3,gb-ofcom-tx,2026-12-23
+gb-vw8wn,CC31,E1,C186,BBC Radio London,,,,3,gb-ofcom-tx,2026-12-23
+gb-fyp6f,CC32,E1,C1A5,BBC Wiltshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-fyp6f,CC32,E1,C1D8,BBC Radio wilts,,,,3,gb-ofcom-tx,2026-12-23
+gb-qbsy0,CC33,E1,C1AC,BBC Radio Stoke,,,,3,gb-ofcom-tx,2026-12-23
+gb-hst4k,CC34,E1,C18F,BBC Radio Leeds,,,,3,gb-ofcom-tx,2026-12-23
+gb-hst4k,CC34,E1,C1A0,BBC Radio Leeds,,,,3,gb-ofcom-tx,2026-12-23
+gb-kx1kq,CC37,E1,C1B6,BBC Radio York,,,,3,gb-ofcom-tx,2026-12-23
+gb-svjsn,CC51,E1,C23A,Hastings Rock,,,,3,gb-ofcom-tx,2026-12-23
+gb-gqzk4,CC55,E1,C21F,m4dRADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-gqzk4,CC55,E1,C225,m4dRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-kk6z3,CC56,E1,C23A,Visitor Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-b0nna,CC57,E1,C239,Luton Urban Radi,,,,3,gb-ofcom-tx,2026-12-23
+gb-s0a6p,CC58,E1,C1EE,Sikh Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-s0a6p,CC58,E1,C228,Sikh Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6qn9r,CC59,E1,C1A3,IW Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6qn9r,CC59,E1,C240,Isle of Wight Ra,,,,3,gb-ofcom-tx,2026-12-23
+gb-vt1ks,CC5A,E1,C240,Isle of Wight Re,,,,3,gb-ofcom-tx,2026-12-23
+gb-mkqk2,CC5B,E1,C240,Vectis Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-z18vh,CC5C,E1,C186,Track Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-hz8x6,CC5D,E1,C1BE,100% Whatever We,,,,3,gb-ofcom-tx,2026-12-23
+gb-hz8x6,CC5D,E1,C1D3,100% Whatvr West,,,,3,gb-ofcom-tx,2026-12-23
+gb-hz8x6,CC5D,E1,C1D4,100% Whatevr Wes,,,,3,gb-ofcom-tx,2026-12-23
+gb-p8vzd,CC5E,E1,C1B3,Marcher Vibe,,,,3,gb-ofcom-tx,2026-12-23
+gb-ycxrp,CC5F,E1,C1F3,Torbay Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-f617v,CC80,E1,C211,Corby Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-03zmy,CC82,E1,C1E4,Moorlands Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-fd76e,CC87,E1,C1DA,DevonAir Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-y7843,CC97,E1,C238,SFM Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8w4w5,CCAE,E1,C1A6,Hits Radio Pride,,,,3,gb-ofcom-tx,2026-12-23
+gb-fz57p,CCB1,E1,C19B,Clyde 1 Ayrshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-7v1g4,CCC1,E1,C1D9,Heartsong Live,,,,3,gb-ofcom-tx,2026-12-23
+gb-7v1g4,CCC1,E1,C219,HeartSong Live,,,,3,gb-ofcom-tx,2026-12-23
+gb-7v1g4,CCC1,E1,C22A,Heartsong Live,,,,3,gb-ofcom-tx,2026-12-23
+gb-7v1g4,CCC1,E1,C231,Heartsong Live,,,,3,gb-ofcom-tx,2026-12-23
+gb-qhtpd,CCC2,E1,C1E3,Vanny Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-qhtpd,CCC2,E1,C231,Vanny Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-300hn,CCC3,E1,C19F,The Voice,,,,3,gb-ofcom-tx,2026-12-23
+gb-7v1g4,CCCC,E1,C243,HeartSongLive,,,,3,gb-ofcom-tx,2026-12-23
+gb-3wvxs,CCCE,E1,C193,Downtown Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-519e8,CCD2,E1,C1B0,Smooth Cornwall,,,,3,gb-ofcom-tx,2026-12-23
+gb-519e8,CCD2,E1,C1B1,Smooth Plymouth,,,,3,gb-ofcom-tx,2026-12-23
+gb-mq633,CCD4,E1,C1CB,TheMusicMachine1,,,,3,gb-ofcom-tx,2026-12-23
+gb-ke700,CCD8,E1,C1CE,PremierChristian,,,,3,gb-ofcom-tx,2026-12-23
+gb-vf698,CCE2,E1,C1A1,Hits Radio Pboro,,,,3,gb-ofcom-tx,2026-12-23
+gb-shq9r,CCE5,E1,C1BB,Grt Hits Nrthnts,,,,3,gb-ofcom-tx,2026-12-23
+gb-xyxwp,CCE7,E1,C185,Absolute Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-xyxwp,CCE7,E1,C1A6,Absolute Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-xyxwp,CCE7,E1,C1C3,Absolute Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-xyxwp,CCE7,E1,C1CE,Absolute Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-9vzbj,CCE9,E1,C1CE,CapXTRA Reloaded,,,,3,gb-ofcom-tx,2026-12-23
+gb-40kht,CCEA,E1,C1D8,AspenWaite Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-40kht,CCEA,E1,C1E0,AspenWaite Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6npyp,CCED,E1,C1BF,Bayside Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C186,Nation 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C1B9,Nation 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C1CD,Nation 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C1D8,Nation 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C201,Nation 60's,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C203,Nation 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C223,Nation 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C230,Nation 60's,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C232,Nation 60's,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C235,Nation 60's,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C238,Nation 60's,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C249,Nation 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CCF1,E1,C251,Nation 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-fbt6h,CCF3,E1,C1D7,Rother Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-fbt6h,CCF3,E1,C207,Rother Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-z3jz0,CCF4,E1,C1E1,Grt Hits W Nrflk,,,,3,gb-ofcom-tx,2026-12-23
+gb-6szj3,CCF6,E1,C1B3,Happy Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6szj3,CCF6,E1,C1DC,Happy Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6szj3,CCF6,E1,C1E6,Happy Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6szj3,CCF6,E1,C1EA,Happy Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6szj3,CCF6,E1,C1EC,Happy Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6szj3,CCF6,E1,C1ED,Happy radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6szj3,CCF6,E1,C1F1,Happy Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6szj3,CCF6,E1,C1F2,Happy Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6szj3,CCF6,E1,C1F5,Happy Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6szj3,CCF6,E1,C1FB,Happly Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6szj3,CCF6,E1,C1FE,Happy Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-6szj3,CCF6,E1,C242,Happy Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-rd8wp,CCF8,E1,C1AF,Smooth Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-yd644,CCF8,E1,C1EC,Legacy 90.1,,,,3,gb-ofcom-tx,2026-12-23
+gb-72msv,CCF9,E1,C199,Heart Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-72msv,CCF9,E1,C19F,Heart Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-72msv,CCF9,E1,C1A1,Heart Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-72msv,CCF9,E1,C1A2,Heart Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-72msv,CCF9,E1,C1A4,Heart Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-72msv,CCF9,E1,C1A7,Heart Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-72msv,CCF9,E1,C1AB,Heart Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-72msv,CCF9,E1,C1AD,Heart Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-72msv,CCF9,E1,C1AE,Heart Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-72msv,CCF9,E1,C1AF,Heart Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-72msv,CCF9,E1,C1B1,Heart Musicals,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C18C,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C199,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C19C,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C19F,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1A1,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1A2,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1A4,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1A5,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1A9,Hear Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1AB,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1AD,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1AE,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1AF,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1B0,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1B1,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1B2,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1BB,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CCFA,E1,C1BD,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-rd8wp,CCFB,E1,C199,Smooth Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-rd8wp,CCFB,E1,C19C,Smooth Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-rd8wp,CCFB,E1,C1A1,smooth Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-rd8wp,CCFB,E1,C1A2,Smooth soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-rd8wp,CCFB,E1,C1A4,Smooth Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-rd8wp,CCFB,E1,C1A7,Smooth Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-rd8wp,CCFB,E1,C1AB,Smooth Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-rd8wp,CCFB,E1,C1AD,Smooth Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-rd8wp,CCFB,E1,C1AE,Smooth Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-rd8wp,CCFB,E1,C1B1,Smooth Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-rd8wp,CCFB,E1,C1BB,Smooth Soul,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C18C,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C198,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C199,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C19C,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C19F,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1A1,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1A2,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1A4,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1A5,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1A7,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1A9,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1AB,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1AD,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1AE,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1AF,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1B0,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1B1,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1B2,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1B5,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1BB,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-tbfk2,CCFC,E1,C1BD,Smooth 70s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C18C,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C198,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C199,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C19C,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1A2,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1A4,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1A5,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1A7,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1A9,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1AB,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1AD,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1AE,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1AF,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1B0,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1B1,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1B2,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1B5,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1BD,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CCFD,E1,C1FF,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-408gk,CCFE,E1,C199,Radio X Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-408gk,CCFE,E1,C19C,Radio X Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-408gk,CCFE,E1,C1A1,Radio X Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-408gk,CCFE,E1,C1A2,Radio X Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-408gk,CCFE,E1,C1A4,Radio X Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-408gk,CCFE,E1,C1A7,Radio X Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-408gk,CCFE,E1,C1AB,Radio X Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-408gk,CCFE,E1,C1AD,Radio X Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-408gk,CCFE,E1,C1AE,Radio X Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-408gk,CCFE,E1,C1AF,Radio X Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-408gk,CCFE,E1,C1B1,Radio X Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-93csg,CCFF,E1,C199,Radio X 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-93csg,CCFF,E1,C1A1,Radio X 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-93csg,CCFF,E1,C1AF,Radio X 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-dxdf9,CD31,E1,C1AD,BBC Radio Berks,,,,3,gb-ofcom-tx,2026-12-23
+gb-sk447,CD32,E1,C1A9,BBC Sussex,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfxsf,CD34,E1,C198,BBC Humberside,,,,3,gb-ofcom-tx,2026-12-23
+gb-hn3ke,CD50,E1,C219,ClydeCoast Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-q7q9e,CD51,E1,C1CA,Impact Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-q7q9e,CD51,E1,C219,Impact Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-q7q9e,CD51,E1,C237,Impact Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0v11j,CD54,E1,C1E9,Vibe 25 Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-h2b0k,CD55,E1,C228,The Groove,,,,3,gb-ofcom-tx,2026-12-23
+gb-x3vct,CD57,E1,C23E,Bournemouth One,,,,3,gb-ofcom-tx,2026-12-23
+gb-4snfb,CD58,E1,C1C6,Hot Digital,,,,3,gb-ofcom-tx,2026-12-23
+gb-73a91,CD59,E1,C241,Your Ilkley,,,,3,gb-ofcom-tx,2026-12-23
+gb-87hx1,CD5A,E1,C241,Your Skipton,,,,3,gb-ofcom-tx,2026-12-23
+gb-v3c5s,CD5B,E1,C1D1,Canny Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-gx71e,CD5C,E1,C23E,INFORMATION,,,,3,gb-ofcom-tx,2026-12-23
+gb-az6hr,CD5D,E1,C1FE,Canalside Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-1st25,CD5E,E1,C21F,Westminster Wave,,,,3,gb-ofcom-tx,2026-12-23
+gb-3qx1n,CD5F,E1,C1E0,Radio Cardiff,,,,3,gb-ofcom-tx,2026-12-23
+gb-ghkj8,CD89,E1,C1CA,CelticMusicRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ghkj8,CD89,E1,C1D9,CelticMusicRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ghkj8,CD89,E1,C1F8,CelticMusicRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ghkj8,CD89,E1,C219,CelticMusicRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ghkj8,CD89,E1,C23F,CelticMusicRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ghkj8,CD89,E1,C243,CelticMusicRadio,,,,3,gb-ofcom-tx,2026-12-23
+gb-2dvqh,CD90,E1,C1C6,RINSE FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-5q70z,CD97,E1,C1E9,Gulshan Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-5q70z,CD97,E1,C24A,Gulshan Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6acxg,CDB6,E1,C18D,Grt Hits L'pool,,,,3,gb-ofcom-tx,2026-12-23
+gb-wm9x3,CDC0,E1,C1C4,CamDAB Test,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C182,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C183,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C184,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C185,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C187,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C188,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C189,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C18A,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C18B,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C18C,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C18D,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C18E,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C18F,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C190,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C193,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C195,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C198,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C19A,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C19C,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C19D,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C19E,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C19F,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1A0,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1A1,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1A2,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1A4,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1A5,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1A6,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1A7,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1A9,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1AA,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1AB,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1AC,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1AD,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1AE,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1AF,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1B0,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1B1,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1B2,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1B4,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1B5,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1B6,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1B7,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1B8,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1BB,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1BC,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1BD,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1BE,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1C2,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-49hf5,CDC1,E1,C1C3,Absolute 00s,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C19D,Angel vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1A3,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1AB,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1BC,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1BE,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1C4,Angle Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1C5,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1C6,Angel vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1CB,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1CF,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1D8,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1D9,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1DF,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1E0,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1ED,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1EE,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1F2,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1FC,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C1FD,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C205,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C20E,Angel Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C21A,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C221,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C226,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C228,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C23A,Angel vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C242,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C249,Angel vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0w2n,CDC2,E1,C251,Angel Vintage,,,,3,gb-ofcom-tx,2026-12-23
+gb-xj62p,CDC4,E1,C1CD,Christmas Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-014yt,CDCB,E1,C1A0,Grt Hits W Yorks,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C182,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C183,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C184,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C185,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C187,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C188,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C18A,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C18D,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C18F,HEAT RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C190,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C195,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C198,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C19E,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C1A0,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C1AA,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C1AC,Heat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cv5d1,CDCE,E1,C1C3,HEAT RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C182,KISS Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C183,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C184,KISS Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C187,KISS Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C188,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C189,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C18A,KISS Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C18B,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C18C,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C18E,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C18F,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C190,KISS Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C195,KISS Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C198,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C19C,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C19E,KISS Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C19F,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1A0,KISS Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1A1,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1A2,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1A3,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1A4,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1A5,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1A6,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1A7,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1AA,KISS Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1AB,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1AC,KISS Xtra,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1AD,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1AE,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1AF,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1B0,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1B1,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1B2,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1B4,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1B6,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1B8,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1BB,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1BD,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1BE,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1C2,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-h1260,CDD1,E1,C1C3,KISS XTRA,,,,3,gb-ofcom-tx,2026-12-23
+gb-3ycp7,CDD2,E1,C1AD,Smooth BrksHants,,,,3,gb-ofcom-tx,2026-12-23
+gb-3ycp7,CDD2,E1,C1B5,Smooth Oxford,,,,3,gb-ofcom-tx,2026-12-23
+gb-ypt28,CDD4,E1,C1C6,Delite Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ypt28,CDD4,E1,C1C9,Delite Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-41msc,CDD8,E1,C1CE,Premier Praise,,,,3,gb-ofcom-tx,2026-12-23
+gb-z6kxs,CDDA,E1,C1CE,Fix Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-0f7xs,CDDB,E1,C186,Sunrise Retro,,,,3,gb-ofcom-tx,2026-12-23
+gb-t7b2m,CDDD,E1,C1C9,Cosoro Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-t7b2m,CDDD,E1,C1EC,Cosoro Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-t7b2m,CDDD,E1,C1F5,Cosoro Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-t7b2m,CDDD,E1,C22A,Cosoro,,,,3,gb-ofcom-tx,2026-12-23
+gb-t7b2m,CDDD,E1,C231,Cosoro Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cka9t,CDE5,E1,C1B5,Grt Hits Oxford,,,,3,gb-ofcom-tx,2026-12-23
+gb-gm1bb,CDE6,E1,C1C3,Magic Classical,,,,3,gb-ofcom-tx,2026-12-23
+gb-gm1bb,CDE6,E1,C1CE,Magic Classical,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C183,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C184,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C185,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C189,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C18C,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C18E,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C198,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C19C,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C19F,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1A1,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1A2,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1A3,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1A4,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1A5,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1A7,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1A9,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1AB,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1AD,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1AE,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1AF,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1B0,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1B1,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1B2,Smouth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1B5,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1BB,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-0rppm,CDE9,E1,C1BD,Smooth Country,,,,3,gb-ofcom-tx,2026-12-23
+gb-tnkn1,CDED,E1,C1B6,This IsThe Coast,,,,3,gb-ofcom-tx,2026-12-23
+gb-tnkn1,CDED,E1,C1B8,This IsThe Coast,,,,3,gb-ofcom-tx,2026-12-23
+gb-z41k1,CDEE,E1,C1A3,V2 Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-z41k1,CDEE,E1,C1A9,V2 Radio Sussex,,,,3,gb-ofcom-tx,2026-12-23
+gb-z41k1,CDEE,E1,C226,V2 Radio Hants,,,,3,gb-ofcom-tx,2026-12-23
+gb-0tpq8,CDF0,E1,C1B0,Cornwall Rewind,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF2,E1,C1A5,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C182,KISS Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C183,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C184,KISS Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C185,Kiss Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C187,KISS Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C188,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C189,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C18A,KISS Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C18B,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C18C,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C18D,KISS Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C18E,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C18F,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C190,KISS Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C193,KISS Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C195,KISS Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C198,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C19A,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C19B,Kiss Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C19C,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C19D,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C19E,KISS Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C19F,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1A0,KISS Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1A1,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1A2,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1A3,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1A4,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1A6,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1A7,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1A9,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1AA,KISS Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1AB,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1AC,KISS Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1AD,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1AE,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1AF,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1B0,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1B1,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1B2,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1B4,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1B5,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1B7,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1B8,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1BB,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1BC,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1BD,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1BE,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4dn3c,CDF3,E1,C1C2,KISS DANCE,,,,3,gb-ofcom-tx,2026-12-23
+gb-4avwq,CDF6,E1,C1C6,KOOL FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-k7cqn,CDF7,E1,C185,Classic FM Movie,,,,3,gb-ofcom-tx,2026-12-23
+gb-x4nyt,CE31,E1,C19C,BBC Essex,,,,3,gb-ofcom-tx,2026-12-23
+gb-fkdwy,CE50,E1,C22D,Harrogate Hosp R,,,,3,gb-ofcom-tx,2026-12-23
+gb-r1fhq,CE56,E1,C19A,Hits Radio NESco,,,,3,gb-ofcom-tx,2026-12-23
+gb-rxrcs,CE57,E1,C19B,Hits Radio Ayr,,,,3,gb-ofcom-tx,2026-12-23
+gb-qsn0s,CE58,E1,C193,Cool Old Skool,,,,3,gb-ofcom-tx,2026-12-23
+gb-e95s9,CE59,E1,C240,Our Island Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-4d8sk,CE5A,E1,C21F,Slim Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cpn23,CE5B,E1,C1FC,CheshireONE,,,,3,gb-ofcom-tx,2026-12-23
+gb-83s47,CE80,E1,C230,Academy FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-83s47,CE80,E1,C232,Academy FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-wnnwb,CE88,E1,C20E,Radio Newark,,,,3,gb-ofcom-tx,2026-12-23
+gb-dxyzx,CE94,E1,C1EF,Bishop FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-cm81k,CE9E,E1,C226,Wey Valley Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-xx85h,CE9F,E1,C21B,Koast Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-m77q6,CEC1,E1,C1D9,LONDON ONE Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-m77q6,CEC1,E1,C1E3,London One Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6cyc4,CEC2,E1,C187,Grt Hits S Yorks,,,,3,gb-ofcom-tx,2026-12-23
+gb-yz04w,CECB,E1,C1D5,Sunrise Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-yz04w,CECB,E1,C1DD,Sunrise Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-yz04w,CECB,E1,C1EC,Sunrise Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-yz04w,CECB,E1,C1FA,Sunrise Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-yz04w,CECB,E1,C212,Sunrise Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-yz04w,CECB,E1,C21F,Sunrise Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-yz04w,CECB,E1,C22B,Sunrise Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-yz04w,CECB,E1,C241,Sunrise Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-s59e4,CECD,E1,C199,Lyca Gold,,,,3,gb-ofcom-tx,2026-12-23
+gb-rfbw7,CECE,E1,C199,Lyca Radio LDN,,,,3,gb-ofcom-tx,2026-12-23
+gb-we767,CED2,E1,C19C,Smooth Essex,,,,3,gb-ofcom-tx,2026-12-23
+gb-8zwda,CED4,E1,C1C5,Solar Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8zwda,CED4,E1,C1C6,Solar Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8zwda,CED4,E1,C1CB,Solar Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8zwda,CED4,E1,C22E,Solar Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-5egee,CED6,E1,C1D8,BFBS Beats,,,,3,gb-ofcom-tx,2026-12-23
+gb-jvcmv,CED8,E1,C18B,Panjab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jvcmv,CED8,E1,C18E,Panjab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jvcmv,CED8,E1,C199,Panjab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jvcmv,CED8,E1,C1BD,Panjab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jvcmv,CED8,E1,C1C9,Panjab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jvcmv,CED8,E1,C1D2,Panjab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jvcmv,CED8,E1,C1DD,Panjab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jvcmv,CED8,E1,C20E,Panjab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-jvcmv,CED8,E1,C22A,Panjab Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-d3nfg,CEDC,E1,C1EC,Radio Africana,,,,3,gb-ofcom-tx,2026-12-23
+gb-n7vn9,CEE2,E1,C1A4,Hits Radio Swin,,,,3,gb-ofcom-tx,2026-12-23
+gb-afrs3,CEE5,E1,C1A1,Grt Hits Pbrough,,,,3,gb-ofcom-tx,2026-12-23
+gb-p9zmy,CEE6,E1,C1A6,Hits Chilled,,,,3,gb-ofcom-tx,2026-12-23
+gb-p9zmy,CEE6,E1,C1C3,HITS RADIO CHIL,,,,3,gb-ofcom-tx,2026-12-23
+gb-p9zmy,CEE6,E1,C1CE,Hits Radio Chil,,,,3,gb-ofcom-tx,2026-12-23
+gb-dnads,CEE8,E1,C181,Gold Radio UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-dnads,CEE8,E1,C1CF,Gold Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-pw87z,CEEB,E1,C1CA,Like ONE,,,,3,gb-ofcom-tx,2026-12-23
+gb-pw87z,CEEB,E1,C1EB,Like Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-pw87z,CEEB,E1,C1F1,Like Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-pw87z,CEEB,E1,C201,Like ONE,,,,3,gb-ofcom-tx,2026-12-23
+gb-pw87z,CEEB,E1,C206,Like ONE,,,,3,gb-ofcom-tx,2026-12-23
+gb-pw87z,CEEB,E1,C216,Like ONE,,,,3,gb-ofcom-tx,2026-12-23
+gb-pw87z,CEEB,E1,C24E,Like Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-weqyg,CEEC,E1,C1FD,Liverpool Live,,,,3,gb-ofcom-tx,2026-12-23
+gb-7mtkn,CEED,E1,C1C2,Grt Hits Suffolk,,,,3,gb-ofcom-tx,2026-12-23
+gb-2wdff,CEEE,E1,C20A,BOOM RADIO,,,,3,gb-ofcom-tx,2026-12-23
+gb-j2j1p,CEEF,E1,C1BC,PointBlank Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ny9ss,CEF0,E1,C1A3,Nation Easy,,,,3,gb-ofcom-tx,2026-12-23
+gb-ny9ss,CEF0,E1,C1AD,Nation Easy,,,,3,gb-ofcom-tx,2026-12-23
+gb-w3h0x,CEF1,E1,C1CD,Victory,,,,3,gb-ofcom-tx,2026-12-23
+gb-w3h0x,CEF1,E1,C226,Victory,,,,3,gb-ofcom-tx,2026-12-23
+gb-eet28,CEF2,E1,C1B6,Your Harrogate,,,,3,gb-ofcom-tx,2026-12-23
+gb-r9k43,CEF4,E1,C1E1,KL1 Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-t021e,CEF6,E1,C1EA,North Derbyshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-2waba,CF31,E1,C1BB,BBC Northampton,,,,3,gb-ofcom-tx,2026-12-23
+gb-8cefe,CF34,E1,C187,BBC Sheffield,,,,3,gb-ofcom-tx,2026-12-23
+gb-47xq1,CF3A,E1,C1AA,Heart Wales,,,,3,gb-ofcom-tx,2026-12-23
+gb-wd0zs,CF53,E1,C1D9,Radio Saltire,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2094,CF54,E1,C222,Xenon Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-qp705,CF55,E1,C1F9,Radio West Fife,,,,3,gb-ofcom-tx,2026-12-23
+gb-2cr5x,CF56,E1,C1F5,Radio Bury,,,,3,gb-ofcom-tx,2026-12-23
+gb-veq68,CF57,E1,C24A,Music16,,,,3,gb-ofcom-tx,2026-12-23
+gb-van14,CF58,E1,C24A,TCMR,,,,3,gb-ofcom-tx,2026-12-23
+gb-jbnhq,CF59,E1,C1B4,HGV1,,,,3,gb-ofcom-tx,2026-12-23
+gb-kdv3f,CF5B,E1,C21F,Akash Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-7n4fx,CF5C,E1,C1EE,Ambition Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-r959f,CF5F,E1,C1DC,BPL ILLUMINATION,,,,3,gb-ofcom-tx,2026-12-23
+gb-kvd6a,CF84,E1,C1C6,Reprezent,,,,3,gb-ofcom-tx,2026-12-23
+gb-x9ge5,CF86,E1,C1CF,Quay FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-aqfat,CF87,E1,C1F6,Inspiration FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-mbzmq,CF90,E1,C20A,Fantasy Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-dnnda,CF96,E1,C21A,Vibe 107.6,,,,3,gb-ofcom-tx,2026-12-23
+gb-54bze,CF99,E1,C213,Sunshine Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-54bze,CF99,E1,C24A,Sunshine Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-dfk28,CF9C,E1,C230,DCRFM East Kent,,,,3,gb-ofcom-tx,2026-12-23
+gb-pfzgy,CF9D,E1,C205,BlackCat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ce01d,CF9F,E1,C1F6,Revolution,,,,3,gb-ofcom-tx,2026-12-23
+gb-myaqp,CFA5,E1,C232,Cabin FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-vh0hq,CFA9,E1,C20C,Humber Wave,,,,3,gb-ofcom-tx,2026-12-23
+gb-cc34a,CFBD,E1,C1D3,Ujima Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-cc34a,CFBD,E1,C1D4,Ujima Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-c0d6v,CFBE,E1,C20E,103 The Eye FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-vmx3e,CFC0,E1,C1C9,Radio XL,,,,3,gb-ofcom-tx,2026-12-23
+gb-vmx3e,CFC0,E1,C1E3,Radio XL,,,,3,gb-ofcom-tx,2026-12-23
+gb-vmx3e,CFC0,E1,C1E9,Radio XL,,,,3,gb-ofcom-tx,2026-12-23
+gb-vmx3e,CFC0,E1,C1EE,Radio XL,,,,3,gb-ofcom-tx,2026-12-23
+gb-txdd7,CFC1,E1,C199,Sout Al Khaleej,,,,3,gb-ofcom-tx,2026-12-23
+gb-gker2,CFC3,E1,C18E,HITS RADIO C&W,,,,3,gb-ofcom-tx,2026-12-23
+gb-m98b4,CFC6,E1,C1E3,Radio Panj,,,,3,gb-ofcom-tx,2026-12-23
+gb-m98b4,CFC6,E1,C22A,Radio Panj,,,,3,gb-ofcom-tx,2026-12-23
+gb-m98b4,CFC6,E1,C231,Radio Panj,,,,3,gb-ofcom-tx,2026-12-23
+gb-5xkze,CFC7,E1,C1E4,Blue Sky Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-5xkze,CFC7,E1,C1E6,Blue Sky Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-5xkze,CFC7,E1,C1E7,Blue Sky Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-5xkze,CFC7,E1,C24A,Blue Sky Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqz25,CFC8,E1,C1E5,Soar Sound,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqz25,CFC8,E1,C22A,Soar Sound,,,,3,gb-ofcom-tx,2026-12-23
+gb-eqz25,CFC8,E1,C231,Soar Sound,,,,3,gb-ofcom-tx,2026-12-23
+gb-d2j0t,CFC9,E1,C19B,Grt Hits Ayrshir,,,,3,gb-ofcom-tx,2026-12-23
+gb-ar35a,CFCB,E1,C1E5,Radio2funky,,,,3,gb-ofcom-tx,2026-12-23
+gb-8xr01,CFCC,E1,C1E5,Kohinoor Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8xr01,CFCC,E1,C22A,Kohinoor Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-8xr01,CFCC,E1,C231,Kohinoor Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6zwy2,CFCD,E1,C1E3,Radio UTSAV,,,,3,gb-ofcom-tx,2026-12-23
+gb-6zwy2,CFCD,E1,C1E5,Radio UTSAV,,,,3,gb-ofcom-tx,2026-12-23
+gb-6zwy2,CFCD,E1,C21F,Radio UTSAV,,,,3,gb-ofcom-tx,2026-12-23
+gb-6zwy2,CFCD,E1,C22A,RaRadio UTSAV,,,,3,gb-ofcom-tx,2026-12-23
+gb-cfhfe,CFD1,E1,C181,Heart UK,,,,3,gb-ofcom-tx,2026-12-23
+gb-cfhfe,CFD1,E1,C1CF,Heart FM,,,,3,gb-ofcom-tx,2026-12-23
+gb-xska2,CFD2,E1,C1A3,Smooth Hampshire,,,,3,gb-ofcom-tx,2026-12-23
+gb-ctb1t,CFD6,E1,C199,Matryoshka Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ctb1t,CFD6,E1,C1D9,Matryoskha Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ctb1t,CFD6,E1,C1F1,Matryoshka Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ctb1t,CFD6,E1,C1F8,Matryoshka Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-ctb1t,CFD6,E1,C1FD,Matryoshka Live,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1B3,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1B4,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1B6,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1B7,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1B8,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1BC,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1BE,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1C2,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1C6,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1CD,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1D0,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1D3,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1D4,Fun kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1D9,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1E9,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C1F1,Fun kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C20E,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C230,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C232,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C235,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-hnkaf,CFD8,E1,C238,Fun Kids,,,,3,gb-ofcom-tx,2026-12-23
+gb-67mf2,CFDD,E1,C1D7,45 Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-67mf2,CFDD,E1,C1DC,45 Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-3e7a5,CFDF,E1,C20F,York Hospital R,,,,3,gb-ofcom-tx,2026-12-23
+gb-rse9t,CFE2,E1,C1A5,Hits Radio West,,,,3,gb-ofcom-tx,2026-12-23
+gb-8v66x,CFE3,E1,C1C6,The Beat London,,,,3,gb-ofcom-tx,2026-12-23
+gb-c2ew6,CFE5,E1,C1AF,Grt Hits Cambs,,,,3,gb-ofcom-tx,2026-12-23
+gb-4bb20,CFE6,E1,C181,Kisstory,,,,3,gb-ofcom-tx,2026-12-23
+gb-k9rdn,CFE8,E1,C181,Heart Dance,,,,3,gb-ofcom-tx,2026-12-23
+gb-n3awh,CFE9,E1,C21F,Desi Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-mcmnj,CFEE,E1,C1CA,Like POP,,,,3,gb-ofcom-tx,2026-12-23
+gb-mcmnj,CFEE,E1,C1EB,POP DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-mcmnj,CFEE,E1,C1F1,POP DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-mcmnj,CFEE,E1,C201,Like POP,,,,3,gb-ofcom-tx,2026-12-23
+gb-mcmnj,CFEE,E1,C206,Like POP,,,,3,gb-ofcom-tx,2026-12-23
+gb-mcmnj,CFEE,E1,C216,Like POP,,,,3,gb-ofcom-tx,2026-12-23
+gb-mcmnj,CFEE,E1,C24E,POP DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-mzcfb,CFF1,E1,C1D1,Dance Revolution,,,,3,gb-ofcom-tx,2026-12-23
+gb-mzcfb,CFF1,E1,C1D2,Dance Revolution,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CFF1,E1,C1DA,Nation 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-mzcfb,CFF1,E1,C1EF,DanceRevolution,,,,3,gb-ofcom-tx,2026-12-23
+gb-b1ptt,CFF1,E1,C1F7,Nation 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-021nq,CFF2,E1,C19C,Shine 879,,,,3,gb-ofcom-tx,2026-12-23
+gb-021nq,CFF2,E1,C1BC,Shine 879,,,,3,gb-ofcom-tx,2026-12-23
+gb-021nq,CFF2,E1,C1C6,Shine 879,,,,3,gb-ofcom-tx,2026-12-23
+gb-021nq,CFF2,E1,C21A,Shine 879 DAB,,,,3,gb-ofcom-tx,2026-12-23
+gb-021nq,CFF2,E1,C22A,Shine 879,,,,3,gb-ofcom-tx,2026-12-23
+gb-021nq,CFF2,E1,C231,Shine 879,,,,3,gb-ofcom-tx,2026-12-23
+gb-8eext,CFF4,E1,C1F3,Radio EXE Torbay,,,,3,gb-ofcom-tx,2026-12-23
+gb-8eext,CFF4,E1,C203,Radio EXE Plym,,,,3,gb-ofcom-tx,2026-12-23
+gb-8eext,CFF4,E1,C23C,RadioEXE,,,,3,gb-ofcom-tx,2026-12-23
+gb-3tx0v,CFF5,E1,C1E9,Fun Kids NON STO,,,,3,gb-ofcom-tx,2026-12-23
+gb-b5ya8,CFF6,E1,C205,Horizon Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-b5ya8,CFF6,E1,C212,Horizon Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-1bzyv,CFF7,E1,C212,ACRMK,,,,3,gb-ofcom-tx,2026-12-23
+gb-yv0vf,CFF9,E1,C1A6,KISSTORY R&B,,,,3,gb-ofcom-tx,2026-12-23
+gb-yv0vf,CFF9,E1,C1C3,KISSTORY R&B,,,,3,gb-ofcom-tx,2026-12-23
+gb-yv0vf,CFF9,E1,C1CE,KISSTORY R&B,,,,3,gb-ofcom-tx,2026-12-23
+gb-dkngt,CFFA,E1,C1A6,Grt Hits Rad 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CFFA,E1,C1A7,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-fmajx,CFFA,E1,C1B5,Heart Love,,,,3,gb-ofcom-tx,2026-12-23
+gb-dkngt,CFFA,E1,C1C3,Grt Hits 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-dkngt,CFFA,E1,C1CE,Grt Hits Rad 60s,,,,3,gb-ofcom-tx,2026-12-23
+gb-gpycb,CFFB,E1,C199,Smooth Christmas,,,,3,gb-ofcom-tx,2026-12-23
+gb-6k5qv,CFFC,E1,C1C6,GreekBeat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6k5qv,CFFC,E1,C1FF,GreekBeat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6k5qv,CFFC,E1,C21A,GreekBeat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-6k5qv,CFFC,E1,C231,GreekBeat Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-1yp3z,CFFD,E1,C185,Absolute Radio,,,,3,gb-ofcom-tx,2026-12-23
+gb-11sxq,CFFD,E1,C1A1,Radio X 90s,,,,3,gb-ofcom-tx,2026-12-23
+gb-symw7,CFFE,E1,C20F,URY,,,,3,gb-ofcom-tx,2026-12-23

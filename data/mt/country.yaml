@@ -1,0 +1,11 @@
+code: MT
+name: Malta
+rds: yes
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: some
+am_level: none
+dab_level: none
+notes: All stations of Wikipedia's list; those whose own page names the frequency are confirmed. No PI code and no DAB id was found from a source that may be used.

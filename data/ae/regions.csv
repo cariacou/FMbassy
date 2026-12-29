@@ -1,0 +1,8 @@
+code,name,name_latin,neighbours,anchors
+AE-AJ,عجمان,Emirate of Ajman,AE-DU AE-RK AE-SH AE-UQ OM-BU,"25.4,55.48 24.81,56.11 25.33,56.02"
+AE-AZ,أبو ظبي,Emirate of Abu Dhabi,AE-DU AE-SH OM-BU SA-04,"24.45,54.4 24.11,52.73 23.14,53.79 24.19,55.76 23.65,53.71 24.46,55.34 24.58,55.75 24.39,54.71"
+AE-DU,دبي,Emirate of Dubai,AE-AJ AE-AZ AE-RK AE-SH,"25.08,55.31 24.8,56.13 25.04,55.59 25.25,55.49"
+AE-FU,الفجيرة,Emirate of Fujairah,AE-RK AE-SH OM-BA,"25.12,56.34 25.62,56.27"
+AE-RK,رأس الخيمة,Ras Al Khaimah,AE-AJ AE-DU AE-FU AE-SH AE-UQ OM-BA OM-BU OM-MU,"25.79,55.94"
+AE-SH,الشارقة,Emirate of Sharjah,AE-AJ AE-AZ AE-DU AE-FU AE-RK AE-UQ OM-BU,"25.33,55.41 25.05,56.35 24.97,55.78 25.29,55.88 25.33,56.34"
+AE-UQ,أم القيوين,Emirate of Umm Al Quwain,AE-AJ AE-RK AE-SH,"25.56,55.56"

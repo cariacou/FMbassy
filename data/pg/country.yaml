@@ -1,0 +1,15 @@
+code: PG
+name: Papua New Guinea
+rds: partial
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: national
+fm_as_of: 2026-12-28
+fm_basis: The stations' own pages only
+am_level: national
+am_as_of: 2026-12-28
+am_basis: The stations' own pages only
+dab_level: none
+notes: No open register or list found: the stations whose own pages give a frequency, and relays from the operator's own list.

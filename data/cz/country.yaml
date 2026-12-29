@@ -1,0 +1,21 @@
+code: CZ
+name: Czechia
+rds: yes
+fm_total: 1408
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://data.ctu.gov.cz/dataset/prehled-rozhlasovych-vysilacu
+fm_total_note: FM entries of the regulator's overview, counted there; five of them name no programme
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: Every FM transmitter of CTU's overview, with its PI
+am_level: complete
+am_as_of: 2026-12-28
+am_basis: CTU's overview
+dab_level: none
+notes: CTU states two PIs where the regional and the national variant are both in use; both are listed. It has the DAB ensembles (ensembles.csv, network names as CTU writes them) but no services.

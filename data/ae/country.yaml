@@ -1,0 +1,13 @@
+code: AE
+name: United Arab Emirates
+rds: partial
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: national
+fm_as_of: 2026-12-28
+fm_basis: Pages of Abu Dhabi Media (8 stations, frequencies per city) and Arabian Radio Network (9 stations); Sharjah's, Ajman's, Fujairah's and Ras Al Khaimah's own stations are missing
+am_level: none
+dab_level: none
+notes: RDS is not settled: no source found says which stations send it or with which PI. WorldDAB (August 2023): no T-DAB+ on air, though new cars must receive it.

@@ -1,0 +1,293 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+tw-fs6n8,,,,88100,,,TW-CYQ,嘉義縣民雄鄉,tx,23.56,120.47,,,,,3,tw-ncc-sites,2026-12-28
+tw-1qkpv,,,,88100,,,TW-ILA,宜蘭縣礁溪鄉,tx,24.82,121.72,,,,,3,tw-ncc-sites,2026-12-28
+tw-zk3fm,,,,88100,,,TW-TPE,臺北市文山區,tx,24.99,121.55,,,,,3,tw-ncc-sites,2026-12-28
+tw-2rp5v,,,,88100,,,TW-TNN,臺南市永康區,tx,23,120.25,,,,,3,tw-ncc-sites,2026-12-28
+tw-m2gqk,,,,88300,,,TW-NWT,新北市板橋區,tx,25.01,121.45,,,,,3,tw-ncc-sites,2026-12-28
+tw-2403n,,,,88300,,,TW-TPE,臺北市士林區,tx,25.09,121.53,,,,,3,tw-ncc-sites,2026-12-28
+tw-xzhpn,,,,88300,,,TW-TNN TW-KHH,臺南市歸仁區,tx,22.9,120.27,,,,,3,tw-ncc-sites,2026-12-28
+tw-nr548,,,,88300,,,TW-HUA,花蓮市中央路三段7,tx,23.99,121.59,,,,,3,tw-ncc-sites,2026-12-28
+tw-2403n,,,,88300,,,TW-KIN,金門縣金沙鎮,tx,24.5,118.4,,,,,3,tw-ncc-sites,2026-12-28
+tw-saycg,,,,88500,,,,,,,,,,,,3,tw-ncc-spectrum,2026-12-28
+tw-etmd9,,,,88500,,,TW-NWT,新北市新莊區,tx,25.04,121.43,,,,,3,tw-ncc-sites,2026-12-28
+tw-saycg,,,,88500,,,TW-TPE,臺北市士林區,tx,25.14,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-xh775,,,,88700,,,TW-CHA,彰化縣芬園鄉,tx,23.97,120.62,,,,,3,tw-ncc-sites,2026-12-28
+tw-a5b48,,,,88700,,,TW-NWT,新北市淡水區,tx,25.18,121.45,,,,,3,tw-ncc-sites,2026-12-28
+tw-7gvfq,,,,88700,,,TW-TPE,臺北市文山區,tx,24.98,121.57,,,,,3,tw-ncc-sites,2026-12-28
+tw-yca43,,,,88900,,,TW-CYI TW-CYQ TW-TNN,嘉義市東區,tx,23.47,120.47,,,,,3,tw-ncc-sites,2026-12-28
+tw-p46e4,,,,88900,,,TW-PIF,屏東縣泰武鄉,tx,22.61,120.63,,,,,3,tw-ncc-sites,2026-12-28
+tw-de1xc,,,,88900,,,TW-NWT TW-KEE TW-TPE,新北市萬里區,tx,25.13,121.61,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,88900,,,TW-HUA,花蓮縣瑞穗鄉,tx,23.46,121.35,,,,,3,tw-ncc-sites,2026-12-28
+tw-xm8x1,,,,88900,,,TW-MIA,苗栗縣三義鄉,tx,24.4,120.74,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,88900,,,TW-KIN,金門縣金沙鎮,tx,24.46,118.41,,,,,3,tw-ncc-sites,2026-12-28
+tw-6ba4x,,,,89100,,,TW-ILA,宜蘭縣員山鄉,tx,24.73,121.68,,,,,3,tw-ncc-sites,2026-12-28
+tw-e2qdt,,,,89100,,,TW-HSQ,新竹縣芎林鄉,tx,24.77,121.12,,,,,3,tw-ncc-sites,2026-12-28
+tw-qvgbx,,,,89100,,,TW-TXG TW-CHA,臺中市大肚區,tx,24.15,120.57,,,,,3,tw-ncc-sites,2026-12-28
+tw-g4mdw,,,,89100,,,TW-TNN,臺南市東區,tx,23,120.23,,,,,3,tw-ncc-sites,2026-12-28
+tw-xm85b,,,,89300,,,TW-PIF,屏東縣三地門鄉,tx,22.74,120.66,,,,,3,tw-ncc-sites,2026-12-28
+tw-wf44q,,,,89300,,,TW-TPE TW-NWT,臺北市中山區,tx,25.08,121.53,,,,,3,tw-ncc-sites,2026-12-28
+tw-d29we,,,,89300,,,TW-YUN TW-CYQ TW-NAN,雲林縣古坑鄉,tx,23.58,120.62,,,,,3,tw-ncc-sites,2026-12-28
+tw-f1060,,,,89500,,,TW-TAO TW-HSQ,桃園市龍潭區,tx,24.87,121.16,,,,,3,tw-ncc-sites,2026-12-28
+tw-qghd4,,,,89500,,,TW-TXG,臺中市南區,tx,24.12,120.66,,,,,3,tw-ncc-sites,2026-12-28
+tw-j7m85,,,,89500,,,TW-TNN,臺南市白河區,tx,23.33,120.49,,,,,3,tw-ncc-sites,2026-12-28
+tw-ja8rt,,,,89700,,,TW-NWT TW-TAO,新北市樹林區,tx,25,121.4,,,,,3,tw-ncc-sites,2026-12-28
+tw-hw914,,,,89700,,,TW-PEN,澎湖縣馬公市,tx,23.57,119.57,,,,,3,tw-ncc-sites,2026-12-28
+tw-017hv,,,,89700,,,TW-TTT,臺東市四維路三段1,tx,22.77,121.14,,,,,3,tw-ncc-sites,2026-12-28
+tw-g75y8,,,,89700,,,TW-HUA,花蓮縣花蓮市,tx,23.98,121.61,,,,,3,tw-ncc-sites,2026-12-28
+tw-heg07,,,,89700,,,TW-YUN TW-CYQ TW-NAN,雲林縣古坑鄉,tx,23.62,120.59,,,,,3,tw-ncc-sites,2026-12-28
+tw-yfkja,,,,89700,,,TW-KHH,高雄市苓雅區,tx,22.61,120.3,,,,,3,tw-ncc-sites,2026-12-28
+tw-2z3pk,,,,89900,,,TW-ILA,宜蘭縣壯圍鄉,tx,24.73,121.8,,,,,3,tw-ncc-sites,2026-12-28
+tw-sae4n,,,,89900,,,TW-HSQ TW-MIA,新竹縣五峰鄉,tx,24.64,121.1,,,,,3,tw-ncc-sites,2026-12-28
+tw-tx4fa,,,,89900,,,TW-TXG,臺中市西屯區,tx,24.19,120.61,,,,,3,tw-ncc-sites,2026-12-28
+tw-7x6am,,,,89900,,,TW-TNN TW-KHH,臺南市左鎮,tx,22.96,120.44,,,,,3,tw-ncc-sites,2026-12-28
+tw-nb3xg,,,,90100,,,TW-TPE TW-NWT,臺北市中山區,tx,25.08,121.53,,,,,3,tw-ncc-sites,2026-12-28
+tw-z1cz7,,,,90100,,,TW-HUA,花蓮縣壽豐鄉,tx,23.92,121.52,,,,,3,tw-ncc-sites,2026-12-28
+tw-wqhw2,,,,90100,,,TW-YUN TW-CYQ,雲林縣古坑鄉,tx,23.58,120.62,,,,,3,tw-ncc-sites,2026-12-28
+tw-q9b88,,,,90100,,,TW-KHH,高雄市苓雅區,tx,22.61,120.3,,,,,3,tw-ncc-sites,2026-12-28
+tw-5dy06,,,,90300,,,TW-TNN,央廣微波站,tx,23.33,120.49,,,,,3,tw-ncc-sites,2026-12-28
+tw-xygvn,,,,90300,,,TW-ILA,宜蘭縣員山鄉,tx,24.73,121.67,,,,,3,tw-ncc-sites,2026-12-28
+tw-4qtr2,,,,90300,,,TW-HSQ TW-HSZ,新竹縣芎林鄉,tx,24.77,121.12,,,,,3,tw-ncc-sites,2026-12-28
+tw-g07n5,,,,90300,,,TW-TXG TW-CHA,臺中市南屯區,tx,24.15,120.58,,,,,3,tw-ncc-sites,2026-12-28
+tw-3hc7m,,,,90500,,,TW-HUA,,,,,,,,,3,tw-ncc-spectrum,2026-12-28
+tw-fm95d,,,,90500,,,TW-TPE TW-NWT,臺北市大同區,tx,25.06,121.51,,,,,3,tw-ncc-sites,2026-12-28
+tw-3hc7m,,,,90500,,,TW-HUA,花蓮縣壽豐鄉,tx,23.91,121.52,,,,,3,tw-ncc-sites,2026-12-28
+tw-envad,,,,90500,,,TW-MIA,苗栗縣三義鄉,tx,24.39,120.74,,,,,3,tw-ncc-sites,2026-12-28
+tw-0gq48,,,,90500,,,TW-YUN TW-CYQ,雲林縣古坑鄉,tx,23.59,120.58,,,,,3,tw-ncc-sites,2026-12-28
+tw-tqk6d,,,,90500,,,TW-KHH,高雄市苓雅區,tx,22.61,120.3,,,,,3,tw-ncc-sites,2026-12-28
+tw-axex0,,,,90700,,,TW-NAN TW-CHA,南投縣南投市,tx,23.92,120.64,,,,,3,tw-ncc-sites,2026-12-28
+tw-dxxt9,,,,90700,,,TW-ILA,宜蘭縣三星鄉,tx,24.64,121.67,,,,,3,tw-ncc-sites,2026-12-28
+tw-t0tn4,,,,90700,,,TW-TAO TW-HSQ,桃園市楊梅區,tx,24.87,121.17,,,,,3,tw-ncc-sites,2026-12-28
+tw-0e3ew,,,,90700,,,TW-TNN,臺南市善化區,tx,23.13,120.3,,,,,3,tw-ncc-sites,2026-12-28
+tw-6d4zh,,,,90900,,,TW-CYQ TW-YUN,嘉義縣梅山鄉,tx,23.56,120.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-bzrm8,,,,90900,,,TW-PIF,屏東縣泰武鄉,tx,22.58,120.65,,,,,3,tw-ncc-sites,2026-12-28
+tw-512bs,,,,90900,,,TW-TPE TW-NWT,臺北市大安區,tx,25.03,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-e6qm7,,,,90900,,,TW-MIA,苗栗市南勢里19鄰,tx,24.54,120.81,,,,,3,tw-ncc-sites,2026-12-28
+tw-xn5ka,,,,91100,,,TW-CHA TW-TXG,彰化縣芬園鄉,tx,24.02,120.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-cd2y1,,,,91100,,,TW-TAO TW-NWT,桃園市大溪區,tx,24.87,121.33,,,,,3,tw-ncc-sites,2026-12-28
+tw-fvggx,,,,91100,,,TW-TNN,臺南市東區,tx,22.98,120.21,,,,,3,tw-ncc-sites,2026-12-28
+tw-ynezj,,,,91300,,,TW-CYI TW-CYQ,嘉義市東區,tx,23.46,120.59,,,,,3,tw-ncc-sites,2026-12-28
+tw-wkvz5,,,,91300,,,TW-PIF,屏東縣三地門鄉,tx,22.73,120.64,,,,,3,tw-ncc-sites,2026-12-28
+tw-mr9bv,,,,91300,,,TW-PEN,澎湖縣馬公市,tx,23.56,119.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-8dsca,,,,91300,,,TW-TPE TW-NWT,臺北市士林區,tx,25.13,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-4pdqk,,,,91300,,,TW-TTT,臺東市四維路三段5,tx,22.77,121.14,,,,,3,tw-ncc-sites,2026-12-28
+tw-33fb7,,,,91300,,,,花蓮市中華路212,tx,23.98,121.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-mjzf4,,,,91300,,,TW-MIA TW-HSQ,苗栗縣南庄鄉,tx,24.6,120.98,,,,,3,tw-ncc-sites,2026-12-28
+tw-7n2qf,,,,91500,,,TW-ILA,宜蘭縣員山鄉,tx,24.73,121.68,,,,,3,tw-ncc-sites,2026-12-28
+tw-gwnvw,,,,91500,,,TW-TAO TW-NWT,桃園市桃園區,tx,24.99,121.29,,,,,3,tw-ncc-sites,2026-12-28
+tw-654x8,,,,91500,,,TW-TXG,臺中市南屯區,tx,24.15,120.58,,,,,3,tw-ncc-sites,2026-12-28
+tw-mx96t,,,,91500,,,TW-TNN,臺南市仁德區,tx,22.95,120.26,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,91500,,,TW-LIE,連江縣南竿鄉,tx,26.16,119.95,,,,,3,tw-ncc-sites,2026-12-28
+tw-decfr,,,,91700,,,TW-CYQ,嘉義縣梅山鄉,tx,23.56,120.59,,,,,3,tw-ncc-sites,2026-12-28
+tw-2pv1g,,,,91700,,,TW-PIF,屏東縣來義鄉,tx,22.57,120.65,,,,,3,tw-ncc-sites,2026-12-28
+tw-7rpwv,,,,91700,,,TW-NWT TW-TPE,新北市萬里區,tx,25.13,121.61,,,,,3,tw-ncc-sites,2026-12-28
+tw-5tbye,,,,91700,,,TW-HUA,花蓮縣壽豐鄉,tx,23.88,121.58,,,,,3,tw-ncc-sites,2026-12-28
+tw-3rf3q,,,,91700,,,TW-MIA,苗栗市水源里20鄰,tx,24.54,120.81,,,,,3,tw-ncc-sites,2026-12-28
+tw-t2qt2,,,,91700,,,TW-KIN,金門縣金湖鎮,tx,24.46,118.41,,,,,3,tw-ncc-sites,2026-12-28
+tw-d9110,,,,91900,,,TW-ILA TW-NWT,宜蘭縣宜蘭市,tx,24.76,121.77,,,,,3,tw-ncc-sites,2026-12-28
+tw-gk26c,,,,91900,,,TW-CHA TW-TXG,彰化縣芬園鄉,tx,24.04,120.59,,,,,3,tw-ncc-sites,2026-12-28
+tw-0pj3x,,,,91900,,,TW-TAO TW-NWT,桃園市桃園區,tx,25.02,121.3,,,,,3,tw-ncc-sites,2026-12-28
+tw-q3163,,,,91900,,,TW-TNN,臺南市北區,tx,23.01,120.21,,,,,3,tw-ncc-sites,2026-12-28
+tw-3ycbp,,,,92100,,,TW-KHH TW-PIF,公視壽山轉播站,,,,,,,,3,tw-ncc-sites,2026-12-28
+tw-wfsn5,,,,92100,,,TW-TXG,臺中市豐原區,tx,24.23,120.74,,,,,3,tw-ncc-sites,2026-12-28
+tw-7qnfe,,,,92100,,,TW-TPE TW-NWT TW-TAO,臺北市中正區,tx,25.03,121.52,,,,,3,tw-ncc-sites,2026-12-28
+tw-e9dsq,,,,92300,,,TW-CYQ TW-CYI TW-YUN,嘉義縣梅山鄉,tx,23.56,120.61,,,,,3,tw-ncc-sites,2026-12-28
+tw-jd46p,,,,92300,,,TW-ILA,宜蘭縣員山鄉,tx,24.73,121.69,,,,,3,tw-ncc-sites,2026-12-28
+tw-sstx1,,,,92300,,,TW-MIA,苗栗縣獅潭鄉,tx,24.54,120.94,,,,,3,tw-ncc-sites,2026-12-28
+tw-g3kqy,,,,92500,,,TW-PIF,屏東縣三地門鄉,tx,22.73,120.64,,,,,3,tw-ncc-sites,2026-12-28
+tw-3nb0k,,,,92500,,,TW-TXG,臺中市新社區,tx,24.24,120.78,,,,,3,tw-ncc-sites,2026-12-28
+tw-wf2y9,,,,92500,,,TW-TTT,臺東縣太麻里鄉,tx,22.69,121.03,,,,,3,tw-ncc-sites,2026-12-28
+tw-2e36j,,,,92500,,,TW-HUA,花蓮縣壽豐鄉,tx,23.88,121.58,,,,,3,tw-ncc-sites,2026-12-28
+tw-ktv4f,,,,92700,,,TW-NWT TW-TAO,新北市三峽區,tx,24.93,121.35,,,,,3,tw-ncc-sites,2026-12-28
+tw-b50yw,,,,92700,,,TW-TNN,臺南市永康區,tx,23,120.24,,,,,3,tw-ncc-sites,2026-12-28
+tw-q9yg3,,,,92900,,,TW-CHA TW-TXG,彰化市石牌庄 60,tx,24.05,120.59,,,,,3,tw-ncc-sites,2026-12-28
+tw-3zn25,,,,92900,,,TW-KIN,金門縣金湖鎮,tx,24.46,118.41,,,,,3,tw-ncc-sites,2026-12-28
+tw-xxtcs,,,,93100,,,TW-PIF,屏東縣恆春鎮,tx,22.02,120.7,,,,,3,tw-ncc-sites,2026-12-28
+tw-xxtcs,,,,93100,,,TW-PIF,屏東縣獅子鄉,tx,22.23,120.8,,,,,3,tw-ncc-sites,2026-12-28
+tw-56hbd,,,,93100,,,TW-TPE TW-HSQ TW-HSZ TW-KEE TW-NWT TW-TAO,臺北市北投區,tx,25.17,121.56,,,,,3,tw-ncc-sites,2026-12-28
+tw-xxtcs,,,,93100,,,TW-KHH,高雄市旗山區,tx,22.81,120.42,,,,,3,tw-ncc-sites,2026-12-28
+tw-z0v5k,,,,93300,,,TW-CYQ TW-CYI TW-YUN,嘉義縣竹崎鄉,tx,23.54,120.59,,,,,3,tw-ncc-sites,2026-12-28
+tw-5r0m0,,,,93500,,,TW-TAO TW-HSQ TW-NWT,桃園市龍潭區,tx,24.87,121.18,,,,,3,tw-ncc-sites,2026-12-28
+tw-5eqnb,,,,93500,,,TW-HUA,花蓮縣壽豐鄉,tx,23.91,121.52,,,,,3,tw-ncc-sites,2026-12-28
+tw-p7dre,,,,93700,,,TW-NAN TW-CHA TW-TXG,南投縣南投市,tx,23.93,120.63,,,,,3,tw-ncc-sites,2026-12-28
+tw-prpkc,,,,93700,,,TW-TPE TW-NWT,臺北市北投區,tx,25.19,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-7143f,,,,93700,,,TW-TNN,臺南市永康區,tx,23,120.23,,,,,3,tw-ncc-sites,2026-12-28
+tw-wfcza,,,,93900,,,TW-PEN,澎湖縣湖西鄉,tx,23.57,119.62,,,,,3,tw-ncc-sites,2026-12-28
+tw-hf2fe,,,,94100,,,TW-NAN,南投縣埔里鎮,tx,23.96,120.92,,,,,3,tw-ncc-sites,2026-12-28
+tw-5jgnp,,,,94300,,,TW-TPE,臺北市陽明山竹子山,tx,25.18,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-5jgnp,,,,94300,,,TW-HSQ TW-HUA TW-NWT TW-TAO TW-TPE TW-TTT,臺東市太麻里鄉,tx,22.68,121.03,,,,,3,tw-ncc-sites,2026-12-28
+tw-5jgnp,,,,94300,,,TW-TTT,臺東縣達仁鄉,tx,22.28,120.86,,,,,3,tw-ncc-sites,2026-12-28
+tw-5jgnp,,,,94300,,,TW-HSQ TW-HUA TW-NWT TW-TAO TW-TPE TW-TTT,花蓮市府前路21-,tx,23.99,121.62,,,,,3,tw-ncc-sites,2026-12-28
+tw-4fpby,,,,94300,,,TW-KHH TW-CYQ TW-PIF TW-TNN,高雄市旗山區,tx,22.83,120.43,,,,,3,tw-ncc-sites,2026-12-28
+tw-sdp0p,,,,94500,,,TW-MIA TW-CHA TW-HSQ TW-HSZ TW-NAN TW-TXG,苗栗縣三義鄉,tx,24.4,120.75,,,,,3,tw-ncc-sites,2026-12-28
+tw-4b26a,,,,94700,,,TW-HSQ TW-CHA TW-CYI TW-CYQ TW-TNN TW-YUN,新竹縣橫山鄉,tx,24.67,121.15,,,,,3,tw-ncc-sites,2026-12-28
+tw-8ptk2,,,,94900,,,TW-CYQ TW-HSQ TW-HSZ TW-MIA TW-TAO,嘉義縣梅山鄉,tx,23.56,120.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-NAN,南投縣仁愛鄉,tx,24.07,121.13,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-NAN,南投縣信義鄉,tx,23.6,120.9,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-NAN,南投縣魚池鄉,tx,23.92,120.96,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-ILA,宜蘭縣南澳鄉,tx,24.46,121.79,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-ILA,宜蘭縣大同鄉,tx,24.63,121.52,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-ILA,宜蘭縣蘇澳鎮,tx,24.6,121.85,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-PIF,屏東縣恆春鎮,tx,21.99,120.77,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-PIF,屏東縣春日鄉,tx,22.43,120.64,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-PIF,屏東縣獅子鄉,tx,22.19,120.73,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-PIF,屏東縣霧臺鄉,tx,22.75,120.73,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-HSQ,新竹縣五峰鄉,tx,24.64,121.1,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-TTT,臺東縣東河鄉,tx,22.96,121.24,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-TTT,臺東縣海端鄉,tx,23.18,121.03,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-TTT,臺東縣綠島鄉,tx,22.65,121.48,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-TTT,臺東縣蘭嶼鄉,tx,22.01,121.57,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-TTT,臺東縣達仁鄉,tx,22.28,120.86,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-HUA,花蓮縣富里鄉,tx,23.13,121.25,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-HUA,花蓮縣秀林鄉,tx,24.13,121.65,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-MIA,苗栗縣三義鄉,tx,24.4,120.74,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-KHH,高雄市桃源區,tx,23.12,120.75,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-KHH,高雄市茂林區,tx,22.91,120.72,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96100,,,TW-KHH,高雄市那瑪夏區,tx,23.28,120.7,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96300,,,TW-NAN,南投縣中寮鄉,tx,23.86,120.34,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96300,,,TW-CYQ,嘉義縣阿里山鄉,tx,23.31,120.7,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96300,,,TW-PIF,屏東縣牡丹鄉,tx,22.17,120.84,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96300,,,TW-TAO,桃園市復興區,tx,24.69,121.4,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96300,,,TW-TXG,臺中市和平區,tx,24.34,120.92,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96300,,,TW-TTT,臺東縣太麻里鄉,tx,22.68,121.03,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96300,,,TW-HUA,花蓮縣壽豐鄉,tx,23.92,121.52,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96300,,,TW-HUA,花蓮縣瑞穗鄉,tx,23.47,121.37,,,,,3,tw-ncc-sites,2026-12-28
+tw-ndm8c,,,,96300,,,TW-KIN,金門縣金湖鎮,tx,24.46,118.41,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96300,,,TW-NWT,陽明山竹子山華視北部發射台,tx,25.19,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-dn8aa,,,,96300,,,TW-KHH,高雄市旗山區,tx,22.83,120.43,,,,,3,tw-ncc-sites,2026-12-28
+tw-qh2fv,,,,96700,,,TW-TAO TW-HSQ,桃園市龍潭區,tx,24.87,121.18,,,,,3,tw-ncc-sites,2026-12-28
+tw-1zmbd,,,,96700,,,TW-PEN,澎湖縣馬公市,tx,23.56,119.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-1f1dk,,,,96900,,,TW-PIF,屏東縣恆春鎮,tx,21.99,120.75,,,,,3,tw-ncc-sites,2026-12-28
+tw-1f1dk,,,,96900,,,TW-PIF,屏東縣泰武鄉,tx,22.58,120.65,,,,,3,tw-ncc-sites,2026-12-28
+tw-yaspm,,,,96900,,,TW-NWT TW-KEE TW-TPE,新北市萬里區,tx,25.13,121.61,,,,,3,tw-ncc-sites,2026-12-28
+tw-vx0yn,,,,96900,,,TW-TXG TW-CHA,臺中市北屯區,tx,24.18,120.8,,,,,3,tw-ncc-sites,2026-12-28
+tw-zk335,,,,97100,,,TW-ILA,宜蘭縣蘇澳鎮,tx,24.6,121.85,,,,,3,tw-ncc-sites,2026-12-28
+tw-45nxn,,,,97100,,,TW-TNN,臺南市永康區,tx,23,120.23,,,,,3,tw-ncc-sites,2026-12-28
+tw-2eamy,,,,97100,,,TW-MIA,苗栗縣獅潭鄉,tx,24.54,120.94,,,,,3,tw-ncc-sites,2026-12-28
+tw-hbwe7,,,,97300,,,TW-CHA TW-NAN TW-TXG,彰化縣芬園鄉,tx,24.03,120.59,,,,,3,tw-ncc-sites,2026-12-28
+tw-ewshp,,,,97300,,,TW-TPE TW-NWT,臺北市北投區,tx,25.19,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-p2f96,,,,97300,,,TW-HUA,花蓮市中正路643,tx,23.98,121.61,,,,,3,tw-ncc-sites,2026-12-28
+tw-73fp0,,,,97500,,,TW-KHH,公視壽山轉播站,tx,22.65,120.26,,,,,3,tw-ncc-sites,2026-12-28
+tw-qq4h3,,,,97500,,,TW-TAO TW-HSQ TW-HSZ,桃園市楊梅區,tx,24.87,121.17,,,,,3,tw-ncc-sites,2026-12-28
+tw-7jfhy,,,,97700,,,TW-NWT TW-KEE TW-TPE,新北市汐止區,tx,25.12,121.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-yr9bs,,,,97700,,,TW-TXG TW-CHA,臺中市南屯區,tx,24.15,120.58,,,,,3,tw-ncc-sites,2026-12-28
+tw-xzzcd,,,,97900,,,TW-ILA,宜蘭縣南澳鄉,tx,24.46,121.79,,,,,3,tw-ncc-sites,2026-12-28
+tw-xzzcd,,,,97900,,,TW-ILA,宜蘭縣大同鄉,tx,24.64,121.68,,,,,3,tw-ncc-sites,2026-12-28
+tw-wdd04,,,,97900,,,TW-HSQ,新竹縣五峰鄉,tx,24.64,121.1,,,,,3,tw-ncc-sites,2026-12-28
+tw-0mh5q,,,,97900,,,TW-TNN TW-KHH,臺南市永康區,tx,23.01,120.23,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,98100,,,TW-NAN TW-CHA,南投縣中寮鄉,tx,23.86,120.84,,,,,3,tw-ncc-sites,2026-12-28
+tw-n8c68,,,,98100,,,TW-TPE TW-NWT,臺北市中正區,tx,25.03,121.52,,,,,3,tw-ncc-sites,2026-12-28
+tw-8r43m,,,,98300,,,TW-HUA,花蓮縣壽豐鄉,tx,23.92,121.52,,,,,3,tw-ncc-sites,2026-12-28
+tw-5qnva,,,,98300,,,TW-MIA,苗栗縣苗栗市,tx,24.57,120.82,,,,,3,tw-ncc-sites,2026-12-28
+tw-qqc63,,,,98300,,,TW-KHH TW-PIF,高雄市三民區,tx,22.64,120.32,,,,,3,tw-ncc-sites,2026-12-28
+tw-kbprd,,,,98500,,,TW-NWT TW-KEE TW-TPE,新北市萬里區,tx,25.13,121.61,,,,,3,tw-ncc-sites,2026-12-28
+tw-pggha,,,,98500,,,TW-LIE,連江縣南竿鄉,tx,26.15,119.92,,,,,3,tw-ncc-sites,2026-12-28
+tw-ad199,,,,98700,,,TW-NAN TW-CHA TW-TXG,南投縣南投市,tx,23.94,120.64,,,,,3,tw-ncc-sites,2026-12-28
+tw-nkqyq,,,,98700,,,TW-TAO TW-HSQ TW-HSZ,桃園市龍潭區,tx,24.87,121.18,,,,,3,tw-ncc-sites,2026-12-28
+tw-cxjek,,,,98700,,,TW-TNN TW-KHH,臺南市永康區,tx,23.04,120.24,,,,,3,tw-ncc-sites,2026-12-28
+tw-4q552,,,,98700,,,TW-TTT,臺東縣太麻里鄉,tx,22.69,121.02,,,,,3,tw-ncc-sites,2026-12-28
+tw-hs5f7,,,,98900,,,TW-CYQ TW-CYI TW-YUN,嘉義縣梅山鄉,tx,23.56,120.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-gqxfk,,,,98900,,,TW-TPE TW-NWT,臺北市陽明山竹子山,tx,25.19,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,99100,,,TW-PEN,澎湖縣馬公市,tx,23.55,119.58,,,,,3,tw-ncc-sites,2026-12-28
+tw-b6fmm,,,,99100,,,TW-TXG TW-CHA TW-HSZ,臺中市南屯區,tx,24.15,120.58,,,,,3,tw-ncc-sites,2026-12-28
+tw-1xzt7,,,,99100,,,TW-KHH TW-PIF,高雄市苓雅區,tx,22.61,120.3,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,99300,,,TW-PIF,屏東縣恆春鎮,tx,22.02,120.7,,,,,3,tw-ncc-sites,2026-12-28
+tw-59de5,,,,99300,,,TW-HSQ,新竹縣尖石鄉,tx,24.67,121.15,,,,,3,tw-ncc-sites,2026-12-28
+tw-t2qt2,,,,99300,,,TW-KIN,金門縣金湖鎮,tx,24.46,118.41,,,,,3,tw-ncc-sites,2026-12-28
+tw-fqx01,,,,99500,,,TW-ILA,宜蘭縣南澳鄉,tx,24.46,121.79,,,,,3,tw-ncc-sites,2026-12-28
+tw-fqx01,,,,99500,,,TW-ILA,宜蘭縣員山鄉,tx,24.73,121.68,,,,,3,tw-ncc-sites,2026-12-28
+tw-rmv6d,,,,99500,,,TW-PIF,屏東縣瑪家鄉,tx,22.67,120.67,,,,,3,tw-ncc-sites,2026-12-28
+tw-6adae,,,,99500,,,TW-TTT,臺東縣蘭嶼鄉,tx,22.03,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-q10qv,,,,99500,,,TW-YUN TW-CYI TW-CYQ,雲林縣古坑鄉,tx,23.58,120.62,,,,,3,tw-ncc-sites,2026-12-28
+tw-9fan8,,,,99700,,,TW-NAN TW-CHA,南投縣南投市,tx,23.94,120.64,,,,,3,tw-ncc-sites,2026-12-28
+tw-rbz9q,,,,99700,,,TW-TPE TW-NWT,臺北市陽明山竹子湖,tx,25.19,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-48mj3,,,,99700,,,TW-TNN,臺南市白河區,tx,23.33,120.49,,,,,3,tw-ncc-sites,2026-12-28
+tw-cjj5a,,,,99900,,,TW-KHH,高雄市苓雅區,tx,22.61,120.3,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,100100,,,TW-KEE,基隆市中山區,tx,25.14,121.74,,,,,3,tw-ncc-sites,2026-12-28
+tw-ad5w2,,,,100100,,,TW-MIA TW-CHA TW-HSQ TW-HSZ TW-NAN TW-TXG,苗栗縣三義鄉,tx,24.39,120.75,,,,,3,tw-ncc-sites,2026-12-28
+tw-x1pf6,,,,100300,,,TW-CYQ TW-CHA TW-CYI TW-TNN TW-YUN,嘉義縣梅山鄉,tx,23.56,120.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-9w09v,,,,100300,,,TW-HUA,花蓮縣瑞穗鄉,tx,23.46,121.35,,,,,3,tw-ncc-sites,2026-12-28
+tw-p2f96,,,,100500,,,TW-TTT,臺東縣成功鎮,tx,23.12,121.4,,,,,3,tw-ncc-sites,2026-12-28
+tw-p2f96,,,,100500,,,TW-TTT,臺東縣臺東市,tx,22.75,121.14,,,,,3,tw-ncc-sites,2026-12-28
+tw-ad5w2,,,,100700,,,TW-HSQ,新竹縣芎林鄉,tx,24.77,121.12,,,,,3,tw-ncc-sites,2026-12-28
+tw-wprs0,,,,100700,,,TW-TXG TW-CHA,臺中市大肚區,tx,24.15,120.57,,,,,3,tw-ncc-sites,2026-12-28
+tw-ad5w2,,,,100700,,,TW-TPE,臺北市士林區,tx,25.13,121.56,,,,,3,tw-ncc-sites,2026-12-28
+tw-ad5w2,,,,100700,,,TW-KHH,高雄市旗山區,tx,22.81,120.42,,,,,3,tw-ncc-sites,2026-12-28
+tw-ad5w2,,,,100800,,,TW-CYQ TW-CYI TW-TNN TW-YUN,嘉義縣梅山鄉,tx,23.56,120.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-xt3e4,,,,101100,,,TW-NAN TW-HSQ TW-HSZ TW-NWT TW-TAO,南投縣中寮鄉,tx,23.86,120.84,,,,,3,tw-ncc-sites,2026-12-28
+tw-92erc,,,,101100,,,TW-TAO TW-CHA TW-NAN TW-TXG,桃園市龍潭區,tx,24.87,121.18,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,101300,,,TW-ILA,宜蘭縣南澳鄉,tx,24.46,121.79,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,101300,,,TW-ILA,宜蘭縣蘇澳鎮,tx,24.48,121.84,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,101300,,,TW-NWT,新北市坪林區,tx,24.86,121.77,,,,,3,tw-ncc-sites,2026-12-28
+tw-s2y01,,,,101300,,,TW-TNN TW-CYI TW-CYQ TW-KHH TW-YUN,臺南市白河區,tx,23.32,120.49,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,101300,,,TW-TTT,臺東縣太麻里鄉,tx,22.68,121.03,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,101300,,,TW-HUA TW-ILA TW-NWT TW-TTT,花蓮市府前路21之,tx,23.99,121.62,,,,,3,tw-ncc-sites,2026-12-28
+tw-r8dwt,,,,101500,,,TW-MIA,苗栗縣三義鄉,tx,24.39,120.75,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,101700,,,TW-TPE,臺北市北投區,tx,25.17,121.56,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,101700,,,TW-KHH,高雄市鼓山區,tx,22.64,120.26,,,,,3,tw-ncc-sites,2026-12-28
+tw-ndm8c,,,,102100,,,TW-ILA,宜蘭縣壯圍鄉,tx,24.73,121.8,,,,,3,tw-ncc-sites,2026-12-28
+tw-ndm8c,,,,102100,,,TW-CHA,彰化縣芬園鄉,tx,23.96,120.63,,,,,3,tw-ncc-sites,2026-12-28
+tw-ndm8c,,,,102100,,,TW-TTT,臺東縣太麻里鄉,tx,22.68,121.03,,,,,3,tw-ncc-sites,2026-12-28
+tw-ndm8c,,,,102100,,,TW-HUA,花蓮縣壽豐鄉,tx,23.88,121.58,,,,,3,tw-ncc-sites,2026-12-28
+tw-h41r0,,,,102300,,,TW-MIA,苗栗縣獅潭鄉,tx,24.54,120.94,,,,,3,tw-ncc-sites,2026-12-28
+tw-mgsp5,,,,102500,,,TW-TPE TW-KEE TW-NWT TW-TAO,臺北市北投區,tx,25.19,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-29558,,,,102500,,,TW-TNN TW-KHH,臺南市東區,tx,22.99,120.23,,,,,3,tw-ncc-sites,2026-12-28
+tw-r8dwt,,,,102900,,,TW-ILA,宜蘭縣蘇澳鎮,tx,24.6,121.85,,,,,3,tw-ncc-sites,2026-12-28
+tw-9w09v,,,,102900,,,TW-TTT,臺東縣卑南鄉,tx,22.82,121.1,,,,,3,tw-ncc-sites,2026-12-28
+tw-9w09v,,,,102900,,,TW-TTT,臺東縣成功鎮,tx,23.12,121.4,,,,,3,tw-ncc-sites,2026-12-28
+tw-ndm8c,,,,102900,,,TW-MIA TW-HSQ TW-HSZ TW-TXG,苗栗縣三義鄉,tx,24.39,120.75,,,,,3,tw-ncc-sites,2026-12-28
+tw-ndm8c,,,,103100,,,TW-TNN TW-CHA TW-CYI TW-CYQ TW-KHH TW-YUN,臺南市白河區,tx,23.33,120.49,,,,,3,tw-ncc-sites,2026-12-28
+tw-ndm8c,,,,103300,,,TW-TPE,臺北市陽明山竹子山,tx,25.19,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-ndm8c,,,,103300,,,TW-HUA,花蓮縣玉里鎮,tx,23.39,121.33,,,,,3,tw-ncc-sites,2026-12-28
+tw-ndm8c,,,,103300,,,TW-KHH,高雄市萬壽山,tx,22.64,120.26,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,103500,,,TW-ILA,宜蘭縣南澳鄉,tx,24.46,121.79,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,103500,,,TW-ILA,宜蘭縣蘇澳鎮,tx,24.61,121.86,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,103500,,,TW-CHA TW-ILA TW-NAN TW-TXG TW-YUN,彰化市虎崗路5-1,tx,24.06,120.57,,,,,3,tw-ncc-sites,2026-12-28
+tw-9w09v,,,,103700,,,TW-HUA,花蓮市民孝里東興路,tx,24.01,121.63,,,,,3,tw-ncc-sites,2026-12-28
+tw-kgmwr,,,,103900,,,TW-MIA TW-HSQ,苗栗縣造橋鄉,tx,24.63,120.85,,,,,3,tw-ncc-sites,2026-12-28
+tw-wyx29,,,,103900,,,TW-KHH TW-PIF,高雄市苓雅區,tx,22.61,120.3,,,,,3,tw-ncc-sites,2026-12-28
+tw-ja4tr,,,,104100,,,TW-TPE TW-NWT TW-TAO,臺北市北投區,tx,25.19,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-8zexv,,,,104300,,,TW-TAO,桃園市龍潭區,tx,24.87,121.18,,,,,3,tw-ncc-sites,2026-12-28
+tw-r8dwt,,,,104300,,,TW-TNN,臺南市白河區,tx,23.33,120.49,,,,,3,tw-ncc-sites,2026-12-28
+tw-s2y01,,,,104500,,,TW-CHA TW-HSQ TW-HSZ TW-HUA TW-MIA TW-NAN TW-TXG,花蓮市中正路643,tx,23.98,121.61,,,,,3,tw-ncc-sites,2026-12-28
+tw-s2y01,,,,104500,,,TW-MIA,苗栗縣三義火炎山營,tx,24.4,120.74,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,104900,,,TW-CYQ,嘉義縣梅山鄉,tx,23.56,120.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,104900,,,TW-ILA,宜蘭縣南澳鄉,tx,24.46,121.79,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,104900,,,TW-ILA,宜蘭縣蘇澳鎮,tx,24.48,121.84,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,104900,,,TW-PIF,屏東縣恆春鎮,tx,22.02,120.7,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,104900,,,TW-NWT,新北市萬里區,tx,25.21,121.7,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,104900,,,TW-NWT,新北市貢寮區,tx,25.02,121.97,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,104900,,,TW-TPE,臺北市北投區,tx,25.18,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,104900,,,TW-KHH,高雄市旗山區,tx,22.81,120.42,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,105100,,,TW-MIA TW-CHA TW-HSQ TW-HSZ TW-NAN TW-TXG,苗栗縣三義鄉,tx,24.4,120.75,,,,,3,tw-ncc-sites,2026-12-28
+tw-ypxn8,,,,105300,,,TW-PEN,澎湖縣馬公市,tx,23.55,119.58,,,,,3,tw-ncc-sites,2026-12-28
+tw-s2y01,,,,105300,,,TW-TTT,臺東市鯉魚山營區,tx,22.75,121.14,,,,,3,tw-ncc-sites,2026-12-28
+tw-s2y01,,,,105300,,,TW-TTT,臺東縣關山鎮,tx,23.1,121.18,,,,,3,tw-ncc-sites,2026-12-28
+tw-yqj5j,,,,105500,,,TW-NAN TW-CHA TW-TXG,南投縣南投市,tx,23.95,120.63,,,,,3,tw-ncc-sites,2026-12-28
+tw-07b73,,,,105500,,,TW-ILA,宜蘭縣員山鄉,tx,24.73,121.68,,,,,3,tw-ncc-sites,2026-12-28
+tw-8frrb,,,,105700,,,TW-CYQ TW-CYI TW-YUN,嘉義縣梅山鄉,tx,23.56,120.59,,,,,3,tw-ncc-sites,2026-12-28
+tw-r8dwt,,,,105700,,,TW-HSQ,新竹縣五峰鄉,tx,24.64,121.1,,,,,3,tw-ncc-sites,2026-12-28
+tw-r8dwt,,,,105700,,,TW-HUA,花蓮縣瑞穗鄉,tx,23.46,121.35,,,,,3,tw-ncc-sites,2026-12-28
+tw-r8dwt,,,,105900,,,TW-NWT,陽明山竹子山華視北部發射台,tx,25.19,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-r8dwt,,,,105900,,,TW-KHH,高雄市田寮區,tx,22.83,120.43,,,,,3,tw-ncc-sites,2026-12-28
+tw-6qq4h,,,,106100,,,TW-TXG TW-CHA TW-NAN,臺中市南屯區,,,,,,,,3,tw-ncc-sites,2026-12-28
+tw-fwjzh,,,,106300,,,TW-KIN,金門縣金湖鎮,tx,24.46,118.41,,,,,3,tw-ncc-sites,2026-12-28
+tw-kv8sw,,,,106300,,,TW-YUN TW-CYQ,雲林縣古坑鄉,tx,23.6,120.61,,,,,3,tw-ncc-sites,2026-12-28
+tw-s2y01,,,,106500,,,TW-ILA,宜蘭縣蘇澳鎮,tx,24.61,121.86,,,,,3,tw-ncc-sites,2026-12-28
+tw-s2y01,,,,106500,,,TW-TPE,臺北市北投區,tx,25.19,121.54,,,,,3,tw-ncc-sites,2026-12-28
+tw-qe8n9,,,,106500,,,TW-TNN,臺南市白河區,tx,23.33,120.49,,,,,3,tw-ncc-sites,2026-12-28
+tw-v3wd3,,,,106500,,,TW-HUA TW-TTT,花蓮縣瑞穗鄉,tx,23.46,121.35,,,,,3,tw-ncc-sites,2026-12-28
+tw-59g3g,,,,106700,,,TW-PIF,wu grbg,tx,22.58,120.65,,,,,3,tw-ncc-sites,2026-12-28
+tw-2d2ng,,,,106900,,,TW-TAO TW-HSQ TW-NWT,桃園市龍潭區,tx,24.87,121.19,,,,,3,tw-ncc-sites,2026-12-28
+tw-r8dwt,,,,106900,,,TW-TTT,臺東縣太麻里鄉,tx,22.68,121.03,,,,,3,tw-ncc-sites,2026-12-28
+tw-r8dwt,,,,106900,,,TW-HUA,花蓮縣壽豐鄉,tx,23.92,121.52,,,,,3,tw-ncc-sites,2026-12-28
+tw-r8dwt,,,,106900,,,TW-MIA,苗栗縣大湖鄉,tx,24.36,120.87,,,,,3,tw-ncc-sites,2026-12-28
+tw-vmzv6,,,,107100,,,TW-CYQ TW-CYI TW-YUN,嘉義縣梅山鄉,tx,23.56,120.59,,,,,3,tw-ncc-sites,2026-12-28
+tw-8ptra,,,,107100,,,TW-NWT TW-KEE TW-TPE,新北市汐止區,tx,25.12,121.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-ndm8c,,,,107300,,,TW-NAN,南投縣埔里鎮,tx,23.97,120.97,,,,,3,tw-ncc-sites,2026-12-28
+tw-0evwh,,,,107300,,,TW-ILA,宜蘭縣員山鄉,tx,24.73,121.67,,,,,3,tw-ncc-sites,2026-12-28
+tw-s2y01,,,,107300,,,TW-KIN,金門縣金沙鎮,tx,24.46,118.41,,,,,3,tw-ncc-sites,2026-12-28
+tw-s2y01,,,,107300,,,TW-KHH,高雄市旗山區,tx,22.83,120.43,,,,,3,tw-ncc-sites,2026-12-28
+tw-a1wfq,,,,107700,,,TW-HUA,燕聲廣播電臺,tx,23.96,121.6,,,,,3,tw-ncc-sites,2026-12-28
+tw-7bqcj,,,,107700,,,TW-TPE TW-NWT TW-TAO,臺北市中正區,tx,25.04,121.53,,,,,3,tw-ncc-sites,2026-12-28
+tw-gw0sh,,,,107700,,,TW-TNN TW-CYI TW-CYQ,臺南市白河區,tx,23.33,120.47,,,,,3,tw-ncc-sites,2026-12-28
+tw-8band,,,,107800,,,TW-TXG TW-CHA TW-MIA TW-NAN TW-YUN,臺中市新社區,tx,24.22,120.78,,,,,3,tw-ncc-sites,2026-12-28

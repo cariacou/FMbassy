@@ -1,0 +1,90 @@
+station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+gb-jvcmv,558,,,GB-BRY,Crystal Palace,tx,51.42,-0.07,3,,,,3,gb-ofcom-tx,2026-12-23
+gb-ah1c9,648,,,GB-SFK,Orfordness-A,tx,52.10,1.57,4,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,693,,,GB-CMA,Barrow,tx,54.13,-3.20,1.58,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,693,,,GB-MRY,Burghead,tx,57.70,-3.47,60,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,693,,,GB-WOR,Droitwich,tx,52.30,-2.11,251,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,693,,,GB-FMO,Enniskillen AM,tx,54.36,-7.64,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,693,,,GB-NFK,Postwick,tx,52.63,1.40,15.8,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,693,,,GB-ABD,Redmoss MF,tx,57.11,-2.10,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,693,,,GB-NBL,Stagshaw,tx,55.03,-2.02,60,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,693,,,GB-DEV,Start Point,tx,50.23,-3.66,158,,,,3,gb-ofcom-tx,2026-12-23
+gb-60ev0,810,,,GB-MRY,Burghead,tx,57.70,-3.47,162,,,,3,gb-ofcom-tx,2026-12-23
+gb-60ev0,810,,,GB-FAL,Westerglen,tx,55.97,-3.82,162,,,,3,gb-ofcom-tx,2026-12-23
+gb-bzhw5,828,,,GB-STS,Sedgley,tx,52.54,-2.14,0.2,,,,3,gb-ofcom-tx,2026-12-23
+gb-bzhw5,837,,,GB-LCE,Freemens Common,tx,52.62,-1.13,0.7,,,,3,gb-ofcom-tx,2026-12-23
+gb-c0c8n,873,,,GB-NFK,West Lynn,tx,52.74,0.39,0.38,,,,3,gb-ofcom-tx,2026-12-23
+gb-hwr1p,882,,,GB-SOM,Washford,tx,51.16,-3.35,12,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,909,,,GB-HRT,Brookmans Park,tx,51.73,-0.18,229,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,909,,,GB-NSM,Clevedon,tx,51.42,-2.86,79,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,909,,,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.004,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,909,,,GB-HAM,Fareham,tx,50.85,-1.23,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,909,,,GB-BCP,Fern Barrow,tx,50.73,-1.90,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,909,,,GB-LBC,Lisnagarvey,tx,54.49,-6.06,10,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,909,,,GB-DRS,Londonderry MF,tx,55.00,-7.37,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,909,,,GB-KIR,Moorside Edge,tx,53.64,-1.89,502,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,909,,,GB-FAL,Westerglen,tx,55.97,-3.82,79,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,909,,,GB-CMA,Whitehaven MF,tx,54.54,-3.59,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-gd9jn,936,,,GB-NYK,Hawes MF,tx,54.31,-2.19,0.15,,,,3,gb-ofcom-tx,2026-12-23
+gb-ne0r1,945,,,GB-KEN,Kent and Canterbury Hospital,tx,51.27,1.09,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-yz04w,963,,,GB-ESS,Bakers Wood,tx,51.71,0.40,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-am0sp,963,,,GB-LAN,Haslingden,tx,53.71,-2.31,0.2,,,,3,gb-ofcom-tx,2026-12-23
+gb-yz04w,972,,,GB-EAL,Glade Lane,tx,51.50,-0.36,1.6,,,,3,gb-ofcom-tx,2026-12-23
+gb-ec04x,990,,,GB-GWN,Tywyn,tx,52.58,-4.10,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-s59e4,1035,,,GB-EAL,Glade Lane,tx,51.50,-0.36,2.5,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,1053,,,GB-WOR,Droitwich,tx,52.30,-2.11,500,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,1053,,,GB-NFK,Postwick,tx,52.63,1.40,18,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,1071,,,GB-GAT,Wrekenton,tx,54.93,-1.57,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,1089,,,GB-HRT,Brookmans Park,tx,51.73,-0.18,400,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,1089,,,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.004,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,1089,,,GB-KIR,Moorside Edge,tx,53.64,-1.89,400,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,1089,,,GB-SOM,Washford,tx,51.16,-3.35,80,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,1089,,,GB-FAL,Westerglen,tx,55.97,-3.82,125,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,1107,,,GB-LIN,Boston MF,tx,52.99,-0.12,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,1107,,,GB-HAM,Fareham,tx,50.85,-1.23,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-4x1cb,1107,,,GB-WRL,Wallasey,tx,53.43,-3.05,0.5,,,,3,gb-ofcom-tx,2026-12-23
+gb-v3k0s,1116,,,GB-DBY,Burnaston,tx,52.88,-1.56,1.26,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1134,,,GB-WAR,Bramcote Barracks,tx,52.49,-1.40,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1134,,,GB-WIL,Bulford Camp,tx,51.19,-1.72,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1134,,,GB-OXF,Dalton Barracks,tx,51.69,-1.30,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1134,,,GB-BRC,Sandhurst,tx,51.35,-0.81,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1134,,,GB-NYK,Vimy Barracks,tx,54.36,-1.72,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-9tm7c,1260,,,GB-LCE,Freemens Common,tx,52.62,-1.13,0.29,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1278,,,GB-HAM,Aldershot Garrison - St Omer Barracks,tx,51.26,-0.74,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1278,,,GB-STS,Beaconside Stafford,tx,52.82,-2.09,0.004,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1278,,,GB-WIL,Swinton Barracks,tx,51.24,-1.63,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-4ffwp,1287,,,GB-NTT,Annesley - Acacia Centre,tx,53.08,-1.25,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-hjgh8,1287,,,GB-DOR,Bovington Camp,tx,50.70,-2.24,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1287,,,GB-POW,Brecon Barracks,tx,51.95,-3.39,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1287,,,GB-MDW,Brompton Barracks,tx,51.39,0.53,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1287,,,GB-WIL,Buckley Barracks,tx,51.53,-2.13,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1287,,,GB-GLS,Imjin Barracks,tx,51.89,-2.20,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1287,,,GB-KEN,Sir John Moore Bks,tx,51.08,1.13,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-xfkh0,1287,,,GB-WIL,Warminster - BFBS Community Centre,tx,51.21,-2.17,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-vmx3e,1296,,,GB-WAR,Langley Mill B,tx,52.57,-1.76,10,,,,3,gb-ofcom-tx,2026-12-23
+gb-hhyqv,1305,,,GB-ESS,Chingford,tx,51.65,-0.01,0.5,,,,3,gb-ofcom-tx,2026-12-23
+gb-hhyqv,1305,,,GB-SRY,North Looe,tx,51.34,-0.24,0.5,,,,3,gb-ofcom-tx,2026-12-23
+gb-6xbhj,1323,,,GB-LDS,Leeds - Potternewton Lane,tx,53.83,-1.55,0.05,,,,3,gb-ofcom-tx,2026-12-23
+gb-mdfkx,1350,,,GB-OLD,Oldham - Hospital,tx,53.55,-2.12,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-fvswd,1350,,,GB-WSX,Princess Royal Hospital,tx,50.99,-0.09,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-z798c,1350,,,GB-SRY,University of Surrey,tx,51.24,-0.59,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-jesn9,1368,,,,Foxdale MF,tx,54.17,-4.60,20,,,,3,gb-ofcom-tx,2026-12-23
+gb-am0sp,1377,,,GB-TAM,Ashton Moss C,tx,53.49,-2.12,0.08,,,,3,gb-ofcom-tx,2026-12-23
+gb-pnf9j,1386,,,GB-WRL,Clatterbridge Hospital,tx,53.33,-3.03,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-r0kzz,1386,,,GB-WAR,George Eliot Hospital,tx,52.51,-1.47,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-n8ped,1386,,,GB-SWA,Mynydd-bach-y-glo,tx,51.61,-3.99,0.002,,,,3,gb-ofcom-tx,2026-12-23
+gb-wjj1j,1413,,,GB-GLS,Berkeley Heath,tx,51.69,-2.42,0.2,,,,3,gb-ofcom-tx,2026-12-23
+gb-4t2qp,1413,,,GB-BRD,Bradford - St Barnabas Church,tx,53.82,-1.78,0.04,,,,3,gb-ofcom-tx,2026-12-23
+gb-hhyqv,1413,,,GB-THR,Dartford Marshes,tx,51.47,0.24,0.5,,,,3,gb-ofcom-tx,2026-12-23
+gb-hhyqv,1413,,,GB-HIL,Heathrow,tx,51.48,-0.45,0.5,,,,3,gb-ofcom-tx,2026-12-23
+gb-pnw6v,1431,,,GB-SRY,East Surrey Hospital,tx,51.22,-0.16,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-wxr0w,1431,,,GB-WSX,St Richard's Hospital,tx,50.85,-0.77,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-bzhw5,1449,,,GB-PTE,Gunthorpe,tx,52.62,-0.25,0.15,,,,3,gb-ofcom-tx,2026-12-23
+gb-d478v,1458,,,GB-HRT,Brookmans Park,tx,51.73,-0.18,125,,,,3,gb-ofcom-tx,2026-12-23
+gb-bzhw5,1458,,,GB-WAR,Langley Mill,tx,52.57,-1.76,28,,,,3,gb-ofcom-tx,2026-12-23
+gb-m98b4,1521,,,GB-WAR,Ryton on Dunsmore,tx,52.36,-1.43,0.1,,,,3,gb-ofcom-tx,2026-12-23
+gb-40amk,1557,,,GB-HAM,Outreach Gold,tx,51.00,-1.39,0.001,,,,3,gb-ofcom-tx,2026-12-23
+gb-hhyqv,1566,,,GB-SRY,Peasmarsh,tx,51.20,-0.59,0.8,,,,3,gb-ofcom-tx,2026-12-23
+gb-spb9r,1566,,,GB-SOM,Taunton MF,tx,51.02,-3.09,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-htegk,1575,,,GB-LCE,Leicester - SIR Fabrics,tx,52.63,-1.11,0.004,,,,3,gb-ofcom-tx,2026-12-23
+gb-efd2k,1575,,,GB-ESS,Radio Mi Amigo,tx,51.95,1.29,0.001,,,,3,gb-ofcom-tx,2026-12-23

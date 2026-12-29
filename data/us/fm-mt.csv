@@ -1,0 +1,381 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-sv8r0,,,,88100,KGFJ,172645,US-MT,Belt,tx,47.16,-111.01,0.73,,,,3,us-fcc-lms,2026-12-28
+us-5h7xe,,,,88100,KOFK-FM,172286,US-MT,Bozeman,tx,45.64,-111.27,0.5,,,,3,us-fcc-lms,2026-12-28
+us-jpxcq,,,,88100,KFGL,767055,US-MT,Butte,tx,45.95,-112.51,2,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88100,K201FG,92314,US-MT,Culbertson,tx,48.20,-104.53,0.075,,,,3,us-fcc-lms,2026-12-28
+us-hkx0y,,,,88100,KGVA,22805,US-MT,Fort Belknap Agency,tx,48.19,-108.71,95,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88100,K201IN,78524,US-MT,Hamilton,tx,46.27,-114.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88100,K201EY,91808,US-MT,Kalispell,tx,48.18,-114.35,0.034,,,,3,us-fcc-lms,2026-12-28
+us-pxp3n,,,,88100,KXEM,176691,US-MT,Roundup,tx,46.25,-108.48,3.5,,,,3,us-fcc-lms,2026-12-28
+us-k6sfx,,,,88100,KIYO,763578,US-MT,St. Mary,tx,48.67,-113.39,0.75,,,,3,us-fcc-lms,2026-12-28
+us-9kaqr,,,,88100,KTFZ,763553,US-MT,Thompson Falls,tx,47.54,-115.32,0.545,,,,3,us-fcc-lms,2026-12-28
+us-2bs0m,,,,88300,K202ET,93794,US-MT,Billings,tx,45.76,-108.45,0.075,,,,3,us-fcc-lms,2026-12-28
+us-z06zv,,,,88300,KEUR-LP,134900,US-MT,Eureka,tx,48.91,-115.08,0.01,,,,3,us-fcc-lms,2026-12-28
+us-7566g,,,,88300,KQQM,176165,US-MT,Miles City,tx,46.41,-105.66,4,,,,3,us-fcc-lms,2026-12-28
+us-xhk3n,,,,88300,KJCG,87476,US-MT,Missoula,tx,46.80,-113.97,1,,,,3,us-fcc-lms,2026-12-28
+us-f0kdk,,,,88300,KYPY,763116,US-MT,West Yellowstone,tx,44.75,-111.20,0.46,,,,3,us-fcc-lms,2026-12-28
+us-6q8z5,,,,88300,KYPW,172712,US-MT,Wolf Point,tx,48.04,-105.52,0.73,,,,3,us-fcc-lms,2026-12-28
+us-d89nx,,,,88500,K203AF,18320,US-MT,Colstrip,tx,45.84,-106.91,0.082,,,,3,us-fcc-lms,2026-12-28
+us-d89nx,,,,88500,K203AI,18321,US-MT,Columbus,tx,45.62,-109.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0nd13,,,,88500,K203AS,15868,US-MT,Glendive,tx,47.10,-104.70,0.121,,,,3,us-fcc-lms,2026-12-28
+us-w4wst,,,,88500,KNPC,177237,US-MT,Hardin,tx,45.83,-107.84,1.7,,,,3,us-fcc-lms,2026-12-28
+us-ednpg,,,,88500,KYPH,174030,US-MT,Helena,tx,46.75,-112.33,5.2,,,,3,us-fcc-lms,2026-12-28
+us-d89nx,,,,88500,K203AE,18316,US-MT,Lewistown,tx,47.18,-109.53,0.084,,,,3,us-fcc-lms,2026-12-28
+us-gjbqq,,,,88500,KHEW,173443,US-MT,Rocky Boy's Reserv.,tx,48.18,-109.69,16,,,,3,us-fcc-lms,2026-12-28
+us-nsayk,,,,88700,KUDI,176530,US-MT,Choteau,tx,47.76,-112.16,0.33,,,,3,us-fcc-lms,2026-12-28
+us-s14x3,,,,88700,KLKM,89617,US-MT,Kalispell,tx,48.01,-114.37,3.3,,,,3,us-fcc-lms,2026-12-28
+us-pke7y,,,,88700,K204GR,18322,US-MT,Livingston,tx,45.64,-111.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b639d,,,,88700,K204GL,85899,US-MT,Seeley Lake,tx,47.16,-113.53,0.075,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,88700,K201CO,27121,US-MT,Shelby,tx,48.50,-111.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bpp6y,,,,88700,KXEH,176603,US-MT,Victor,tx,46.23,-114.24,1.2,,,,3,us-fcc-lms,2026-12-28
+us-kktxf,,,,88900,KUFB,766229,US-MT,Browning,tx,48.71,-113.10,0.7,,,,3,us-fcc-lms,2026-12-28
+us-xkhzq,,,,88900,KFRD,94237,US-MT,Butte,tx,46.01,-112.44,2.8,,,,3,us-fcc-lms,2026-12-28
+us-b639d,,,,88900,KGFC,27118,US-MT,Great Falls,tx,47.46,-111.36,6,,,,3,us-fcc-lms,2026-12-28
+us-wmzq9,,,,88900,KJCB,93512,US-MT,Lockwood,tx,45.76,-108.45,1,,,,3,us-fcc-lms,2026-12-28
+us-0nd13,,,,89100,K206BN,43575,US-MT,Ashland,tx,45.60,-105.94,0.222,,,,3,us-fcc-lms,2026-12-28
+us-ekbdg,,,,89100,KGLZ,173818,US-MT,East Helena,tx,46.82,-111.70,0.14,,,,3,us-fcc-lms,2026-12-28
+us-gyeq5,,,,89100,KUFM,69239,US-MT,Missoula,tx,47.03,-113.99,14.5,,,,3,us-fcc-lms,2026-12-28
+us-ps9z2,,,,89100,KTBP,768552,US-MT,Poplar,tx,48.11,-105.19,6,,,,3,us-fcc-lms,2026-12-28
+us-d89nx,,,,89100,K206BA,18318,US-MT,Red Lodge,tx,45.12,-109.27,0.051,,,,3,us-fcc-lms,2026-12-28
+us-h478q,,,,89300,KYPB,174918,US-MT,Big Timber,tx,45.75,-109.96,0.5,,,,3,us-fcc-lms,2026-12-28
+us-zg4gw,,,,89300,KLMT,89849,US-MT,Billings,tx,45.76,-108.46,1.5,,,,3,us-fcc-lms,2026-12-28
+us-z5hrf,,,,89300,KLBZ,94232,US-MT,Bozeman,tx,45.96,-111.37,7,,,,3,us-fcc-lms,2026-12-28
+us-cwd4c,,,,89300,KHSI,766710,US-MT,Conrad,tx,48.13,-111.92,2,,,,3,us-fcc-lms,2026-12-28
+us-d89nx,,,,89300,K205BZ,18333,US-MT,Cut Bank,tx,48.63,-112.32,0.023,,,,3,us-fcc-lms,2026-12-28
+us-5t6t1,,,,89300,KWEH-LP,779429,US-MT,Glendive,tx,47.12,-104.70,0.1,,,,3,us-fcc-lms,2026-12-28
+us-k4d0y,,,,89300,KNPH,175302,US-MT,Havre,tx,48.55,-109.68,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89300,K207FO,93836,US-MT,Whitefish,tx,48.51,-114.35,0.01,,,,3,us-fcc-lms,2026-12-28
+us-g14v9,,,,89500,K208DJ,84903,US-MT,Great Falls,tx,47.54,-111.29,0.07,,,,3,us-fcc-lms,2026-12-28
+us-jjjkm,,,,89500,K208BX,4288,US-MT,"Livingston, Etc.",tx,45.60,-110.55,0.042,,,,3,us-fcc-lms,2026-12-28
+us-b639d,,,,89500,K208EF,106684,US-MT,Missoula,tx,46.88,-113.99,0.099,,,,3,us-fcc-lms,2026-12-28
+us-z4whc,,,,89500,KPJH,173197,US-MT,Polson,tx,47.77,-114.27,0.13,,,,3,us-fcc-lms,2026-12-28
+us-p810n,,,,89500,KYPF,172585,US-MT,Stanford,tx,47.18,-109.54,4,,,,3,us-fcc-lms,2026-12-28
+us-3gfhp,,,,89700,KBWG,763408,US-MT,Browning,tx,48.71,-113.10,1.25,,,,3,us-fcc-lms,2026-12-28
+us-pj1rj,,,,89700,KEUK,763129,US-MT,Eureka,tx,48.91,-115.01,0.9,,,,3,us-fcc-lms,2026-12-28
+us-r1yj4,,,,89700,KBIL,91510,US-MT,Park City,tx,45.76,-108.45,4.1,,,,3,us-fcc-lms,2026-12-28
+us-1xbpc,,,,89700,KUMS,764912,US-MT,White Sulphur Springs,tx,46.46,-110.86,0.15,,,,3,us-fcc-lms,2026-12-28
+us-r2prv,,,,89700,KQLR,94233,US-MT,Whitehall,tx,46.01,-112.44,1.45,,,,3,us-fcc-lms,2026-12-28
+us-ggez1,,,,89900,KYPC,172568,US-MT,Colstrip,tx,45.84,-106.91,3.5,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89900,K215CW,92312,US-MT,Glendive,tx,47.05,-104.68,0.05,,,,3,us-fcc-lms,2026-12-28
+us-480q6,,,,89900,KGPR,24955,US-MT,Great Falls,tx,47.54,-111.29,9.5,,,,3,us-fcc-lms,2026-12-28
+us-d6e6d,,,,89900,KYPM,172578,US-MT,Livingston,tx,45.60,-110.55,1.9,,,,3,us-fcc-lms,2026-12-28
+us-8jghf,,,,89900,KBGA,78334,US-MT,Missoula,tx,46.88,-113.99,1,,,,3,us-fcc-lms,2026-12-28
+us-mmcn4,,,,90100,KBLW,89078,US-MT,Billings,tx,45.76,-108.45,1.6,,,,3,us-fcc-lms,2026-12-28
+us-gdz8x,,,,90100,KNMC,49580,US-MT,Havre,tx,48.54,-109.69,0.38,,,,3,us-fcc-lms,2026-12-28
+us-wvcst,,,,90100,KHLV,94234,US-MT,Helena,tx,46.77,-112.02,3.5,,,,3,us-fcc-lms,2026-12-28
+us-p3yhh,,,,90100,KUKL,66627,US-MT,Kalispell,tx,48.51,-114.35,1.83,,,,3,us-fcc-lms,2026-12-28
+us-e0a7m,,,,90100,K211AB,35411,US-MT,Libby,tx,48.37,-115.46,0.051,,,,3,us-fcc-lms,2026-12-28
+us-5wj3g,,,,90100,KPHB,763729,US-MT,Philipsburg,tx,46.26,-113.25,0.19,,,,3,us-fcc-lms,2026-12-28
+us-gecdb,,,,90300,KJFT,93587,US-MT,Arlee,tx,47.02,-114.01,0.4,,,,3,us-fcc-lms,2026-12-28
+us-6msne,,,,90300,KZBN,136698,US-MT,Bozeman,tx,45.63,-110.96,12.5,,,,3,us-fcc-lms,2026-12-28
+us-rszk0,,,,90300,KMGT,175687,US-MT,Circle,tx,47.42,-105.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b639d,,,,90300,K212DT,93290,US-MT,Dillon,tx,45.24,-112.67,0.115,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,90300,K212FO,85870,US-MT,Great Falls,tx,47.54,-111.26,0.04,,,,3,us-fcc-lms,2026-12-28
+us-qxb46,,,,90300,KWRR,763582,US-MT,Heart Butte,tx,48.30,-112.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-re67z,,,,90300,K212FU,141964,US-MT,Lewistown,tx,47.08,-109.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-d89nx,,,,90300,K212BC,18325,US-MT,Shelby,tx,48.51,-111.83,0.046,,,,3,us-fcc-lms,2026-12-28
+us-e0a7m,,,,90300,K212AO,69696,US-MT,Thompson Falls,tx,47.54,-115.32,0.127,,,,3,us-fcc-lms,2026-12-28
+us-jjjkm,,,,90500,K213AU,64316,US-MT,Big Timber,tx,45.89,-109.85,0.012,,,,3,us-fcc-lms,2026-12-28
+us-na2p2,,,,90500,KJLF,93010,US-MT,Butte,tx,46.01,-112.44,1,,,,3,us-fcc-lms,2026-12-28
+us-x4jqh,,,,90500,KMTJ,175678,US-MT,Columbus,tx,45.19,-109.34,1,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,90500,K213DF,86636,US-MT,Kalispell,tx,48.18,-114.35,0.003,,,,3,us-fcc-lms,2026-12-28
+us-gb3v4,,,,90500,KUFL,173730,US-MT,Libby,tx,48.38,-115.56,1,,,,3,us-fcc-lms,2026-12-28
+us-e85vz,,,,90700,KIPP,763579,US-MT,East Glacier Park Village,tx,48.48,-113.19,0.1,,,,3,us-fcc-lms,2026-12-28
+us-y6edr,,,,90700,KGFA,86661,US-MT,Great Falls,tx,47.53,-111.28,2.3,,,,3,us-fcc-lms,2026-12-28
+us-zxmsm,,,,90700,KMZO,92534,US-MT,Hamilton,tx,46.23,-114.23,5,,,,3,us-fcc-lms,2026-12-28
+us-zjxh9,,,,90700,KEOP,763581,US-MT,Little Browning,tx,48.63,-112.35,0.1,,,,3,us-fcc-lms,2026-12-28
+us-0nd13,,,,90700,KYPR,42382,US-MT,Miles City,tx,46.39,-105.76,0.5,,,,3,us-fcc-lms,2026-12-28
+us-wcfkc,,,,90700,KMBM,170901,US-MT,Polson,tx,47.68,-114.14,1.95,,,,3,us-fcc-lms,2026-12-28
+us-4gf85,,,,90700,KPWY,177038,US-MT,West Yellowstone,tx,44.56,-111.44,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6apv2,,,,90900,KLRV,91499,US-MT,Billings,tx,45.77,-108.46,7.5,,,,3,us-fcc-lms,2026-12-28
+us-a2190,,,,90900,KUMD,767108,US-MT,Deer Lodge,tx,46.51,-112.67,0.65,,,,3,us-fcc-lms,2026-12-28
+us-bsyd6,,,,90900,KDWG,93389,US-MT,Dillon,tx,45.21,-112.64,0.85,,,,3,us-fcc-lms,2026-12-28
+us-n5pks,,,,90900,KSPL,5185,US-MT,Kalispell,tx,48.51,-114.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,90900,K215FG,27122,US-MT,Lustre,tx,48.41,-105.89,0.215,,,,3,us-fcc-lms,2026-12-28
+us-sbytj,,,,90900,KGCM,122022,US-MT,Three Forks,tx,45.96,-111.37,5.5,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,91100,K216DS,88250,US-MT,Browning,tx,48.71,-113.10,0.01,,,,3,us-fcc-lms,2026-12-28
+us-36sgs,,,,91100,K216CH,18315,US-MT,Emigrant,tx,45.60,-110.55,0.052,,,,3,us-fcc-lms,2026-12-28
+us-d89nx,,,,91100,K216DC,43573,US-MT,Forsyth,tx,46.26,-106.67,0.05,,,,3,us-fcc-lms,2026-12-28
+us-wre47,,,,91100,KODH-LP,195668,US-MT,Garryowen,tx,45.60,-107.47,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wkyd1,,,,91100,K216GT,20825,US-MT,Great Falls,tx,47.46,-111.36,0.015,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91100,K216GJ,78527,US-MT,Helena,tx,46.77,-112.02,0.022,,,,3,us-fcc-lms,2026-12-28
+us-j9fb6,,,,91100,KLEU,92240,US-MT,Lewistown,tx,47.18,-109.54,4,,,,3,us-fcc-lms,2026-12-28
+us-ryfcf,,,,91100,KMZL,78721,US-MT,Missoula,tx,46.80,-113.97,2.2,,,,3,us-fcc-lms,2026-12-28
+us-fwhte,,,,91300,KXEB,768279,US-MT,Big Timber,tx,45.75,-109.96,0.48,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91300,K217EM,93793,US-MT,Billings,tx,45.76,-108.45,0.075,,,,3,us-fcc-lms,2026-12-28
+us-khrx1,,,,91300,KAPC,66630,US-MT,Butte,tx,46.01,-112.44,9,,,,3,us-fcc-lms,2026-12-28
+us-d89nx,,,,91300,K217FH,92690,US-MT,Conrad,tx,48.17,-112.07,0.092,,,,3,us-fcc-lms,2026-12-28
+us-y3tb4,,,,91300,KFLF,173303,US-MT,Somers,tx,48.09,-114.27,0.032,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91500,K218DN,88253,US-MT,Bozeman,tx,45.64,-111.27,0.028,,,,3,us-fcc-lms,2026-12-28
+us-b639d,,,,91500,K218CN,87501,US-MT,Choteau,tx,47.76,-112.16,0.005,,,,3,us-fcc-lms,2026-12-28
+us-n0191,,,,91500,K218BT,20546,US-MT,Darby,tx,46.03,-114.18,0.009,,,,3,us-fcc-lms,2026-12-28
+us-qak5s,,,,91500,KWPA,768273,US-MT,Glasgow,tx,48.09,-106.62,0.9,,,,3,us-fcc-lms,2026-12-28
+us-47f28,,,,91500,KAFH,88805,US-MT,Great Falls,tx,47.53,-111.28,1,,,,3,us-fcc-lms,2026-12-28
+us-2ky23,,,,91500,KNPM,175930,US-MT,Miles City,tx,46.39,-105.76,0.1,,,,3,us-fcc-lms,2026-12-28
+us-t36qm,,,,91500,KPLG,85426,US-MT,Plains,tx,47.37,-114.86,1.8,,,,3,us-fcc-lms,2026-12-28
+us-gj8rs,,,,91500,K218AI,68954,US-MT,Rattlesnake Valley,tx,46.86,-113.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-d89nx,,,,91700,KEMC,43571,US-MT,Billings,tx,45.66,-108.57,100,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,91700,K219KM,91516,US-MT,Butte,tx,46.01,-112.53,0.02,,,,3,us-fcc-lms,2026-12-28
+us-wpf1f,,,,91700,KUMW,763853,US-MT,Dillon,tx,45.21,-112.64,1,,,,3,us-fcc-lms,2026-12-28
+us-d89nx,,,,91700,K219FF,122867,US-MT,Havre,tx,48.55,-109.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h91rt,,,,91700,KUHM,66628,US-MT,Helena,tx,46.77,-112.02,0.91,,,,3,us-fcc-lms,2026-12-28
+us-rkf2w,,,,91700,KNPS,175940,US-MT,Scobey,tx,48.80,-105.35,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gyeq5,,,,91700,K219BN,69227,US-MT,Whitefish,tx,48.18,-114.35,0.07,,,,3,us-fcc-lms,2026-12-28
+us-jjjkm,,,,91900,K220KD,153084,US-MT,Big Sky,tx,45.27,-111.39,0.01,,,,3,us-fcc-lms,2026-12-28
+us-jjjkm,,,,91900,KGLT,6085,US-MT,Bozeman,tx,45.96,-111.37,12,,,,3,us-fcc-lms,2026-12-28
+us-0nd13,,,,91900,K220FL,43574,US-MT,Broadus,tx,45.41,-105.36,0.113,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,91900,K220FH,83139,US-MT,Deer Lodge,tx,46.51,-112.67,0.035,,,,3,us-fcc-lms,2026-12-28
+us-d89nx,,,,91900,K220DN,18312,US-MT,Glasgow,tx,48.21,-106.63,0.023,,,,3,us-fcc-lms,2026-12-28
+us-38v81,,,,91900,KGLE-FM,767338,US-MT,Glendive,tx,47.08,-104.80,5,,,,3,us-fcc-lms,2026-12-28
+us-qsc32,,,,91900,KUFN,66629,US-MT,Hamilton,tx,46.23,-114.23,0.9,,,,3,us-fcc-lms,2026-12-28
+us-hy3ge,,,,91900,KKCP,768272,US-MT,Jordan,tx,47.50,-106.94,5,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,91900,K220JX,91843,US-MT,Missoula,tx,46.88,-113.99,0.099,,,,3,us-fcc-lms,2026-12-28
+us-b639d,,,,91900,K220ED,65998,US-MT,Philipsburg,tx,46.34,-113.30,0.05,,,,3,us-fcc-lms,2026-12-28
+us-qg5g6,,,,91900,K220FE,53337,US-MT,Plentywood,tx,48.77,-104.56,0.008,,,,3,us-fcc-lms,2026-12-28
+us-0nd13,,,,91900,K220DF,15867,US-MT,"Terry, Etc.",tx,46.92,-105.16,0.098,,,,3,us-fcc-lms,2026-12-28
+us-62ct9,,,,91900,K220GV,89945,US-MT,West Yellowstone,tx,44.75,-111.20,0.17,,,,3,us-fcc-lms,2026-12-28
+us-0xdx2,,,,92300,KYUS-FM,42380,US-MT,Miles City,tx,46.40,-105.65,100,,,,3,us-fcc-lms,2026-12-28
+us-g7mvq,,,,92300,KKMT,2205,US-MT,Ronan,tx,47.77,-114.27,60,,,,3,us-fcc-lms,2026-12-28
+us-7t2tk,,,,92500,KAAR,63877,US-MT,Butte,tx,46.01,-112.44,4.5,,,,3,us-fcc-lms,2026-12-28
+us-qqs9s,,,,92500,KPQX,49261,US-MT,Havre,tx,48.18,-109.68,100,,,,3,us-fcc-lms,2026-12-28
+us-8a3cj,,,,92500,KBXI,10336,US-MT,Park City,tx,45.76,-108.45,100,,,,3,us-fcc-lms,2026-12-28
+us-canh5,,,,92700,KMEA-LP,135715,US-MT,Bozeman,tx,45.63,-110.96,0.1,,,,3,us-fcc-lms,2026-12-28
+us-dem97,,,,92700,K224DV,91451,US-MT,Kalispell,tx,48.07,-114.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gz5nj,,,,92700,K224AA,63881,US-MT,Missoula,tx,46.80,-113.97,0.099,,,,3,us-fcc-lms,2026-12-28
+us-5e40t,,,,92700,KVCK-FM,73384,US-MT,Wolf Point,tx,48.19,-105.67,11.5,,,,3,us-fcc-lms,2026-12-28
+us-3rgk2,,,,92900,KLFM,56665,US-MT,Great Falls,tx,47.53,-111.28,100,,,,3,us-fcc-lms,2026-12-28
+us-qrdtg,,,,92900,K225DA,202218,US-MT,Townsend,tx,46.32,-111.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qrdtg,,,,93100,K226BI,142911,US-MT,Helena,tx,46.77,-112.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cms0x,,,,93100,KHRU-LP,196175,US-MT,Libby,tx,48.40,-115.53,0.1,,,,3,us-fcc-lms,2026-12-28
+us-2qfd2,,,,93100,KPWS-LP,195503,US-MT,Manhattan,tx,45.86,-111.33,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rm8vg,,,,93100,KGCX,84342,US-MT,Sidney,tx,47.86,-103.96,100,,,,3,us-fcc-lms,2026-12-28
+us-r8j8a,,,,93300,KURL,63880,US-MT,Billings,tx,45.76,-108.45,50,,,,3,us-fcc-lms,2026-12-28
+us-b20dg,,,,93300,KGGL,63874,US-MT,Missoula,tx,47.04,-113.98,2.5,,,,3,us-fcc-lms,2026-12-28
+us-s9qds,,,,93300,K227BM,142893,US-MT,Sheridan,tx,45.51,-112.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-39khx,,,,93500,KZXT,164302,US-MT,Eureka,tx,48.90,-115.02,2,,,,3,us-fcc-lms,2026-12-28
+us-m6jvg,,,,93500,KLAN,70633,US-MT,Glasgow,tx,48.10,-106.62,6,,,,3,us-fcc-lms,2026-12-28
+us-t9ext,,,,93500,K228FM,148354,US-MT,Whitefish,tx,48.51,-114.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7efw1,,,,93700,KTZZ-FM1,92278,US-MT,Black Eagle,tx,47.54,-111.28,20,,,,3,us-fcc-lms,2026-12-28
+us-8z52y,,,,93700,KOBB-FM,16776,US-MT,Bozeman,tx,45.69,-110.98,51,,,,3,us-fcc-lms,2026-12-28
+us-rpasa,,,,93700,K229BU,57331,US-MT,Missoula,tx,47.02,-114.01,0.18,,,,3,us-fcc-lms,2026-12-28
+us-bh5s0,,,,93900,K230BC,83035,US-MT,Ronan,tx,47.77,-114.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7hjcx,,,,94100,KRKX,63870,US-MT,Billings,tx,45.78,-108.51,100,,,,3,us-fcc-lms,2026-12-28
+us-tqeva,,,,94100,KOPR,7912,US-MT,Butte,tx,46.01,-112.44,60,,,,3,us-fcc-lms,2026-12-28
+us-emq5d,,,,94300,KOLK,183365,US-MT,Lakeside,tx,48.09,-114.27,7.5,,,,3,us-fcc-lms,2026-12-28
+us-g16y0,,,,94300,K232CI,146259,US-MT,Missoula,tx,46.80,-113.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6wfwt,,,,94500,K233BL,146251,US-MT,Forsyth,tx,46.31,-106.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p2mbb,,,,94500,KMON-FM,62331,US-MT,Great Falls,tx,47.16,-111.01,100,,,,3,us-fcc-lms,2026-12-28
+us-9pfdm,,,,94500,K233BD,146255,US-MT,Hardin,tx,45.74,-107.54,0.205,,,,3,us-fcc-lms,2026-12-28
+us-603n1,,,,94700,K234CP,146157,US-MT,Billings,tx,45.76,-108.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h2jcy,,,,94700,KMMS-FM,24171,US-MT,Bozeman,tx,45.70,-111.03,4.1,,,,3,us-fcc-lms,2026-12-28
+us-nr836,,,,94700,KHWC-LP,196020,US-MT,Harrison,tx,45.67,-111.85,0.1,,,,3,us-fcc-lms,2026-12-28
+us-xjj9p,,,,94700,K234AT,145977,US-MT,Mcqueen,tx,46.01,-112.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jxgjw,,,,94900,K235BW,145584,US-MT,Helena,tx,46.82,-111.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gbm0x,,,,94900,KYSS-FM,71759,US-MT,Missoula,tx,47.04,-113.98,63,,,,3,us-fcc-lms,2026-12-28
+us-v07rr,,,,95100,K236AB,1316,US-MT,Billings,tx,45.78,-108.50,0.204,,,,3,us-fcc-lms,2026-12-28
+us-srwj1,,,,95100,K236CY,201078,US-MT,Bozeman,tx,45.64,-111.27,0.099,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,95100,KXEI,27117,US-MT,Havre,tx,48.18,-109.69,100,,,,3,us-fcc-lms,2026-12-28
+us-mvk3n,,,,95100,KTHC,10513,US-MT,Sidney,tx,47.66,-104.12,100,,,,3,us-fcc-lms,2026-12-28
+us-10x0v,,,,95300,K237GF,33668,US-MT,Kalispell,tx,48.01,-114.37,0.2,,,,3,us-fcc-lms,2026-12-28
+us-85560,,,,95300,K237DW,147612,US-MT,Miles City,tx,46.40,-105.65,0.034,,,,3,us-fcc-lms,2026-12-28
+us-5mt7d,,,,95300,K237DZ,147617,US-MT,Missoula,tx,46.80,-113.97,0.099,,,,3,us-fcc-lms,2026-12-28
+us-4n1wq,,,,95500,KMBR,63875,US-MT,Butte,tx,46.01,-112.44,50,,,,3,us-fcc-lms,2026-12-28
+us-p31h7,,,,95500,KCHH,1315,US-MT,Worden,tx,45.77,-108.46,100,,,,3,us-fcc-lms,2026-12-28
+us-r35n3,,,,95700,KETI-LP,194352,US-MT,Choteau,tx,47.66,-112.07,0.039,,,,3,us-fcc-lms,2026-12-28
+us-j3fsc,,,,95700,K239AP,142915,US-MT,Missoula,tx,46.80,-113.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9rns5,,,,95700,KCGM,53311,US-MT,Scobey,tx,48.80,-105.35,52,,,,3,us-fcc-lms,2026-12-28
+us-p2b3g,,,,95900,KGVM,184751,US-MT,Bozeman,tx,45.64,-111.27,3.6,,,,3,us-fcc-lms,2026-12-28
+us-eqhw4,,,,95900,KBCK,22255,US-MT,Columbia Falls,tx,48.51,-114.37,56,,,,3,us-fcc-lms,2026-12-28
+us-rzbth,,,,95900,K240EM,141961,US-MT,Helena,tx,46.75,-112.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xm730,,,,95900,KQPZ,43559,US-MT,Lewistown,tx,47.07,-109.41,3,,,,3,us-fcc-lms,2026-12-28
+us-6km02,,,,96100,KYPZ,164087,US-MT,Fort Benton,tx,47.82,-110.67,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,96100,K241AX,144894,US-MT,Malta,tx,48.25,-107.82,0.025,,,,3,us-fcc-lms,2026-12-28
+us-zm37x,,,,96300,K242DC,18326,US-MT,Big Sky,tx,45.27,-111.39,0.01,,,,3,us-fcc-lms,2026-12-28
+us-a64kv,,,,96300,KRZN,78476,US-MT,Billings,tx,45.76,-108.45,100,,,,3,us-fcc-lms,2026-12-28
+us-es6ba,,,,96300,KBAZ,4700,US-MT,Hamilton,tx,46.80,-113.97,46,,,,3,us-fcc-lms,2026-12-28
+us-20gvz,,,,96300,K242CX,36655,US-MT,Helena,tx,46.77,-112.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mjrq4,,,,96500,KDZN,39610,US-MT,Glendive,tx,47.09,-104.80,100,,,,3,us-fcc-lms,2026-12-28
+us-j424g,,,,96500,K243CM,138703,US-MT,Kalispell,tx,48.18,-114.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1ht6v,,,,96700,KISN,24172,US-MT,Belgrade,tx,45.70,-111.03,4.1,,,,3,us-fcc-lms,2026-12-28
+us-6jdbb,,,,96700,KZIN-FM,68295,US-MT,Shelby,tx,48.33,-112.04,100,,,,3,us-fcc-lms,2026-12-28
+us-wetcp,,,,96900,KQRV,79010,US-MT,Deer Lodge,tx,46.10,-112.95,16,,,,3,us-fcc-lms,2026-12-28
+us-dq1rw,,,,96900,K245AP,143897,US-MT,Missoula,tx,46.80,-113.97,0.099,,,,3,us-fcc-lms,2026-12-28
+us-vzsr2,,,,97100,KKBR,16774,US-MT,Billings,tx,45.77,-108.46,50,,,,3,us-fcc-lms,2026-12-28
+us-jjjkm,,,,97100,K246BA,150144,US-MT,Bozeman,tx,45.67,-111.05,0.028,,,,3,us-fcc-lms,2026-12-28
+us-eyxpg,,,,97100,KSMR-LP,133297,US-MT,Great Falls,tx,47.53,-111.26,0.029,,,,3,us-fcc-lms,2026-12-28
+us-t9ext,,,,97100,KALS,49340,US-MT,Kalispell,tx,48.01,-114.37,18,,,,3,us-fcc-lms,2026-12-28
+us-6f97j,,,,97300,KNEH-LP,133295,US-MT,Helena,tx,46.60,-112.04,0.1,,,,3,us-fcc-lms,2026-12-28
+us-4tjq1,,,,97500,K248BL,152964,US-MT,Billings,tx,45.76,-108.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zpdyn,,,,97500,K248CR,148836,US-MT,Boulder,tx,46.33,-112.11,0.058,,,,3,us-fcc-lms,2026-12-28
+us-p391w,,,,97500,KYMI,171098,US-MT,Charlo,tx,47.02,-114.01,2.1,,,,3,us-fcc-lms,2026-12-28
+us-tztsg,,,,97500,K248DJ,202309,US-MT,Great Falls,tx,47.54,-111.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2fh01,,,,97500,KOZB,16777,US-MT,Livingston,tx,45.66,-110.81,100,,,,3,us-fcc-lms,2026-12-28
+us-je1sj,,,,97700,KGLM-FM,669,US-MT,Anaconda,tx,46.10,-112.95,2.75,,,,3,us-fcc-lms,2026-12-28
+us-wtq47,,,,97700,KCCH-LP,134394,US-MT,Helena,tx,46.60,-112.02,0.1,,,,3,us-fcc-lms,2026-12-28
+us-cn3j7,,,,97700,KQLW-LP,194737,US-MT,Lewistown,tx,47.07,-109.43,0.1,,,,3,us-fcc-lms,2026-12-28
+us-nx776,,,,97900,KVVR,84237,US-MT,Dutton,tx,47.61,-111.35,100,,,,3,us-fcc-lms,2026-12-28
+us-jtk56,,,,97900,K250BP,149287,US-MT,Evergreen,tx,48.01,-114.37,0.2,,,,3,us-fcc-lms,2026-12-28
+us-t7ffp,,,,97900,KDXT,166089,US-MT,Lolo,tx,46.51,-113.98,10,,,,3,us-fcc-lms,2026-12-28
+us-hzvwp,,,,98100,K251CI,200745,US-MT,Billings,tx,45.76,-108.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g9cv8,,,,98100,K251CU,18324,US-MT,Bozeman,tx,45.64,-111.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bgaqf,,,,98100,K251AC,6090,US-MT,Helena,tx,46.82,-111.70,0.05,,,,3,us-fcc-lms,2026-12-28
+us-ax5g0,,,,98100,K251CH,22911,US-MT,Seeley Lake,tx,47.16,-113.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yer77,,,,98300,KBAS-LP,134663,US-MT,Basin,tx,46.27,-112.26,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ex2br,,,,98300,K252EW,142920,US-MT,Black Eagle,tx,47.54,-111.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s9qds,,,,98300,KBEV-FM,4486,US-MT,Dillon,tx,45.24,-112.67,10.5,,,,3,us-fcc-lms,2026-12-28
+us-w6rj2,,,,98300,K252FZ,202033,US-MT,Havre,tx,48.58,-109.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bmm6r,,,,98300,K252FP,138129,US-MT,Missoula,tx,46.80,-113.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zfdtg,,,,98500,KEWF,50356,US-MT,Billings,tx,45.76,-108.46,100,,,,3,us-fcc-lms,2026-12-28
+us-7nkjt,,,,98500,KQOV-LP,133299,US-MT,Butte,tx,46.03,-112.54,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wxhvf,,,,98500,KBBZ,4581,US-MT,Kalispell,tx,48.51,-114.37,1.45,,,,3,us-fcc-lms,2026-12-28
+us-kzcjg,,,,98500,KHGC,170988,US-MT,Montana City,tx,46.56,-111.92,6,,,,3,us-fcc-lms,2026-12-28
+us-hbr2m,,,,98700,K254DO,200303,US-MT,Baker,tx,46.51,-104.21,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r7pax,,,,98700,KHKM,76981,US-MT,Hamilton,tx,46.85,-114.02,2.5,,,,3,us-fcc-lms,2026-12-28
+us-8xp52,,,,98700,K254AL,11009,US-MT,Livingston,tx,45.67,-110.54,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2frtr,,,,98700,KHKM-FM1,792625,US-MT,Missoula,tx,46.88,-113.99,1,,,,3,us-fcc-lms,2026-12-28
+us-7q4r9,,,,98900,KAAK,63872,US-MT,Great Falls,tx,47.54,-111.28,100,,,,3,us-fcc-lms,2026-12-28
+us-cncme,,,,98900,K255CH,153577,US-MT,Kalispell,tx,48.18,-114.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7yn58,,,,99100,KCMM,87888,US-MT,Belgrade,tx,45.64,-111.27,13,,,,3,us-fcc-lms,2026-12-28
+us-wetcp,,,,99300,K257AF,69373,US-MT,Butte,tx,46.01,-112.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-afcfe,,,,99300,KQEZ-FM1,202285,US-MT,Missoula,tx,46.80,-114.04,0.4,,,,3,us-fcc-lms,2026-12-28
+us-8vchd,,,,99300,K257BR,11015,US-MT,Polson,tx,47.74,-114.08,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g2nzp,,,,99300,KMXE-FM,60408,US-MT,Red Lodge,tx,45.19,-109.34,30,,,,3,us-fcc-lms,2026-12-28
+us-afcfe,,,,99300,KQEZ,164303,US-MT,St. Regis,tx,47.03,-114.69,14.5,,,,3,us-fcc-lms,2026-12-28
+us-kp18r,,,,99500,KMCJ,87790,US-MT,Colstrip,tx,46.18,-106.41,100,,,,3,us-fcc-lms,2026-12-28
+us-sjjvz,,,,99500,KBLL,27517,US-MT,Helena,tx,46.77,-112.02,12.5,,,,3,us-fcc-lms,2026-12-28
+us-v40zm,,,,99700,K259DD,202318,US-MT,East Missoula,tx,46.80,-113.97,0.099,,,,3,us-fcc-lms,2026-12-28
+us-j5s9v,,,,99700,KQRK-FM1,169628,US-MT,Kalispell,tx,48.20,-114.31,0.095,,,,3,us-fcc-lms,2026-12-28
+us-j5s9v,,,,99700,KQRK,165376,US-MT,Pablo,tx,47.77,-114.27,1.8,,,,3,us-fcc-lms,2026-12-28
+us-ahw68,,,,99900,KBOZ-FM,55676,US-MT,Bozeman,tx,45.62,-111.09,19,,,,3,us-fcc-lms,2026-12-28
+us-p2mbb,,,,99900,K260AU,153558,US-MT,Great Falls,tx,47.54,-111.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z3np9,,,,99900,KLMB,183371,US-MT,Klein,tx,46.25,-108.48,5,,,,3,us-fcc-lms,2026-12-28
+us-d89nx,,,,100100,K261CC,55091,US-MT,Chester,tx,48.85,-111.14,0.047,,,,3,us-fcc-lms,2026-12-28
+us-1nztb,,,,100100,KMEH-LP,197522,US-MT,Helena,tx,46.60,-112.02,0.1,,,,3,us-fcc-lms,2026-12-28
+us-hsrbw,,,,100100,KMMR,39749,US-MT,Malta,tx,48.25,-107.82,2.25,,,,3,us-fcc-lms,2026-12-28
+us-xxmps,,,,100100,KZOQ-FM,32385,US-MT,Missoula,tx,46.80,-113.97,13.5,,,,3,us-fcc-lms,2026-12-28
+us-jjsae,,,,100100,KATQ-FM,54640,US-MT,Plentywood,tx,48.79,-104.53,3,,,,3,us-fcc-lms,2026-12-28
+us-1rcxx,,,,100300,K262AZ,153530,US-MT,Bozeman,tx,45.70,-111.03,0.205,,,,3,us-fcc-lms,2026-12-28
+us-3ah1p,,,,100300,KEAJ-LP,134669,US-MT,Cell Site,tx,46.40,-112.00,0.1,,,,3,us-fcc-lms,2026-12-28
+us-98qky,,,,100300,KLSK,87644,US-MT,Great Falls,tx,47.27,-111.14,100,,,,3,us-fcc-lms,2026-12-28
+us-tjm7e,,,,100300,K262AB,65777,US-MT,Walkerville,tx,46.02,-112.52,0.099,,,,3,us-fcc-lms,2026-12-28
+us-wdz7e,,,,100500,KJJM,88802,US-MT,Baker,tx,46.50,-104.20,7.4,,,,3,us-fcc-lms,2026-12-28
+us-qxcy7,,,,100500,KQLG-LP,194736,US-MT,Billings,tx,45.78,-108.60,0.063,,,,3,us-fcc-lms,2026-12-28
+us-am7d1,,,,100700,KIBG,83460,US-MT,Bigfork,tx,47.77,-114.27,85,,,,3,us-fcc-lms,2026-12-28
+us-y02w7,,,,100700,KXLB,30566,US-MT,Churchill,tx,45.70,-111.03,4.1,,,,3,us-fcc-lms,2026-12-28
+us-rq9hz,,,,100700,KRWS-LP,134773,US-MT,Hardin,tx,45.75,-107.53,0.014,,,,3,us-fcc-lms,2026-12-28
+us-am7d1,,,,100700,KIBG-FM1,166795,US-MT,Kalispell,tx,48.20,-114.31,0.095,,,,3,us-fcc-lms,2026-12-28
+us-4tjq1,,,,100900,K265FK,200981,US-MT,Laurel,tx,45.56,-108.71,0.025,,,,3,us-fcc-lms,2026-12-28
+us-jz1x6,,,,101100,KFHW-LP,134746,US-MT,Billings,tx,45.79,-108.47,0.1,,,,3,us-fcc-lms,2026-12-28
+us-47fbr,,,,101100,KZMT,50357,US-MT,Helena,tx,46.75,-112.33,95,,,,3,us-fcc-lms,2026-12-28
+us-wwtky,,,,101100,K266BK,91845,US-MT,Missoula,tx,46.88,-113.99,0.165,,,,3,us-fcc-lms,2026-12-28
+us-gecdb,,,,101100,K266BI,93878,US-MT,Polson,tx,47.68,-114.14,0.075,,,,3,us-fcc-lms,2026-12-28
+us-62ct9,,,,101100,K266AU,155904,US-MT,West Yellowstone,tx,44.66,-111.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sbytj,,,,101300,K267BE,142889,US-MT,Big Sky,tx,45.27,-111.39,0.01,,,,3,us-fcc-lms,2026-12-28
+us-dnyee,,,,101300,KRYK,56336,US-MT,Chinook,tx,48.39,-109.30,21,,,,3,us-fcc-lms,2026-12-28
+us-gyeq5,,,,101300,K267BJ,64280,US-MT,"Ferndale, Etc.",tx,48.07,-114.04,0.048,,,,3,us-fcc-lms,2026-12-28
+us-seajt,,,,101300,KIKC-FM,48300,US-MT,Forsyth,tx,46.18,-106.41,100,,,,3,us-fcc-lms,2026-12-28
+us-zw46b,,,,101300,KTGC-LP,134971,US-MT,St. Regis,tx,47.32,-115.12,0.1,,,,3,us-fcc-lms,2026-12-28
+us-zv5fx,,,,101500,K268CI,43560,US-MT,Butte,tx,46.01,-112.44,0.21,,,,3,us-fcc-lms,2026-12-28
+us-bv82j,,,,101500,KFGM-FM,166027,US-MT,Frenchtown,tx,46.80,-113.97,3.6,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,101500,K268AS,141013,US-MT,Livingston,tx,45.70,-110.77,0.01,,,,3,us-fcc-lms,2026-12-28
+us-86xve,,,,101500,KIEF-LP,193472,US-MT,Three Forks,tx,45.90,-111.47,0.098,,,,3,us-fcc-lms,2026-12-28
+us-5ksvs,,,,101700,KHFG-LP,131415,US-MT,Helena,tx,46.60,-112.02,0.1,,,,3,us-fcc-lms,2026-12-28
+us-5e2vs,,,,101700,KTNY,37524,US-MT,Libby,tx,48.38,-115.56,0.44,,,,3,us-fcc-lms,2026-12-28
+us-pk1j8,,,,101700,KWGF,164134,US-MT,Vaughn,tx,47.61,-111.36,100,,,,3,us-fcc-lms,2026-12-28
+us-8kna9,,,,101900,KJFK-LP,197308,US-MT,Hot Springs,tx,47.61,-114.67,0.1,,,,3,us-fcc-lms,2026-12-28
+us-neqn3,,,,101900,KRSQ,4992,US-MT,Laurel,tx,45.76,-108.46,100,,,,3,us-fcc-lms,2026-12-28
+us-w8dh6,,,,101900,KSMZ-LP,192653,US-MT,Missoula,tx,46.82,-114.02,0.1,,,,3,us-fcc-lms,2026-12-28
+us-zm37x,,,,102100,KBMC,43572,US-MT,Bozeman,tx,45.68,-111.04,0.205,,,,3,us-fcc-lms,2026-12-28
+us-kp18r,,,,102300,K272EF,145423,US-MT,Broadus,tx,45.45,-105.41,0.145,,,,3,us-fcc-lms,2026-12-28
+us-tze05,,,,102300,KMXM,164132,US-MT,Helena Valley Ne,tx,46.82,-111.70,1.45,,,,3,us-fcc-lms,2026-12-28
+us-7ny7j,,,,102300,KANB-LP,135312,US-MT,Kalispell,tx,48.24,-114.37,0.1,,,,3,us-fcc-lms,2026-12-28
+us-8n9qg,,,,102500,KBMF-LP,192251,US-MT,Butte,tx,46.01,-112.54,0.1,,,,3,us-fcc-lms,2026-12-28
+us-w3t07,,,,102500,K273DB,200656,US-MT,Glasgow,tx,48.10,-106.62,0.25,,,,3,us-fcc-lms,2026-12-28
+us-736z3,,,,102500,KMSO,60052,US-MT,Missoula,tx,46.81,-113.98,22,,,,3,us-fcc-lms,2026-12-28
+us-1chf9,,,,102700,KINX,164133,US-MT,Fairfield,tx,47.61,-111.36,100,,,,3,us-fcc-lms,2026-12-28
+us-69z5p,,,,102700,K274CY,147245,US-MT,Whitefish,tx,48.51,-114.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ppy4v,,,,102900,KCTR-FM,16773,US-MT,Billings,tx,45.77,-108.46,100,,,,3,us-fcc-lms,2026-12-28
+us-b56je,,,,102900,K275BS,149672,US-MT,Missoula,tx,46.80,-113.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v19we,,,,103100,KRVO,166025,US-MT,Columbia Falls,tx,48.51,-114.37,8,,,,3,us-fcc-lms,2026-12-28
+us-68xzg,,,,103100,K276GO,200542,US-MT,Glendive,tx,47.08,-104.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3497j,,,,103100,KVCM,27119,US-MT,Helena,tx,46.59,-112.03,30,,,,3,us-fcc-lms,2026-12-28
+us-9fj5h,,,,103300,K277DS,202296,US-MT,Billings,tx,45.77,-108.46,0.099,,,,3,us-fcc-lms,2026-12-28
+us-775xp,,,,103300,K277BK,143139,US-MT,Black Eagle,tx,47.54,-111.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x5g2q,,,,103300,KDTR,162324,US-MT,Florence,tx,46.63,-114.08,1.95,,,,3,us-fcc-lms,2026-12-28
+us-vbqe5,,,,103500,KZMY,72722,US-MT,Bozeman,tx,45.70,-111.03,4.1,,,,3,us-fcc-lms,2026-12-28
+us-am6mv,,,,103500,K278BI,149186,US-MT,Kalispell,tx,48.01,-114.37,0.2,,,,3,us-fcc-lms,2026-12-28
+us-g7esf,,,,103700,KMHK,35370,US-MT,Billings,tx,45.77,-108.46,100,,,,3,us-fcc-lms,2026-12-28
+us-6grsn,,,,103700,KWEP-LP,134671,US-MT,Elk Park,tx,46.09,-112.42,0.1,,,,3,us-fcc-lms,2026-12-28
+us-hq42t,,,,103700,K279CP,11122,US-MT,Missoula,tx,46.81,-113.98,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9jp5s,,,,103900,KBMI,3042,US-MT,Butte,tx,46.01,-112.44,0.18,,,,3,us-fcc-lms,2026-12-28
+us-p2mbb,,,,103900,K280GG,145435,US-MT,Great Falls,tx,47.54,-111.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-m5n9a,,,,103900,KZMN,35369,US-MT,Kalispell,tx,48.20,-114.25,3,,,,3,us-fcc-lms,2026-12-28
+us-24n1f,,,,103900,K280BE,66963,US-MT,"Thompson Falls, Etc.",tx,47.55,-115.36,0.006,,,,3,us-fcc-lms,2026-12-28
+us-55mg1,,,,104100,K281CX,201662,US-MT,Bozeman,tx,45.64,-111.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-q5qrv,,,,104100,KJPZ,49724,US-MT,East Helena,tx,46.77,-112.02,5,,,,3,us-fcc-lms,2026-12-28
+us-b2ft2,,,,104100,K281CH,144491,US-MT,Missoula,tx,46.81,-113.98,0.099,,,,3,us-fcc-lms,2026-12-28
+us-h7cd1,,,,104300,K282CE,203282,US-MT,Great Falls,tx,47.53,-111.28,0.099,,,,3,us-fcc-lms,2026-12-28
+us-nrd56,,,,104300,K282BP,145660,US-MT,Kalispell,tx,48.09,-114.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e7ncw,,,,104500,K283BP,145555,US-MT,Helena,tx,46.82,-111.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qy3cx,,,,104500,KKVU,162327,US-MT,Stevensville,tx,46.80,-113.97,13.5,,,,3,us-fcc-lms,2026-12-28
+us-47xge,,,,104700,KBZM,81679,US-MT,Big Sky,tx,45.27,-111.39,1,,,,3,us-fcc-lms,2026-12-28
+us-jntn5,,,,104700,K284CV,141979,US-MT,Whitefish,tx,48.01,-114.37,0.125,,,,3,us-fcc-lms,2026-12-28
+us-775xp,,,,104900,KIKF,22280,US-MT,Cascade,tx,47.16,-111.01,94,,,,3,us-fcc-lms,2026-12-28
+us-m2d5j,,,,104900,KWLY-LP,135554,US-MT,Missoula,tx,46.88,-113.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-28rnd,,,,105100,KYSX,76918,US-MT,Billings,tx,45.78,-108.50,6,,,,3,us-fcc-lms,2026-12-28
+us-mktwb,,,,105100,K286CY,139029,US-MT,Bozeman,tx,45.96,-111.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,105100,K286BO,35927,US-MT,Cut Bank,tx,48.68,-112.21,0.087,,,,3,us-fcc-lms,2026-12-28
+us-270nv,,,,105100,KWOL-FM,164257,US-MT,Whitefish,tx,48.51,-114.37,62,,,,3,us-fcc-lms,2026-12-28
+us-qy3cx,,,,105300,K287AW,146254,US-MT,Hamilton,tx,46.23,-114.24,0.05,,,,3,us-fcc-lms,2026-12-28
+us-bgaqf,,,,105300,KMTX,8668,US-MT,Helena,tx,46.75,-112.33,31,,,,3,us-fcc-lms,2026-12-28
+us-q2ttq,,,,105500,K288HA,200746,US-MT,Billings,tx,45.76,-108.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,105500,K288EM,69749,US-MT,Glasgow,tx,48.21,-106.61,0.074,,,,3,us-fcc-lms,2026-12-28
+us-6jaxe,,,,105500,KSJG-LP,193007,US-MT,Lewistown,tx,47.06,-109.44,0.1,,,,3,us-fcc-lms,2026-12-28
+us-tqeva,,,,105500,K288AW,7913,US-MT,Philipsburg,tx,46.34,-113.32,0.2,,,,3,us-fcc-lms,2026-12-28
+us-ajesy,,,,105500,KQLJ-LP,195418,US-MT,Roundup,tx,46.45,-108.54,0.1,,,,3,us-fcc-lms,2026-12-28
+us-361c6,,,,105700,K289CF,155031,US-MT,Kalispell,tx,48.01,-114.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3gk3c,,,,105700,KKQX,164232,US-MT,Manhattan,tx,45.64,-111.27,12.3,,,,3,us-fcc-lms,2026-12-28
+us-zm1ss,,,,105900,KEME-LP,134665,US-MT,Boulder,tx,46.22,-112.11,0.1,,,,3,us-fcc-lms,2026-12-28
+us-xrzhj,,,,105900,KWMY,164107,US-MT,Joliet,tx,45.63,-108.96,100,,,,3,us-fcc-lms,2026-12-28
+us-j24sb,,,,105900,KYJK,162326,US-MT,Missoula,tx,46.80,-113.97,1.95,,,,3,us-fcc-lms,2026-12-28
+us-v4zdc,,,,105900,KWLG-LP,134809,US-MT,Montana City,tx,46.54,-111.94,0.1,,,,3,us-fcc-lms,2026-12-28
+us-zm37x,,,,105900,K290CA,155899,US-MT,West Yellowstone,tx,44.75,-111.20,0.14,,,,3,us-fcc-lms,2026-12-28
+us-5fjmg,,,,106100,KEAC-LP,134668,US-MT,Cardwell,tx,45.92,-112.02,0.001,,,,3,us-fcc-lms,2026-12-28
+us-4s8jc,,,,106100,KQDI-FM,32386,US-MT,Highwood,tx,47.53,-111.28,100,,,,3,us-fcc-lms,2026-12-28
+us-jvqf6,,,,106100,K291BN,153105,US-MT,Townsend,tx,46.28,-111.55,0.17,,,,3,us-fcc-lms,2026-12-28
+us-fmagh,,,,106300,KJZS-LP,193234,US-MT,Bozeman,tx,45.66,-111.06,0.1,,,,3,us-fcc-lms,2026-12-28
+us-pkdg4,,,,106300,K292GH,155121,US-MT,Hamilton,tx,46.23,-114.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-avecf,,,,106300,KDBR,12066,US-MT,Kalispell,tx,48.16,-114.26,60,,,,3,us-fcc-lms,2026-12-28
+us-mmcn4,,,,106300,K292FV,145305,US-MT,Red Lodge,tx,45.19,-109.34,0.01,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,106500,K293BB,145598,US-MT,Conrad,tx,48.17,-112.07,0.075,,,,3,us-fcc-lms,2026-12-28
+us-t8jtq,,,,106500,KYPX,189560,US-MT,Helena Valley Se,tx,46.82,-111.70,1.8,,,,3,us-fcc-lms,2026-12-28
+us-t0n1y,,,,106500,KESW-LP,134811,US-MT,Whitehall,tx,45.87,-112.10,0.1,,,,3,us-fcc-lms,2026-12-28
+us-kp18r,,,,106700,K294BB,144868,US-MT,Baker,tx,46.51,-104.21,0.025,,,,3,us-fcc-lms,2026-12-28
+us-whca8,,,,106700,K294BZ,6524,US-MT,Boulder,tx,46.26,-112.15,0.01,,,,3,us-fcc-lms,2026-12-28
+us-fswre,,,,106700,KPLN,164108,US-MT,Lockwood,tx,45.76,-108.45,100,,,,3,us-fcc-lms,2026-12-28
+us-5y6nz,,,,106700,KXDR,89040,US-MT,Pinesdale,tx,47.02,-114.01,40,,,,3,us-fcc-lms,2026-12-28
+us-tybxj,,,,106700,K294CK,143054,US-MT,Whitefish,tx,48.45,-114.32,0.034,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,106700,K294BC,144918,US-MT,Wolf Point,tx,48.19,-105.67,0.09,,,,3,us-fcc-lms,2026-12-28
+us-qmpec,,,,106900,KSCY,164231,US-MT,Four Corners,tx,45.64,-111.27,4,,,,3,us-fcc-lms,2026-12-28
+us-sv8r0,,,,106900,K295CG,8435,US-MT,Great Falls,tx,47.46,-111.36,0.165,,,,3,us-fcc-lms,2026-12-28
+us-sazgx,,,,106900,K295BQ,153006,US-MT,Lewistown,tx,47.18,-109.54,0.145,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,107100,K296EM,71835,US-MT,Billings,tx,45.69,-108.56,0.115,,,,3,us-fcc-lms,2026-12-28
+us-t36qm,,,,107100,K296FS,149923,US-MT,Eureka,tx,48.90,-115.02,0.115,,,,3,us-fcc-lms,2026-12-28
+us-5e40t,,,,107100,K296BW,73386,US-MT,Glasgow,tx,48.21,-106.61,0.007,,,,3,us-fcc-lms,2026-12-28
+us-jgx35,,,,107100,KOFC-LP,787342,US-MT,Kalispell,tx,48.19,-114.31,0.1,,,,3,us-fcc-lms,2026-12-28
+us-3e1x2,,,,107100,K296FM,155131,US-MT,Missoula,tx,46.80,-113.97,0.099,,,,3,us-fcc-lms,2026-12-28
+us-zm0gp,,,,107100,K296HF,200343,US-MT,Plentywood,tx,48.77,-104.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jgq0h,,,,107300,KIMO-FM2,198133,US-MT,Lincoln,tx,47.04,-112.70,0.062,,,,3,us-fcc-lms,2026-12-28
+us-jgq0h,,,,107300,KIMO,83110,US-MT,Townsend,tx,46.82,-111.70,86,,,,3,us-fcc-lms,2026-12-28
+us-d35c8,,,,107500,KRPM,78211,US-MT,Billings,tx,45.76,-108.46,100,,,,3,us-fcc-lms,2026-12-28
+us-p2mbb,,,,107500,K298BL,156910,US-MT,Great Falls,tx,47.54,-111.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ve1fk,,,,107500,KENR-FM1,133545,US-MT,Missoula,tx,46.80,-114.04,0.4,,,,3,us-fcc-lms,2026-12-28
+us-ve1fk,,,,107500,KENR,88404,US-MT,Superior,tx,47.03,-114.69,100,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,107700,K299AZ,144841,US-MT,Poplar,tx,48.29,-105.25,0.092,,,,3,us-fcc-lms,2026-12-28
+us-zntbn,,,,107700,KMTZ,166087,US-MT,Walkerville,tx,46.01,-112.44,2.6,,,,3,us-fcc-lms,2026-12-28
+us-jgq0h,,,,107900,K300CR,149345,US-MT,Canyon Creek,tx,46.75,-112.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3dwzb,,,,107900,KHDV,166088,US-MT,Darby,tx,46.23,-114.23,10,,,,3,us-fcc-lms,2026-12-28
+us-68f52,,,,107900,K300BH,150145,US-MT,Great Falls,tx,47.50,-111.13,0.14,,,,3,us-fcc-lms,2026-12-28
+us-fcd4t,,,,107900,KZLM,171025,US-MT,Harlowton,tx,46.39,-109.85,0.9,,,,3,us-fcc-lms,2026-12-28
+us-ky5b3,,,,107900,K246BL,146548,US-MT,Livingston,tx,45.70,-110.77,0.01,,,,3,us-fcc-lms,2026-12-28
+us-896tm,,,,107900,K300DK,202523,US-MT,Whitefish,tx,48.51,-114.37,0.25,,,,3,us-fcc-lms,2026-12-28

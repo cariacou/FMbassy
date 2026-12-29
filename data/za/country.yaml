@@ -1,0 +1,19 @@
+code: ZA
+name: South Africa
+rds: yes
+fm_total: 1274
+fm_total_unit: transmitters
+fm_total_year: 2017
+fm_total_kind: official
+fm_total_source: https://www.gov.za/sites/default/files/gcis_document/201712/41362gen982.pdf
+fm_total_note: Operational and licensed entries of the regulator's frequency plan of 2017, counted there; no newer whole list found
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: most
+fm_as_of: 2017-07-25
+fm_basis: Every operational or licensed row with a programme in the regulator's frequency plan of 2017; newer stations are missing
+am_level: none
+dab_level: none
+notes: RDS on air since 1992 (RDS Forum, milestones); PI country nibble A. No open list of PI codes. The few medium wave stations were not found in an open list. DAB+ was a trial in Johannesburg and Pretoria.

@@ -1,0 +1,489 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-5jwrv,,,,88100,WVPE,19365,US-IN,Elkhart,tx,41.61,-86.19,11.5,,,,3,us-fcc-lms,2026-12-28
+us-rjnsp,,,,88100,WMBL,84103,US-IN,Mitchell,tx,38.76,-86.52,1,,,,3,us-fcc-lms,2026-12-28
+us-6pwxe,,,,88100,WNAP-FM,91193,US-IN,Morristown,tx,39.71,-85.49,5.85,,,,3,us-fcc-lms,2026-12-28
+us-rgmyn,,,,88100,WNAS,48372,US-IN,New Albany,tx,38.30,-85.81,2.85,,,,3,us-fcc-lms,2026-12-28
+us-x6v8v,,,,88100,WKRY,91416,US-IN,Versailles,tx,39.07,-85.27,0.5,,,,3,us-fcc-lms,2026-12-28
+us-rff1r,,,,88100,W201BO,83658,US-IN,Vincennes,tx,38.68,-87.44,0.013,,,,3,us-fcc-lms,2026-12-28
+us-rvyqp,,,,88100,WSRC,92984,US-IN,Waynetown,tx,40.15,-86.90,17,,,,3,us-fcc-lms,2026-12-28
+us-cvh1z,,,,88300,WEAX,67795,US-IN,Angola,tx,41.69,-85.00,0.57,,,,3,us-fcc-lms,2026-12-28
+us-3v9yj,,,,88300,WDSO,17731,US-IN,Chesterton,tx,41.63,-87.05,0.05,,,,3,us-fcc-lms,2026-12-28
+us-0c6bx,,,,88300,WNIN-FM,67801,US-IN,Evansville,tx,37.98,-87.27,21.5,,,,3,us-fcc-lms,2026-12-28
+us-yn6s7,,,,88300,WLAB,28467,US-IN,Fort Wayne,tx,41.11,-85.20,7.5,,,,3,us-fcc-lms,2026-12-28
+us-kzg8t,,,,88300,WCKO,766558,US-IN,Kokomo,tx,40.51,-86.15,0.54,,,,3,us-fcc-lms,2026-12-28
+us-tdhg8,,,,88300,WKMV,93830,US-IN,Muncie,tx,40.16,-85.43,0.28,,,,3,us-fcc-lms,2026-12-28
+us-b52ap,,,,88300,WARA-FM,38461,US-IN,New Washington,tx,38.59,-85.47,0.95,,,,3,us-fcc-lms,2026-12-28
+us-vydfz,,,,88300,WHZN,93005,US-IN,New Whiteland,tx,39.40,-86.14,7.8,,,,3,us-fcc-lms,2026-12-28
+us-627ns,,,,88500,WNPP,174404,US-IN,Cole,tx,40.57,-85.77,2.7,,,,3,us-fcc-lms,2026-12-28
+us-bebhv,,,,88500,W203BL,140485,US-IN,Kirksville,tx,39.20,-86.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s339b,,,,88500,WCRT-FM,28293,US-IN,Terre Haute,tx,39.50,-87.44,1.05,,,,3,us-fcc-lms,2026-12-28
+us-0pyky,,,,88500,WTMK,90498,US-IN,Wanatah,tx,41.30,-87.03,3.4,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,88500,W203CF,78884,US-IN,Williamsport,tx,40.32,-87.32,0.013,,,,3,us-fcc-lms,2026-12-28
+us-v43b6,,,,88700,W204BF,91548,US-IN,Fort Wayne,tx,41.11,-85.20,0.01,,,,3,us-fcc-lms,2026-12-28
+us-zxj28,,,,88700,WGVE-FM,23278,US-IN,Gary,tx,41.56,-87.31,2.1,,,,3,us-fcc-lms,2026-12-28
+us-b0qpy,,,,88700,WICR,69115,US-IN,Indianapolis,tx,39.89,-86.21,8,,,,3,us-fcc-lms,2026-12-28
+us-e54b3,,,,88700,WBHW,47098,US-IN,Loogootee,tx,38.57,-87.21,5.3,,,,3,us-fcc-lms,2026-12-28
+us-gepb6,,,,88700,W204CS,1618,US-IN,Michigan City,tx,41.67,-86.81,0.013,,,,3,us-fcc-lms,2026-12-28
+us-yp4xh,,,,88700,WQKV,89586,US-IN,Warsaw,tx,41.14,-85.89,15,,,,3,us-fcc-lms,2026-12-28
+us-hdqhr,,,,88900,WLXJ,176321,US-IN,Battle Ground,tx,40.52,-86.98,17,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,88900,W205BT,91916,US-IN,New Albany,tx,38.26,-85.80,0.08,,,,3,us-fcc-lms,2026-12-28
+us-zz200,,,,88900,WSND-FM,70459,US-IN,Notre Dame,tx,41.61,-86.21,3.4,,,,3,us-fcc-lms,2026-12-28
+us-f3q5t,,,,88900,WZMM,92257,US-IN,Oolitic,tx,38.99,-86.46,5.2,,,,3,us-fcc-lms,2026-12-28
+us-ry1xx,,,,88900,WVWG,173133,US-IN,Seelyville,tx,39.53,-87.20,1.25,,,,3,us-fcc-lms,2026-12-28
+us-k3ekz,,,,88900,WJYW,53093,US-IN,Union City,tx,40.19,-84.80,4.1,,,,3,us-fcc-lms,2026-12-28
+us-np7gf,,,,89100,WSPM,93486,US-IN,Cloverdale,tx,39.69,-86.70,22.5,,,,3,us-fcc-lms,2026-12-28
+us-hfz8y,,,,89100,WBOI,53745,US-IN,Fort Wayne,tx,41.10,-85.18,34,,,,3,us-fcc-lms,2026-12-28
+us-ww71q,,,,89100,WAUZ,81833,US-IN,Greensburg,tx,39.24,-85.57,0.8,,,,3,us-fcc-lms,2026-12-28
+us-va6jq,,,,89100,WLPR-FM,89212,US-IN,Lowell,tx,41.32,-87.36,4.9,,,,3,us-fcc-lms,2026-12-28
+us-2sh9a,,,,89300,W207BF,92401,US-IN,Goshen,tx,41.56,-85.85,0.022,,,,3,us-fcc-lms,2026-12-28
+us-byrx9,,,,89300,WJEL,41316,US-IN,Indianapolis,tx,39.91,-86.13,1,,,,3,us-fcc-lms,2026-12-28
+us-rff1r,,,,89300,WYTJ,91863,US-IN,Linton,tx,39.10,-87.18,1.43,,,,3,us-fcc-lms,2026-12-28
+us-g20bm,,,,89300,WIKV,90470,US-IN,Plymouth,tx,41.35,-86.34,2.8,,,,3,us-fcc-lms,2026-12-28
+us-9kq68,,,,89300,WKRT,74295,US-IN,Richmond,tx,39.87,-84.80,6,,,,3,us-fcc-lms,2026-12-28
+us-zxcq3,,,,89500,WBSB,3650,US-IN,Anderson,tx,40.09,-85.39,1.3,,,,3,us-fcc-lms,2026-12-28
+us-k59de,,,,89500,WBEW,3248,US-IN,Chesterton,tx,41.64,-87.05,4,,,,3,us-fcc-lms,2026-12-28
+us-2sh9a,,,,89500,W208BF,86394,US-IN,Elkhart,tx,41.65,-85.99,0.009,,,,3,us-fcc-lms,2026-12-28
+us-0t7kk,,,,89500,WSOM,22336,US-IN,Franklin,tx,39.41,-86.15,4,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,89500,W208BY,85820,US-IN,Wabash,tx,40.82,-85.80,0.055,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,89500,W208CA,89540,US-IN,Warsaw,tx,41.24,-85.88,0.055,,,,3,us-fcc-lms,2026-12-28
+us-egcq0,,,,89700,WOJC,93802,US-IN,Crothersville,tx,38.84,-85.82,3.7,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,89700,W209AW,79392,US-IN,Fort Wayne,tx,41.07,-85.04,0.08,,,,3,us-fcc-lms,2026-12-28
+us-2yxyv,,,,89700,WRGF,88923,US-IN,Greenfield,tx,39.75,-85.68,2,,,,3,us-fcc-lms,2026-12-28
+us-9whre,,,,89700,W209AY,84621,US-IN,Jasper,tx,38.38,-86.87,0.019,,,,3,us-fcc-lms,2026-12-28
+us-0yzks,,,,89700,W209BA,85934,US-IN,Kendallville,tx,41.40,-85.25,0.01,,,,3,us-fcc-lms,2026-12-28
+us-qa5vw,,,,89700,WICV,766555,US-IN,Russiaville,tx,40.42,-86.27,2.2,,,,3,us-fcc-lms,2026-12-28
+us-2v8c2,,,,89700,WUBS,28881,US-IN,South Bend,tx,41.68,-86.26,1.5,,,,3,us-fcc-lms,2026-12-28
+us-0e4dx,,,,89700,WISU,28603,US-IN,Terre Haute,tx,39.51,-87.53,13.5,,,,3,us-fcc-lms,2026-12-28
+us-gh508,,,,89700,WBCW,64659,US-IN,Upland,tx,40.42,-85.49,0.15,,,,3,us-fcc-lms,2026-12-28
+us-vgbm8,,,,89700,W209CL,83669,US-IN,Washington,tx,38.60,-87.17,0.019,,,,3,us-fcc-lms,2026-12-28
+us-pwr0h,,,,89900,WOMB,172668,US-IN,Ellettsville,tx,39.16,-86.66,4,,,,3,us-fcc-lms,2026-12-28
+us-5kkkk,,,,89900,WGIP,173436,US-IN,Greensburg,tx,39.34,-85.48,0.3,,,,3,us-fcc-lms,2026-12-28
+us-x6bfs,,,,89900,WHLP,91345,US-IN,Hanna,tx,41.44,-86.85,8,,,,3,us-fcc-lms,2026-12-28
+us-7vxjc,,,,89900,W210AV,66136,US-IN,Mitchell,tx,38.76,-86.52,0.013,,,,3,us-fcc-lms,2026-12-28
+us-3z5ye,,,,89900,WATI,76926,US-IN,Vincennes,tx,38.70,-87.44,0.5,,,,3,us-fcc-lms,2026-12-28
+us-3x06r,,,,89900,WYBV,88656,US-IN,Wakarusa,tx,41.46,-85.82,1.75,,,,3,us-fcc-lms,2026-12-28
+us-3jjpy,,,,89900,WHPL,70476,US-IN,West Lafayette,tx,40.30,-86.90,2,,,,3,us-fcc-lms,2026-12-28
+us-0evhx,,,,90100,WBED,763284,US-IN,Bedford,tx,38.86,-86.48,0.2,,,,3,us-fcc-lms,2026-12-28
+us-7zqbe,,,,90100,WFYI-FM,41394,US-IN,Indianapolis,tx,39.90,-86.20,4.3,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90100,W211CH,86934,US-IN,Terre Haute,tx,39.50,-87.44,0.019,,,,3,us-fcc-lms,2026-12-28
+us-jr9ef,,,,90100,WSDM,122333,US-IN,Wadesville,tx,37.93,-87.93,6,,,,3,us-fcc-lms,2026-12-28
+us-m4qbt,,,,90100,WYHN,762135,US-IN,Washington,tx,38.60,-87.17,0.42,,,,3,us-fcc-lms,2026-12-28
+us-hvy0w,,,,90300,WKJD,86545,US-IN,Columbus,tx,39.19,-85.96,3.4,,,,3,us-fcc-lms,2026-12-28
+us-cvx4v,,,,90300,WFOF,17491,US-IN,Covington,tx,40.15,-87.47,19,,,,3,us-fcc-lms,2026-12-28
+us-3gxem,,,,90300,WBCL,64658,US-IN,Fort Wayne,tx,41.10,-85.20,26,,,,3,us-fcc-lms,2026-12-28
+us-gjgb6,,,,90500,WRTW,28188,US-IN,Crown Point,tx,41.35,-87.40,3.1,,,,3,us-fcc-lms,2026-12-28
+us-bebhv,,,,90500,WQRA,93526,US-IN,Greencastle,tx,39.59,-86.55,8.1,,,,3,us-fcc-lms,2026-12-28
+us-xha3z,,,,90500,WLHL,768569,US-IN,Middletown,tx,40.16,-85.43,17,,,,3,us-fcc-lms,2026-12-28
+us-ar0r6,,,,90500,W213CD,144420,US-IN,Vincennes,tx,38.71,-87.50,0.055,,,,3,us-fcc-lms,2026-12-28
+us-q935y,,,,90700,WPSR,20032,US-IN,Evansville,tx,38.03,-87.58,14,,,,3,us-fcc-lms,2026-12-28
+us-dtzb5,,,,90700,WKPW,28464,US-IN,Knightstown,tx,39.77,-85.52,4.4,,,,3,us-fcc-lms,2026-12-28
+us-6a1ak,,,,90700,WQSG,89248,US-IN,Lafayette,tx,40.37,-86.51,17,,,,3,us-fcc-lms,2026-12-28
+us-etnev,,,,90700,WZIS-FM,57684,US-IN,Terre Haute,tx,39.51,-87.53,0.86,,,,3,us-fcc-lms,2026-12-28
+us-e7jsw,,,,90900,WBDG,41317,US-IN,Indianapolis,tx,39.78,-86.29,0.4,,,,3,us-fcc-lms,2026-12-28
+us-7qnbr,,,,90900,WBSW,3649,US-IN,Marion,tx,40.67,-85.63,2.4,,,,3,us-fcc-lms,2026-12-28
+us-41ax7,,,,90900,WBKC,91951,US-IN,Morgantown,tx,39.31,-86.49,3.2,,,,3,us-fcc-lms,2026-12-28
+us-fgpt1,,,,90900,WSQM,171743,US-IN,Noblesville,tx,40.02,-85.98,1.3,,,,3,us-fcc-lms,2026-12-28
+us-yn6s7,,,,90900,W215BB,85973,US-IN,Warsaw Winona Lake,tx,41.23,-85.79,0.102,,,,3,us-fcc-lms,2026-12-28
+us-5ba0y,,,,90900,WPWM,766956,US-IN,Wheatfield,tx,41.10,-86.90,1.8,,,,3,us-fcc-lms,2026-12-28
+us-x9625,,,,91100,WLPU,768668,US-IN,Battle Ground,tx,40.52,-86.98,0.9,,,,3,us-fcc-lms,2026-12-28
+us-j85vs,,,,91100,WSWC,767692,US-IN,Chesterton,tx,41.63,-87.05,0.26,,,,3,us-fcc-lms,2026-12-28
+us-8m4e1,,,,91100,WGCS,24663,US-IN,Goshen,tx,41.56,-85.85,6,,,,3,us-fcc-lms,2026-12-28
+us-jsxc9,,,,91100,WBSH,3648,US-IN,Hagerstown,tx,39.94,-85.19,8,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91100,W216BW,93906,US-IN,Hamburg,tx,38.35,-85.85,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rysyn,,,,91100,WYGS,90693,US-IN,Hope,tx,39.23,-85.75,0.38,,,,3,us-fcc-lms,2026-12-28
+us-psj2e,,,,91100,WEDM,41402,US-IN,Indianapolis,tx,39.79,-86.00,0.18,,,,3,us-fcc-lms,2026-12-28
+us-61vwp,,,,91100,WCYT,61430,US-IN,Lafayette Township,tx,40.98,-85.28,2,,,,3,us-fcc-lms,2026-12-28
+us-f8wkw,,,,91100,WIRE,87829,US-IN,Lebanon,tx,40.06,-86.44,3.2,,,,3,us-fcc-lms,2026-12-28
+us-zn2zg,,,,91100,WHMO,172366,US-IN,Madison,tx,38.67,-85.28,2.4,,,,3,us-fcc-lms,2026-12-28
+us-7gbp9,,,,91100,WVUB,70241,US-IN,Vincennes,tx,38.65,-87.48,50,,,,3,us-fcc-lms,2026-12-28
+us-jf2y4,,,,91300,WFHB,5878,US-IN,Bloomington,tx,39.02,-86.60,1.6,,,,3,us-fcc-lms,2026-12-28
+us-f9mwr,,,,91300,WHJE,9004,US-IN,Carmel,tx,39.98,-86.12,0.4,,,,3,us-fcc-lms,2026-12-28
+us-2bbdr,,,,91300,WNDY,81314,US-IN,Crawfordsville,tx,40.06,-86.93,2.2,,,,3,us-fcc-lms,2026-12-28
+us-h2ytk,,,,91300,WJCO,122009,US-IN,Montpelier,tx,40.56,-85.29,11.5,,,,3,us-fcc-lms,2026-12-28
+us-0vee8,,,,91300,WWQI,172815,US-IN,Morristown,tx,39.56,-85.73,14.5,,,,3,us-fcc-lms,2026-12-28
+us-ypy0m,,,,91300,WCRD,47007,US-IN,Muncie,tx,40.20,-85.41,0.38,,,,3,us-fcc-lms,2026-12-28
+us-v43b6,,,,91300,WCKZ,93623,US-IN,Orland,tx,41.74,-85.10,2,,,,3,us-fcc-lms,2026-12-28
+us-pv4nh,,,,91300,WWDL,91476,US-IN,Plainfield,tx,39.67,-86.36,0.295,,,,3,us-fcc-lms,2026-12-28
+us-1he2k,,,,91300,WWWJ,766980,US-IN,Rochester,tx,41.05,-86.20,2.2,,,,3,us-fcc-lms,2026-12-28
+us-23vvj,,,,91300,WHCG,768391,US-IN,Seelyville,tx,39.46,-87.21,0.3,,,,3,us-fcc-lms,2026-12-28
+us-zp2e7,,,,91500,WFWR,90120,US-IN,Attica,tx,40.28,-87.25,0.165,,,,3,us-fcc-lms,2026-12-28
+us-bqn8s,,,,91500,WJCY,122004,US-IN,Cicero,tx,40.20,-86.13,4.6,,,,3,us-fcc-lms,2026-12-28
+us-j0zew,,,,91500,WJHS,12423,US-IN,Columbia City,tx,41.15,-85.49,3.5,,,,3,us-fcc-lms,2026-12-28
+us-nh68m,,,,91500,WCNB,93231,US-IN,Dayton,tx,40.28,-86.59,4.2,,,,3,us-fcc-lms,2026-12-28
+us-4qhv4,,,,91500,WJWA,69106,US-IN,Evansville,tx,37.89,-87.54,0.5,,,,3,us-fcc-lms,2026-12-28
+us-sqxzk,,,,91500,WGRE,16697,US-IN,Greencastle,tx,39.64,-86.86,1.8,,,,3,us-fcc-lms,2026-12-28
+us-fqvgd,,,,91500,WRFT,22366,US-IN,Indianapolis,tx,39.68,-86.02,0.13,,,,3,us-fcc-lms,2026-12-28
+us-v97aw,,,,91500,WONS,767364,US-IN,New Castle,tx,39.93,-85.42,0.2,,,,3,us-fcc-lms,2026-12-28
+us-y47s9,,,,91500,WECI,18167,US-IN,Richmond,tx,39.81,-84.91,0.4,,,,3,us-fcc-lms,2026-12-28
+us-5tbab,,,,91500,WJLR,24623,US-IN,Seymour,tx,38.82,-85.79,30,,,,3,us-fcc-lms,2026-12-28
+us-jffgf,,,,91700,W219DO,143690,US-IN,Edinburgh,tx,39.36,-85.91,0.019,,,,3,us-fcc-lms,2026-12-28
+us-bjt3f,,,,91700,WJPR,79041,US-IN,Jasper,tx,38.42,-86.83,2.6,,,,3,us-fcc-lms,2026-12-28
+us-pgrfa,,,,91700,WIWC,43695,US-IN,Kokomo,tx,40.60,-86.30,2.1,,,,3,us-fcc-lms,2026-12-28
+us-vt2nv,,,,91700,WEEM-FM,61140,US-IN,Pendleton,tx,40.00,-85.74,1.2,,,,3,us-fcc-lms,2026-12-28
+us-vrmjb,,,,91700,WZJR,3647,US-IN,Portland,tx,40.44,-85.02,3.8,,,,3,us-fcc-lms,2026-12-28
+us-ghv3f,,,,91700,WETL,60920,US-IN,South Bend,tx,41.62,-86.24,3,,,,3,us-fcc-lms,2026-12-28
+us-rvx6x,,,,91700,WXPD,766380,US-IN,Wheatfield,tx,41.06,-87.07,1.7,,,,3,us-fcc-lms,2026-12-28
+us-7w01y,,,,91900,W220DV,141109,US-IN,Evansville,tx,37.89,-87.54,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gkd6x,,,,91900,WQKO,39886,US-IN,Howe,tx,41.65,-85.35,1.6,,,,3,us-fcc-lms,2026-12-28
+us-wwzay,,,,91900,WVSH,28134,US-IN,Huntington,tx,40.89,-85.51,0.92,,,,3,us-fcc-lms,2026-12-28
+us-k2wgz,,,,91900,WJEF,36228,US-IN,Lafayette,tx,40.40,-86.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yq4kd,,,,91900,WRRI,767053,US-IN,Monticello,tx,40.73,-86.72,0.22,,,,3,us-fcc-lms,2026-12-28
+us-np19q,,,,91900,WHOJ,76151,US-IN,Terre Haute,tx,39.47,-87.40,1.5,,,,3,us-fcc-lms,2026-12-28
+us-fztgd,,,,91900,WITT,91740,US-IN,Zionsville,tx,40.00,-86.47,6,,,,3,us-fcc-lms,2026-12-28
+us-r37s9,,,,92100,W221CS,145413,US-IN,Crawfordsville,tx,40.06,-86.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zxxhg,,,,92100,WBST,3645,US-IN,Muncie,tx,40.21,-85.46,3,,,,3,us-fcc-lms,2026-12-28
+us-c2bzp,,,,92100,WROI,3605,US-IN,Rochester,tx,41.05,-86.26,6,,,,3,us-fcc-lms,2026-12-28
+us-8ts98,,,,92100,WZDM,66214,US-IN,Vincennes,tx,38.72,-87.56,4.1,,,,3,us-fcc-lms,2026-12-28
+us-qrhfc,,,,92300,WFWI,18662,US-IN,Fort Wayne,tx,41.11,-85.20,2.2,,,,3,us-fcc-lms,2026-12-28
+us-9yajd,,,,92300,WPWX,17304,US-IN,Hammond,tx,41.58,-87.55,17,,,,3,us-fcc-lms,2026-12-28
+us-zv18v,,,,92300,WTTS,59141,US-IN,Trafalgar,tx,39.41,-86.15,50,,,,3,us-fcc-lms,2026-12-28
+us-196sa,,,,92300,W222AS,140821,US-IN,West Lafayette,tx,40.45,-86.93,0.019,,,,3,us-fcc-lms,2026-12-28
+us-33sx5,,,,92500,WZWZ,41850,US-IN,Kokomo,tx,40.47,-86.16,3,,,,3,us-fcc-lms,2026-12-28
+us-g8rvr,,,,92500,W223CZ,201636,US-IN,Muncie,tx,40.16,-85.38,0.17,,,,3,us-fcc-lms,2026-12-28
+us-x6bfs,,,,92500,W223AU,140817,US-IN,South Bend,tx,41.62,-86.20,0.01,,,,3,us-fcc-lms,2026-12-28
+us-17bjv,,,,92700,W224CL,148442,US-IN,Anderson,tx,40.09,-85.72,0.019,,,,3,us-fcc-lms,2026-12-28
+us-ejkn3,,,,92700,W224BY,144207,US-IN,Angola,tx,41.68,-85.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7xdp4,,,,92700,WXKU-FM,3347,US-IN,Austin,tx,38.77,-85.80,3.6,,,,3,us-fcc-lms,2026-12-28
+us-x0xbp,,,,92700,WZBD,56751,US-IN,Berne,tx,40.68,-84.95,4.1,,,,3,us-fcc-lms,2026-12-28
+us-za5sw,,,,92700,WFNF,19670,US-IN,Brazil,tx,39.51,-87.14,6,,,,3,us-fcc-lms,2026-12-28
+us-v5wpq,,,,92700,W224EA,202132,US-IN,Gary,tx,41.57,-87.32,0.055,,,,3,us-fcc-lms,2026-12-28
+us-9j0kn,,,,92700,W224DI,158339,US-IN,Indianapolis,tx,39.76,-86.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,92700,W224AX,86448,US-IN,Lafayette,tx,40.39,-86.86,0.038,,,,3,us-fcc-lms,2026-12-28
+us-y5zvz,,,,92900,WNDV-FM,41675,US-IN,South Bend,tx,41.61,-86.21,20,,,,3,us-fcc-lms,2026-12-28
+us-37bzk,,,,92900,WSKL,69850,US-IN,Veedersburg,tx,40.11,-87.26,4.5,,,,3,us-fcc-lms,2026-12-28
+us-ct2gn,,,,93100,WTFX-FM,37753,US-IN,Clarksville,tx,38.28,-85.90,4.1,,,,3,us-fcc-lms,2026-12-28
+us-fshb3,,,,93100,WIBC,19524,US-IN,Indianapolis,tx,39.77,-86.00,13.5,,,,3,us-fcc-lms,2026-12-28
+us-fm357,,,,93100,WTJW-LP,196952,US-IN,Jasper,tx,38.37,-86.94,0.016,,,,3,us-fcc-lms,2026-12-28
+us-rjctj,,,,93100,W226CB,156932,US-IN,Newburgh,tx,37.95,-87.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-eg3px,,,,93300,W227CO,141261,US-IN,Cannelton,tx,37.80,-86.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ycgbs,,,,93300,WBTU,22106,US-IN,Kendallville,tx,41.10,-85.14,0.045,,,,3,us-fcc-lms,2026-12-28
+us-290d4,,,,93300,WQTY,37737,US-IN,Linton,tx,39.01,-87.37,12,,,,3,us-fcc-lms,2026-12-28
+us-8zwbe,,,,93500,WLYD,73350,US-IN,Chandler,tx,38.02,-87.36,3.2,,,,3,us-fcc-lms,2026-12-28
+us-fb79r,,,,93500,WKIL-LP,195279,US-IN,Elkhart,tx,41.68,-85.93,0.1,,,,3,us-fcc-lms,2026-12-28
+us-hhc5j,,,,93500,WMXQ,70187,US-IN,Hartford City,tx,40.42,-85.43,3.6,,,,3,us-fcc-lms,2026-12-28
+us-h42sj,,,,93500,W228CX,150595,US-IN,Indianapolis,tx,39.77,-86.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v1ddm,,,,93500,WKHY,63185,US-IN,Lafayette,tx,40.39,-86.97,2.95,,,,3,us-fcc-lms,2026-12-28
+us-y45by,,,,93500,WSBL-LP,124343,US-IN,South Bend,tx,41.67,-86.24,0.089,,,,3,us-fcc-lms,2026-12-28
+us-bjcdg,,,,93500,WITW-LP,124357,US-IN,Valparaiso,tx,41.47,-87.05,0.051,,,,3,us-fcc-lms,2026-12-28
+us-x93j1,,,,93700,WEHP,73712,US-IN,Clinton,tx,39.50,-87.44,1.95,,,,3,us-fcc-lms,2026-12-28
+us-z6vgw,,,,93700,W229CO,156739,US-IN,Fort Wayne,tx,41.11,-85.20,0.23,,,,3,us-fcc-lms,2026-12-28
+us-rx31y,,,,93700,WJWS-LP,193521,US-IN,Jasper,tx,38.40,-86.94,0.1,,,,3,us-fcc-lms,2026-12-28
+us-n1pg3,,,,93700,WRWT-LP,193245,US-IN,Syracuse,tx,41.42,-85.76,0.1,,,,3,us-fcc-lms,2026-12-28
+us-djm7f,,,,93700,W229BX,141319,US-IN,Tell City,tx,38.06,-86.83,0.08,,,,3,us-fcc-lms,2026-12-28
+us-fpd99,,,,93700,WFRR,11041,US-IN,Walton,tx,40.68,-86.21,6,,,,3,us-fcc-lms,2026-12-28
+us-0ntwn,,,,93900,W230BQ,143149,US-IN,Bruceville,tx,38.73,-87.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nhsdv,,,,93900,WNDX,71438,US-IN,Lawrence,tx,39.80,-86.08,0.5,,,,3,us-fcc-lms,2026-12-28
+us-bv6jz,,,,93900,WLCL,58380,US-IN,Sellersburg,tx,38.26,-85.76,2.65,,,,3,us-fcc-lms,2026-12-28
+us-4jnbm,,,,93900,WLQZ-LP,123939,US-IN,Warsaw,tx,41.24,-85.85,0.025,,,,3,us-fcc-lms,2026-12-28
+us-jkcq8,,,,94100,WRNP,46434,US-IN,Roanoke,tx,40.98,-85.28,3.4,,,,3,us-fcc-lms,2026-12-28
+us-82sm0,,,,94100,WLZT,189548,US-IN,Worthington,tx,39.09,-86.74,4.8,,,,3,us-fcc-lms,2026-12-28
+us-js0y5,,,,94300,W232DK,200698,US-IN,Auburn,tx,41.41,-85.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kpqqk,,,,94300,WREB,54600,US-IN,Greencastle,tx,39.66,-86.89,3,,,,3,us-fcc-lms,2026-12-28
+us-y1rt4,,,,94300,W232DM,201340,US-IN,Indianapolis,tx,39.73,-86.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x6bfs,,,,94300,W232DV,140803,US-IN,Lafayette,tx,40.42,-86.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ve576,,,,94300,WIWU-LP,123734,US-IN,Marion,tx,40.52,-85.67,0.1,,,,3,us-fcc-lms,2026-12-28
+us-jy80m,,,,94300,WYRX-FM,12999,US-IN,Plymouth,tx,41.53,-86.27,11.5,,,,3,us-fcc-lms,2026-12-28
+us-4gyk2,,,,94300,W232DP,201505,US-IN,Princeton,tx,38.36,-87.59,0.1,,,,3,us-fcc-lms,2026-12-28
+us-mccq9,,,,94300,WIFE-FM,54151,US-IN,Rushville,tx,39.71,-85.49,1.05,,,,3,us-fcc-lms,2026-12-28
+us-zdn9d,,,,94500,WRZR,12795,US-IN,Loogootee,tx,38.68,-86.91,1.8,,,,3,us-fcc-lms,2026-12-28
+us-x6bfs,,,,94500,W233BT,140800,US-IN,Monticello,tx,40.75,-86.78,0.027,,,,3,us-fcc-lms,2026-12-28
+us-k3ekz,,,,94500,W233AN,140563,US-IN,Richmond,tx,39.83,-84.89,0.12,,,,3,us-fcc-lms,2026-12-28
+us-ww71q,,,,94500,W233AO,156106,US-IN,Salem,tx,38.56,-86.08,0.038,,,,3,us-fcc-lms,2026-12-28
+us-3yfe5,,,,94700,WFBQ,59590,US-IN,Indianapolis,tx,39.90,-86.20,58,,,,3,us-fcc-lms,2026-12-28
+us-qwks0,,,,94700,WLGK,48371,US-IN,New Albany,tx,38.28,-85.90,3.3,,,,3,us-fcc-lms,2026-12-28
+us-4v9j6,,,,94900,W235CU,143146,US-IN,Logansport,tx,40.75,-86.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hg8er,,,,95100,WAJI,59132,US-IN,Fort Wayne,tx,41.10,-85.18,39,,,,3,us-fcc-lms,2026-12-28
+us-tyg9q,,,,95100,W236CR,155847,US-IN,Indianapolis,tx,39.89,-86.21,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vaf72,,,,95100,W236BD,143871,US-IN,Michigan City,tx,41.67,-86.81,0.14,,,,3,us-fcc-lms,2026-12-28
+us-k3cz3,,,,95100,WVNI,7322,US-IN,Nashville,tx,39.18,-86.26,3.8,,,,3,us-fcc-lms,2026-12-28
+us-dadw2,,,,95100,W236AE,77911,US-IN,Terre Haute,tx,39.47,-87.41,0.12,,,,3,us-fcc-lms,2026-12-28
+us-mfktj,,,,95100,WVUR-FM,69776,US-IN,Valparaiso,tx,41.47,-87.04,0.036,,,,3,us-fcc-lms,2026-12-28
+us-7qz0b,,,,95300,WBPE,6336,US-IN,Brookston,tx,40.68,-86.86,2.3,,,,3,us-fcc-lms,2026-12-28
+us-3kc0j,,,,95300,WUME-FM,28600,US-IN,Paoli,tx,38.54,-86.48,4.5,,,,3,us-fcc-lms,2026-12-28
+us-044hw,,,,95300,W237AT,65509,US-IN,Richmond,tx,39.89,-84.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dzda1,,,,95300,WNDI-FM,2395,US-IN,Sullivan,tx,39.09,-87.44,6,,,,3,us-fcc-lms,2026-12-28
+us-pymmy,,,,95500,WFMS,54622,US-IN,Fishers,tx,39.80,-86.08,16,,,,3,us-fcc-lms,2026-12-28
+us-js0y5,,,,95500,W238BH,156701,US-IN,Kendallville,tx,41.46,-85.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jq1kw,,,,95700,WYCM,68985,US-IN,Attica,tx,40.29,-87.25,3.1,,,,3,us-fcc-lms,2026-12-28
+us-mhs03,,,,95700,W239CI,142181,US-IN,Evansville,tx,37.99,-87.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mv4qm,,,,95700,WELT-LP,193114,US-IN,Fort Wayne,tx,41.12,-85.11,0.093,,,,3,us-fcc-lms,2026-12-28
+us-kp3de,,,,95700,WQMF,50763,US-IN,Jeffersonville,tx,38.16,-85.92,28.5,,,,3,us-fcc-lms,2026-12-28
+us-pbtta,,,,95700,WRDI,49174,US-IN,Nappanee,tx,41.45,-86.08,2.5,,,,3,us-fcc-lms,2026-12-28
+us-x6bfs,,,,95900,W240BJ,140647,US-IN,Crown Point,tx,41.35,-87.40,0.01,,,,3,us-fcc-lms,2026-12-28
+us-2hg6a,,,,95900,WFDM-FM,21842,US-IN,Franklin,tx,39.51,-86.07,3.4,,,,3,us-fcc-lms,2026-12-28
+us-cr11m,,,,95900,WEFM,41677,US-IN,Michigan City,tx,41.72,-86.86,2.7,,,,3,us-fcc-lms,2026-12-28
+us-0qc1z,,,,95900,WHLR,66296,US-IN,Seelyville,tx,39.57,-87.40,4.1,,,,3,us-fcc-lms,2026-12-28
+us-ntyx1,,,,95900,WKID,55249,US-IN,Vevay,tx,38.84,-85.03,2.8,,,,3,us-fcc-lms,2026-12-28
+us-2rjz5,,,,95900,WKUZ,69496,US-IN,Wabash,tx,40.83,-85.79,4.2,,,,3,us-fcc-lms,2026-12-28
+us-2gcmf,,,,95900,W240CE,153936,US-IN,Washington,tx,38.60,-87.17,0.099,,,,3,us-fcc-lms,2026-12-28
+us-2xyrh,,,,96100,W241CD,59135,US-IN,Bloomington,tx,39.15,-86.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g8ws8,,,,96100,W241CK,141238,US-IN,Jeffersonville,tx,38.27,-85.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-axnbg,,,,96100,WQLK,6749,US-IN,Richmond,tx,39.89,-84.94,50,,,,3,us-fcc-lms,2026-12-28
+us-n9kpw,,,,96100,W241AD,79264,US-IN,South Bend,tx,41.62,-86.22,0.21,,,,3,us-fcc-lms,2026-12-28
+us-bvppm,,,,96300,WJAA,42022,US-IN,Austin,tx,38.85,-85.82,3,,,,3,us-fcc-lms,2026-12-28
+us-gweg0,,,,96300,WXKE,22287,US-IN,Churubusco,tx,41.19,-85.23,8.4,,,,3,us-fcc-lms,2026-12-28
+us-pw072,,,,96300,WMCV,184958,US-IN,Farmersburg,tx,39.25,-87.38,6,,,,3,us-fcc-lms,2026-12-28
+us-d526k,,,,96300,WYHX,60207,US-IN,Indianapolis,tx,39.78,-86.15,3.3,,,,3,us-fcc-lms,2026-12-28
+us-w04dv,,,,96500,WAZY-FM,68970,US-IN,Lafayette,tx,40.38,-87.13,50,,,,3,us-fcc-lms,2026-12-28
+us-g1fb7,,,,96500,WGZB-FM,53202,US-IN,Lanesville,tx,38.17,-85.91,1.2,,,,3,us-fcc-lms,2026-12-28
+us-qv5sp,,,,96500,W243AJ,78392,US-IN,Mishawaka,tx,41.70,-86.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yzy86,,,,96500,W243CL,142111,US-IN,Shelbyville,tx,39.56,-85.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g66fw,,,,96700,WBKQ,68150,US-IN,Alexandria,tx,40.18,-85.67,2.5,,,,3,us-fcc-lms,2026-12-28
+us-vnt7z,,,,96700,WBWB,68968,US-IN,Bloomington,tx,39.16,-86.47,1.65,,,,3,us-fcc-lms,2026-12-28
+us-4afn3,,,,96700,W244DN,143959,US-IN,Indianapolis,tx,39.87,-86.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-99jhh,,,,96700,WCOE,36541,US-IN,La Porte,tx,41.63,-86.76,3,,,,3,us-fcc-lms,2026-12-28
+us-x6bfs,,,,96700,W244DF,140808,US-IN,Logansport,tx,40.76,-86.27,0.038,,,,3,us-fcc-lms,2026-12-28
+us-t5cb5,,,,96700,WORX-FM,17622,US-IN,Madison,tx,38.74,-85.36,1.05,,,,3,us-fcc-lms,2026-12-28
+us-m65qx,,,,96700,WFML,66637,US-IN,Vincennes,tx,38.65,-87.48,2.15,,,,3,us-fcc-lms,2026-12-28
+us-j7vy9,,,,96900,WYIR-LP,123501,US-IN,Baugh City,tx,38.06,-87.44,0.058,,,,3,us-fcc-lms,2026-12-28
+us-30a5t,,,,96900,WHPZ,6335,US-IN,Bremen,tx,41.41,-86.03,2,,,,3,us-fcc-lms,2026-12-28
+us-v723a,,,,96900,W245CA,157030,US-IN,Fort Wayne,tx,41.10,-85.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-02j2n,,,,96900,W245CO,155830,US-IN,Frankfort,tx,40.30,-86.53,0.23,,,,3,us-fcc-lms,2026-12-28
+us-nm1g6,,,,96900,WKLO,88536,US-IN,Hardinsburg,tx,38.47,-86.41,3.5,,,,3,us-fcc-lms,2026-12-28
+us-9s5ss,,,,96900,WMKI-LP,193107,US-IN,Terre Haute,tx,39.43,-87.41,0.1,,,,3,us-fcc-lms,2026-12-28
+us-fx9m6,,,,97100,WLHK,19522,US-IN,Shelbyville,tx,39.67,-86.03,2.7,,,,3,us-fcc-lms,2026-12-28
+us-kzm9r,,,,97100,W246DV,89020,US-IN,South Bend,tx,41.74,-86.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5tbab,,,,97300,W247AY,145141,US-IN,Bedford,tx,38.87,-86.49,0.027,,,,3,us-fcc-lms,2026-12-28
+us-akbkc,,,,97300,WMEE,51726,US-IN,Fort Wayne,tx,41.11,-85.20,26,,,,3,us-fcc-lms,2026-12-28
+us-k3ekz,,,,97300,W247DN,140566,US-IN,Richmond,tx,39.83,-84.93,0.055,,,,3,us-fcc-lms,2026-12-28
+us-0ntwn,,,,97300,W247CZ,201171,US-IN,Washington,tx,38.65,-87.17,0.24,,,,3,us-fcc-lms,2026-12-28
+us-jsbmy,,,,97300,WWCC-LP,123509,US-IN,West Lafayette,tx,40.39,-86.86,0.014,,,,3,us-fcc-lms,2026-12-28
+us-1b6v3,,,,97500,W248AF,142694,US-IN,Batesville,tx,39.31,-85.22,0.12,,,,3,us-fcc-lms,2026-12-28
+us-vb073,,,,97500,W248AW,140551,US-IN,Indianapolis,tx,39.89,-86.21,0.15,,,,3,us-fcc-lms,2026-12-28
+us-py8y1,,,,97500,W248AP,143899,US-IN,Valparaiso,tx,41.52,-87.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bw0q0,,,,97700,WZOW-FM,49558,US-IN,Goshen,tx,41.60,-85.93,2.9,,,,3,us-fcc-lms,2026-12-28
+us-jp04v,,,,97700,W249DS,200673,US-IN,Huntington,tx,40.98,-85.28,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0g885,,,,97700,WTGO-LP,124424,US-IN,Lafayette,tx,40.39,-86.86,0.1,,,,3,us-fcc-lms,2026-12-28
+us-68r41,,,,97700,W249DG,141722,US-IN,North Vernon,tx,39.00,-85.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gyjt9,,,,97700,WLQI,7309,US-IN,Rensselaer,tx,40.97,-87.15,2.95,,,,3,us-fcc-lms,2026-12-28
+us-fcxt5,,,,97700,WCLS,61922,US-IN,Spencer,tx,39.22,-86.64,6,,,,3,us-fcc-lms,2026-12-28
+us-0ntwn,,,,97700,W249DC,146854,US-IN,Vincennes,tx,38.71,-87.50,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ddgjv,,,,97900,WGNR-FM,2215,US-IN,Anderson,tx,40.06,-85.71,50,,,,3,us-fcc-lms,2026-12-28
+us-9kr1p,,,,97900,WSLM-FM,55319,US-IN,Salem,tx,38.64,-86.16,3,,,,3,us-fcc-lms,2026-12-28
+us-ks7mg,,,,97900,W250BZ,152488,US-IN,Terre Haute,tx,39.47,-87.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4jh97,,,,98100,W251AG,5879,US-IN,Bloomington,tx,39.17,-86.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r9049,,,,98100,W251CK,201117,US-IN,Columbus,tx,39.23,-85.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nbkc7,,,,98100,WIBN,28200,US-IN,Earl Park,tx,40.57,-87.45,25,,,,3,us-fcc-lms,2026-12-28
+us-gkd6x,,,,98100,W251AR,157025,US-IN,Goshen,tx,41.60,-85.93,0.013,,,,3,us-fcc-lms,2026-12-28
+us-nddyr,,,,98100,WRAY-FM,53568,US-IN,Princeton,tx,38.36,-87.59,50,,,,3,us-fcc-lms,2026-12-28
+us-vyky5,,,,98300,W252CY,143533,US-IN,Anderson,tx,40.07,-85.70,0.055,,,,3,us-fcc-lms,2026-12-28
+us-xhkr7,,,,98300,WYMR,190232,US-IN,Culver,tx,41.32,-86.61,6,,,,3,us-fcc-lms,2026-12-28
+us-bth6b,,,,98300,W252CX,155842,US-IN,Frankfort,tx,40.29,-86.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g0pbt,,,,98300,WZRL,54705,US-IN,Plainfield,tx,39.76,-86.38,3,,,,3,us-fcc-lms,2026-12-28
+us-ydgfp,,,,98300,W252BY,155980,US-IN,Seymour,tx,38.96,-85.89,0.1,,,,3,us-fcc-lms,2026-12-28
+us-vssyz,,,,98300,WZZY,71415,US-IN,Winchester,tx,40.09,-84.94,3,,,,3,us-fcc-lms,2026-12-28
+us-m1vyj,,,,98500,WHUM-LP,124012,US-IN,Columbus,tx,39.21,-85.92,0.1,,,,3,us-fcc-lms,2026-12-28
+us-z16e9,,,,98500,W253BF,152876,US-IN,Evansville,tx,37.99,-87.59,0.12,,,,3,us-fcc-lms,2026-12-28
+us-3x9q8,,,,98500,WQKZ,15906,US-IN,Ferdinand,tx,38.16,-86.84,3.6,,,,3,us-fcc-lms,2026-12-28
+us-kvnms,,,,98500,WJHI-LP,196195,US-IN,Jeffersonville,tx,38.32,-85.71,0.076,,,,3,us-fcc-lms,2026-12-28
+us-dwd8r,,,,98500,WMYK,71277,US-IN,Peru,tx,40.63,-86.04,6,,,,3,us-fcc-lms,2026-12-28
+us-8b1zd,,,,98500,WSHI-LP,124813,US-IN,Shelbyville,tx,39.45,-85.80,0.1,,,,3,us-fcc-lms,2026-12-28
+us-t46wg,,,,98700,WQME,2216,US-IN,Anderson,tx,40.06,-85.71,4.5,,,,3,us-fcc-lms,2026-12-28
+us-r0b3e,,,,98700,WASK-FM,59361,US-IN,Battle Ground,tx,40.39,-86.86,4.4,,,,3,us-fcc-lms,2026-12-28
+us-2xyrh,,,,98700,W254DP,202440,US-IN,Bloomington,tx,39.15,-86.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b21p8,,,,98700,WLFQ-LP,124486,US-IN,Elkhart,tx,41.68,-86.06,0.1,,,,3,us-fcc-lms,2026-12-28
+us-02j2n,,,,98700,W274CI,202063,US-IN,Lebanon,tx,40.04,-86.46,0.099,,,,3,us-fcc-lms,2026-12-28
+us-60edk,,,,98700,W254CO,144367,US-IN,Paoli,tx,38.54,-86.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gkd6x,,,,98700,W254BG,157053,US-IN,Warsaw,tx,41.22,-85.78,0.027,,,,3,us-fcc-lms,2026-12-28
+us-x6bfs,,,,98900,W255BH,157049,US-IN,Bremen,tx,41.42,-86.31,0.013,,,,3,us-fcc-lms,2026-12-28
+us-t8d5g,,,,98900,WYRZ-LP,196297,US-IN,Brownsburg,tx,39.85,-86.39,0.1,,,,3,us-fcc-lms,2026-12-28
+us-zdf7g,,,,98900,WGRM-LP,778273,US-IN,Columbus,tx,39.25,-85.94,0.1,,,,3,us-fcc-lms,2026-12-28
+us-dadw2,,,,98900,W255BG,155958,US-IN,Greensburg,tx,39.32,-85.49,0.08,,,,3,us-fcc-lms,2026-12-28
+us-3pd4k,,,,98900,W255DD,201048,US-IN,Mooresville,tx,39.61,-86.42,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c15c1,,,,98900,W255DQ,144365,US-IN,Poseyville,tx,38.09,-87.69,0.18,,,,3,us-fcc-lms,2026-12-28
+us-y22qm,,,,98900,WBYR,55659,US-IN,Woodburn,tx,40.95,-84.89,50,,,,3,us-fcc-lms,2026-12-28
+us-5ms9d,,,,99100,WIUX-LP,123644,US-IN,Bloomington,tx,39.17,-86.52,0.022,,,,3,us-fcc-lms,2026-12-28
+us-tx5qz,,,,99100,WQRT-LP,193037,US-IN,Indianapolis,tx,39.77,-86.12,0.1,,,,3,us-fcc-lms,2026-12-28
+us-n44jf,,,,99100,W256DA,151664,US-IN,Jasper,tx,38.35,-86.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4r1wz,,,,99300,WSCH,16256,US-IN,Aurora,tx,38.97,-84.95,1.15,,,,3,us-fcc-lms,2026-12-28
+us-9vh4h,,,,99300,WPMQ-LP,196721,US-IN,Charlestown,tx,38.44,-85.66,0.025,,,,3,us-fcc-lms,2026-12-28
+us-ga01v,,,,99300,WKVI-FM,33328,US-IN,Knox,tx,41.32,-86.60,3.3,,,,3,us-fcc-lms,2026-12-28
+us-se3yk,,,,99300,W257DO,144354,US-IN,Seymour,tx,38.98,-85.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r905s,,,,99300,WCJC,41840,US-IN,Van Buren,tx,40.63,-85.50,3,,,,3,us-fcc-lms,2026-12-28
+us-ej7ax,,,,99500,W258BY,139493,US-IN,Fort Wayne,tx,41.10,-85.19,0.115,,,,3,us-fcc-lms,2026-12-28
+us-awpdd,,,,99500,WZPL,47144,US-IN,Greenfield,tx,39.77,-86.00,19,,,,3,us-fcc-lms,2026-12-28
+us-8afv8,,,,99500,W258BD,147695,US-IN,Ligonier,tx,41.46,-85.59,0.12,,,,3,us-fcc-lms,2026-12-28
+us-dw1qa,,,,99500,W258BA,152754,US-IN,Terre Haute,tx,39.45,-87.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-tyg9q,,,,99700,WSHW,33466,US-IN,Frankfort,tx,40.42,-86.41,50,,,,3,us-fcc-lms,2026-12-28
+us-g524d,,,,99700,W259BJ,145308,US-IN,Warsaw,tx,41.22,-85.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4bfd0,,,,99900,W260BR,157044,US-IN,Auburn,tx,41.27,-85.08,0.038,,,,3,us-fcc-lms,2026-12-28
+us-tsqhp,,,,99900,W249BP,152593,US-IN,Boonville,tx,38.04,-87.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9z5rs,,,,99900,WTHI-FM,70652,US-IN,Terre Haute,tx,39.46,-87.48,24.5,,,,3,us-fcc-lms,2026-12-28
+us-rdnc3,,,,100100,WFCV-FM,71464,US-IN,Bluffton,tx,40.74,-85.17,6,,,,3,us-fcc-lms,2026-12-28
+us-rtw80,,,,100100,W261CW,141110,US-IN,Evansville,tx,37.89,-87.54,0.043,,,,3,us-fcc-lms,2026-12-28
+us-k2mk1,,,,100100,WFLQ,72842,US-IN,French Lick,tx,38.59,-86.61,6,,,,3,us-fcc-lms,2026-12-28
+us-qzx7j,,,,100100,WSHT-LP,193496,US-IN,Indianapolis,tx,39.83,-86.16,0.1,,,,3,us-fcc-lms,2026-12-28
+us-65y07,,,,100100,WHHC-LP,123622,US-IN,New Castle,tx,39.92,-85.37,0.1,,,,3,us-fcc-lms,2026-12-28
+us-dadw2,,,,100100,W261CM,155991,US-IN,Seymour,tx,38.96,-85.88,0.12,,,,3,us-fcc-lms,2026-12-28
+us-fjy4m,,,,100100,WFRI,53645,US-IN,Winamac,tx,41.04,-86.52,6,,,,3,us-fcc-lms,2026-12-28
+us-sqn6c,,,,100300,WLKI,36273,US-IN,Angola,tx,41.68,-85.00,4,,,,3,us-fcc-lms,2026-12-28
+us-qvdsv,,,,100300,WYGB,18668,US-IN,Edinburgh,tx,39.26,-86.11,4.9,,,,3,us-fcc-lms,2026-12-28
+us-mf51x,,,,100500,WQSW-LP,124483,US-IN,Fort Wayne,tx,41.17,-85.09,0.085,,,,3,us-fcc-lms,2026-12-28
+us-arh51,,,,100500,WWKI,60133,US-IN,Kokomo,tx,40.45,-86.04,50,,,,3,us-fcc-lms,2026-12-28
+us-3pd4k,,,,100500,W263CH,141568,US-IN,Martinsville,tx,39.44,-86.47,0.23,,,,3,us-fcc-lms,2026-12-28
+us-rcj5a,,,,100500,WSJD,55111,US-IN,Princeton,tx,38.20,-87.61,4.4,,,,3,us-fcc-lms,2026-12-28
+us-dadw2,,,,100700,W264AL,84366,US-IN,Columbus,tx,39.20,-85.96,0.06,,,,3,us-fcc-lms,2026-12-28
+us-78y6y,,,,100700,WEJK-LP,196751,US-IN,Connersville,tx,39.65,-85.15,0.091,,,,3,us-fcc-lms,2026-12-28
+us-gttkn,,,,100700,WBYT,51723,US-IN,Elkhart,tx,41.62,-86.19,15,,,,3,us-fcc-lms,2026-12-28
+us-z16e9,,,,100700,W264DM,201278,US-IN,Evansville,tx,37.94,-87.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6ebjy,,,,100700,W264DY,143915,US-IN,Gary,tx,41.57,-87.32,0.225,,,,3,us-fcc-lms,2026-12-28
+us-ha6tk,,,,100700,W264BP,141820,US-IN,Nashville,tx,39.24,-86.30,0.027,,,,3,us-fcc-lms,2026-12-28
+us-sneyg,,,,100700,WMGI,6828,US-IN,Terre Haute,tx,39.46,-87.48,32,,,,3,us-fcc-lms,2026-12-28
+us-x6bfs,,,,100900,W265CP,140809,US-IN,Buffalo,tx,40.75,-86.78,0.027,,,,3,us-fcc-lms,2026-12-28
+us-tkq9r,,,,100900,W265CY,143200,US-IN,Fort Wayne,tx,41.11,-85.20,0.05,,,,3,us-fcc-lms,2026-12-28
+us-mrhjn,,,,100900,WBDC,17623,US-IN,Huntingburg,tx,38.21,-86.90,11,,,,3,us-fcc-lms,2026-12-28
+us-xred9,,,,100900,W265DK,144379,US-IN,Madison,tx,38.74,-85.36,0.25,,,,3,us-fcc-lms,2026-12-28
+us-neczg,,,,100900,WPGW-FM,73878,US-IN,Portland,tx,40.44,-85.02,4.6,,,,3,us-fcc-lms,2026-12-28
+us-af40r,,,,100900,W265DN,65516,US-IN,Richmond,tx,39.83,-84.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cc5v3,,,,100900,WHHH,6420,US-IN,Speedway,tx,39.80,-86.08,6,,,,3,us-fcc-lms,2026-12-28
+us-r5ddj,,,,101100,W266DM,201642,US-IN,Anderson,tx,40.18,-85.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-w439n,,,,101100,WDCK,87626,US-IN,Bloomfield,tx,39.09,-86.74,3.8,,,,3,us-fcc-lms,2026-12-28
+us-ww71q,,,,101100,W266CH,147063,US-IN,Seymour,tx,38.96,-85.89,0.028,,,,3,us-fcc-lms,2026-12-28
+us-maavb,,,,101100,W266BF,147678,US-IN,South Bend,tx,41.62,-86.20,0.067,,,,3,us-fcc-lms,2026-12-28
+us-py7y6,,,,101100,WIOE-FM,36577,US-IN,South Whitley,tx,41.09,-85.63,6,,,,3,us-fcc-lms,2026-12-28
+us-r85t1,,,,101300,W267BE,153170,US-IN,Angola,tx,41.68,-85.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0qdk8,,,,101300,WJJD-LP,123669,US-IN,Kokomo,tx,40.50,-86.10,0.1,,,,3,us-fcc-lms,2026-12-28
+us-3gxem,,,,101300,W267BN,140156,US-IN,Marion,tx,40.53,-85.65,0.17,,,,3,us-fcc-lms,2026-12-28
+us-2gcmf,,,,101300,W267CP,200296,US-IN,Montgomery,tx,38.62,-86.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6x5rn,,,,101300,WNHE-LP,194699,US-IN,New Haven,tx,41.07,-85.02,0.1,,,,3,us-fcc-lms,2026-12-28
+us-s1k2r,,,,101300,WFMG,41845,US-IN,Richmond,tx,39.83,-84.93,0.82,,,,3,us-fcc-lms,2026-12-28
+us-1j6fq,,,,101300,WBAA-FM,53947,US-IN,West Lafayette,tx,40.37,-86.94,14,,,,3,us-fcc-lms,2026-12-28
+us-e2ypx,,,,101500,WKKG,72259,US-IN,Columbus,tx,39.19,-85.95,50,,,,3,us-fcc-lms,2026-12-28
+us-djm7f,,,,101500,WBGW-FM,47099,US-IN,Fort Branch,tx,38.31,-87.56,2.1,,,,3,us-fcc-lms,2026-12-28
+us-8znvb,,,,101500,W268DI,202830,US-IN,Gary,tx,41.53,-87.38,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6pwxe,,,,101500,W268BJ,138137,US-IN,Muncie,tx,40.19,-85.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bvqhk,,,,101500,WNSN,73984,US-IN,South Bend,tx,41.62,-86.22,13,,,,3,us-fcc-lms,2026-12-28
+us-625ps,,,,101700,WIKL,52508,US-IN,Elwood,tx,40.28,-85.86,6,,,,3,us-fcc-lms,2026-12-28
+us-t54d6,,,,101700,WLDE,59134,US-IN,Fort Wayne,tx,41.08,-85.07,6,,,,3,us-fcc-lms,2026-12-28
+us-dadw2,,,,101700,W269BU,156008,US-IN,French Lick,tx,38.55,-86.63,0.038,,,,3,us-fcc-lms,2026-12-28
+us-06a1k,,,,101700,WIVR,82091,US-IN,Kentland,tx,40.86,-87.59,3.2,,,,3,us-fcc-lms,2026-12-28
+us-jb6n5,,,,101700,W269DJ,200917,US-IN,Lafayette,tx,40.39,-86.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r9r91,,,,101700,W269BP,148424,US-IN,Richmond,tx,39.89,-84.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-98qdn,,,,101900,W270BH,150676,US-IN,Bloomington,tx,39.14,-86.50,0.163,,,,3,us-fcc-lms,2026-12-28
+us-np1fn,,,,101900,WKLU,54289,US-IN,Brownsburg,tx,39.79,-86.30,3.75,,,,3,us-fcc-lms,2026-12-28
+us-df16c,,,,101900,W270DK,201230,US-IN,Elkhart,tx,41.67,-85.95,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jy996,,,,101900,WARU-FM,78254,US-IN,Roann,tx,40.81,-85.94,3.6,,,,3,us-fcc-lms,2026-12-28
+us-5tbab,,,,102100,W271BG,140677,US-IN,Columbus,tx,39.25,-85.94,0.055,,,,3,us-fcc-lms,2026-12-28
+us-aqzd2,,,,102100,W271BX,155852,US-IN,Frankfort,tx,40.29,-86.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-px4m6,,,,102100,W271BY,143506,US-IN,Pendleton,tx,40.18,-85.73,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bexp7,,,,102300,WGBJ,8080,US-IN,Auburn,tx,41.35,-85.17,6,,,,3,us-fcc-lms,2026-12-28
+us-mfyr4,,,,102300,WLHM,38276,US-IN,Logansport,tx,40.75,-86.31,3,,,,3,us-fcc-lms,2026-12-28
+us-kbn3p,,,,102300,WCBK-FM,57351,US-IN,Martinsville,tx,39.44,-86.47,6,,,,3,us-fcc-lms,2026-12-28
+us-gd6at,,,,102300,WUBU,63772,US-IN,New Carlisle,tx,41.73,-86.41,2,,,,3,us-fcc-lms,2026-12-28
+us-qkxxa,,,,102300,WBTO-FM,52567,US-IN,Petersburg,tx,38.51,-87.29,3,,,,3,us-fcc-lms,2026-12-28
+us-wc380,,,,102500,W273DY,202444,US-IN,Evansville,tx,38.18,-87.49,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fsan9,,,,102500,WMDH-FM,74092,US-IN,New Castle,tx,40.06,-85.38,50,,,,3,us-fcc-lms,2026-12-28
+us-ws4h7,,,,102500,WPHZ,43248,US-IN,Orleans,tx,38.64,-86.45,6,,,,3,us-fcc-lms,2026-12-28
+us-rc4bj,,,,102700,W274AD,81220,US-IN,Corydon,tx,38.19,-86.13,0.23,,,,3,us-fcc-lms,2026-12-28
+us-fjcxe,,,,102700,WAOR,63773,US-IN,Ligonier,tx,41.48,-85.59,2,,,,3,us-fcc-lms,2026-12-28
+us-j9qq2,,,,102700,WBOW,6334,US-IN,Terre Haute,tx,39.55,-87.48,28,,,,3,us-fcc-lms,2026-12-28
+us-09pfp,,,,102900,WXCH,16255,US-IN,Columbus,tx,39.24,-85.88,5.1,,,,3,us-fcc-lms,2026-12-28
+us-4cdtk,,,,102900,WXXB,72676,US-IN,Delphi,tx,40.61,-86.68,4,,,,3,us-fcc-lms,2026-12-28
+us-4gb1y,,,,102900,W275BD,143744,US-IN,Greenfield,tx,39.93,-86.18,0.013,,,,3,us-fcc-lms,2026-12-28
+us-90567,,,,102900,WJCI,28206,US-IN,Huntington,tx,40.93,-85.39,4.7,,,,3,us-fcc-lms,2026-12-28
+us-thd2q,,,,102900,W275AJ,156385,US-IN,Muncie,tx,40.09,-85.39,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jc58y,,,,103100,W276DM,201732,US-IN,Auburn,tx,41.33,-85.05,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bebhv,,,,103100,W276BF,140545,US-IN,Bloomington,tx,39.20,-86.56,0.027,,,,3,us-fcc-lms,2026-12-28
+us-s5fnx,,,,103100,WHME,37149,US-IN,South Bend,tx,41.60,-86.21,3,,,,3,us-fcc-lms,2026-12-28
+us-h339t,,,,103100,WVLP-LP,123821,US-IN,Valparaiso,tx,41.46,-87.05,0.082,,,,3,us-fcc-lms,2026-12-28
+us-81kyk,,,,103300,W277AK,83637,US-IN,Fort Wayne,tx,41.10,-85.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hrkjx,,,,103300,WOLT,59589,US-IN,Indianapolis,tx,39.90,-86.20,4.8,,,,3,us-fcc-lms,2026-12-28
+us-d7vde,,,,103300,WAXL,64420,US-IN,Santa Claus,tx,38.21,-87.01,3,,,,3,us-fcc-lms,2026-12-28
+us-fq5vd,,,,103500,WDBF-LP,196622,US-IN,Decatur,tx,40.84,-84.91,0.1,,,,3,us-fcc-lms,2026-12-28
+us-jv6j9,,,,103500,WIAH-LP,193041,US-IN,Evansville,tx,38.04,-87.57,0.095,,,,3,us-fcc-lms,2026-12-28
+us-cjvjc,,,,103500,W278BB,142404,US-IN,Greensburg,tx,39.34,-85.48,0.027,,,,3,us-fcc-lms,2026-12-28
+us-21hyf,,,,103500,W278BY,143722,US-IN,Muncie,tx,40.16,-85.43,0.013,,,,3,us-fcc-lms,2026-12-28
+us-zjd5q,,,,103500,WAWC,72487,US-IN,Syracuse,tx,41.43,-85.75,3,,,,3,us-fcc-lms,2026-12-28
+us-ep25k,,,,103700,W279CL,142530,US-IN,Anderson,tx,40.18,-85.67,0.097,,,,3,us-fcc-lms,2026-12-28
+us-dadw2,,,,103700,WFIU,68269,US-IN,Bloomington,tx,39.14,-86.50,1,,,,3,us-fcc-lms,2026-12-28
+us-0xhp0,,,,103700,WGOO-LP,194022,US-IN,Fremont,tx,41.72,-84.92,0.086,,,,3,us-fcc-lms,2026-12-28
+us-9qh3r,,,,103700,WHZR,7820,US-IN,Royal Center,tx,40.87,-86.50,6,,,,3,us-fcc-lms,2026-12-28
+us-264aw,,,,103900,WRBI,2873,US-IN,Batesville,tx,39.22,-85.26,2.65,,,,3,us-fcc-lms,2026-12-28
+us-v3vr3,,,,103900,W280FR,202454,US-IN,Beech Grove,tx,39.74,-86.09,0.099,,,,3,us-fcc-lms,2026-12-28
+us-dac4b,,,,103900,WIMC,8094,US-IN,Crawfordsville,tx,40.13,-86.90,1.35,,,,3,us-fcc-lms,2026-12-28
+us-vypad,,,,103900,WXRD,39382,US-IN,Crown Point,tx,41.32,-87.36,1.35,,,,3,us-fcc-lms,2026-12-28
+us-3fwr6,,,,103900,WWFW,56765,US-IN,Fort Wayne,tx,41.11,-85.17,1.6,,,,3,us-fcc-lms,2026-12-28
+us-j8q79,,,,103900,WRBR-FM,27145,US-IN,South Bend,tx,41.70,-86.16,3,,,,3,us-fcc-lms,2026-12-28
+us-y0zrb,,,,104100,WCYI-LP,196269,US-IN,Bloomington,tx,39.15,-86.52,0.008,,,,3,us-fcc-lms,2026-12-28
+us-e6e1y,,,,104100,WIKY-FM,61014,US-IN,Evansville,tx,37.99,-87.60,39,,,,3,us-fcc-lms,2026-12-28
+us-crmd0,,,,104100,W281BG,157006,US-IN,Knightsville,tx,39.56,-87.12,0.12,,,,3,us-fcc-lms,2026-12-28
+us-and99,,,,104100,WLBC-FM,17602,US-IN,Muncie,tx,40.16,-85.43,6.8,,,,3,us-fcc-lms,2026-12-28
+us-ytn0d,,,,104300,WAYI,76595,US-IN,Charlestown,tx,38.48,-85.63,3,,,,3,us-fcc-lms,2026-12-28
+us-3ser9,,,,104300,W282CH,144600,US-IN,Fort Wayne,tx,41.07,-85.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3ehwv,,,,104300,WLEG-LP,192471,US-IN,Goshen,tx,41.57,-85.79,0.1,,,,3,us-fcc-lms,2026-12-28
+us-f8wkw,,,,104300,W282AZ,142225,US-IN,Greensburg,tx,39.34,-85.48,0.027,,,,3,us-fcc-lms,2026-12-28
+us-2z2f8,,,,104300,W282CJ,145220,US-IN,Lafayette,tx,40.39,-86.86,0.099,,,,3,us-fcc-lms,2026-12-28
+us-hh3ay,,,,104500,WJJK,28609,US-IN,Noblesville,tx,39.84,-86.17,50,,,,3,us-fcc-lms,2026-12-28
+us-64zah,,,,104500,W283CO,142578,US-IN,Rensselaer,tx,40.97,-87.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6ebjy,,,,104700,WFRN-FM,53639,US-IN,Elkhart,tx,41.62,-85.96,50,,,,3,us-fcc-lms,2026-12-28
+us-845h2,,,,104700,W284CY,151550,US-IN,Hammond,tx,41.60,-87.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xt4pt,,,,104700,WITZ-FM,30584,US-IN,Jasper,tx,38.35,-86.94,50,,,,3,us-fcc-lms,2026-12-28
+us-6n6j9,,,,104900,WINN,41891,US-IN,Columbus,tx,39.19,-85.96,6,,,,3,us-fcc-lms,2026-12-28
+us-rkmfb,,,,104900,WTSX-LP,193669,US-IN,Kokomo,tx,40.50,-86.13,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bza6x,,,,104900,WERK,1723,US-IN,Muncie,tx,40.16,-85.43,3.3,,,,3,us-fcc-lms,2026-12-28
+us-5fwzy,,,,104900,WAXI,14232,US-IN,Rockville,tx,39.73,-87.30,1.7,,,,3,us-fcc-lms,2026-12-28
+us-rspxh,,,,105100,WHCC,33540,US-IN,Ellettsville,tx,39.24,-86.70,1.85,,,,3,us-fcc-lms,2026-12-28
+us-vjkgr,,,,105100,WQHK-FM,29859,US-IN,Huntertown,tx,41.11,-85.20,10.5,,,,3,us-fcc-lms,2026-12-28
+us-5v17g,,,,105100,W286CM,155792,US-IN,Indianapolis,tx,39.76,-86.01,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qv5sp,,,,105300,W287BL,150311,US-IN,Elkhart,tx,41.62,-85.96,0.165,,,,3,us-fcc-lms,2026-12-28
+us-3asb5,,,,105300,WJLT,36946,US-IN,Evansville,tx,38.08,-87.61,50,,,,3,us-fcc-lms,2026-12-28
+us-6ebjy,,,,105300,W287BE,147788,US-IN,Greenwood,tx,39.63,-86.13,0.001,,,,3,us-fcc-lms,2026-12-28
+us-dk543,,,,105300,WKOA,71064,US-IN,Lafayette,tx,40.40,-86.85,50,,,,3,us-fcc-lms,2026-12-28
+us-7rvtf,,,,105300,W287BC,142707,US-IN,Portland,tx,40.44,-85.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5q6zn,,,,105300,WMPI,14957,US-IN,Scottsburg,tx,38.69,-85.69,2.2,,,,3,us-fcc-lms,2026-12-28
+us-yvarv,,,,105500,WQRK,437,US-IN,Bedford,tx,38.91,-86.47,2,,,,3,us-fcc-lms,2026-12-28
+us-mezhr,,,,105500,W288CM,141935,US-IN,Connersville,tx,39.64,-85.15,0.037,,,,3,us-fcc-lms,2026-12-28
+us-vgc53,,,,105500,W288EI,202147,US-IN,Fort Wayne,tx,41.07,-85.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-emmhz,,,,105500,WQHU-LP,124382,US-IN,Huntington,tx,40.95,-85.51,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ktd6p,,,,105500,WTHD,36274,US-IN,Lagrange,tx,41.62,-85.35,2.4,,,,3,us-fcc-lms,2026-12-28
+us-7q8zz,,,,105500,W288DN,200567,US-IN,Marion,tx,40.60,-85.66,0.21,,,,3,us-fcc-lms,2026-12-28
+us-en5v8,,,,105500,WLJE,53056,US-IN,Valparaiso,tx,41.52,-87.02,1.25,,,,3,us-fcc-lms,2026-12-28
+us-g7we6,,,,105500,WVIG,68824,US-IN,West Terre Haute,tx,39.45,-87.47,3.3,,,,3,us-fcc-lms,2026-12-28
+us-7n3mk,,,,105700,WUZR,41004,US-IN,Bicknell,tx,38.73,-87.41,1.8,,,,3,us-fcc-lms,2026-12-28
+us-s7phc,,,,105700,WCJZ,83101,US-IN,Cannelton,tx,37.80,-86.85,2,,,,3,us-fcc-lms,2026-12-28
+us-sdv8k,,,,105700,WYXB,51432,US-IN,Indianapolis,tx,39.80,-86.08,4.5,,,,3,us-fcc-lms,2026-12-28
+us-8k0cx,,,,105700,WJUK-LP,124016,US-IN,Plymouth,tx,41.34,-86.31,0.1,,,,3,us-fcc-lms,2026-12-28
+us-53neg,,,,105700,WETF-LP,191908,US-IN,South Bend,tx,41.67,-86.24,0.069,,,,3,us-fcc-lms,2026-12-28
+us-dx9f9,,,,105900,WLDC-LP,124209,US-IN,Goshen,tx,41.59,-85.82,0.094,,,,3,us-fcc-lms,2026-12-28
+us-y0ya5,,,,105900,W290CM,155740,US-IN,Lafayette,tx,40.30,-86.90,0.22,,,,3,us-fcc-lms,2026-12-28
+us-dn970,,,,105900,WJOT-FM,13537,US-IN,Wabash,tx,40.83,-85.81,6,,,,3,us-fcc-lms,2026-12-28
+us-dadw2,,,,106100,W291AM,84805,US-IN,Kokomo,tx,40.46,-86.13,0.17,,,,3,us-fcc-lms,2026-12-28
+us-3gxem,,,,106100,W291AH,78600,US-IN,Muncie,tx,40.19,-85.38,0.027,,,,3,us-fcc-lms,2026-12-28
+us-7th9e,,,,106100,WDKS,48710,US-IN,Newburgh,tx,37.95,-87.42,6,,,,3,us-fcc-lms,2026-12-28
+us-je4p2,,,,106100,WWWY,61195,US-IN,North Vernon,tx,39.07,-85.70,50,,,,3,us-fcc-lms,2026-12-28
+us-tas1y,,,,106100,W291BQ,147705,US-IN,Plymouth,tx,41.34,-86.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x9ke0,,,,106300,WRDF,29204,US-IN,Columbia City,tx,41.11,-85.20,3.8,,,,3,us-fcc-lms,2026-12-28
+us-hvsae,,,,106300,WCDQ,74304,US-IN,Crawfordsville,tx,40.04,-86.91,3.4,,,,3,us-fcc-lms,2026-12-28
+us-91vnv,,,,106300,W292DD,141812,US-IN,Elletsville,tx,39.24,-86.61,0.038,,,,3,us-fcc-lms,2026-12-28
+us-0dx9a,,,,106300,WEPB-LP,192978,US-IN,Noblesville,tx,40.02,-86.01,0.1,,,,3,us-fcc-lms,2026-12-28
+us-yzy86,,,,106300,W292FH,200682,US-IN,Shelbyville,tx,39.86,-85.74,0.17,,,,3,us-fcc-lms,2026-12-28
+us-hbhg6,,,,106300,WVSB,21927,US-IN,South Bend,tx,41.62,-86.20,1.4,,,,3,us-fcc-lms,2026-12-28
+us-xc8dw,,,,106500,W293DR,203075,US-IN,La Porte,tx,41.60,-86.68,0.11,,,,3,us-fcc-lms,2026-12-28
+us-txj4d,,,,106500,WWBL,50239,US-IN,Washington,tx,38.65,-87.17,50,,,,3,us-fcc-lms,2026-12-28
+us-qx4rg,,,,106700,WTLC-FM,25071,US-IN,Greenwood,tx,39.69,-86.15,0.9,,,,3,us-fcc-lms,2026-12-28
+us-7fta2,,,,106700,WMVI,53089,US-IN,Mount Vernon,tx,37.93,-87.93,3,,,,3,us-fcc-lms,2026-12-28
+us-eg3px,,,,106700,W294CG,200254,US-IN,Tell City,tx,37.93,-86.72,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vaf72,,,,106700,W294CY,202526,US-IN,Valparaiso,tx,41.52,-87.02,0.16,,,,3,us-fcc-lms,2026-12-28
+us-0sba4,,,,106700,WLQQ,35842,US-IN,West Lafayette,tx,40.52,-86.98,6,,,,3,us-fcc-lms,2026-12-28
+us-dw1qa,,,,106900,W295CQ,200297,US-IN,Brazil,tx,39.51,-87.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wsw2g,,,,106900,W295BT,138099,US-IN,Connersville,tx,39.64,-85.15,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0nm63,,,,106900,W295AF,85655,US-IN,La Porte,tx,41.67,-86.81,0.013,,,,3,us-fcc-lms,2026-12-28
+us-vm54a,,,,106900,WXXC,6338,US-IN,Marion,tx,40.60,-85.66,50,,,,3,us-fcc-lms,2026-12-28
+us-c6gc4,,,,106900,W295BS,141563,US-IN,Martinsville,tx,39.44,-86.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vdz1p,,,,107100,WJPS,6424,US-IN,Boonville,tx,38.07,-87.27,1.6,,,,3,us-fcc-lms,2026-12-28
+us-jp9xq,,,,107100,WEDJ,13794,US-IN,Danville,tx,39.80,-86.57,1.8,,,,3,us-fcc-lms,2026-12-28
+us-x12wj,,,,107100,WZVN,24727,US-IN,Lowell,tx,41.35,-87.40,2.65,,,,3,us-fcc-lms,2026-12-28
+us-amb76,,,,107300,WRZQ-FM,74123,US-IN,Greensburg,tx,39.24,-85.57,10.5,,,,3,us-fcc-lms,2026-12-28
+us-723xm,,,,107300,WCLJ-LP,194758,US-IN,Lafayette,tx,40.42,-86.88,0.1,,,,3,us-fcc-lms,2026-12-28
+us-arwzn,,,,107300,WRSW-FM,73967,US-IN,Warsaw,tx,41.22,-85.84,50,,,,3,us-fcc-lms,2026-12-28
+us-t5kbb,,,,107500,WABX,61055,US-IN,Evansville,tx,38.02,-87.61,2,,,,3,us-fcc-lms,2026-12-28
+us-t7ttz,,,,107500,W298BJ,148694,US-IN,Fort Wayne,tx,41.11,-85.20,0.075,,,,3,us-fcc-lms,2026-12-28
+us-mzann,,,,107500,W298BB,155816,US-IN,Indianapolis,tx,39.89,-86.21,0.233,,,,3,us-fcc-lms,2026-12-28
+us-y1fa3,,,,107500,WYLJ,184620,US-IN,Terre Haute,tx,39.50,-87.44,26,,,,3,us-fcc-lms,2026-12-28
+us-n1fpb,,,,107700,W299BD,141565,US-IN,Bloomington,tx,39.17,-86.53,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gtazs,,,,107700,WSFR,55499,US-IN,Corydon,tx,38.17,-85.91,7.4,,,,3,us-fcc-lms,2026-12-28
+us-5btey,,,,107700,WMRS,24091,US-IN,Monticello,tx,40.75,-86.76,2.45,,,,3,us-fcc-lms,2026-12-28
+us-0q2ck,,,,107900,WNTR,47143,US-IN,Indianapolis,tx,39.90,-86.20,22,,,,3,us-fcc-lms,2026-12-28
+us-gkd6x,,,,107900,W300AL,81894,US-IN,Mishawaka,tx,41.62,-86.20,0.01,,,,3,us-fcc-lms,2026-12-28
+us-d4v42,,,,107900,WJFX,1065,US-IN,New Haven,tx,41.07,-84.99,3.2,,,,3,us-fcc-lms,2026-12-28
+us-kpr5f,,,,107900,WAMW-FM,25209,US-IN,Washington,tx,38.67,-87.23,3,,,,3,us-fcc-lms,2026-12-28

@@ -1,0 +1,347 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+br-4942p,,,,76100,ZYR772,74142,BR-PE,Recife,,,,44.6263,,,,3,br-mcom,2026-12-28
+br-s4km6,,,,87100,ZYR765,77582,BR-PE,Recife,,,,35.0978,,,,3,br-mcom,2026-12-28
+br-gsg1g,,,,87700,ZYW584,rc1876246,BR-PE,Nazaré da Mata,tx,-7.74,-35.23,0.025,,,,3,br-mcom,2026-12-28
+br-ne3nd,,,,87700,ZYD313,rc47116,BR-PE,Palmares,tx,-8.67,-35.59,0.025,,,,3,br-mcom,2026-12-28
+br-ta0fd,,,,87900,ZYR710,rc2535593,BR-PE,Afogados da Ingazeira,tx,-7.75,-37.64,0.025,,,,3,br-mcom,2026-12-28
+br-jk0cb,,,,87900,ZYW560,rc1701675,BR-PE,Angelim,tx,-8.89,-36.29,0.025,,,,3,br-mcom,2026-12-28
+br-gsks8,,,,87900,ZYT805,rc47068,BR-PE,Araripina,tx,-7.54,-40.5,0.025,,,,3,br-mcom,2026-12-28
+br-1v3h9,,,,87900,ZYD316,rc47069,BR-PE,Barreiros,tx,-8.82,-35.19,0.025,,,,3,br-mcom,2026-12-28
+br-89vm8,,,,87900,ZYW599,rc2460683,BR-PE,Betânia,tx,-8.27,-38.03,0.025,,,,3,br-mcom,2026-12-28
+br-k3hye,,,,87900,ZYL807,rc47076,BR-PE,Brejão,tx,-9.03,-36.57,0.025,,,,3,br-mcom,2026-12-28
+br-sn3vq,,,,87900,ZYR755,rc3537895,BR-PE,Buíque,tx,-9.14,-40.33,0.025,,,,3,br-mcom,2026-12-28
+br-34t50,,,,87900,ZYW562,rc1707946,BR-PE,Calçado,tx,-8.74,-36.34,0.025,,,,3,br-mcom,2026-12-28
+br-61rwm,,,,87900,ZYL826,rc47084,BR-PE,Canhotinho,tx,-8.87,-36.19,0.025,,,,3,br-mcom,2026-12-28
+br-sm33d,,,,87900,ZYD152,rc3670889,BR-PE,Carnaubeira da Penha,tx,-8.34,-38.74,0.025,,,,3,br-mcom,2026-12-28
+br-zvrrx,,,,87900,ZYL827,rc47086,BR-PE,Carnaíba,tx,-7.8,-37.79,0.025,,,,3,br-mcom,2026-12-28
+br-69fet,,,,87900,ZYD150,rc3669513,BR-PE,Casinhas,tx,-7.82,-35.74,0.025,,,,3,br-mcom,2026-12-28
+br-2hxrn,,,,87900,ZYR719,rc2776936,BR-PE,Catende,tx,-8.67,-35.73,0.025,,,,3,br-mcom,2026-12-28
+br-dbz5p,,,,87900,ZYR774,rc3537881,BR-PE,Correntes,tx,-9.15,-36.4,0.025,,,,3,br-mcom,2026-12-28
+br-ez9gf,,,,87900,ZYL828,rc47089,BR-PE,Correntes,tx,-9.1,-36.32,0.025,,,,3,br-mcom,2026-12-28
+br-zw02v,,,,87900,ZYW563,rc1712770,BR-PE,Cortês,tx,-8.47,-35.54,0.025,,,,3,br-mcom,2026-12-28
+br-c137a,,,,87900,ZYD293,rc47091,BR-PE,Custódia,tx,-8.09,-37.65,0.025,,,,3,br-mcom,2026-12-28
+br-ypw2c,,,,87900,ZYT808,rc47092,BR-PE,Dormentes,tx,-8.44,-40.77,0.025,,,,3,br-mcom,2026-12-28
+br-52x8n,,,,87900,ZYW575,rc1798999,BR-PE,Flores,tx,-7.87,-37.97,0.025,,,,3,br-mcom,2026-12-28
+br-4c83y,,,,87900,ZYX801,rc1086253,BR-PE,Gameleira,tx,-8.59,-35.39,0.025,,,,3,br-mcom,2026-12-28
+br-mt0qc,,,,87900,ZYL830,rc47095,BR-PE,Garanhuns,tx,-8.88,-36.5,0.025,,,,3,br-mcom,2026-12-28
+br-n51sc,,,,87900,ZYL818,rc47099,BR-PE,Iati,tx,-9.05,-36.85,0.025,,,,3,br-mcom,2026-12-28
+br-nc95z,,,,87900,ZYX811,rc1244595,BR-PE,Inajá,tx,-8.9,-37.83,0.025,,,,3,br-mcom,2026-12-28
+br-2307n,,,,87900,ZYR754,rc3537875,BR-PE,Ingazeira,tx,-7.68,-37.46,0.025,,,,3,br-mcom,2026-12-28
+br-cb9wr,,,,87900,ZYW592,rc1974184,BR-PE,Itacuruba,tx,-8.73,-38.69,0.025,,,,3,br-mcom,2026-12-28
+br-ywst6,,,,87900,ZYX826,rc1417320,BR-PE,Jataúba,tx,-7.99,-36.49,0.025,,,,3,br-mcom,2026-12-28
+br-hfkc5,,,,87900,ZYX804,rc1101083,BR-PE,Lagoa dos Gatos,tx,-8.65,-35.9,0.025,,,,3,br-mcom,2026-12-28
+br-tb5km,,,,87900,ZYL805,rc47111,BR-PE,Macaparana,tx,-7.55,-35.45,0.025,,,,3,br-mcom,2026-12-28
+br-3hczn,,,,87900,ZYX798,rc1063715,BR-PE,Manari,tx,-8.96,-37.63,0.025,,,,3,br-mcom,2026-12-28
+br-rw8gx,,,,87900,ZYR770,rc3625154,BR-PE,Maraial,tx,-8.78,-35.82,0.025,,,,3,br-mcom,2026-12-28
+br-3c4he,,,,87900,ZYX813,rc1304629,BR-PE,Mirandiba,tx,-8.12,-38.73,0.025,,,,3,br-mcom,2026-12-28
+br-vb3d0,,,,87900,ZYX800,rc1077467,BR-PE,Moreilândia,tx,-7.63,-39.55,0.025,,,,3,br-mcom,2026-12-28
+br-0r5ca,,,,87900,ZYD303,rc47115,BR-PE,Ouricuri,tx,-7.89,-40.08,0.025,,,,3,br-mcom,2026-12-28
+br-2g7xs,,,,87900,ZYR785,rc3658175,BR-PE,Ouricuri,tx,-7.87,-40.12,0.025,,,,3,br-mcom,2026-12-28
+br-7kv20,,,,87900,ZYR753,rc3537928,BR-PE,Petrolina,tx,-8.81,-40.83,0.025,,,,3,br-mcom,2026-12-28
+br-j1f2c,,,,87900,ZYX805,rc1101122,BR-PE,Petrolina,tx,-9.38,-40.54,0.025,,,,3,br-mcom,2026-12-28
+br-jz9gc,,,,87900,ZYR742,rc3410316,BR-PE,Petrolina,tx,-9.35,-40.52,0.025,,,,3,br-mcom,2026-12-28
+br-t29b9,,,,87900,ZYX802,rc1096622,BR-PE,Petrolina,tx,-9.37,-40.49,0.025,,,,3,br-mcom,2026-12-28
+br-z9eax,,,,87900,ZYD151,rc3671768,BR-PE,Petrolina,tx,-8.96,-40.72,0.025,,,,3,br-mcom,2026-12-28
+br-h6ckm,,,,87900,ZYT828,rc48684,BR-PE,Quipapá,tx,-8.83,-36.01,0.025,,,,3,br-mcom,2026-12-28
+br-pr9aj,,,,87900,ZYT829,rc48685,BR-PE,Quixaba,tx,-7.72,-37.84,0.025,,,,3,br-mcom,2026-12-28
+br-4rgpm,,,,87900,ZYR740,rc3353736,BR-PE,Saloá,tx,-8.97,-36.69,0.025,,,,3,br-mcom,2026-12-28
+br-nqkbz,,,,87900,ZYD309,rc47131,BR-PE,Santa Cruz,tx,-8.24,-40.32,0.025,,,,3,br-mcom,2026-12-28
+br-eqjsn,,,,87900,ZYW573,rc1794599,BR-PE,Santa Cruz da Baixa Verde,tx,-7.82,-38.15,0.025,,,,3,br-mcom,2026-12-28
+br-2y8wv,,,,87900,ZYD315,rc47132,BR-PE,Santa Cruz do Capibaribe,tx,-7.96,-36.2,0.025,,,,3,br-mcom,2026-12-28
+br-grkrs,,,,87900,ZYW567,rc1752863,BR-PE,Santa Cruz do Capibaribe,tx,-7.84,-36.37,0.025,,,,3,br-mcom,2026-12-28
+br-pyyek,,,,87900,ZYR718,rc2742642,BR-PE,Santa Cruz do Capibaribe,tx,-7.92,-36.22,0.025,,,,3,br-mcom,2026-12-28
+br-yncqn,,,,87900,ZYW561,rc1704115,BR-PE,Santa Cruz do Capibaribe,tx,-7.92,-36.34,0.025,,,,3,br-mcom,2026-12-28
+br-3m9fz,,,,87900,ZYR721,rc2827065,BR-PE,Santa Maria da Boa Vista,tx,-8.8,-39.82,0.025,,,,3,br-mcom,2026-12-28
+br-jv7vr,,,,87900,ZYR792,rc3665959,BR-PE,Serra Talhada,tx,-7.96,-38.32,0.025,,,,3,br-mcom,2026-12-28
+br-rcjsy,,,,87900,ZYR714,rc2552507,BR-PE,Serra Talhada,tx,-7.99,-38.3,0.025,,,,3,br-mcom,2026-12-28
+br-yqa1q,,,,87900,ZYW586,rc1883756,BR-PE,Solidão,tx,-7.6,-37.65,0.025,,,,3,br-mcom,2026-12-28
+br-5d2cr,,,,87900,ZYW574,rc1794700,BR-PE,São Benedito do Sul,tx,-8.81,-35.95,0.025,,,,3,br-mcom,2026-12-28
+br-36k55,,,,87900,ZYR744,rc3418759,BR-PE,São José da Coroa Grande,tx,-8.89,-35.15,0.025,,,,3,br-mcom,2026-12-28
+br-gtatd,,,,87900,ZYL813,rc47134,BR-PE,São José do Egito,tx,-7.48,-37.27,0.025,,,,3,br-mcom,2026-12-28
+br-tzxe6,,,,87900,ZYX806,rc1115335,BR-PE,São João,tx,-8.88,-36.37,0.025,,,,3,br-mcom,2026-12-28
+br-cjmkv,,,,87900,ZYL819,rc47136,BR-PE,São Vicente Ferrer,tx,-7.59,-35.49,0.025,,,,3,br-mcom,2026-12-28
+br-njp87,,,,87900,ZYL821,rc47140,BR-PE,Tabira,tx,-7.59,-37.54,0.025,,,,3,br-mcom,2026-12-28
+br-nzxy1,,,,87900,ZYW558,rc1700585,BR-PE,Tabira,tx,-7.56,-37.54,0.025,,,,3,br-mcom,2026-12-28
+br-at72n,,,,87900,ZYW557,rc1680140,BR-PE,Terezinha,tx,-9.06,-36.62,0.025,,,,3,br-mcom,2026-12-28
+br-yrhx2,,,,87900,ZYD300,rc47143,BR-PE,Timbaúba,tx,-7.51,-35.32,0.025,,,,3,br-mcom,2026-12-28
+br-8nzr0,,,,87900,ZYR797,rc3669623,BR-PE,Trindade,tx,-7.76,-40.27,0.025,,,,3,br-mcom,2026-12-28
+br-behdp,,,,87900,ZYL812,rc47146,BR-PE,Triunfo,tx,-7.84,-38.11,0.025,,,,3,br-mcom,2026-12-28
+br-jg1aa,,,,87900,ZYL824,rc47147,BR-PE,Tuparetama,tx,-7.61,-37.31,0.025,,,,3,br-mcom,2026-12-28
+br-z37sz,,,,87900,ZYW555,rc1625126,BR-PE,Tuparetama,tx,-7.66,-37.33,0.025,,,,3,br-mcom,2026-12-28
+br-fryqm,,,,87900,ZYX795,rc745961,BR-PE,Águas Belas,tx,-9.11,-37.12,0.025,,,,3,br-mcom,2026-12-28
+br-z92z5,,,,88100,ZYD251,28863,BR-PE,Belo Jardim,tx,-8.35,-36.45,,,,,3,br-mcom,2026-12-28
+br-d84wb,,,,88100,ZYR703,29034,BR-PE,São Lourenço da Mata,tx,-8.02,-35.03,17.2187,,,,3,br-mcom,2026-12-28
+br-fnn3t,,,,88500,ZYR778,28912,BR-PE,Exu,tx,-7.51,-39.72,0.6545,,,,3,br-mcom,2026-12-28
+br-b18xs,,,,88500,ZYD271,29043,BR-PE,Surubim,tx,-7.83,-35.72,7.022,,,,3,br-mcom,2026-12-28
+br-5mxvw,,,,88700,ZYR795,28957,BR-PE,Lagoa Grande,tx,-9,-40.27,0.2628,,,,3,br-mcom,2026-12-28
+br-fds68,,,,88700,ZYD280,28985,BR-PE,Paulista,tx,-8.06,-34.88,8.8424,,,,3,br-mcom,2026-12-28
+br-nz0sm,,,,88900,ZYD285,28924,BR-PE,Goiana,tx,-7.56,-35,0.935,,,,3,br-mcom,2026-12-28
+br-j2hp5,,,,88900,ZYR769,61579,BR-PE,Palmares,tx,-8.68,-35.59,7.3648,,,,3,br-mcom,2026-12-28
+br-jk76g,,,,89100,ZYD282,28892,BR-PE,Carpina,tx,-7.84,-35.27,2.0657,,,,3,br-mcom,2026-12-28
+br-05sfy,,,,89500,ZYD267,28907,BR-PE,Cupira,tx,-8.55,-35.92,,,,,3,br-mcom,2026-12-28
+br-srqzs,,,,89700,ZYD247,28925,BR-PE,Goiana,tx,-7.66,-34.93,15.7762,,,,3,br-mcom,2026-12-28
+br-5d6m2,,,,89900,ZYT791,28894,BR-PE,Caruaru,tx,-8.29,-35.98,19.3399,,,,3,br-mcom,2026-12-28
+br-9vwfc,,,,90300,ZYD276,28853,BR-PE,Araripina,tx,-7.58,-40.53,4.118,,,,3,br-mcom,2026-12-28
+br-6kw9d,,,,90300,ZYR760,67851,BR-PE,Garanhuns,,,,21.6548,,,,3,br-mcom,2026-12-28
+br-6j5na,,,,90300,ZYD257,28969,BR-PE,Olinda,tx,-8.05,-34.88,19.9179,,,,3,br-mcom,2026-12-28
+br-jcnws,,,,90500,ZYW582,28990,BR-PE,Petrolina,tx,-9.4,-40.5,15.6028,,,,3,br-mcom,2026-12-28
+br-eakc8,,,,90500,ZYT800,29010,BR-PE,Rio Formoso,tx,-8.66,-35.16,134.8377,,,,3,br-mcom,2026-12-28
+br-g5f3x,,,,90700,ZYT794,28899,BR-PE,Catende,tx,-8.67,-35.72,3.221,,,,3,br-mcom,2026-12-28
+br-tsq2r,,,,90900,ZYR749,61580,BR-PE,Pesqueira,tx,-8.36,-36.7,0.1346,,,,3,br-mcom,2026-12-28
+br-8b6vh,,,,90900,ZYR763,29024,BR-PE,Santa Maria do Cambucá,tx,-7.83,-35.88,0.9514,,,,3,br-mcom,2026-12-28
+br-83h5t,,,,91100,ZYD260,28967,BR-PE,Nazaré da Mata,tx,-7.75,-35.24,17.2723,,,,3,br-mcom,2026-12-28
+br-ece0g,,,,91300,ZYR764,67828,BR-PE,Caruaru,,,,11.3906,,,,3,br-mcom,2026-12-28
+br-4n4qf,,,,91300,ZYT796,28968,BR-PE,Olinda,tx,-8,-34.87,23.6067,,,,3,br-mcom,2026-12-28
+br-ncepy,,,,91300,ZYR731,28974,BR-PE,Ouricuri,tx,-7.88,-40.08,0.3173,,,,3,br-mcom,2026-12-28
+br-5fejq,,,,91500,ZYR717,49600,BR-PE,Petrolina,tx,-9.38,-40.52,3.5094,,,,3,br-mcom,2026-12-28
+br-zeakz,,,,91500,ZYR743,61583,BR-PE,Salgueiro,tx,-8.07,-39.12,1.2607,,,,3,br-mcom,2026-12-28
+br-wbcf0,,,,91700,ZYR757,61584,BR-PE,Santa Cruz do Capibaribe,tx,-7.95,-36.21,0.674,,,,3,br-mcom,2026-12-28
+br-hgezq,,,,91900,ZYD258,28970,BR-PE,Olinda,tx,-8,-34.87,44.92,,,,3,br-mcom,2026-12-28
+br-gwa9d,,,,92100,ZYR705,28975,BR-PE,Ouricuri,tx,-7.85,-40.1,0.1,,,,3,br-mcom,2026-12-28
+br-0zj6t,,,,92300,ZYD272,28928,BR-PE,Gravatá,tx,-8.2,-35.56,20.4,,,,3,br-mcom,2026-12-28
+br-bxmgj,,,,92700,ZYW587,28858,BR-PE,Arcoverde,tx,-8.41,-37.04,0.8391,,,,3,br-mcom,2026-12-28
+br-aha5s,,,,92700,ZYD245,28997,BR-PE,Recife,tx,-7.99,-34.87,124.9534,,,,3,br-mcom,2026-12-28
+br-ecxqz,,,,92900,ZYD266,28854,BR-PE,Araripina,tx,-7.58,-40.53,3.7977,,,,3,br-mcom,2026-12-28
+br-rwdnk,,,,92900,ZYR759,61573,BR-PE,Bezerros,tx,-8.23,-35.74,12.4258,,,,3,br-mcom,2026-12-28
+br-6ce0w,,,,92900,ZYD274,29036,BR-PE,Serra Talhada,tx,-7.96,-38.31,1.7021,,,,3,br-mcom,2026-12-28
+br-atg2c,,,,93300,ZYW595,28933,BR-PE,Igarassu,tx,-7.88,-34.92,7.4317,,,,3,br-mcom,2026-12-28
+br-x24b0,,,,93500,ZYR739,61586,BR-PE,Serra Talhada,tx,-7.98,-38.29,0.1787,,,,3,br-mcom,2026-12-28
+br-e2v6j,,,,93500,ZYD254,29065,BR-PE,Vitória de Santo Antão,tx,-8.14,-35.29,2.6223,,,,3,br-mcom,2026-12-28
+br-j2ekr,,,,93700,ZYD246,28856,BR-PE,Arcoverde,tx,-8.4,-37.05,2.6335,,,,3,br-mcom,2026-12-28
+br-5x3fb,,,,93700,ZYR725,29056,BR-PE,Trindade,tx,-7.76,-40.27,3.0537,,,,3,br-mcom,2026-12-28
+br-71440,,,,93900,ZYR773,74262,BR-PE,São Lourenço da Mata,,,,1.1032,,,,3,br-mcom,2026-12-28
+br-h4wjj,,,,94100,ZYD269,28896,BR-PE,Caruaru,tx,-8.31,-35.97,5.5543,,,,3,br-mcom,2026-12-28
+br-ev7at,,,,94300,ZYD241,28998,BR-PE,Recife,tx,-8.13,-34.9,18.312,,,,3,br-mcom,2026-12-28
+br-3mch5,,,,94300,ZYR736,49505,BR-PE,Serra Talhada,tx,-7.99,-38.3,0.0158,,,,3,br-mcom,2026-12-28
+br-xr7q7,,,,94700,ZYD243,28895,BR-PE,Caruaru,tx,-8.3,-35.96,15.3573,,,,3,br-mcom,2026-12-28
+br-kwtsy,,,,94700,ZYR782,61585,BR-PE,São José do Egito,tx,-7.47,-37.27,0.1966,,,,3,br-mcom,2026-12-28
+br-e4hw0,,,,94900,ZYR767,29051,BR-PE,Timbaúba,tx,-7.52,-35.32,0.0406,,,,3,br-mcom,2026-12-28
+br-7ch6v,,,,95100,ZYT793,28898,BR-PE,Casinhas,tx,-7.72,-35.75,0.1188,,,,3,br-mcom,2026-12-28
+br-z6dk9,,,,95300,ZYR766,49420,BR-PE,São José do Egito,tx,-7.48,-37.27,5.2768,,,,3,br-mcom,2026-12-28
+br-j7spp,,,,95500,ZYD277,28857,BR-PE,Arcoverde,tx,-8.41,-37.04,1.62,,,,3,br-mcom,2026-12-28
+br-rypaa,,,,95500,ZYR734,53696,BR-PE,Ipojuca,tx,-8.4,-35.06,0.8185,,,,3,br-mcom,2026-12-28
+br-d9a0t,,,,95900,ZYR720,28909,BR-PE,Custódia,tx,-8.09,-37.65,3.1158,,,,3,br-mcom,2026-12-28
+br-cg58k,,,,95900,ZYD249,28999,BR-PE,Recife,tx,-8.06,-34.88,41.0905,,,,3,br-mcom,2026-12-28
+br-0eask,,,,96100,ZYD259,28860,BR-PE,Barreiros,tx,-8.83,-35.2,4.3395,,,,3,br-mcom,2026-12-28
+br-fh3q3,,,,96300,ZYD279,28959,BR-PE,Limoeiro,tx,-7.87,-35.45,14.37,,,,3,br-mcom,2026-12-28
+br-db1k3,,,,96500,ZYR771,67850,BR-PE,Caruaru,,,,8.5896,,,,3,br-mcom,2026-12-28
+br-w8c4z,,,,96700,ZYD281,28843,BR-PE,Afogados da Ingazeira,tx,-7.81,-37.62,0.2146,,,,3,br-mcom,2026-12-28
+br-5t4re,,,,96700,ZYD264,28987,BR-PE,Pesqueira,tx,-8.34,-36.69,1.6836,,,,3,br-mcom,2026-12-28
+br-xvwx7,,,,96700,ZYR707,29000,BR-PE,Recife,tx,-7.99,-34.86,5.9333,,,,3,br-mcom,2026-12-28
+br-4aw0p,,,,96900,ZYC531,28914,BR-PE,Fernando de Noronha,tx,-3.84,-32.41,0.1161,,,,3,br-mcom,2026-12-28
+br-1q30g,,,,96900,ZYD270,29052,BR-PE,Timbaúba,tx,-7.51,-35.32,5.201,,,,3,br-mcom,2026-12-28
+br-hz7ck,,,,97100,ZYT798,28984,BR-PE,Paudalho,tx,-7.91,-35.07,8.0878,,,,3,br-mcom,2026-12-28
+br-9bbcp,,,,97100,ZYD286,29013,BR-PE,Salgueiro,tx,-8.09,-39.15,1.028,,,,3,br-mcom,2026-12-28
+br-hfbnj,,,,97500,ZYD244,29001,BR-PE,Recife,tx,-8.06,-34.89,19.1463,,,,3,br-mcom,2026-12-28
+br-7139g,,,,97700,ZYR709,29044,BR-PE,Tabira,tx,-7.59,-37.5,2.342,,,,3,br-mcom,2026-12-28
+br-kh72f,,,,97900,ZYW597,29020,BR-PE,Santa Cruz do Capibaribe,tx,-7.95,-36.19,0.3058,,,,3,br-mcom,2026-12-28
+br-0y47c,,,,98100,ZYR741,61568,BR-PE,Araripina,tx,-7.57,-40.49,43.6566,,,,3,br-mcom,2026-12-28
+br-b9rh4,,,,98100,ZYR789,rc3662242,BR-PE,Olinda,tx,-7.96,-34.84,0.025,,,,3,br-mcom,2026-12-28
+br-qjrxr,,,,98100,ZYT812,rc47113,BR-PE,Olinda,tx,-8.02,-34.87,0.025,,,,3,br-mcom,2026-12-28
+br-041zt,,,,98300,ZYR747,61572,BR-PE,Belo Jardim,tx,-8.33,-36.43,1.598,,,,3,br-mcom,2026-12-28
+br-da996,,,,98300,ZYT790,28890,BR-PE,Carnaíba,tx,-7.8,-37.8,0.8002,,,,3,br-mcom,2026-12-28
+br-8anhg,,,,98500,ZYW594,rc2361660,BR-PE,Abreu e Lima,tx,-7.9,-34.9,0.025,,,,3,br-mcom,2026-12-28
+br-k7rb2,,,,98500,ZYL834,rc47065,BR-PE,Abreu e Lima,tx,-7.92,-34.92,0.025,,,,3,br-mcom,2026-12-28
+br-cahr5,,,,98500,ZYW581,rc1819287,BR-PE,Aliança,tx,-7.61,-35.23,0.025,,,,3,br-mcom,2026-12-28
+br-xa9ps,,,,98500,ZYX797,rc1058614,BR-PE,Amaraji,tx,-8.38,-35.45,0.025,,,,3,br-mcom,2026-12-28
+br-91qez,,,,98500,ZYD308,rc47073,BR-PE,Bom Jardim,tx,-7.8,-35.59,0.025,,,,3,br-mcom,2026-12-28
+br-0h78y,,,,98500,ZYL815,rc47080,BR-PE,Cabo de Santo Agostinho,tx,-8.29,-35.03,0.025,,,,3,br-mcom,2026-12-28
+br-7yhrw,,,,98500,ZYL814,rc47081,BR-PE,Cabo de Santo Agostinho,tx,-8.24,-34.98,0.025,,,,3,br-mcom,2026-12-28
+br-7aad8,,,,98500,ZYW590,rc1952140,BR-PE,Camaragibe,tx,-7.96,-35.01,0.025,,,,3,br-mcom,2026-12-28
+br-gerxs,,,,98500,ZYD291,rc47083,BR-PE,Camaragibe,tx,-8.02,-34.98,0.025,,,,3,br-mcom,2026-12-28
+br-xa9v5,,,,98500,ZYL808,rc47087,BR-PE,Carpina,tx,-7.84,-35.26,0.025,,,,3,br-mcom,2026-12-28
+br-debpn,,,,98500,ZYR790,rc3664670,BR-PE,Chã Grande,tx,-8.24,-35.46,0.025,,,,3,br-mcom,2026-12-28
+br-6ymgb,,,,98500,ZYX829,rc1549667,BR-PE,Chã de Alegria,tx,-8,-35.22,0.025,,,,3,br-mcom,2026-12-28
+br-j5ns8,,,,98500,ZYR798,rc3669695,BR-PE,Condado,tx,-7.59,-35.1,0.025,,,,3,br-mcom,2026-12-28
+br-042z6,,,,98500,ZYW572,rc1793043,BR-PE,Escada,tx,-8.39,-35.32,0.025,,,,3,br-mcom,2026-12-28
+br-h192t,,,,98500,ZYW577,rc1807830,BR-PE,Escada,tx,-8.4,-35.26,0.025,,,,3,br-mcom,2026-12-28
+br-ph7kx,,,,98500,ZYD305,rc47093,BR-PE,Escada,tx,-8.36,-35.24,0.025,,,,3,br-mcom,2026-12-28
+br-0fg0a,,,,98500,ZYD310,rc47094,BR-PE,Feira Nova,tx,-7.95,-35.38,0.025,,,,3,br-mcom,2026-12-28
+br-7s67p,,,,98500,ZYX818,rc1373255,BR-PE,Ferreiros,tx,-7.45,-35.24,0.025,,,,3,br-mcom,2026-12-28
+br-6f4yf,,,,98500,ZYD312,rc47096,BR-PE,Glória do Goitá,tx,-8,-35.29,0.025,,,,3,br-mcom,2026-12-28
+br-epz86,,,,98500,ZYD301,rc47097,BR-PE,Goiana,tx,-7.56,-35,0.025,,,,3,br-mcom,2026-12-28
+br-hnwnp,,,,98500,ZYR794,rc3668659,BR-PE,Goiana,tx,-7.59,-34.85,0.025,,,,3,br-mcom,2026-12-28
+br-8j4sr,,,,98500,ZYX825,rc1417316,BR-PE,Gravatá,tx,-8.19,-35.55,0.025,,,,3,br-mcom,2026-12-28
+br-v58az,,,,98500,ZYD307,rc47098,BR-PE,Gravatá,tx,-8.34,-35.61,0.025,,,,3,br-mcom,2026-12-28
+br-7tra4,,,,98500,ZYW571,rc1792117,BR-PE,Igarassu,tx,-7.85,-34.91,0.025,,,,3,br-mcom,2026-12-28
+br-sphqt,,,,98500,ZYT822,rc48428,BR-PE,Ilha de Itamaracá,tx,-7.76,-34.83,0.025,,,,3,br-mcom,2026-12-28
+br-7trvr,,,,98500,ZYW556,rc1680241,BR-PE,Ipojuca,tx,-8.49,-35.06,0.025,,,,3,br-mcom,2026-12-28
+br-jnr5a,,,,98500,ZYT810,rc47101,BR-PE,Ipojuca,tx,-8.4,-35.06,0.025,,,,3,br-mcom,2026-12-28
+br-xk5br,,,,98500,ZYW551,rc1544407,BR-PE,Ipojuca,tx,-8.5,-35,0.025,,,,3,br-mcom,2026-12-28
+br-bxee6,,,,98500,ZYL836,rc47106,BR-PE,Itambé,tx,-7.38,-35.24,0.025,,,,3,br-mcom,2026-12-28
+br-zkm8p,,,,98500,ZYD248,rc47105,BR-PE,Itambé,tx,-7.4,-35.12,0.025,,,,3,br-mcom,2026-12-28
+br-0sf7y,,,,98500,ZYW552,rc1567884,BR-PE,Itapissuma,tx,-7.77,-34.9,0.025,,,,3,br-mcom,2026-12-28
+br-vyq07,,,,98500,ZYW554,rc1571421,BR-PE,Itaquitinga,tx,-7.66,-35.1,0.025,,,,3,br-mcom,2026-12-28
+br-1vqb7,,,,98500,ZYX812,rc1285472,BR-PE,Jaboatão dos Guararapes,tx,-8.14,-34.97,0.025,,,,3,br-mcom,2026-12-28
+br-6saf4,,,,98500,ZYW553,rc1567956,BR-PE,Jaboatão dos Guararapes,tx,-8.11,-35.02,0.025,,,,3,br-mcom,2026-12-28
+br-fga8r,,,,98500,ZYD299,rc47107,BR-PE,Jaboatão dos Guararapes,tx,-8.17,-34.92,0.025,,,,3,br-mcom,2026-12-28
+br-b9bbc,,,,98500,ZYL832,rc47108,BR-PE,João Alfredo,tx,-7.86,-35.59,0.025,,,,3,br-mcom,2026-12-28
+br-9w6na,,,,98500,ZYX824,rc1398799,BR-PE,Lagoa de Itaenga,tx,-7.94,-35.29,0.025,,,,3,br-mcom,2026-12-28
+br-exfcs,,,,98500,ZYR751,rc3537866,BR-PE,Limoeiro,tx,-7.87,-35.45,0.025,,,,3,br-mcom,2026-12-28
+br-5r02d,,,,98500,ZYL817,rc47112,BR-PE,Machados,tx,-7.68,-35.52,0.025,,,,3,br-mcom,2026-12-28
+br-n76t0,,,,98500,ZYR733,rc3074804,BR-PE,Moreno,tx,-8.12,-35.1,0.025,,,,3,br-mcom,2026-12-28
+br-yryvm,,,,98500,ZYX821,rc1385377,BR-PE,Moreno,tx,-8.1,-35.19,0.025,,,,3,br-mcom,2026-12-28
+br-fytqj,,,,98500,ZYT813,rc47117,BR-PE,Passira,tx,-7.97,-35.58,0.025,,,,3,br-mcom,2026-12-28
+br-dwrf1,,,,98500,ZYX823,rc1394801,BR-PE,Paudalho,tx,-7.9,-35.17,0.025,,,,3,br-mcom,2026-12-28
+br-0d0gh,,,,98500,ZYD302,rc47118,BR-PE,Paulista,tx,-7.95,-34.9,0.025,,,,3,br-mcom,2026-12-28
+br-8a8ms,,,,98500,ZYW579,rc1816436,BR-PE,Paulista,tx,-7.97,-34.87,0.025,,,,3,br-mcom,2026-12-28
+br-082z1,,,,98500,ZYL810,rc47121,BR-PE,Pombos,tx,-8.14,-35.39,0.025,,,,3,br-mcom,2026-12-28
+br-raaxh,,,,98500,ZYL837,rc47122,BR-PE,Primavera,tx,-8.33,-35.35,0.025,,,,3,br-mcom,2026-12-28
+br-6syhe,,,,98500,ZYL825,rc47123,BR-PE,Recife,tx,-8.03,-34.88,0.025,,,,3,br-mcom,2026-12-28
+br-7cncy,,,,98500,ZYW598,rc2460207,BR-PE,Recife,tx,-8.13,-34.9,0.025,,,,3,br-mcom,2026-12-28
+br-jqj7f,,,,98500,ZYX796,rc744697,BR-PE,Recife,tx,-8.11,-34.95,0.025,,,,3,br-mcom,2026-12-28
+br-qx9dc,,,,98500,ZYX791,rc47124,BR-PE,Recife,tx,-8.05,-34.92,0.025,,,,3,br-mcom,2026-12-28
+br-vnzr4,,,,98500,ZYX817,rc1358577,BR-PE,Recife,tx,-8.08,-34.97,0.025,,,,3,br-mcom,2026-12-28
+br-e96ra,,,,98500,ZYD298,rc47126,BR-PE,Ribeirão,tx,-8.51,-35.38,0.025,,,,3,br-mcom,2026-12-28
+br-b4221,,,,98500,ZYX792,rc48686,BR-PE,Salgadinho,tx,-7.94,-35.63,0.025,,,,3,br-mcom,2026-12-28
+br-qp76t,,,,98500,ZYL831,rc47138,BR-PE,Sirinhaém,tx,-8.59,-35.12,0.025,,,,3,br-mcom,2026-12-28
+br-7cv9y,,,,98500,ZYD297,rc47135,BR-PE,São Lourenço da Mata,tx,-8,-35.04,0.025,,,,3,br-mcom,2026-12-28
+br-h6k15,,,,98500,ZYT818,rc47145,BR-PE,Tracunhaém,tx,-7.8,-35.24,0.025,,,,3,br-mcom,2026-12-28
+br-ye7rf,,,,98500,ZYT821,rc47153,BR-PE,Vicência,tx,-7.68,-35.31,0.025,,,,3,br-mcom,2026-12-28
+br-8x3s9,,,,98500,ZYR788,rc3662124,BR-PE,Vitória de Santo Antão,tx,-8.07,-35.35,0.025,,,,3,br-mcom,2026-12-28
+br-e5ft7,,,,98500,ZYD289,rc47154,BR-PE,Vitória de Santo Antão,tx,-8.12,-35.3,0.025,,,,3,br-mcom,2026-12-28
+br-hvq0t,,,,98700,ZYR708,28873,BR-PE,Bonito,tx,-8.51,-35.72,0.1459,,,,3,br-mcom,2026-12-28
+br-82x8s,,,,98700,ZYX809,rc1235184,BR-PE,Caetés,tx,-8.78,-36.62,0.025,,,,3,br-mcom,2026-12-28
+br-331m9,,,,98700,ZYL829,rc47119,BR-PE,Pedra,tx,-8.5,-36.94,0.025,,,,3,br-mcom,2026-12-28
+br-xbh2q,,,,98900,ZYR727,28965,BR-PE,Mirandiba,tx,-8.13,-38.73,4.4231,,,,3,br-mcom,2026-12-28
+br-9d33p,,,,99100,ZYL841,28844,BR-PE,Afrânio,tx,-8.53,-40.96,12.026,,,,3,br-mcom,2026-12-28
+br-54w3r,,,,99100,ZYD242,29002,BR-PE,Recife,tx,-8.05,-34.88,42.6638,,,,3,br-mcom,2026-12-28
+br-qd9te,,,,99300,ZYR738,61567,BR-PE,Afogados da Ingazeira,tx,-7.74,-37.63,0.1709,,,,3,br-mcom,2026-12-28
+br-6pmbe,,,,99300,ZYD275,29023,BR-PE,Santa Maria da Boa Vista,tx,-8.79,-39.82,1.265,,,,3,br-mcom,2026-12-28
+br-xhfka,,,,99500,ZYR748,61571,BR-PE,Belém do São Francisco,tx,-8.75,-38.96,0.2305,,,,3,br-mcom,2026-12-28
+br-y3j6f,,,,99500,ZYD288,28938,BR-PE,Ipubi,tx,-7.68,-40.19,13.362,,,,3,br-mcom,2026-12-28
+br-fxjg4,,,,99500,ZYR758,61577,BR-PE,Limoeiro,tx,-7.88,-35.45,0.8095,,,,3,br-mcom,2026-12-28
+br-2x78q,,,,99700,ZYR756,67847,BR-PE,Caruaru,,,,13.1309,,,,3,br-mcom,2026-12-28
+br-sgejm,,,,99700,ZYD263,29037,BR-PE,Serra Talhada,tx,-7.96,-38.31,1.6742,,,,3,br-mcom,2026-12-28
+br-c9fpz,,,,99900,ZYD240,29003,BR-PE,Recife,tx,-8.07,-34.88,5.2587,,,,3,br-mcom,2026-12-28
+br-gfahm,,,,100100,ZYR716,28908,BR-PE,Cupira,tx,-8.56,-35.92,0.5544,,,,3,br-mcom,2026-12-28
+br-v9t3w,,,,100100,ZYR779,61575,BR-PE,Goiana,tx,-7.56,-35,9.9746,,,,3,br-mcom,2026-12-28
+br-mk7qg,,,,100100,ZYT803,29040,BR-PE,Sertânia,tx,-8.07,-37.26,0.511,,,,3,br-mcom,2026-12-28
+br-sp1ja,,,,100300,ZYL842,28880,BR-PE,Cabrobó,tx,-8.51,-39.31,0.577,,,,3,br-mcom,2026-12-28
+br-dny98,,,,100300,ZYR752,61576,BR-PE,Gravatá,tx,-8.21,-35.57,6.0509,,,,3,br-mcom,2026-12-28
+br-sawqx,,,,100500,ZYD250,28920,BR-PE,Garanhuns,tx,-8.9,-36.5,3.2675,,,,3,br-mcom,2026-12-28
+br-vgw1r,,,,100500,ZYR768,66281,BR-PE,Surubim,,,,0.1194,,,,3,br-mcom,2026-12-28
+br-8rgcj,,,,100700,ZYD265,28991,BR-PE,Petrolina,tx,-9.4,-40.48,12.025,,,,3,br-mcom,2026-12-28
+br-y5y7m,,,,100700,ZYD253,29004,BR-PE,Recife,tx,-8.01,-34.9,5.511,,,,3,br-mcom,2026-12-28
+br-48h90,,,,100700,ZYT801,29021,BR-PE,Santa Cruz do Capibaribe,tx,-7.95,-36.19,4.5257,,,,3,br-mcom,2026-12-28
+br-67rsx,,,,100900,ZYR732,61578,BR-PE,Ouricuri,tx,-7.88,-40.08,0.3208,,,,3,br-mcom,2026-12-28
+br-f8ef2,,,,100900,ZYD256,28977,BR-PE,Palmares,tx,-8.68,-35.59,9.214,,,,3,br-mcom,2026-12-28
+br-8raj6,,,,101100,ZYR735,53695,BR-PE,Cabo de Santo Agostinho,tx,-8.29,-35.03,0.5385,,,,3,br-mcom,2026-12-28
+br-xqv6n,,,,101300,ZYD268,28867,BR-PE,Bezerros,tx,-8.17,-35.77,4.6772,,,,3,br-mcom,2026-12-28
+br-y2k91,,,,101500,ZYR750,53976,BR-PE,Recife,tx,-8.06,-34.87,2.9776,,,,3,br-mcom,2026-12-28
+br-jwawv,,,,101900,ZYT795,28917,BR-PE,Floresta,tx,-8.61,-38.57,0.3306,,,,3,br-mcom,2026-12-28
+br-g7tfj,,,,102100,ZYD278,28879,BR-PE,Cabo de Santo Agostinho,tx,-8.17,-34.94,30.59,,,,3,br-mcom,2026-12-28
+br-wbx0w,,,,102100,ZYR706,28885,BR-PE,Camocim de São Félix,tx,-8.36,-35.76,2.1052,,,,3,br-mcom,2026-12-28
+br-mzy23,,,,102300,ZYD252,28921,BR-PE,Garanhuns,tx,-8.88,-36.5,9.5015,,,,3,br-mcom,2026-12-28
+br-26hgy,,,,102500,ZYR704,49500,BR-PE,Caruaru,tx,-8.29,-35.98,4.9594,,,,3,br-mcom,2026-12-28
+br-d4vjg,,,,102500,ZYR786,80135.0,BR-PE,Recife,,,,60.283,,,,3,br-mcom,2026-12-28
+br-q9dy0,,,,102900,ZYR737,61574,BR-PE,Bom Conselho,tx,-9.17,-36.67,0.03,,,,3,br-mcom,2026-12-28
+br-vc0da,,,,102900,ZYR730,29014,BR-PE,Salgueiro,tx,-8.09,-39.15,0.078,,,,3,br-mcom,2026-12-28
+br-c0dkj,,,,103100,ZYD262,28944,BR-PE,Jaboatão dos Guararapes,tx,-8.16,-34.92,31.0877,,,,3,br-mcom,2026-12-28
+br-a42dv,,,,103100,ZYR746,61582,BR-PE,Petrolina,tx,-9.39,-40.5,241.8274,,,,3,br-mcom,2026-12-28
+br-pqs3y,,,,103500,ZYR791,74263,BR-PE,Cabo de Santo Agostinho,,,,50.2111,,,,3,br-mcom,2026-12-28
+br-5rcyw,,,,103900,ZYD273,29005,BR-PE,Recife,tx,-8.16,-34.92,61.91,,,,3,br-mcom,2026-12-28
+br-wmnnx,,,,104300,ZYD156,29053,BR-PE,Timbaúba,tx,-7.52,-35.32,0.0401,,,,3,br-mcom,2026-12-28
+br-vfzr4,,,,104900,ZYD261,rc47066,BR-PE,Afrânio,tx,-8.52,-41.01,0.025,,,,3,br-mcom,2026-12-28
+br-133p4,,,,104900,ZYL839,rc47067,BR-PE,Agrestina,tx,-8.46,-35.95,0.025,,,,3,br-mcom,2026-12-28
+br-43zqv,,,,104900,ZYR784,rc3657410,BR-PE,Alagoinha,tx,-8.47,-36.78,0.025,,,,3,br-mcom,2026-12-28
+br-rg472,,,,104900,ZYX814,rc1338178,BR-PE,Altinho,tx,-8.49,-36.06,0.025,,,,3,br-mcom,2026-12-28
+br-aqym4,,,,104900,ZYX799,rc1077638,BR-PE,Arcoverde,tx,-8.42,-37.06,0.025,,,,3,br-mcom,2026-12-28
+br-fvvad,,,,104900,ZYW576,rc1807812,BR-PE,Arcoverde,tx,-8.41,-37.1,0.025,,,,3,br-mcom,2026-12-28
+br-7jgh3,,,,104900,ZYX816,rc1358499,BR-PE,Barra de Guabiraba,tx,-8.42,-35.66,0.025,,,,3,br-mcom,2026-12-28
+br-d8zkm,,,,104900,ZYD290,rc47070,BR-PE,Belo Jardim,tx,-8.34,-36.42,0.025,,,,3,br-mcom,2026-12-28
+br-4qx88,,,,104900,ZYR793,rc3668010,BR-PE,Belém de Maria,tx,-8.56,-35.83,0.025,,,,3,br-mcom,2026-12-28
+br-cny63,,,,104900,ZYW585,rc1879215,BR-PE,Belém do São Francisco,tx,-8.75,-38.96,0.025,,,,3,br-mcom,2026-12-28
+br-pj6wj,,,,104900,ZYW569,rc1778959,BR-PE,Bezerros,tx,-8.2,-35.72,0.025,,,,3,br-mcom,2026-12-28
+br-srg8p,,,,104900,ZYL835,rc47071,BR-PE,Bezerros,tx,-8.24,-35.75,0.025,,,,3,br-mcom,2026-12-28
+br-emh7m,,,,104900,ZYT823,rc48679,BR-PE,Bom Conselho,tx,-9.29,-36.59,0.025,,,,3,br-mcom,2026-12-28
+br-nztc6,,,,104900,ZYD255,rc47072,BR-PE,Bom Conselho,tx,-9.17,-36.69,0.025,,,,3,br-mcom,2026-12-28
+br-t22ky,,,,104900,ZYD319,rc47075,BR-PE,Bonito,tx,-8.47,-35.74,0.025,,,,3,br-mcom,2026-12-28
+br-00s4x,,,,104900,ZYL816,rc47078,BR-PE,Brejo da Madre de Deus,tx,-8.17,-36.19,0.025,,,,3,br-mcom,2026-12-28
+br-89q98,,,,104900,ZYX803,rc1098296,BR-PE,Brejo da Madre de Deus,tx,-7.96,-36.21,0.025,,,,3,br-mcom,2026-12-28
+br-ds5gn,,,,104900,ZYD314,rc47077,BR-PE,Brejo da Madre de Deus,tx,-8.15,-36.37,0.025,,,,3,br-mcom,2026-12-28
+br-3wbyj,,,,104900,ZYD306,rc47079,BR-PE,Buíque,tx,-8.62,-37.15,0.025,,,,3,br-mcom,2026-12-28
+br-5xzme,,,,104900,ZYT824,rc48680,BR-PE,Buíque,tx,-8.59,-37.15,0.025,,,,3,br-mcom,2026-12-28
+br-qv1z9,,,,104900,ZYT807,rc47082,BR-PE,Cabrobó,tx,-8.52,-39.31,0.025,,,,3,br-mcom,2026-12-28
+br-wn41b,,,,104900,ZYT825,rc48681,BR-PE,Cachoeirinha,tx,-8.49,-36.23,0.025,,,,3,br-mcom,2026-12-28
+br-dh36q,,,,104900,ZYR724,rc2612485,BR-PE,Camocim de São Félix,tx,-8.36,-35.76,0.025,,,,3,br-mcom,2026-12-28
+br-7901k,,,,104900,ZYL803,rc47085,BR-PE,Capoeiras,tx,-8.75,-36.62,0.025,,,,3,br-mcom,2026-12-28
+br-wzdmm,,,,104900,ZYW570,rc1781004,BR-PE,Capoeiras,tx,-8.74,-36.55,0.025,,,,3,br-mcom,2026-12-28
+br-9pbvp,,,,104900,ZYX810,rc1244596,BR-PE,Caruaru,tx,-8.25,-35.95,0.025,,,,3,br-mcom,2026-12-28
+br-nrmm3,,,,104900,ZYR775,rc3634908,BR-PE,Caruaru,tx,-8.28,-36.01,0.025,,,,3,br-mcom,2026-12-28
+br-py2zg,,,,104900,ZYR745,rc3420320,BR-PE,Caruaru,tx,-8.08,-36.04,0.025,,,,3,br-mcom,2026-12-28
+br-tmpcj,,,,104900,ZYR712,rc2537775,BR-PE,Caruaru,tx,-8.28,-35.92,0.025,,,,3,br-mcom,2026-12-28
+br-vm632,,,,104900,ZYD304,rc47088,BR-PE,Caruaru,tx,-8.28,-35.97,0.025,,,,3,br-mcom,2026-12-28
+br-6d6em,,,,104900,ZYW565,rc1739261,BR-PE,Cedro,tx,-7.72,-39.24,0.025,,,,3,br-mcom,2026-12-28
+br-j5f8g,,,,104900,ZYD292,rc47090,BR-PE,Cumaru,tx,-8,-35.7,0.025,,,,3,br-mcom,2026-12-28
+br-nvzj2,,,,104900,ZYX815,rc1340498,BR-PE,Cupira,tx,-8.61,-35.95,0.025,,,,3,br-mcom,2026-12-28
+br-d3q4m,,,,104900,ZYW550,rc1548050,BR-PE,Exu,tx,-7.51,-39.72,0.025,,,,3,br-mcom,2026-12-28
+br-zg483,,,,104900,ZYR799,rc3670208,BR-PE,Exu,tx,-7.7,-39.88,0.025,,,,3,br-mcom,2026-12-28
+br-gy0g9,,,,104900,ZYT826,rc48682,BR-PE,Frei Miguelinho,tx,-7.94,-35.92,0.025,,,,3,br-mcom,2026-12-28
+br-vv4rr,,,,104900,ZYX827,rc1424527,BR-PE,Granito,tx,-7.72,-39.61,0.025,,,,3,br-mcom,2026-12-28
+br-6w3cr,,,,104900,ZYX807,rc1232858,BR-PE,Ibimirim,tx,-8.54,-37.69,0.025,,,,3,br-mcom,2026-12-28
+br-18243,,,,104900,ZYX790,rc47100,BR-PE,Ibirajuba,tx,-8.58,-36.18,0.025,,,,3,br-mcom,2026-12-28
+br-v6wz8,,,,104900,ZYT827,rc48683,BR-PE,Itapetim,tx,-7.38,-37.19,0.025,,,,3,br-mcom,2026-12-28
+br-6v331,,,,104900,ZYT811,rc47102,BR-PE,Itaíba,tx,-8.95,-37.42,0.025,,,,3,br-mcom,2026-12-28
+br-7gv55,,,,104900,ZYW564,rc1738960,BR-PE,Jatobá,tx,-9.18,-38.26,0.025,,,,3,br-mcom,2026-12-28
+br-dvy68,,,,104900,ZYL833,rc47109,BR-PE,Jucati,tx,-8.71,-36.48,0.025,,,,3,br-mcom,2026-12-28
+br-qd8rv,,,,104900,ZYX819,rc1373250,BR-PE,Jurema,tx,-8.72,-36.13,0.025,,,,3,br-mcom,2026-12-28
+br-wyj5z,,,,104900,ZYR711,rc2537765,BR-PE,Jurema,tx,-8.76,-36.19,0.025,,,,3,br-mcom,2026-12-28
+br-0ehpw,,,,104900,ZYR780,rc3642529,BR-PE,Lagoa Grande,tx,-9,-40.27,0.025,,,,3,br-mcom,2026-12-28
+br-k9trj,,,,104900,ZYR776,rc3641971,BR-PE,Lagoa Grande,tx,-9.07,-40.12,0.025,,,,3,br-mcom,2026-12-28
+br-dez17,,,,104900,ZYD294,rc47110,BR-PE,Lajedo,tx,-8.67,-36.32,0.025,,,,3,br-mcom,2026-12-28
+br-9wmmh,,,,104900,ZYW583,rc1854400,BR-PE,Orocó,tx,-8.53,-39.57,0.025,,,,3,br-mcom,2026-12-28
+br-sm1mw,,,,104900,ZYX828,rc1541029,BR-PE,Orocó,tx,-8.62,-39.6,0.025,,,,3,br-mcom,2026-12-28
+br-gxkzk,,,,104900,ZYW568,rc1759140,BR-PE,Parnamirim,tx,-8.09,-39.58,0.025,,,,3,br-mcom,2026-12-28
+br-0r518,,,,104900,ZYR713,rc2545938,BR-PE,Pesqueira,tx,-8.37,-36.72,0.025,,,,3,br-mcom,2026-12-28
+br-m1a44,,,,104900,ZYL811,rc47120,BR-PE,Pesqueira,tx,-8.35,-36.68,0.025,,,,3,br-mcom,2026-12-28
+br-r6r8t,,,,104900,ZYR728,rc2983866,BR-PE,Pesqueira,tx,-8.28,-36.57,0.025,,,,3,br-mcom,2026-12-28
+br-g5cag,,,,104900,ZYR700,rc2460669,BR-PE,Petrolândia,tx,-8.98,-38.22,0.025,,,,3,br-mcom,2026-12-28
+br-0msrg,,,,104900,ZYW588,rc1900985,BR-PE,Poção,tx,-8.19,-36.71,0.025,,,,3,br-mcom,2026-12-28
+br-6fa4g,,,,104900,ZYL804,rc47127,BR-PE,Rio Formoso,tx,-8.67,-35.15,0.025,,,,3,br-mcom,2026-12-28
+br-05t0t,,,,104900,ZYT815,rc47128,BR-PE,Sairé,tx,-8.33,-35.71,0.025,,,,3,br-mcom,2026-12-28
+br-f31st,,,,104900,ZYL806,rc47129,BR-PE,Salgueiro,tx,-8.07,-39.13,0.025,,,,3,br-mcom,2026-12-28
+br-xpa9d,,,,104900,ZYD296,rc47130,BR-PE,Sanharó,tx,-8.33,-36.67,0.025,,,,3,br-mcom,2026-12-28
+br-4e3ev,,,,104900,ZYL820,rc47133,BR-PE,Santa Maria do Cambucá,tx,-7.83,-35.88,0.025,,,,3,br-mcom,2026-12-28
+br-wm99t,,,,104900,ZYT816,rc47137,BR-PE,Serrita,tx,-7.93,-39.32,0.025,,,,3,br-mcom,2026-12-28
+br-0s6am,,,,104900,ZYL809,rc47139,BR-PE,Surubim,tx,-7.87,-35.77,0.025,,,,3,br-mcom,2026-12-28
+br-3n4h6,,,,104900,ZYX820,rc1373287,BR-PE,São Bento do Una,tx,-8.48,-36.34,0.025,,,,3,br-mcom,2026-12-28
+br-pbwhj,,,,104900,ZYX808,rc1232857,BR-PE,São Bento do Una,tx,-8.53,-36.44,0.025,,,,3,br-mcom,2026-12-28
+br-vbnav,,,,104900,ZYX822,rc1392066,BR-PE,São Caitano,tx,-8.33,-36.14,0.025,,,,3,br-mcom,2026-12-28
+br-706wx,,,,104900,ZYX793,rc48687,BR-PE,São José do Belmonte,tx,-7.86,-38.76,0.025,,,,3,br-mcom,2026-12-28
+br-avekz,,,,104900,ZYW589,rc1925607,BR-PE,Tacaimbó,tx,-8.32,-36.29,0.025,,,,3,br-mcom,2026-12-28
+br-47ae1,,,,104900,ZYW566,rc1749251,BR-PE,Tacaratu,tx,-9.1,-38.15,0.025,,,,3,br-mcom,2026-12-28
+br-8gq3p,,,,104900,ZYL822,rc47142,BR-PE,Taquaritinga do Norte,tx,-7.9,-36.04,0.025,,,,3,br-mcom,2026-12-28
+br-9243v,,,,104900,ZYW578,rc1807852,BR-PE,Taquaritinga do Norte,tx,-7.9,-36.08,0.025,,,,3,br-mcom,2026-12-28
+br-stnhq,,,,104900,ZYW559,rc1701778,BR-PE,Taquaritinga do Norte,tx,-7.96,-36.13,0.025,,,,3,br-mcom,2026-12-28
+br-kk40f,,,,104900,ZYW591,rc1954985,BR-PE,Terra Nova,tx,-8.22,-39.39,0.025,,,,3,br-mcom,2026-12-28
+br-6hbsh,,,,104900,ZYL823,rc47144,BR-PE,Toritama,tx,-8.01,-36.06,0.025,,,,3,br-mcom,2026-12-28
+br-tk198,,,,104900,ZYX794,rc48688,BR-PE,Tupanatinga,tx,-8.76,-37.35,0.025,,,,3,br-mcom,2026-12-28
+br-q89me,,,,104900,ZYD311,rc47148,BR-PE,Venturosa,tx,-8.58,-36.87,0.025,,,,3,br-mcom,2026-12-28
+br-5ehen,,,,104900,ZYT819,rc47149,BR-PE,Verdejante,tx,-7.92,-38.97,0.025,,,,3,br-mcom,2026-12-28
+br-46dy4,,,,104900,ZYL838,rc47150,BR-PE,Vertente do Lério,tx,-7.77,-35.85,0.025,,,,3,br-mcom,2026-12-28
+br-vv9yq,,,,104900,ZYD317,rc47151,BR-PE,Vertente do Lério,tx,-7.8,-35.78,0.025,,,,3,br-mcom,2026-12-28
+br-y0a06,,,,104900,ZYT820,rc47152,BR-PE,Vertentes,tx,-7.91,-35.99,0.025,,,,3,br-mcom,2026-12-28
+br-22pgk,,,,105100,ZYR701,28922,BR-PE,Garanhuns,tx,-8.88,-36.5,0.41,,,,3,br-mcom,2026-12-28
+br-4bkc8,,,,105100,ZYT804,29066,BR-PE,Vitória de Santo Antão,tx,-8.14,-35.28,1.3116,,,,3,br-mcom,2026-12-28
+br-41hsx,,,,105300,ZYR761,71962,BR-PE,Olinda,,,,5.9114,,,,3,br-mcom,2026-12-28
+br-tbv4p,,,,105500,ZYW596,29048,BR-PE,Taquaritinga do Norte,tx,-7.88,-36.04,2.0807,,,,3,br-mcom,2026-12-28
+br-57csv,,,,105700,ZYD287,28971,BR-PE,Olinda,tx,-8,-34.86,24.7731,,,,3,br-mcom,2026-12-28
+br-ks76r,,,,105900,ZYT792,28897,BR-PE,Caruaru,tx,-8.31,-35.97,9.0313,,,,3,br-mcom,2026-12-28
+br-atv25,,,,105900,ZYD295,rc47114,BR-PE,Orobó,tx,-7.75,-35.6,0.025,,,,3,br-mcom,2026-12-28
+br-kevw5,,,,105900,ZYT802,29038,BR-PE,Serra Talhada,tx,-7.96,-38.31,0.0163,,,,3,br-mcom,2026-12-28
+br-bq8h9,,,,106100,ZYR787,28871,BR-PE,Bom Conselho,tx,-9.18,-36.67,0.028,,,,3,br-mcom,2026-12-28
+br-b2502,,,,106100,ZYR777,61588,BR-PE,Vitória de Santo Antão,tx,-8.13,-35.3,0.7555,,,,3,br-mcom,2026-12-28
+br-9pftw,,,,106300,ZYR723,28926,BR-PE,Goiana,tx,-7.56,-35,12.2925,,,,3,br-mcom,2026-12-28
+br-zpd5k,,,,106300,ZYT797,28978,BR-PE,Palmares,tx,-8.67,-35.59,3.706,,,,3,br-mcom,2026-12-28
+br-bx6g9,,,,106300,ZYR702,28988,BR-PE,Pesqueira,tx,-8.34,-36.69,0.0175,,,,3,br-mcom,2026-12-28
+br-t4hsm,,,,106500,ZYW593,28893,BR-PE,Carpina,tx,-7.84,-35.27,0.0919,,,,3,br-mcom,2026-12-28
+br-1hsge,,,,106700,ZYR715,28929,BR-PE,Gravatá,tx,-8.21,-35.57,0.062,,,,3,br-mcom,2026-12-28
+br-43k90,,,,106900,ZYR729,28865,BR-PE,Belo Jardim,tx,-8.33,-36.42,0.6285,,,,3,br-mcom,2026-12-28
+br-dngfk,,,,106900,ZYD284,28934,BR-PE,Igarassu,tx,-8.01,-34.91,2.7122,,,,3,br-mcom,2026-12-28
+br-9471k,,,,107100,ZYR781,59326,BR-PE,Taquaritinga do Norte,tx,-7.88,-36.04,1.1617,,,,3,br-mcom,2026-12-28
+br-wnbhh,,,,107300,ZYR783,57730,BR-PE,Jaboatão dos Guararapes,tx,-8.11,-35.02,0.1386,,,,3,br-mcom,2026-12-28
+br-kr3nt,,,,107500,ZYR762,67848,BR-PE,Garanhuns,,,,1.5544,,,,3,br-mcom,2026-12-28
+br-jdy1n,,,,107500,ZYR722,28960,BR-PE,Limoeiro,tx,-7.87,-35.45,16.1473,,,,3,br-mcom,2026-12-28
+br-4n9pc,,,,107700,ZYR796,53707,BR-PE,Bezerros,tx,-8.23,-35.8,0.0757,,,,3,br-mcom,2026-12-28
+br-1zwfs,,,,107900,ZYD283,29007,BR-PE,Recife,tx,-7.99,-34.87,239.32,,,,3,br-mcom,2026-12-28

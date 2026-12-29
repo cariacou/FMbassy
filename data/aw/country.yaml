@@ -1,0 +1,11 @@
+code: AW
+name: Aruba
+rds: partial
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 10
+fm_level: some
+am_level: none
+dab_level: none
+notes: No open register or list found: the stations whose own pages give a frequency, and relays from the operator's own list.

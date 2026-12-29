@@ -1,0 +1,4 @@
+station,sid,ecc,eid,label,short_label,since,until,conf,src,seen
+gb-00001,C221,E1,,Radio One,,,,3,x-test,2026-12-01
+gb-00002,C222,E1,CE15,Radio Two,,,,3,x-test,2026-12-01
+gb-00001,C222,E1,CE16,Radio One,,,,3,x-test,2026-12-01

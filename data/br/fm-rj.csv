@@ -1,0 +1,273 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+br-4e6n0,,,,76500,ZYL965,74162,BR-RJ,Niterói,,,,320.5826,,,,3,br-mcom,2026-12-28
+br-8xcm2,,,,80500,ZYN880,74202,BR-RJ,Rio de Janeiro,,,,0.2798,,,,3,br-mcom,2026-12-28
+br-fb36g,,,,81700,ZYO958,74164,BR-RJ,São Gonçalo,,,,41.32,,,,3,br-mcom,2026-12-28
+br-4pde3,,,,82900,ZYO962,74205,BR-RJ,Rio de Janeiro,,,,0.7947,,,,3,br-mcom,2026-12-28
+br-hpw1s,,,,85300,ZYN889,74209,BR-RJ,Rio de Janeiro,,,,58.6047,,,,3,br-mcom,2026-12-28
+br-rxvs6,,,,87100,ZYO955,83224,BR-RJ,Campos dos Goytacazes,,,,0.4622,,,,3,br-mcom,2026-12-28
+br-jfbnv,,,,87100,ZYL966,80643,BR-RJ,Rio de Janeiro,,,,39.9502,,,,3,br-mcom,2026-12-28
+br-gpzy0,,,,87500,ZYU242,rc2534916,BR-RJ,Barra Mansa,tx,-22.53,-44.19,0.025,,,,3,br-mcom,2026-12-28
+br-14959,,,,87500,ZYU221,rc1794305,BR-RJ,Barra do Piraí,tx,-22.45,-43.8,0.025,,,,3,br-mcom,2026-12-28
+br-dvq0h,,,,87500,ZYL959,rc1407549,BR-RJ,Barra do Piraí,tx,-22.49,-43.82,0.025,,,,3,br-mcom,2026-12-28
+br-fyp84,,,,87500,ZYL890,rc47284,BR-RJ,Itaguaí,tx,-22.85,-43.76,0.025,,,,3,br-mcom,2026-12-28
+br-3nktr,,,,87500,ZYW205,rc3116505,BR-RJ,Mangaratiba,tx,-22.96,-44.04,0.025,,,,3,br-mcom,2026-12-28
+br-bzrqx,,,,87500,ZYU203,rc1601617,BR-RJ,Paraíba do Sul,tx,-22.17,-43.29,0.025,,,,3,br-mcom,2026-12-28
+br-pbcqv,,,,87500,ZYU218,rc1779227,BR-RJ,Pinheiral,tx,-22.5,-44.01,0.025,,,,3,br-mcom,2026-12-28
+br-dd10m,,,,87500,ZYL908,rc47300,BR-RJ,Porto Real,tx,-22.43,-44.3,0.025,,,,3,br-mcom,2026-12-28
+br-0bb26,,,,87500,ZYU219,rc1780684,BR-RJ,Quatis,tx,-22.41,-44.26,0.025,,,,3,br-mcom,2026-12-28
+br-79sdd,,,,87500,ZYU216,rc1758476,BR-RJ,Rio das Ostras,tx,-22.52,-41.95,0.025,,,,3,br-mcom,2026-12-28
+br-ffa4d,,,,87500,ZYW226,rc3537936,BR-RJ,São Pedro da Aldeia,tx,-22.86,-42.05,0.025,,,,3,br-mcom,2026-12-28
+br-wqhe1,,,,87500,ZYL914,rc47309,BR-RJ,São Pedro da Aldeia,tx,-22.84,-42.1,0.025,,,,3,br-mcom,2026-12-28
+br-1yg5e,,,,87500,ZYL934,rc48723,BR-RJ,Valença,tx,-22.21,-43.72,0.025,,,,3,br-mcom,2026-12-28
+br-502xp,,,,87500,ZYU211,rc1674262,BR-RJ,Valença,tx,-22.24,-43.7,0.025,,,,3,br-mcom,2026-12-28
+br-nkb61,,,,87500,ZYU245,rc2539499,BR-RJ,Volta Redonda,tx,-22.53,-44.13,0.025,,,,3,br-mcom,2026-12-28
+br-r4fvt,,,,87500,ZYU225,rc1799530,BR-RJ,Volta Redonda,tx,-22.5,-44.15,0.025,,,,3,br-mcom,2026-12-28
+br-ys2jx,,,,87500,ZYL903,rc47312,BR-RJ,Volta Redonda,tx,-22.5,-44.11,0.025,,,,3,br-mcom,2026-12-28
+br-zxw5f,,,,87500,ZYL956,rc1381838,BR-RJ,Volta Redonda,tx,-22.48,-44.06,0.025,,,,3,br-mcom,2026-12-28
+br-an9ca,,,,87700,ZYL939,rc1090988,BR-RJ,Aperibé,tx,-21.62,-42.11,0.025,,,,3,br-mcom,2026-12-28
+br-2x2m2,,,,87700,ZYL893,rc47274,BR-RJ,Areal,tx,-22.23,-43.11,0.025,,,,3,br-mcom,2026-12-28
+br-5md0c,,,,87700,ZYL948,rc1309731,BR-RJ,Bom Jardim,tx,-22.15,-42.42,0.025,,,,3,br-mcom,2026-12-28
+br-pfar4,,,,87700,ZYU213,rc1679180,BR-RJ,Bom Jardim,tx,-22.17,-42.48,0.025,,,,3,br-mcom,2026-12-28
+br-npzhg,,,,87700,ZYU200,rc1549812,BR-RJ,Bom Jesus do Itabapoana,tx,-21.16,-41.61,0.025,,,,3,br-mcom,2026-12-28
+br-vw1x5,,,,87700,ZYL926,rc47278,BR-RJ,Cambuci,tx,-21.41,-41.82,0.025,,,,3,br-mcom,2026-12-28
+br-0p1tn,,,,87700,ZYL929,rc48718,BR-RJ,Cantagalo,tx,-21.98,-42.37,0.025,,,,3,br-mcom,2026-12-28
+br-vpzg8,,,,87700,ZYL962,rc1538743,BR-RJ,Cardoso Moreira,tx,-21.49,-41.62,0.025,,,,3,br-mcom,2026-12-28
+br-hxgtr,,,,87700,ZYU205,rc1611431,BR-RJ,Duas Barras,tx,-22.05,-42.52,0.025,,,,3,br-mcom,2026-12-28
+br-pnz83,,,,87700,ZYL891,rc47285,BR-RJ,Italva,tx,-21.42,-41.69,0.025,,,,3,br-mcom,2026-12-28
+br-5m03r,,,,87700,ZYU243,rc2534475,BR-RJ,Itaperuna,tx,-21.18,-41.88,0.025,,,,3,br-mcom,2026-12-28
+br-653b1,,,,87700,ZYL877,rc47287,BR-RJ,Itaperuna,tx,-21.22,-41.88,0.025,,,,3,br-mcom,2026-12-28
+br-y78tp,,,,87700,ZYL928,rc47288,BR-RJ,Itaperuna,tx,-21.18,-42.01,0.025,,,,3,br-mcom,2026-12-28
+br-z12nx,,,,87700,ZYL915,rc47289,BR-RJ,Laje do Muriaé,tx,-21.21,-42.12,0.025,,,,3,br-mcom,2026-12-28
+br-nmc5n,,,,87700,ZYU247,rc2742636,BR-RJ,Miracema,tx,-21.4,-42.19,0.025,,,,3,br-mcom,2026-12-28
+br-s267p,,,,87700,ZYL946,rc1308526,BR-RJ,Natividade,tx,-21.04,-41.98,0.025,,,,3,br-mcom,2026-12-28
+br-27x4a,,,,87700,ZYL932,rc48721,BR-RJ,Nova Friburgo,tx,-22.29,-42.53,0.025,,,,3,br-mcom,2026-12-28
+br-b17de,,,,87700,ZYU202,rc1601679,BR-RJ,Nova Friburgo,tx,-22.24,-42.52,0.025,,,,3,br-mcom,2026-12-28
+br-pgcm6,,,,87700,ZYL941,rc1166381,BR-RJ,Porciúncula,tx,-20.96,-42.04,0.025,,,,3,br-mcom,2026-12-28
+br-w3nyg,,,,87700,ZYL886,rc47305,BR-RJ,Santo Antônio de Pádua,tx,-21.53,-42.19,0.025,,,,3,br-mcom,2026-12-28
+br-caw0q,,,,87700,ZYL961,rc1453729,BR-RJ,Sapucaia,tx,-22,-42.92,0.025,,,,3,br-mcom,2026-12-28
+br-rpe4p,,,,87700,ZYU220,rc1780707,BR-RJ,São José de Ubá,tx,-21.36,-41.94,0.025,,,,3,br-mcom,2026-12-28
+br-a54tq,,,,87700,ZYL885,rc47308,BR-RJ,São José do Vale do Rio Preto,tx,-22.15,-42.93,0.025,,,,3,br-mcom,2026-12-28
+br-5e8z1,,,,87700,ZYL935,rc48722,BR-RJ,São João da Barra,tx,-21.63,-41.04,0.025,,,,3,br-mcom,2026-12-28
+br-fz8cg,,,,87700,ZYW225,rc3537077,BR-RJ,São João da Barra,tx,-21.71,-41.1,0.025,,,,3,br-mcom,2026-12-28
+br-neg0r,,,,87700,ZYU231,rc1883710,BR-RJ,São João da Barra,tx,-21.7,-41.03,0.025,,,,3,br-mcom,2026-12-28
+br-zy8da,,,,87700,ZYW207,rc3239350,BR-RJ,São João da Barra,tx,-21.73,-41.19,0.025,,,,3,br-mcom,2026-12-28
+br-07vgh,,,,87700,ZYL913,rc47311,BR-RJ,Três Rios,tx,-22.11,-43.21,0.025,,,,3,br-mcom,2026-12-28
+br-j84h2,,,,87700,ZYO961,rc3669671,BR-RJ,Três Rios,tx,-22.1,-43.17,0.025,,,,3,br-mcom,2026-12-28
+br-z24sv,,,,87700,ZYL949,rc1309750,BR-RJ,Varre-Sai,tx,-20.93,-41.87,0.025,,,,3,br-mcom,2026-12-28
+br-37c9n,,,,87900,ZYU226,rc1799566,BR-RJ,Angra dos Reis,tx,-23.01,-44.54,0.025,,,,3,br-mcom,2026-12-28
+br-25f9v,,,,87900,ZYL896,rc47275,BR-RJ,Armação dos Búzios,tx,-22.75,-41.88,0.025,,,,3,br-mcom,2026-12-28
+br-q8k5j,,,,87900,ZYL906,rc47276,BR-RJ,Armação dos Búzios,tx,-22.8,-41.91,0.025,,,,3,br-mcom,2026-12-28
+br-vwtv0,,,,87900,ZYU248,rc2756094,BR-RJ,Arraial do Cabo,tx,-22.96,-42.02,0.025,,,,3,br-mcom,2026-12-28
+br-r1zx8,,,,87900,ZYL897,rc47277,BR-RJ,Cabo Frio,tx,-22.88,-42.02,0.025,,,,3,br-mcom,2026-12-28
+br-xs00d,,,,87900,ZYW243,rc3632003,BR-RJ,Cabo Frio,tx,-22.6,-42,0.025,,,,3,br-mcom,2026-12-28
+br-dh00w,,,,87900,ZYU237,rc2360168,BR-RJ,Campos dos Goytacazes,tx,-21.75,-41.36,0.025,,,,3,br-mcom,2026-12-28
+br-g9cgp,,,,87900,ZYL909,rc47281,BR-RJ,Campos dos Goytacazes,tx,-21.81,-41.39,0.025,,,,3,br-mcom,2026-12-28
+br-hy607,,,,87900,ZYL882,rc47279,BR-RJ,Campos dos Goytacazes,tx,-22.05,-41.06,0.025,,,,3,br-mcom,2026-12-28
+br-jvk70,,,,87900,ZYW247,rc3635189,BR-RJ,Campos dos Goytacazes,tx,-21.79,-41.29,0.025,,,,3,br-mcom,2026-12-28
+br-q1n9b,,,,87900,ZYU215,rc1759004,BR-RJ,Campos dos Goytacazes,tx,-21.61,-41.31,0.025,,,,3,br-mcom,2026-12-28
+br-tkdq9,,,,87900,ZYU229,rc1814881,BR-RJ,Campos dos Goytacazes,tx,-21.65,-41.31,0.025,,,,3,br-mcom,2026-12-28
+br-xp2rv,,,,87900,ZYL883,rc47280,BR-RJ,Campos dos Goytacazes,tx,-21.76,-41.32,0.025,,,,3,br-mcom,2026-12-28
+br-kzfnr,,,,87900,ZYL947,rc1312938,BR-RJ,Carapebus,tx,-22.2,-41.67,0.025,,,,3,br-mcom,2026-12-28
+br-x61r9,,,,87900,ZYL955,rc1381665,BR-RJ,Conceição de Macabu,tx,-22.09,-41.86,0.025,,,,3,br-mcom,2026-12-28
+br-4esdt,,,,87900,ZYL937,rc1075096,BR-RJ,Iguaba Grande,tx,-22.82,-42.23,0.025,,,,3,br-mcom,2026-12-28
+br-4enpv,,,,87900,ZYL892,rc47286,BR-RJ,Itaocara,tx,-21.67,-42.08,0.025,,,,3,br-mcom,2026-12-28
+br-xcsc0,,,,87900,ZYU206,rc1611446,BR-RJ,Itatiaia,tx,-22.5,-44.55,0.025,,,,3,br-mcom,2026-12-28
+br-21q05,,,,87900,ZYL889,rc47290,BR-RJ,Macaé,tx,-22.37,-41.79,0.025,,,,3,br-mcom,2026-12-28
+br-5za6g,,,,87900,ZYU246,rc2742476,BR-RJ,Macaé,tx,-22.33,-42.17,0.025,,,,3,br-mcom,2026-12-28
+br-ae9nd,,,,87900,ZYL910,rc47291,BR-RJ,Macaé,tx,-22.24,-42.05,0.025,,,,3,br-mcom,2026-12-28
+br-tjyks,,,,87900,ZYO959,rc3667461,BR-RJ,Macaé,tx,-22.34,-41.76,0.025,,,,3,br-mcom,2026-12-28
+br-2t1mm,,,,87900,ZYL904,rc47292,BR-RJ,Macuco,tx,-21.98,-42.25,0.025,,,,3,br-mcom,2026-12-28
+br-dx83s,,,,87900,ZYL901,rc47296,BR-RJ,Paraty,tx,-23.22,-44.72,0.025,,,,3,br-mcom,2026-12-28
+br-7epzc,,,,87900,ZYL888,rc47301,BR-RJ,Quissamã,tx,-22.11,-41.47,0.025,,,,3,br-mcom,2026-12-28
+br-y182x,,,,87900,ZYU239,rc2512637,BR-RJ,Quissamã,tx,-22.07,-41.5,0.025,,,,3,br-mcom,2026-12-28
+br-0vrbp,,,,87900,ZYL911,rc47302,BR-RJ,Resende,tx,-22.33,-44.54,0.025,,,,3,br-mcom,2026-12-28
+br-8s6h6,,,,87900,ZYL943,rc1286062,BR-RJ,São Francisco de Itabapoana,tx,-21.48,-41.11,0.025,,,,3,br-mcom,2026-12-28
+br-hmz6z,,,,87900,ZYL900,rc47310,BR-RJ,Trajano de Moraes,tx,-22.07,-42.06,0.025,,,,3,br-mcom,2026-12-28
+br-j3hbn,,,,88100,ZYW238,74027,BR-RJ,Itaguaí,,,,1.1164,,,,3,br-mcom,2026-12-28
+br-fbkj5,,,,88100,ZYW215,33452,BR-RJ,Maricá,tx,-22.92,-42.82,4.1097,,,,3,br-mcom,2026-12-28
+br-30800,,,,88300,ZYD481,33459,BR-RJ,Nova Friburgo,tx,-22.36,-42.57,6.04,,,,3,br-mcom,2026-12-28
+br-vkekw,,,,88500,ZYL864,33466,BR-RJ,Petrópolis,tx,-22.54,-43.15,0.5643,,,,3,br-mcom,2026-12-28
+br-j11wv,,,,88700,ZYD499,33411,BR-RJ,Cabo Frio,tx,-22.95,-42.03,,,,,3,br-mcom,2026-12-28
+br-8g54n,,,,88700,ZYD501,33531,BR-RJ,Volta Redonda,tx,-22.49,-44.11,64.0118,,,,3,br-mcom,2026-12-28
+br-7pz1g,,,,88900,ZYD503,33464,BR-RJ,Paraty,tx,-23.14,-44.81,2.45,,,,3,br-mcom,2026-12-28
+br-794gk,,,,88900,ZYL964,60129,BR-RJ,Rio de Janeiro,tx,-22.95,-43.24,11.6452,,,,3,br-mcom,2026-12-28
+br-4ahxd,,,,89100,ZYD497,33415,BR-RJ,Campos dos Goytacazes,tx,-21.78,-41.31,49.2972,,,,3,br-mcom,2026-12-28
+br-dhqx9,,,,89100,ZYO953,66296,BR-RJ,Paraíba do Sul,,,,0.5236,,,,3,br-mcom,2026-12-28
+br-vd6ps,,,,89300,ZYW212,62940,BR-RJ,Barra Mansa,tx,-22.53,-44.16,6.2486,,,,3,br-mcom,2026-12-28
+br-h9f0q,,,,89300,ZYW233,62942,BR-RJ,Bom Jesus do Itabapoana,tx,-21.14,-41.68,1.3029,,,,3,br-mcom,2026-12-28
+br-hphjt,,,,89300,ZYW209,62943,BR-RJ,Cabo Frio,tx,-22.89,-42.03,5.0254,,,,3,br-mcom,2026-12-28
+br-t06ky,,,,89500,ZYD472,33486,BR-RJ,Rio de Janeiro,tx,-22.95,-43.23,29.67,,,,3,br-mcom,2026-12-28
+br-apf5r,,,,89700,ZYL874,33524,BR-RJ,Três Rios,tx,-22.17,-43.12,38.627,,,,3,br-mcom,2026-12-28
+br-415qv,,,,89900,ZYW240,33398,BR-RJ,Armação dos Búzios,tx,-22.75,-41.88,0.0806,,,,3,br-mcom,2026-12-28
+br-n7b89,,,,89900,ZYL872,33402,BR-RJ,Barra do Piraí,tx,-22.47,-43.83,5.956,,,,3,br-mcom,2026-12-28
+br-1vz9a,,,,89900,ZYL912,33437,BR-RJ,Itaocara,tx,-21.67,-42.07,4.043,,,,3,br-mcom,2026-12-28
+br-q3vm9,,,,89900,ZYW234,76607,BR-RJ,São João de Meriti,,,,3.8451,,,,3,br-mcom,2026-12-28
+br-ws8yc,,,,90100,ZYD500,33460,BR-RJ,Nova Friburgo,tx,-22.36,-42.57,1.092,,,,3,br-mcom,2026-12-28
+br-xd2n0,,,,90300,ZYD484,33456,BR-RJ,Nilópolis,tx,-22.97,-43.23,46.1796,,,,3,br-mcom,2026-12-28
+br-0ezhg,,,,90500,ZYL876,33479,BR-RJ,Resende,tx,-22.48,-44.44,6.6461,,,,3,br-mcom,2026-12-28
+br-942wz,,,,90700,ZYW222,62944,BR-RJ,Campos dos Goytacazes,tx,-21.75,-41.32,34.7975,,,,3,br-mcom,2026-12-28
+br-d96m9,,,,90700,ZYN887,77806,BR-RJ,Rio Bonito,,,,41.8149,,,,3,br-mcom,2026-12-28
+br-pkk9j,,,,91100,ZYN884,74208,BR-RJ,Rio de Janeiro,,,,11.6765,,,,3,br-mcom,2026-12-28
+br-825de,,,,91300,ZYW236,33408,BR-RJ,Bom Jardim,tx,-22.15,-42.42,0.0244,,,,3,br-mcom,2026-12-28
+br-5mrea,,,,91300,ZYW246,33432,BR-RJ,Iguaba Grande,tx,-22.84,-42.23,0.1415,,,,3,br-mcom,2026-12-28
+br-rdn49,,,,91300,ZYU233,33438,BR-RJ,Itaperuna,tx,-21.2,-41.88,0.8453,,,,3,br-mcom,2026-12-28
+br-74zdh,,,,91300,ZYU230,33477,BR-RJ,Quissamã,tx,-22.11,-41.47,4.5234,,,,3,br-mcom,2026-12-28
+br-vs9jy,,,,91500,ZYD494,33482,BR-RJ,Rio Bonito,tx,-22.7,-42.64,17.8652,,,,3,br-mcom,2026-12-28
+br-qfrk4,,,,91700,ZYD508,33434,BR-RJ,Itaguaí,tx,-22.86,-43.77,15.4,,,,3,br-mcom,2026-12-28
+br-tfpmw,,,,91900,ZYL878,33505,BR-RJ,São Fidélis,tx,-21.66,-41.75,196.3668,,,,3,br-mcom,2026-12-28
+br-h9k6n,,,,92100,ZYD488,33516,BR-RJ,Saquarema,tx,-22.85,-42.64,12.6199,,,,3,br-mcom,2026-12-28
+br-g2j0e,,,,92300,ZYN885,62946,BR-RJ,Campos dos Goytacazes,tx,-21.76,-41.32,6.8028,,,,3,br-mcom,2026-12-28
+br-eqpg1,,,,92300,ZYO951,72041,BR-RJ,Resende,,,,3.3357,,,,3,br-mcom,2026-12-28
+br-mn99z,,,,92500,ZYD464,33487,BR-RJ,Rio de Janeiro,tx,-22.95,-43.24,37.3133,,,,3,br-mcom,2026-12-28
+br-95jeq,,,,92700,ZYW244,33399,BR-RJ,Arraial do Cabo,tx,-22.97,-42.03,37.8976,,,,3,br-mcom,2026-12-28
+br-n5zb5,,,,92900,ZYU236,33507,BR-RJ,São Gonçalo,tx,-22.83,-43.06,0.8184,,,,3,br-mcom,2026-12-28
+br-sktj7,,,,92900,ZYD486,33525,BR-RJ,Três Rios,tx,-22.14,-43.22,17.352,,,,3,br-mcom,2026-12-28
+br-vjhxg,,,,93100,ZYD489,33393,BR-RJ,Angra dos Reis,tx,-23.02,-44.3,14.1948,,,,3,br-mcom,2026-12-28
+br-nkm5s,,,,93100,ZYW245,33511,BR-RJ,São José de Ubá,tx,-21.36,-41.94,9.6277,,,,3,br-mcom,2026-12-28
+br-31rfd,,,,93300,ZYL866,33488,BR-RJ,Rio de Janeiro,tx,-22.95,-43.23,47.8485,,,,3,br-mcom,2026-12-28
+br-e6p0w,,,,93700,ZYW224,33435,BR-RJ,Itaguaí,tx,-22.87,-43.78,6.5254,,,,3,br-mcom,2026-12-28
+br-m1a30,,,,93700,ZYW210,62956,BR-RJ,Miracema,tx,-21.41,-42.19,0.3795,,,,3,br-mcom,2026-12-28
+br-5vtgb,,,,93700,ZYL925,33522,BR-RJ,Teresópolis,tx,-22.43,-42.97,2.6626,,,,3,br-mcom,2026-12-28
+br-jv6ms,,,,93900,ZYD483,33480,BR-RJ,Resende,tx,-22.34,-44.53,1.2694,,,,3,br-mcom,2026-12-28
+br-pgshg,,,,94100,ZYD476,33489,BR-RJ,Rio de Janeiro,tx,-22.95,-43.24,31.9881,,,,3,br-mcom,2026-12-28
+br-80rf4,,,,94300,ZYL863,33430,BR-RJ,Cordeiro,tx,-22.01,-42.35,6.4066,,,,3,br-mcom,2026-12-28
+br-jqkhf,,,,94500,ZYW237,74271,BR-RJ,Petrópolis,,,,8.851,,,,3,br-mcom,2026-12-28
+br-jt46f,,,,94500,ZYL963,62960,BR-RJ,São Fidélis,tx,-21.66,-41.76,196.186,,,,3,br-mcom,2026-12-28
+br-w1q2m,,,,94900,ZYD470,33457,BR-RJ,Niterói,tx,-22.95,-43.23,41.6045,,,,3,br-mcom,2026-12-28
+br-825de,,,,95300,ZYW236,33408,BR-RJ,Bom Jardim,tx,-22.15,-42.42,12.8988,,,,3,br-mcom,2026-12-28
+br-zf1f9,,,,95300,ZYL881,33444,BR-RJ,Macaé,tx,-22.38,-41.79,8.47,,,,3,br-mcom,2026-12-28
+br-dc7ny,,,,95300,ZYW217,62963,BR-RJ,Volta Redonda,tx,-22.52,-44.1,22.2201,,,,3,br-mcom,2026-12-28
+br-tcrq7,,,,95700,ZYD478,33490,BR-RJ,Rio de Janeiro,tx,-22.95,-43.23,42.0466,,,,3,br-mcom,2026-12-28
+br-cfd2w,,,,96100,ZYD473,33405,BR-RJ,Barra Mansa,tx,-22.53,-44.17,8.3969,,,,3,br-mcom,2026-12-28
+br-mxbt3,,,,96100,ZYL870,33417,BR-RJ,Campos dos Goytacazes,tx,-21.8,-41.45,6.897,,,,3,br-mcom,2026-12-28
+br-hgqtb,,,,96100,ZYN888,74163,BR-RJ,Niterói,,,,40.4362,,,,3,br-mcom,2026-12-28
+br-6p8gk,,,,96100,ZYD498,33521,BR-RJ,Teresópolis,tx,-22.43,-42.97,0.1285,,,,3,br-mcom,2026-12-28
+br-mdgsr,,,,96500,ZYO954,80746,BR-RJ,Campos dos Goytacazes,,,,4.8707,,,,3,br-mcom,2026-12-28
+br-5xenj,,,,96500,ZYD461,33491,BR-RJ,Rio de Janeiro,tx,-22.95,-43.23,43.1845,,,,3,br-mcom,2026-12-28
+br-4jp7g,,,,96900,ZYW208,62953,BR-RJ,Itaperuna,tx,-21.2,-41.88,5.8947,,,,3,br-mcom,2026-12-28
+br-6m7zn,,,,96900,ZYL875,33513,BR-RJ,São Pedro da Aldeia,tx,-22.75,-42.16,0.2253,,,,3,br-mcom,2026-12-28
+br-89314,,,,97100,ZYD469,33418,BR-RJ,Campos dos Goytacazes,tx,-21.76,-41.32,15.0148,,,,3,br-mcom,2026-12-28
+br-9ce19,,,,97100,ZYL880,33472,BR-RJ,Piraí,tx,-22.66,-43.84,7.6638,,,,3,br-mcom,2026-12-28
+br-nmnwv,,,,97300,ZYL868,33400,BR-RJ,Arraial do Cabo,tx,-22.95,-42.03,4.5244,,,,3,br-mcom,2026-12-28
+br-rd73w,,,,97500,ZYD475,33468,BR-RJ,Petrópolis,tx,-22.54,-43.15,83.4875,,,,3,br-mcom,2026-12-28
+br-7t7v5,,,,97700,ZYL869,33401,BR-RJ,Arraial do Cabo,tx,-22.95,-42.03,0.9067,,,,3,br-mcom,2026-12-28
+br-8gtpv,,,,98100,ZYD471,33492,BR-RJ,Rio de Janeiro,tx,-22.95,-43.24,34.4563,,,,3,br-mcom,2026-12-28
+br-a9xjg,,,,98300,ZYW219,62947,BR-RJ,Campos dos Goytacazes,tx,-21.75,-41.32,9.7852,,,,3,br-mcom,2026-12-28
+br-cdd26,,,,98700,ZYL898,rc47273,BR-RJ,Araruama,tx,-22.93,-42.32,0.025,,,,3,br-mcom,2026-12-28
+br-hs9ym,,,,98700,ZYW216,rc3378081,BR-RJ,Araruama,tx,-22.87,-42.28,0.025,,,,3,br-mcom,2026-12-28
+br-k8bbe,,,,98700,ZYU227,rc1801324,BR-RJ,Cachoeiras de Macacu,tx,-22.5,-42.68,0.025,,,,3,br-mcom,2026-12-28
+br-njymc,,,,98700,ZYU222,rc1794743,BR-RJ,Cachoeiras de Macacu,tx,-22.56,-42.69,0.025,,,,3,br-mcom,2026-12-28
+br-5k1et,,,,98700,ZYN881,rc3646623,BR-RJ,Duque de Caxias,tx,-22.63,-43.26,0.025,,,,3,br-mcom,2026-12-28
+br-dyp6m,,,,98700,ZYL953,rc1358683,BR-RJ,Duque de Caxias,tx,-22.79,-43.32,0.025,,,,3,br-mcom,2026-12-28
+br-hzcf7,,,,98700,ZYU224,rc1796899,BR-RJ,Duque de Caxias,tx,-22.58,-43.3,0.025,,,,3,br-mcom,2026-12-28
+br-pzfhz,,,,98700,ZYU228,rc1801466,BR-RJ,Duque de Caxias,tx,-22.63,-43.22,0.025,,,,3,br-mcom,2026-12-28
+br-kmbcj,,,,98700,ZYL942,rc1239618,BR-RJ,Guapimirim,tx,-22.56,-42.99,0.025,,,,3,br-mcom,2026-12-28
+br-r0t7a,,,,98700,ZYL930,rc48719,BR-RJ,Maricá,tx,-22.96,-42.98,0.025,,,,3,br-mcom,2026-12-28
+br-5t3ya,,,,98700,ZYL957,rc1396272,BR-RJ,Mendes,tx,-22.53,-43.73,0.025,,,,3,br-mcom,2026-12-28
+br-cc38s,,,,98700,ZYU232,rc1887491,BR-RJ,Miguel Pereira,tx,-22.48,-43.49,0.025,,,,3,br-mcom,2026-12-28
+br-f7hgg,,,,98700,ZYL951,rc1346731,BR-RJ,Nilópolis,tx,-22.81,-43.42,0.025,,,,3,br-mcom,2026-12-28
+br-534z6,,,,98700,ZYL917,rc47294,BR-RJ,Niterói,tx,-22.87,-43.11,0.025,,,,3,br-mcom,2026-12-28
+br-d43bt,,,,98700,ZYL931,rc48720,BR-RJ,Niterói,tx,-22.96,-43.09,0.025,,,,3,br-mcom,2026-12-28
+br-p2a30,,,,98700,ZYL944,rc1287569,BR-RJ,Niterói,tx,-22.94,-43.04,0.025,,,,3,br-mcom,2026-12-28
+br-vsf62,,,,98700,ZYL894,rc47293,BR-RJ,Niterói,tx,-22.91,-43.11,0.025,,,,3,br-mcom,2026-12-28
+br-wgd85,,,,98700,ZYL940,rc1119525,BR-RJ,Niterói,tx,-22.91,-43.07,0.025,,,,3,br-mcom,2026-12-28
+br-0z7me,,,,98700,ZYW201,rc2786399,BR-RJ,Nova Iguaçu,tx,-22.7,-43.46,0.025,,,,3,br-mcom,2026-12-28
+br-q5zck,,,,98700,ZYU249,rc2776776,BR-RJ,Nova Iguaçu,tx,-22.79,-43.55,0.025,,,,3,br-mcom,2026-12-28
+br-gbd6b,,,,98700,ZYL918,rc47295,BR-RJ,Paracambi,tx,-22.62,-43.7,0.025,,,,3,br-mcom,2026-12-28
+br-n4jq1,,,,98700,ZYW203,rc2956964,BR-RJ,Paracambi,tx,-22.59,-43.69,0.025,,,,3,br-mcom,2026-12-28
+br-7tyqt,,,,98700,ZYU208,rc1627550,BR-RJ,Paty do Alferes,tx,-22.42,-43.42,0.025,,,,3,br-mcom,2026-12-28
+br-8egrd,,,,98700,ZYL905,rc47297,BR-RJ,Petrópolis,tx,-22.49,-43.16,0.025,,,,3,br-mcom,2026-12-28
+br-d3a0p,,,,98700,ZYL938,rc1088837,BR-RJ,Petrópolis,tx,-22.44,-43.14,0.025,,,,3,br-mcom,2026-12-28
+br-mwafk,,,,98700,ZYL902,rc47298,BR-RJ,Petrópolis,tx,-22.39,-43.13,0.025,,,,3,br-mcom,2026-12-28
+br-v4cdh,,,,98700,ZYL952,rc1358669,BR-RJ,Petrópolis,tx,-22.52,-43.2,0.025,,,,3,br-mcom,2026-12-28
+br-dm89r,,,,98700,ZYD491,rc47299,BR-RJ,Piraí,tx,-22.63,-43.9,0.025,,,,3,br-mcom,2026-12-28
+br-mscn0,,,,98700,ZYU235,rc1981123,BR-RJ,Piraí,tx,-22.6,-44.04,0.025,,,,3,br-mcom,2026-12-28
+br-45zpw,,,,98700,ZYU207,rc1611401,BR-RJ,Queimados,tx,-22.72,-43.56,0.025,,,,3,br-mcom,2026-12-28
+br-m1n38,,,,98700,ZYU209,rc1652386,BR-RJ,Rio Bonito,tx,-22.7,-42.62,0.025,,,,3,br-mcom,2026-12-28
+br-3cyrv,,,,98700,ZYL916,rc47303,BR-RJ,Rio de Janeiro,tx,-22.82,-43.3,0.025,,,,3,br-mcom,2026-12-28
+br-5zz5t,,,,98700,ZYU241,rc2516958,BR-RJ,Rio de Janeiro,tx,-22.86,-43.42,0.025,,,,3,br-mcom,2026-12-28
+br-6dcpc,,,,98700,ZYL960,rc1417400,BR-RJ,Rio de Janeiro,tx,-22.85,-43.47,0.025,,,,3,br-mcom,2026-12-28
+br-7z7c8,,,,98700,ZYW202,rc2819705,BR-RJ,Rio de Janeiro,tx,-22.8,-43.19,0.025,,,,3,br-mcom,2026-12-28
+br-bfjg5,,,,98700,ZYU214,rc1739455,BR-RJ,Rio de Janeiro,tx,-22.9,-43.56,0.025,,,,3,br-mcom,2026-12-28
+br-bs198,,,,98700,ZYU204,rc1607892,BR-RJ,Rio de Janeiro,tx,-22.86,-43.33,0.025,,,,3,br-mcom,2026-12-28
+br-c5fg9,,,,98700,ZYW206,rc2971348,BR-RJ,Rio de Janeiro,tx,-22.87,-43.24,0.025,,,,3,br-mcom,2026-12-28
+br-eaksf,,,,98700,ZYU201,rc1549820,BR-RJ,Rio de Janeiro,tx,-22.97,-43.18,0.025,,,,3,br-mcom,2026-12-28
+br-k31dr,,,,98700,ZYO960,rc3670430,BR-RJ,Rio de Janeiro,tx,-22.84,-43.26,0.025,,,,3,br-mcom,2026-12-28
+br-kfcqg,,,,98700,ZYU223,rc1794757,BR-RJ,Rio de Janeiro,tx,-22.84,-43.37,0.025,,,,3,br-mcom,2026-12-28
+br-kh96p,,,,98700,ZYU234,rc1954925,BR-RJ,Rio de Janeiro,tx,-22.94,-43.34,0.025,,,,3,br-mcom,2026-12-28
+br-kxzwm,,,,98700,ZYL954,rc1378899,BR-RJ,Rio de Janeiro,tx,-22.95,-43.39,0.025,,,,3,br-mcom,2026-12-28
+br-mv5a0,,,,98700,ZYU240,rc2517487,BR-RJ,Rio de Janeiro,tx,-22.93,-43.18,0.025,,,,3,br-mcom,2026-12-28
+br-cvxem,,,,98700,ZYW200,rc2780057,BR-RJ,Saquarema,tx,-22.9,-42.47,0.025,,,,3,br-mcom,2026-12-28
+br-344r9,,,,98700,ZYL969,rc3658181,BR-RJ,São Gonçalo,tx,-22.87,-42.98,0.025,,,,3,br-mcom,2026-12-28
+br-6j09a,,,,98700,ZYL899,rc47306,BR-RJ,São Gonçalo,tx,-22.87,-43.07,0.025,,,,3,br-mcom,2026-12-28
+br-dv6ag,,,,98700,ZYL907,rc47307,BR-RJ,São Gonçalo,tx,-22.82,-43.08,0.025,,,,3,br-mcom,2026-12-28
+br-fcshs,,,,98700,ZYL958,rc1404028,BR-RJ,São Gonçalo,tx,-22.81,-43.02,0.025,,,,3,br-mcom,2026-12-28
+br-gp0z2,,,,98700,ZYU210,rc1654759,BR-RJ,São João de Meriti,tx,-22.78,-43.34,0.025,,,,3,br-mcom,2026-12-28
+br-j8k31,,,,98700,ZYL950,rc1338049,BR-RJ,São João de Meriti,tx,-22.79,-43.38,0.025,,,,3,br-mcom,2026-12-28
+br-2hf69,,,,98700,ZYU244,rc2533791,BR-RJ,Teresópolis,tx,-22.41,-42.97,0.025,,,,3,br-mcom,2026-12-28
+br-dt94k,,,,98700,ZYU217,rc1754306,BR-RJ,Teresópolis,tx,-22.38,-42.86,0.025,,,,3,br-mcom,2026-12-28
+br-2z2ya,,,,98700,ZYW235,rc3608347,BR-RJ,Vassouras,tx,-22.42,-43.68,0.025,,,,3,br-mcom,2026-12-28
+br-fm7ec,,,,98900,ZYL867,33403,BR-RJ,Barra do Piraí,tx,-22.48,-44,6.6341,,,,3,br-mcom,2026-12-28
+br-gtnxf,,,,98900,ZYU212,33510,BR-RJ,São João da Barra,tx,-21.65,-41.05,13.9014,,,,3,br-mcom,2026-12-28
+br-tvvez,,,,99100,ZYW229,49602,BR-RJ,São Pedro da Aldeia,tx,-22.84,-42.1,1.57,,,,3,br-mcom,2026-12-28
+br-ynv92,,,,99300,ZYL923,33462,BR-RJ,Paraíba do Sul,tx,-22.16,-43.29,6.7022,,,,3,br-mcom,2026-12-28
+br-6bd3b,,,,99300,ZYD465,33493,BR-RJ,Rio de Janeiro,tx,-22.95,-43.24,42.3514,,,,3,br-mcom,2026-12-28
+br-1n7p8,,,,99700,ZYU238,33441,BR-RJ,Itaperuna,tx,-21.2,-41.88,14.8215,,,,3,br-mcom,2026-12-28
+br-nywdf,,,,99700,ZYW218,62954,BR-RJ,Macaé,tx,-22.38,-41.78,8.9307,,,,3,br-mcom,2026-12-28
+br-raxnh,,,,99700,ZYN882,70415,BR-RJ,Resende,,,,2.0825,,,,3,br-mcom,2026-12-28
+br-g8qnb,,,,99900,ZYD460,33494,BR-RJ,Rio de Janeiro,tx,-22.95,-43.23,53.4284,,,,3,br-mcom,2026-12-28
+br-81m7p,,,,100100,ZYO952,72020,BR-RJ,Barra do Piraí,,,,0.1027,,,,3,br-mcom,2026-12-28
+br-jvcsr,,,,100300,ZYW239,62950,BR-RJ,Cantagalo,tx,-21.98,-42.37,2.5023,,,,3,br-mcom,2026-12-28
+br-6n4sc,,,,100500,ZYD466,33495,BR-RJ,Rio de Janeiro,tx,-22.95,-43.23,45.05,,,,3,br-mcom,2026-12-28
+br-xcyr8,,,,100700,ZYL865,33420,BR-RJ,Campos dos Goytacazes,tx,-21.76,-41.45,4.4794,,,,3,br-mcom,2026-12-28
+br-p16kn,,,,100900,ZYD507,33463,BR-RJ,Paraíba do Sul,tx,-22.17,-43.29,0.2565,,,,3,br-mcom,2026-12-28
+br-9xeq5,,,,100900,ZYO957,74207,BR-RJ,Rio de Janeiro,,,,2.004,,,,3,br-mcom,2026-12-28
+br-qq3tm,,,,100900,ZYN883,74273,BR-RJ,Teresópolis,,,,0.9442,,,,3,br-mcom,2026-12-28
+br-ngy3n,,,,101100,ZYD493,33394,BR-RJ,Angra dos Reis,tx,-23.02,-44.3,2.18,,,,3,br-mcom,2026-12-28
+br-hhemc,,,,101100,ZYL967,62951,BR-RJ,Casimiro de Abreu,tx,-22.48,-42.2,18.6672,,,,3,br-mcom,2026-12-28
+br-3aytx,,,,101300,ZYD467,33496,BR-RJ,Rio de Janeiro,tx,-22.95,-43.23,37.2,,,,3,br-mcom,2026-12-28
+br-8a2pe,,,,101500,ZYD479,33446,BR-RJ,Macaé,tx,-22.38,-41.79,4.3854,,,,3,br-mcom,2026-12-28
+br-97a59,,,,101500,ZYD485,33533,BR-RJ,Volta Redonda,tx,-22.48,-44.06,51.0256,,,,3,br-mcom,2026-12-28
+br-2hckh,,,,101700,ZYW220,62939,BR-RJ,Araruama,tx,-22.87,-42.34,35.1488,,,,3,br-mcom,2026-12-28
+br-jx0zm,,,,101700,ZYO956,74272,BR-RJ,Petrópolis,,,,0.0082,,,,3,br-mcom,2026-12-28
+br-7g317,,,,101900,ZYW249,33532,BR-RJ,Volta Redonda,tx,-22.52,-44.1,2.4741,,,,3,br-mcom,2026-12-28
+br-c5gpz,,,,102100,ZYD468,33497,BR-RJ,Rio de Janeiro,tx,-22.95,-43.23,46.4374,,,,3,br-mcom,2026-12-28
+br-9hzwd,,,,102500,ZYD504,33412,BR-RJ,Cabo Frio,tx,-22.95,-42.03,63.4904,,,,3,br-mcom,2026-12-28
+br-5azgk,,,,102500,ZYL873,33439,BR-RJ,Itaperuna,tx,-21.2,-41.88,3.9963,,,,3,br-mcom,2026-12-28
+br-bjkyk,,,,102500,ZYD477,33528,BR-RJ,Valença,tx,-22.24,-43.69,2.05,,,,3,br-mcom,2026-12-28
+br-zcapq,,,,102700,ZYW223,62948,BR-RJ,Campos dos Goytacazes,tx,-21.75,-41.32,34.6715,,,,3,br-mcom,2026-12-28
+br-yp3ba,,,,102700,ZYL968,62957,BR-RJ,Resende,tx,-22.48,-44.44,193.7284,,,,3,br-mcom,2026-12-28
+br-k5wq8,,,,102900,ZYD462,33458,BR-RJ,Niterói,tx,-22.95,-43.23,52.9708,,,,3,br-mcom,2026-12-28
+br-784k1,,,,103300,ZYL922,33414,BR-RJ,Cachoeiras de Macacu,tx,-22.48,-42.65,2.6099,,,,3,br-mcom,2026-12-28
+br-k556a,,,,103300,ZYD505,33440,BR-RJ,Itaperuna,tx,-21.2,-41.88,51.9027,,,,3,br-mcom,2026-12-28
+br-csr6c,,,,103300,ZYD492,33534,BR-RJ,Volta Redonda,tx,-22.53,-44.17,18.779,,,,3,br-mcom,2026-12-28
+br-ay2m1,,,,103500,ZYD509,33447,BR-RJ,Macaé,tx,-22.38,-41.79,3.9514,,,,3,br-mcom,2026-12-28
+br-ys0nh,,,,103700,ZYD463,33498,BR-RJ,Rio de Janeiro,tx,-22.95,-43.22,31.7677,,,,3,br-mcom,2026-12-28
+br-3dc2t,,,,103900,ZYW211,62958,BR-RJ,Santo Antônio de Pádua,tx,-21.53,-42.17,0.4918,,,,3,br-mcom,2026-12-28
+br-p8rdj,,,,104100,ZYD474,33406,BR-RJ,Barra Mansa,tx,-22.53,-44.17,35.8666,,,,3,br-mcom,2026-12-28
+br-atxth,,,,104100,ZYW214,33410,BR-RJ,Bom Jesus do Itabapoana,tx,-21.13,-41.68,0.1447,,,,3,br-mcom,2026-12-28
+br-zfba3,,,,104100,ZYW242,33433,BR-RJ,Iguaba Grande,tx,-22.82,-42.16,16.4048,,,,3,br-mcom,2026-12-28
+br-dm9ac,,,,104100,ZYW213,33512,BR-RJ,São José do Vale do Rio Preto,tx,-22.15,-42.92,0.2488,,,,3,br-mcom,2026-12-28
+br-5yp8n,,,,104500,ZYD480,33508,BR-RJ,São Gonçalo,tx,-22.95,-43.23,52.4918,,,,3,br-mcom,2026-12-28
+br-v6sed,,,,104700,ZYD495,33504,BR-RJ,Santo Antônio de Pádua,tx,-21.53,-42.18,1.898,,,,3,br-mcom,2026-12-28
+br-xsk0e,,,,104900,ZYW204,33485,BR-RJ,Rio das Ostras,tx,-22.52,-41.93,7.4257,,,,3,br-mcom,2026-12-28
+br-5m66q,,,,105100,ZYD496,33499,BR-RJ,Rio de Janeiro,tx,-22.95,-43.22,80.8766,,,,3,br-mcom,2026-12-28
+br-ewh8t,,,,105300,ZYW248,65863,BR-RJ,Campos dos Goytacazes,tx,-21.76,-41.32,2.9937,,,,3,br-mcom,2026-12-28
+br-d6s2g,,,,105500,ZYL936,33465,BR-RJ,Paty do Alferes,tx,-22.44,-43.43,0.799,,,,3,br-mcom,2026-12-28
+br-eqprv,,,,105500,ZYD490,33467,BR-RJ,Petrópolis,tx,-22.54,-43.15,0.2038,,,,3,br-mcom,2026-12-28
+br-aeyc9,,,,105500,ZYD506,33530,BR-RJ,Vassouras,tx,-22.39,-43.67,,,,,3,br-mcom,2026-12-28
+br-xfjx7,,,,105700,ZYW241,74274,BR-RJ,Teresópolis,,,,0.7842,,,,3,br-mcom,2026-12-28
+br-amevh,,,,105900,ZYL920,33395,BR-RJ,Angra dos Reis,tx,-23.04,-44.22,0.1333,,,,3,br-mcom,2026-12-28
+br-mk9dj,,,,105900,ZYL921,33413,BR-RJ,Cabo Frio,tx,-22.95,-42.03,2.3336,,,,3,br-mcom,2026-12-28
+br-z2x7d,,,,105900,ZYW231,33501,BR-RJ,Rio de Janeiro,tx,-22.95,-43.23,0.4842,,,,3,br-mcom,2026-12-28
+br-45ct0,,,,106100,ZYN886,62962,BR-RJ,Valença,tx,-22.24,-43.71,0.0472,,,,3,br-mcom,2026-12-28
+br-ngfdx,,,,106300,ZYD482,33469,BR-RJ,Petrópolis,tx,-22.54,-43.15,0.0544,,,,3,br-mcom,2026-12-28
+br-sj4q3,,,,106500,ZYW227,62949,BR-RJ,Campos dos Goytacazes,tx,-21.79,-41.45,2.3747,,,,3,br-mcom,2026-12-28
+br-te8ay,,,,106500,ZYW232,62955,BR-RJ,Miguel Pereira,tx,-22.45,-43.47,7.0697,,,,3,br-mcom,2026-12-28
+br-7a9ta,,,,106700,ZYL879,33509,BR-RJ,São Gonçalo,tx,-22.82,-43.23,19.5169,,,,3,br-mcom,2026-12-28
+br-4hpvp,,,,106900,ZYW221,33423,BR-RJ,Carapebus,tx,-22.19,-41.66,32.3892,,,,3,br-mcom,2026-12-28
+br-pazsf,,,,107100,ZYL871,33470,BR-RJ,Petrópolis,tx,-22.54,-43.15,2.405,,,,3,br-mcom,2026-12-28
+br-hpxqj,,,,107300,ZYD502,33527,BR-RJ,Três Rios,tx,-22.14,-43.22,0.8727,,,,3,br-mcom,2026-12-28
+br-dgcg1,,,,107500,ZYW228,33421,BR-RJ,Campos dos Goytacazes,tx,-21.75,-41.33,8.3247,,,,3,br-mcom,2026-12-28
+br-speca,,,,107500,ZYW230,65570,BR-RJ,Nova Friburgo,tx,-22.36,-42.56,0.3346,,,,3,br-mcom,2026-12-28
+br-q8x99,,,,107900,ZYD487,33500,BR-RJ,Rio de Janeiro,tx,-22.95,-43.24,65.88,,,,3,br-mcom,2026-12-28

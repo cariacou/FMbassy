@@ -1,0 +1,359 @@
+station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+ph-ghbdf,531,,,PH-SCO,General Santos City,town,6.11,125.17,,,,,3,ph-ntc,2026-12-28
+ph-8b0x7,531,,,PH-PLW,Puerto Princesa City,town,9.74,118.74,,,,,3,ph-ntc,2026-12-28
+ph-xj7cy,531,,,PH-LEY,Tacloban City,town,11.24,125,,,,,3,ph-ntc,2026-12-28
+ph-jwrt1,531,DZBR,,PH-BTG,Tanauan,town,14.09,121.15,,,,,3,ph-ntc,2026-12-28
+ph-jx6gh,540,DZWT,,PH-BEN,Benguet,,,,,,,,3,ph-ntc,2026-12-28
+ph-cf9dj,540,DYRB,,PH-CEB,Cebu City,town,10.32,123.89,,,,,3,ph-ntc,2026-12-28
+ph-wkxze,549,,,PH-CAS,Bula,town,13.47,123.28,,,,,3,ph-ntc,2026-12-28
+ph-h5fw8,549,,,PH-DAO,"Madang, Mati",town,6.96,126.22,,,,,3,ph-ntc,2026-12-28
+ph-hdm5g,549,,,PH-ANT,San Jose,,,,,,,,3,ph-ntc,2026-12-28
+ph-zyw5s,558,DZXL,,PH-00 PH-BUL,"Taliptip, Bulacan",town,14.79,120.88,,,,,3,ph-ntc,2026-12-28
+ph-4yrh5,567,,,PH-MGN PH-MGS,Cotabato City,,,,,,,,3,ph-ntc,2026-12-28
+ph-mpd0e,567,,,PH-PLW,Puerto Princesa City,town,9.74,118.74,,,,,3,ph-ntc,2026-12-28
+ph-zegbm,576,DYMR,,PH-CEB,Cebu City,town,10.32,123.89,,,,,3,ph-ntc,2026-12-28
+ph-kv6bt,576,,,PH-PAN,Dagupan City,town,16.04,120.33,,,,,3,ph-ntc,2026-12-28
+ph-d6847,576,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-aj6f6,576,,,PH-CAG,Tuguegarao,town,17.62,121.72,,,,,3,ph-ntc,2026-12-28
+ph-vcqgp,585,,,PH-SCO,General Santos City,town,6.11,125.17,,,,,3,ph-ntc,2026-12-28
+ph-camdg,585,,,PH-ILI,Iloilo City,town,10.7,122.56,,,,,3,ph-ntc,2026-12-28
+ph-kkm5p,594,,,PH-BUK,Malaybalay,town,8.16,125.13,,,,,3,ph-ntc,2026-12-28
+ph-c73q0,594,DZBB,,PH-00 PH-BUL,Obando,town,14.71,120.94,,,,,3,ph-ntc,2026-12-28
+ph-dwyj6,603,,,PH-CAS,Naga City,town,13.62,123.18,,,,,3,ph-ntc,2026-12-28
+ph-kxf1b,603,,,PH-ZAS,Pagadian City,town,7.83,123.44,,,,,3,ph-ntc,2026-12-28
+ph-91abs,603,,,PH-ILS,Vigan,town,17.57,120.39,,,,,3,ph-ntc,2026-12-28
+ph-k7cdv,612,DYHP,,PH-CEB,Cebu City,town,10.32,123.89,,,,,3,ph-ntc,2026-12-28
+ph-wddtd,612,DWSP,,PH-BEN,Itogon,town,16.36,120.68,,,,,3,ph-ntc,2026-12-28
+ph-60714,612,,,PH-PLW,Taytay,town,10.82,119.5,,,,,3,ph-ntc,2026-12-28
+ph-g7w92,621,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-esk8r,621,,,PH-ALB,Legaspi City,town,13.14,123.74,,,,,3,ph-ntc,2026-12-28
+ph-z0wcf,621,DZTG,,PH-CAG,Tuguegarao,town,17.62,121.72,,,,,3,ph-ntc,2026-12-28
+ph-ysz52,630,,,PH-NEC,Bacolod City,town,10.67,122.95,,,,,3,ph-ntc,2026-12-28
+ph-5mk0w,630,,,PH-00 PH-BUL,Obando,town,14.71,120.94,,,,,3,ph-ntc,2026-12-28
+ph-n06e0,639,DZRL,,PH-ILN,Batac,town,18.06,120.56,,,,,3,ph-ntc,2026-12-28
+ph-9ye8d,639,,,PH-SCO,Koronadal,town,6.5,124.85,,,,,3,ph-ntc,2026-12-28
+ph-rmbtg,648,DYXR,,PH-CEB,Cebu City,town,10.32,123.89,,,,,3,ph-ntc,2026-12-28
+ph-a56ez,648,,,PH-PAN,Dagupan City,town,16.04,120.33,,,,,3,ph-ntc,2026-12-28
+ph-j26p7,648,,,PH-BUK,Malaybalay,town,8.16,125.13,,,,,3,ph-ntc,2026-12-28
+ph-9mpwd,648,DWRH,,PH-ISA,Santiago City,town,16.69,121.55,,,,,3,ph-ntc,2026-12-28
+ph-vrewh,657,,,PH-EAS,Borongan,town,11.61,125.43,,,,,3,ph-ntc,2026-12-28
+ph-r0kaj,657,,,PH-CAS,Naga City,town,13.62,123.18,,,,,3,ph-ntc,2026-12-28
+ph-8xyn6,657,,,PH-MSC,Ozamis City,,,,,,,,3,ph-ntc,2026-12-28
+ph-1hh6w,657,,,PH-CAP,Punta Tabuk,,,,,,,,3,ph-ntc,2026-12-28
+ph-efa9p,666,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-fktt9,666,,,PH-00,Valenzuela,town,14.7,120.97,,,,,3,ph-ntc,2026-12-28
+ph-zre3a,675,,,PH-TAW,Bongao,town,5.03,119.77,,,,,3,ph-ntc,2026-12-28
+ph-rydc8,675,,,PH-CEB,Cebu City,town,10.32,123.89,,,,,3,ph-ntc,2026-12-28
+ph-dzf66,675,DWLW,,PH-ILN,Laoag City,town,18.2,120.6,,,,,3,ph-ntc,2026-12-28
+ph-0n3m2,684,,,PH-NEC,Bacolod City,town,10.67,122.95,,,,,3,ph-ntc,2026-12-28
+ph-9a1te,684,,,PH-NUE,Cabanatuan City,town,15.49,120.97,,,,,3,ph-ntc,2026-12-28
+ph-b4e04,684,,,PH-ALB,Legaspi City,town,13.14,123.74,,,,,3,ph-ntc,2026-12-28
+ph-r98ec,684,DZCV,,PH-CAG,Tuguegarao,town,17.62,121.72,,,,,3,ph-ntc,2026-12-28
+ph-awg08,693,,,PH-AGN,Butuan City,town,8.95,125.54,,,,,3,ph-ntc,2026-12-28
+ph-9ehjz,693,DZTP,,PH-ILS,Candon,town,17.19,120.45,,,,,3,ph-ntc,2026-12-28
+ph-d6770,693,,,PH-SCO,General Santos City,town,6.11,125.17,,,,,3,ph-ntc,2026-12-28
+ph-fyexg,693,,,PH-AKL,Kalibo,town,11.71,122.36,,,,,3,ph-ntc,2026-12-28
+ph-6v0t5,693,,,PH-PLW,Puerto Princesa City,town,9.74,118.74,,,,,3,ph-ntc,2026-12-28
+ph-1dx4b,702,DZAS,,PH-00 PH-BUL,Bocaue,town,14.8,120.93,,,,,3,ph-ntc,2026-12-28
+ph-yfpd7,711,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-dtjrd,711,,,PH-ISA,Ilagan,town,17.15,121.89,,,,,3,ph-ntc,2026-12-28
+ph-w4gng,711,,,PH-LAN,Iligan City,town,8.23,124.24,,,,,3,ph-ntc,2026-12-28
+ph-v29vm,711,DZVR,,PH-ILN,Laoag City,town,18.2,120.6,,,,,3,ph-ntc,2026-12-28
+ph-wg8qt,711,,,PH-CAS,Naga City,town,13.62,123.18,,,,,3,ph-ntc,2026-12-28
+ph-5b2d1,711,,,PH-LEY,Tacloban City,town,11.24,125,,,,,3,ph-ntc,2026-12-28
+ph-aajpm,720,,,PH-ILI,Iloilo City,town,10.7,122.56,,,,,3,ph-ntc,2026-12-28
+ph-w7vfm,720,DZSO,,PH-LUN,San Fernando,town,16.62,120.32,,,,,3,ph-ntc,2026-12-28
+ph-r6h5h,729,DXIF,,PH-MSR,Cagayan de Oro,town,8.48,124.65,,,,,3,ph-ntc,2026-12-28
+ph-d1qa5,729,,,PH-MGN PH-MGS,Cotabato City,,,,,,,,3,ph-ntc,2026-12-28
+ph-cx6v3,729,,,PH-ALB,Legaspi City,town,13.14,123.74,,,,,3,ph-ntc,2026-12-28
+ph-acc6f,729,,,PH-CAG,Tuguegarao,town,17.62,121.72,,,,,3,ph-ntc,2026-12-28
+ph-6amxs,738,,,PH-00 PH-BUL,Malolos,town,14.84,120.81,,,,,3,ph-ntc,2026-12-28
+ph-e7sq7,747,,,PH-NEC,Bacolod City,town,10.67,122.95,,,,,3,ph-ntc,2026-12-28
+ph-5sf27,747,,,PH-NCO,Kidapawan,town,7.01,125.09,,,,,3,ph-ntc,2026-12-28
+ph-75ad4,747,,,PH-ILN,Laoag City,town,18.2,120.6,,,,,3,ph-ntc,2026-12-28
+ph-89yad,756,,,PH-AGN,Butuan City,town,8.95,125.54,,,,,3,ph-ntc,2026-12-28
+ph-w9faw,756,,,PH-CAS,Naga City,town,13.62,123.18,,,,,3,ph-ntc,2026-12-28
+ph-fqjpq,756,DWHL,,PH-ZMB,Olongapo City,town,14.83,120.28,,,,,3,ph-ntc,2026-12-28
+ph-2ap9h,756,,,PH-PAN,Tayug,town,16.03,120.74,,,,,3,ph-ntc,2026-12-28
+ph-vtphs,765,DYAR,,PH-CEB,Cebu City,town,10.32,123.89,,,,,3,ph-ntc,2026-12-28
+ph-ah13e,765,,,PH-SCO,General Santos City,town,6.11,125.17,,,,,3,ph-ntc,2026-12-28
+ph-4kz0e,765,,,PH-CAG,Tuguegarao,town,17.62,121.72,,,,,3,ph-ntc,2026-12-28
+ph-g4xm9,774,,,PH-ILI,Iloilo City,town,10.7,122.56,,,,,3,ph-ntc,2026-12-28
+ph-r7zn1,774,,,PH-LAS,Marawi City,town,8,124.28,,,,,3,ph-ntc,2026-12-28
+ph-wnkn3,774,DWWW,,PH-00,Valenzuela City,town,14.7,120.97,,,,,3,ph-ntc,2026-12-28
+ph-3sz8r,783,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-zms5w,783,,,PH-MAS,Masbate,town,12.37,123.62,,,,,3,ph-ntc,2026-12-28
+ph-bqjeq,783,DZNL,,PH-LUN,San Fernando,town,16.62,120.32,,,,,3,ph-ntc,2026-12-28
+ph-1pn9c,783,,,PH-BOH,Tagbilaran City,town,9.66,123.85,,,,,3,ph-ntc,2026-12-28
+ph-j2rg5,792,,,PH-PAM,Angeles City,town,15.15,120.58,,,,,3,ph-ntc,2026-12-28
+ph-5brjn,792,,,PH-AGN,Butuan City,town,8.95,125.54,,,,,3,ph-ntc,2026-12-28
+ph-7c7e3,792,DWAJ,,PH-PLW,Narra,town,9.27,118.4,,,,,3,ph-ntc,2026-12-28
+ph-w27f2,792,,,PH-ZAS,Pagadian City,town,7.83,123.44,,,,,3,ph-ntc,2026-12-28
+ph-td9qc,801,,,PH-SUR,Bislig,town,8.22,126.32,,,,,3,ph-ntc,2026-12-28
+ph-p9t59,801,DZNC,,PH-ISA,Cauayan,,,,,,,,3,ph-ntc,2026-12-28
+ph-xcywb,801,DYWC,,PH-NER,Dumaguete City,town,9.31,123.31,,,,,3,ph-ntc,2026-12-28
+ph-fvrxr,801,,,PH-SCO,General Santos City,town,6.11,125.17,,,,,3,ph-ntc,2026-12-28
+ph-a06av,801,,,PH-ANT,San Jose,,,,,,,,3,ph-ntc,2026-12-28
+ph-x0vad,810,DZRJ,,PH-00,"Novaliches, Quezon City",town,14.65,121.05,,,,,3,ph-ntc,2026-12-28
+ph-7yvrg,819,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-teev3,819,,,PH-ILN,Laoag City,town,18.2,120.6,,,,,3,ph-ntc,2026-12-28
+ph-yyz7a,819,,,PH-LEY,Palo,town,11.16,124.99,,,,,3,ph-ntc,2026-12-28
+ph-3bymr,828,,,PH-MSR,Cagayan de Oro,town,8.48,124.65,,,,,3,ph-ntc,2026-12-28
+ph-1ee4a,828,DZTC,,PH-TAR,Tarlac,town,15.48,120.6,,,,,3,ph-ntc,2026-12-28
+ph-f8n3y,837,,,PH-ISA,Cauayan,,,,,,,,3,ph-ntc,2026-12-28
+ph-4e17w,837,,,PH-SCO,General Santos City,town,6.11,125.17,,,,,3,ph-ntc,2026-12-28
+ph-39ypy,837,,,PH-ILI,Iloilo City,town,10.7,122.56,,,,,3,ph-ntc,2026-12-28
+ph-ewh3y,837,,,PH-SUR,Tandag,town,9.08,126.2,,,,,3,ph-ntc,2026-12-28
+ph-5n9ez,846,DZRV,,PH-00 PH-BUL,"Brgy. Longos, Meycauayan",town,14.74,120.96,,,,,3,ph-ntc,2026-12-28
+ph-6t87q,855,,,PH-CAS,Canaman,,,,,,,,3,ph-ntc,2026-12-28
+ph-7s1rx,855,DXGO,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-v6p80,855,DXWG,,PH-LAN,Iligan City,town,8.23,124.24,,,,,3,ph-ntc,2026-12-28
+ph-dye46,855,,,PH-ZAS,Zamboanga City,town,6.91,122.07,,,,,3,ph-ntc,2026-12-28
+ph-mpj16,864,DZWM,,PH-PAN,Alaminos,town,16.16,119.98,,,,,3,ph-ntc,2026-12-28
+ph-gddkh,864,DYHH,,PH-CEB,Lapu-lapu City,town,10.31,123.95,,,,,3,ph-ntc,2026-12-28
+ph-485tz,864,,,PH-BUK,Malaybalay,town,8.16,125.13,,,,,3,ph-ntc,2026-12-28
+ph-ehj8y,864,DZIP,,PH-PLW,Puerto Princesa City,town,9.74,118.74,,,,,3,ph-ntc,2026-12-28
+ph-ns1wg,864,,,PH-LAG,San Pablo City,town,14.07,121.33,,,,,3,ph-ntc,2026-12-28
+ph-e7832,864,,,PH-ISA,Santiago City,town,16.69,121.55,,,,,3,ph-ntc,2026-12-28
+ph-nf77m,873,DZPA,,PH-ABR,Bangued,town,17.61,120.64,,,,,3,ph-ntc,2026-12-28
+ph-rrt3w,873,,,PH-SLU,Jolo,town,6.05,121,,,,,3,ph-ntc,2026-12-28
+ph-n8g8n,873,,,PH-ALB,Legaspi City,town,13.14,123.74,,,,,3,ph-ntc,2026-12-28
+ph-g7drv,873,,,PH-AGN,"Libertad, Butuan City",town,8.95,125.54,,,,,3,ph-ntc,2026-12-28
+ph-jmwpe,873,,,PH-ILI,Miag-ao,,,,,,,,3,ph-ntc,2026-12-28
+ph-533mz,882,,,PH-WSA,Calbayog City,town,12.07,124.6,,,,,3,ph-ntc,2026-12-28
+ph-d0sat,882,,,PH-MGN PH-MGS,Cotabato City,,,,,,,,3,ph-ntc,2026-12-28
+ph-b5mkx,882,,,PH-MSR,Gingoog City,town,8.83,125.1,,,,,3,ph-ntc,2026-12-28
+ph-fcqhe,882,DWIZ,,PH-00 PH-BUL,Obando,town,14.71,120.94,,,,,3,ph-ntc,2026-12-28
+ph-amm50,891,DYSR,,PH-NER,Dumaguete City,town,9.31,123.31,,,,,3,ph-ntc,2026-12-28
+ph-4g4qc,891,,,PH-CAS,Naga City,town,13.62,123.18,,,,,3,ph-ntc,2026-12-28
+ph-f1s6j,891,DZGR,,PH-CAG,Tuguegarao,town,17.62,121.72,,,,,3,ph-ntc,2026-12-28
+ph-q5k8s,900,,,PH-DAS,"Bangkal, Davao City",town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-z1p0t,900,DWNE,,PH-NUE,Palayan,town,15.54,121.08,,,,,3,ph-ntc,2026-12-28
+ph-2xjmg,900,,,PH-CAP,Roxas City,town,11.59,122.75,,,,,3,ph-ntc,2026-12-28
+ph-x3hhr,900,,,PH-ZAS,Zamboanga City,town,6.91,122.07,,,,,3,ph-ntc,2026-12-28
+ph-jmrvq,909,DZEA,,PH-ILN,Laoag City,town,18.2,120.6,,,,,3,ph-ntc,2026-12-28
+ph-5p2be,909,DYLA,,PH-CEB,Mambaling,,,,,,,,3,ph-ntc,2026-12-28
+ph-8jk3v,909,DYSP,,PH-PLW,Puerto Princesa City,town,9.74,118.74,,,,,3,ph-ntc,2026-12-28
+ph-txxxs,918,,,PH-SUN,Surigao City,town,9.79,125.5,,,,,3,ph-ntc,2026-12-28
+ph-07gyy,918,,,PH-00,Valenzuela,town,14.7,120.97,,,,,3,ph-ntc,2026-12-28
+ph-wfjws,927,,,PH-SCO,General Santos City,town,6.11,125.17,,,,,3,ph-ntc,2026-12-28
+ph-2ktt6,927,,,PH-SLU,Jolo,town,6.05,121,,,,,3,ph-ntc,2026-12-28
+ph-wc9rn,927,,,PH-ALB,Legaspi City,town,13.14,123.74,,,,,3,ph-ntc,2026-12-28
+ph-mmjgh,927,,,PH-AGS,Prosperidad,town,8.58,125.9,,,,,3,ph-ntc,2026-12-28
+ph-gszpq,927,,,PH-ILS,Vigan,town,17.57,120.39,,,,,3,ph-ntc,2026-12-28
+ph-fr8pm,936,,,PH-NEC,Binalbagan,town,10.19,122.86,,,,,3,ph-ntc,2026-12-28
+ph-d7x6j,936,,,PH-MSR,Cagayan de Oro,town,8.48,124.65,,,,,3,ph-ntc,2026-12-28
+ph-x0y8j,936,DWIM,,PH-MDR,Calapan,town,13.41,121.18,,,,,3,ph-ntc,2026-12-28
+ph-5gw2x,936,DYCC,,PH-WSA,Calbayog City,town,12.07,124.6,,,,,3,ph-ntc,2026-12-28
+ph-aty1t,936,,,PH-DAV,Tagum,,,,,,,,3,ph-ntc,2026-12-28
+ph-h8a57,936,,,PH-TAR,Tarlac,town,15.48,120.6,,,,,3,ph-ntc,2026-12-28
+ph-kfgj3,945,,,PH-MGN PH-MGS,Cotabato City,,,,,,,,3,ph-ntc,2026-12-28
+ph-ksda2,945,,,PH-CAP,Roxas City,town,11.59,122.75,,,,,3,ph-ntc,2026-12-28
+ph-mdb2c,954,,,PH-ILN,Laoag City,town,18.2,120.6,,,,,3,ph-ntc,2026-12-28
+ph-rajjc,954,DZEM,,PH-00 PH-BUL,Obando,town,14.71,120.94,,,,,3,ph-ntc,2026-12-28
+ph-se6az,954,,,PH-MSC,Tangub,town,8.06,123.75,,,,,3,ph-ntc,2026-12-28
+ph-5jnty,963,DYMF,,PH-CEB,Cebu City,town,10.32,123.89,,,,,3,ph-ntc,2026-12-28
+ph-dhg6w,963,,,PH-SCO,Koronadal,town,6.5,124.85,,,,,3,ph-ntc,2026-12-28
+ph-ymspk,963,,,PH-ZAN,San Jose Baliwasan,,,,,,,,3,ph-ntc,2026-12-28
+ph-k98zv,963,,,PH-ILS,Vigan,town,17.57,120.39,,,,,3,ph-ntc,2026-12-28
+ph-dxgck,972,,,PH-MOU,Bontoc,town,17.09,120.98,,,,,3,ph-ntc,2026-12-28
+ph-77p5e,972,,,PH-MSR,Cagayan de Oro,town,8.48,124.65,,,,,3,ph-ntc,2026-12-28
+ph-h45a6,972,DYSM,,PH-WSA,Catarman,,,,,,,,3,ph-ntc,2026-12-28
+ph-30ch0,981,,,PH-AGN,Butuan City,town,8.95,125.54,,,,,3,ph-ntc,2026-12-28
+ph-ztvaw,981,,,PH-PAN,Dagupan City,town,16.04,120.33,,,,,3,ph-ntc,2026-12-28
+ph-9gb4w,981,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-916xe,981,,,PH-ILI,Iloilo City,town,10.7,122.56,,,,,3,ph-ntc,2026-12-28
+ph-wqnxc,981,,,PH-CAS,Naga City,town,13.62,123.18,,,,,3,ph-ntc,2026-12-28
+ph-9bqtq,981,DWRS,,PH-ISA,Santiago City,town,16.69,121.55,,,,,3,ph-ntc,2026-12-28
+ph-8j3h2,981,,,PH-ZAN,"Turno District, Dipolog City",town,8.57,123.33,,,,,3,ph-ntc,2026-12-28
+ph-pk87h,990,DZMT,,PH-ILN,Laoag City,town,18.2,120.6,,,,,3,ph-ntc,2026-12-28
+ph-0dr0j,990,,,PH-LEY,Palo,town,11.16,124.99,,,,,3,ph-ntc,2026-12-28
+ph-nv4ak,999,,,PH-BEN,Baguio City,town,16.42,120.59,,,,,3,ph-ntc,2026-12-28
+ph-rj0x3,999,,,PH-SUR,Bislig,town,8.22,126.32,,,,,3,ph-ntc,2026-12-28
+ph-wqzwy,999,,,PH-TAW,Bongao,town,5.03,119.77,,,,,3,ph-ntc,2026-12-28
+ph-jae9b,999,DYSS,,PH-CEB,"Mambaling, Cebu City",town,10.32,123.89,,,,,3,ph-ntc,2026-12-28
+ph-sjz08,1008,,,PH-ALB,Legaspi City,town,13.14,123.74,,,,,3,ph-ntc,2026-12-28
+ph-gq2je,1008,DWGO,,PH-ZMB,Olongapo,town,14.83,120.28,,,,,3,ph-ntc,2026-12-28
+ph-7k5n5,1008,DXXX,,PH-ZAS,Zamboanga City,town,6.91,122.07,,,,,3,ph-ntc,2026-12-28
+ph-fe25k,1017,,,PH-PAN,Dagupan City,town,16.04,120.33,,,,,3,ph-ntc,2026-12-28
+ph-8gy7q,1017,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-bcg02,1017,,,PH-ILI,Iloilo City,town,10.7,122.56,,,,,3,ph-ntc,2026-12-28
+ph-jr6bt,1017,,,PH-QUE,Pagbilao,town,13.97,121.7,,,,,3,ph-ntc,2026-12-28
+ph-bcess,1017,,,PH-SUN,Surigao City,town,9.79,125.5,,,,,3,ph-ntc,2026-12-28
+ph-ymh12,1026,,,PH-00,"Dampalit, Malabon",town,14.67,120.94,,,,,3,ph-ntc,2026-12-28
+ph-ad867,1026,DXMI,,PH-LAN,Iligan City,town,8.23,124.24,,,,,3,ph-ntc,2026-12-28
+ph-0ypcy,1026,,,PH-SCO,Koronadal,town,6.5,124.85,,,,,3,ph-ntc,2026-12-28
+ph-1krvr,1035,,,PH-NEC,Bacolod City,town,10.67,122.95,,,,,3,ph-ntc,2026-12-28
+ph-2nh3p,1035,,,PH-BEN,Baguio City,town,16.42,120.59,,,,,3,ph-ntc,2026-12-28
+ph-wyh9c,1035,,,PH-ZSI,Ipil,town,7.78,122.59,,,,,3,ph-ntc,2026-12-28
+ph-sbgbk,1035,,,PH-LEY,Ormoc,town,11.01,124.61,,,,,3,ph-ntc,2026-12-28
+ph-wt4v5,1044,,,PH-MSR,Cagayan de Oro,town,8.48,124.65,,,,,3,ph-ntc,2026-12-28
+ph-a0hfw,1044,DYMS,,PH-WSA,Catbalogan,town,11.78,124.89,,,,,3,ph-ntc,2026-12-28
+ph-f16a9,1044,,,PH-CAS,Naga City,town,13.62,123.18,,,,,3,ph-ntc,2026-12-28
+ph-gvjca,1044,,,PH-ILS,Vigan,town,17.57,120.39,,,,,3,ph-ntc,2026-12-28
+ph-rt1k9,1044,,,PH-ZAS,Zamboanga City,town,6.91,122.07,,,,,3,ph-ntc,2026-12-28
+ph-hfw0p,1053,DXKD,,PH-ZAN,Dipolog City,town,8.57,123.33,,,,,3,ph-ntc,2026-12-28
+ph-qhh0b,1053,,,PH-ILI,Iloilo City,town,10.7,122.56,,,,,3,ph-ntc,2026-12-28
+ph-25vb4,1062,DXKI,,PH-SCO,Koronadal,town,6.5,124.85,,,,,3,ph-ntc,2026-12-28
+ph-3fbwg,1062,DZEC,,PH-00 PH-BUL,Obando,town,14.71,120.94,,,,,3,ph-ntc,2026-12-28
+ph-m2gec,1062,DWEC,,PH-PLW,Puerto Princesa City,town,9.74,118.74,,,,,3,ph-ntc,2026-12-28
+ph-nf0h6,1071,DYAO,,PH-CAN,Daet,town,14.11,122.96,,,,,3,ph-ntc,2026-12-28
+ph-cp8sx,1071,DXKT,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-81v9t,1071,,,PH-BOH,Tagbilaran City,town,9.66,123.85,,,,,3,ph-ntc,2026-12-28
+ph-q1hxt,1080,,,PH-NEC,Bacolod City,town,10.67,122.95,,,,,3,ph-ntc,2026-12-28
+ph-f5rpt,1080,DWAM,,PH-BTG,Batangas City,town,13.76,121.06,,,,,3,ph-ntc,2026-12-28
+ph-a6qmr,1080,,,PH-PAN,Dagupan City,town,16.04,120.33,,,,,3,ph-ntc,2026-12-28
+ph-t7hqz,1080,,,PH-ALB,Legaspi City,town,13.14,123.74,,,,,3,ph-ntc,2026-12-28
+ph-zfw5t,1080,,,PH-SUN,Surigao City,town,9.79,125.5,,,,,3,ph-ntc,2026-12-28
+ph-2p7sz,1080,,,PH-ZAS,Zamboanga City,town,6.91,122.07,,,,,3,ph-ntc,2026-12-28
+ph-g5e0b,1089,,,PH-NCO,Kidapawan,town,7.01,125.09,,,,,3,ph-ntc,2026-12-28
+ph-187z1,1098,,,PH-MSR,Cagayan de Oro,town,8.48,124.65,,,,,3,ph-ntc,2026-12-28
+ph-bn0ht,1098,DWAD,,PH-00,Mandaluyong,town,14.58,121.04,,,,,3,ph-ntc,2026-12-28
+ph-a9gtq,1107,DWDY,,PH-ISA,Cauayan,,,,,,,,3,ph-ntc,2026-12-28
+ph-mv6p2,1107,DXBB,,PH-SCO,General Santos City,town,6.11,125.17,,,,,3,ph-ntc,2026-12-28
+ph-twpgv,1107,,,PH-AKL,Kalibo,town,11.71,122.36,,,,,3,ph-ntc,2026-12-28
+ph-xptqp,1116,,,PH-ILN,Batac,town,18.06,120.56,,,,,3,ph-ntc,2026-12-28
+ph-fdmk7,1116,DZLB,,PH-LAG,Los Banos,town,14.17,121.24,,,,,3,ph-ntc,2026-12-28
+ph-ta6cg,1116,,,PH-ZAS,Zamboanga City,town,6.91,122.07,,,,,3,ph-ntc,2026-12-28
+ph-cwbmb,1125,,,PH-AGN,Butuan City,town,8.95,125.54,,,,,3,ph-ntc,2026-12-28
+ph-hqjmh,1125,,,PH-NEC,Cadiz City,town,10.95,123.29,,,,,3,ph-ntc,2026-12-28
+ph-3dn6w,1125,,,PH-PAN,Dagupan City,town,16.04,120.33,,,,,3,ph-ntc,2026-12-28
+ph-5vs57,1125,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-8e3f5,1125,,,PH-ALB,Legaspi City,town,13.14,123.74,,,,,3,ph-ntc,2026-12-28
+ph-mgx3a,1134,,,PH-BTN,Basco,town,20.45,121.97,,,,,3,ph-ntc,2026-12-28
+ph-324yp,1134,,,PH-NER,Dumaguete City,town,9.31,123.31,,,,,3,ph-ntc,2026-12-28
+ph-h0fm1,1134,DWJA,,PH-PLW,Roxas,town,10.32,119.35,,,,,3,ph-ntc,2026-12-28
+ph-j9d21,1134,,,PH-BUK,Valencia,,,,,,,,3,ph-ntc,2026-12-28
+ph-m85kq,1143,,,PH-NEC,Bacolod City,town,10.67,122.95,,,,,3,ph-ntc,2026-12-28
+ph-z66wh,1143,,,PH-SCO,General Santos City,town,6.11,125.17,,,,,3,ph-ntc,2026-12-28
+ph-edbc5,1143,DZMR,,PH-ISA,Santiago City,town,16.69,121.55,,,,,3,ph-ntc,2026-12-28
+ph-7p5ce,1152,,,PH-MGN PH-MGS,Cotabato City,,,,,,,,3,ph-ntc,2026-12-28
+ph-ndwsk,1161,DZMD,,PH-CAN,Daet,town,14.11,122.96,,,,,3,ph-ntc,2026-12-28
+ph-kzp7p,1161,,,PH-PAN,Dagupan City,town,16.04,120.33,,,,,3,ph-ntc,2026-12-28
+ph-c4zzt,1161,DXDS,,PH-DAS,Digos,town,6.75,125.36,,,,,3,ph-ntc,2026-12-28
+ph-2zexw,1161,,,PH-AKL,Numancia,,,,,,,,3,ph-ntc,2026-12-28
+ph-zefw7,1161,DYRD,,PH-BOH,Tagbilaran City,town,9.66,123.85,,,,,3,ph-ntc,2026-12-28
+ph-8dy59,1170,DZCA,,PH-00,Quezon City,town,14.65,121.05,,,,,3,ph-ntc,2026-12-28
+ph-mtef9,1170,DWVA,,PH-LUN,San Fernando,town,16.62,120.32,,,,,3,ph-ntc,2026-12-28
+ph-s452x,1170,,,PH-ZAS,Zamboanga City,town,6.91,122.07,,,,,3,ph-ntc,2026-12-28
+ph-j0vwn,1179,,,PH-AGN,Butuan City,town,8.95,125.54,,,,,3,ph-ntc,2026-12-28
+ph-wb9v9,1188,DZXO,,PH-NUE,Cabanatuan City,town,15.49,120.97,,,,,3,ph-ntc,2026-12-28
+ph-exrmx,1188,,,PH-QUE,Lucena City,town,13.93,121.62,,,,,3,ph-ntc,2026-12-28
+ph-djz08,1197,,,PH-NEC,Bacolod City,town,10.67,122.95,,,,,3,ph-ntc,2026-12-28
+ph-s341d,1197,,,PH-CAN,Daet,town,14.11,122.96,,,,,3,ph-ntc,2026-12-28
+ph-r1pwj,1197,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-9cxms,1206,,,PH-PLW,Puerto Princesa City,town,9.74,118.74,,,,,3,ph-ntc,2026-12-28
+ph-my6j6,1206,DWAN,,PH-00,Quezon City,town,14.65,121.05,,,,,3,ph-ntc,2026-12-28
+ph-h43yv,1215,,,PH-AUR,Baler,,,,,,,,3,ph-ntc,2026-12-28
+ph-bps59,1215,DYRF,,PH-CEB,Cebu City,town,10.32,123.89,,,,,3,ph-ntc,2026-12-28
+ph-dq4hw,1215,,,PH-SCO,Koronadal,town,6.5,124.85,,,,,3,ph-ntc,2026-12-28
+ph-c2brq,1224,,,PH-LUN,Agoo,,,,,,,,3,ph-ntc,2026-12-28
+ph-7tkwp,1224,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-d7p5z,1224,,,PH-SLU,Jolo,town,6.05,121,,,,,3,ph-ntc,2026-12-28
+ph-mh0gn,1224,,,PH-QUE,Lucena City,town,13.93,121.62,,,,,3,ph-ntc,2026-12-28
+ph-chdds,1224,,,PH-CAT,Virac,town,13.58,124.24,,,,,3,ph-ntc,2026-12-28
+ph-3je7d,1233,,,PH-NEC,Bago City,town,10.53,122.83,,,,,3,ph-ntc,2026-12-28
+ph-63ywz,1233,DWRV,,PH-NUV,Bayombong,town,16.48,121.15,,,,,3,ph-ntc,2026-12-28
+ph-kmtc7,1242,DWBL,,PH-00,Valenzuela,town,14.7,120.97,,,,,3,ph-ntc,2026-12-28
+ph-28s12,1242,,,PH-ZAS,Zamboanga City,town,6.91,122.07,,,,,3,ph-ntc,2026-12-28
+ph-t40c9,1251,,,PH-AKL,Kalibo,town,11.71,122.36,,,,,3,ph-ntc,2026-12-28
+ph-sj7zv,1251,DZMS,,PH-SOR,Sorsogon,town,12.97,123.99,,,,,3,ph-ntc,2026-12-28
+ph-qsg6f,1260,DYDD,,PH-CEB,Bogo,town,11.05,124.01,,,,,3,ph-ntc,2026-12-28
+ph-dnq90,1260,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-x0d4q,1260,,,PH-QUE,Lucena City,town,13.93,121.62,,,,,3,ph-ntc,2026-12-28
+ph-9hgsv,1269,,,PH-NEC,Bacolod City,town,10.67,122.95,,,,,3,ph-ntc,2026-12-28
+ph-446yr,1269,DZVX,,PH-CAN,Daet,town,14.11,122.96,,,,,3,ph-ntc,2026-12-28
+ph-mmg74,1278,DXUD,,PH-LAN,Iligan City,town,8.23,124.24,,,,,3,ph-ntc,2026-12-28
+ph-2gzam,1278,DXAM,,PH-BUK,Maramag,town,7.76,125.01,,,,,3,ph-ntc,2026-12-28
+ph-p1a9g,1278,,,PH-00,Valenzuela,town,14.7,120.97,,,,,3,ph-ntc,2026-12-28
+ph-qv4nr,1287,,,PH-CAP,Roxas City,town,11.59,122.75,,,,,3,ph-ntc,2026-12-28
+ph-ann1b,1287,,,PH-ISA,Santiago City,town,16.69,121.55,,,,,3,ph-ntc,2026-12-28
+ph-ad3tj,1287,,,PH-SOR,Sorsogon,town,12.97,123.99,,,,,3,ph-ntc,2026-12-28
+ph-xh71v,1287,DXRC,,PH-ZAS,Zamboanga City,town,6.91,122.07,,,,,3,ph-ntc,2026-12-28
+ph-8em50,1296,,,PH-PAN,Dagupan City,town,16.04,120.33,,,,,3,ph-ntc,2026-12-28
+ph-0t3ty,1296,,,PH-LAN,Iligan City,town,8.23,124.24,,,,,3,ph-ntc,2026-12-28
+ph-0gght,1296,,,PH-QUE,Lucena City,town,13.93,121.62,,,,,3,ph-ntc,2026-12-28
+ph-jr83n,1296,,,PH-CAS,Milaor,town,13.6,123.18,,,,,3,ph-ntc,2026-12-28
+ph-pr0wz,1305,,,PH-MGN PH-MGS,Cotabato City,,,,,,,,3,ph-ntc,2026-12-28
+ph-x75nr,1305,,,PH-ALB,Legaspi City,town,13.14,123.74,,,,,3,ph-ntc,2026-12-28
+ph-ecxk3,1305,DYFX,,PH-CEB,Talisay,town,10.24,123.85,,,,,3,ph-ntc,2026-12-28
+ph-bysxe,1314,DWXI,,PH-00,Cavite,,,,,,,,3,ph-ntc,2026-12-28
+ph-k0tm5,1323,,,PH-BTG,Batangas City,town,13.76,121.06,,,,,3,ph-ntc,2026-12-28
+ph-hmwm8,1323,,,PH-ILI,Iloilo City,town,10.7,122.56,,,,,3,ph-ntc,2026-12-28
+ph-hm50h,1323,,,PH-LAS,Marawi City,town,8,124.28,,,,,3,ph-ntc,2026-12-28
+ph-k2p1m,1323,,,PH-KAL PH-APA,Tabuk,town,17.41,121.44,,,,,3,ph-ntc,2026-12-28
+ph-w4qam,1332,,,PH-NUE,Cabanatuan City,town,15.49,120.97,,,,,3,ph-ntc,2026-12-28
+ph-v3er1,1332,,,PH-DAS,Davao City,town,7.07,125.61,,,,,3,ph-ntc,2026-12-28
+ph-y0v5e,1332,DZKI,,PH-CAS,Iriga City,town,13.43,123.41,,,,,3,ph-ntc,2026-12-28
+ph-rv9d5,1332,,,PH-ILN,Laoag City,town,18.2,120.6,,,,,3,ph-ntc,2026-12-28
+ph-h47hg,1341,,,PH-SCO,Koronadal,town,6.5,124.85,,,,,3,ph-ntc,2026-12-28
+ph-6rred,1341,,,PH-NEC,"Sumag, Bacolod City",town,10.67,122.95,,,,,3,ph-ntc,2026-12-28
+ph-mg9tx,1350,,,PH-MAD,Boac,town,13.45,121.84,,,,,3,ph-ntc,2026-12-28
+ph-nn2gk,1350,,,PH-ZAN,Dipolog City,town,8.57,123.33,,,,,3,ph-ntc,2026-12-28
+ph-6dgya,1350,DZXQ,,PH-00,Malabon,town,14.67,120.94,,,,,3,ph-ntc,2026-12-28
+ph-7b4v9,1350,,,PH-PLW,Puerto Princesa City,town,9.74,118.74,,,,,3,ph-ntc,2026-12-28
+ph-4bc89,1359,DZYR,,PH-LUN,San Fernando,town,16.62,120.32,,,,,3,ph-ntc,2026-12-28
+ph-h4dwz,1359,,,PH-ANT,San Jose de Buenavista,,,,,,,,3,ph-ntc,2026-12-28
+ph-2k7db,1359,,,PH-SLE,Sogod,town,10.38,124.98,,,,,3,ph-ntc,2026-12-28
+ph-3vdwj,1368,,,PH-BEN,Baguio City,town,16.42,120.59,,,,,3,ph-ntc,2026-12-28
+ph-w8kes,1368,,,PH-MSR,Cagayan de Oro,town,8.48,124.65,,,,,3,ph-ntc,2026-12-28
+ph-74cet,1368,,,PH-NCO,Kidapawan,town,7.01,125.09,,,,,3,ph-ntc,2026-12-28
+ph-tx939,1368,DWTT,,PH-TAR,Tarlac,town,15.48,120.6,,,,,3,ph-ntc,2026-12-28
+ph-paz56,1368,DZRA,,PH-CAT,Virac,town,13.58,124.24,,,,,3,ph-ntc,2026-12-28
+ph-59282,1377,,,PH-CEB,Bogo,town,11.05,124.01,,,,,3,ph-ntc,2026-12-28
+ph-v1a0w,1377,DXKP,,PH-ZAS,Pagadian City,town,7.83,123.44,,,,,3,ph-ntc,2026-12-28
+ph-bz0z4,1386,,,PH-WSA,Borongan,,,,,,,,3,ph-ntc,2026-12-28
+ph-vmtye,1386,,,PH-00,Metro Manila,,,,,,,,3,ph-ntc,2026-12-28
+ph-vxpx3,1395,DZVT,,PH-MDC,San Jose,town,12.35,121.07,,,,,3,ph-ntc,2026-12-28
+ph-jdy7h,1395,DWMG,,PH-NUV,Solano,town,16.52,121.18,,,,,3,ph-ntc,2026-12-28
+ph-r6tpv,1395,DYRC,,PH-CEB,Talisay,town,10.24,123.85,,,,,3,ph-ntc,2026-12-28
+ph-hv93h,1404,,,PH-NEC,Bacolod City,town,10.67,122.95,,,,,3,ph-ntc,2026-12-28
+ph-5et6x,1413,,,PH-LAS,Marawi City,town,8,124.28,,,,,3,ph-ntc,2026-12-28
+ph-tyd3y,1422,,,PH-00,Quezon City,town,14.65,121.05,,,,,3,ph-ntc,2026-12-28
+ph-1sem2,1422,DYZD,,PH-BOH,Ubay,,,,,,,,3,ph-ntc,2026-12-28
+ph-cex7c,1422,,,PH-ILS,Vigan,town,17.57,120.39,,,,,3,ph-ntc,2026-12-28
+ph-r0ae4,1431,,,PH-PLW,Brooke's Point,town,8.77,117.84,,,,,3,ph-ntc,2026-12-28
+ph-cwp2a,1440,,,PH-MSR,Cagayan de Oro,town,8.48,124.65,,,,,3,ph-ntc,2026-12-28
+ph-8pe6t,1440,,,PH-PAN,Dagupan City,town,16.04,120.33,,,,,3,ph-ntc,2026-12-28
+ph-k28b2,1440,,,PH-ALB,Legaspi City,town,13.14,123.74,,,,,3,ph-ntc,2026-12-28
+ph-x3r3n,1449,,,PH-LEY,Baybay,town,10.68,124.8,,,,,3,ph-ntc,2026-12-28
+ph-wbbtk,1449,,,PH-LAS,Marawi City,town,8,124.28,,,,,3,ph-ntc,2026-12-28
+ph-cypg1,1458,,,PH-LAG,Calamba,town,14.21,121.17,,,,,3,ph-ntc,2026-12-28
+ph-6jhyn,1458,,,PH-SCO,General Santos City,town,6.11,125.17,,,,,3,ph-ntc,2026-12-28
+ph-90dzb,1458,DYZZ,,PH-NER,Guihulngan,town,10.12,123.27,,,,,3,ph-ntc,2026-12-28
+ph-tfqv7,1458,DWRF,,PH-ZMB,Iba,town,15.33,119.98,,,,,3,ph-ntc,2026-12-28
+ph-ycc6n,1467,,,PH-ZAS,Bolong,town,7.1,122.24,,,,,3,ph-ntc,2026-12-28
+ph-gjkaf,1467,,,PH-CAP,Roxas City,town,11.59,122.75,,,,,3,ph-ntc,2026-12-28
+ph-j4gtw,1467,DZTH,,PH-NUE,San Jose,,,,,,,,3,ph-ntc,2026-12-28
+ph-bkban,1467,,,PH-SUN,Surigao City,town,9.79,125.5,,,,,3,ph-ntc,2026-12-28
+ph-bx5j4,1476,,,PH-PAM,Angeles City,town,15.15,120.58,,,,,3,ph-ntc,2026-12-28
+ph-b8sg0,1476,,,PH-WSA,Calbayog City,town,12.07,124.6,,,,,3,ph-ntc,2026-12-28
+ph-nz3nm,1476,,,PH-LAN,Iligan City,town,8.23,124.24,,,,,3,ph-ntc,2026-12-28
+ph-0ddk3,1476,,,PH-ISA,Santiago City,town,16.69,121.55,,,,,3,ph-ntc,2026-12-28
+ph-s6dj8,1485,,,PH-MGN PH-MGS,Cotabato City,,,,,,,,3,ph-ntc,2026-12-28
+ph-sf7j2,1485,,,PH-ILI,Iloilo City,town,10.7,122.56,,,,,3,ph-ntc,2026-12-28
+ph-et5gn,1485,,,PH-ALB,Legaspi City,town,13.14,123.74,,,,,3,ph-ntc,2026-12-28
+ph-s4c0v,1494,,,PH-MSC,Ozamis City,,,,,,,,3,ph-ntc,2026-12-28
+ph-2cwff,1494,DWSS,,PH-00,Valenzuela,town,14.7,120.97,,,,,3,ph-ntc,2026-12-28
+ph-dz481,1503,,,PH-CAP,Roxas City,town,11.59,122.75,,,,,3,ph-ntc,2026-12-28
+ph-jah67,1503,DZAU,,PH-CAN,Talisay,town,14.13,122.92,,,,,3,ph-ntc,2026-12-28
+ph-c13ps,1503,,,PH-ZAS,Zamboanga City,town,6.91,122.07,,,,,3,ph-ntc,2026-12-28
+ph-dr1qg,1521,,,PH-ILI,Iloilo City,town,10.7,122.56,,,,,3,ph-ntc,2026-12-28
+ph-k33wt,1521,,,PH-CAS,Naga City,town,13.62,123.18,,,,,3,ph-ntc,2026-12-28
+ph-n94zd,1530,,,PH-LEY,Tacloban City,town,11.24,125,,,,,3,ph-ntc,2026-12-28
+ph-29j7v,1539,DZYM,,PH-MDC,San Jose,town,12.35,121.07,,,,,3,ph-ntc,2026-12-28
+ph-14fy1,1548,,,PH-SLE,Maasin,town,10.13,124.84,,,,,3,ph-ntc,2026-12-28
+ph-schq1,1548,DZSD,,PH-PAN,Mangaldan,town,16.07,120.4,,,,,3,ph-ntc,2026-12-28
+ph-ddyq0,1566,DZHH,,PH-00,Pasay City,town,14.54,121,,,,,3,ph-ntc,2026-12-28
+ph-ta6te,1566,,,PH-LEY,Tacloban City,town,11.24,125,,,,,3,ph-ntc,2026-12-28
+ph-99n4y,1575,,,PH-MDR,Pinamalayan,town,13.05,121.46,,,,,3,ph-ntc,2026-12-28
+ph-gqsp7,1584,,,PH-DAO,Mati City,town,6.96,126.22,,,,,3,ph-ntc,2026-12-28
+ph-k1qzx,1584,DYAY,,PH-CEB,Minglanilla,town,10.24,123.8,,,,,3,ph-ntc,2026-12-28
+ph-xxss1,1602,DZUP,,PH-00,Qeazon City,,,,,,,,3,ph-ntc,2026-12-28
+ph-wkmpy,1620,,,PH-PAN,Dagupan City,town,16.04,120.33,,,,,3,ph-ntc,2026-12-28
+ph-kqnfj,1638,,,PH-00 PH-BUL,Malolos,town,14.84,120.81,,,,,3,ph-ntc,2026-12-28
+ph-00hy8,1665,,,PH-ILI,Iloilo City,town,10.7,122.56,,,,,3,ph-ntc,2026-12-28
+ph-cg18r,1674,DWGI,,PH-00,Manila,town,14.6,120.98,,,,,3,ph-ntc,2026-12-28
+ph-f3jrq,1674,DZBF,,PH-00,Marikina,town,14.65,121.11,,,,,3,ph-ntc,2026-12-28
+ph-4m23f,1692,,,PH-CAP,Roxas City,town,11.59,122.75,,,,,3,ph-ntc,2026-12-28
+ph-b1a81,1692,,,PH-ZMB,SBMA,,,,,,,,3,ph-ntc,2026-12-28

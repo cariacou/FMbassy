@@ -1,0 +1,362 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-gepb6,,,,88100,K201JF,87483,US-KS,Beloit,tx,39.40,-98.13,0.25,,,,3,us-fcc-lms,2026-12-28
+us-znaz3,,,,88100,KZCK,175547,US-KS,Colby,tx,39.35,-101.05,2,,,,3,us-fcc-lms,2026-12-28
+us-rm3a6,,,,88100,KBTL,83259,US-KS,El Dorado,tx,37.80,-96.88,0.4,,,,3,us-fcc-lms,2026-12-28
+us-4zd45,,,,88100,KRTT,173828,US-KS,Great Bend,tx,38.36,-98.76,0.9,,,,3,us-fcc-lms,2026-12-28
+us-18evq,,,,88100,KVDM,177158,US-KS,Hays,tx,38.96,-99.35,2.5,,,,3,us-fcc-lms,2026-12-28
+us-8jg6j,,,,88100,KJVL,174370,US-KS,Hutchinson,tx,38.05,-97.93,0.57,,,,3,us-fcc-lms,2026-12-28
+us-045rg,,,,88100,KBCU,4987,US-KS,North Newton,tx,38.07,-97.34,0.15,,,,3,us-fcc-lms,2026-12-28
+us-dy7g6,,,,88100,KJTY,32368,US-KS,Topeka,tx,39.04,-95.45,75,,,,3,us-fcc-lms,2026-12-28
+us-dr360,,,,88100,KLCM,766517,US-KS,Ulysses,tx,37.59,-101.36,0.3,,,,3,us-fcc-lms,2026-12-28
+us-bavdk,,,,88300,K202BP,68680,US-KS,"Bellaire, Etc.",tx,39.80,-98.67,0.078,,,,3,us-fcc-lms,2026-12-28
+us-e8vmh,,,,88300,KBJQ,88668,US-KS,Bronson,tx,37.90,-95.00,36,,,,3,us-fcc-lms,2026-12-28
+us-jsh2n,,,,88300,KVCO,12065,US-KS,Concordia,tx,39.55,-97.66,0.125,,,,3,us-fcc-lms,2026-12-28
+us-0k2p9,,,,88300,KFMP,767091,US-KS,Meade,tx,37.29,-100.50,6,,,,3,us-fcc-lms,2026-12-28
+us-f3nsk,,,,88300,KYFW,5098,US-KS,Wichita,tx,37.67,-97.34,17,,,,3,us-fcc-lms,2026-12-28
+us-yfca1,,,,88500,K203FB,94131,US-KS,Hays,tx,38.96,-99.35,0.14,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88500,K203EU,77282,US-KS,Hutchinson,tx,38.05,-98.01,0.17,,,,3,us-fcc-lms,2026-12-28
+us-79y0c,,,,88500,KBQC,92243,US-KS,Independence,tx,37.05,-96.10,20,,,,3,us-fcc-lms,2026-12-28
+us-b8p5m,,,,88500,KTWI,768457,US-KS,Liberal,tx,37.04,-100.94,0.1,,,,3,us-fcc-lms,2026-12-28
+us-kv528,,,,88500,KAKA,81549,US-KS,Salina,tx,39.07,-97.85,46,,,,3,us-fcc-lms,2026-12-28
+us-g5g57,,,,88500,KJLJ,174179,US-KS,Scott City,tx,38.55,-100.96,25,,,,3,us-fcc-lms,2026-12-28
+us-pxegz,,,,88700,KJHI,764008,US-KS,Haviland,tx,37.61,-99.10,2.5,,,,3,us-fcc-lms,2026-12-28
+us-f3nsk,,,,88700,K204CR,82408,US-KS,Mcpherson,tx,38.37,-97.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9je1y,,,,88700,KOKN,177208,US-KS,Oketo,tx,39.96,-96.73,0.3,,,,3,us-fcc-lms,2026-12-28
+us-91dpg,,,,88700,K204CD,25115,US-KS,Tribune,tx,38.47,-101.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-90jrj,,,,88900,KJGC,763819,US-KS,Garden City,tx,37.99,-100.90,0.24,,,,3,us-fcc-lms,2026-12-28
+us-bavdk,,,,88900,KPRD,66273,US-KS,Hays,tx,38.77,-98.74,83,,,,3,us-fcc-lms,2026-12-28
+us-kkadz,,,,88900,KGLV,85506,US-KS,Manhattan,tx,39.01,-96.05,18,,,,3,us-fcc-lms,2026-12-28
+us-avpb7,,,,89100,KGOH,767241,US-KS,Colby,tx,39.35,-101.05,24,,,,3,us-fcc-lms,2026-12-28
+us-8a9qy,,,,89100,KSRP,176783,US-KS,Dodge City,tx,37.72,-99.96,1,,,,3,us-fcc-lms,2026-12-28
+us-rxfbh,,,,89100,KMUW,72364,US-KS,Wichita,tx,37.77,-97.51,100,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89300,K207EI,78541,US-KS,Emporia,tx,38.53,-96.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1r8rx,,,,89300,KHLC,767451,US-KS,Hill City,tx,39.27,-99.83,4,,,,3,us-fcc-lms,2026-12-28
+us-91dpg,,,,89300,K209GC,24699,US-KS,Quinter,tx,39.07,-100.24,0.232,,,,3,us-fcc-lms,2026-12-28
+us-ss619,,,,89300,KPSR,767452,US-KS,Smith Center,tx,39.79,-98.77,0.33,,,,3,us-fcc-lms,2026-12-28
+us-g41wh,,,,89300,KQUI,768466,US-KS,Ulysses,tx,37.58,-101.36,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89500,K208EK,92264,US-KS,Parsons,tx,37.39,-95.24,0.17,,,,3,us-fcc-lms,2026-12-28
+us-e40bq,,,,89500,KHCD,28156,US-KS,Salina,tx,39.10,-97.39,100,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89500,K208FE,79216,US-KS,Topeka,tx,39.26,-95.66,0.14,,,,3,us-fcc-lms,2026-12-28
+us-8qw72,,,,89500,K208CL,33382,US-KS,Tribune,tx,38.49,-101.75,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89500,K204DQ,93158,US-KS,Wichita,tx,37.72,-97.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6d95t,,,,89700,KANH,90457,US-KS,Emporia,tx,38.36,-96.12,3,,,,3,us-fcc-lms,2026-12-28
+us-m6g3k,,,,89700,KBDA,86790,US-KS,Great Bend,tx,38.34,-98.76,1.4,,,,3,us-fcc-lms,2026-12-28
+us-27xj1,,,,89700,KHYS,92945,US-KS,Hays,tx,38.85,-99.38,0.45,,,,3,us-fcc-lms,2026-12-28
+us-de3w3,,,,89700,KWJP,171650,US-KS,Paola,tx,38.48,-94.95,4.5,,,,3,us-fcc-lms,2026-12-28
+us-8hfhe,,,,89700,KSWT-LP,788353,US-KS,Topeka,tx,39.00,-95.68,0.1,,,,3,us-fcc-lms,2026-12-28
+us-yx689,,,,89900,K210CR,92571,US-KS,Atchison,tx,39.56,-95.13,0.009,,,,3,us-fcc-lms,2026-12-28
+us-42egm,,,,89900,KPBL,764000,US-KS,Beloit,tx,39.47,-98.09,0.1,,,,3,us-fcc-lms,2026-12-28
+us-v99dc,,,,89900,KAIG,93776,US-KS,Dodge City,tx,37.93,-100.32,100,,,,3,us-fcc-lms,2026-12-28
+us-72vw9,,,,89900,KJIH,171769,US-KS,Manhattan,tx,39.34,-96.52,3.5,,,,3,us-fcc-lms,2026-12-28
+us-vq0vn,,,,89900,KRPS,52740,US-KS,Pittsburg,tx,37.31,-94.82,100,,,,3,us-fcc-lms,2026-12-28
+us-txmec,,,,90100,KZNK,174740,US-KS,Brewster,tx,39.24,-101.36,90,,,,3,us-fcc-lms,2026-12-28
+us-5c5r0,,,,90100,KHCC-FM,28158,US-KS,Hutchinson,tx,38.06,-97.75,100,,,,3,us-fcc-lms,2026-12-28
+us-2s3pa,,,,90300,KANQ,174184,US-KS,Chanute,tx,37.60,-95.65,17,,,,3,us-fcc-lms,2026-12-28
+us-pnh6c,,,,90300,KBUZ,1709,US-KS,Topeka,tx,39.01,-96.05,11,,,,3,us-fcc-lms,2026-12-28
+us-nxybj,,,,90500,KBMP,91037,US-KS,Enterprise,tx,39.10,-97.39,12.5,,,,3,us-fcc-lms,2026-12-28
+us-ddf2v,,,,90500,KZNA,33383,US-KS,Hill City,tx,39.27,-99.83,100,,,,3,us-fcc-lms,2026-12-28
+us-npbn5,,,,90500,KLEC,175029,US-KS,Liberal,tx,37.04,-100.91,50,,,,3,us-fcc-lms,2026-12-28
+us-mkb1a,,,,90500,KRBW,50755,US-KS,Ottawa,tx,38.58,-95.27,0.43,,,,3,us-fcc-lms,2026-12-28
+us-7p49c,,,,90700,KQSH,174539,US-KS,Dodge City,tx,37.70,-100.02,7,,,,3,us-fcc-lms,2026-12-28
+us-bavyt,,,,90700,KEKL,89340,US-KS,Emporia,tx,38.45,-96.13,2,,,,3,us-fcc-lms,2026-12-28
+us-x9hea,,,,90700,KJHK,66587,US-KS,Lawrence,tx,38.95,-95.27,2.3,,,,3,us-fcc-lms,2026-12-28
+us-znaz3,,,,90700,K214AU,33373,US-KS,Sharon Springs,tx,38.88,-101.75,0.18,,,,3,us-fcc-lms,2026-12-28
+us-x4gre,,,,90700,KYWA,48537,US-KS,Wichita,tx,37.69,-97.34,2.2,,,,3,us-fcc-lms,2026-12-28
+us-qcfnd,,,,90900,KHCT,28157,US-KS,Great Bend,tx,38.62,-98.94,50,,,,3,us-fcc-lms,2026-12-28
+us-2fv37,,,,90900,K215FP,88627,US-KS,Manhattan,tx,39.25,-96.66,0.17,,,,3,us-fcc-lms,2026-12-28
+us-8qw72,,,,91100,KANZ,33372,US-KS,Garden City,tx,37.78,-100.90,100,,,,3,us-fcc-lms,2026-12-28
+us-bq9ew,,,,91100,KCIU-LP,126284,US-KS,Lawrence,tx,38.96,-95.28,0.057,,,,3,us-fcc-lms,2026-12-28
+us-bavdk,,,,91100,K216ED,90814,US-KS,Phillipsburg,tx,39.77,-99.31,0.222,,,,3,us-fcc-lms,2026-12-28
+us-a1egx,,,,91100,KADC,768167,US-KS,Rossville,tx,39.01,-96.05,1,,,,3,us-fcc-lms,2026-12-28
+us-86ahh,,,,91100,KCFN,1692,US-KS,Wichita,tx,38.02,-97.38,100,,,,3,us-fcc-lms,2026-12-28
+us-eprnn,,,,91300,KAXR,85167,US-KS,Arkansas City,tx,36.93,-97.03,9.3,,,,3,us-fcc-lms,2026-12-28
+us-avs02,,,,91300,KHBN,767524,US-KS,Beloit,tx,39.40,-98.18,6,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,91300,K217EN,85883,US-KS,Great Bend,tx,38.34,-98.76,0.034,,,,3,us-fcc-lms,2026-12-28
+us-aka3n,,,,91300,KECV,764388,US-KS,Madison,tx,38.13,-96.14,5.1,,,,3,us-fcc-lms,2026-12-28
+us-zpxfy,,,,91300,K217CY,87482,US-KS,Oberlin,tx,39.80,-100.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s8fdb,,,,91300,KANV,92667,US-KS,Olsburg,tx,39.02,-96.90,6,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,91500,K218DR,82897,US-KS,Bel Aire,tx,37.71,-97.25,0.09,,,,3,us-fcc-lms,2026-12-28
+us-vzq24,,,,91500,KZNZ,174777,US-KS,Elkhart,tx,37.00,-101.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-52jty,,,,91500,KARF,78930,US-KS,Independence,tx,37.07,-95.75,100,,,,3,us-fcc-lms,2026-12-28
+us-yx689,,,,91500,KANU,69350,US-KS,Lawrence,tx,38.95,-95.27,100,,,,3,us-fcc-lms,2026-12-28
+us-e2asj,,,,91500,KSNS,83614,US-KS,Medicine Lodge,tx,37.23,-98.67,96,,,,3,us-fcc-lms,2026-12-28
+us-n5p9t,,,,91500,KSNB,122373,US-KS,Norton,tx,39.80,-99.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-khg1g,,,,91500,KHYC,764003,US-KS,Scott City,tx,38.55,-100.96,0.2,,,,3,us-fcc-lms,2026-12-28
+us-dksjr,,,,91700,KZAN,92646,US-KS,Hays,tx,38.96,-99.35,7.5,,,,3,us-fcc-lms,2026-12-28
+us-yfca1,,,,91700,K219MB,85821,US-KS,Hugoton,tx,37.18,-101.35,0.224,,,,3,us-fcc-lms,2026-12-28
+us-rsgwe,,,,91700,KMLL,122340,US-KS,Marysville,tx,39.87,-96.75,0.6,,,,3,us-fcc-lms,2026-12-28
+us-9av57,,,,91700,KCVS,49184,US-KS,Salina,tx,38.67,-97.69,11.5,,,,3,us-fcc-lms,2026-12-28
+us-gjcvc,,,,91900,KTCC,12220,US-KS,Colby,tx,39.38,-101.05,3,,,,3,us-fcc-lms,2026-12-28
+us-4q1nf,,,,91900,KONQ,17053,US-KS,Dodge City,tx,37.79,-100.03,0.67,,,,3,us-fcc-lms,2026-12-28
+us-j7t5k,,,,91900,KJLG,10904,US-KS,Emporia,tx,38.41,-96.23,3,,,,3,us-fcc-lms,2026-12-28
+us-p900y,,,,91900,KZGC-FM,174936,US-KS,Garden City,tx,38.05,-100.87,3,,,,3,us-fcc-lms,2026-12-28
+us-fnv00,,,,91900,KRTY,93610,US-KS,Great Bend,tx,38.34,-98.76,7.4,,,,3,us-fcc-lms,2026-12-28
+us-yfca1,,,,91900,K220FA,34937,US-KS,Haviland,tx,37.61,-99.10,0.171,,,,3,us-fcc-lms,2026-12-28
+us-mwqjw,,,,91900,KTRU,174471,US-KS,La Harpe,tx,37.96,-95.37,0.75,,,,3,us-fcc-lms,2026-12-28
+us-703xa,,,,91900,KSDB-FM,33351,US-KS,Manhattan,tx,39.16,-96.53,1.4,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,91900,K220FN,90955,US-KS,Topeka,tx,39.03,-95.75,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6x69a,,,,91900,KBDD,86319,US-KS,Winfield,tx,37.38,-96.96,48,,,,3,us-fcc-lms,2026-12-28
+us-4d75h,,,,92100,KREP,21627,US-KS,Belleville,tx,39.78,-97.72,14.5,,,,3,us-fcc-lms,2026-12-28
+us-e8tjb,,,,92100,KMZA,35287,US-KS,Seneca,tx,39.83,-96.03,4,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,92100,K221DW,143642,US-KS,Tecumseh,tx,39.19,-95.66,0.075,,,,3,us-fcc-lms,2026-12-28
+us-6jksj,,,,92300,K222AX,142237,US-KS,Junction City,tx,39.02,-96.80,0.17,,,,3,us-fcc-lms,2026-12-28
+us-9j966,,,,92300,K222DP,82710,US-KS,Larned,tx,38.16,-99.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kck8s,,,,92300,KKGQ,35020,US-KS,Newton,tx,38.02,-97.38,100,,,,3,us-fcc-lms,2026-12-28
+us-z95zz,,,,92300,KCCV-FM,6492,US-KS,Olathe,tx,38.98,-94.85,8.3,,,,3,us-fcc-lms,2026-12-28
+us-bavdk,,,,92500,K223BS,33380,US-KS,Ness City,tx,38.43,-99.95,0.15,,,,3,us-fcc-lms,2026-12-28
+us-fwnbw,,,,92500,KQMA,70775,US-KS,Phillipsburg,tx,39.62,-99.30,100,,,,3,us-fcc-lms,2026-12-28
+us-kbe9g,,,,92500,KCVT,56244,US-KS,Silver Lake,tx,39.12,-95.96,6.7,,,,3,us-fcc-lms,2026-12-28
+us-8qw72,,,,92700,K224FX,33368,US-KS,Ashland,tx,37.19,-99.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vaq2m,,,,92700,K224FQ,203059,US-KS,Coffeyville,tx,37.04,-95.62,0.04,,,,3,us-fcc-lms,2026-12-28
+us-r3csn,,,,92700,K224FF,21063,US-KS,Kansas City,tx,39.02,-94.69,0.099,,,,3,us-fcc-lms,2026-12-28
+us-5j7tj,,,,92700,K224EX,142473,US-KS,Manhattan,tx,39.16,-96.61,0.099,,,,3,us-fcc-lms,2026-12-28
+us-8dew0,,,,92700,KZUH,37127,US-KS,Minneapolis,tx,39.01,-97.63,50,,,,3,us-fcc-lms,2026-12-28
+us-dhsgc,,,,92700,KGKP,31894,US-KS,Wellington,tx,37.34,-97.47,14,,,,3,us-fcc-lms,2026-12-28
+us-na6ss,,,,92900,KMXN,7946,US-KS,Osage City,tx,38.74,-95.55,42,,,,3,us-fcc-lms,2026-12-28
+us-e3xwp,,,,93100,KFEX-LP,124998,US-KS,Chanute,tx,37.68,-95.46,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gzm7d,,,,93100,KOOJ-LP,196377,US-KS,Pittsburg,tx,37.41,-94.70,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wy3g2,,,,93100,KHMY,37122,US-KS,Pratt,tx,37.93,-98.32,100,,,,3,us-fcc-lms,2026-12-28
+us-2dcj6,,,,93300,K227CX,142250,US-KS,Manhattan,tx,39.23,-96.62,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ap0kt,,,,93500,KDGS,70266,US-KS,Andover,tx,37.71,-97.25,15,,,,3,us-fcc-lms,2026-12-28
+us-nj005,,,,93500,KKDT,164130,US-KS,Burdett,tx,38.33,-99.50,95,,,,3,us-fcc-lms,2026-12-28
+us-91dpg,,,,93500,K228EE,142289,US-KS,Elkhart,tx,36.98,-101.81,0.17,,,,3,us-fcc-lms,2026-12-28
+us-jyn4e,,,,93500,KLKC-FM,65566,US-KS,Parsons,tx,37.34,-95.23,3,,,,3,us-fcc-lms,2026-12-28
+us-k6f4k,,,,93500,K228FW,202784,US-KS,Topeka,tx,39.06,-95.76,0.25,,,,3,us-fcc-lms,2026-12-28
+us-aargt,,,,93700,KAIR-FM,33397,US-KS,Horton,tx,39.63,-95.31,25,,,,3,us-fcc-lms,2026-12-28
+us-9q4ad,,,,93700,K229CY,156934,US-KS,Overland Park,tx,39.00,-94.67,0.099,,,,3,us-fcc-lms,2026-12-28
+us-cjm4q,,,,93700,KPIO-FM,165947,US-KS,Pleasanton,tx,38.24,-94.94,25,,,,3,us-fcc-lms,2026-12-28
+us-yr4tf,,,,93700,KYEZ,28470,US-KS,Salina,tx,38.95,-97.61,0.11,,,,3,us-fcc-lms,2026-12-28
+us-2dcj6,,,,93700,K229CW,142509,US-KS,Wamego,tx,39.21,-96.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-an7wa,,,,93900,KZRD,13010,US-KS,Dodge City,tx,37.94,-100.31,100,,,,3,us-fcc-lms,2026-12-28
+us-dectz,,,,93900,KOTE,48789,US-KS,Eureka,tx,37.79,-96.29,6,,,,3,us-fcc-lms,2026-12-28
+us-1b21a,,,,93900,K230BP,157089,US-KS,Hutchinson,tx,38.06,-97.97,0.16,,,,3,us-fcc-lms,2026-12-28
+us-jhj44,,,,93900,K230BY,152851,US-KS,Wichita,tx,37.74,-97.35,0.099,,,,3,us-fcc-lms,2026-12-28
+us-6xycw,,,,94100,KDNS,27435,US-KS,Downs,tx,39.53,-98.57,28,,,,3,us-fcc-lms,2026-12-28
+us-nv539,,,,94100,KFKF-FM,34431,US-KS,Kansas City,tx,39.02,-94.51,100,,,,3,us-fcc-lms,2026-12-28
+us-v5m2d,,,,94100,K231AX,143150,US-KS,Marysville,tx,39.86,-96.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-be4j2,,,,94300,K232FJ,140349,US-KS,Hays,tx,38.92,-99.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-txxw8,,,,94300,KCVW,6506,US-KS,Kingman,tx,37.77,-97.51,100,,,,3,us-fcc-lms,2026-12-28
+us-yfca1,,,,94300,K232DH,142279,US-KS,Ulysses,tx,37.58,-101.32,0.205,,,,3,us-fcc-lms,2026-12-28
+us-trcr7,,,,94500,K233CF,143154,US-KS,Abilene,tx,38.79,-97.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-f11rp,,,,94500,KSKL,71853,US-KS,Scott City,tx,38.53,-100.91,100,,,,3,us-fcc-lms,2026-12-28
+us-13e0f,,,,94500,WIBW-FM,63174,US-KS,Topeka,tx,39.03,-95.92,100,,,,3,us-fcc-lms,2026-12-28
+us-91dpg,,,,94500,K233DW,142235,US-KS,Wakeeney,tx,39.02,-99.89,0.17,,,,3,us-fcc-lms,2026-12-28
+us-91dpg,,,,94700,K234AG,82411,US-KS,Ashland,tx,37.21,-99.81,0.205,,,,3,us-fcc-lms,2026-12-28
+us-fnaf1,,,,94700,K234CG,148878,US-KS,Dodge City,tx,37.73,-100.05,0.092,,,,3,us-fcc-lms,2026-12-28
+us-6v7xt,,,,94700,KSKU,431,US-KS,Sterling,tx,38.14,-98.45,50,,,,3,us-fcc-lms,2026-12-28
+us-b7m4t,,,,94700,KSWC-LP,191481,US-KS,Winfield,tx,37.25,-96.98,0.076,,,,3,us-fcc-lms,2026-12-28
+us-vmb9b,,,,94900,KNCK-FM,35209,US-KS,Concordia,tx,39.44,-97.70,100,,,,3,us-fcc-lms,2026-12-28
+us-pqp6a,,,,94900,KIND-FM,171002,US-KS,Elk City,tx,37.26,-95.77,6,,,,3,us-fcc-lms,2026-12-28
+us-2ch8c,,,,94900,KIWW-LP,192554,US-KS,Liberal,tx,37.11,-100.91,0.033,,,,3,us-fcc-lms,2026-12-28
+us-p1mc6,,,,94900,KCMO-FM,6385,US-KS,Shawnee,tx,39.09,-94.47,1,,,,3,us-fcc-lms,2026-12-28
+us-yfca1,,,,95100,K236AM,140879,US-KS,Elkhart,tx,36.98,-101.81,0.17,,,,3,us-fcc-lms,2026-12-28
+us-rkzqr,,,,95100,K236AT,140524,US-KS,Russell,tx,38.90,-98.86,0.17,,,,3,us-fcc-lms,2026-12-28
+us-0j08q,,,,95100,KICT-FM,63548,US-KS,Wichita,tx,37.80,-97.53,100,,,,3,us-fcc-lms,2026-12-28
+us-txmec,,,,95300,K237CN,33375,US-KS,Atwood,tx,39.78,-101.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-96xmr,,,,95300,KINZ,87299,US-KS,Humboldt,tx,37.72,-95.56,24,,,,3,us-fcc-lms,2026-12-28
+us-0e7mx,,,,95300,K237GQ,156897,US-KS,Kansas City,tx,39.00,-94.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-91dpg,,,,95300,K237DN,142236,US-KS,Pratt,tx,37.65,-98.74,0.17,,,,3,us-fcc-lms,2026-12-28
+us-fkh1v,,,,95300,KWKN,190424,US-KS,Wakeeney,tx,39.27,-99.83,100,,,,3,us-fcc-lms,2026-12-28
+us-x0w67,,,,95300,KHCA,34525,US-KS,Wamego,tx,39.21,-96.35,6,,,,3,us-fcc-lms,2026-12-28
+us-nhbzq,,,,95500,KAHE,37131,US-KS,Dodge City,tx,37.64,-100.34,100,,,,3,us-fcc-lms,2026-12-28
+us-g28c1,,,,95500,K238CK,147702,US-KS,Hoisington,tx,38.36,-98.76,0.25,,,,3,us-fcc-lms,2026-12-28
+us-31w59,,,,95500,KLBG,3483,US-KS,Lindsborg,tx,38.67,-97.69,15.5,,,,3,us-fcc-lms,2026-12-28
+us-af0bx,,,,95500,KNDY-FM,16915,US-KS,Marysville,tx,39.94,-96.79,25,,,,3,us-fcc-lms,2026-12-28
+us-jtgzk,,,,95500,K238BD,147346,US-KS,Wichita,tx,37.72,-97.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e8vmh,,,,95700,K239BJ,153947,US-KS,Chanute,tx,37.27,-95.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b0a7r,,,,95700,KCHZ,33332,US-KS,Ottawa,tx,38.84,-95.50,98,,,,3,us-fcc-lms,2026-12-28
+us-nrknc,,,,95900,K240EX,201692,US-KS,Abilene,tx,38.96,-97.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wdabp,,,,95900,KWHK,164086,US-KS,Hutchinson,tx,38.08,-97.93,2.85,,,,3,us-fcc-lms,2026-12-28
+us-52jty,,,,95900,K240EH,141943,US-KS,Pittsburg,tx,37.35,-94.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gvbkt,,,,95900,KRSL-FM,71553,US-KS,Russell,tx,38.91,-98.86,1.35,,,,3,us-fcc-lms,2026-12-28
+us-93hn7,,,,95900,KSOK-FM,31893,US-KS,Winfield,tx,37.08,-96.94,15.2,,,,3,us-fcc-lms,2026-12-28
+us-7bzqk,,,,96100,KANS,41542,US-KS,Emporia,tx,38.41,-96.24,6,,,,3,us-fcc-lms,2026-12-28
+us-d1qxe,,,,96100,K241CU,200042,US-KS,Fairway,tx,39.07,-94.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qekww,,,,96100,K241AR,139583,US-KS,Lawrence,tx,38.95,-95.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bavdk,,,,96100,K241AN,138793,US-KS,Pratt,tx,37.65,-98.74,0.15,,,,3,us-fcc-lms,2026-12-28
+us-2mqe4,,,,96300,KZDY,87228,US-KS,Cawker City,tx,39.51,-98.43,13,,,,3,us-fcc-lms,2026-12-28
+us-x6fyp,,,,96300,KZCH,53599,US-KS,Derby,tx,37.62,-97.34,2.95,,,,3,us-fcc-lms,2026-12-28
+us-1v24q,,,,96300,KERP,82681,US-KS,Ingalls,tx,37.83,-100.45,100,,,,3,us-fcc-lms,2026-12-28
+us-52jty,,,,96300,K242BM,142058,US-KS,Iola,tx,37.96,-95.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8qw72,,,,96300,K242AK,33365,US-KS,Liberal,tx,37.05,-100.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-aqf7d,,,,96300,K242DH,142242,US-KS,Lindsborg,tx,38.57,-97.64,0.2,,,,3,us-fcc-lms,2026-12-28
+us-0j5pr,,,,96300,KACZ,88543,US-KS,Riley,tx,39.23,-96.62,12.5,,,,3,us-fcc-lms,2026-12-28
+us-txmec,,,,96300,K242AP,33376,US-KS,St. Francis,tx,39.76,-101.70,0.092,,,,3,us-fcc-lms,2026-12-28
+us-6jksj,,,,96700,K244EL,142276,US-KS,Clay Center,tx,39.39,-97.11,0.208,,,,3,us-fcc-lms,2026-12-28
+us-113rf,,,,96700,KGBK,7990,US-KS,Larned,tx,38.31,-99.01,16.5,,,,3,us-fcc-lms,2026-12-28
+us-dkt35,,,,96700,KMPK,15841,US-KS,Mcpherson,tx,38.34,-97.67,6,,,,3,us-fcc-lms,2026-12-28
+us-ekw00,,,,96700,K244FL,154641,US-KS,Wichita,tx,37.72,-97.32,0.099,,,,3,us-fcc-lms,2026-12-28
+us-0rwn0,,,,96900,KOZA,164159,US-KS,Effingham,tx,39.26,-95.66,50,,,,3,us-fcc-lms,2026-12-28
+us-qkw05,,,,96900,K245BQ,142241,US-KS,Emporia,tx,38.39,-96.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xm7rc,,,,96900,K245CC,140359,US-KS,Olathe,tx,38.94,-94.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rvb52,,,,96900,KKOW-FM,1877,US-KS,Pittsburg,tx,37.31,-94.82,100,,,,3,us-fcc-lms,2026-12-28
+us-xvh91,,,,96900,KFIX,77331,US-KS,Plainville,tx,39.02,-99.47,10.5,,,,3,us-fcc-lms,2026-12-28
+us-1e5zx,,,,96900,K245BN,152734,US-KS,Salina,tx,38.87,-97.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-74bsk,,,,97100,KBOB-FM,59995,US-KS,Haven,tx,37.80,-97.53,18.5,,,,3,us-fcc-lms,2026-12-28
+us-w8emb,,,,97300,KKJQ,33690,US-KS,Garden City,tx,37.78,-100.46,100,,,,3,us-fcc-lms,2026-12-28
+us-ny7hz,,,,97500,KJCK-FM,52799,US-KS,Junction City,tx,39.01,-96.87,100,,,,3,us-fcc-lms,2026-12-28
+us-65ssx,,,,97500,K248CY,141945,US-KS,Wichita,tx,37.71,-97.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6ksnk,,,,97700,K249DT,152719,US-KS,Atchison,tx,39.58,-95.13,0.17,,,,3,us-fcc-lms,2026-12-28
+us-z5kfy,,,,97700,KSNP,12206,US-KS,Burlington,tx,38.17,-95.54,17.2,,,,3,us-fcc-lms,2026-12-28
+us-q9mrf,,,,97700,KNIU-LP,194610,US-KS,Kansas City,tx,39.11,-94.63,0.1,,,,3,us-fcc-lms,2026-12-28
+us-jwdvn,,,,97700,KFGB-LP,193922,US-KS,Topeka,tx,39.07,-95.67,0.1,,,,3,us-fcc-lms,2026-12-28
+us-snt3t,,,,97700,K249FI,202617,US-KS,Ulysses,tx,37.55,-101.36,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6jksj,,,,97900,K250AT,152763,US-KS,Belleville,tx,39.83,-97.63,0.18,,,,3,us-fcc-lms,2026-12-28
+us-jfedh,,,,97900,KWGB,81915,US-KS,Colby,tx,39.39,-101.56,100,,,,3,us-fcc-lms,2026-12-28
+us-4qak8,,,,97900,K250AY,142515,US-KS,Manhattan,tx,39.24,-96.59,0.1,,,,3,us-fcc-lms,2026-12-28
+us-c14g4,,,,97900,KRBB,39902,US-KS,Wichita,tx,37.78,-97.51,100,,,,3,us-fcc-lms,2026-12-28
+us-cnp8j,,,,98100,KSKZ,60873,US-KS,Copeland,tx,37.38,-100.45,100,,,,3,us-fcc-lms,2026-12-28
+us-fytyv,,,,98100,KUSN,83208,US-KS,Dearing,tx,37.11,-95.72,9.7,,,,3,us-fcc-lms,2026-12-28
+us-hm58y,,,,98100,KMBZ-FM,2449,US-KS,Kansas City,tx,39.02,-94.51,36,,,,3,us-fcc-lms,2026-12-28
+us-extg8,,,,98100,K251BM,146858,US-KS,Russell,tx,38.91,-98.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h72sh,,,,98300,K252EY,13562,US-KS,Concordia,tx,39.57,-97.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vzhfb,,,,98300,K252FY,200025,US-KS,Fort Scott,tx,37.78,-94.70,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jnt9w,,,,98300,KQZQ,164275,US-KS,Kiowa,tx,37.02,-98.49,97,,,,3,us-fcc-lms,2026-12-28
+us-gyze7,,,,98300,KSMK-LP,126876,US-KS,St. Marys,tx,39.19,-96.06,0.053,,,,3,us-fcc-lms,2026-12-28
+us-2w3da,,,,98500,KSAJ-FM,18055,US-KS,Burlingame,tx,39.06,-95.76,17.5,,,,3,us-fcc-lms,2026-12-28
+us-mwqjw,,,,98500,K253BF,142048,US-KS,Chanute,tx,37.60,-95.65,0.092,,,,3,us-fcc-lms,2026-12-28
+us-bn7zh,,,,98500,KOGR-LP,780037,US-KS,Minneapolis,tx,39.13,-97.71,0.1,,,,3,us-fcc-lms,2026-12-28
+us-p2p8g,,,,98500,K253BP,142265,US-KS,Nickerson,tx,38.04,-98.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v3r37,,,,98500,K253CW,201274,US-KS,Scott City,tx,38.53,-100.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qmvjw,,,,98700,KNSS-FM,23292,US-KS,Clearwater,tx,37.40,-97.59,50,,,,3,us-fcc-lms,2026-12-28
+us-eaqx4,,,,98900,KQQF,34460,US-KS,Coffeyville,tx,37.11,-95.72,3.2,,,,3,us-fcc-lms,2026-12-28
+us-5ftk6,,,,98900,KQRC-FM,74101,US-KS,Leavenworth,tx,39.02,-94.51,19.5,,,,3,us-fcc-lms,2026-12-28
+us-mm4n7,,,,98900,KLOJ-LP,788336,US-KS,Manhattan,tx,39.23,-96.62,0.047,,,,3,us-fcc-lms,2026-12-28
+us-5f1c0,,,,98900,K255DK,202501,US-KS,Mcpherson,tx,38.34,-97.67,0.25,,,,3,us-fcc-lms,2026-12-28
+us-91dpg,,,,99100,KJIL,24987,US-KS,Copeland,tx,37.54,-100.63,100,,,,3,us-fcc-lms,2026-12-28
+us-1b21a,,,,99100,KTLI,48540,US-KS,El Dorado,tx,37.62,-97.34,0.95,,,,3,us-fcc-lms,2026-12-28
+us-5wys8,,,,99100,KSEK-FM,22609,US-KS,Girard,tx,37.48,-94.85,6,,,,3,us-fcc-lms,2026-12-28
+us-8981j,,,,99300,K257GM,201127,US-KS,Iola,tx,37.90,-95.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cx7c0,,,,99300,KWIC,39997,US-KS,Topeka,tx,39.06,-95.76,19,,,,3,us-fcc-lms,2026-12-28
+us-3rb2f,,,,99500,KHDL,191544,US-KS,Americus,tx,38.29,-96.22,6,,,,3,us-fcc-lms,2026-12-28
+us-m851k,,,,99500,KHAZ,18073,US-KS,Hays,tx,38.94,-99.36,100,,,,3,us-fcc-lms,2026-12-28
+us-f3nsk,,,,99500,K258AE,5196,US-KS,Hutchinson,tx,38.05,-97.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yyy61,,,,99500,K258BT,142536,US-KS,Manhattan,tx,39.24,-96.59,0.17,,,,3,us-fcc-lms,2026-12-28
+us-j7x71,,,,99700,KGHF,15410,US-KS,Belle Plaine,tx,37.34,-97.47,50,,,,3,us-fcc-lms,2026-12-28
+us-6ckj3,,,,99700,KCDI-LP,196078,US-KS,Dodge City,tx,37.76,-100.01,0.1,,,,3,us-fcc-lms,2026-12-28
+us-hhcrk,,,,99900,K260DF,201164,US-KS,Chanute,tx,37.69,-95.47,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qm114,,,,99900,KWKR,67042,US-KS,Leoti,tx,38.28,-101.30,99,,,,3,us-fcc-lms,2026-12-28
+us-vfbgw,,,,99900,KSKG,58645,US-KS,Salina,tx,38.79,-97.53,0.135,,,,3,us-fcc-lms,2026-12-28
+us-rht65,,,,100100,KSDH-LP,195267,US-KS,Great Bend,tx,38.31,-99.02,0.023,,,,3,us-fcc-lms,2026-12-28
+us-g08h6,,,,100100,KHZZ-LP,194210,US-KS,Hays,tx,38.89,-99.24,0.1,,,,3,us-fcc-lms,2026-12-28
+us-jgpar,,,,100100,K261DR,14455,US-KS,Wichita,tx,37.62,-97.34,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cxzzh,,,,100300,KNZS,1137,US-KS,Arlington,tx,37.93,-98.30,14.5,,,,3,us-fcc-lms,2026-12-28
+us-sps9c,,,,100300,KRDQ,37124,US-KS,Colby,tx,39.48,-100.91,100,,,,3,us-fcc-lms,2026-12-28
+us-k0kz5,,,,100300,KDVV,62237,US-KS,Topeka,tx,38.95,-95.91,100,,,,3,us-fcc-lms,2026-12-28
+us-9ytb9,,,,100500,KVWF,164106,US-KS,Augusta,tx,37.73,-97.19,25,,,,3,us-fcc-lms,2026-12-28
+us-kpzay,,,,100500,KSGC-LP,192967,US-KS,Garden City,tx,37.99,-100.90,0.08,,,,3,us-fcc-lms,2026-12-28
+us-mqche,,,,100500,K263AQ,139620,US-KS,Liberal,tx,37.04,-100.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fgp69,,,,100700,KHOK,18087,US-KS,Hoisington,tx,38.55,-98.77,100,,,,3,us-fcc-lms,2026-12-28
+us-z9s35,,,,100700,KCGG-LP,194452,US-KS,Kansas City,tx,39.02,-94.69,0.006,,,,3,us-fcc-lms,2026-12-28
+us-v24s4,,,,100700,KJAD-LP,196962,US-KS,Topeka,tx,39.05,-95.66,0.1,,,,3,us-fcc-lms,2026-12-28
+us-fafwy,,,,100900,KCLY,64650,US-KS,Clay Center,tx,39.47,-97.06,35.5,,,,3,us-fcc-lms,2026-12-28
+us-fnaf1,,,,100900,KGBL,170960,US-KS,Lakin,tx,38.00,-100.91,100,,,,3,us-fcc-lms,2026-12-28
+us-jbn6q,,,,100900,KAXZ-LP,194676,US-KS,Wichita,tx,37.67,-97.34,0.06,,,,3,us-fcc-lms,2026-12-28
+us-jejj7,,,,101100,KEOJ,35975,US-KS,Caney,tx,36.95,-95.85,6,,,,3,us-fcc-lms,2026-12-28
+us-91dpg,,,,101100,K266BZ,142283,US-KS,Ness City,tx,38.43,-99.95,0.17,,,,3,us-fcc-lms,2026-12-28
+us-7azmm,,,,101100,KFNF,37132,US-KS,Oberlin,tx,39.83,-100.65,100,,,,3,us-fcc-lms,2026-12-28
+us-2nptc,,,,101300,KFDI-FM,72357,US-KS,Wichita,tx,37.80,-97.53,100,,,,3,us-fcc-lms,2026-12-28
+us-86470,,,,101500,KIKS-FM,29046,US-KS,Iola,tx,37.88,-95.29,11.5,,,,3,us-fcc-lms,2026-12-28
+us-dk3qv,,,,101500,KSMM-FM,37120,US-KS,Liberal,tx,37.06,-100.81,100,,,,3,us-fcc-lms,2026-12-28
+us-tqgk4,,,,101500,KMKF,39784,US-KS,Manhattan,tx,39.27,-96.47,37,,,,3,us-fcc-lms,2026-12-28
+us-veqc9,,,,101700,KVOE-FM,37128,US-KS,Emporia,tx,38.12,-96.19,3.2,,,,3,us-fcc-lms,2026-12-28
+us-jvs1g,,,,101700,KBFZ-LP,192918,US-KS,Garden City,tx,37.99,-100.84,0.098,,,,3,us-fcc-lms,2026-12-28
+us-kzhrp,,,,101700,K269GP,142046,US-KS,Lawrence,tx,38.95,-95.27,0.17,,,,3,us-fcc-lms,2026-12-28
+us-gb9kz,,,,101700,KJDM,164240,US-KS,Lindsborg,tx,38.67,-97.69,15.5,,,,3,us-fcc-lms,2026-12-28
+us-mhzgx,,,,101700,KREJ,21791,US-KS,Medicine Lodge,tx,37.23,-98.66,50,,,,3,us-fcc-lms,2026-12-28
+us-kvmrz,,,,101700,KIHB-LP,194211,US-KS,Wichita,tx,37.77,-97.32,0.1,,,,3,us-fcc-lms,2026-12-28
+us-c4vzb,,,,101900,KKQY,54891,US-KS,Hill City,tx,39.02,-99.47,97,,,,3,us-fcc-lms,2026-12-28
+us-a8ryp,,,,101900,K270CQ,201163,US-KS,Independence,tx,37.26,-95.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8egvz,,,,101900,KVJH-LP,195163,US-KS,Topeka,tx,39.10,-95.81,0.1,,,,3,us-fcc-lms,2026-12-28
+us-cya4a,,,,102100,KMML,164238,US-KS,Cimarron,tx,37.94,-100.31,32,,,,3,us-fcc-lms,2026-12-28
+us-f441p,,,,102100,KODC-LP,126868,US-KS,Dodge City,tx,37.76,-100.02,0.1,,,,3,us-fcc-lms,2026-12-28
+us-jth4y,,,,102100,KZSN,61364,US-KS,Hutchinson,tx,37.80,-97.53,100,,,,3,us-fcc-lms,2026-12-28
+us-0se05,,,,102500,KACY,77876,US-KS,Arkansas City,tx,37.08,-96.93,6,,,,3,us-fcc-lms,2026-12-28
+us-pxmzb,,,,102500,KLOE-FM,18076,US-KS,Goodland,tx,39.39,-101.56,100,,,,3,us-fcc-lms,2026-12-28
+us-1a8qv,,,,102500,K273BZ,143354,US-KS,Kansas City,tx,39.02,-94.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yfp8x,,,,102500,KBLS,65598,US-KS,North Fort Riley,tx,38.95,-96.80,100,,,,3,us-fcc-lms,2026-12-28
+us-gj4f6,,,,102500,K273DE,201257,US-KS,Norton,tx,39.83,-99.87,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rkzqr,,,,102500,KKCV,164111,US-KS,Rozel,tx,37.96,-99.43,100,,,,3,us-fcc-lms,2026-12-28
+us-zyjx4,,,,102500,K273CX,149570,US-KS,Wichita,tx,37.74,-97.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qysb4,,,,102700,KLDG,59802,US-KS,Liberal,tx,37.05,-101.10,100,,,,3,us-fcc-lms,2026-12-28
+us-pyczm,,,,102900,K275CS,201479,US-KS,Beloit,tx,39.47,-98.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sehc2,,,,102900,K275CT,201272,US-KS,Garden City,tx,38.00,-100.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r4z91,,,,102900,KHUT,18068,US-KS,Hutchinson,tx,38.04,-98.02,100,,,,3,us-fcc-lms,2026-12-28
+us-adst6,,,,102900,KBIK,9793,US-KS,Independence,tx,37.09,-95.70,49,,,,3,us-fcc-lms,2026-12-28
+us-tmj62,,,,102900,KTOP-FM,60034,US-KS,St. Marys,tx,39.06,-95.76,30,,,,3,us-fcc-lms,2026-12-28
+us-9dr6z,,,,103100,K222DM,201676,US-KS,Liberal,tx,37.05,-100.94,0.15,,,,3,us-fcc-lms,2026-12-28
+us-0fzr8,,,,103100,KEKS,166016,US-KS,Olpe,tx,38.29,-96.22,2.45,,,,3,us-fcc-lms,2026-12-28
+us-qc8a1,,,,103300,K277CK,142750,US-KS,Arkansas City,tx,37.08,-96.94,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hy877,,,,103300,KJLS,54892,US-KS,Hays,tx,39.02,-99.47,100,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,103300,K277CU,144604,US-KS,Wichita,tx,37.71,-97.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-91dpg,,,,103500,K278AP,138414,US-KS,Lewis,tx,37.93,-99.34,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cz2s1,,,,103500,KQLA,33565,US-KS,Ogden,tx,39.34,-96.64,41,,,,3,us-fcc-lms,2026-12-28
+us-q73bt,,,,103700,K279CS,140405,US-KS,Ottawa,tx,38.58,-95.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-n1q9e,,,,103700,KEYN-FM,53151,US-KS,Wichita,tx,37.73,-97.50,100,,,,3,us-fcc-lms,2026-12-28
+us-yfca1,,,,103900,KHYM,81144,US-KS,Copeland,tx,37.54,-100.63,100,,,,3,us-fcc-lms,2026-12-28
+us-jhwdk,,,,103900,KOMB,22096,US-KS,Fort Scott,tx,37.91,-94.77,25,,,,3,us-fcc-lms,2026-12-28
+us-rkzqr,,,,103900,K280FK,139529,US-KS,Hays,tx,38.92,-99.35,0.205,,,,3,us-fcc-lms,2026-12-28
+us-fvvkv,,,,103900,KNZA,35285,US-KS,Hiawatha,tx,39.71,-95.52,50,,,,3,us-fcc-lms,2026-12-28
+us-y4rnv,,,,104100,KGGF-FM,34461,US-KS,Fredonia,tx,37.40,-95.71,7.3,,,,3,us-fcc-lms,2026-12-28
+us-r275k,,,,104100,K281CD,142769,US-KS,Newton,tx,38.03,-97.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ngf4n,,,,104100,K281DI,142748,US-KS,Wellington,tx,37.24,-97.40,0.222,,,,3,us-fcc-lms,2026-12-28
+us-v3rqx,,,,104300,KCAR-FM,86554,US-KS,Baxter Springs,tx,37.07,-94.55,3.5,,,,3,us-fcc-lms,2026-12-28
+us-xjxcw,,,,104300,KVGB-FM,22149,US-KS,Great Bend,tx,38.43,-98.77,100,,,,3,us-fcc-lms,2026-12-28
+us-b07ez,,,,104500,KFXJ,37133,US-KS,Augusta,tx,37.80,-96.96,47,,,,3,us-fcc-lms,2026-12-28
+us-b5dt7,,,,104700,KVCY,73062,US-KS,Fort Scott,tx,37.88,-94.72,16,,,,3,us-fcc-lms,2026-12-28
+us-em5yr,,,,104700,K284BS,154743,US-KS,Lawrence,tx,38.90,-95.17,0.05,,,,3,us-fcc-lms,2026-12-28
+us-2g3wx,,,,104700,KXBZ,37775,US-KS,Manhattan,tx,39.27,-96.47,50,,,,3,us-fcc-lms,2026-12-28
+us-1zv97,,,,104700,KXNC,164131,US-KS,Ness City,tx,38.61,-99.70,16.5,,,,3,us-fcc-lms,2026-12-28
+us-gdvnk,,,,104900,KFFX,69778,US-KS,Emporia,tx,38.39,-96.18,3,,,,3,us-fcc-lms,2026-12-28
+us-jcgm5,,,,104900,K285HE,201273,US-KS,Garden City,tx,38.00,-100.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cv62t,,,,104900,KSAL-FM,65599,US-KS,Salina,tx,38.88,-97.72,14,,,,3,us-fcc-lms,2026-12-28
+us-kma66,,,,104900,K285GL,156451,US-KS,Topeka,tx,39.06,-95.76,0.25,,,,3,us-fcc-lms,2026-12-28
+us-02pee,,,,104900,KYOM-LP,193711,US-KS,Wichita,tx,37.65,-97.33,0.05,,,,3,us-fcc-lms,2026-12-28
+us-v2ds9,,,,105100,KXGB-LP,195717,US-KS,Great Bend,tx,38.36,-98.76,0.067,,,,3,us-fcc-lms,2026-12-28
+us-4n2hf,,,,105100,KZQD,14982,US-KS,Liberal,tx,37.05,-100.91,50,,,,3,us-fcc-lms,2026-12-28
+us-6a80s,,,,105300,KMOQ,408,US-KS,Columbus,tx,37.07,-94.84,13.6,,,,3,us-fcc-lms,2026-12-28
+us-p7zrt,,,,105300,KFBZ,53153,US-KS,Haysville,tx,37.80,-97.53,100,,,,3,us-fcc-lms,2026-12-28
+us-tvd41,,,,105300,KSWZ-LP,192901,US-KS,St. George,tx,39.19,-96.40,0.1,,,,3,us-fcc-lms,2026-12-28
+us-cehbb,,,,105500,KVSV-FM,60774,US-KS,Beloit,tx,39.47,-98.09,50,,,,3,us-fcc-lms,2026-12-28
+us-2dvdg,,,,105500,KKOY-FM,48291,US-KS,Chanute,tx,37.60,-95.65,8,,,,3,us-fcc-lms,2026-12-28
+us-hknke,,,,105500,KRMI-LP,126285,US-KS,Manhattan,tx,39.19,-96.61,0.1,,,,3,us-fcc-lms,2026-12-28
+us-c2ac7,,,,105700,KMDG,164239,US-KS,Hays,tx,38.93,-99.33,20.5,,,,3,us-fcc-lms,2026-12-28
+us-6jksj,,,,105700,KJRL,40115,US-KS,Herington,tx,38.64,-97.04,12.5,,,,3,us-fcc-lms,2026-12-28
+us-rr5vp,,,,105700,K289CI,143152,US-KS,Wichita,tx,37.69,-97.38,0.099,,,,3,us-fcc-lms,2026-12-28
+us-kga61,,,,105900,KDKQ-LP,195023,US-KS,Derby,tx,37.53,-97.25,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wef3e,,,,105900,KSSA,77873,US-KS,Ingalls,tx,37.78,-100.46,100,,,,3,us-fcc-lms,2026-12-28
+us-q3y67,,,,105900,KKSW,36743,US-KS,Lawrence,tx,39.04,-95.45,100,,,,3,us-fcc-lms,2026-12-28
+us-a39ya,,,,106100,KYVZ,191550,US-KS,Atwood,tx,39.78,-101.26,60,,,,3,us-fcc-lms,2026-12-28
+us-adyav,,,,106100,K291AX,139234,US-KS,Emporia,tx,38.41,-96.24,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b3w17,,,,106100,KXKU,430,US-KS,Lyons,tx,38.26,-97.90,100,,,,3,us-fcc-lms,2026-12-28
+us-nxybj,,,,106100,K291BA,140526,US-KS,Manhattan,tx,39.16,-96.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mzstz,,,,106300,K292HJ,202811,US-KS,Liberal,tx,37.04,-100.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9354f,,,,106300,KSET-LP,788570,US-KS,Topeka,tx,39.03,-95.64,0.045,,,,3,us-fcc-lms,2026-12-28
+us-56gf1,,,,106500,KGIH-LP,193065,US-KS,Abilene,tx,38.93,-97.27,0.1,,,,3,us-fcc-lms,2026-12-28
+us-136ph,,,,106500,KYQQ,37121,US-KS,Arkansas City,tx,37.36,-96.97,100,,,,3,us-fcc-lms,2026-12-28
+us-6jksj,,,,106700,K294AI,12842,US-KS,Courtland,tx,39.78,-97.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3ewjz,,,,106700,KHGN,199,US-KS,Hugoton,tx,37.48,-101.29,55,,,,3,us-fcc-lms,2026-12-28
+us-8pt2v,,,,106700,KKOS-LP,191687,US-KS,Mcpherson,tx,38.38,-97.60,0.007,,,,3,us-fcc-lms,2026-12-28
+us-hztd6,,,,106700,KQNK-FM,52680,US-KS,Norton,tx,39.80,-99.89,21,,,,3,us-fcc-lms,2026-12-28
+us-tzbe4,,,,106700,K294DE,201158,US-KS,Parsons,tx,37.34,-95.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-71f2n,,,,106700,K294DI,203071,US-KS,Salina,tx,38.84,-97.61,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fgqmh,,,,106900,K295CH,36259,US-KS,Kansas City,tx,39.02,-94.51,0.25,,,,3,us-fcc-lms,2026-12-28
+us-a6b3n,,,,106900,KBGL,82841,US-KS,Larned,tx,38.45,-99.17,100,,,,3,us-fcc-lms,2026-12-28
+us-jtgzk,,,,106900,K295CL,139227,US-KS,Newton,tx,38.04,-97.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zg6zz,,,,106900,KTPK,67334,US-KS,Topeka,tx,39.03,-95.92,100,,,,3,us-fcc-lms,2026-12-28
+us-qedfz,,,,107100,KJML,64435,US-KS,Columbus,tx,37.24,-94.80,11.5,,,,3,us-fcc-lms,2026-12-28
+us-bwjnd,,,,107100,K296HO,202616,US-KS,Holcomb,tx,37.96,-100.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-91dpg,,,,107300,K297AL,142307,US-KS,Dighton,tx,38.43,-100.46,0.17,,,,3,us-fcc-lms,2026-12-28
+us-c2ac7,,,,107300,K297AI,138413,US-KS,Hill City,tx,39.27,-99.83,0.17,,,,3,us-fcc-lms,2026-12-28
+us-p5fs0,,,,107300,KTHR,53600,US-KS,Wichita,tx,37.78,-97.52,100,,,,3,us-fcc-lms,2026-12-28
+us-dxrz5,,,,107500,KKSJ-LP,192726,US-KS,Beloit,tx,39.47,-98.09,0.1,,,,3,us-fcc-lms,2026-12-28
+us-fvn09,,,,107500,KSCB-FM,59801,US-KS,Liberal,tx,37.05,-101.10,100,,,,3,us-fcc-lms,2026-12-28
+us-b2hw7,,,,107500,K298CZ,202779,US-KS,Salina,tx,38.79,-97.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mzcab,,,,107700,KMAJ-FM,42012,US-KS,Carbondale,tx,38.95,-95.91,100,,,,3,us-fcc-lms,2026-12-28
+us-1z4g0,,,,107700,KGCR,24714,US-KS,Goodland,tx,39.35,-101.72,100,,,,3,us-fcc-lms,2026-12-28
+us-6jksj,,,,107700,K299AR,142269,US-KS,Mcpherson,tx,38.47,-97.65,0.17,,,,3,us-fcc-lms,2026-12-28
+us-rkzqr,,,,107900,K300BC,140519,US-KS,Garden City,tx,37.96,-100.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3q69h,,,,107900,KZRS,37129,US-KS,Great Bend,tx,38.77,-98.74,100,,,,3,us-fcc-lms,2026-12-28
+us-z4jqx,,,,107900,K300DN,202778,US-KS,Junction City,tx,39.01,-96.87,0.21,,,,3,us-fcc-lms,2026-12-28
+us-ybxzw,,,,107900,K300DE,138874,US-KS,Pittsburg,tx,37.40,-94.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-35mak,,,,107900,KWLS,14239,US-KS,Winfield,tx,37.26,-96.90,50,,,,3,us-fcc-lms,2026-12-28

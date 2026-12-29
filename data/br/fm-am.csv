@@ -1,0 +1,278 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+br-v429z,,,,87900,ZYS359,rc1833549,BR-AM,Amaturá,tx,-3.37,-68.2,0.025,,,,3,br-mcom,2026-12-28
+br-kne7q,,,,87900,ZYC261,rc46089,BR-AM,Anamã,tx,-3.58,-61.4,0.025,,,,3,br-mcom,2026-12-28
+br-3w92q,,,,87900,ZYC267,rc46090,BR-AM,Autazes,tx,-3.59,-59.13,0.025,,,,3,br-mcom,2026-12-28
+br-fx5ft,,,,87900,ZYC259,rc46091,BR-AM,Autazes,tx,-3.39,-59.27,0.025,,,,3,br-mcom,2026-12-28
+br-yqa9f,,,,87900,ZYC263,rc46092,BR-AM,Barcelos,tx,-0.97,-62.93,0.025,,,,3,br-mcom,2026-12-28
+br-w8fs9,,,,87900,ZYS358,rc1811707,BR-AM,Barreirinha,tx,-2.8,-57.07,0.025,,,,3,br-mcom,2026-12-28
+br-tptvg,,,,87900,ZYC274,rc46094,BR-AM,Boa Vista do Ramos,tx,-2.98,-57.59,0.025,,,,3,br-mcom,2026-12-28
+br-1p30g,,,,87900,ZYC271,rc46095,BR-AM,Boca do Acre,tx,-8.78,-67.33,0.025,,,,3,br-mcom,2026-12-28
+br-5xbcp,,,,87900,ZYC260,rc46096,BR-AM,Borba,tx,-4.4,-59.6,0.025,,,,3,br-mcom,2026-12-28
+br-bpcg6,,,,87900,ZYC283,rc46098,BR-AM,Coari,tx,-4.09,-63.14,0.025,,,,3,br-mcom,2026-12-28
+br-45e19,,,,87900,ZYS346,rc48535,BR-AM,Fonte Boa,tx,-2.54,-66.07,0.025,,,,3,br-mcom,2026-12-28
+br-re2n0,,,,87900,ZYS362,rc2460257,BR-AM,Jutaí,tx,-2.75,-66.77,0.025,,,,3,br-mcom,2026-12-28
+br-k67f4,,,,87900,ZYS340,rc46102,BR-AM,Lábrea,tx,-7.31,-64.76,0.025,,,,3,br-mcom,2026-12-28
+br-r0ae4,,,,87900,ZYC282,rc46101,BR-AM,Lábrea,tx,-7.27,-64.79,0.025,,,,3,br-mcom,2026-12-28
+br-9shzv,,,,87900,ZYC258,rc46104,BR-AM,Manaus,tx,-3.04,-59.96,0.025,,,,3,br-mcom,2026-12-28
+br-arkb4,,,,87900,ZYS353,rc1484769,BR-AM,Manaus,tx,-2.99,-60.02,0.025,,,,3,br-mcom,2026-12-28
+br-7sqr1,,,,87900,ZYS356,rc1807904,BR-AM,Maraã,tx,-1.86,-65.58,0.025,,,,3,br-mcom,2026-12-28
+br-c42he,,,,87900,ZYC264,rc46106,BR-AM,Nova Olinda do Norte,tx,-3.89,-59.1,0.025,,,,3,br-mcom,2026-12-28
+br-b3jxs,,,,87900,ZYC278,rc46107,BR-AM,Novo Aripuanã,tx,-5.13,-60.38,0.025,,,,3,br-mcom,2026-12-28
+br-71658,,,,87900,ZYS364,rc2763984,BR-AM,Pauini,tx,-7.71,-67,0.025,,,,3,br-mcom,2026-12-28
+br-p0fgw,,,,87900,ZYC269,rc46109,BR-AM,Presidente Figueiredo,tx,-1.94,-59.42,0.025,,,,3,br-mcom,2026-12-28
+br-qttb2,,,,87900,ZYS360,rc1975121,BR-AM,Rio Preto da Eva,tx,-2.7,-59.7,0.025,,,,3,br-mcom,2026-12-28
+br-tptvg,,,,87900,ZYC274,rc3670350,BR-AM,Santa Isabel do Rio Negro,tx,-0.41,-65.01,0.025,,,,3,br-mcom,2026-12-28
+br-6rgn1,,,,87900,ZYC273,rc46110,BR-AM,Santo Antônio do Içá,tx,-3.1,-67.94,0.025,,,,3,br-mcom,2026-12-28
+br-yfad9,,,,87900,ZYS345,rc46113,BR-AM,Tapauá,tx,-5.62,-63.19,0.025,,,,3,br-mcom,2026-12-28
+br-nfjtj,,,,87900,ZYC284,rc46114,BR-AM,Tonantins,tx,-2.86,-67.77,0.025,,,,3,br-mcom,2026-12-28
+br-r2snh,,,,87900,ZYS357,rc1816480,BR-AM,Urucará,tx,-2.54,-57.76,0.025,,,,3,br-mcom,2026-12-28
+br-9qtgq,,,,88500,ZYS388,25542,BR-AM,Anori,tx,-3.77,-61.64,0.2612,,,,3,br-mcom,2026-12-28
+br-gt8ba,,,,88500,,25543,BR-AM,Apuí,tx,-7.2,-59.89,0.1964,,,,3,br-mcom,2026-12-28
+br-942pr,,,,88500,,25546,BR-AM,Barcelos,tx,-0.97,-62.92,0.2455,,,,3,br-mcom,2026-12-28
+br-zv298,,,,88500,ZYS386,25547,BR-AM,Barreirinha,tx,-2.79,-57.07,0.367,,,,3,br-mcom,2026-12-28
+br-pw8r5,,,,88500,,25552,BR-AM,Boca do Acre,tx,-8.75,-67.4,0.5294,,,,3,br-mcom,2026-12-28
+br-y5hhq,,,,88500,,25553,BR-AM,Borba,tx,-4.39,-59.59,0.2455,,,,3,br-mcom,2026-12-28
+br-fxcv8,,,,88500,,25554,BR-AM,Caapiranga,tx,-3.33,-61.21,0.2455,,,,3,br-mcom,2026-12-28
+br-wqk3f,,,,88500,,25555,BR-AM,Canutama,tx,-6.53,-64.38,0.2612,,,,3,br-mcom,2026-12-28
+br-myb06,,,,88500,,25564,BR-AM,Envira,tx,-7.43,-70.02,0.7225,,,,3,br-mcom,2026-12-28
+br-ncx1p,,,,88500,,25566,BR-AM,Guajará,tx,-7.55,-72.58,0.3529,,,,3,br-mcom,2026-12-28
+br-mj0yj,,,,88500,,25568,BR-AM,Ipixuna,tx,-7.05,-71.69,0.3612,,,,3,br-mcom,2026-12-28
+br-eyqvq,,,,88500,,25573,BR-AM,Itamarati,tx,-6.42,-68.25,0.2612,,,,3,br-mcom,2026-12-28
+br-8e60y,,,,88500,,25575,BR-AM,Japurá,tx,-1.83,-66.6,0.2823,,,,3,br-mcom,2026-12-28
+br-04zmb,,,,88500,,25576,BR-AM,Juruá,tx,-3.48,-66.07,0.4696,,,,3,br-mcom,2026-12-28
+br-fzkrp,,,,88500,,25577,BR-AM,Jutaí,tx,-2.75,-66.77,0.2002,,,,3,br-mcom,2026-12-28
+br-bqs6x,,,,88500,,25595,BR-AM,Maraã,tx,-1.86,-65.58,0.5547,,,,3,br-mcom,2026-12-28
+br-6ght8,,,,88500,,25600,BR-AM,Novo Airão,tx,-2.62,-60.94,0.2662,,,,3,br-mcom,2026-12-28
+br-ehdpe,,,,88500,,25601,BR-AM,Novo Aripuanã,tx,-5.12,-60.38,0.3448,,,,3,br-mcom,2026-12-28
+br-wy7k1,,,,88500,,25605,BR-AM,Pauini,tx,-7.71,-66.98,0.1886,,,,3,br-mcom,2026-12-28
+br-kdbq7,,,,88500,,25609,BR-AM,Santa Isabel do Rio Negro,tx,-0.41,-65.02,0.4762,,,,3,br-mcom,2026-12-28
+br-y33h1,,,,88500,,25612,BR-AM,São Paulo de Olivença,tx,-3.38,-68.87,0.1724,,,,3,br-mcom,2026-12-28
+br-t8tzf,,,,88500,,25616,BR-AM,Tapauá,tx,-5.63,-63.18,0.2303,,,,3,br-mcom,2026-12-28
+br-z1s99,,,,88500,,25620,BR-AM,Uarini,tx,-2.99,-65.11,0.3612,,,,3,br-mcom,2026-12-28
+br-2c0ak,,,,88500,,25621,BR-AM,Urucará,tx,-2.54,-57.76,0.4067,,,,3,br-mcom,2026-12-28
+br-52g1d,,,,88500,,25622,BR-AM,Urucurituba,tx,-3.13,-58.16,0.2823,,,,3,br-mcom,2026-12-28
+br-09r0x,,,,88700,,25540,BR-AM,Amaturá,tx,-3.36,-68.2,0.3528,,,,3,br-mcom,2026-12-28
+br-4tfgf,,,,88700,,75504,BR-AM,Coari,,,,4.9085,,,,3,br-mcom,2026-12-28
+br-1k3tb,,,,88700,,25599,BR-AM,Nova Olinda do Norte,tx,-3.89,-59.09,0.4826,,,,3,br-mcom,2026-12-28
+br-5daew,,,,88700,,25614,BR-AM,Silves,tx,-2.84,-58.21,0.1411,,,,3,br-mcom,2026-12-28
+br-zpqa2,,,,88700,,25619,BR-AM,Tonantins,tx,-2.87,-67.8,0.4329,,,,3,br-mcom,2026-12-28
+br-647sc,,,,88900,,25541,BR-AM,Anamã,tx,-3.58,-61.4,0.3696,,,,3,br-mcom,2026-12-28
+br-jnabs,,,,89100,,75622,BR-AM,Apuí,,,,0.1444,,,,3,br-mcom,2026-12-28
+br-pt882,,,,89100,ZYS365,25545,BR-AM,Autazes,tx,-3.58,-59.13,8.0692,,,,3,br-mcom,2026-12-28
+br-5byt1,,,,89100,,75625,BR-AM,Barcelos,,,,0.2356,,,,3,br-mcom,2026-12-28
+br-mzpwn,,,,89100,,75630,BR-AM,Boca do Acre,,,,0.5725,,,,3,br-mcom,2026-12-28
+br-7tz7y,,,,89100,,73546,BR-AM,Careiro,,,,4.9372,,,,3,br-mcom,2026-12-28
+br-mp9mq,,,,89100,,80836,BR-AM,Careiro da Várzea,,,,0.3184,,,,3,br-mcom,2026-12-28
+br-z1q4g,,,,89100,,75640,BR-AM,Envira,,,,0.3705,,,,3,br-mcom,2026-12-28
+br-g5qd5,,,,89100,,75644,BR-AM,Ipixuna,,,,0.2611,,,,3,br-mcom,2026-12-28
+br-qp35g,,,,89100,,75647,BR-AM,Itamarati,,,,0.2019,,,,3,br-mcom,2026-12-28
+br-b64jm,,,,89100,,75649,BR-AM,Japurá,,,,0.2454,,,,3,br-mcom,2026-12-28
+br-cevmj,,,,89100,,75650,BR-AM,Juruá,,,,0.2611,,,,3,br-mcom,2026-12-28
+br-nv3et,,,,89100,,75651,BR-AM,Jutaí,,,,0.2454,,,,3,br-mcom,2026-12-28
+br-sry4d,,,,89100,,75656,BR-AM,Maraã,,,,0.2611,,,,3,br-mcom,2026-12-28
+br-pwqr6,,,,89100,,75660,BR-AM,Novo Airão,,,,0.1963,,,,3,br-mcom,2026-12-28
+br-xhe2n,,,,89100,,75661,BR-AM,Novo Aripuanã,,,,0.2286,,,,3,br-mcom,2026-12-28
+br-dsxp2,,,,89100,,75663,BR-AM,Pauini,,,,0.2089,,,,3,br-mcom,2026-12-28
+br-7mhvg,,,,89100,,75666,BR-AM,Santa Isabel do Rio Negro,,,,0.381,,,,3,br-mcom,2026-12-28
+br-8zkce,,,,89100,,75672,BR-AM,Tapauá,,,,0.2611,,,,3,br-mcom,2026-12-28
+br-w203b,,,,89100,,75675,BR-AM,Uarini,,,,0.2463,,,,3,br-mcom,2026-12-28
+br-fczwv,,,,89300,ZYS374,67835,BR-AM,Maués,,,,8.7372,,,,3,br-mcom,2026-12-28
+br-rgfw2,,,,89300,,75667,BR-AM,Santo Antônio do Içá,,,,0.1308,,,,3,br-mcom,2026-12-28
+br-2dkvs,,,,89500,,75619,BR-AM,Amaturá,,,,0.2285,,,,3,br-mcom,2026-12-28
+br-w4njb,,,,89500,,75620,BR-AM,Anamã,,,,0.2453,,,,3,br-mcom,2026-12-28
+br-795s4,,,,89500,ZYC270,83893,BR-AM,Barcelos,,,,0.2266,,,,3,br-mcom,2026-12-28
+br-awfq5,,,,89500,,75462,BR-AM,Barreirinha,,,,0.4139,,,,3,br-mcom,2026-12-28
+br-bac3m,,,,89500,ZYS387,68466,BR-AM,Borba,,,,0.2455,,,,3,br-mcom,2026-12-28
+br-a7660,,,,89500,ZYC272,25560,BR-AM,Coari,tx,-4.1,-63.15,0.296,,,,3,br-mcom,2026-12-28
+br-0tz1b,,,,89700,,75633,BR-AM,Canutama,,,,0.1436,,,,3,br-mcom,2026-12-28
+br-hjezn,,,,89700,ZYS349,25582,BR-AM,Manaus,tx,-3.09,-59.99,35.5157,,,,3,br-mcom,2026-12-28
+br-w90vz,,,,89700,,75573,BR-AM,São Sebastião do Uatumã,,,,0.3607,,,,3,br-mcom,2026-12-28
+br-ew04n,,,,89900,,75461,BR-AM,Autazes,,,,9.0292,,,,3,br-mcom,2026-12-28
+br-p7cyp,,,,89900,,75628,BR-AM,Beruri,,,,0.3184,,,,3,br-mcom,2026-12-28
+br-dnrxx,,,,89900,,75632,BR-AM,Caapiranga,,,,0.3523,,,,3,br-mcom,2026-12-28
+br-n1zb4,,,,89900,,25556,BR-AM,Carauari,tx,-4.88,-66.9,0.6566,,,,3,br-mcom,2026-12-28
+br-2r952,,,,89900,,75635,BR-AM,Careiro,,,,2.4808,,,,3,br-mcom,2026-12-28
+br-267hw,,,,89900,,77364,BR-AM,Envira,,,,0.4923,,,,3,br-mcom,2026-12-28
+br-28r5y,,,,89900,,75671,BR-AM,Silves,,,,0.1313,,,,3,br-mcom,2026-12-28
+br-xvprg,,,,89900,,75674,BR-AM,Tonantins,,,,0.2461,,,,3,br-mcom,2026-12-28
+br-t3an7,,,,90100,,75626,BR-AM,Barreirinha,,,,0.2609,,,,3,br-mcom,2026-12-28
+br-5g0yn,,,,90100,,75631,BR-AM,Borba,,,,0.2548,,,,3,br-mcom,2026-12-28
+br-10mcv,,,,90100,,25578,BR-AM,Lábrea,tx,-7.26,-64.8,0.2452,,,,3,br-mcom,2026-12-28
+br-0qp89,,,,90100,ZYC279,25579,BR-AM,Manacapuru,tx,-3.3,-60.61,296.6966,,,,3,br-mcom,2026-12-28
+br-ac03e,,,,90100,,25596,BR-AM,Maués,tx,-3.38,-57.72,0.2548,,,,3,br-mcom,2026-12-28
+br-n5nv7,,,,90100,,77381,BR-AM,Novo Airão,,,,2.5475,,,,3,br-mcom,2026-12-28
+br-xtc5n,,,,90300,,77345,BR-AM,Apuí,,,,0.0955,,,,3,br-mcom,2026-12-28
+br-tqyzg,,,,90300,,80835,BR-AM,Beruri,,,,0.2451,,,,3,br-mcom,2026-12-28
+br-0zrdg,,,,90300,,75637,BR-AM,Coari,,,,4.7766,,,,3,br-mcom,2026-12-28
+br-e8fxy,,,,90300,,75659,BR-AM,Nova Olinda do Norte,,,,0.39,,,,3,br-mcom,2026-12-28
+br-4fv9w,,,,90300,,75670,BR-AM,São Sebastião do Uatumã,,,,0.2609,,,,3,br-mcom,2026-12-28
+br-99hm1,,,,90700,,77346,BR-AM,Autazes,,,,0.246,,,,3,br-mcom,2026-12-28
+br-nqmnj,,,,90700,,77353,BR-AM,Caapiranga,,,,0.3981,,,,3,br-mcom,2026-12-28
+br-caenk,,,,90700,,75505,BR-AM,Fonte Boa,,,,0.1961,,,,3,br-mcom,2026-12-28
+br-gasnt,,,,90700,,75652,BR-AM,Lábrea,,,,0.3521,,,,3,br-mcom,2026-12-28
+br-d9ska,,,,90900,,25544,BR-AM,Atalaia do Norte,tx,-4.37,-70.19,0.3602,,,,3,br-mcom,2026-12-28
+br-x92bd,,,,90900,,75634,BR-AM,Carauari,,,,4.9192,,,,3,br-mcom,2026-12-28
+br-pscxc,,,,90900,,25562,BR-AM,Codajás,tx,-3.84,-62.06,2.0699,,,,3,br-mcom,2026-12-28
+br-kfrht,,,,90900,,25567,BR-AM,Humaitá,tx,-7.51,-63.02,4.0994,,,,3,br-mcom,2026-12-28
+br-428ca,,,,90900,,25598,BR-AM,Nhamundá,tx,-2.19,-56.71,0.4919,,,,3,br-mcom,2026-12-28
+br-ph2dj,,,,90900,,75676,BR-AM,Urucará,,,,0.245,,,,3,br-mcom,2026-12-28
+br-14n35,,,,91100,,75468,BR-AM,Alvarães,,,,0.2459,,,,3,br-mcom,2026-12-28
+br-d2r1j,,,,91100,,77347,BR-AM,Barcelos,,,,0.3184,,,,3,br-mcom,2026-12-28
+br-hm3kq,,,,91100,,25581,BR-AM,Manaquiri,tx,-3.43,-60.46,0.1696,,,,3,br-mcom,2026-12-28
+br-r7c5p,,,,91100,ZYS383,68073,BR-AM,Manicoré,,,,1.0593,,,,3,br-mcom,2026-12-28
+br-8bnjm,,,,91100,,77390,BR-AM,Santo Antônio do Içá,,,,0.1633,,,,3,br-mcom,2026-12-28
+br-1p30g,,,,91300,ZYC271,82777,BR-AM,Coari,,,,0.2411,,,,3,br-mcom,2026-12-28
+br-zp1e3,,,,91300,,80632,BR-AM,Eirunepé,,,,0.2459,,,,3,br-mcom,2026-12-28
+br-w9dzp,,,,91300,,75641,BR-AM,Fonte Boa,,,,1.5922,,,,3,br-mcom,2026-12-28
+br-mv7pw,,,,91300,,75524,BR-AM,Itapiranga,,,,0.2543,,,,3,br-mcom,2026-12-28
+br-7c9rz,,,,91300,,79584,BR-AM,Presidente Figueiredo,,,,0.1612,,,,3,br-mcom,2026-12-28
+br-2trhq,,,,91500,,75623,BR-AM,Atalaia do Norte,,,,0.2449,,,,3,br-mcom,2026-12-28
+br-c42he,,,,91500,ZYC264,66272,BR-AM,Boca do Acre,,,,0.3292,,,,3,br-mcom,2026-12-28
+br-fnfaw,,,,91500,,75638,BR-AM,Codajás,,,,0.3266,,,,3,br-mcom,2026-12-28
+br-yzreb,,,,91500,,75643,BR-AM,Humaitá,,,,4.7766,,,,3,br-mcom,2026-12-28
+br-djcfs,,,,91500,ZYS341,25569,BR-AM,Iranduba,tx,-3.17,-60.09,57.4487,,,,3,br-mcom,2026-12-28
+br-5j11w,,,,91500,,77373,BR-AM,Lábrea,,,,0.3184,,,,3,br-mcom,2026-12-28
+br-614r1,,,,91500,ZYS372,68076,BR-AM,Maués,,,,7.119,,,,3,br-mcom,2026-12-28
+br-jbrnn,,,,91700,ZYC277,25539,BR-AM,Alvarães,tx,-3.21,-64.81,0.296,,,,3,br-mcom,2026-12-28
+br-v81aq,,,,91700,,76759,BR-AM,Carauari,,,,4.7766,,,,3,br-mcom,2026-12-28
+br-ydp2h,,,,91700,,75639,BR-AM,Eirunepé,,,,0.5623,,,,3,br-mcom,2026-12-28
+br-82y02,,,,91700,,75642,BR-AM,Guajará,,,,0.2606,,,,3,br-mcom,2026-12-28
+br-9938z,,,,91700,,75513,BR-AM,Itacoatiara,,,,12.9518,,,,3,br-mcom,2026-12-28
+br-e48yn,,,,91700,,75654,BR-AM,Manaquiri,,,,0.2681,,,,3,br-mcom,2026-12-28
+br-szztd,,,,91900,,75469,BR-AM,Anori,,,,0.2448,,,,3,br-mcom,2026-12-28
+br-yt5zf,,,,91900,,79553,BR-AM,Careiro,,,,0.8094,,,,3,br-mcom,2026-12-28
+br-wz8jg,,,,91900,,79582,BR-AM,Novo Airão,,,,0.3242,,,,3,br-mcom,2026-12-28
+br-npfaa,,,,91900,,75569,BR-AM,Parintins,,,,7.7711,,,,3,br-mcom,2026-12-28
+br-xrv95,,,,92100,,76760,BR-AM,Fonte Boa,,,,0.6698,,,,3,br-mcom,2026-12-28
+br-3m09b,,,,92100,,75657,BR-AM,Maués,,,,0.2707,,,,3,br-mcom,2026-12-28
+br-4xrsj,,,,92100,,75570,BR-AM,Presidente Figueiredo,,,,0.1638,,,,3,br-mcom,2026-12-28
+br-f3e83,,,,92300,,77362,BR-AM,Codajás,,,,0.2678,,,,3,br-mcom,2026-12-28
+br-6rgn1,,,,92300,ZYC273,79555,BR-AM,Itacoatiara,,,,4.5108,,,,3,br-mcom,2026-12-28
+br-cdq68,,,,92300,ZYS385,60564,BR-AM,Manaus,tx,-3.1,-60.02,30.6902,,,,3,br-mcom,2026-12-28
+br-4hhvy,,,,92300,,75596,BR-AM,Tabatinga,,,,0.2448,,,,3,br-mcom,2026-12-28
+br-55na7,,,,92300,,75574,BR-AM,Tefé,,,,8.1592,,,,3,br-mcom,2026-12-28
+br-g77wr,,,,92300,,77401,BR-AM,Urucará,,,,0.3184,,,,3,br-mcom,2026-12-28
+br-r6zv3,,,,92500,,75621,BR-AM,Anori,,,,0.5543,,,,3,br-mcom,2026-12-28
+br-akq4t,,,,92700,,75624,BR-AM,Autazes,,,,0.3184,,,,3,br-mcom,2026-12-28
+br-f67cd,,,,92700,,77351,BR-AM,Boca do Acre,,,,0.3184,,,,3,br-mcom,2026-12-28
+br-8ac6j,,,,92700,,77356,BR-AM,Careiro,,,,4.0783,,,,3,br-mcom,2026-12-28
+br-9bn0h,,,,92700,,77377,BR-AM,Manicoré,,,,4.7766,,,,3,br-mcom,2026-12-28
+br-t9brs,,,,92700,,75658,BR-AM,Nhamundá,,,,0.4913,,,,3,br-mcom,2026-12-28
+br-whbr9,,,,92700,,75571,BR-AM,Rio Preto da Eva,,,,2.5475,,,,3,br-mcom,2026-12-28
+br-8tsmf,,,,92900,,75618,BR-AM,Alvarães,,,,0.7187,,,,3,br-mcom,2026-12-28
+br-2je5e,,,,92900,,75648,BR-AM,Itapiranga,,,,0.5525,,,,3,br-mcom,2026-12-28
+br-cr764,,,,92900,ZYS363,25602,BR-AM,Parintins,tx,-2.65,-56.73,1.6331,,,,3,br-mcom,2026-12-28
+br-7ymcv,,,,92900,,75664,BR-AM,Presidente Figueiredo,,,,2.5475,,,,3,br-mcom,2026-12-28
+br-5wjts,,,,93100,,77369,BR-AM,Itacoatiara,,,,3.9339,,,,3,br-mcom,2026-12-28
+br-9cra9,,,,93100,ZYC253,25583,BR-AM,Manaus,tx,-3.13,-60.04,,,,,3,br-mcom,2026-12-28
+br-twvkt,,,,93100,,75827,BR-AM,Tabatinga,,,,0.2866,,,,3,br-mcom,2026-12-28
+br-f6670,,,,93300,,77363,BR-AM,Eirunepé,,,,0.4777,,,,3,br-mcom,2026-12-28
+br-ghwp0,,,,93300,ZYS380,60559,BR-AM,Humaitá,tx,-7.51,-63.03,4.5843,,,,3,br-mcom,2026-12-28
+br-gyfbw,,,,93300,,75665,BR-AM,Rio Preto da Eva,,,,3.2612,,,,3,br-mcom,2026-12-28
+br-fqr1m,,,,93700,,77348,BR-AM,Barcelos,,,,0.3184,,,,3,br-mcom,2026-12-28
+br-ygmg4,,,,93700,ZYS366,60565,BR-AM,Manaus,tx,-3.1,-60.02,11.6037,,,,3,br-mcom,2026-12-28
+br-ebj0z,,,,93900,,77349,BR-AM,Benjamin Constant,,,,4.7766,,,,3,br-mcom,2026-12-28
+br-hbdgb,,,,93900,,77370,BR-AM,Itacoatiara,,,,0.3053,,,,3,br-mcom,2026-12-28
+br-8tfzw,,,,93900,,75662,BR-AM,Parintins,,,,0.6678,,,,3,br-mcom,2026-12-28
+br-mkxdc,,,,93900,ZYS367,60570,BR-AM,Tefé,tx,-3.37,-64.72,14.9631,,,,3,br-mcom,2026-12-28
+br-qwdqy,,,,94300,ZYC257,25584,BR-AM,Manaus,tx,-3.11,-60.04,25.56,,,,3,br-mcom,2026-12-28
+br-waaev,,,,94500,ZYC250,25570,BR-AM,Itacoatiara,tx,-3.15,-58.87,,,,,3,br-mcom,2026-12-28
+br-5x8ya,,,,94700,,77355,BR-AM,Careiro,,,,4.7766,,,,3,br-mcom,2026-12-28
+br-dd0cj,,,,94700,,75572,BR-AM,São Gabriel da Cachoeira,,,,7.3302,,,,3,br-mcom,2026-12-28
+br-mf11t,,,,94900,,77398,BR-AM,Tefé,,,,7.7711,,,,3,br-mcom,2026-12-28
+br-dcr42,,,,95100,ZYC256,25585,BR-AM,Manaus,tx,-3.11,-60.04,15.3373,,,,3,br-mcom,2026-12-28
+br-jepv7,,,,95300,ZYC254,25571,BR-AM,Itacoatiara,tx,-3.13,-58.45,,,,,3,br-mcom,2026-12-28
+br-59mve,,,,95300,,77399,BR-AM,Tefé,,,,1.6788,,,,3,br-mcom,2026-12-28
+br-k6dez,,,,95700,ZYS370,60566,BR-AM,Manaus,tx,-3.1,-60.02,5.7596,,,,3,br-mcom,2026-12-28
+br-emqhg,,,,95900,,75646,BR-AM,Itacoatiara,,,,30.7972,,,,3,br-mcom,2026-12-28
+br-gy582,,,,95900,,77375,BR-AM,Manacapuru,,,,3.8213,,,,3,br-mcom,2026-12-28
+br-barnb,,,,95900,,75673,BR-AM,Tefé,,,,26.0561,,,,3,br-mcom,2026-12-28
+br-522eh,,,,96100,,77365,BR-AM,Humaitá,,,,4.7766,,,,3,br-mcom,2026-12-28
+br-rbsy2,,,,96100,,25594,BR-AM,Manicoré,tx,-5.81,-61.3,0.6986,,,,3,br-mcom,2026-12-28
+br-6h03b,,,,96100,,77391,BR-AM,São Gabriel da Cachoeira,,,,5.0364,,,,3,br-mcom,2026-12-28
+br-9gmte,,,,96100,ZYS379,53818,BR-AM,Tabatinga,tx,-4.25,-69.94,30.4649,,,,3,br-mcom,2026-12-28
+br-zm1he,,,,96300,,75636,BR-AM,Careiro da Várzea,,,,0.2441,,,,3,br-mcom,2026-12-28
+br-ggmpm,,,,96300,ZYS368,60561,BR-AM,Manacapuru,tx,-3.29,-60.62,2.2864,,,,3,br-mcom,2026-12-28
+br-gbwc8,,,,96500,,77366,BR-AM,Humaitá,,,,0.6983,,,,3,br-mcom,2026-12-28
+br-dykxa,,,,96500,,77400,BR-AM,Tefé,,,,0.6651,,,,3,br-mcom,2026-12-28
+br-qq325,,,,96700,,75655,BR-AM,Manicoré,,,,4.0663,,,,3,br-mcom,2026-12-28
+br-ygtsh,,,,96700,,77383,BR-AM,Parintins,,,,25.6643,,,,3,br-mcom,2026-12-28
+br-1xj3s,,,,96900,ZYC246,25586,BR-AM,Manaus,tx,-3.08,-59.98,17.6133,,,,3,br-mcom,2026-12-28
+br-4ezw0,,,,96900,,77392,BR-AM,São Gabriel da Cachoeira,,,,0.6646,,,,3,br-mcom,2026-12-28
+br-xk5va,,,,96900,,77403,BR-AM,Urucurituba,,,,0.233,,,,3,br-mcom,2026-12-28
+br-gezyg,,,,97100,,77367,BR-AM,Humaitá,,,,4.7166,,,,3,br-mcom,2026-12-28
+br-ax37s,,,,97100,,77385,BR-AM,Parintins,,,,3.8026,,,,3,br-mcom,2026-12-28
+br-wvsvz,,,,97300,ZYS375,60562,BR-AM,Manacapuru,tx,-3.29,-60.62,269.8485,,,,3,br-mcom,2026-12-28
+br-qay8w,,,,97500,,77384,BR-AM,Parintins,,,,0.5587,,,,3,br-mcom,2026-12-28
+br-mw4e5,,,,97700,ZYS384,53868,BR-AM,Manaus,tx,-3.1,-60.02,15.4282,,,,3,br-mcom,2026-12-28
+br-1a4n7,,,,97700,,77402,BR-AM,Urucurituba,,,,0.2388,,,,3,br-mcom,2026-12-28
+br-6w37c,,,,97900,ZYS377,25548,BR-AM,Benjamin Constant,tx,-4.38,-70.03,5.703,,,,3,br-mcom,2026-12-28
+br-e9hq2,,,,97900,ZYC255,25597,BR-AM,Maués,tx,-3.35,-57.7,0.39,,,,3,br-mcom,2026-12-28
+br-ay353,,,,98100,,77371,BR-AM,Itacoatiara,,,,1.7311,,,,3,br-mcom,2026-12-28
+br-swk2e,,,,98100,,75525,BR-AM,Manacapuru,,,,4.7766,,,,3,br-mcom,2026-12-28
+br-ndhwg,,,,98100,ZYC281,25606,BR-AM,Presidente Figueiredo,tx,-2.03,-60.05,0.293,,,,3,br-mcom,2026-12-28
+br-xq49b,,,,98300,ZYS371,66118,BR-AM,Manaus,,,,15.3607,,,,3,br-mcom,2026-12-28
+br-148ta,,,,98700,,75645,BR-AM,Iranduba,,,,17.4101,,,,3,br-mcom,2026-12-28
+br-rrn9d,,,,98700,ZYS347,rc48536,BR-AM,Itapiranga,tx,-2.75,-58.02,0.025,,,,3,br-mcom,2026-12-28
+br-wad92,,,,98900,,75653,BR-AM,Manacapuru,,,,0.6305,,,,3,br-mcom,2026-12-28
+br-c91mk,,,,98900,,77388,BR-AM,Rio Preto da Eva,,,,0.7496,,,,3,br-mcom,2026-12-28
+br-grqv2,,,,98900,,77394,BR-AM,Silves,,,,0.1115,,,,3,br-mcom,2026-12-28
+br-364cd,,,,99300,ZYC245,25587,BR-AM,Manaus,tx,-3.1,-60.02,12.9906,,,,3,br-mcom,2026-12-28
+br-egkc6,,,,99500,,77372,BR-AM,Itacoatiara,,,,0.4939,,,,3,br-mcom,2026-12-28
+br-phjvc,,,,99900,ZYS376,54208,BR-AM,Manaus,tx,-3.1,-60.02,23.988,,,,3,br-mcom,2026-12-28
+br-1w05q,,,,99900,,77379,BR-AM,Maués,,,,0.3235,,,,3,br-mcom,2026-12-28
+br-k6fde,,,,100100,ZYC252,25603,BR-AM,Parintins,tx,-2.61,-56.73,10.8039,,,,3,br-mcom,2026-12-28
+br-91d5x,,,,100300,,79580,BR-AM,Manaquiri,,,,0.4124,,,,3,br-mcom,2026-12-28
+br-f3cae,,,,100700,ZYC248,25588,BR-AM,Manaus,tx,-3.11,-60.01,104.5165,,,,3,br-mcom,2026-12-28
+br-evs0j,,,,100700,,77378,BR-AM,Maués,,,,0.2433,,,,3,br-mcom,2026-12-28
+br-y08s4,,,,100700,ZYS369,60569,BR-AM,Parintins,tx,-2.64,-56.76,16.8768,,,,3,br-mcom,2026-12-28
+br-mbsm1,,,,100900,,79576,BR-AM,Eirunepé,,,,0.7229,,,,3,br-mcom,2026-12-28
+br-8d871,,,,100900,,79577,BR-AM,Itapiranga,,,,0.4823,,,,3,br-mcom,2026-12-28
+br-ztyxz,,,,101100,ZYS389,80828,BR-AM,Iranduba,,,,39.9945,,,,3,br-mcom,2026-12-28
+br-tnxy9,,,,101300,,77396,BR-AM,Tabatinga,,,,0.3772,,,,3,br-mcom,2026-12-28
+br-5c3wn,,,,101500,ZYC249,25589,BR-AM,Manaus,tx,-3.09,-59.99,7.2585,,,,3,br-mcom,2026-12-28
+br-9zc1r,,,,101500,,77387,BR-AM,Presidente Figueiredo,,,,0.7595,,,,3,br-mcom,2026-12-28
+br-hzvma,,,,101700,ZYC247,25618,BR-AM,Tefé,tx,-3.35,-64.71,1.1951,,,,3,br-mcom,2026-12-28
+br-p0fgw,,,,101900,ZYC269,80850,BR-AM,Careiro da Várzea,,,,0.2545,,,,3,br-mcom,2026-12-28
+br-3fkxc,,,,102300,,77368,BR-AM,Iranduba,,,,3.3436,,,,3,br-mcom,2026-12-28
+br-pbfpy,,,,102300,,77386,BR-AM,Presidente Figueiredo,,,,1.5922,,,,3,br-mcom,2026-12-28
+br-6w3k3,,,,102500,,77374,BR-AM,Manacapuru,,,,1.5002,,,,3,br-mcom,2026-12-28
+br-t0ent,,,,102500,,79585,BR-AM,Rio Preto da Eva,,,,0.7994,,,,3,br-mcom,2026-12-28
+br-zt1n3,,,,102500,,77397,BR-AM,Tabatinga,,,,0.2437,,,,3,br-mcom,2026-12-28
+br-r0prv,,,,103300,ZYS354,25557,BR-AM,Careiro,tx,-3.82,-60.36,22.6829,,,,3,br-mcom,2026-12-28
+br-q29gv,,,,103500,ZYS373,60567,BR-AM,Manaus,tx,-3.1,-60.02,14.0726,,,,3,br-mcom,2026-12-28
+br-r4tyt,,,,103700,,77395,BR-AM,Tabatinga,,,,0.3184,,,,3,br-mcom,2026-12-28
+br-ybmkg,,,,104100,ZYC251,25591,BR-AM,Manaus,tx,-3.13,-60.04,,,,,3,br-mcom,2026-12-28
+br-2cz6e,,,,104900,ZYS352,rc1322006,BR-AM,Anori,tx,-3.75,-61.66,0.025,,,,3,br-mcom,2026-12-28
+br-tqr50,,,,104900,ZYC265,rc3662704,BR-AM,Atalaia do Norte,tx,-4.37,-70.19,0.025,,,,3,br-mcom,2026-12-28
+br-gscb5,,,,104900,ZYC262,rc46093,BR-AM,Benjamin Constant,tx,-4.36,-70.03,0.025,,,,3,br-mcom,2026-12-28
+br-4zpsv,,,,104900,ZYS342,rc46097,BR-AM,Carauari,tx,-4.87,-66.89,0.025,,,,3,br-mcom,2026-12-28
+br-ce9mh,,,,104900,ZYS355,rc1717176,BR-AM,Carauari,tx,-4.91,-66.91,0.025,,,,3,br-mcom,2026-12-28
+br-ya3w1,,,,104900,ZYS351,rc1244616,BR-AM,Codajás,tx,-3.84,-62.06,0.025,,,,3,br-mcom,2026-12-28
+br-0g8wj,,,,104900,ZYC276,rc46099,BR-AM,Eirunepé,tx,-6.66,-69.88,0.025,,,,3,br-mcom,2026-12-28
+br-x9yya,,,,104900,ZYS350,rc1236452,BR-AM,Humaitá,tx,-7.51,-63.03,0.025,,,,3,br-mcom,2026-12-28
+br-vzhg4,,,,104900,ZYC275,rc46100,BR-AM,Itacoatiara,tx,-3.13,-58.43,0.025,,,,3,br-mcom,2026-12-28
+br-cvd3s,,,,104900,ZYC266,rc46103,BR-AM,Manacapuru,tx,-3.3,-60.62,0.025,,,,3,br-mcom,2026-12-28
+br-vzhg4,,,,104900,ZYC275,rc3671321,BR-AM,Manicoré,tx,-7.93,-61.56,0.025,,,,3,br-mcom,2026-12-28
+br-j8jhz,,,,104900,ZYS348,rc48537,BR-AM,Nhamundá,tx,-2.19,-56.71,0.025,,,,3,br-mcom,2026-12-28
+br-7ggy9,,,,104900,ZYC280,rc46112,BR-AM,Silves,tx,-2.84,-58.21,0.025,,,,3,br-mcom,2026-12-28
+br-tqr50,,,,104900,ZYC265,rc46111,BR-AM,São Gabriel da Cachoeira,tx,-0.13,-67.09,0.025,,,,3,br-mcom,2026-12-28
+br-cvd3s,,,,104900,ZYC266,rc3663155,BR-AM,Tabatinga,tx,-4.04,-69.53,0.025,,,,3,br-mcom,2026-12-28
+br-jbfav,,,,105100,,77357,BR-AM,Careiro da Várzea,,,,65.8293,,,,3,br-mcom,2026-12-28
+br-fm1jf,,,,105300,,77361,BR-AM,Coari,,,,4.7766,,,,3,br-mcom,2026-12-28
+br-9eq82,,,,105500,ZYS378,66014,BR-AM,Manaus,tx,-3.1,-60.02,15.7471,,,,3,br-mcom,2026-12-28
+br-fw3js,,,,106100,,77360,BR-AM,Coari,,,,0.8134,,,,3,br-mcom,2026-12-28
+br-5mzaq,,,,106100,,77389,BR-AM,Rio Preto da Eva,,,,1.5922,,,,3,br-mcom,2026-12-28
+br-pyz7k,,,,106300,,75512,BR-AM,Iranduba,,,,0.1643,,,,3,br-mcom,2026-12-28
+br-v3c1c,,,,106500,,75486,BR-AM,Benjamin Constant,,,,0.6087,,,,3,br-mcom,2026-12-28
+br-29r4e,,,,106900,,77359,BR-AM,Coari,,,,3.4297,,,,3,br-mcom,2026-12-28
+br-dsavw,,,,106900,ZYS382,25592,BR-AM,Manaus,tx,-3.1,-60.02,17.726,,,,3,br-mcom,2026-12-28
+br-feyry,,,,107100,,75627,BR-AM,Benjamin Constant,,,,8.0674,,,,3,br-mcom,2026-12-28
+br-zr2xe,,,,107300,,75629,BR-AM,Boa Vista do Ramos,,,,0.1583,,,,3,br-mcom,2026-12-28
+br-npbqq,,,,107700,,77352,BR-AM,Borba,,,,0.3627,,,,3,br-mcom,2026-12-28
+br-ch0eq,,,,107700,,77376,BR-AM,Manacapuru,,,,4.8381,,,,3,br-mcom,2026-12-28
+br-2eydn,,,,107900,,77350,BR-AM,Beruri,,,,0.3004,,,,3,br-mcom,2026-12-28
+br-ww2bd,,,,107900,,75487,BR-AM,Boa Vista do Ramos,,,,0.2188,,,,3,br-mcom,2026-12-28
+br-3x5r9,,,,107900,,77354,BR-AM,Carauari,,,,0.7233,,,,3,br-mcom,2026-12-28
+br-s0vb0,,,,107900,,77358,BR-AM,Coari,,,,0.59,,,,3,br-mcom,2026-12-28
+br-eej7q,,,,107900,ZYS361,25593,BR-AM,Manaus,tx,-3.1,-59.98,8.3053,,,,3,br-mcom,2026-12-28

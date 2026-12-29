@@ -1,0 +1,15 @@
+code: BE
+name: Belgium
+rds: yes
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: major
+fm_as_of: 2026-12-28
+fm_basis: Flanders: the regulator's lists of VRT, national, network and all recognised local private radio with town and frequency; codes from the broadcasters' RadioDNS files (VRT) and RadioDNS name records with our own list of names; the French-speaking part: RTBF and the big private networks from RadioDNS name records with our own list of names, independent stations from the regulator's 2019 plan; BRF from transmitter tables
+am_level: none
+dab_level: some
+dab_as_of: 2026-12-28
+dab_basis: Only VRT's ensemble, from its RadioDNS file
+notes: Missing: PI codes of the local stations (neither regulator publishes them), changes in the French Community since 2019, DAB of RTBF and the private networks (their files need a key).

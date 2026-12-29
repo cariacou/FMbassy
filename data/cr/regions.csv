@@ -1,0 +1,8 @@
+code,name,name_latin,neighbours,anchors
+CR-A,Alajuela,,CR-G CR-H CR-P CR-SJ NI-RI NI-SJ,"10.02,-84.21 10.95,-85.14 10.33,-84.43 9.95,-84.51"
+CR-C,Cartago,,CR-L CR-SJ,"9.84,-83.87"
+CR-G,Guanacaste,,CR-A CR-P NI-RI,"10.64,-85.44 10.43,-85.10 10.15,-85.45 10.30,-85.84"
+CR-H,Heredia,,CR-A CR-L CR-SJ NI-SJ,"9.99,-84.13"
+CR-L,Limón,,CR-C CR-H CR-P CR-SJ NI-AS NI-SJ PA-1,"9.99,-83.04 10.22,-83.78 10.10,-83.51"
+CR-P,Puntarenas,,CR-A CR-G CR-L CR-SJ PA-1 PA-4,"9.98,-84.84 9.17,-83.33 9.43,-84.16 8.64,-82.95"
+CR-SJ,San José,,CR-A CR-C CR-H CR-L CR-P,"9.93,-84.08 9.37,-83.70 9.83,-84.29"

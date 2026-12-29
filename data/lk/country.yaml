@@ -1,0 +1,19 @@
+code: LK
+name: Sri Lanka
+rds: partial
+fm_total: 306
+fm_total_unit: transmitters
+fm_total_year: 2022
+fm_total_kind: official
+fm_total_source: http://www.trc.gov.lk/content/files/spectrum/Re-UseOfFrequenciesinFMBroadcasting.pdf
+fm_total_note: Entries of the regulator's list of FM frequencies in use, counted there, public and private stations; reserved ones left out. The file is of December 2022
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: TRCSL, Re-use of frequencies in FM broadcasting
+am_level: none
+dab_level: none
+notes: The regulator's list of FM transmitters by frequency (undated; its power is the transmitter's, not ERP).

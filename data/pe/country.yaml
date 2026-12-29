@@ -1,0 +1,21 @@
+code: PE
+name: Peru
+rds: partial
+fm_total: 5484
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://cdn.www.gob.pe/uploads/document/file/1021243/344298-autorizadas_sonora_23dic2026.pdf?v=1798058055
+fm_total_note: FM entries of the ministry's register of 23 December 2026, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 10
+fm_level: national
+fm_as_of: 2026-12-28
+fm_basis: MTC register joined with the stations' own pages and Radio-Browser
+am_level: national
+am_as_of: 2026-12-28
+am_basis: MTC register joined with the stations' own pages and Radio-Browser
+dab_level: none
+notes: The ministry's register (23 December 2026) has frequencies and places but no station names; only stations named by themselves or by Radio-Browser on a licensed frequency are here.

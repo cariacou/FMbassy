@@ -1,0 +1,21 @@
+code: TN
+name: Tunisia
+rds: partial
+fm_total: 251
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.telediffusion.net.tn/radios_fm.html
+fm_total_note: FM entries of the national transmitter operator's lists, counted there: public and private stations; one with a transmitter of its own would be missing
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: Office National de la Télédiffusion, list per station
+am_level: complete
+am_as_of: 2026-12-28
+am_basis: Office National de la Télédiffusion
+dab_level: none
+notes: The transmitter company's list of every station and site. Coordinates are those of the governorate's seat, not of the mast.

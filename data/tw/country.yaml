@@ -1,0 +1,21 @@
+code: TW
+name: Taiwan
+rds: partial
+fm_total: 292
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://data.gov.tw/dataset/29232
+fm_total_note: FM entries of the regulator's file, counted there
+fm_low_khz: 88000
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: Every frequency of the regulator's file of 2026-12-18, with the transmitter sites of its FM and AM station files
+am_level: complete
+am_as_of: 2026-12-28
+am_basis: The same file
+dab_level: n/a
+notes: RDS is not settled: no source found says which stations send it.

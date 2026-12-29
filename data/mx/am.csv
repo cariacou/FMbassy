@@ -1,0 +1,357 @@
+station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+mx-4e0nf,540,XEWF,FER036206CO-104887,MX-MOR,Cuernavaca,town,18.96,-99.24,,,,,3,mx-crt,2026-12-28
+mx-dawax,540,XEHS,FER035486CO-105086,MX-SIN,Los Mochis,town,25.79,-109.00,,,,,3,mx-crt,2026-12-28
+mx-n5qq8,540,XETX,FER036721CO-520597,MX-CHH,Nuevo Casas Grandes,town,30.42,-107.91,,,,,3,mx-crt,2026-12-28
+mx-2syw5,540,XEWA,FER033104CO-105342,MX-SLP,Soledad de Graciano Sánchez,town,22.19,-100.94,,,,,3,mx-crt,2026-12-28
+mx-0cg7q,540,XESURF,FER033886CO-104723,MX-BCN,Tijuana,town,32.50,-117.00,,,,,3,mx-crt,2026-12-28
+mx-3f6hh,550,XEPL,FER034326CO-519471,MX-CHH,Ciudad Cuauhtémoc,town,28.41,-106.87,,,,,3,mx-crt,2026-12-28
+mx-6j8cq,550,XEGNAY,FER085941CO-105158,MX-NAY,Tepic,town,21.51,-104.89,,,,,3,mx-crt,2026-12-28
+mx-0hqgv,560,XECSAX,FER102978CO-517505,MX-ROO,Chetumal,town,18.52,-88.30,,,,,3,mx-crt,2026-12-28
+mx-ph0ss,560,XEMZA,FER041864CO-105183,MX-JAL,Cihuatlán,town,19.24,-104.57,,,,,3,mx-crt,2026-12-28
+mx-xp1wx,560,XEGIK,FER034736CO-104946,MX-COA,Ciudad Frontera,town,26.93,-101.45,,,,,3,mx-crt,2026-12-28
+mx-df3m3,560,XEOC,FER043024CO-105474,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-x6cda,560,XESRD,FER050334CO-107334,MX-DUR,Santiago Papasquiaro,town,24.97,-105.71,,,,,3,mx-crt,2026-12-28
+mx-nx2m9,570,XEBJB,FER034716CO-520703,MX-NLE,Apodaca,town,25.78,-100.19,,,,,3,mx-crt,2026-12-28
+mx-jn4k4,570,XECSAY,FER102768CO-512321,MX-MIC,Morelia,town,19.65,-101.25,,,,,3,mx-crt,2026-12-28
+mx-zzp5c,570,XELQ,FER037101CO-105305,MX-MIC,Morelia,town,19.65,-101.25,,,,,3,mx-crt,2026-12-28
+mx-aara5,570,XEOA,FER035436CO-105094,MX-OAX,Oaxaca de Juárez,town,17.06,-96.73,,,,,3,mx-crt,2026-12-28
+mx-bc42h,570,XETD,FER043203CO-105386,MX-NAY,Tecuala,town,22.40,-105.46,,,,,3,mx-crt,2026-12-28
+mx-q5mgf,570,XEVJP,FER035171CO-105139,MX-PUE,Xicotepec de Juárez,town,20.28,-97.96,,,,,3,mx-crt,2026-12-28
+mx-wpexc,580,XEYI,FER041206CO-107323,MX-ROO,Cancún,town,21.17,-86.85,,,,,3,mx-crt,2026-12-28
+mx-db3yr,580,XEFI,FER034336CO-105418,MX-CHH,Chihuahua,town,28.64,-106.09,,,,,3,mx-crt,2026-12-28
+mx-jxdgt,580,XELRDA,FER093684CO-512598,MX-COA,Piedras Negra,,,,,,,,3,mx-crt,2026-12-28
+mx-x9sns,580,XEAV,FER036496CO-520539,MX-JAL,San Pedro Tlaquepaque,town,20.64,-103.29,,,,,3,mx-crt,2026-12-28
+mx-xff4r,590,XEPH,FER034351CO-104365,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-qkb6s,590,XEGTO,FER047438CO-104610,MX-GUA,Guanajuato,town,21.02,-101.26,,,,,3,mx-crt,2026-12-28
+mx-b1e2q,590,XEFD,FER034176CO-105444,MX-TAM,Río Bravo,town,25.84,-98.04,,,,,3,mx-crt,2026-12-28
+mx-d9fd7,600,XEBB,FER041226CO-520539,MX-GRO,Acapulco,town,16.85,-99.91,,,,,3,mx-crt,2026-12-28
+mx-1wymj,600,XEHW,FER037051CO-520898,MX-SIN,Chametla,town,22.88,-105.96,,,,,3,mx-crt,2026-12-28
+mx-znx6s,600,XEZ,FER041766CO-104651,MX-YUC,Merida,town,20.97,-89.62,,,,,3,mx-crt,2026-12-28
+mx-xrymq,600,XEOCH,FER037558CO-105186,MX-CHP,Ocosingo,town,16.91,-92.09,,,,,3,mx-crt,2026-12-28
+mx-j7fa0,610,XECCBS,FER101949CO-105898,MX-ZAC,Fresnillo,town,23.23,-102.97,,,,,3,mx-crt,2026-12-28
+mx-j7fa0,610,XECCBS,FER101949CO-105898,MX-ZAC,Guadalupe,town,22.75,-102.52,,,,,3,mx-crt,2026-12-28
+mx-pqfhc,610,XEGS,FER043869CO-107327,MX-SIN,Guasave,town,25.57,-108.47,,,,,3,mx-crt,2026-12-28
+mx-j7fa0,610,XECCBS,FER101949CO-105898,MX-ZAC,Jerez de García Salinas,town,22.65,-102.99,,,,,3,mx-crt,2026-12-28
+mx-j7fa0,610,XECCBS,FER101949CO-105898,MX-ZAC,Río Grande,town,23.83,-103.03,,,,,3,mx-crt,2026-12-28
+mx-41ps2,610,XESORN,FER093760CO-104925,MX-COA,Saltillo,town,25.20,-101.13,,,,,3,mx-crt,2026-12-28
+mx-cwd3c,610,XEUF,FER036301CO-105194,MX-MIC,Uruapan,town,19.42,-102.06,,,,,3,mx-crt,2026-12-28
+mx-msnmr,610,XEUM,FER042616CO-105314,MX-YUC,Valladolid,town,20.69,-88.20,,,,,3,mx-crt,2026-12-28
+mx-j7fa0,610,XECCBS,FER101949CO-105898,MX-ZAC,Valparaíso,town,22.77,-103.57,,,,,3,mx-crt,2026-12-28
+mx-j7fa0,610,XECCBS,FER101949CO-105898,MX-ZAC,Villa de Cos,town,23.29,-102.35,,,,,3,mx-crt,2026-12-28
+mx-j7fa0,610,XECCBS,FER101949CO-105898,MX-ZAC,Zacatecas,town,22.77,-102.58,,,,,3,mx-crt,2026-12-28
+mx-y9p9m,620,XESS,FER042624CO-104697,MX-BCN,Puerto Nuevo,town,32.24,-116.93,,,,,3,mx-crt,2026-12-28
+mx-28wnc,620,XEGH,FER037331CO-104411,MX-TAM,Río Bravo,town,25.84,-98.04,,,,,3,mx-crt,2026-12-28
+mx-nhh65,620,XENK,FER034696CO-521722,MX-MEX,San Andrés de la Cañada,town,19.57,-99.09,,,,,3,mx-crt,2026-12-28
+mx-nrjsz,620,XEPBSD,FER097718CO-517554,MX-SLP,Soledad Diez Gutiérrez,town,22.19,-100.94,,,,,3,mx-crt,2026-12-28
+mx-kx9v3,620,XEGMSR,FER093729CO-512606,MX-TAB,Villahermosa,town,17.99,-92.94,,,,,3,mx-crt,2026-12-28
+mx-vnzx7,630,XEFU,FER036056CO-105240,MX-VER,Cosamaloapan de Carpio,town,18.37,-95.80,,,,,3,mx-crt,2026-12-28
+mx-n91s3,630,XEERO,FER037753CO-104634,MX-TAM,Esteros,town,22.52,-98.13,,,,,3,mx-crt,2026-12-28
+mx-85m2y,630,XEPBGJ,FER096627CO-103646,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-g76zy,630,XEFX,FER033820CO-521523,MX-SON,Guaymas,town,27.92,-110.90,,,,,3,mx-crt,2026-12-28
+mx-fafjj,630,XEFB,FER037361CO-105421,MX-NLE,Monterrey,town,25.68,-100.32,,,,,3,mx-crt,2026-12-28
+mx-qjhhe,640,XELOVE,FER035296CO-105117,MX-CHH,Ciudad Juarez,town,31.72,-106.46,,,,,3,mx-crt,2026-12-28
+mx-bmkvg,640,XETAM,FER036466CO-104741,MX-TAM,Ciudad Victoria,town,23.74,-99.14,,,,,3,mx-crt,2026-12-28
+mx-cdymd,640,XECCCN,FER101943CO-105898,MX-ZAC,Lomas de Calera,town,22.96,-102.73,,,,,3,mx-crt,2026-12-28
+mx-x0tye,640,XENQ,FER041818CO-105277,MX-HID,Singuilucan,town,19.99,-98.52,,,,,3,mx-crt,2026-12-28
+mx-8psbr,650,XEPX,FER040990CO-104653,MX-OAX,El Vigia,town,15.72,-96.47,,,,,3,mx-crt,2026-12-28
+mx-xq6h6,650,XEHEEP,FER093861CO-512640,MX-SON,Hermosillo,town,29.09,-110.97,,,,,3,mx-crt,2026-12-28
+mx-jdtpr,650,XECSBK,FER098135CO-517796,MX-JAL,Puerto Vallarta y San José del Valle,,,,,,,,3,mx-crt,2026-12-28
+mx-h88ee,660,XEDTL,FER043797CO-105318,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-zgne8,660,XEDGEP,FER093862CO-512640,MX-DUR,Durango,town,24.02,-104.66,,,,,3,mx-crt,2026-12-28
+mx-vfvpt,660,XECSBM,FER102883CO-517505,MX-AGU,El Sauz,town,21.88,-102.62,,,,,3,mx-crt,2026-12-28
+mx-yzhw4,660,XEYG,FER034611CO-105384,MX-OAX,Matías Romero,town,16.88,-95.04,,,,,3,mx-crt,2026-12-28
+mx-rjrgn,660,XEFZ,FER034061CO-520703,MX-NLE,Monterrey,town,25.68,-100.32,,,,,3,mx-crt,2026-12-28
+mx-czm8v,660,XESJC,FER035771CO-104445,MX-BCS,San Jose del Cabo,town,23.05,-109.70,,,,,3,mx-crt,2026-12-28
+mx-4750x,670,XECSJG,FER104749CO-517796,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-6fx2n,690,XEMA,FER035451CO-518427,MX-ZAC,Buena Vista de Rivera,town,23.13,-102.83,,,,,3,mx-crt,2026-12-28
+mx-8j1xk,690,XEN,FER033835CO-105005,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-58nnh,690,XERG,FER042704CO-105484,MX-NLE,Guadalupe,town,25.68,-100.26,,,,,3,mx-crt,2026-12-28
+mx-z7vf8,690,XEWW,FER036561CO-104763,MX-BCN,Rosarito,town,32.36,-117.05,,,,,3,mx-crt,2026-12-28
+mx-70csd,700,XEETCH,FER045328CO-105160,MX-SON,Etchojoa,town,26.91,-109.63,,,,,3,mx-crt,2026-12-28
+mx-fp3gm,700,XEDKR,FER036416CO-104831,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-eq1xg,700,XEXPUJ,FER045181CO-105160,MX-CAM,San Antonio-X'Pujil,,,,,,,,3,mx-crt,2026-12-28
+mx-ajy23,700,XELX,FER035191CO-105136,MX-MIC,Zitácuaro,town,19.44,-100.36,,,,,3,mx-crt,2026-12-28
+mx-y8vn1,710,XEMAR,FER041082CO-520539,MX-GRO,Acapulco,town,16.85,-99.91,,,,,3,mx-crt,2026-12-28
+mx-ecms7,710,XEMP,FER043789CO-105318,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-xags0,710,XEOAEP,FER093857CO-512640,MX-OAX,Oaxaca,town,17.06,-96.73,,,,,3,mx-crt,2026-12-28
+mx-hxcn4,710,XESLEP,FER093853CO-512640,MX-SLP,San Luis Potosí,town,22.34,-100.96,,,,,3,mx-crt,2026-12-28
+mx-xags0,710,XEOAEP,FER093857CO-512640,MX-OAX,Santa Cruz Amilpas,town,17.06,-96.68,,,,,3,mx-crt,2026-12-28
+mx-0hbhp,720,XEDE,FER043401CO-519987,MX-COA,Arteaga,town,25.45,-100.85,,,,,3,mx-crt,2026-12-28
+mx-2hvak,720,XEJCC,FER034206CO-105442,MX-CHH,Ciudad Juárez,town,31.72,-106.46,,,,,3,mx-crt,2026-12-28
+mx-xpz4m,720,XEKN,FER034416CO-519891,MX-MIC,Huetamo de Núñez,town,18.63,-100.90,,,,,3,mx-crt,2026-12-28
+mx-ympe6,720,XEJAGC,FER093732CO-512607,MX-ZAC,"Juan Aldama, Río Grande, Miguel Auza",town,24.29,-103.39,,,,,3,mx-crt,2026-12-28
+mx-23sne,730,XEX,FER043170CO-105342,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-4h33q,730,XESOS,FER043313CO-104517,MX-SON,El Sifon,town,31.25,-109.74,,,,,3,mx-crt,2026-12-28
+mx-rr03d,730,XELBC,FER041892CO-104415,MX-BCS,Loreto,town,26.01,-111.35,,,,,3,mx-crt,2026-12-28
+mx-ewrj7,730,XEPET,FER045457CO-105160,MX-YUC,Peto,town,20.13,-88.92,,,,,3,mx-crt,2026-12-28
+mx-48byn,730,XEHB,FER043317CO-107259,MX-CHH,San Francisco del Oro,town,26.86,-105.85,,,,,3,mx-crt,2026-12-28
+mx-e8a3f,740,XECAQ,FER042308CO-104651,MX-ROO,Puerto Morelos,town,20.84,-86.88,,,,,3,mx-crt,2026-12-28
+mx-whqbb,740,XEVAY,FER044321CO-105055,MX-JAL,Puerto Vallarta,town,20.69,-105.19,,,,,3,mx-crt,2026-12-28
+mx-mt0qf,740,XEPOR,FER036816CO-104506,MX-OAX,Putla de Guerrero,town,17.03,-97.93,,,,,3,mx-crt,2026-12-28
+mx-kj7wb,740,XEQN,FER043144CO-104651,MX-COA,Torreón,town,25.54,-103.42,,,,,3,mx-crt,2026-12-28
+mx-ahsct,740,XEKV,FER042808CO-520539,MX-TAB,Villahermosa,town,17.99,-92.94,,,,,3,mx-crt,2026-12-28
+mx-m779s,750,XEACEP,FER093864CO-512640,MX-GRO,Acapulco,town,16.85,-99.91,,,,,3,mx-crt,2026-12-28
+mx-gdch1,750,XECSI,FER036431CO-104602,MX-SIN,Culiacán,town,24.70,-107.35,,,,,3,mx-crt,2026-12-28
+mx-d9rm1,750,XEJMN,FER045415CO-105160,MX-NAY,Jesus Maria,town,22.25,-104.52,,,,,3,mx-crt,2026-12-28
+mx-yxs82,750,XEUORN,FER093839CO-512639,MX-MIC,Uruapan,town,19.42,-102.06,,,,,3,mx-crt,2026-12-28
+mx-hnwcz,760,XEEB,FER034141CO-104640,MX-SON,Ciudad Obregón,town,27.49,-109.94,,,,,3,mx-crt,2026-12-28
+mx-2f72v,760,XEABC,FER042600CO-520539,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-q9z3b,760,XEDGO,FER041362CO-104643,MX-DUR,Durango,town,24.02,-104.66,,,,,3,mx-crt,2026-12-28
+mx-75wtx,760,XEZZ,FER036611CO-104825,MX-JAL,Huentitán el Bajo,town,20.74,-103.32,,,,,3,mx-crt,2026-12-28
+mx-q9b2h,760,XENY,FER036411CO-104427,MX-SON,Nogales,town,31.31,-110.94,,,,,3,mx-crt,2026-12-28
+mx-c01p8,760,XERA,FER045381CO-105186,MX-CHP,San Cristóbal de Las Casas,town,16.73,-92.64,,,,,3,mx-crt,2026-12-28
+mx-z62cg,770,XEML,FER033074CO-105187,MX-MIC,Apatzingán,town,19.09,-102.36,,,,,3,mx-crt,2026-12-28
+mx-hbt1c,770,XEFRTM,FER093699CO-512600,MX-ZAC,"Fresnillo, Zacatecas, Guadalupe Jerez, Valparaiso, Rio Grande Villa de Cos",town,23.23,-102.97,,,,,3,mx-crt,2026-12-28
+mx-w6fb1,770,XEACH,FER042956CO-104651,MX-NLE,Guadalupe,town,25.68,-100.26,,,,,3,mx-crt,2026-12-28
+mx-6qm1a,770,XEANT,FER045363CO-105160,MX-SLP,Tancanhuitz de Santos,town,21.60,-98.97,,,,,3,mx-crt,2026-12-28
+mx-6f4ms,780,XELD,FER041670CO-105182,MX-JAL,Autlán de Navarro,town,19.77,-104.37,,,,,3,mx-crt,2026-12-28
+mx-pv6y4,780,XEXY,FER042320CO-104441,MX-GRO,Ciudad Altamirano,town,18.36,-100.67,,,,,3,mx-crt,2026-12-28
+mx-rhd4v,780,XEGLO,FER045150CO-105160,MX-OAX,Guelatao de Juarez,town,17.32,-96.50,,,,,3,mx-crt,2026-12-28
+mx-t2yrt,780,XEWGR,FER035366CO-105105,MX-COA,Monclova,town,26.91,-101.42,,,,,3,mx-crt,2026-12-28
+mx-pvbz2,780,XETMEP,FER093852CO-512640,MX-TAM,Tampico,town,22.29,-97.88,,,,,3,mx-crt,2026-12-28
+mx-p832c,790,XERC,FER035776CO-105257,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-sya8g,790,XEGAJ,FER043152CO-104651,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-sj7f8,790,XENT,FER042928CO-104651,MX-BCS,La Paz,town,24.14,-110.31,,,,,3,mx-crt,2026-12-28
+mx-yywnn,790,XESU,FER047660CO-105401,MX-BCN,Mexicali,town,32.51,-115.15,,,,,3,mx-crt,2026-12-28
+mx-v5qw4,790,XEFE,FER037061CO-521014,MX-TAM,Nuevo Laredo,town,27.48,-99.52,,,,,3,mx-crt,2026-12-28
+mx-wybs6,800,XEROK,FER034321CO-105420,MX-CHH,Ciudad Juárez,town,31.72,-106.46,,,,,3,mx-crt,2026-12-28
+mx-km68n,800,XEERG,FER034671CO-105117,MX-NLE,Ojo de Agua,town,25.33,-99.66,,,,,3,mx-crt,2026-12-28
+mx-r6tbe,800,XESPN,FER032899CO-520621,MX-BCN,Tijuana,town,32.50,-117.00,,,,,3,mx-crt,2026-12-28
+mx-43pg0,800,XEZV,FER045541CO-105160,MX-GRO,Tlapa de Comonfort,town,17.55,-98.58,,,,,3,mx-crt,2026-12-28
+mx-z21t3,810,XERSV,FER037351CO-104701,MX-SON,Ciudad Obregón,town,27.49,-109.94,,,,,3,mx-crt,2026-12-28
+mx-tdxf1,810,XERB,FER037081CO-104489,MX-ROO,Cozumel,town,20.45,-86.93,,,,,3,mx-crt,2026-12-28
+mx-8txez,810,XEEMM,FER037031CO-522588,MX-GUA,Salamanca,town,20.57,-101.20,,,,,3,mx-crt,2026-12-28
+mx-j0zs9,810,XEFW,FER034241CO-104905,MX-TAM,Tampico,town,22.29,-97.88,,,,,3,mx-crt,2026-12-28
+mx-mrxxx,820,XECPCG,FER102932CO-104803,MX-GRO,Coyuca de Catalán,town,18.32,-100.70,,,,,3,mx-crt,2026-12-28
+mx-8xgk8,820,XEBA,FER044201CO-105898,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-10f6h,820,XEABCA,FER035076CO-520539,MX-BCN,Mexicali,town,32.51,-115.15,,,,,3,mx-crt,2026-12-28
+mx-sdk1p,820,XEBM,FER034571CO-512600,MX-SLP,San Luis Potosi,town,22.34,-100.96,,,,,3,mx-crt,2026-12-28
+mx-n2q9j,830,XEPUR,FER050275CO-105160,MX-MIC,Cheran,town,19.69,-101.95,,,,,3,mx-crt,2026-12-28
+mx-10k8y,830,XEITE,FER041526CO-105165,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-ppbyg,830,XELN,FER042556CO-105484,MX-NLE,Linares,town,24.86,-99.57,,,,,3,mx-crt,2026-12-28
+mx-xzm6x,830,XECCSZ,FER101953CO-105898,MX-ZAC,Sombrerete,town,23.63,-103.64,,,,,3,mx-crt,2026-12-28
+mx-75r9y,840,XECSCN,FER102931CO-518701,MX-GUA,Celaya,town,20.52,-100.81,,,,,3,mx-crt,2026-12-28
+mx-ekz7s,840,XEXXX,FER041006CO-518429,MX-JAL,Tamazula de Gordiano,town,19.68,-103.25,,,,,3,mx-crt,2026-12-28
+mx-my9ay,840,XETEY,FER036451CO-105199,MX-NAY,Tepic,town,21.51,-104.89,,,,,3,mx-crt,2026-12-28
+mx-8pq4t,850,XECPAF,FER099869CO-104730,MX-QUE,Jalpan de Serra,town,21.22,-99.47,,,,,3,mx-crt,2026-12-28
+mx-816xt,850,XEZF,FER036181CO-104784,MX-BCN,Mexicali,town,32.51,-115.15,,,,,3,mx-crt,2026-12-28
+mx-gp4g4,860,XEUN,FER037798CO-101913,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-bk9mw,860,XENL,FER037251CO-105484,MX-NLE,Monterrey,town,25.68,-100.32,,,,,3,mx-crt,2026-12-28
+mx-jj63f,860,XEMO,FER035376CO-105103,MX-BCN,Rancho Vista Hermosa,,,,,,,,3,mx-crt,2026-12-28
+mx-phkch,870,XECPCH,FER102933CO-104803,MX-GRO,Chilpancingo de Los Bravo,town,17.55,-99.50,,,,,3,mx-crt,2026-12-28
+mx-gg1aa,870,XETAR,FER045179CO-105160,MX-CHH,Guachochi,town,27.17,-107.29,,,,,3,mx-crt,2026-12-28
+mx-qzrhj,870,XEACC,FER033825CO-104653,MX-OAX,Puerto Escondido,town,15.86,-97.07,,,,,3,mx-crt,2026-12-28
+mx-q82sc,880,XECHEP,FER093854CO-512640,MX-CHH,Chihuahua,town,28.64,-106.09,,,,,3,mx-crt,2026-12-28
+mx-zs1s0,900,XEW,FER043219CO-105342,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-cbmfa,910,XELNEP,FER093858CO-512640,MX-GUA,León,town,21.12,-101.68,,,,,3,mx-crt,2026-12-28
+mx-8vfze,910,XEAO,FER037246CO-105485,MX-BCN,Mexicali,town,32.51,-115.15,,,,,3,mx-crt,2026-12-28
+mx-ncgg3,910,XECSCW,FER103085CO-517027,MX-PUE,Tehuacán,town,18.46,-97.40,,,,,3,mx-crt,2026-12-28
+mx-mrj54,920,XERE,FER043505CO-526754,MX-GUA,Celaya,town,20.52,-100.81,,,,,3,mx-crt,2026-12-28
+mx-a1zy8,920,XELT,FER047629CO-105050,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-m1kr4,920,XELCM,FER036596CO-105189,MX-MIC,Lázaro Cardenas,town,17.96,-102.20,,,,,3,mx-crt,2026-12-28
+mx-f6a44,920,XESTRC,FER085974CO-107250,MX-CAM,Tenabo,town,19.83,-90.00,,,,,3,mx-crt,2026-12-28
+mx-0g6gn,930,XESAME,FER093842CO-512639,MX-COA,Saltillo,town,25.20,-101.13,,,,,3,mx-crt,2026-12-28
+mx-ys65q,930,XETLA,FER045129CO-105160,MX-OAX,Tlaxiaco,town,17.27,-97.68,,,,,3,mx-crt,2026-12-28
+mx-xknff,940,XEQ,FER043230CO-105342,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-gnmkx,940,XEMMM,FER033589CO-520539,MX-BCN,Mexicali,town,32.51,-115.15,,,,,3,mx-crt,2026-12-28
+mx-hv5wy,940,XERLA,FER034491CO-104442,MX-BCS,Santa Rosalía,town,27.34,-112.27,,,,,3,mx-crt,2026-12-28
+mx-ghzfe,950,XEMAB,FER036581CO-104620,MX-CAM,Ciudad del Carmen,town,18.65,-91.83,,,,,3,mx-crt,2026-12-28
+mx-ahtk2,950,XEKAM,FER041888CO-104651,MX-BCN,Rosarito,town,32.36,-117.05,,,,,3,mx-crt,2026-12-28
+mx-tem2c,950,XEOJN,FER045135CO-105160,MX-OAX,San Lucas Ojitlan,town,18.06,-96.40,,,,,3,mx-crt,2026-12-28
+mx-pk197,960,XEHK,FER034441CO-105405,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-25vgb,960,XEK,FER034116CO-104551,MX-TAM,Nuevo Laredo,town,27.48,-99.52,,,,,3,mx-crt,2026-12-28
+mx-2y4nn,960,XETPH,FER045232CO-105160,MX-DUR,Santa María de Ocotán,town,22.92,-104.60,,,,,3,mx-crt,2026-12-28
+mx-pjyfs,970,XEJ,FER035091CO-105153,MX-CHH,Ciudad Juárez,town,31.72,-106.46,,,,,3,mx-crt,2026-12-28
+mx-712wv,970,XESW,FER036691CO-104908,MX-CHH,Ciudad Madera,town,29.19,-108.14,,,,,3,mx-crt,2026-12-28
+mx-dj350,970,XERFR,FER033509CO-105493,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-1y5n6,980,XELFFS,FER093785CO-526133,MX-PUE,Izúcar de Matamoros,town,18.60,-98.46,,,,,3,mx-crt,2026-12-28
+mx-e5w41,980,XELC,FER043409CO-105375,MX-MIC,La Piedad,town,20.34,-102.02,,,,,3,mx-crt,2026-12-28
+mx-qbd00,990,XECL,FER036446CO-105298,MX-BCN,Mexicali,town,32.51,-115.15,,,,,3,mx-crt,2026-12-28
+mx-6n4pe,990,XET,FER044273CO-105117,MX-NLE,San Nicolás de Los Garza,town,25.74,-100.30,,,,,3,mx-crt,2026-12-28
+mx-fdkgv,990,XETG,FER036331CO-104851,MX-CHP,Tuxtla Gutierrez,town,16.75,-93.12,,,,,3,mx-crt,2026-12-28
+mx-pr6b5,1000,XEOY,FER034236CO-105437,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-y9g6n,1000,XECSV,FER033966CO-104982,MX-VER,Coatzacoalcos,town,18.15,-94.44,,,,,3,mx-crt,2026-12-28
+mx-wpxgy,1000,XEGQ,FER037391CO-518025,MX-MIC,Los Reyes de Salgado,town,19.59,-102.47,,,,,3,mx-crt,2026-12-28
+mx-sj4nw,1000,XETAC,FER033976CO-520539,MX-CHP,Tapachula,town,14.91,-92.26,,,,,3,mx-crt,2026-12-28
+mx-wgtjr,1010,XECPHH,FER101828CO-105180,MX-HID,Huejutla de Reyes,town,21.14,-98.42,,,,,3,mx-crt,2026-12-28
+mx-sev2f,1010,XEPA,FER034476CO-104437,MX-PUE,Puebla,town,19.05,-98.21,,,,,3,mx-crt,2026-12-28
+mx-3hf7a,1010,XEHL,FER033986CO-105898,MX-JAL,San Juan de Ocotán,town,20.71,-103.45,,,,,3,mx-crt,2026-12-28
+mx-4txzw,1010,XETUX,FER094822CO-105160,MX-MIC,Tuxpan de Las Flores,town,19.57,-100.46,,,,,3,mx-crt,2026-12-28
+mx-mgfpf,1020,XECCCG,FER101946CO-105898,MX-ZAC,Cañitas de Felipe Pescador,town,23.61,-102.73,,,,,3,mx-crt,2026-12-28
+mx-6ksgv,1020,XEWO,FER042484CO-104489,MX-ROO,Chetumal,town,18.52,-88.30,,,,,3,mx-crt,2026-12-28
+mx-41b4a,1020,XECOEP,FER093863CO-512640,MX-COL,Colima,town,19.24,-103.71,,,,,3,mx-crt,2026-12-28
+mx-3xb6g,1020,XEPR,FER034341CO-105417,MX-VER,Papantla,town,20.45,-97.32,,,,,3,mx-crt,2026-12-28
+mx-h1j0e,1030,XEQR,FER035786CO-105255,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-qtmrn,1030,XEBCC,FER034481CO-526584,MX-CAM,Ciudad del Carmen,town,18.65,-91.83,,,,,3,mx-crt,2026-12-28
+mx-fk3sq,1030,XEFEL,FER094821CO-105160,MX-ROO,Felipe Carrillo Puerto,town,19.65,-88.15,,,,,3,mx-crt,2026-12-28
+mx-m4tka,1030,XEROPJ,FER093679CO-512596,MX-JAL,Lagos de Moreno,town,21.36,-101.93,,,,,3,mx-crt,2026-12-28
+mx-5d5nt,1030,XEVFS,FER045377CO-105160,MX-CHP,Las Margaritas,town,16.31,-91.98,,,,,3,mx-crt,2026-12-28
+mx-exdkc,1030,XESDD,FER042628CO-104697,MX-BCN,Puerto Nuevo,town,32.24,-116.93,,,,,3,mx-crt,2026-12-28
+mx-jcfb0,1040,XEPLE,FER045383CO-105186,MX-CHP,Palenque,town,17.51,-91.98,,,,,3,mx-crt,2026-12-28
+mx-xhf6k,1040,XEBBB,FER035731CO-104627,MX-JAL,Santa Ana Tepetitlan,town,20.62,-103.45,,,,,3,mx-crt,2026-12-28
+mx-qcceq,1040,XECH,FER041538CO-105165,MX-MEX,Toluca,town,19.29,-99.65,,,,,3,mx-crt,2026-12-28
+mx-tb6sy,1050,XED,FER036426CO-105299,MX-BCN,Mexicali,town,32.51,-115.15,,,,,3,mx-crt,2026-12-28
+mx-d0nme,1050,XEG,FER037241CO-105486,MX-NLE,Monterrey,town,25.68,-100.32,,,,,3,mx-crt,2026-12-28
+mx-ae6we,1060,XERDO,FER034056CO-104967,MX-TAM,Brecha 73,,,,,,,,3,mx-crt,2026-12-28
+mx-4j7aq,1060,XECPAE,FER100036CO-102594,MX-CMX,Sin Dato,,,,,,,,3,mx-crt,2026-12-28
+mx-36epr,1070,XEAGS,FER035641CO-105062,MX-GRO,Acapulco,town,16.85,-99.91,,,,,3,mx-crt,2026-12-28
+mx-y12mj,1070,XEIT,FER036726CO-107285,MX-CAM,Ciudad del Carmen,town,18.65,-91.83,,,,,3,mx-crt,2026-12-28
+mx-sfz7k,1080,XEUU,FER036676CO-104910,MX-COL,Colima,town,19.24,-103.71,,,,,3,mx-crt,2026-12-28
+mx-pxrn3,1080,XETUL,FER045657CO-102741,MX-MEX,Tultitlán,town,19.65,-99.17,,,,,3,mx-crt,2026-12-28
+mx-09g18,1090,XEAU,FER036706CO-104905,MX-NLE,Guadalupe,town,25.68,-100.26,,,,,3,mx-crt,2026-12-28
+mx-bhp7f,1090,XEWL,FER035131CO-104774,MX-TAM,Nuevo Laredo,town,27.48,-99.52,,,,,3,mx-crt,2026-12-28
+mx-7eg8z,1090,XEHR,FER037356CO-105468,MX-PUE,Puebla,town,19.05,-98.21,,,,,3,mx-crt,2026-12-28
+mx-fpc6g,1090,XEPRS,FER036951CO-104693,MX-BCN,Rancho del Mar,town,32.40,-117.08,,,,,3,mx-crt,2026-12-28
+mx-34we0,1100,XEBAC,FER034656CO-104519,MX-BCS,Bahía Asunción,town,27.14,-114.30,,,,,3,mx-crt,2026-12-28
+mx-8jv1x,1100,XETGO,FER032879CO-104958,MX-ZAC,Guadalupe Victoria,town,21.71,-103.01,,,,,3,mx-crt,2026-12-28
+mx-p9c8p,1100,XECPOG,FER102934CO-104803,MX-GRO,Ometepec,town,16.68,-98.38,,,,,3,mx-crt,2026-12-28
+mx-kce0d,1110,XERED,FER033549CO-103314,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-7v32n,1120,XEUNO,FER037111CO-105421,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-02f4z,1120,XEMX,FER041554CO-105155,MX-BCN,Mexicali,town,32.51,-115.15,,,,,3,mx-crt,2026-12-28
+mx-yam2e,1120,XERUY,FER037825CO-104704,MX-YUC,Mérida,town,20.97,-89.62,,,,,3,mx-crt,2026-12-28
+mx-dvbvb,1120,XEPOP,FER036551CO-104566,MX-PUE,San José Xilotzingo,,,,,,,,3,mx-crt,2026-12-28
+mx-gb0rf,1120,XETQE,FER037561CO-104727,MX-TAB,Tenosique,town,17.47,-91.42,,,,,3,mx-crt,2026-12-28
+mx-t0m32,1130,XECSEC,FER098300CO-517934,MX-GUA,San Miguel de Allende,town,20.92,-100.74,,,,,3,mx-crt,2026-12-28
+mx-pvxep,1130,XECHAP,FER096183CO-104729,MX-MEX,Texcoco de Mora,town,19.51,-98.88,,,,,3,mx-crt,2026-12-28
+mx-1f92s,1130,XEFN,FER036266CO-105192,MX-MIC,Uruapan,town,19.42,-102.06,,,,,3,mx-crt,2026-12-28
+mx-wgfzd,1140,XEMR,FER037116CO-520703,MX-NLE,Apodaca,town,25.78,-100.19,,,,,3,mx-crt,2026-12-28
+mx-1g9sd,1140,XETEC,FER045379CO-105186,MX-CHP,Tecpatan,town,17.14,-93.31,,,,,3,mx-crt,2026-12-28
+mx-91nj6,1140,XETE,FER034526CO-104725,MX-PUE,Tehuacán,town,18.46,-97.40,,,,,3,mx-crt,2026-12-28
+mx-ba9rx,1150,XEJP,FER034316CO-105421,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-v67dx,1150,XEUAS,FER037471CO-104587,MX-SIN,Culiacán,town,24.70,-107.35,,,,,3,mx-crt,2026-12-28
+mx-g26cw,1150,XECSAK,FER099239CO-518702,MX-SLP,Matehuala,town,23.65,-100.64,,,,,3,mx-crt,2026-12-28
+mx-ssssb,1150,XERM,FER042924CO-104697,MX-BCN,Mexicali,town,32.51,-115.15,,,,,3,mx-crt,2026-12-28
+mx-we4nj,1150,XETVR,FER035281CO-105121,MX-VER,Tuxpan,town,20.96,-97.41,,,,,3,mx-crt,2026-12-28
+mx-91apd,1160,XECSEG,FER100775CO-518701,MX-GUA,Acámbaro,town,20.03,-100.72,,,,,3,mx-crt,2026-12-28
+mx-3ty1w,1160,XEQIN,FER045259CO-105160,MX-BCN,San Quintín,town,30.57,-115.95,,,,,3,mx-crt,2026-12-28
+mx-d7516,1170,XECSEJ,FER102881CO-517027,MX-AGU,Aguascalientes,town,21.88,-102.30,,,,,3,mx-crt,2026-12-28
+mx-g60vk,1170,XERT,FER036831CO-105325,MX-TAM,Reynosa,town,26.08,-98.28,,,,,3,mx-crt,2026-12-28
+mx-1tyef,1180,XEUBS,FER037600CO-104684,MX-BCS,La Paz,town,24.14,-110.31,,,,,3,mx-crt,2026-12-28
+mx-19rrx,1180,XEFR,FER043557CO-107319,MX-CMX,Sin Dato,,,,,,,,3,mx-crt,2026-12-28
+mx-ndd46,1190,XEPZ,FER035276CO-105122,MX-CHH,Ciudad Juárez,town,31.72,-106.46,,,,,3,mx-crt,2026-12-28
+mx-wjy4e,1190,XEJOEP,FER093859CO-512640,MX-MOR,Cuernavaca,town,18.96,-99.24,,,,,3,mx-crt,2026-12-28
+mx-wjy4e,1190,XEJOEP,FER093859CO-512640,MX-MOR,Jojutla,town,18.59,-99.22,,,,,3,mx-crt,2026-12-28
+mx-pd7zp,1190,XEMBC,FER035151CO-520621,MX-BCN,Mexicali,town,32.51,-115.15,,,,,3,mx-crt,2026-12-28
+mx-11get,1190,XEXQ,FER037462CO-104585,MX-SLP,San Luis Potosí,town,22.34,-100.96,,,,,3,mx-crt,2026-12-28
+mx-e0dee,1200,XECPAC,FER098685CO-103496,MX-QUE,Jalpan de Serra,town,21.22,-99.47,,,,,3,mx-crt,2026-12-28
+mx-hbf94,1200,XEPAS,FER034151CO-104549,MX-BCS,Punta Abreojos,town,26.72,-113.57,,,,,3,mx-crt,2026-12-28
+mx-jxpqa,1210,XECOPA,FER045156CO-105160,MX-CHP,Copainalá,town,17.09,-93.21,,,,,3,mx-crt,2026-12-28
+mx-5rn1a,1220,XEB,FER036956CO-105318,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-x5v7p,1220,XECSEO,FER102885CO-517505,MX-JAL,La Barca,town,20.29,-102.54,,,,,3,mx-crt,2026-12-28
+mx-fpt4r,1230,XECSEP,FER093855CO-512640,MX-SIN,Culiacán,town,24.70,-107.35,,,,,3,mx-crt,2026-12-28
+mx-jcpxj,1230,XETVH,FER045413CO-104727,MX-TAB,Cunduacán,town,18.07,-93.17,,,,,3,mx-crt,2026-12-28
+mx-7zcjv,1230,XEDKN,FER042948CO-104651,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-3c16w,1230,XEIZ,FER042300CO-104651,MX-NLE,Monterrey,town,25.68,-100.32,,,,,3,mx-crt,2026-12-28
+mx-cbn68,1240,XEWG,FER043040CO-105420,MX-CHH,Ciudad Juárez,town,31.72,-106.46,,,,,3,mx-crt,2026-12-28
+mx-b7d77,1240,XEBQ,FER037371CO-106650,MX-SON,Guaymas,town,27.92,-110.90,,,,,3,mx-crt,2026-12-28
+mx-djrd8,1240,XEMEFM,FER093840CO-512639,MX-MIC,Morelia,town,19.65,-101.25,,,,,3,mx-crt,2026-12-28
+mx-9ytfz,1240,XECG,FER033764CO-105015,MX-SON,Nogales,town,31.31,-110.94,,,,,3,mx-crt,2026-12-28
+mx-dd07d,1240,XERD,FER047645CO-105181,MX-HID,Pachuca,town,20.12,-98.73,,,,,3,mx-crt,2026-12-28
+mx-8e46v,1250,XEDK,FER035616CO-104644,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-fw6c3,1250,XECCBY,FER101977CO-520539,MX-QUE,Santiago de Querétaro,town,20.59,-100.39,,,,,3,mx-crt,2026-12-28
+mx-jrnfa,1250,XETEJ,FER045659CO-102741,MX-MEX,Tejupilco de Hidalgo,town,18.91,-100.15,,,,,3,mx-crt,2026-12-28
+mx-vskz8,1250,XEVREP,FER093851CO-512640,MX-VER,Veracruz,town,19.18,-96.14,,,,,3,mx-crt,2026-12-28
+mx-d7ezm,1260,XEL,FER043533CO-107321,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-h9326,1260,XEZH,FER034231CO-104785,MX-GUA,Salamanca,town,20.57,-101.20,,,,,3,mx-crt,2026-12-28
+mx-w8ahq,1260,XEMW,FER043589CO-104935,MX-SON,San Luis Río Colorado,town,32.46,-114.77,,,,,3,mx-crt,2026-12-28
+mx-tkcpt,1260,XEJAM,FER045142CO-105160,MX-OAX,Santiago Jamiltepec,town,16.28,-97.82,,,,,3,mx-crt,2026-12-28
+mx-mhnek,1270,XETGME,FER093841CO-512639,MX-DUR,Gómez Palacio,town,25.57,-103.50,,,,,3,mx-crt,2026-12-28
+mx-g32w7,1270,XECCHA,FER101987CO-520893,MX-HID,Ixmiquilpan,town,20.48,-99.22,,,,,3,mx-crt,2026-12-28
+mx-6b9sn,1270,XEGL,FER034251CO-517896,MX-SON,Navojoa,town,27.07,-109.44,,,,,3,mx-crt,2026-12-28
+mx-g32w7,1270,XECCHA,FER101987CO-520893,MX-HID,Santiago de Anaya,town,20.38,-98.96,,,,,3,mx-crt,2026-12-28
+mx-1z0yj,1270,XEAZ,FER042740CO-104697,MX-BCN,Tijuana,town,32.50,-117.00,,,,,3,mx-crt,2026-12-28
+mx-mhnek,1270,XETGME,FER093841CO-512639,MX-COA,Torreón,town,25.54,-103.42,,,,,3,mx-crt,2026-12-28
+mx-4p73s,1280,XEAW,FER033996CO-105484,MX-NLE,Guadalupe,town,25.68,-100.26,,,,,3,mx-crt,2026-12-28
+mx-5zbsx,1280,XEEG,FER033891CO-520539,MX-PUE,Puebla,town,19.05,-98.21,,,,,3,mx-crt,2026-12-28
+mx-hc3nw,1280,XECSAJ,FER099240CO-518702,MX-SLP,Tamazunchale,town,21.26,-98.79,,,,,3,mx-crt,2026-12-28
+mx-033ee,1280,XETUT,FER045641CO-104634,MX-TAM,Tula,town,23.00,-99.71,,,,,3,mx-crt,2026-12-28
+mx-bp2d6,1290,XEIX,FER036636CO-104822,MX-MIC,Jiquilpan de Juárez,town,19.99,-102.72,,,,,3,mx-crt,2026-12-28
+mx-c5q9t,1290,XECCBU,FER101972CO-520539,MX-GUA,Salvatierra,town,20.22,-100.88,,,,,3,mx-crt,2026-12-28
+mx-19av1,1300,XEXV,FER042724CO-519825,MX-GUA,Arroyo Seco,town,21.00,-101.81,,,,,3,mx-crt,2026-12-28
+mx-vf8bn,1300,XEP,FER034256CO-105435,MX-CHH,Ciudad Juárez,town,31.72,-106.46,,,,,3,mx-crt,2026-12-28
+mx-2769n,1300,XECPAD,FER098731CO-104882,MX-VER,Xalapa Enriquez,town,19.53,-96.92,,,,,3,mx-crt,2026-12-28
+mx-j8xwm,1310,XERAM,FER086011CO-501889,MX-CHP,Betania,town,16.61,-92.52,,,,,3,mx-crt,2026-12-28
+mx-bhwec,1310,XEAM,FER036506CO-521811,MX-TAM,Matamoros,town,25.72,-97.60,,,,,3,mx-crt,2026-12-28
+mx-f1tqq,1310,XEQRMD,FER093778CO-512624,MX-QUE,Querétaro,town,20.59,-100.39,,,,,3,mx-crt,2026-12-28
+mx-bmr9v,1310,XEVB,FER034561CO-520707,MX-NLE,San Nicolás de Los Garza,town,25.74,-100.30,,,,,3,mx-crt,2026-12-28
+mx-r7ges,1310,XECPTG,FER102935CO-104803,MX-GRO,Taxco de Alarcón,town,18.56,-99.61,,,,,3,mx-crt,2026-12-28
+mx-bcs9n,1310,XEC,FER037376CO-105463,MX-BCN,Tijuana,town,32.50,-117.00,,,,,3,mx-crt,2026-12-28
+mx-rgyfm,1310,XETIA,FER036326CO-104852,MX-JAL,Tonalá,town,20.62,-103.24,,,,,3,mx-crt,2026-12-28
+mx-v60sd,1320,XEPNME,FER093843CO-512639,MX-COA,Piedras Negra,,,,,,,,3,mx-crt,2026-12-28
+mx-9a0d3,1320,XEARZ,FER045166CO-104517,MX-CMX,Sin Dato,,,,,,,,3,mx-crt,2026-12-28
+mx-41cyz,1330,XECSEZ,FER100356CO-501264,MX-ZAC,Jalpa,town,21.63,-102.98,,,,,3,mx-crt,2026-12-28
+mx-5tm8q,1330,XECPSA,FER106083CO-105160,MX-OAX,Sin Dato,,,,,,,,3,mx-crt,2026-12-28
+mx-a99sf,1340,XEDKT,FER036381CO-104841,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-yt44k,1340,XENV,FER036746CO-104898,MX-NLE,Monterrey,town,25.68,-100.32,,,,,3,mx-crt,2026-12-28
+mx-r5d21,1340,XECR,FER035306CO-105115,MX-MIC,Morelia,town,19.65,-101.25,,,,,3,mx-crt,2026-12-28
+mx-tadqj,1340,XECSAC,FER099238CO-518702,MX-SLP,San Luis Potosí,town,22.34,-100.96,,,,,3,mx-crt,2026-12-28
+mx-t16cr,1350,XEQK,FER037421CO-105318,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-1qw7w,1350,XECTZ,FER045102CO-105160,MX-PUE,Cuetzalan de Progreso,town,20.02,-97.52,,,,,3,mx-crt,2026-12-28
+mx-df7t9,1350,XELBL,FER043593CO-104935,MX-SON,San Luis Río Colorado,town,32.46,-114.77,,,,,3,mx-crt,2026-12-28
+mx-ntbjg,1360,XECCCL,FER101984CO-520893,MX-HID,Atotonilco de Tula,town,20.01,-99.22,,,,,3,mx-crt,2026-12-28
+mx-5ktt1,1360,XEIGEP,FER093860CO-512640,MX-GRO,Iguala,town,18.34,-99.54,,,,,3,mx-crt,2026-12-28
+mx-psyk5,1360,XEZON,FER045473CO-105160,MX-VER,Zongolica,town,18.67,-97.00,,,,,3,mx-crt,2026-12-28
+mx-tc90v,1370,XECSFC,FER102929CO-518701,MX-GUA,Dolores Hidalgo Cuna de la Independencia Nacional,town,21.16,-100.93,,,,,3,mx-crt,2026-12-28
+mx-4exxw,1370,XEMON,FER042936CO-104651,MX-NLE,Guadalupe,town,25.68,-100.26,,,,,3,mx-crt,2026-12-28
+mx-tbhfm,1370,XECCBI,FER102022CO-520880,MX-TLA,Huamantla,town,19.31,-97.93,,,,,3,mx-crt,2026-12-28
+mx-rfjsx,1370,XEHG,FER036251CO-104863,MX-BCN,Mexicali,town,32.51,-115.15,,,,,3,mx-crt,2026-12-28
+mx-rzr5a,1370,XEPJ,FER043513CO-519483,MX-JAL,San Pedro Tlaquepaque,town,20.64,-103.29,,,,,3,mx-crt,2026-12-28
+mx-y18nm,1380,XECO,FER034876CO-104921,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-44qqh,1390,XEOR,FER043953CO-105147,MX-TAM,Ciudad Río Bravo,town,25.99,-98.09,,,,,3,mx-crt,2026-12-28
+mx-wqmgp,1400,XECSAO,FER101841CO-520770,MX-PUE,Ciudad Serdán,town,18.99,-97.45,,,,,3,mx-crt,2026-12-28
+mx-srznp,1400,XESH,FER035106CO-105150,MX-NLE,Sabinas Hidalgo,town,26.50,-100.18,,,,,3,mx-crt,2026-12-28
+mx-gwd6d,1410,XEBS,FER037431CO-105458,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-xkpnf,1420,XECCJZ,FER101945CO-516781,MX-ZAC,Jalpa,town,21.63,-102.98,,,,,3,mx-crt,2026-12-28
+mx-20zw4,1420,XEEW,FER033254CO-521973,MX-TAM,Matamoros,town,25.72,-97.60,,,,,3,mx-crt,2026-12-28
+mx-vgfws,1420,XEXX,FER037141CO-104770,MX-BCN,Tijuana,town,32.50,-117.00,,,,,3,mx-crt,2026-12-28
+mx-rjsqy,1430,XETT,FER035761CO-105258,MX-TLA,Tlaxcala,town,19.32,-98.24,,,,,3,mx-crt,2026-12-28
+mx-zmjz8,1440,XEEST,FER036281CO-105482,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-3qbv4,1450,XERY,FER047653CO-518812,MX-GRO,Arcelia,town,18.27,-100.19,,,,,3,mx-crt,2026-12-28
+mx-cvpfx,1450,XEPREP,FER093856CO-512640,MX-VER,Poza Rica,town,20.53,-97.46,,,,,3,mx-crt,2026-12-28
+mx-py4fk,1460,XEYC,FER042912CO-104651,MX-CHH,Ciudad Juárez,town,31.72,-106.46,,,,,3,mx-crt,2026-12-28
+mx-ahhmk,1460,XECB,FER034811CO-104935,MX-SON,San Luis Río Colorado,town,32.46,-114.77,,,,,3,mx-crt,2026-12-28
+mx-k256p,1470,XEBAL,FER037525CO-104665,MX-CAM,Becal,town,20.44,-90.03,,,,,3,mx-crt,2026-12-28
+mx-mgrrs,1470,XEHI,FER034496CO-521239,MX-TAM,Ciudad Miguel Alemán,town,26.40,-99.03,,,,,3,mx-crt,2026-12-28
+mx-13g69,1470,XEAI,FER037201CO-105493,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-dnhm1,1470,XECCBX,FER101968CO-520539,MX-GUA,Pozo de Parras,town,20.74,-101.36,,,,,3,mx-crt,2026-12-28
+mx-rgkew,1470,XERCN,FER034646CO-105378,MX-BCN,Tijuana,town,32.50,-117.00,,,,,3,mx-crt,2026-12-28
+mx-5dkqc,1480,XECARH,FER045204CO-105160,MX-HID,Cardonal,town,20.06,-99.23,,,,,3,mx-crt,2026-12-28
+mx-6xzx7,1480,XEVIC,FER045639CO-104634,MX-TAM,Cd. Victoria,town,23.74,-99.14,,,,,3,mx-crt,2026-12-28
+mx-c077j,1480,XEZJ,FER036176CO-104891,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-cphms,1480,XETKR,FER036241CO-105484,MX-NLE,Guadalupe,town,25.68,-100.26,,,,,3,mx-crt,2026-12-28
+mx-erbrc,1490,XECJC,FER033724CO-105023,MX-CHH,Ciudad Juarez,town,31.72,-106.46,,,,,3,mx-crt,2026-12-28
+mx-h3mf8,1490,XEYTM,FER105285CO-104883,MX-VER,Teocelo,town,19.39,-96.97,,,,,3,mx-crt,2026-12-28
+mx-dwecp,1500,XEDF,FER033906CO-105493,MX-CMX,Ciudad de México,town,19.43,-99.13,,,,,3,mx-crt,2026-12-28
+mx-bnjhp,1510,XEPBGR,FER097715CO-517554,MX-JAL,Guadalajara,town,20.68,-103.35,,,,,3,mx-crt,2026-12-28
+mx-swnma,1520,XECCAT,FER101981CO-520893,MX-HID,Apan,town,19.71,-98.45,,,,,3,mx-crt,2026-12-28
+mx-czacg,1520,XEEH,FER033279CO-104454,MX-SON,San Luis Río Colorado,town,32.46,-114.77,,,,,3,mx-crt,2026-12-28
+mx-new22,1530,XECSFY,FER102979CO-517505,MX-NAY,San Blas,town,21.54,-105.29,,,,,3,mx-crt,2026-12-28
+mx-0k13a,1530,XESD,FER042680CO-105319,MX-GUA,Silao,town,20.94,-101.43,,,,,3,mx-crt,2026-12-28
+mx-y576f,1530,XEUR,FER033524CO-105051,MX-CMX,Sin Dato,,,,,,,,3,mx-crt,2026-12-28
+mx-gtwph,1540,XESTN,FER040838CO-103314,MX-NLE,Monterrey,town,25.68,-100.32,,,,,3,mx-crt,2026-12-28
+mx-b34bg,1550,XECSGC,FER102778CO-521403,MX-ROO,Cozumel,town,20.45,-86.93,,,,,3,mx-crt,2026-12-28
+mx-stgb2,1550,XECCAW,FER101941CO-516781,MX-JAL,Encarnación de Díaz,town,21.53,-102.24,,,,,3,mx-crt,2026-12-28
+mx-059da,1550,XEREL,FER037729CO-105297,MX-MIC,Morelia,town,19.65,-101.25,,,,,3,mx-crt,2026-12-28
+mx-nygy7,1550,XENU,FER036826CO-105326,MX-TAM,Nuevo Laredo,town,27.48,-99.52,,,,,3,mx-crt,2026-12-28
+mx-ag5jq,1550,XEBG,FER033649CO-520621,MX-BCN,Tijuana,town,32.50,-117.00,,,,,3,mx-crt,2026-12-28
+mx-306py,1560,XEMAS,FER036341CO-104597,MX-GUA,Salamanca,town,20.57,-101.20,,,,,3,mx-crt,2026-12-28
+mx-ez9t7,1570,XERF,FER043785CO-105318,MX-COA,Ciudad Acuña,town,29.32,-100.95,,,,,3,mx-crt,2026-12-28
+mx-38cvc,1570,XECSGG,FER102930CO-518701,MX-GUA,Comonfort,town,20.72,-100.76,,,,,3,mx-crt,2026-12-28
+mx-v3m0a,1570,XECSGH,FER103167CO-521543,MX-NLE,Monterrey,town,25.68,-100.32,,,,,3,mx-crt,2026-12-28
+mx-qwme2,1570,XECCAZ,FER101989CO-520893,MX-HID,Tepeapulco,town,19.80,-98.50,,,,,3,mx-crt,2026-12-28
+mx-fmk24,1590,XECCBB,FER101950CO-520539,MX-GUA,San Francisco del Rincón,town,21.02,-101.86,,,,,3,mx-crt,2026-12-28
+mx-jxx6r,1590,XEVOZ,FER033569CO-104760,MX-CMX,Sin Dato,,,,,,,,3,mx-crt,2026-12-28
+mx-hgjc9,1600,XECCBC,FER102021CO-520880,MX-PUE,Ciudad Serdán,town,18.99,-97.45,,,,,3,mx-crt,2026-12-28
+mx-0hyy1,1600,XEGEM,FER045661CO-102741,MX-MEX,Metepec,town,19.25,-99.60,,,,,3,mx-crt,2026-12-28
+mx-1pmny,1610,XESCMC,FER105703CO-517564,MX-MIC,El Llano (San Miguel Canario),town,20.03,-102.38,,,,,3,mx-crt,2026-12-28
+mx-30z3f,1620,XECSCGU,FER098270CO-517932,MX-CHH,Guachochi,town,27.17,-107.29,,,,,3,mx-crt,2026-12-28
+mx-55rq6,1620,XECSIA,FER098950CO-518440,MX-MIC,Pátzcuaro,town,19.51,-101.61,,,,,3,mx-crt,2026-12-28
+mx-mj00s,1630,XECPTB,FER105980CO-101909,MX-BCN,Sin Dato,,,,,,,,3,mx-crt,2026-12-28
+mx-rtexy,1630,XESCAH,FER101883CO-520717,MX-MIC,Tarímbaro,town,19.80,-101.18,,,,,3,mx-crt,2026-12-28
+mx-re9wr,1640,XECSIB,FER098942CO-518441,MX-MIC,Zamora de Hidalgo,town,19.98,-102.29,,,,,3,mx-crt,2026-12-28
+mx-mgmaw,1650,XECPCM,FER104296CO-104873,MX-CMX,Sin Dato,,,,,,,,3,mx-crt,2026-12-28
+mx-55z8s,1670,XEANAH,FER105494CO-105290,MX-MEX,Huixquilucan de Degollado,town,19.36,-99.35,,,,,3,mx-crt,2026-12-28
+mx-w5n1t,1670,XEFCR,FER097162CO-517262,MX-TAM,Reynosa,town,26.08,-98.28,,,,,3,mx-crt,2026-12-28
+mx-tsmj6,1670,XECSCA,FER098058CO-517777,MX-GUA,Tarandacuao,town,20.00,-100.52,,,,,3,mx-crt,2026-12-28
+mx-rtsmf,1680,XECSIC,FER098952CO-518438,MX-MIC,Morelia,town,19.65,-101.25,,,,,3,mx-crt,2026-12-28
+mx-4b6xy,1700,XEPE,FER036996CO-104697,MX-BCN,Tijuana,town,32.50,-117.00,,,,,3,mx-crt,2026-12-28

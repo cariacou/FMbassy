@@ -1,0 +1,16 @@
+# check.py, build.py, lookup.py, release.py and the tests in tools/tests need none of these: Python 3.11 is enough.
+# Each importer and logo tool imports what it needs and says so by itself. rsvg-convert (librsvg) draws the SVG logos.
+Pillow
+numpy
+requests
+scipy
+scikit-image
+openpyxl
+xlrd
+pdfplumber
+pypdf
+lxml
+shapely
+pypinyin
+pykakasi
+korean-romanizer

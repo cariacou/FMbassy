@@ -1,0 +1,517 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+hr-8eybq,C201,E3,,,,,,,,,,,,,,2,ne-dab-fm-monitor,2026-12-28
+hr-wknq6,C202,E3,,,,,,,,,,,,,,2,ne-dab-fm-monitor,2026-12-28
+hr-ndvan,C204,E3,,,,,,,,,,,,,,2,ne-dab-fm-monitor,2026-12-28
+hr-hvc8p,,,,87600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-v8wr4,,,,87600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,87600,,,,Poreč,town,45.23,13.60,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-wknq6,,,,87600,,,,Ugljan,town,44.13,15.10,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-y2ahv,,,,87600,,,,Đurđevac,town,46.04,17.07,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,87700,,,,Blato na Korčuli,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,87700,,,,Lička Plješivica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-61c4x,,,,87700,,,,Pula,town,44.87,13.85,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,87700,,,,Vrlika,town,43.91,16.40,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-0zte2,,,,87800,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,87800,,,,Fužine,town,45.31,14.72,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,87900,,,,Cres,town,44.96,14.41,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,87900,,,,Garešnica,town,45.57,16.94,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-8eybq,,,,87900,,,,Obrovac,town,44.20,15.68,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-4pzjt,,,,88000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-3aggy,,,,88000,,,,Beli Manastir,town,45.77,18.60,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,88000,,,,Orlovača,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,88000,,,,Prezid,town,45.64,14.58,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,88100,,,,Koromačno,town,44.97,14.12,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-rc1jg,,,,88100,,,,Sljeme,town,45.93,15.97,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-rc2dw,,,,88100,,,,Šibenik - Šubićevac,town,43.73,15.89,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,88200,,,,Brgud,town,44.04,15.75,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-keanc,,,,88200,,,,Rota,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-30c0q,,,,88300,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,88300,,,,Borinci,town,45.31,18.77,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-srs6d,,,,88300,,,,Novska,town,45.34,16.98,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,88300,,,,Poreč,town,45.23,13.60,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-n0xpa,,,,88400,,,,Komiža,town,43.04,16.09,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,88400,,,,Rabac,town,45.08,14.16,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,88400,,,,Srb,town,44.36,16.13,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,88500,,,,Hrvatska Kostajnica,town,45.23,16.54,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-yyv24,,,,88500,,,,Rovinj,town,45.08,13.63,,,,,1,hr-wikipedia-list,2026-12-28
+hr-z15mm,,,,88600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-z907c,,,,88600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,88600,,,,Martinšćica,town,44.82,14.36,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-85cah,,,,88600,,,,Velika Gorica,town,45.71,16.08,,,,,1,hr-wikipedia-list,2026-12-28
+hr-4pzjt,,,,88700,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-sgvva,,,,88700,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wmz29,,,,88700,,,,Našice,town,45.49,18.09,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,88700,,,,Raša,town,45.08,14.08,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-gf1a7,,,,88800,,,,Rijeka,town,45.33,14.44,,,,,1,hr-wikipedia-list,2026-12-28
+hr-vg8cm,,,,88800,,,,Vidova gora (Brač),,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,88900,,,,Gerovo,town,45.51,14.64,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,88900,,,,Srđ,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-0zte2,,,,89000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-mv172,,,,89000,,,,Drniš,town,43.86,16.16,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,89000,,,,Starigrad Paklenica,town,44.30,15.44,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wctm6,,,,89000,,,,Valpovo,town,45.66,18.42,,,,,1,hr-wikipedia-list,2026-12-28
+hr-rdpes,,,,89000,,,,Čazma,town,45.75,16.61,,,,,1,hr-wikipedia-list,2026-12-28
+hr-z15mm,,,,89100,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-e7kkd,,,,89100,,,,Zagreb,town,45.81,15.98,,,,,1,hr-wikipedia-list,2026-12-28
+hr-q7w8z,,,,89200,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,89200,,,,Vrsar,town,45.15,13.61,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,89200,,,,Čabar,town,45.60,14.65,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ywpw7,,,,89300,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,89300,,,,Klis,town,43.56,16.52,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,89300,,,,Maljen,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,89300,,,,Uljenje,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,89300,,,,Zlatarevac,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,89300,,,,Žejane,town,45.44,14.20,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ghz56,,,,89400,,,,Sisak,town,45.47,16.38,,,,,1,hr-wikipedia-list,2026-12-28
+hr-keanc,,,,89500,,,,Gruda,town,42.52,18.37,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-f73ad,,,,89600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,89600,,,,Nova Gradiška,town,45.26,17.38,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-f5be0,,,,89600,,,,Poreč,town,45.23,13.60,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,89600,,,,Požega,town,45.34,17.69,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-8eybq,,,,89600,,,,Promina,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-aanh9,,,,89700,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-deeqh,,,,89700,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,89700,,,,Biokovo,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,89700,,,,Rijeka,town,45.33,14.44,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-vg8cm,,,,89700,,,,Stipanov Grič,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,89800,,,,Unije,town,44.63,14.25,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,89900,,,,Savudrija,town,45.50,13.51,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,90000,,,,Koromačno,town,44.97,14.12,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,90000,,,,Kupjački Vrh,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,90000,,,,Šibenik - Šubićevac,town,43.73,15.89,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-acfm6,,,,90100,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-dh4n0,,,,90100,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,90100,,,,Brezovica,town,45.73,15.91,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,90100,,,,Hrvatska Kostajnica,town,45.23,16.54,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,90100,,,,Metković,town,43.05,17.65,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-a0y62,,,,90100,,,,Vela Luka,town,42.96,16.72,,,,,1,hr-wikipedia-list,2026-12-28
+hr-cbj99,,,,90200,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-rc2dw,,,,90200,,,,Knin,town,44.04,16.20,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,90200,,,,Limski kanal,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,90200,,,,Ugljan,town,44.13,15.10,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-gef92,,,,90200,,,,Vinkovci,town,45.29,18.80,,,,,1,hr-wikipedia-list,2026-12-28
+hr-33btf,,,,90300,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-fky5h,,,,90300,,,,Dugo Selo,town,45.81,16.24,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,90300,,,,Lastovo,town,42.77,16.90,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-keanc,,,,90300,,,,Lastovo,town,42.77,16.90,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,90400,,,,Rota,,,,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-wknq6,,,,90500,,,,Lička Plješivica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-0dh8s,,,,90500,,,,Vis,town,43.06,16.18,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,90600,,,,Cres,town,44.96,14.41,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-d3kty,,,,90600,,,,Imotski,town,43.45,17.22,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-8eybq,,,,90600,,,,Novigrad (Istra),town,45.31,13.56,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-yyv24,,,,90700,,,,Rovinj,town,45.08,13.63,,,,,1,hr-wikipedia-list,2026-12-28
+hr-vg8cm,,,,90700,,,,Sveta Nedjelja,town,45.80,15.78,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,90700,,,,Čabar,town,45.60,14.65,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,90800,,,,Dubrovnik – Lopud,town,42.64,18.11,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-8eybq,,,,90800,,,,Kalnik,town,46.13,16.46,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wajk5,,,,90800,,,,Senj,town,44.99,14.91,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,90800,,,,Šibenik,town,43.73,15.89,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-deeqh,,,,91000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-hvc8p,,,,91000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-e93c4,,,,91000,,,,Labin,town,45.09,14.12,,,,,1,hr-wikipedia-list,2026-12-28
+hr-jaf0q,,,,91000,,,,Nova Gradiška,town,45.26,17.38,,,,,1,hr-wikipedia-list,2026-12-28
+hr-jmwdh,,,,91000,,,,Zadar,town,44.12,15.23,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,91100,,,,Moslavačka Gora,,,,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-vg8cm,,,,91100,,,,Slatina,town,45.70,17.70,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,91200,,,,Osijek,town,45.55,18.69,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-d3kty,,,,91200,,,,Zagreb,town,45.81,15.98,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-8eybq,,,,91300,,,,Buje,town,45.41,13.66,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,91300,,,,Dubrovnik,town,42.64,18.11,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-8eybq,,,,91300,,,,Labinštica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,91300,,,,Mirkovica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,91300,,,,Slavonski Brod,town,45.16,18.02,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,91400,,,,Pula,town,44.87,13.85,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-6acyc,,,,91500,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,91500,,,,Brgud,town,44.04,15.75,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-1fr7m,,,,91500,,,,Daruvar,town,45.59,17.23,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,91600,,,,Brinje,town,45.00,15.13,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,91600,,,,Ilok,town,45.22,19.38,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,91600,,,,Ugljan,town,44.13,15.10,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-hgjcy,,,,91700,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-sgvva,,,,91700,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-0qn21,,,,91800,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-q832x,,,,91800,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,91800,,,,Ogulin,town,45.27,15.23,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-wknq6,,,,91900,,,,Srb,town,44.36,16.13,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-stq7e,,,,92000,,,,Blato,town,42.94,16.79,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,92000,,,,Mali Lošinj,town,44.53,14.47,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-517tw,,,,92000,,,,Slavonski Brod,town,45.16,18.02,,,,,1,hr-wikipedia-list,2026-12-28
+hr-4pzjt,,,,92100,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,92100,,,,Drenovci,town,44.92,18.91,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,92100,,,,Rota,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,92100,,,,Sljeme,town,45.93,15.97,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,C201,E3,HRT-HR 1,92100,,,,received at Vrhnika,,,,,,,,2,ne-dab-fm-monitor,2026-12-28
+hr-b98b8,,,,92300,,,,Donji Miholjac,town,45.76,18.17,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ndvan,,,,92300,,,,Maljen,,,,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-f73ad,,,,92400,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-y6ja7,,,,92400,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,92400,,,,Lastovo,town,42.77,16.90,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,92400,,,,Rovinj,town,45.08,13.63,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,92400,,,,Umag,town,45.43,13.52,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,92500,,,,Karlovac,town,45.49,15.55,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-3eknm,,,,92500,,,,Koprivnica,town,46.16,16.83,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,92500,,,,Unije,town,44.63,14.25,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ezpwz,,,,92600,,,,Rab,town,44.76,14.76,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,92600,,,,Zagreb,town,45.81,15.98,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-wknq6,,,,92700,,,,Martinšćica,town,44.82,14.36,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,92700,,,,Murter,town,43.82,15.59,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-0zte2,,,,92800,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,92800,,,,Blato na Korčuli,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-s2k1f,,,,92800,,,,Ivanec,town,46.22,16.12,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wqj32,,,,92800,,,,Mali Lošinj,town,44.53,14.47,,,,,1,hr-wikipedia-list,2026-12-28
+hr-nkqfw,,,,92900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-q832x,,,,92900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,92900,,,,Duge Njive,town,43.21,17.22,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8w6fy,,,,92900,,,,Sveti Ivan Zelina,town,45.96,16.24,,,,,1,hr-wikipedia-list,2026-12-28
+hr-dh4n0,,,,93000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-xcdn7,,,,93000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-hfy3s,,,,93000,,,,Samobor,town,45.80,15.72,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,93100,,,,Brodski Stupnik,town,45.17,17.80,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-xygcc,,,,93100,,,,Garešnica,town,45.57,16.94,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ghz56,,,,93100,,,,Sisak,town,45.47,16.38,,,,,1,hr-wikipedia-list,2026-12-28
+hr-vg8cm,,,,93200,,,,Buje,town,45.41,13.66,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,93200,,,,Dubrovnik – Sveti Ilija,town,42.64,18.11,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-e93c4,,,,93200,,,,Labin,town,45.09,14.12,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,93300,,,,Belje,town,45.61,18.74,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,93300,,,,Mirkovica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ym486,,,,93400,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-6vh3r,,,,93400,,,,Ludbreg,town,46.25,16.61,,,,,1,hr-wikipedia-list,2026-12-28
+hr-3kjk2,,,,93500,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,93500,,,,Straža,town,45.46,15.41,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-fv9kv,,,,93600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-f5be0,,,,93600,,,,Poreč,town,45.23,13.60,,,,,1,hr-wikipedia-list,2026-12-28
+hr-26vja,,,,93600,,,,Zagreb,town,45.81,15.98,,,,,1,hr-wikipedia-list,2026-12-28
+hr-q832x,,,,93700,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,93700,,,,Hvar,town,43.17,16.44,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-5jhcc,,,,93800,,,,Gospić,town,44.55,15.37,,,,,1,hr-wikipedia-list,2026-12-28
+hr-5b7qm,,,,93800,,,,Jastrebarsko,town,45.67,15.65,,,,,1,hr-wikipedia-list,2026-12-28
+hr-maejw,,,,93800,,,,Novigrad (Istra),town,45.31,13.56,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-3dmg0,,,,93900,,,,Bjelovar,town,45.90,16.85,,,,,1,hr-wikipedia-list,2026-12-28
+hr-maejw,,,,93900,,,,Limski kanal,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vvk1g,,,,94000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,94000,,,,Šibenik - Šubićevac,town,43.73,15.89,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,94200,,,,Vela Luka,town,42.96,16.72,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-maejw,,,,94200,,,,Vrsar,town,45.15,13.61,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-z15mm,,,,94300,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,94300,,,,Poreč,town,45.23,13.60,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,94300,,,,Zagreb - Tusti Vrh,town,45.81,15.98,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,94400,,,,Brinje,town,45.00,15.13,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-8eybq,,,,94400,,,,Korčula,town,42.96,17.14,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-rc2dw,,,,94400,,,,Promina,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,94400,,,,Pula,town,44.87,13.85,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,94400,,,,Pučišća,town,43.35,16.73,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,94400,,,,Savudrija,town,45.50,13.51,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-acd82,,,,94500,,,,Brgud,town,44.04,15.75,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-5mjss,,,,94500,,,,Ploče,town,43.06,17.43,,,,,1,hr-wikipedia-list,2026-12-28
+hr-a48g6,,,,94500,,,,Vrbovec,town,45.88,16.42,,,,,1,hr-wikipedia-list,2026-12-28
+hr-s30xf,,,,94700,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ndvan,,,,94800,,,,Korčula,town,42.96,17.14,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-wknq6,,,,94800,,,,Lopud,town,42.69,17.95,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-jxhf5,,,,94800,,,,Pag,town,44.45,15.06,,,,,1,hr-wikipedia-list,2026-12-28
+hr-yyv24,,,,94800,,,,Rovinj,town,45.08,13.63,,,,,1,hr-wikipedia-list,2026-12-28
+hr-c5nkm,,,,94900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,94900,,,,Papuk,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,94900,,,,Vrgorac Gomila,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-f73ad,,,,95000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-p5xyg,,,,95000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,95000,,,,Brezovica,town,45.73,15.91,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-e93c4,,,,95000,,,,Labin,town,45.09,14.12,,,,,1,hr-wikipedia-list,2026-12-28
+hr-dt7td,,,,95100,,,,Grubišno Polje,town,45.70,17.17,,,,,1,hr-wikipedia-list,2026-12-28
+hr-acd82,,,,95100,,,,Rijeka - Pulac,town,45.33,14.44,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,95100,,,,Uljenje,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,95100,,,,Ćelevac,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8gaak,,,,95200,,,,Slunj,town,45.11,15.58,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d9h3r,,,,95200,,,,Varaždin,town,46.30,16.34,,,,,1,hr-wikipedia-list,2026-12-28
+hr-e7nn3,,,,95400,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-f7w6k,,,,95400,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-s30xf,,,,95400,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-jzm46,,,,95400,,,,Pula,town,44.87,13.85,,,,,1,hr-wikipedia-list,2026-12-28
+hr-sgvva,,,,95500,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,95500,,,,Brodski Stupnik,town,45.17,17.80,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,95500,,,,Metković,town,43.05,17.65,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,95500,,,,Ugljan,town,44.13,15.10,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-s7qx6,,,,95600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,95600,,,,Cres,town,44.96,14.41,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,95600,,,,Komiža,town,43.04,16.09,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-5fe55,,,,95600,,,,Trogir,town,43.51,16.25,,,,,1,hr-wikipedia-list,2026-12-28
+hr-7x710,,,,95700,,,,Orahovica,town,45.53,17.88,,,,,1,hr-wikipedia-list,2026-12-28
+hr-vxp2q,,,,95800,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,95800,,,,Zlatarevac,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-bc68c,,,,96000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-q7w8z,,,,96000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,96000,,,,Maljen,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,96000,,,,Prezid,town,45.64,14.58,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,96100,,,,Borinci,town,45.31,18.77,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,96100,,,,Ivanščica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,96100,,,,Labinštica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-q7w8z,,,,96300,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-q832x,,,,96300,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ym486,,,,96300,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-maejw,,,,96300,,,,Koromačno,town,44.97,14.12,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-maejw,,,,96400,,,,Buje,town,45.41,13.66,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-6v8kw,,,,96400,,,,Zagreb,town,45.81,15.98,,,,,1,hr-wikipedia-list,2026-12-28
+hr-zktte,,,,96500,,,,Vela Luka,town,42.96,16.72,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,96500,,,,Vrgorac Gomila,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-82bty,,,,96600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-hqtef,,,,96600,,,,Križevci,town,46.02,16.54,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,96600,,,,Slatina,town,45.70,17.70,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-cbj99,,,,96700,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-2dayj,,,,96800,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-fv9kv,,,,96800,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-4pzjt,,,,96900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-e3bep,,,,96900,,,,Beli Manastir,town,45.77,18.60,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,96900,,,,Vrlika,town,43.91,16.40,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-es0p9,,,,97000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,97000,,,,Hvar,town,43.17,16.44,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-hfk2e,,,,97000,,,,Metković,town,43.05,17.65,,,,,1,hr-wikipedia-list,2026-12-28
+hr-g72w4,,,,97000,,,,Virovitica,town,45.83,17.39,,,,,1,hr-wikipedia-list,2026-12-28
+hr-5jhcc,,,,97100,,,,Gospić,town,44.55,15.37,,,,,1,hr-wikipedia-list,2026-12-28
+hr-keanc,,,,97200,,,,Blato na Korčuli,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-hqbw2,,,,97200,,,,Split,town,43.51,16.44,,,,,1,hr-wikipedia-list,2026-12-28
+hr-r33s5,,,,97200,,,,Zadar,town,44.12,15.23,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,97300,,,,Psunj,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,97300,,,,Pula,town,44.87,13.85,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-d3kty,,,,97300,,,,Umag,town,45.43,13.52,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-d51a4,,,,97500,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-syfav,,,,97500,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,97500,,,,Mali Lošinj,town,44.53,14.47,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-79rt9,,,,97500,,,,Novi Marof,town,46.16,16.33,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,97500,,,,Stipanov Grič,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-hgjcy,,,,97600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-pz4mr,,,,97600,,,,Makarska,town,43.30,17.02,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,97700,,,,Pag,town,44.45,15.06,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-vg8cm,,,,97700,,,,Papuk,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,97700,,,,Slano,town,42.79,17.89,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-jwf8q,,,,97700,,,,Sveta Nedelja,town,43.14,16.59,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ndvan,,,,97800,,,,Vrlika,town,43.91,16.40,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-4pzjt,,,,97900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-6acyc,,,,97900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-hgjcy,,,,97900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-acd82,,,,97900,,,,Cres,town,44.96,14.41,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-acd82,,,,97900,,,,Kupjački Vrh,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,97900,,,,Split,town,43.51,16.44,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-nk1jn,,,,97900,,,,Zlatar,town,46.09,16.07,,,,,1,hr-wikipedia-list,2026-12-28
+hr-1wt7f,,,,98000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-4pzjt,,,,98000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-e7kkd,,,,98000,,,,Zagreb,town,45.81,15.98,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,98100,,,,Belje,town,45.61,18.74,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ssj42,,,,98100,,,,Nova Gradiška,town,45.26,17.38,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,98100,,,,Ćelevac,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,98200,,,,Rabac,town,45.08,14.16,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,98200,,,,Raša,town,45.08,14.08,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-pz4mr,,,,98400,,,,Makarska,town,43.30,17.02,,,,,1,hr-wikipedia-list,2026-12-28
+hr-z2jvv,,,,98400,,,,Rijeka,town,45.33,14.44,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,98400,,,,Trilj,town,43.62,16.72,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-4pzjt,,,,98500,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,98500,,,,Pag,town,44.45,15.06,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,98500,,,,Slavonski Brod,town,45.16,18.02,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-wknq6,,,,98500,,,,Sljeme,town,45.93,15.97,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,98500,,,,Srđ,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,98500,,,,Šibenik – Šibenski most,town,43.73,15.89,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-wknq6,C202,E3,HRT-HR 2,98500,,,,received at Vrhnika,,,,,,,,2,ne-dab-fm-monitor,2026-12-28
+hr-wknq6,,,,98600,,,,Gerovo,town,45.51,14.64,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,98600,,,,Osijek,town,45.55,18.69,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-wknq6,,,,98700,,,,Žejane,town,45.44,14.20,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-7rv19,,,,98800,,,,Prelog,town,46.34,16.62,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,98900,,,,Biokovo,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-es0p9,,,,99000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-y6ja7,,,,99000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,99000,,,,Promina,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,99000,,,,Starigrad Paklenica,town,44.30,15.44,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-2dayj,,,,99100,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-1gepg,,,,99100,,,,Osijek,town,45.55,18.69,,,,,1,hr-wikipedia-list,2026-12-28
+hr-6acyc,,,,99200,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-3dmg0,,,,99200,,,,Bjelovar,town,45.90,16.85,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,99200,,,,Brinje,town,45.00,15.13,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,99200,,,,Obrovac,town,44.20,15.68,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-fv9kv,,,,99300,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-dryj4,,,,99300,,,,Drenovci,town,44.92,18.91,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wggv9,,,,99300,,,,Maruševec,town,46.28,16.19,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,99300,,,,Split,town,43.51,16.44,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-8eybq,,,,99300,,,,Učka,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-n30cj,,,,99400,,,,Ivanić Grad,town,45.71,16.40,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,99400,,,,Murter,town,43.82,15.59,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-bc68c,,,,99500,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ywpw7,,,,99500,,,,Đakovo,town,45.31,18.41,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ym486,,,,99600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,99600,,,,Lopud,town,42.69,17.95,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-e93c4,,,,99700,,,,Labin,town,45.09,14.12,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,99700,,,,Psunj,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wajk5,,,,99800,,,,Senj,town,44.99,14.91,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,99800,,,,Vidova gora (Brač),,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,100000,,,,Promina,,,,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-maejw,,,,100000,,,,Pula,town,44.87,13.85,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,100000,,,,Vrbovsko,town,45.37,15.08,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-hvc8p,,,,100100,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ysxtz,,,,100100,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-v8wr4,,,,100200,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-n0xpa,,,,100200,,,,Hvar,town,43.17,16.44,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,100300,,,,Jasenice,town,42.59,18.27,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,100300,,,,Korčula,town,42.96,17.14,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,100300,,,,Lička Plješivica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,100300,,,,Sinj,town,43.70,16.64,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,100300,,,,Slano,town,42.79,17.89,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,100400,,,,Labinštica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-w3z06,,,,100400,,,,Marija Bistrica,town,46.01,16.11,,,,,1,hr-wikipedia-list,2026-12-28
+hr-0xrrg,,,,100500,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,100500,,,,Ilok,town,45.22,19.38,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,100500,,,,Učka,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-deeqh,,,,100600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,100600,,,,Orlovača,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-z907c,,,,100700,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-vgmww,,,,100700,,,,Borovo,town,45.41,18.98,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,100700,,,,Slatina,town,45.70,17.70,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,100800,,,,Slano,town,42.79,17.89,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,100800,,,,Vratnik I,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-z4514,,,,101000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-n0xpa,,,,101000,,,,Labinštica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-keanc,,,,101100,,,,Vela Luka,town,42.96,16.72,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-y4zv9,,,,101300,,,,Belišće,town,45.68,18.41,,,,,1,hr-wikipedia-list,2026-12-28
+hr-v2jtc,,,,101300,,,,Ilok,town,45.22,19.38,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,101300,,,,Jasenice,town,42.59,18.27,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-31xks,,,,101300,,,,Slavonski Brod,town,45.16,18.02,,,,,1,hr-wikipedia-list,2026-12-28
+hr-maejw,,,,101300,,,,Učka,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-hedxk,,,,101400,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-sgvva,,,,101500,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-84z5e,,,,101500,,,,Vukovar,town,45.35,19.00,,,,,1,hr-wikipedia-list,2026-12-28
+hr-0zte2,,,,101600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8kmxf,,,,101700,,,,Buje,town,45.41,13.66,,,,,1,hr-wikipedia-list,2026-12-28
+hr-vg8cm,,,,101700,,,,Fužine,town,45.31,14.72,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,101700,,,,Gruda,town,42.52,18.37,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-acd82,,,,101700,,,,Prezid,town,45.64,14.58,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,101700,,,,Žejane,town,45.44,14.20,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-fky5h,,,,101800,,,,Dugo Selo,town,45.81,16.24,,,,,1,hr-wikipedia-list,2026-12-28
+hr-4hngj,,,,101800,,,,Ugljan,town,44.13,15.10,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-n0xpa,,,,102000,,,,Biokovo,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-dryj4,,,,102000,,,,Psunj,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-e86s6,,,,102100,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-vg8cm,,,,102100,,,,Pula,town,44.87,13.85,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-6acyc,,,,102200,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,102200,,,,Novigrad (Istra),town,45.31,13.56,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,102200,,,,Straža,town,45.46,15.41,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,102300,,,,Stipanov Grič,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,102300,,,,Šibenik - Šubićevac,town,43.73,15.89,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,102400,,,,Ivanščica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-dryj4,,,,102400,,,,Osijek - Josipovac,town,45.55,18.69,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,102400,,,,Rabac,town,45.08,14.16,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,102400,,,,Velika Petka,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,102400,,,,Vukovar,town,45.35,19.00,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-amd04,,,,102500,,,,Zagreb,town,45.81,15.98,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ywpw7,,,,102600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,102600,,,,Limski kanal,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,102600,,,,Mali Lošinj,town,44.53,14.47,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-0qn21,,,,102700,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-acd82,,,,102700,,,,Mirkovica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-dryj4,,,,102800,,,,Belje,town,45.61,18.74,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,102900,,,,Klis,town,43.56,16.52,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,103000,,,,Rota,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-4hngj,,,,103000,,,,Ćelevac,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,103200,,,,Virovitica,town,45.83,17.39,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-d3kty,,,,103300,,,,Fužine,town,45.31,14.72,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-d3kty,,,,103300,,,,Gospić,town,44.55,15.37,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-vg8cm,,,,103400,,,,Osijek - Josipovac,town,45.55,18.69,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,103400,,,,Pag,town,44.45,15.06,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8eybq,,,,103400,,,,Vela Luka,town,42.96,16.72,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,103500,,,,Sljeme,town,45.93,15.97,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-ndvan,C204,E3,+ HKR +,103500,,,,received at Vrhnika,,,,,,,,2,ne-dab-fm-monitor,2026-12-28
+hr-d3kty,,,,103600,,,,Krk,town,45.03,14.58,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-wknq6,,,,103600,,,,Rovinj,town,45.08,13.63,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,103700,,,,Buje,town,45.41,13.66,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-keanc,,,,103700,,,,Slano,town,42.79,17.89,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ywpw7,,,,103800,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-keanc,,,,103800,,,,Korčula,town,42.96,17.14,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-maejw,,,,103800,,,,Raša,town,45.08,14.08,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,103900,,,,Psunj,,,,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-txe2s,,,,104000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-acd82,,,,104000,,,,Fužine,town,45.31,14.72,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-f7w6k,,,,104100,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-vg8cm,,,,104100,,,,Kupjački Vrh,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,104100,,,,Lička Plješevica,,,,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-vg8cm,,,,104100,,,,Murter,town,43.82,15.59,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,104200,,,,Krapina,town,46.16,15.87,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-vg8cm,,,,104300,,,,Imotski,town,43.45,17.22,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,104300,,,,Rabac,town,45.08,14.16,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-wknq6,,,,104400,,,,Drenovci,town,44.92,18.91,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,104400,,,,Papuk,,,,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-vg8cm,,,,104500,,,,Knin,town,44.04,16.20,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ndvan,,,,104500,,,,Stipanov Grič,,,,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-n0xpa,,,,104500,,,,Vidova gora (Brač),,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-26vja,,,,104500,,,,Zagreb,town,45.81,15.98,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ndvan,,,,104500,,,,Šibenik,town,43.73,15.89,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-vg8cm,,,,104700,,,,Karlovac - Martinšćak,town,45.49,15.55,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-acd82,,,,104700,,,,Učka,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-6acyc,,,,104900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-f49pa,,,,104900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-hgjcy,,,,104900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-z907c,,,,104900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-85cah,,,,104900,,,,Velika Gorica,town,45.71,16.08,,,,,1,hr-wikipedia-list,2026-12-28
+hr-3exev,,,,104900,,,,Vidovec,town,46.28,16.24,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ndvan,,,,104900,,,,Vinkovci,town,45.29,18.80,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-keanc,,,,105000,,,,Srđ,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-fbqvq,,,,105000,,,,Vrgorac,town,43.21,17.37,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,105100,,,,Kupjački Vrh,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,105100,,,,Slavonski Brod,town,45.16,18.02,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-dryj4,,,,105300,,,,Borinci,town,45.31,18.77,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-n0xpa,,,,105300,,,,Orlovača,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,105300,,,,Učka,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-rdpes,,,,105400,,,,Čazma,town,45.75,16.61,,,,,1,hr-wikipedia-list,2026-12-28
+hr-9pptx,,,,105500,,,,Okučani,town,45.26,17.20,,,,,1,hr-wikipedia-list,2026-12-28
+hr-zcdj7,,,,105600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-vg8cm,,,,105600,,,,Uljenje,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,105600,,,,Zadar - Bokanjac,town,44.12,15.23,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,105600,,,,Zagreb,town,45.81,15.98,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-dryj4,,,,105600,,,,Zlatarevac,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-5jhcc,,,,105700,,,,Gospić,town,44.55,15.37,,,,,1,hr-wikipedia-list,2026-12-28
+hr-dryj4,,,,105800,,,,Ilok,town,45.22,19.38,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,105800,,,,Kalnik,town,46.13,16.46,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-n0xpa,,,,105800,,,,Vrlika,town,43.91,16.40,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,105800,,,,Vrsar,town,45.15,13.61,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-4hngj,,,,105900,,,,Pag,town,44.45,15.06,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-0qn21,,,,106000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,106000,,,,Umag,town,45.43,13.52,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,106100,,,,Gruda,town,42.52,18.37,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-deeqh,,,,106200,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-keanc,,,,106200,,,,Ston,town,42.84,17.70,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,106400,,,,Ivanščica,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-hr887,,,,106400,,,,Šibenik,town,43.73,15.89,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,106500,,,,Brač,,,,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-keanc,,,,106500,,,,Lopud,town,42.69,17.95,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,106600,,,,Bjelovar,town,45.90,16.85,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-d3kty,,,,106600,,,,Dubrovnik,town,42.64,18.11,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-ndvan,,,,106700,,,,Učka,,,,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-wknq6,,,,106800,,,,Papuk,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,106800,,,,Straža,town,45.46,15.41,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-6v8kw,,,,106800,,,,Zagreb,town,45.81,15.98,,,,,1,hr-wikipedia-list,2026-12-28
+hr-e86s6,,,,106900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-s7qx6,,,,106900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-zw5n0,,,,106900,,,,Petrinja,town,45.44,16.29,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ym486,,,,107000,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-f73ad,,,,107100,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,107100,,,,Metković,town,43.05,17.65,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-f7w6k,,,,107200,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-wknq6,,,,107200,,,,Duge Njive,town,43.21,17.22,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-4pzjt,,,,107300,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,107300,,,,Buzet,town,45.41,13.97,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-d3kty,,,,107300,,,,Koprivnica,town,46.16,16.83,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-d3kty,,,,107300,,,,Zadar – Ćelavac,town,44.12,15.23,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-5qd7c,,,,107400,,,,Imotski,town,43.45,17.22,,,,,1,hr-wikipedia-list,2026-12-28
+hr-acd82,,,,107400,,,,Mali Lošinj,town,44.53,14.47,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-ghfwf,,,,107400,,,,Slatina,town,45.70,17.70,,,,,1,hr-wikipedia-list,2026-12-28
+hr-8eybq,,,,107400,,,,Vratnik I,,,,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-8ws2h,,,,107500,,,,Korčula,town,42.96,17.14,,,,,1,hr-wikipedia-list,2026-12-28
+hr-acd82,,,,107500,,,,Mrkopalj,town,45.32,14.86,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,107500,,,,Slavonski Brod,town,45.16,18.02,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-d3kty,,,,107500,,,,Čakovec,town,46.38,16.43,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-dh4n0,,,,107600,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-d3kty,,,,107600,,,,Dubrovnik,town,42.64,18.11,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-vg8cm,,,,107700,,,,Brezovica,town,45.73,15.91,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-wknq6,,,,107800,,,,Fužine,town,45.31,14.72,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-vg8cm,,,,107800,,,,Kalnik,town,46.13,16.46,,,,,3,hr-hrt-frequencies,2026-12-28
+hr-d3kty,,,,107800,,,,Knin,town,44.04,16.20,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-e8mtj,,,,107800,,,,Osijek,town,45.55,18.69,,,,,1,hr-wikipedia-list,2026-12-28
+hr-0zte2,,,,107900,,,,,,,,,,,,1,hr-wikipedia-list,2026-12-28
+hr-ndvan,,,,107900,,,,Biokovo,,,,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-d3kty,,,,107900,,,,Rovinj,town,45.08,13.63,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-ndvan,,,,107900,,,,Slatina,town,45.70,17.70,,,,,3,hr-otvoreni-hkr-frequencies,2026-12-28
+hr-vg8cm,,,,107900,,,,Slavonski Brod,town,45.16,18.02,,,,,3,hr-hrt-frequencies,2026-12-28

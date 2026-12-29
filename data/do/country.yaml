@@ -1,0 +1,21 @@
+code: DO
+name: Dominican Republic
+rds: partial
+fm_total: 313
+fm_total_unit: transmitters
+fm_total_year: 2024
+fm_total_kind: official
+fm_total_source: https://indotel.gob.do/wp-content/uploads/2024/09/Listado-FM-web-vf1-1_10-9-20224.xlsx
+fm_total_note: Entries of the regulator's FM list of September 2024, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 10
+fm_level: national
+fm_as_of: 2026-12-28
+fm_basis: INDOTEL's FM list joined with the stations' own pages and Radio-Browser
+am_level: national
+am_as_of: 2026-12-28
+am_basis: INDOTEL's FM list joined with the stations' own pages and Radio-Browser
+dab_level: none
+notes: The regulator's list has frequency, place and company but no station names; stations named by themselves or by Radio-Browser on a listed frequency are here.

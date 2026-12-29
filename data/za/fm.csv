@@ -1,0 +1,1249 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+za-k85n4,,,,87600,,,ZA-WC,Beaufort West,tx,-32.26,22.51,2,,,,2,za-icasa-plan,2026-12-28
+za-1k4a9,,,,87600,,,ZA-GP,Eldorado Park,tx,-26.29,27.9,0.1,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,87600,,,ZA-EC,Entshatshongo,tx,-32.14,28.67,10,,,,2,za-icasa-plan,2026-12-28
+za-czr7v,,,,87600,,,ZA-WC,Franschhoek,tx,-33.91,19.07,0.1,,,,1,za-icasa-plan,2026-12-28
+za-7wrd2,,,,87600,,,ZA-MP,Kwaggafontein,tx,-25.24,28.96,1,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,87600,,,ZA-NW,Logagane,tx,-25.82,24.89,0.03,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,87600,,,ZA-LP,Louis Trichardt,tx,-23,29.76,15,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,87600,,,ZA-KZN,Manguzi,tx,-26.98,32.75,0.02,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,87600,,,ZA-FS,Marquard,tx,-28.64,27.41,0.01,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,87600,,,ZA-KZN,Pondwane,tx,-27.79,31.05,0.02,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,87600,,,ZA-NW,Rustenburg,tx,-25.62,27.12,4,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,87600,,,ZA-WC,Simonstown,tx,-34.2,18.43,0.06,,,,2,za-icasa-plan,2026-12-28
+za-cwd0z,,,,87600,,,ZA-GP,Tembisa,tx,-26.02,28.19,0.1,,,,1,za-icasa-plan,2026-12-28
+za-fqhbe,,,,87700,,,ZA-MP,Dullstroom,tx,-25.57,30.19,10,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,87700,,,ZA-KZN,Durban,tx,-29.77,30.72,25,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,87700,,,ZA-MP,Hectorspruit,tx,-25.48,31.61,0.4,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,87700,,,ZA-GP,Heidelberg,tx,-26.49,28.35,0.1,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,87700,,,ZA-NC,Kelokilwe,tx,-26.91,23.78,0.01,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,87800,,,ZA-WC,Hout Bay,tx,-34.01,18.35,0.02,,,,2,za-icasa-plan,2026-12-28
+za-vcz14,,,,87800,,,ZA-WC,Riversdale,tx,-34.02,21.13,1.3,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,87800,,,ZA-WC,Stellenbosch,tx,-33.92,18.87,0.02,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,87800,,,ZA-FS,Thaba Nchu,tx,-29.26,26.76,10,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,87800,,,ZA-FS,Vrede Lp,tx,-27.42,29.15,0.01,,,,2,za-icasa-plan,2026-12-28
+za-atwz7,,,,87800,,,ZA-LP,Wolkberg,tx,-24,29.95,2,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,87900,,,ZA-NC ZA-FS,Kimberley,tx,-28.85,24.9,10,,,,2,za-icasa-plan,2026-12-28
+za-qtkka,,,,87900,,,ZA-WC,Knysna,tx,-34.08,23.05,0.1,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,87900,,,ZA-KZN,Ladysmith,tx,-28.59,29.79,0.1,,,,2,za-icasa-plan,2026-12-28
+za-dnrqa,,,,87900,,,ZA-KZN,Mtubatuba,tx,-28.42,32.18,2,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,87900,,,ZA-EC,Parsons Hill,tx,-33.95,25.59,0.1,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,87900,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,33,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,87900,,,ZA-LP,Punda Maria,tx,-22.72,30.99,4,,,,2,za-icasa-plan,2026-12-28
+za-ynamy,,,,87900,,,ZA-WC,Worcester,tx,-33.63,19.47,0.05,,,,2,za-icasa-plan,2026-12-28
+za-yc6ya,,,,88000,,,ZA-EC,Butterworth,tx,-32.28,28.21,15,,,,2,za-icasa-plan,2026-12-28
+za-5bpsp,,,,88000,,,ZA-LP,Giyani,tx,-23.33,30.67,0.01,,,2026-12-28,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,88000,,,ZA-LP,Giyani,tx,-23.33,30.67,0.01,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,88000,,,ZA-LP,Indermark,tx,-23.08,29.11,0.02,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,88000,,,ZA-MP,Nelspruit,tx,-25.52,30.78,12,,,,2,za-icasa-plan,2026-12-28
+za-95602,,,,88000,,,ZA-NW,Pomfret,tx,-25.83,23.58,16.6,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,88000,,,ZA-FS,Senekal,tx,-28.26,27.51,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,88000,,,ZA-KZN,Tugela Ferry,tx,-28.77,30.44,0.01,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,88000,,,ZA-EC,Umtata,tx,-31.6,28.74,9.5,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,88100,,,ZA-FS,Boesmanskop,tx,-30.01,27.21,22,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,88100,,,ZA-LP ZA-MP,Burgersfort,tx,-24.56,30.26,50,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,88100,,,ZA-NW,Klerksdorp,tx,-26.75,26.41,10,,,,2,za-icasa-plan,2026-12-28
+za-pfws3,,,,88100,,,ZA-GP,Wits University,tx,-26.19,28.03,0.5,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,88200,,,ZA-MP,Davel,tx,-26.46,29.62,10,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,88200,,,ZA-LP,Gaba,tx,-22.78,30.71,1.5,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,88200,,,ZA-FS,Jagersfontein,tx,-29.76,25.43,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,88200,,,ZA-KZN,Port Shepstone,tx,-30.74,30.29,10,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,88200,,,ZA-WC,Tygerberg,tx,-33.88,18.6,1.3,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,88200,,,ZA-FS,Witsieshoek,tx,-28.52,28.85,0.2,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,88300,,,ZA-NC,Douglas,tx,-29.07,23.53,9.3,,,,2,za-icasa-plan,2026-12-28
+za-7sha4,,,,88300,,,ZA-WC,Ladismith (Cape),tx,-33.5,21.26,2.5,,,,2,za-icasa-plan,2026-12-28
+za-xnr7s,,,,88300,,,ZA-KZN,Nongoma,tx,-27.9,31.66,10,,,,1,za-icasa-plan,2026-12-28
+za-8486y,,,,88300,,,ZA-KZN,Pietermaritzburg,tx,-29.58,30.33,0.3,,,,2,za-icasa-plan,2026-12-28
+za-rt0z8,,,,88300,,,ZA-EC,Port Elizabeth,tx,-33.94,25.44,16,,,,2,za-icasa-plan,2026-12-28
+za-rt0z8,,,,88300,,,ZA-EC,Port Elizabeth 5,tx,-33.64,25.31,1,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,88300,,,ZA-LP,Potgietersrus,tx,-24.16,29.24,10,,,,2,za-icasa-plan,2026-12-28
+za-b74a7,,,,88400,,,ZA-MP,Bushbuckridge,tx,-24.86,31.11,0.5,,,,1,za-icasa-plan,2026-12-28
+za-t8db1,,,,88400,,,ZA-KZN,Durban North,tx,-29.76,31.04,1,,,,2,za-icasa-plan,2026-12-28
+za-91eha,,,,88400,,,ZA-KZN,Glencoe,tx,-28.15,29.95,1,,,,1,za-icasa-plan,2026-12-28
+za-7s209,,,,88400,,,ZA-GP,Johannesburg,tx,-26.19,28.01,38,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,88400,,,ZA-KZN ZA-EC,Matatiele,tx,-30.4,28.82,12,,,,2,za-icasa-plan,2026-12-28
+za-xem3y,,,,88500,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,10,,,,2,za-icasa-plan,2026-12-28
+za-vb53k,,,,88500,,,ZA-LP,Dbgim,tx,-23.74,30.38,0.2,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,88500,,,ZA-EC,East London,tx,-32.94,27.82,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,88500,,,ZA-NW,Enzelsberg,tx,-25.42,26.22,0.3,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,88500,,,ZA-WC,Paarl,tx,-33.71,18.94,0.3,,,,2,za-icasa-plan,2026-12-28
+za-8vcxw,,,,88500,,,ZA-EC,Port St Johns,tx,-31.61,29.53,3,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,88500,,,ZA-MP,Steynsdorp,tx,-26.13,31,0.02,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,88500,,,ZA-LP,Tolwe,tx,-23.08,28.46,10,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,88600,,,ZA-EC,Aliwal North,tx,-30.78,26.57,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,88600,,,ZA-WC,George,tx,-33.93,22.45,10,,,,2,za-icasa-plan,2026-12-28
+za-8n652,,,,88600,,,ZA-KZN,Greytown,tx,-29.01,30.54,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,88600,,,ZA-FS,Kroonstad,tx,-27.42,27.19,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,88600,,,ZA-NW,Madibogo,tx,-26.46,25.25,10,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,88600,,,ZA-WC,Table Mountain,tx,-33.96,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,88700,,,ZA-KZN,Impendle,tx,-29.59,29.88,0.02,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,88700,,,ZA-KZN,Louwsburg,tx,-27.56,31.28,10,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,88700,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,88700,,,ZA-NW,Mmabatho,tx,-25.84,25.61,10,,,,2,za-icasa-plan,2026-12-28
+za-gj047,,,,88700,,,ZA-LP,Vuwani,tx,-23.13,30.42,0.5,,,,1,za-icasa-plan,2026-12-28
+za-7s209,,,,88800,,,ZA-FS,Bethlehem,tx,-28.24,28.5,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,88800,,,ZA-NC,Taung,tx,-27.53,24.62,3,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,88800,,,ZA-LP,Thabazimbi,tx,-24.47,27.61,11,,,,2,za-icasa-plan,2026-12-28
+za-46wst,,,,88800,,,ZA-WC,Worcester 1,tx,-33.69,19.38,0.5,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,88900,,,ZA-WC,Barrydale,tx,-33.9,20.72,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7mx5e,,,,88900,,,ZA-NC,De Aar,tx,-30.46,23.99,1,,,,2,za-icasa-plan,2026-12-28
+za-zceg5,,,,88900,,,ZA-EC,Grahamstown,tx,-33.29,26.71,1,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,88900,,,ZA-MP ZA-LP,Hoedspruit,tx,-24.54,30.87,18,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,88900,,,ZA-EC,Joubertina,tx,-33.82,23.87,0.01,,,,2,za-icasa-plan,2026-12-28
+za-bm6ra,,,,88900,,,ZA-KZN,Matatiele,tx,-30.4,28.82,1,,,,2,za-icasa-plan,2026-12-28
+za-nbz2r,,,,88900,,,ZA-LP,Polokwane,tx,-23.91,29.45,0.001,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,88900,,,ZA-KZN,The Bluff,tx,-29.91,31.01,0.1,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,88900,,,ZA-GP ZA-NW,Welverdiend,tx,-26.45,27.25,60,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,89000,,,ZA-WC,Cape Town,tx,-34.05,18.39,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,89000,,,ZA-WC,Danabaai,tx,-34.19,22.04,0.03,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,89000,,,ZA-FS,Ladybrand,tx,-29.17,27.38,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,89000,,,ZA-GP,Menlo Park,tx,-25.77,28.27,0.04,,,,2,za-icasa-plan,2026-12-28
+za-bck55,,,,89000,,,ZA-KZN,Mpumalanga Ts,tx,-29.8,30.62,1,,,,2,za-icasa-plan,2026-12-28
+za-910xy,,,,89000,,,ZA-MP,Piet Retief,tx,-27.02,30.68,8.9,,,,2,za-icasa-plan,2026-12-28
+za-empfc,,,,89000,,,ZA-KZN,Ulundi,tx,-28.45,31.39,10,,,,2,za-icasa-plan,2026-12-28
+za-jpcmj,,,,89100,,,ZA-NC,Alexander Bay,tx,-28.61,16.5,0.05,,,,2,za-icasa-plan,2026-12-28
+za-keg0p,,,,89100,,,ZA-GP,Alexandra,tx,-26.11,28.1,0.01,,,,2,za-icasa-plan,2026-12-28
+za-sng6n,,,,89100,,,ZA-NC,Kimberley 1,tx,-28.74,24.77,1,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,89100,,,ZA-WC,Knysna,tx,-34.07,23.04,0.2,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,89100,,,ZA-NC,Madinonyane,tx,-26.81,23.78,0.02,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,89200,,,ZA-LP,Blouberg,tx,-23.07,28.99,0.2,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,89200,,,ZA-NW,Groot Marico,tx,-25.62,26.44,0.13,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,89200,,,ZA-EC,Krakeelrivier,tx,-33.81,23.72,0.02,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,89200,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,2,za-icasa-plan,2026-12-28
+za-r9rr0,,,,89200,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,2026-12-28,2,za-icasa-plan,2026-12-28
+za-7s209,,,,89200,,,ZA-FS,Petrus Steyn,tx,-27.52,28.32,10,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,89200,,,ZA-EC,Port Elizabeth,tx,-33.94,25.44,16,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,89200,,,ZA-EC,Sterkspruit,tx,-30.7,27.27,7.9,,,,2,za-icasa-plan,2026-12-28
+za-1ss52,,,,89200,,,ZA-WC,Worcester 2,tx,-33.63,19.43,0.001,,,,2,za-icasa-plan,2026-12-28
+za-ykg2b,,,,89300,,,ZA-LP,Botlokwa,tx,-23.5,29.72,0.25,,,,1,za-icasa-plan,2026-12-28
+za-xy60g,,,,89300,,,ZA-NC,Kuruman Hills,tx,-27.89,23.56,11,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,89300,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,11,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,89400,,,ZA-KZN,Durban North,tx,-29.76,31.04,6,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,89400,,,ZA-MP,Nelspruit,tx,-25.52,30.78,12,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,89400,,,ZA-FS,Theunissen,tx,-28.2,26.58,10,,,,2,za-icasa-plan,2026-12-28
+za-ybw34,,,,89500,,,ZA-EC,East London,tx,-32.94,27.82,1,,,,1,za-icasa-plan,2026-12-28
+za-8ysrx,,,,89500,,,ZA-WC,Oudtshoorn,tx,-33.67,22.27,9,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,89500,,,ZA-FS,Springfontein,tx,-30.27,25.77,10,,,,2,za-icasa-plan,2026-12-28
+za-zz9sx,,,,89500,,,ZA-WC,Tygerberg,tx,-33.88,18.6,0.25,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,89500,,,ZA-LP,Tzaneen,tx,-23.79,30,12,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,89500,,,ZA-MP ZA-KZN,Volksrust,tx,-27.31,29.89,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,89500,,,ZA-NW,Zeerust,tx,-25.86,26.05,11,,,,2,za-icasa-plan,2026-12-28
+za-1v93x,,,,89600,,,ZA-KZN,Donnybrook,tx,-29.92,29.86,10,,,,1,za-icasa-plan,2026-12-28
+za-xy60g,,,,89600,,,ZA-GP,Johannesburg,tx,-26.19,28.01,35,,,,2,za-icasa-plan,2026-12-28
+za-c0y4f,,,,89600,,,ZA-WC,Riversdale,tx,-34.02,21.13,10,,,,2,za-icasa-plan,2026-12-28
+za-6r4pb,,,,89700,,,ZA-EC,Grahamstown,tx,-33.3,26.53,0.25,,,,2,za-icasa-plan,2026-12-28
+za-910xy,,,,89700,,,ZA-MP,Lydenburg,tx,-25.11,30.43,0.01,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,89700,,,ZA-MP,Mbuzini,tx,-25.87,31.91,15.8,,,,2,za-icasa-plan,2026-12-28
+za-r9rr0,,,,89700,,,ZA-MP,Mbuzini,tx,-25.87,31.91,15.8,,,2026-12-28,2,za-icasa-plan,2026-12-28
+za-brj0a,,,,89700,,,ZA-MP,Middelburg 1,tx,-25.67,29.61,0.5,,,,1,za-icasa-plan,2026-12-28
+za-xy60g,,,,89700,,,ZA-NW,Piet Plessis,tx,-26.25,24.83,7.6,,,,2,za-icasa-plan,2026-12-28
+za-jpcmj,,,,89700,,,ZA-NC,Pofadder,tx,-29.24,18.94,5,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,89700,,,ZA-NC,Richmond Nc,tx,-31.41,23.95,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,89800,,,ZA-EC,Elands Height,tx,-30.8,28.12,50,,,,2,za-icasa-plan,2026-12-28
+za-qwhga,,,,89800,,,ZA-WC,Fishhoek,tx,-34.15,18.44,0.1,,,,2,za-icasa-plan,2026-12-28
+za-zceg5,,,,89800,,,ZA-EC,Kareedouw,tx,-34.03,24.43,6,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,89800,,,ZA-KZN,Nongoma,tx,-27.9,31.66,10,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,89800,,,ZA-LP,Nylstroom,tx,-24.8,28.43,0.2,,,,2,za-icasa-plan,2026-12-28
+za-vqcs1,,,,89800,,,ZA-NW,Rustenburg,tx,-25.62,27.12,4,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,89900,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,10,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,89900,,,ZA-KZN,Durban,tx,-29.77,30.72,25,,,,2,za-icasa-plan,2026-12-28
+za-g00bd,,,,89900,,,ZA-KZN,Griffins Hill,tx,-29,29.88,1,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,89900,,,ZA-FS,Petrus Steyn,tx,-27.52,28.32,10,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,89900,,,ZA-GP,Pretoria North,tx,-25.69,28.17,0.02,,,,2,za-icasa-plan,2026-12-28
+za-0jsh3,,,,89900,,,ZA-LP,Sibasa,tx,-22.95,30.45,5.6,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,89900,,,ZA-WC,Table Mountain,tx,-33.96,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-dbjs4,,,,89900,,,ZA-WC,Tulbagh,tx,-33.27,19.07,0.025,,,,2,za-icasa-plan,2026-12-28
+za-gz76n,,,,90000,,,ZA-EC,Burgersdorp,tx,-31,26.34,1,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,90000,,,ZA-KZN,Glencoe,tx,-28.15,29.95,10,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,90000,,,ZA-LP,Louis Trichardt,tx,-23,29.76,3,,,,2,za-icasa-plan,2026-12-28
+za-6mbf7,,,,90000,,,ZA-NW,Potchefstroom 1,tx,-26.72,27.07,0.25,,,,2,za-icasa-plan,2026-12-28
+za-7sha4,,,,90100,,,ZA-WC,George,tx,-33.93,22.45,10,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,90100,,,ZA-GP,Johannesburg,tx,-26.19,28.01,2.4,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,90100,,,ZA-EC ZA-KZN,Mount Ayliff,tx,-30.84,29.39,10,,,,2,za-icasa-plan,2026-12-28
+za-jf23w,,,,90100,,,ZA-MP,Nelspruit 1,tx,-25.59,30.78,1,,,,2,za-icasa-plan,2026-12-28
+za-c6xat,,,,90200,,,ZA-EC,Graaff-Reinet1,tx,-32.08,24.45,1,,,,1,za-icasa-plan,2026-12-28
+za-txhzf,,,,90200,,,ZA-NW,Hammanskraal,tx,-25.41,28.29,0.1,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,90200,,,ZA-NW,Pilanesberg,tx,-25.35,27.09,1.5,,,,2,za-icasa-plan,2026-12-28
+za-dvm7d,,,,90200,,,ZA-WC,Villiersdorp,tx,-33.97,19.51,10,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,90300,,,ZA-EC,Cala,tx,-31.55,27.75,10,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,90300,,,ZA-KZN,Eshowe,tx,-28.86,31.29,10,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,90300,,,ZA-LP,Haenertsburg,tx,-24,29.95,50,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,90300,,,ZA-FS,Kroonstad,tx,-27.42,27.19,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,90300,,,ZA-NC,Loxton,tx,-31.48,22.36,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7sha4,,,,90300,,,ZA-WC,Misgund,tx,-33.66,23.12,4,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,90300,,,ZA-MP,Piet Retief,tx,-27.02,30.68,8.913,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,90400,,,ZA-MP,Davel,tx,-26.46,29.62,10,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,90400,,,ZA-EC,Grahamstown,tx,-33.29,26.71,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,90400,,,ZA-NW,Makadima,tx,-25.44,25.82,0.03,,,,2,za-icasa-plan,2026-12-28
+za-hzpvn,,,,90400,,,ZA-KZN,Overport,tx,-29.84,31,2,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,90400,,,ZA-WC,Sea Point,tx,-33.91,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-h4md0,,,,90400,,,ZA-WC,Tygerberg,tx,-33.88,18.6,1.3,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,90500,,,ZA-NW ZA-NC,Christiana,tx,-27.88,24.93,11,,,,2,za-icasa-plan,2026-12-28
+za-7cvc3,,,,90500,,,ZA-GP,Cosmo City,tx,-26.02,27.93,0.05,,,,2,za-icasa-plan,2026-12-28
+za-pvse7,,,,90500,,,ZA-KZN,Greytown,tx,-29.01,30.54,10,,,,2,za-icasa-plan,2026-12-28
+za-5h4pj,,,,90500,,,ZA-MP,Nelspruit,tx,-25.52,30.78,12,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,90500,,,ZA-FS,Paul Roux,tx,-28.31,27.94,0.01,,,,2,za-icasa-plan,2026-12-28
+za-4hk3n,,,,90500,,,ZA-GP,Pretoria North,tx,-25.69,28.17,0.5,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,90600,,,ZA-MP,Chrissiesmeer,tx,-26.28,30.23,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,90600,,,ZA-FS,Ficksburg Town,tx,-28.88,27.86,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,90600,,,ZA-EC,Klipplaat,tx,-33.02,24.34,0.01,,,,2,za-icasa-plan,2026-12-28
+za-tyx90,,,,90600,,,ZA-EC,Lady Slipper,tx,-33.89,25.27,1,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,90600,,,ZA-LP,Modubung,tx,-23.64,30.29,0.01,,,,2,za-icasa-plan,2026-12-28
+za-erp2f,,,,90600,,,ZA-NW,Mogwase,tx,-25.18,27.28,2,,,,2,za-icasa-plan,2026-12-28
+za-pvse7,,,,90600,,,ZA-LP ZA-MP,Nylstroom,tx,-24.8,28.43,8,,,,2,za-icasa-plan,2026-12-28
+za-nn2hp,,,,90600,,,ZA-EC,Queenstown,tx,-31.73,26.78,1,,,,2,za-icasa-plan,2026-12-28
+za-2rfv7,,,,90600,,,ZA-GP,Vereeniging,tx,-26.68,27.91,0.15,,,,1,za-icasa-plan,2026-12-28
+za-r786k,,,,90600,,,ZA-MP,Wakkerstroom,tx,-27.34,30.16,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,90700,,,ZA-WC,Beaufort West,tx,-32.26,22.51,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,90700,,,ZA-WC,Franschhoek,tx,-33.91,19.07,0.02,,,,2,za-icasa-plan,2026-12-28
+za-jpcmj,,,,90700,,,ZA-NC,Garies,tx,-30.31,18.08,2.6,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,90700,,,ZA-LP,Louis Trichardt,tx,-23,29.76,15,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,90700,,,ZA-EC,Qokama,tx,-31.87,28.03,50,,,,2,za-icasa-plan,2026-12-28
+za-cdxs3,,,,90700,,,ZA-GP,Roodepoort1,tx,-26.15,27.86,0.1,,,,2,za-icasa-plan,2026-12-28
+za-1xp0w,,,,90700,,,ZA-KZN,Vryheid,tx,-27.74,30.79,5,,,,2,za-icasa-plan,2026-12-28
+za-ytgav,,,,90700,,,ZA-KZN,Vryheid,tx,-27.74,30.79,5,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,90800,,,ZA-EC,Bedford,tx,-32.63,26.05,5,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,90800,,,ZA-MP,Dullstroom,tx,-25.57,30.19,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,90800,,,ZA-KZN,Durban,tx,-29.77,30.72,25,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,90800,,,ZA-GP,Heidelberg,tx,-26.49,28.35,0.1,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,90800,,,ZA-NW,Louwna,tx,-26.91,24.14,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,90800,,,ZA-WC,Plettenberg Bay,tx,-34.06,23.37,0.04,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,90800,,,ZA-NC,Prieska,tx,-29.68,22.62,9,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,90900,,,ZA-EC,Barkly East,tx,-30.86,27.43,0.5,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,90900,,,ZA-LP,Ga-Mabula,tx,-23.62,27.97,10,,,,2,za-icasa-plan,2026-12-28
+za-qwhga,,,,90900,,,ZA-WC,Hout Bay,tx,-34.01,18.35,0.02,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,90900,,,ZA-KZN,Loskop,tx,-28.66,29.21,0.2,,,,2,za-icasa-plan,2026-12-28
+za-p0d9z,,,,90900,,,ZA-LP,Mphahlele,tx,-24.33,29.65,0.1,,,,1,za-icasa-plan,2026-12-28
+za-dvm7d,,,,90900,,,ZA-WC,Riversdale,tx,-34.02,21.13,13,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,90900,,,ZA-WC,Stellenbosch,tx,-33.92,18.87,0.02,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91000,,,ZA-EC,Hankey,tx,-33.83,24.87,0.01,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,91000,,,ZA-NC ZA-FS,Kimberley,tx,-28.85,24.9,10,,,,2,za-icasa-plan,2026-12-28
+za-atv04,,,,91000,,,ZA-KZN,Kokstad,tx,-30.61,29.49,0.05,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,91000,,,ZA-KZN,Ladysmith,tx,-28.59,29.79,0.1,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91000,,,ZA-EC,Parsons Hill,tx,-33.95,25.59,0.1,,,,2,za-icasa-plan,2026-12-28
+za-2fz84,,,,91000,,,ZA-LP,Polokwane,tx,-23.91,29.45,0.25,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,91000,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,33,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,91000,,,ZA-LP,Punda Maria,tx,-22.72,30.99,4,,,,2,za-icasa-plan,2026-12-28
+za-94v5n,,,,91000,,,ZA-GP,Vereeniging,tx,-26.68,27.88,0.5,,,,2,za-icasa-plan,2026-12-28
+za-ggbrr,,,,91000,,,ZA-GP,Vereeniging,tx,-26.68,27.88,0.5,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91100,,,ZA-EC,Butterworth,tx,-32.28,28.21,45,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,91100,,,ZA-LP,Ga-Korante,tx,-23.46,30.53,0.01,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,91100,,,ZA-LP,Hlohlokwe,tx,-24.22,30.43,0.01,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,91100,,,ZA-KZN,Keates Drift,tx,-28.85,30.51,0.01,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,91100,,,ZA-MP,Nelspruit,tx,-25.52,30.78,12,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91100,,,ZA-WC,Piketberg,tx,-32.82,18.74,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91200,,,ZA-FS,Boesmanskop,tx,-30.01,27.21,22,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91200,,,ZA-WC,Glentana,tx,-34.05,22.28,0.02,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91200,,,ZA-NW,Klerksdorp,tx,-26.75,26.41,10,,,,2,za-icasa-plan,2026-12-28
+za-x9r0g,,,,91200,,,ZA-WC,Napier,tx,-34.53,19.89,1,,,,2,za-icasa-plan,2026-12-28
+za-k632r,,,,91200,,,ZA-WC,Villiersdorp,tx,-33.97,19.51,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,91200,,,ZA-KZN,Vryheid,tx,-27.74,30.79,10,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,91300,,,ZA-MP,Davel,tx,-26.46,29.62,10,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,91300,,,ZA-LP,Gaba,tx,-22.78,30.71,0.2,,,,2,za-icasa-plan,2026-12-28
+za-dvm7d,,,,91300,,,ZA-WC,Plettenberg Bay,tx,-34.06,23.37,0.04,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,91300,,,ZA-KZN,Port Shepstone,tx,-30.74,30.29,10,,,,2,za-icasa-plan,2026-12-28
+za-qwhga,,,,91300,,,ZA-WC,Tygerberg,tx,-33.88,18.6,0.5,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91400,,,ZA-EC,Elliot,tx,-31.18,27.87,0.5,,,,2,za-icasa-plan,2026-12-28
+za-9nfqq,,,,91400,,,ZA-WC,Hawston,tx,-34.4,19.15,0.25,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91400,,,ZA-EC,Noupoort,tx,-31.3,24.93,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,91400,,,ZA-KZN,Pietermaritzburg,tx,-29.58,30.33,0.3,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,91400,,,ZA-LP,Potgietersrus,tx,-24.16,29.24,10,,,,2,za-icasa-plan,2026-12-28
+za-7atxf,,,,91500,,,ZA-KZN,Durban North,tx,-29.76,31.04,3,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,91500,,,ZA-GP,Johannesburg,tx,-26.19,28.01,38,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91500,,,ZA-KZN ZA-EC,Matatiele,tx,-30.4,28.82,12,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,91500,,,ZA-KZN,Ulundi,tx,-28.45,31.39,30,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,91600,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91600,,,ZA-EC,East London,tx,-32.94,27.82,10,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,91600,,,ZA-MP,Ekulindeni,tx,-26.05,31.01,0.02,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91600,,,ZA-WC,Paarl,tx,-33.71,18.94,0.3,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91600,,,ZA-EC,Patensie,tx,-33.76,24.83,0.01,,,,2,za-icasa-plan,2026-12-28
+za-4hz5g,,,,91600,,,ZA-NC,Springbok,tx,-29.58,17.81,1,,,,2,za-icasa-plan,2026-12-28
+za-4hz5g,,,,91600,,,ZA-NC,Springbok 1,tx,-29.67,17.88,0.001,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,91600,,,ZA-LP,Tolwe,tx,-23.08,28.46,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91700,,,ZA-EC,Aliwal North,tx,-30.78,26.57,10,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,91700,,,ZA-WC,George,tx,-33.93,22.45,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,91700,,,ZA-KZN,Greytown,tx,-29.01,30.54,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,91700,,,ZA-FS,Kroonstad,tx,-27.42,27.19,10,,,,2,za-icasa-plan,2026-12-28
+za-adb0c,,,,91700,,,ZA-MP,Lydenburg,tx,-25.11,30.43,0.1,,,,1,za-icasa-plan,2026-12-28
+za-yhkbf,,,,91700,,,ZA-NW,Madibogo,tx,-26.46,25.25,10,,,,2,za-icasa-plan,2026-12-28
+za-0jsh3,,,,91700,,,ZA-MP ZA-NW ZA-LP,Pankop,tx,-25.16,28.4,10,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,91700,,,ZA-WC,Sea Point,tx,-33.91,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91700,,,ZA-NC,Upington,tx,-28.88,21.74,8,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91800,,,ZA-EC,Cofimvaba,tx,-32,27.51,10,,,,2,za-icasa-plan,2026-12-28
+za-pvse7,,,,91800,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,2,za-icasa-plan,2026-12-28
+za-vqcs1,,,,91800,,,ZA-NW,Mmabatho,tx,-25.84,25.61,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,91800,,,ZA-KZN,Ntombeni,tx,-29.68,30.2,0.02,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91800,,,ZA-EC,Suurberg,tx,-33.25,25.57,11,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,91900,,,ZA-FS,Bethlehem,tx,-28.24,28.5,10,,,,2,za-icasa-plan,2026-12-28
+za-dvm7d,,,,91900,,,ZA-WC,Hermanus,tx,-34.41,19.22,0.1,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,91900,,,ZA-LP,Louis Trichardt,tx,-23,29.76,15.1,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,91900,,,ZA-EC ZA-KZN,Straalhoek,tx,-30.35,29.85,8.9,,,,2,za-icasa-plan,2026-12-28
+za-vqcs1,,,,91900,,,ZA-NC,Taung,tx,-27.53,24.62,5,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,92000,,,ZA-NC,De Aar,tx,-30.46,23.99,10,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,92000,,,ZA-MP ZA-LP,Hoedspruit,tx,-24.54,30.87,18,,,,2,za-icasa-plan,2026-12-28
+za-zceg5,,,,92000,,,ZA-EC,Misgund1,tx,-33.75,23.52,0.5,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,92000,,,ZA-KZN,The Bluff,tx,-29.91,31.01,0.1,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,92000,,,ZA-EC,Umtata,tx,-31.6,28.74,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,92000,,,ZA-GP ZA-NW,Welverdiend,tx,-26.45,27.25,60,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,92100,,,ZA-WC,Cape Town,tx,-34.05,18.39,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,92100,,,ZA-MP,Dullstroom,tx,-25.57,30.19,10,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,92100,,,ZA-KZN,Empangeni,tx,-28.74,31.89,1,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,92100,,,ZA-MP,Piet Retief,tx,-27.02,30.68,9,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,92100,,,ZA-WC,Saldanha,tx,-33.04,17.93,0.01,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,92100,,,ZA-LP,Thabazimbi,tx,-24.47,27.61,11,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,92200,,,ZA-NC,Alexander Bay,tx,-28.61,16.5,0.05,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,92200,,,ZA-NC,Heuningvlei,tx,-26.28,23.13,0.05,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,92200,,,ZA-WC,Knysna,tx,-34.07,23.04,0.2,,,,2,za-icasa-plan,2026-12-28
+za-zpt74,,,,92200,,,ZA-GP,Lenasia,tx,-26.37,27.97,0.5,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,92200,,,ZA-KZN,Mooi River,tx,-29.19,29.87,10,,,,2,za-icasa-plan,2026-12-28
+za-v9nsv,,,,92200,,,ZA-LP,Naboomspruit,tx,-24.52,28.71,0.02,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,92200,,,ZA-EC,Queenstown,tx,-31.73,26.78,36,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,92300,,,ZA-LP,Blouberg,tx,-23.07,28.99,0.2,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,92300,,,ZA-EC,Holy Cross,tx,-31.14,29.49,30,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,92300,,,ZA-EC,Krakeelrivier,tx,-33.81,23.72,0.02,,,,2,za-icasa-plan,2026-12-28
+za-ffhmy,,,,92300,,,ZA-WC,Piketberg,tx,-32.82,18.74,5,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,92300,,,ZA-EC,Port Elizabeth,tx,-33.94,25.44,16,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,92400,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,11,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,92400,,,ZA-KZN,Ubombo,tx,-27.56,32.08,15,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,92500,,,ZA-KZN,Durban North,tx,-29.76,31.04,6,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,92500,,,ZA-MP,Nelspruit,tx,-25.52,30.78,12,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,92500,,,ZA-WC,Table Mountain,tx,-33.96,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,92500,,,ZA-FS,Theunissen,tx,-28.2,26.58,10,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,92600,,,ZA-WC,Oudtshoorn,tx,-33.67,22.27,9,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,92600,,,ZA-FS,Springfontein,tx,-30.27,25.77,10,,,,2,za-icasa-plan,2026-12-28
+za-q47qc,,,,92600,,,ZA-WC,Stellenbosch 1,tx,-33.93,18.87,1,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,92600,,,ZA-LP,Tzaneen,tx,-23.79,30,12,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,92600,,,ZA-EC,Ugie,tx,-31.19,27.97,0.5,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,92600,,,ZA-MP ZA-KZN,Volksrust,tx,-27.31,29.89,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,92700,,,ZA-EC,Cradock,tx,-32.3,25.54,12,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,92700,,,ZA-KZN,Donnybrook,tx,-29.92,29.86,10,,,,2,za-icasa-plan,2026-12-28
+za-bd25w,,,,92700,,,ZA-GP,Johannesburg,tx,-26.19,28.01,3.5,,,,2,za-icasa-plan,2026-12-28
+za-ben4k,,,,92700,,,ZA-NC,Kimberley Town,tx,-28.74,24.76,1,,,,2,za-icasa-plan,2026-12-28
+za-5qw59,,,,92800,,,ZA-LP,Ga-Mabula,tx,-23.62,27.97,30,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,92800,,,ZA-MP,Lydenburg,tx,-25.11,30.43,0.01,,,,2,za-icasa-plan,2026-12-28
+za-j0cb3,,,,92800,,,ZA-WC,Paarl,tx,-33.71,18.94,0.3,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,92800,,,ZA-NC,Richmond Nc,tx,-31.41,23.95,0.01,,,,2,za-icasa-plan,2026-12-28
+za-0rw7b,,,,92800,,,ZA-GP,Verena,tx,-25.59,28.94,0.5,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,92900,,,ZA-EC,Elands Height,tx,-30.8,28.12,25.1,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,92900,,,ZA-EC,Kareedouw,tx,-34.02,24.43,6,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,92900,,,ZA-NW,Klerksdorp,tx,-26.75,26.41,10,,,,2,za-icasa-plan,2026-12-28
+za-wxqae,,,,92900,,,ZA-GP,Mamelodi,tx,-25.7,28.42,0.1,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,92900,,,ZA-KZN,Nongoma,tx,-27.9,31.66,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,93000,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,10,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,93000,,,ZA-MP,Carolina,tx,-26.18,30.63,9,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,93000,,,ZA-KZN,Durban,tx,-29.77,30.72,25,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,93000,,,ZA-NC,Kleinsee,tx,-29.67,17.07,0.01,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,93000,,,ZA-LP,Molema,tx,-23.31,30.04,10,,,,2,za-icasa-plan,2026-12-28
+za-najqb,,,,93000,,,ZA-FS,Parys,tx,-26.95,27.46,0.5,,,,2,za-icasa-plan,2026-12-28
+za-cz8zy,,,,93000,,,ZA-GP,Soshanguve,tx,-25.51,28.11,0.1,,,,1,za-icasa-plan,2026-12-28
+za-egfj7,,,,93000,,,ZA-WC,Tygerberg,tx,-33.88,18.6,1.3,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,93100,,,ZA-KZN,Glencoe,tx,-28.15,29.95,10,,,,2,za-icasa-plan,2026-12-28
+za-1x9xq,,,,93100,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,1,za-icasa-plan,2026-12-28
+za-0r2sd,,,,93100,,,ZA-LP,Zebediela Studio,tx,-24.33,29.3,0.5,,,,1,za-icasa-plan,2026-12-28
+za-8ysrx,,,,93200,,,ZA-EC,Andrieskraal,tx,-33.78,24.71,0.01,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,93200,,,ZA-MP ZA-LP,Hoedspruit,tx,-24.54,30.87,18.2,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,93200,,,ZA-GP,Johannesburg,tx,-26.19,28.01,2.4,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,93200,,,ZA-EC ZA-KZN,Mount Ayliff,tx,-30.84,29.39,10,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,93300,,,ZA-LP,Dzamba,tx,-22.82,30.31,1.5,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,93300,,,ZA-EC,Graaff-Reinet,tx,-32.08,24.45,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,93300,,,ZA-WC,Villiersdorp,tx,-33.97,19.51,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,93400,,,ZA-EC,Cala,tx,-31.55,27.75,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,93400,,,ZA-KZN,Eshowe,tx,-28.86,31.29,10,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,93400,,,ZA-FS,Kroonstad,tx,-27.42,27.19,10,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,93400,,,ZA-LP,Lephephane,tx,-24.01,30.19,0.01,,,,2,za-icasa-plan,2026-12-28
+za-tq09n,,,,93400,,,ZA-KZN,Port Shepstone,tx,-30.74,30.29,1,,,,2,za-icasa-plan,2026-12-28
+za-27tz3,,,,93400,,,ZA-NW,Rustenburg 1,tx,-25.62,27.19,0.5,,,,2,za-icasa-plan,2026-12-28
+za-3k6xs,,,,93400,,,ZA-MP,Tubatse,tx,-24.67,30.33,0.2,,,,1,za-icasa-plan,2026-12-28
+za-3eq73,,,,93400,,,ZA-WC,Vanrhynsdorp,tx,-31.75,18.69,3,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,93500,,,ZA-MP,Davel,tx,-26.46,29.62,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,93500,,,ZA-EC,Grahamstown,tx,-33.29,26.71,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,93500,,,ZA-WC,Sea Point,tx,-33.91,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-vqcs1,,,,93500,,,ZA-NW,Zeerust,tx,-25.86,26.05,11,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,93600,,,ZA-NC,Brandvlei,tx,-30.46,20.49,0.01,,,,2,za-icasa-plan,2026-12-28
+za-m983j,,,,93600,,,ZA-WC,Grabouw,tx,-34.1,18.97,0.1,,,,2,za-icasa-plan,2026-12-28
+za-ygyfx,,,,93600,,,ZA-GP,Helderkruin,tx,-26.1,27.86,0.08,,,,2,za-icasa-plan,2026-12-28
+za-ja2dz,,,,93600,,,ZA-GP,Lenasia 1,tx,-26.32,27.83,0.001,,,,1,za-icasa-plan,2026-12-28
+za-pvse7,,,,93600,,,ZA-GP,Menlo Park,tx,-25.77,28.27,0.05,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,93600,,,ZA-KZN,Paul Pietersburg,tx,-27.45,30.84,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,93600,,,ZA-EC,Paul Sauer Dam,tx,-33.75,24.56,0.01,,,,2,za-icasa-plan,2026-12-28
+za-ayh4v,,,,93600,,,ZA-NW,Potchefstroom 2,tx,-26.69,27.09,0.001,,,,2,za-icasa-plan,2026-12-28
+za-ezj6b,,,,93600,,,ZA-GP,Pretoria Tech,tx,-25.73,28.16,0.4,,,,2,za-icasa-plan,2026-12-28
+za-nqa35,,,,93600,,,ZA-NC,Taung,tx,-27.53,24.62,5,,,,2,za-icasa-plan,2026-12-28
+za-dtd0w,,,,93600,,,ZA-KZN,Verulam,tx,-29.61,31.08,4,,,,2,za-icasa-plan,2026-12-28
+za-5q1wk,,,,93700,,,ZA-FS,Ficksburg Town,tx,-28.88,27.86,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,93700,,,ZA-EC,Klipplaat,tx,-33.02,24.34,0.01,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,93700,,,ZA-MP,Mbuzini,tx,-25.87,31.91,16,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,93700,,,ZA-EC,Port St Johns,tx,-31.61,29.53,3,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,93700,,,ZA-FS,Sasolburg,tx,-26.82,27.83,0.5,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,93800,,,ZA-NC,Colesberg,tx,-30.71,25.06,0.02,,,,2,za-icasa-plan,2026-12-28
+za-5h4pj,,,,93800,,,ZA-EC,East London,tx,-32.94,27.82,1,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,93800,,,ZA-LP,Ga-Modjadji,tx,-23.59,30.35,0.01,,,,2,za-icasa-plan,2026-12-28
+za-vcz14,,,,93800,,,ZA-WC,George,tx,-33.93,22.45,1,,,,2,za-icasa-plan,2026-12-28
+za-pvse7,,,,93800,,,ZA-MP,Kwamhlanga,tx,-25.44,28.51,1.2,,,,2,za-icasa-plan,2026-12-28
+za-v732s,,,,93800,,,ZA-KZN,Matatiele,tx,-30.4,28.82,0.4,,,,2,za-icasa-plan,2026-12-28
+za-mcgrc,,,,93800,,,ZA-GP,Midrand,tx,-25.99,28.11,0.5,,,,1,za-icasa-plan,2026-12-28
+za-xy60g,,,,93800,,,ZA-NW,Sannieshof,tx,-26.54,25.81,0.02,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,93800,,,ZA-FS,Theunissen,tx,-28.2,26.58,10,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,93800,,,ZA-MP,Tjakastad,tx,-25.98,30.81,0.01,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,93800,,,ZA-KZN,Winterton,tx,-28.81,29.55,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,93900,,,ZA-WC,Beaufort West,tx,-32.26,22.51,10,,,,2,za-icasa-plan,2026-12-28
+za-dvm7d,,,,93900,,,ZA-WC,Franschhoek,tx,-33.91,19.07,0.02,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,93900,,,ZA-NC,Garies,tx,-30.31,18.08,3,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,93900,,,ZA-LP,Louis Trichardt,tx,-23,29.76,15,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,93900,,,ZA-NW,Rustenburg,tx,-25.62,27.12,4,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,93900,,,ZA-WC,Sandhills,tx,-33.52,19.56,0.01,,,,2,za-icasa-plan,2026-12-28
+za-dvm7d,,,,93900,,,ZA-WC,Simonstown,tx,-34.2,18.43,0.06,,,,2,za-icasa-plan,2026-12-28
+za-c1w1n,,,,93900,,,ZA-GP,Springs,tx,-26.25,28.35,0.25,,,,1,za-icasa-plan,2026-12-28
+za-j73m0,,,,94000,,,ZA-EC,Bedford,tx,-32.63,26.05,5,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,94000,,,ZA-MP,Dullstroom,tx,-25.57,30.19,10,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,94000,,,ZA-KZN,Durban,tx,-29.77,30.72,25,,,,2,za-icasa-plan,2026-12-28
+za-femwp,,,,94000,,,ZA-GP,Heidelberg,tx,-26.49,28.35,0.1,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,94000,,,ZA-WC,Hermanus,tx,-34.41,19.22,0.1,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,94000,,,ZA-MP,Kwaggafontein,tx,-25.24,28.96,10,,,,2,za-icasa-plan,2026-12-28
+za-gwmst,,,,94000,,,ZA-WC,Milpark,tx,-33.87,18.5,0.158,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,94000,,,ZA-WC,Plettenberg Bay,tx,-34.06,23.37,0.04,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,94000,,,ZA-NW,Potchefstroom,tx,-26.8,27.07,0.65,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,94000,,,ZA-NC,Prieska,tx,-29.68,22.62,9,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,94100,,,ZA-LP,Ga-Mabula,tx,-23.62,27.97,10,,,,2,za-icasa-plan,2026-12-28
+za-g0b8w,,,,94100,,,ZA-LP,Haenertsburg,tx,-24,29.95,1,,,,1,za-icasa-plan,2026-12-28
+za-sdeth,,,,94100,,,ZA-LP,Haenertsburg,tx,-24,29.95,1,,,,1,za-icasa-plan,2026-12-28
+za-dvm7d,,,,94100,,,ZA-WC,Hout Bay,tx,-34.01,18.35,0.02,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,94100,,,ZA-WC,Riversdale,tx,-34.02,21.13,13,,,,2,za-icasa-plan,2026-12-28
+za-dvm7d,,,,94100,,,ZA-WC,Stellenbosch,tx,-33.92,18.87,0.02,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,94200,,,ZA-EC,Hankey,tx,-33.83,24.87,0.01,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,94200,,,ZA-NC ZA-FS,Kimberley,tx,-28.85,24.9,10,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,94200,,,ZA-KZN,Kokstad,tx,-30.61,29.49,0.05,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,94200,,,ZA-KZN,Ladysmith,tx,-28.59,29.79,0.1,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,94200,,,ZA-EC,Parsons Hill,tx,-33.95,25.59,0.1,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,94200,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,110,,,,2,za-icasa-plan,2026-12-28
+za-dg4z1,,,,94300,,,ZA-EC,Butterworth,tx,-32.28,28.21,15,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,94300,,,ZA-LP,Ga-Femane,tx,-23.5,30.41,0.01,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,94300,,,ZA-WC,Knysna,tx,-34.07,23.04,0.1995,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,94300,,,ZA-LP,Makgaung,tx,-24.28,30.48,0.01,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,94300,,,ZA-KZN,Msinga Top,tx,-28.68,30.48,0.01,,,,2,za-icasa-plan,2026-12-28
+za-dnrqa,,,,94300,,,ZA-MP,Nelspruit,tx,-25.52,30.78,12,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,94300,,,ZA-WC,Piketberg,tx,-32.82,18.74,10,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,94300,,,ZA-FS,Senekal,tx,-28.26,27.51,10,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,94400,,,ZA-FS,Boesmanskop,tx,-30.01,27.21,22,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,94400,,,ZA-NW,Klerksdorp,tx,-26.75,26.41,10,,,,2,za-icasa-plan,2026-12-28
+za-351hq,,,,94400,,,ZA-LP,Madeira,tx,-24.27,30.42,1,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,94400,,,ZA-KZN,Vryheid,tx,-27.74,30.79,10,,,,2,za-icasa-plan,2026-12-28
+za-pvse7,,,,94500,,,ZA-MP,Davel,tx,-26.46,29.62,10,,,,2,za-icasa-plan,2026-12-28
+za-szrej,,,,94500,,,ZA-LP,Gaba,tx,-22.78,30.71,0.2,,,,1,za-icasa-plan,2026-12-28
+za-d8afp,,,,94500,,,ZA-EC,Grahamstown,tx,-33.29,26.71,10,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,94500,,,ZA-KZN,Port Shepstone,tx,-30.74,30.29,10,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,94500,,,ZA-WC,Tygerberg,tx,-33.88,18.6,1.3,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,94600,,,ZA-WC,Ladismith (Cape),tx,-33.63,21.42,2.5,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,94600,,,ZA-EC,Noupoort,tx,-31.3,24.93,10,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,94600,,,ZA-KZN,Pietermaritzburg,tx,-29.58,30.33,0.3,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,94600,,,ZA-LP,Potgietersrus,tx,-24.16,29.24,10,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,94700,,,ZA-NC,Calvinia,tx,-31.38,19.78,10,,,,2,za-icasa-plan,2026-12-28
+za-chjh4,,,,94700,,,ZA-KZN,Durban North,tx,-29.76,31.04,0.5,,,,2,za-icasa-plan,2026-12-28
+za-vaz73,,,,94700,,,ZA-WC,Hout Bay,tx,-34.01,18.35,0.1,,,,2,za-icasa-plan,2026-12-28
+za-femwp,,,,94700,,,ZA-GP,Johannesburg,tx,-26.19,28.01,38,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,94700,,,ZA-KZN ZA-EC,Matatiele,tx,-30.4,28.82,12,,,,2,za-icasa-plan,2026-12-28
+za-8n652,,,,94700,,,ZA-KZN,Ulundi,tx,-28.45,31.39,30,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,94800,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,10,,,,2,za-icasa-plan,2026-12-28
+za-910xy,,,,94800,,,ZA-MP,Carolina,tx,-26.18,30.63,8.9,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,94800,,,ZA-EC,East London,tx,-32.94,27.82,10,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,94800,,,ZA-NW,Enzelsberg,tx,-25.42,26.22,0.3,,,,2,za-icasa-plan,2026-12-28
+za-dvm7d,,,,94800,,,ZA-WC,Paarl,tx,-33.71,18.94,0.3,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,94800,,,ZA-EC,Patensie,tx,-33.76,24.83,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,94800,,,ZA-NC,Springbok,tx,-29.58,17.81,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,94800,,,ZA-KZN,Utrecht,tx,-27.65,30.3,0.01,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,94900,,,ZA-EC,Aliwal North,tx,-30.78,26.57,10,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,94900,,,ZA-WC,George,tx,-33.93,22.45,10,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,94900,,,ZA-WC,Grabouw,tx,-34.1,18.97,0.01,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,94900,,,ZA-KZN,Greytown,tx,-29.01,30.54,10,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,94900,,,ZA-LP,Tshituni,tx,-22.89,30.04,0.01,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,94900,,,ZA-NC,Upington,tx,-28.88,21.74,8,,,,2,za-icasa-plan,2026-12-28
+za-pfntj,,,,95000,,,ZA-LP,Bochum,tx,-23.29,29.14,0.5,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,95000,,,ZA-KZN,Corner House,tx,-29.7,30.14,0.02,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,95000,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,95000,,,ZA-NW,Mmabatho,tx,-25.84,25.61,10,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,95000,,,ZA-EC,Suurberg,tx,-33.25,25.57,11,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,95100,,,ZA-FS,Bethlehem,tx,-28.24,28.5,10,,,,2,za-icasa-plan,2026-12-28
+za-anj43,,,,95100,,,ZA-WC,Oranjefontein,tx,-33.42,18.4,0.2,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,95100,,,ZA-EC,Rhodes,tx,-30.8,27.97,0.01,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,95100,,,ZA-EC ZA-KZN,Straalhoek,tx,-30.35,29.85,9,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,95100,,,ZA-LP,Thabazimbi,tx,-24.47,27.61,11,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,95200,,,ZA-WC,Hexrivier,tx,-33.52,19.66,0.02,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,95200,,,ZA-MP ZA-LP,Hoedspruit,tx,-24.54,30.87,18,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,95200,,,ZA-KZN,The Bluff,tx,-29.91,31.01,0.1,,,,2,za-icasa-plan,2026-12-28
+za-mpagg,,,,95200,,,ZA-EC,Umtata,tx,-31.6,28.74,48,,,,2,za-icasa-plan,2026-12-28
+za-femwp,,,,95200,,,ZA-GP ZA-NW,Welverdiend,tx,-26.45,27.25,20,,,,2,za-icasa-plan,2026-12-28
+za-dvm7d,,,,95300,,,ZA-WC,Cape Town,tx,-34.05,18.39,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,95300,,,ZA-EC,East London,tx,-32.94,27.82,10,,,,2,za-icasa-plan,2026-12-28
+za-4nvdf,,,,95300,,,ZA-KZN,Eshowe,tx,-28.86,31.29,1,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,95300,,,ZA-KZN,Eshowe,tx,-28.86,31.29,10,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,95300,,,ZA-FS,Ladybrand,tx,-29.17,27.38,10,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,95300,,,ZA-GP,Menlo Park,tx,-25.77,28.27,0.04,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,95300,,,ZA-MP,Piet Retief,tx,-27.02,30.68,9,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,95400,,,ZA-NC,Alexander Bay,tx,-28.61,16.5,0.05,,,,2,za-icasa-plan,2026-12-28
+za-dxmgy,,,,95400,,,ZA-GP,Johannesburg,tx,-26.19,28.01,0.1,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,95400,,,ZA-WC,Knysna,tx,-34.07,23.04,0.2,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,95400,,,ZA-NC,Laxey,tx,-26.73,23.16,0.01,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,95400,,,ZA-KZN,Mooi River,tx,-29.19,29.87,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,95400,,,ZA-MP ZA-NW ZA-LP,Pankop,tx,-25.16,28.4,10,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,95400,,,ZA-EC,Queenstown,tx,-31.73,26.78,12,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,95500,,,ZA-LP,Blouberg,tx,-23.07,28.99,0.2,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,95500,,,ZA-NW,Groot Marico,tx,-25.62,26.44,0.13,,,,2,za-icasa-plan,2026-12-28
+za-jkns6,,,,95500,,,ZA-MP,Kriel,tx,-26.26,29.26,0.001,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,95500,,,ZA-EC,Louterwater,tx,-33.75,23.52,0.02,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,95500,,,ZA-FS,Petrus Steyn,tx,-27.52,28.32,11,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,95500,,,ZA-EC,Port Elizabeth,tx,-33.94,25.44,16,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,95600,,,ZA-NC,Kuruman Hills,tx,-27.89,23.56,11,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,95600,,,ZA-WC,Napier,tx,-34.53,19.89,3,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,95600,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,11,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,95600,,,ZA-MP,Roosenkal,tx,-25.2,29.92,0.005,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,95600,,,ZA-KZN,Ubombo,tx,-27.56,32.08,15,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,95700,,,ZA-NC,Carnarvon,tx,-30.9,22.37,10,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,95700,,,ZA-KZN,Durban North,tx,-29.76,31.04,6,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,95700,,,ZA-MP,Nelspruit,tx,-25.52,30.78,12,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,95700,,,ZA-FS,Theunissen,tx,-28.2,26.58,10,,,,2,za-icasa-plan,2026-12-28
+za-jnane,,,,95800,,,ZA-EC,East London,tx,-32.94,27.82,10,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,95800,,,ZA-WC,Oudtshoorn,tx,-33.67,22.27,9,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,95800,,,ZA-FS,Springfontein,tx,-30.27,25.77,10,,,,2,za-icasa-plan,2026-12-28
+za-dvm7d,,,,95800,,,ZA-WC,Table Mountain,tx,-33.96,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,95800,,,ZA-LP,Tzaneen,tx,-23.79,30,12,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,95800,,,ZA-MP ZA-KZN,Volksrust,tx,-27.31,29.89,10,,,,2,za-icasa-plan,2026-12-28
+za-qwhga,,,,95800,,,ZA-WC,Worcester,tx,-33.62,19.47,0.02,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,95800,,,ZA-NW,Zeerust,tx,-25.86,26.05,11,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,95900,,,ZA-EC,Cradock,tx,-32.3,25.54,12,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,95900,,,ZA-KZN,Donnybrook,tx,-29.92,29.86,10,,,,2,za-icasa-plan,2026-12-28
+za-4xp4w,,,,95900,,,ZA-GP,Johannesburg,tx,-26.19,28.01,35,,,,2,za-icasa-plan,2026-12-28
+za-k632r,,,,95900,,,ZA-WC,Riversdale,tx,-34.02,21.13,13,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,96000,,,ZA-WC,George,tx,-33.93,22.45,10,,,,2,za-icasa-plan,2026-12-28
+za-z9617,,,,96000,,,ZA-WC,Hermanus 1,tx,-34.4,19.25,0.023,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,96000,,,ZA-MP,Lydenburg,tx,-25.11,30.43,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,96000,,,ZA-WC,Matjiesfontein,tx,-33.28,20.51,10,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,96000,,,ZA-NC,Pofadder,tx,-29.24,18.94,5,,,,2,za-icasa-plan,2026-12-28
+za-0jsh3,,,,96000,,,ZA-LP,Potgietersrus,tx,-24.16,29.24,10,,,,2,za-icasa-plan,2026-12-28
+za-40g2h,,,,96000,,,ZA-MP,Witbank 1,tx,-25.91,29.25,1,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,96100,,,ZA-NC,Douglas,tx,-29.07,23.53,9,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,96100,,,ZA-EC,Kareedouw,tx,-34.02,24.43,6,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,96100,,,ZA-LP,Nylstroom,tx,-24.8,28.43,0.2,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,96100,,,ZA-NW,Rustenburg,tx,-25.62,27.12,6.4,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,96100,,,ZA-FS,Senekal,tx,-28.26,27.51,10,,,,2,za-icasa-plan,2026-12-28
+za-n4dsa,,,,96100,,,ZA-KZN,Ulundi,tx,-28.45,31.39,30,,,2026-12-28,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,96100,,,ZA-KZN,Ulundi,tx,-28.45,31.39,30,,,,2,za-icasa-plan,2026-12-28
+za-3xz9j,,,,96100,,,ZA-FS ZA-NW,Viljoenskroon,tx,-27.07,27.15,5,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,96200,,,ZA-NC,Andriesvale,tx,-26.93,20.66,0.0316,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,96200,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,10,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,96200,,,ZA-MP,Carolina,tx,-26.18,30.63,9,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,96200,,,ZA-KZN,Durban,tx,-29.77,30.72,5,,,,2,za-icasa-plan,2026-12-28
+za-sybyc,,,,96200,,,ZA-LP,Molema,tx,-23.31,30.04,5,,,,2,za-icasa-plan,2026-12-28
+za-gf7wy,,,,96200,,,ZA-GP,Soshanguve 1,tx,-25.54,28.1,0.01,,,,1,za-icasa-plan,2026-12-28
+za-dvm7d,,,,96200,,,ZA-WC,Tygerberg,tx,-33.88,18.6,1.3,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,96300,,,ZA-KZN,Glencoe,tx,-28.15,29.95,10,,,,2,za-icasa-plan,2026-12-28
+za-m39rr,,,,96300,,,ZA-MP,Groblersdal,tx,-25.26,29.21,0.5,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,96400,,,ZA-EC,Andrieskraal,tx,-33.78,24.71,0.01,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,96400,,,ZA-GP,Johannesburg,tx,-26.19,28.01,24,,,,2,za-icasa-plan,2026-12-28
+za-sbrtd,,,,96400,,,ZA-MP,Mariepskop,tx,-24.54,30.87,1,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,96400,,,ZA-NC,Vosburg,tx,-30.57,22.88,0.02,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,96500,,,ZA-EC,Graaff-Reinet,tx,-32.08,24.45,10,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,96500,,,ZA-NW,Pilanesberg,tx,-25.35,27.09,1,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,96500,,,ZA-WC,Villiersdorp,tx,-33.97,19.51,10,,,,2,za-icasa-plan,2026-12-28
+za-bx8ns,,,,96600,,,ZA-EC,Engcobo,tx,-31.66,28.01,0.2,,,,1,za-icasa-plan,2026-12-28
+za-ndsq5,,,,96600,,,ZA-KZN,Eshowe,tx,-28.86,31.29,10,,,,2,za-icasa-plan,2026-12-28
+za-p6h2g,,,,96600,,,ZA-LP,Haenertsburg 1,tx,-24,29.95,10,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,96600,,,ZA-FS,Kroonstad,tx,-27.42,27.19,10,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,96600,,,ZA-WC,Vanrhynsdorp,tx,-31.75,18.69,17,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,96700,,,ZA-MP,Davel,tx,-26.46,29.62,10,,,,2,za-icasa-plan,2026-12-28
+za-vmyhz,,,,96700,,,ZA-WC,Fishhoek,tx,-34.15,18.44,0.02,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,96700,,,ZA-EC,Grahamstown,tx,-33.29,26.71,10,,,,2,za-icasa-plan,2026-12-28
+za-dvm7d,,,,96700,,,ZA-WC,Sea Point,tx,-33.91,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,96800,,,ZA-NW ZA-NC,Christiana,tx,-27.88,24.93,11,,,,2,za-icasa-plan,2026-12-28
+za-fbavv,,,,96800,,,ZA-KZN,Durban,tx,-29.77,30.72,1,,,,2,za-icasa-plan,2026-12-28
+za-k632r,,,,96800,,,ZA-WC,Grabouw,tx,-34.1,18.97,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,96800,,,ZA-MP,Nelspruit,tx,-25.52,30.78,12,,,,2,za-icasa-plan,2026-12-28
+za-j73m0,,,,96800,,,ZA-EC,Paul Sauer Dam,tx,-33.75,24.56,0.01,,,,2,za-icasa-plan,2026-12-28
+za-pvse7,,,,96800,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,33,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,96900,,,ZA-WC,Ceres,tx,-33.25,19.46,20,,,,2,za-icasa-plan,2026-12-28
+za-s34tc,,,,96900,,,ZA-FS,Ficksburg Town,tx,-28.88,27.86,0.01,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,96900,,,ZA-WC,George,tx,-33.93,22.45,1,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,96900,,,ZA-EC,Jansenville,tx,-32.94,24.67,0.01,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,96900,,,ZA-KZN,Loskop,tx,-28.66,29.21,0.2,,,,2,za-icasa-plan,2026-12-28
+za-ndsq5,,,,96900,,,ZA-KZN,Newcastle,tx,-27.72,29.95,0.1,,,,2,za-icasa-plan,2026-12-28
+za-mq4gv,,,,96900,,,ZA-GP,Vanderbijlpark 1,tx,-26.71,27.86,0.2,,,,1,za-icasa-plan,2026-12-28
+za-ra256,,,,97000,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,0.1,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,97000,,,ZA-LP,Ga-Phooko,tx,-23.38,30.15,0.01,,,,2,za-icasa-plan,2026-12-28
+za-vqcs1,,,,97000,,,ZA-NW,Klerksdorp,tx,-26.75,26.41,10,,,,2,za-icasa-plan,2026-12-28
+za-xmb9b,,,,97000,,,ZA-WC,Knysna 1,tx,-34.03,23.05,0.2,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,97000,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,2,za-icasa-plan,2026-12-28
+za-e8e3e,,,,97000,,,ZA-EC,Port Elizabeth,tx,-33.94,25.44,1,,,,2,za-icasa-plan,2026-12-28
+za-kggyd,,,,97000,,,ZA-KZN,Port Shepstone,tx,-30.74,30.29,1,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,97000,,,ZA-EC,Whittlesea,tx,-32.21,26.81,0.01,,,,2,za-icasa-plan,2026-12-28
+za-evce8,,,,97100,,,ZA-FS,Bethlehem,tx,-28.24,28.5,1,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,97100,,,ZA-EC,Burgersdorp,tx,-31,26.34,0.02,,,,2,za-icasa-plan,2026-12-28
+za-ryy3b,,,,97100,,,ZA-EC,East London,tx,-32.94,27.82,1,,,,2,za-icasa-plan,2026-12-28
+za-3k6xs,,,,97100,,,ZA-MP,Ga-Manoke,tx,-24.63,30.34,0.5,,,,1,za-icasa-plan,2026-12-28
+za-0jqzk,,,,97100,,,ZA-NW,Ga-Rankuwa Fm,tx,-25.6,28.02,0.08,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,97100,,,ZA-WC,Kleinmond,tx,-34.39,19.14,0.08,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,97100,,,ZA-WC,Montagu,tx,-33.79,20.14,0.02,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,97100,,,ZA-EC,Pearston,tx,-32.59,25.14,0.01,,,,2,za-icasa-plan,2026-12-28
+za-a8phe,,,,97100,,,ZA-MP,Sabie,tx,-25.13,30.76,0.02,,,,2,za-icasa-plan,2026-12-28
+za-yf72n,,,,97100,,,ZA-GP,Spruitview,tx,-26.34,28.21,0.2,,,,2,za-icasa-plan,2026-12-28
+za-vaz73,,,,97100,,,ZA-WC,Table Mountain,tx,-33.96,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97200,,,ZA-WC,Franschhoek,tx,-33.91,19.07,0.02,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97200,,,ZA-LP,Louis Trichardt,tx,-23,29.76,15,,,,2,za-icasa-plan,2026-12-28
+za-6zcd9,,,,97200,,,ZA-GP,Rahima Moosa H,tx,-26.19,27.97,0.5,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97200,,,ZA-NW,Rustenburg,tx,-25.62,27.12,4,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97200,,,ZA-WC,Simonstown,tx,-34.2,18.43,0.06,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,97200,,,ZA-EC,Steynsburg,tx,-31.3,25.81,0.01,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,97200,,,ZA-FS,Theunissen,tx,-28.2,26.58,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97300,,,ZA-KZN,Durban,tx,-29.77,30.72,15,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97300,,,ZA-GP,Heidelberg,tx,-26.49,28.35,0.1,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97300,,,ZA-WC,Hermanus,tx,-34.41,19.22,0.1,,,,2,za-icasa-plan,2026-12-28
+za-pvse7,,,,97300,,,ZA-MP,Kwaggafontein,tx,-25.24,28.96,10,,,,2,za-icasa-plan,2026-12-28
+za-8j6zh,,,,97300,,,ZA-FS,Petrusville Tn,tx,-30.08,24.67,1,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97400,,,ZA-WC,Hout Bay,tx,-34.01,18.35,0.02,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,97400,,,ZA-KZN,Newcastle,tx,-27.72,29.95,0.1,,,,2,za-icasa-plan,2026-12-28
+za-zceg5,,,,97400,,,ZA-EC,Ouberg,tx,-32.08,24.45,2,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97400,,,ZA-WC,Stellenbosch,tx,-33.92,18.87,0.02,,,,2,za-icasa-plan,2026-12-28
+za-da09p,,,,97400,,,ZA-LP,Thabazimbi,tx,-24.47,27.61,0.25,,,,1,za-icasa-plan,2026-12-28
+za-7s209,,,,97400,,,ZA-FS,Villiers,tx,-27.04,28.62,0.01,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97500,,,ZA-NC ZA-FS,Kimberley,tx,-28.85,24.9,10,,,,2,za-icasa-plan,2026-12-28
+za-1v93x,,,,97500,,,ZA-KZN,Kokstad,tx,-30.61,29.49,1,,,,1,za-icasa-plan,2026-12-28
+za-84hjq,,,,97500,,,ZA-KZN,Ladysmith,tx,-28.59,29.79,0.1,,,,2,za-icasa-plan,2026-12-28
+za-vtkbv,,,,97500,,,ZA-KZN,Nkandla,tx,-28.63,31.08,0.2,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97500,,,ZA-EC,Parsons Hill,tx,-33.95,25.59,0.1,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97500,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,33,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97600,,,ZA-EC,Butterworth,tx,-32.28,28.21,15,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97600,,,ZA-WC,Piketberg,tx,-32.82,18.74,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,97600,,,ZA-NW,Pomfret,tx,-25.83,23.58,33,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97600,,,ZA-FS,Senekal,tx,-28.26,27.51,10,,,,2,za-icasa-plan,2026-12-28
+za-0jsh3,,,,97600,,,ZA-LP,Tzaneen,tx,-23.79,30,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97700,,,ZA-NW,Klerksdorp,tx,-26.75,26.41,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97700,,,ZA-KZN,Vryheid,tx,-27.74,30.79,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97800,,,ZA-KZN,Port Shepstone,tx,-30.74,30.29,10,,,,2,za-icasa-plan,2026-12-28
+za-d8afp,,,,97800,,,ZA-EC,Queenstown,tx,-31.73,26.78,2,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,97800,,,ZA-WC,Tygerberg,tx,-33.88,18.6,1.3,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,97800,,,ZA-WC,Vanwyksvlei,tx,-34.05,22.28,50,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,97800,,,ZA-FS,Witsieshoek,tx,-28.52,28.85,0.2,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,97900,,,ZA-NW,Ganyesa,tx,-26.6,24.27,3,,,,2,za-icasa-plan,2026-12-28
+za-vcz14,,,,97900,,,ZA-WC,Ladismith (Cape),tx,-33.63,21.42,0.5,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97900,,,ZA-KZN,Pietermaritzburg,tx,-29.58,30.33,0.3,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,97900,,,ZA-LP,Potgietersrus,tx,-24.16,29.24,10,,,,2,za-icasa-plan,2026-12-28
+za-ngzz7,,,,98000,,,ZA-NC,Calvinia,tx,-31.38,19.78,1,,,,2,za-icasa-plan,2026-12-28
+za-7kwp4,,,,98000,,,ZA-KZN,Durban North,tx,-29.76,31.04,6,,,,2,za-icasa-plan,2026-12-28
+za-0jsh3,,,,98000,,,ZA-MP ZA-LP,Hoedspruit,tx,-24.54,30.87,18,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,98000,,,ZA-GP,Johannesburg,tx,-26.19,28.01,76,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,98000,,,ZA-KZN,Louwsburg,tx,-27.56,31.28,10,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,98100,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98100,,,ZA-EC,East London,tx,-32.94,27.82,10,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,98100,,,ZA-MP,Josephsdal,tx,-25.94,31.12,0.02,,,,2,za-icasa-plan,2026-12-28
+za-53c6y,,,,98100,,,ZA-NW,Moreteletsi,tx,-25.3,26.7,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98100,,,ZA-WC,Paarl,tx,-33.71,18.94,0.3,,,,2,za-icasa-plan,2026-12-28
+za-7f4eq,,,,98100,,,ZA-NW,Potchefstroom 1,tx,-26.66,27.13,1,,,,2,za-icasa-plan,2026-12-28
+za-vcz14,,,,98100,,,ZA-WC,Uniondale Town,tx,-33.65,23.13,0.8,,,,2,za-icasa-plan,2026-12-28
+za-56f6w,,,,98200,,,ZA-EC,Aliwal North,tx,-30.78,26.57,1,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98200,,,ZA-WC,George,tx,-33.93,22.45,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98200,,,ZA-KZN,Greytown,tx,-29.01,30.54,10,,,,2,za-icasa-plan,2026-12-28
+za-ptzz6,,,,98200,,,ZA-WC,Khayelitsha,tx,-34.04,18.68,0.01,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,98200,,,ZA-LP,Matangari,tx,-22.8,30.53,0.01,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98300,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,98300,,,ZA-NW,Mmabatho,tx,-25.84,25.61,10,,,,2,za-icasa-plan,2026-12-28
+za-v732s,,,,98300,,,ZA-EC,Mount Ayliff,tx,-30.84,29.39,1,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,98300,,,ZA-EC,Port Elizabeth,tx,-33.94,25.44,16,,,,2,za-icasa-plan,2026-12-28
+za-9n2t3,,,,98300,,,ZA-GP,Pretoria 1,tx,-25.73,28.16,1,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,98300,,,ZA-WC,Villiersdorp,tx,-33.97,19.51,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98400,,,ZA-FS,Bethlehem,tx,-28.24,28.5,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,98400,,,ZA-EC,Rhodes,tx,-30.8,27.97,0.01,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98400,,,ZA-LP,Thabazimbi,tx,-24.47,27.61,11,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98500,,,ZA-MP ZA-LP,Hoedspruit,tx,-24.54,30.87,18,,,,2,za-icasa-plan,2026-12-28
+za-8n652,,,,98500,,,ZA-KZN,Pietermaritzburg,tx,-29.58,30.33,0.1,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98500,,,ZA-KZN,The Bluff,tx,-29.91,31.01,0.1,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98500,,,ZA-EC,Umtata,tx,-31.6,28.74,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98500,,,ZA-GP ZA-NW,Welverdiend,tx,-26.45,27.25,60,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98600,,,ZA-WC,Cape Town,tx,-34.05,18.39,10,,,,2,za-icasa-plan,2026-12-28
+za-z9bjq,,,,98600,,,ZA-EC,East London,tx,-32.94,27.82,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,98600,,,ZA-WC,Langebaan,tx,-33.1,18.04,0.01,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98600,,,ZA-GP,Menlo Park,tx,-25.77,28.27,0.04,,,,2,za-icasa-plan,2026-12-28
+za-2rjtv,,,,98600,,,ZA-MP,Piet Retief,tx,-27.02,30.68,9,,,,1,za-icasa-plan,2026-12-28
+za-8ysrx,,,,98600,,,ZA-KZN,Port Shepstone,tx,-30.74,30.29,10,,,,2,za-icasa-plan,2026-12-28
+za-nfjnd,,,,98600,,,ZA-LP,Seshego,tx,-23.76,29.31,4,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,98600,,,ZA-KZN,Ulundi,tx,-28.45,31.39,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98700,,,ZA-NC,Alexander Bay,tx,-28.61,16.5,0.05,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98700,,,ZA-WC,Knysna,tx,-34.07,23.04,0.2,,,,2,za-icasa-plan,2026-12-28
+za-xt6yv,,,,98700,,,ZA-MP,Kriel,tx,-26.26,29.26,0.001,,,,2,za-icasa-plan,2026-12-28
+za-w97g8,,,,98700,,,ZA-LP,Madibong,tx,-24.71,29.87,1,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98700,,,ZA-KZN,Mooi River,tx,-29.19,29.87,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98700,,,ZA-EC,Queenstown,tx,-31.73,26.78,12,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,98700,,,ZA-NC,Severn,tx,-26.59,22.86,0.02,,,,2,za-icasa-plan,2026-12-28
+za-2n1j7,,,,98700,,,ZA-NW,Wolmaranstad,tx,-27.23,26.05,5,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,98800,,,ZA-EC,Louterwater,tx,-33.75,23.52,0.02,,,,2,za-icasa-plan,2026-12-28
+za-mfwvx,,,,98800,,,ZA-LP,Mohodi,tx,-23.32,29.23,0.5,,,,1,za-icasa-plan,2026-12-28
+za-84hjq,,,,98800,,,ZA-FS,Petrus Steyn,tx,-27.52,28.32,11,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98800,,,ZA-EC,Port Elizabeth,tx,-33.94,25.44,16,,,,2,za-icasa-plan,2026-12-28
+za-erkp9,,,,98900,,,ZA-NC,Kuruman Hills,tx,-27.89,23.56,11,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98900,,,ZA-MP,Roosenkal,tx,-25.2,29.92,0.005,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,98900,,,ZA-KZN,Ubombo,tx,-27.56,32.08,15,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99000,,,ZA-KZN,Durban North,tx,-29.76,31.04,6,,,,2,za-icasa-plan,2026-12-28
+za-5fhwt,,,,99000,,,ZA-EC,Grahamstown,tx,-33.29,26.71,1,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,99000,,,ZA-EC,Kareedouw Lp,tx,-33.95,24.3,0.01,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99000,,,ZA-MP,Nelspruit,tx,-25.52,30.78,12,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,99000,,,ZA-EC,Ngqeleni,tx,-31.77,29.13,30,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99000,,,ZA-FS,Theunissen,tx,-28.2,26.58,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99100,,,ZA-WC,Oudtshoorn,tx,-33.67,22.27,9,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99100,,,ZA-FS,Springfontein,tx,-30.27,25.77,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99100,,,ZA-WC,Table Mountain,tx,-33.96,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,99100,,,ZA-LP,Tzaneen,tx,-23.79,30,12,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99100,,,ZA-NW,Zeerust,tx,-25.86,26.05,11,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99200,,,ZA-KZN,Donnybrook,tx,-29.92,29.86,10,,,,2,za-icasa-plan,2026-12-28
+za-k0mwv,,,,99200,,,ZA-GP,Johannesburg,tx,-26.19,28.01,35,,,,2,za-icasa-plan,2026-12-28
+za-qyzgn,,,,99200,,,ZA-FS,Mirage Silos,tx,-27.25,26.68,1,,,,2,za-icasa-plan,2026-12-28
+za-bh5xk,,,,99300,,,ZA-MP,Gholfsig,tx,-25.77,29.44,5,,,,2,za-icasa-plan,2026-12-28
+za-rxax6,,,,99300,,,ZA-MP,Lydenburg 1,tx,-25.4,30.06,5,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,99400,,,ZA-LP,Leeupoort,tx,-24.92,27.65,0.01,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99400,,,ZA-KZN,Nongoma,tx,-27.9,31.66,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99500,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,99500,,,ZA-MP,Carolina,tx,-26.18,30.63,9,,,,2,za-icasa-plan,2026-12-28
+za-8n652,,,,99500,,,ZA-KZN,Durban,tx,-29.77,30.72,25,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,99500,,,ZA-NC,Faans Grove,tx,-27.1,22.4,5,,,,2,za-icasa-plan,2026-12-28
+za-6rv69,,,,99500,,,ZA-EC,Grahamstown,tx,-33.29,26.71,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,99500,,,ZA-NC,Koingnaas,tx,-30.19,17.29,0.01,,,,2,za-icasa-plan,2026-12-28
+za-82yqd,,,,99500,,,ZA-NW,Letlhabile,tx,-25.62,27.81,0.1,,,,1,za-icasa-plan,2026-12-28
+za-2tx1h,,,,99500,,,ZA-LP,Malamba,tx,-22.9,30.25,0.25,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,99500,,,ZA-FS,Petrus Steyn,tx,-27.52,28.32,10,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99500,,,ZA-WC,Tygerberg,tx,-33.88,18.6,1.3,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99600,,,ZA-KZN,Glencoe,tx,-28.15,29.95,10,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,99600,,,ZA-LP,Potgietersrus,tx,-24.16,29.24,4,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99700,,,ZA-GP,Johannesburg,tx,-26.19,28.01,2.4,,,,2,za-icasa-plan,2026-12-28
+za-vcz14,,,,99700,,,ZA-WC,Knysna,tx,-34.07,23.04,0.2,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99700,,,ZA-EC ZA-KZN,Mount Ayliff,tx,-30.84,29.39,10,,,,2,za-icasa-plan,2026-12-28
+za-zceg5,,,,99700,,,ZA-EC,Zuurberg,tx,-33.25,25.57,2,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,99800,,,ZA-NC ZA-FS,Kimberley,tx,-28.85,24.9,10,,,,2,za-icasa-plan,2026-12-28
+za-wyreq,,,,99800,,,ZA-NW,Moreteletsi,tx,-25.3,26.7,2.5,,,,2,za-icasa-plan,2026-12-28
+za-qex6s,,,,99800,,,ZA-LP,Sibasa 1,tx,-22.95,30.45,0.2,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99800,,,ZA-WC,Villiersdorp,tx,-33.97,19.51,10,,,,2,za-icasa-plan,2026-12-28
+za-nn2hp,,,,99900,,,ZA-EC,Cala,tx,-31.55,27.75,0.5,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99900,,,ZA-KZN,Eshowe,tx,-28.86,31.29,10,,,,2,za-icasa-plan,2026-12-28
+za-k5mnx,,,,99900,,,ZA-EC,Kareedouw,tx,-34.02,24.43,5,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,99900,,,ZA-FS,Kroonstad,tx,-27.42,27.19,10,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,99900,,,ZA-LP,Lenyenye,tx,-23.98,30.27,0.02,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,100000,,,ZA-MP,Davel,tx,-26.46,29.62,10,,,,2,za-icasa-plan,2026-12-28
+za-05sbe,,,,100000,,,ZA-WC,Fishhoek,tx,-34.15,18.44,0.02,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,100000,,,ZA-EC,Grahamstown,tx,-33.29,26.71,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,100000,,,ZA-FS,Harrismith,tx,-28.27,29.21,10,,,,2,za-icasa-plan,2026-12-28
+za-kfw9n,,,,100000,,,ZA-LP,Mokopane,tx,-24.16,29.06,1,,,,1,za-icasa-plan,2026-12-28
+za-m5s10,,,,100000,,,ZA-LP,Paulpietersburg,tx,-22.42,30.86,0.01,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,100000,,,ZA-WC,Sea Point,tx,-33.91,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,100000,,,ZA-KZN,Underberg,tx,-29.81,29.5,0.0316,,,,2,za-icasa-plan,2026-12-28
+za-8n652,,,,100100,,,ZA-KZN,Durban North,tx,-29.76,31.04,6,,,,2,za-icasa-plan,2026-12-28
+za-8w3wq,,,,100100,,,ZA-WC,Hout Bay,tx,-34.01,18.35,0.02,,,,2,za-icasa-plan,2026-12-28
+za-e68hs,,,,100100,,,ZA-WC,Malmesbury,tx,-33.47,18.7,0.1,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,100100,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,32.894,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100200,,,ZA-WC,Bettysbaai,tx,-34.37,18.89,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100200,,,ZA-EC,Jansenville,tx,-32.94,24.67,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,100200,,,ZA-EC,Lady Frere,tx,-31.64,27.26,30,,,,2,za-icasa-plan,2026-12-28
+za-t32rg,,,,100200,,,ZA-MP,Mbuzini,tx,-25.87,31.91,1,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,100200,,,ZA-EC,Port St Johns,tx,-31.61,29.53,3,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,100200,,,ZA-GP ZA-NW,Welverdiend,tx,-26.45,27.25,20,,,,2,za-icasa-plan,2026-12-28
+za-d8afp,,,,100300,,,ZA-EC,Bisho,tx,-32.85,27.45,0.2,,,,2,za-icasa-plan,2026-12-28
+za-sd691,,,,100300,,,ZA-EC,Cala1,tx,-31.51,27.69,1,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100300,,,ZA-WC,Leeu-Gamka,tx,-32.77,21.97,0.01,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,100300,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,2,za-icasa-plan,2026-12-28
+za-413ar,,,,100300,,,ZA-KZN,Newcastle,tx,-27.72,29.95,0.5,,,,1,za-icasa-plan,2026-12-28
+za-v268s,,,,100300,,,ZA-KZN,Pietermaritzburg,tx,-29.58,30.33,0.3,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,100300,,,ZA-FS,Thaba Nchu,tx,-29.26,26.76,20,,,,2,za-icasa-plan,2026-12-28
+za-48jtt,,,,100300,,,ZA-FS,Witsieshoek,tx,-28.52,28.85,0.2,,,,1,za-icasa-plan,2026-12-28
+za-atv04,,,,100400,,,ZA-KZN,Eshowe,tx,-28.86,31.29,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100400,,,ZA-WC,Klaarstroom,tx,-33.33,22.53,0.01,,,,2,za-icasa-plan,2026-12-28
+za-cyxtt,,,,100400,,,ZA-NW,Madibogo,tx,-26.46,25.25,5,,,,1,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100400,,,ZA-EC,Pearston,tx,-32.59,25.14,0.01,,,,2,za-icasa-plan,2026-12-28
+za-qtkka,,,,100400,,,ZA-WC,Riversdale,tx,-34.02,21.13,0.5,,,,2,za-icasa-plan,2026-12-28
+za-2mysk,,,,100400,,,ZA-WC,Tygerberg,tx,-33.88,18.6,0.25,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100400,,,ZA-NC,Van Zylsrus,tx,-26.88,22.05,0.01,,,,2,za-icasa-plan,2026-12-28
+za-p14nh,,,,100500,,,ZA-FS,Bethlehem,tx,-28.24,28.5,0.5,,,,2,za-icasa-plan,2026-12-28
+za-femwp,,,,100500,,,ZA-GP,Helderkruin,tx,-26.1,27.86,0.07,,,,2,za-icasa-plan,2026-12-28
+za-cryat,,,,100500,,,ZA-KZN,Ladysmith,tx,-28.59,29.79,1,,,,2,za-icasa-plan,2026-12-28
+za-4vm86,,,,100500,,,ZA-EC,Mount Ayliff,tx,-30.84,29.39,1,,,,2,za-icasa-plan,2026-12-28
+za-33p6k,,,,100500,,,ZA-MP,Nelspruit,tx,-25.52,30.78,0.5,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,100500,,,ZA-EC,Port Elizabeth,tx,-33.94,25.44,16,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100500,,,ZA-NC,Riemvasmaak,tx,-28.46,20.33,0.01,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,100500,,,ZA-NW,Supingstad,tx,-24.79,26.03,3,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,100500,,,ZA-LP,Tshamavudzi,tx,-22.65,30.53,0.25,,,,2,za-icasa-plan,2026-12-28
+za-zhxw0,,,,100600,,,ZA-FS,Bloemfontein 2,tx,-29.06,26.2,6,,,,2,za-icasa-plan,2026-12-28
+za-d72gk,,,,100600,,,ZA-WC,Houtstok,tx,-32.97,19.05,0.5,,,,1,za-icasa-plan,2026-12-28
+za-pw83m,,,,100600,,,ZA-NW,Klerksdorp 1,tx,-26.75,26.41,1.5,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,100600,,,ZA-KZN,Nqutu,tx,-28.26,30.68,10,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,100600,,,ZA-GP,Sunnyside,tx,-25.77,28.21,0.1,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100700,,,ZA-WC,Beaufort West,tx,-32.26,22.51,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100700,,,ZA-WC,Franschhoek,tx,-33.91,19.07,0.02,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100700,,,ZA-NC,Garies,tx,-30.31,18.08,2.6,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100700,,,ZA-LP,Louis Trichardt,tx,-23,29.76,15,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,100700,,,ZA-NC,Philippolis,tx,-30.27,25.29,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100700,,,ZA-NW,Rustenburg,tx,-25.62,27.12,4,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100700,,,ZA-WC,Simonstown,tx,-34.2,18.43,0.06,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100700,,,ZA-EC,Steynsburg,tx,-31.3,25.81,0.01,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,100700,,,ZA-EC,Umtata,tx,-31.6,28.74,9.5,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100800,,,ZA-EC,Bedford,tx,-32.63,26.05,5,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100800,,,ZA-MP,Dullstroom,tx,-25.57,30.19,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100800,,,ZA-KZN,Durban,tx,-29.77,30.72,25,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100800,,,ZA-GP,Heidelberg,tx,-26.49,28.35,0.1,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100800,,,ZA-WC,Hermanus,tx,-34.41,19.22,0.1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,100800,,,ZA-NW,Louwna,tx,-26.91,24.14,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100800,,,ZA-WC,Plettenberg Bay,tx,-34.06,23.37,0.04,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100800,,,ZA-NC,Prieska,tx,-29.68,22.62,9,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100900,,,ZA-NC,Augrabies,tx,-28.66,20.46,0.02,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100900,,,ZA-EC,Barkly East,tx,-30.86,27.43,0.5,,,,2,za-icasa-plan,2026-12-28
+za-0jsh3,,,,100900,,,ZA-LP,Ga-Mabula,tx,-23.62,27.97,30,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100900,,,ZA-WC,Hout Bay,tx,-34.01,18.35,0.02,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100900,,,ZA-WC,Riversdale,tx,-34.02,21.13,13,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,100900,,,ZA-WC,Stellenbosch,tx,-33.92,18.87,0.02,,,,2,za-icasa-plan,2026-12-28
+za-yb596,,,,100900,,,ZA-FS,Vrede 1,tx,-27.73,29.48,12,,,,1,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101000,,,ZA-EC,Hankey,tx,-33.83,24.87,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101000,,,ZA-NC ZA-FS,Kimberley,tx,-28.85,24.9,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101000,,,ZA-KZN,Kokstad,tx,-30.61,29.49,0.05,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101000,,,ZA-KZN,Ladysmith,tx,-28.59,29.79,0.1,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101000,,,ZA-EC,Parsons Hill,tx,-33.95,25.59,0.1,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101000,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,33,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101100,,,ZA-EC,Butterworth,tx,-32.28,28.21,15,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,101100,,,ZA-LP,Maphere,tx,-24.34,30.56,0.01,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,101100,,,ZA-LP,Marotholong,tx,-24.34,30.56,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101100,,,ZA-WC,Merweville,tx,-32.67,21.51,0.01,,,,2,za-icasa-plan,2026-12-28
+za-eqk2g,,,,101100,,,ZA-MP,Nelspruit,tx,-25.52,30.78,2,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101100,,,ZA-WC,Piketberg,tx,-32.82,18.74,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101100,,,ZA-NW,Pomfret,tx,-25.83,23.58,5,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101100,,,ZA-FS,Senekal,tx,-28.26,27.51,10,,,,2,za-icasa-plan,2026-12-28
+za-ny1d9,,,,101100,,,ZA-LP,Sibasa,tx,-22.95,30.45,4,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101100,,,ZA-NC,Victoria West,tx,-31.69,23.23,4,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101200,,,ZA-FS,Boesmanskop,tx,-30.01,27.21,22,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101200,,,ZA-WC,Glentana,tx,-34.05,22.28,0.02,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101200,,,ZA-NW,Klerksdorp,tx,-26.75,26.41,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101200,,,ZA-WC,Prince Albert,tx,-33.24,22.03,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8jqp0,,,,101200,,,ZA-KZN,Umlazi,tx,-29.96,30.89,0.05,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101200,,,ZA-KZN,Vryheid,tx,-27.74,30.79,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101200,,,ZA-EC,Willowmore,tx,-33.23,23.46,4,,,,2,za-icasa-plan,2026-12-28
+za-vaz73,,,,101300,,,ZA-WC,Camps Bay,tx,-33.96,18.38,0.02,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,101300,,,ZA-MP,Davel,tx,-26.46,29.62,1,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101300,,,ZA-NC,Keimoes,tx,-28.72,21,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101300,,,ZA-KZN,Port Shepstone,tx,-30.74,30.29,10,,,,2,za-icasa-plan,2026-12-28
+za-vaz73,,,,101300,,,ZA-WC,Tygerberg,tx,-33.88,18.6,0.5,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101300,,,ZA-FS,Witsieshoek,tx,-28.52,28.85,0.2,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101400,,,ZA-EC,Elliot,tx,-31.18,27.87,0.5,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101400,,,ZA-WC,Ladismith (Cape),tx,-33.63,21.42,2.5,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101400,,,ZA-EC,Noupoort,tx,-31.3,24.93,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101400,,,ZA-KZN,Pietermaritzburg,tx,-29.58,30.33,0.3,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101400,,,ZA-LP,Potgietersrus,tx,-24.16,29.24,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101400,,,ZA-NC,Rietfontein,tx,-26.75,20.1,0.02,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101400,,,ZA-NC,Vredesvallei,tx,-28.5,20.18,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101500,,,ZA-NC,Calvinia,tx,-31.38,19.78,10,,,,2,za-icasa-plan,2026-12-28
+za-1xw5w,,,,101500,,,ZA-KZN,Durban North,tx,-29.76,31.04,0.25,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101500,,,ZA-GP,Johannesburg,tx,-26.19,28.01,38,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101500,,,ZA-KZN ZA-EC,Matatiele,tx,-30.4,28.82,12,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101500,,,ZA-WC,Nelspoort,tx,-32.11,23.03,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101500,,,ZA-EC,Patensie,tx,-33.76,24.83,0.01,,,,2,za-icasa-plan,2026-12-28
+za-vaz73,,,,101500,,,ZA-WC,Sea Point,tx,-33.91,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-910xy,,,,101600,,,ZA-MP,Dullstroom,tx,-25.57,30.19,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101600,,,ZA-EC,East London,tx,-32.94,27.82,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101600,,,ZA-NW,Enzelsberg,tx,-25.42,26.22,0.3,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,101600,,,ZA-LP,Mpzema,tx,-22.94,30.17,0.01,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,101600,,,ZA-MP,Nhlaba,tx,-26.07,31,0.02,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101600,,,ZA-WC,Paarl,tx,-33.71,18.94,0.3,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101600,,,ZA-NC,Springbok,tx,-29.58,17.81,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101700,,,ZA-EC,Aliwal North,tx,-30.78,26.57,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101700,,,ZA-WC,George,tx,-33.93,22.45,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101700,,,ZA-WC,Grabouw,tx,-34.1,18.97,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101700,,,ZA-KZN,Greytown,tx,-29.01,30.54,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101700,,,ZA-NC,Upington,tx,-28.88,21.74,8,,,,2,za-icasa-plan,2026-12-28
+za-qwfa9,,,,101800,,,ZA-WC,Heuningberg,tx,-34.55,20.03,0.05,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,101800,,,ZA-FS,Hobhouse,tx,-29.51,27.15,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101800,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101800,,,ZA-EC,Suurberg,tx,-33.25,25.57,11,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101900,,,ZA-FS,Bethlehem,tx,-28.24,28.5,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101900,,,ZA-EC,Hofmeyer,tx,-31.65,25.81,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9ybs4,,,,101900,,,ZA-GP,Johannesburg,tx,-26.19,28.01,1.3,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,101900,,,ZA-NC,Kuruman,tx,-27.35,23.31,3.8,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,101900,,,ZA-LP,Thabazimbi,tx,-24.47,27.61,11,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102000,,,ZA-NC,De Aar,tx,-30.46,23.99,10,,,,2,za-icasa-plan,2026-12-28
+za-9p9bx,,,,102000,,,ZA-LP,Gaba,tx,-22.78,30.71,0.2,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102000,,,ZA-WC,Hexrivier,tx,-33.52,19.66,0.02,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102000,,,ZA-MP ZA-LP,Hoedspruit,tx,-24.54,30.87,18,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102000,,,ZA-EC,Joubertina,tx,-33.82,23.87,0.01,,,,2,za-icasa-plan,2026-12-28
+za-91eha,,,,102000,,,ZA-KZN,Nqutu,tx,-28.26,30.68,1,,,,1,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102000,,,ZA-KZN,The Bluff,tx,-29.91,31.01,0.1,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102000,,,ZA-EC,Umtata,tx,-31.6,28.74,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102000,,,ZA-GP ZA-NW,Welverdiend,tx,-26.45,27.25,60,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102100,,,ZA-WC,Cape Town,tx,-34.05,18.39,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102100,,,ZA-WC,Danabaai,tx,-34.19,22.04,0.03,,,,2,za-icasa-plan,2026-12-28
+za-32jrt,,,,102100,,,ZA-EC,Grahamstown 1,tx,-33.3,26.52,0.4,,,,1,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102100,,,ZA-FS,Ladybrand,tx,-29.17,27.38,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102100,,,ZA-GP,Menlo Park,tx,-25.77,28.27,0.04,,,,2,za-icasa-plan,2026-12-28
+za-mcgrh,,,,102100,,,ZA-KZN,Nkandla,tx,-28.63,31.08,0.2,,,,1,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102100,,,ZA-MP,Piet Retief,tx,-27.02,30.68,9,,,,2,za-icasa-plan,2026-12-28
+za-chf4x,,,,102100,,,ZA-LP,Polokwane,tx,-23.9,29.5,4,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102200,,,ZA-NC,Alexander Bay,tx,-28.61,16.5,0.05,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,102200,,,ZA-NC ZA-FS,Kimberley,tx,-28.85,24.9,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102200,,,ZA-WC,Knysna,tx,-34.07,23.04,0.2,,,,2,za-icasa-plan,2026-12-28
+za-k62hk,,,,102200,,,ZA-NW,Lichtenburg,tx,-26.26,26.29,1.2,,,,1,za-icasa-plan,2026-12-28
+za-xy60g,,,,102200,,,ZA-NC,Loopeng,tx,-26.78,23.36,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102200,,,ZA-KZN,Mooi River,tx,-29.19,29.87,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102200,,,ZA-EC,Queenstown,tx,-31.73,26.78,12,,,,2,za-icasa-plan,2026-12-28
+za-ghpsx,,,,102200,,,ZA-GP,Vanderbijlpark,tx,-26.66,27.82,0.02,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102200,,,ZA-NC,Welkom Nc,tx,-26.55,20.61,0.02,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102300,,,ZA-LP,Blouberg,tx,-23.07,28.99,0.2,,,,2,za-icasa-plan,2026-12-28
+za-q8f79,,,,102300,,,ZA-MP,Ermelo Estancia,tx,-26.34,29.9,2.5,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102300,,,ZA-NW,Groot Marico,tx,-25.62,26.44,0.13,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102300,,,ZA-WC,Haarlem,tx,-33.72,23.2,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102300,,,ZA-NC,Noenieput,tx,-27.81,20.14,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102300,,,ZA-FS,Petrus Steyn,tx,-27.52,28.32,11,,,,2,za-icasa-plan,2026-12-28
+za-7atxf,,,,102300,,,ZA-KZN,Pietermaritzburg,tx,-29.58,30.33,0.25,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102300,,,ZA-EC,Port Elizabeth,tx,-33.94,25.44,16,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102300,,,ZA-WC,Wuppertal,tx,-32.28,19.21,0.0316,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,102400,,,ZA-EC,East London,tx,-32.94,27.82,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102400,,,ZA-NC,Kuruman Hills,tx,-27.89,23.56,11,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102400,,,ZA-WC,Napier,tx,-34.53,19.89,3,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,102400,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,11,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102400,,,ZA-KZN,Ubombo,tx,-27.56,32.08,15,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102500,,,ZA-NC,Carnarvon,tx,-30.9,22.37,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102500,,,ZA-KZN,Durban North,tx,-29.76,31.04,6,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102500,,,ZA-MP,Nelspruit,tx,-25.52,30.78,12,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102500,,,ZA-FS,Theunissen,tx,-28.2,26.58,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102600,,,ZA-WC,Oudtshoorn,tx,-33.67,22.27,9,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102600,,,ZA-FS,Springfontein,tx,-30.27,25.77,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102600,,,ZA-WC,Table Mountain,tx,-33.96,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102600,,,ZA-LP,Tzaneen,tx,-23.79,30,12,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102600,,,ZA-EC,Ugie,tx,-31.19,27.97,0.5,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102600,,,ZA-MP ZA-KZN,Volksrust,tx,-27.31,29.89,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102600,,,ZA-NW,Zeerust,tx,-25.86,26.05,11,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102700,,,ZA-EC,Cradock,tx,-32.3,25.54,12,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102700,,,ZA-KZN,Donnybrook,tx,-29.92,29.86,10,,,,2,za-icasa-plan,2026-12-28
+za-y9h90,,,,102700,,,ZA-GP,Johannesburg,tx,-26.19,28.01,35,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102700,,,ZA-NC,Mier,tx,-26.76,20.34,0.06,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102700,,,ZA-NC,Noenieput,tx,-27.51,20.14,0.01,,,,2,za-icasa-plan,2026-12-28
+za-05sbe,,,,102700,,,ZA-WC,Paarl,tx,-33.71,18.94,0.13,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102800,,,ZA-MP,Lydenburg,tx,-25.11,30.43,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102800,,,ZA-WC,Matjiesfontein,tx,-33.28,20.51,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102800,,,ZA-NW,Piet Plessis,tx,-26.25,24.83,7.6,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102800,,,ZA-NC,Pofadder,tx,-29.24,18.94,5,,,,2,za-icasa-plan,2026-12-28
+za-53c6y,,,,102800,,,ZA-NW,Rustenburg,tx,-25.62,27.12,4,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102900,,,ZA-NC,Douglas,tx,-29.07,23.53,9,,,,2,za-icasa-plan,2026-12-28
+za-d8afp,,,,102900,,,ZA-EC,Elands Height,tx,-30.8,28.12,25.1,,,,2,za-icasa-plan,2026-12-28
+za-ty2vf,,,,102900,,,ZA-MP,Ermelo,tx,-26.53,30,1,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102900,,,ZA-EC,Kareedouw,tx,-34.02,24.43,6,,,,2,za-icasa-plan,2026-12-28
+za-e8095,,,,102900,,,ZA-NW,Klerksdorp,tx,-26.75,26.41,2,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,102900,,,ZA-LP,Leeupoort,tx,-24.92,27.65,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,102900,,,ZA-FS,Mamel Lp,tx,-27.7,29.57,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,102900,,,ZA-FS,Memel Lp,tx,-27.7,29.57,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102900,,,ZA-KZN,Nongoma,tx,-27.9,31.66,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,102900,,,ZA-LP,Nylstroom,tx,-24.8,28.43,0.2,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103000,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103000,,,ZA-MP,Carolina,tx,-26.18,30.63,9,,,,2,za-icasa-plan,2026-12-28
+za-atv04,,,,103000,,,ZA-KZN,Durban,tx,-29.77,30.72,25,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103000,,,ZA-NC,Faans Grove,tx,-27.1,22.4,5,,,,2,za-icasa-plan,2026-12-28
+za-ydkt4,,,,103000,,,ZA-LP,Malamba,tx,-22.9,30.25,5,,,,2,za-icasa-plan,2026-12-28
+za-s4cjw,,,,103000,,,ZA-GP,Pretoria1,tx,-25.69,28.17,0.1,,,,2,za-icasa-plan,2026-12-28
+za-q1g8d,,,,103000,,,ZA-GP,Telkom M/W Tow,tx,-26.58,27.88,0.25,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103000,,,ZA-WC,Tygerberg,tx,-33.88,18.6,1.3,,,,2,za-icasa-plan,2026-12-28
+za-dtgst,,,,103000,,,ZA-GP,Vereeniging 1,tx,-26.58,27.88,0.25,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103100,,,ZA-NC,Askham,tx,-27,20.79,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103100,,,ZA-KZN,Glencoe,tx,-28.15,29.95,10,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,103100,,,ZA-LP,Potgietersrus,tx,-24.16,29.24,4,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103200,,,ZA-EC,Andrieskraal,tx,-33.78,24.71,0.01,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,103200,,,ZA-GP,Johannesburg,tx,-26.19,28.01,2.4,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103200,,,ZA-EC ZA-KZN,Mount Ayliff,tx,-30.84,29.39,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103200,,,ZA-NC,Williston,tx,-31.32,20.92,0.02,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103300,,,ZA-EC,Graaff-Reinet,tx,-32.08,24.45,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,103300,,,ZA-NW,Moreteletsi,tx,-25.3,26.7,3,,,,2,za-icasa-plan,2026-12-28
+za-edhpg,,,,103300,,,ZA-LP,Sibasa,tx,-22.95,30.45,0.4,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103300,,,ZA-WC,Villiersdorp,tx,-33.97,19.51,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103400,,,ZA-EC,Cala,tx,-31.55,27.75,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103400,,,ZA-KZN,Eshowe,tx,-28.86,31.29,10,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,103400,,,ZA-LP,Itielene,tx,-23.4,30.1,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103400,,,ZA-FS,Kroonstad,tx,-27.42,27.19,10,,,,2,za-icasa-plan,2026-12-28
+za-cx36n,,,,103400,,,ZA-MP,Kwaggafontein,tx,-25.24,28.96,1,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,103400,,,ZA-KZN,Maqabaqabeni,tx,-28.92,29.61,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103400,,,ZA-WC,Uniondale,tx,-33.72,23.05,0.8,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103400,,,ZA-WC,Vanrhynsdorp,tx,-31.75,18.69,17,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103500,,,ZA-MP,Davel,tx,-26.46,29.62,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103500,,,ZA-EC,Grahamstown,tx,-33.29,26.71,10,,,,2,za-icasa-plan,2026-12-28
+za-8n652,,,,103500,,,ZA-KZN,Port Shepstone,tx,-30.74,30.29,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103500,,,ZA-WC,Sea Point,tx,-33.91,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,103500,,,ZA-KZN,Ubombo,tx,-27.56,32.08,15.136,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103500,,,ZA-KZN,Underberg,tx,-29.81,29.5,0.06,,,,2,za-icasa-plan,2026-12-28
+za-18cyj,,,,103500,,,ZA-NW,Zeerust,tx,-25.86,26.05,5.5,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,103600,,,ZA-LP ZA-MP,Burgersfort,tx,-24.56,30.26,50,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103600,,,ZA-NW ZA-NC,Christiana,tx,-27.88,24.93,11,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,103600,,,ZA-FS,Harrismith,tx,-28.27,29.21,10,,,,2,za-icasa-plan,2026-12-28
+za-zth6t,,,,103600,,,ZA-GP,Johannesburg,tx,-26.19,28.01,0.32,,,,2,za-icasa-plan,2026-12-28
+za-vcz14,,,,103600,,,ZA-WC,Oudtshoorn,tx,-33.67,22.27,1,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103600,,,ZA-EC,Paul Sauer Dam,tx,-33.75,24.56,0.01,,,,2,za-icasa-plan,2026-12-28
+za-05sbe,,,,103600,,,ZA-WC,Stellenbosch,tx,-33.92,18.87,0.02,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,103600,,,ZA-GP,Sunnyside,tx,-25.77,28.21,0.1,,,,2,za-icasa-plan,2026-12-28
+za-9c0vb,,,,103600,,,ZA-GP,Tsakane,tx,-26.35,28.37,0.1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,103700,,,ZA-WC,Bettysbaai,tx,-34.37,18.89,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103700,,,ZA-WC,Ceres,tx,-33.25,19.46,20,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103700,,,ZA-FS,Ficksburg Town,tx,-28.88,27.86,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103700,,,ZA-NC,Kakamas,tx,-28.78,20.61,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103700,,,ZA-WC,Nature'S Valley,tx,-33.97,23.57,0.01,,,,2,za-icasa-plan,2026-12-28
+za-413ar,,,,103700,,,ZA-KZN,Newcastle,tx,-27.72,29.95,1,,,,1,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103700,,,ZA-EC,Port St Johns,tx,-31.61,29.53,3,,,,2,za-icasa-plan,2026-12-28
+za-psbzt,,,,103700,,,ZA-FS,Sasolburg 1,tx,-26.84,27.86,1,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,103700,,,ZA-EC,Sterkspruit,tx,-30.7,27.27,8,,,,2,za-icasa-plan,2026-12-28
+za-kyv2v,,,,103700,,,ZA-LP,Thabazimbi 1,tx,-24.47,27.59,0.2,,,,1,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103800,,,ZA-NC,Colesberg,tx,-30.71,25.06,0.02,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,103800,,,ZA-KZN,Durban North,tx,-29.76,31.04,6,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103800,,,ZA-WC,Genadendal,tx,-34.04,19.55,0.01,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103800,,,ZA-WC,Herberrtsdale,tx,-34.01,21.77,0.01,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,103800,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,2,za-icasa-plan,2026-12-28
+za-7g01q,,,,103800,,,ZA-EC,Port Elizabeth 2,tx,-33.63,25.34,1,,,,2,za-icasa-plan,2026-12-28
+za-064qm,,,,103800,,,ZA-LP,Univ Limpopo,tx,-23.89,29.74,0.1,,,,2,za-icasa-plan,2026-12-28
+za-0st72,,,,103800,,,ZA-EC,Vermaakskop,tx,-33.64,25.31,1,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,103900,,,ZA-EC,Burgersdorp,tx,-31,26.34,0.02,,,,2,za-icasa-plan,2026-12-28
+za-sd691,,,,103900,,,ZA-EC,Cathcart,tx,-32.3,27.11,0.5,,,,2,za-icasa-plan,2026-12-28
+za-qhhp4,,,,103900,,,ZA-WC,George,tx,-33.93,22.45,10,,,,2,za-icasa-plan,2026-12-28
+za-exckg,,,,103900,,,ZA-FS,Senekal,tx,-28.26,27.51,0.6,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,103900,,,ZA-EC,Shukunxa,tx,-31.13,28.57,0.01,,,,2,za-icasa-plan,2026-12-28
+za-d8afp,,,,103900,,,ZA-EC,Suurberg,tx,-33.25,25.57,11,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,104000,,,ZA-FS,Bethulie,tx,-30.49,25.97,0.01,,,,2,za-icasa-plan,2026-12-28
+za-n3s50,,,,104000,,,ZA-KZN,Empangeni,tx,-28.74,31.89,1,,,,2,za-icasa-plan,2026-12-28
+za-v76s8,,,,104000,,,ZA-KZN,Empangeni,tx,-28.74,31.89,1,,,,2,za-icasa-plan,2026-12-28
+za-sd691,,,,104000,,,ZA-EC,Engcobo,tx,-31.61,27.98,0.5,,,,2,za-icasa-plan,2026-12-28
+za-j855k,,,,104000,,,ZA-MP,Ermelo,tx,-26.76,30.13,1,,,,1,za-icasa-plan,2026-12-28
+za-v268s,,,,104000,,,ZA-GP,Helderkruin,tx,-26.1,27.86,0.07,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,104000,,,ZA-MP ZA-LP,Hoedspruit,tx,-24.54,30.87,18,,,,2,za-icasa-plan,2026-12-28
+za-07k6h,,,,104000,,,ZA-LP,Musina,tx,-22.34,30.02,1,,,,1,za-icasa-plan,2026-12-28
+za-gsesy,,,,104000,,,ZA-KZN,Pietermaritzburg,tx,-29.58,30.33,0.25,,,,2,za-icasa-plan,2026-12-28
+za-2gnjr,,,,104000,,,ZA-WC,Tygerberg,tx,-33.88,18.6,0.25,,,,1,za-icasa-plan,2026-12-28
+za-903dc,,,,104100,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,3,,,,1,za-icasa-plan,2026-12-28
+za-d8afp,,,,104100,,,ZA-EC,East London,tx,-32.94,27.82,0.5,,,,2,za-icasa-plan,2026-12-28
+za-018yv,,,,104100,,,ZA-MP,Nelspruit,tx,-25.52,30.78,0.6,,,,1,za-icasa-plan,2026-12-28
+za-pvse7,,,,104100,,,ZA-LP,Potgietersrus,tx,-24.16,29.24,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,104100,,,ZA-GP ZA-NW,Welverdiend,tx,-26.45,27.25,20,,,,2,za-icasa-plan,2026-12-28
+za-atv04,,,,104200,,,ZA-KZN,Glencoe,tx,-28.15,29.95,1,,,,2,za-icasa-plan,2026-12-28
+za-79kfk,,,,104200,,,ZA-GP,Kleinfontein,tx,-25.81,28.47,5,,,,1,za-icasa-plan,2026-12-28
+za-faw3v,,,,104200,,,ZA-GP,Kleinfontein,tx,-25.81,28.47,10,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,104200,,,ZA-WC,Kleinmond,tx,-34.39,19.14,0.08,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,104200,,,ZA-WC,Montagu,tx,-33.79,20.14,0.02,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,104200,,,ZA-MP,Sabie,tx,-25.13,30.76,0.02,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104300,,,ZA-WC,Beaufort West,tx,-32.26,22.51,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104300,,,ZA-WC,Franschhoek,tx,-33.91,19.07,0.02,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104300,,,ZA-NC,Garies,tx,-30.31,18.08,2.6,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104300,,,ZA-LP,Louis Trichardt,tx,-23,29.76,15,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104300,,,ZA-NW,Rustenburg,tx,-25.62,27.12,4,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104300,,,ZA-WC,Simonstown,tx,-34.2,18.43,0.06,,,,2,za-icasa-plan,2026-12-28
+za-pzy4n,,,,104300,,,ZA-FS,Theunissen,tx,-28.2,26.58,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104400,,,ZA-EC,Bedford,tx,-32.63,26.05,5,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104400,,,ZA-MP,Dullstroom,tx,-25.57,30.19,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104400,,,ZA-KZN,Durban,tx,-29.77,30.72,25,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104400,,,ZA-GP,Heidelberg,tx,-26.49,28.35,0.1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104400,,,ZA-WC,Hermanus,tx,-34.41,19.22,0.1,,,,2,za-icasa-plan,2026-12-28
+za-emp5b,,,,104400,,,ZA-EC,Lady Grey,tx,-30.71,27.22,0.001,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104400,,,ZA-WC,Plettenberg Bay,tx,-34.06,23.37,0.04,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104400,,,ZA-NC,Prieska,tx,-29.68,22.62,9,,,,2,za-icasa-plan,2026-12-28
+za-zth6t,,,,104400,,,ZA-FS,Sasolburg,tx,-26.78,27.85,0.5,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104500,,,ZA-EC,Barkly East,tx,-30.86,27.43,0.5,,,,2,za-icasa-plan,2026-12-28
+za-cvpv8,,,,104500,,,ZA-WC,Cape Town 1,tx,-33.96,18.46,0.02,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104500,,,ZA-WC,Hout Bay,tx,-34.01,18.35,0.02,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104500,,,ZA-WC,Riversdale,tx,-34.02,21.13,13,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104500,,,ZA-WC,Stellenbosch,tx,-33.92,18.87,0.02,,,,2,za-icasa-plan,2026-12-28
+za-s7k2v,,,,104500,,,ZA-EC,Umtata,tx,-31.6,28.74,1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104600,,,ZA-EC,Hankey,tx,-33.83,24.87,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104600,,,ZA-NC ZA-FS,Kimberley,tx,-28.85,24.9,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104600,,,ZA-KZN,Kokstad,tx,-30.61,29.49,0.05,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104600,,,ZA-KZN,Ladysmith,tx,-28.59,29.79,0.1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104600,,,ZA-EC,Parsons Hill,tx,-33.95,25.59,0.1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104600,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,33,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104700,,,ZA-EC,Butterworth,tx,-32.28,28.21,15,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,104700,,,ZA-LP,Ga-Kgapane,tx,-23.66,30.23,0.01,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,104700,,,ZA-LP,Mavhunga,tx,-22.94,30.12,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104700,,,ZA-WC,Piketberg,tx,-32.82,18.74,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104700,,,ZA-NW,Pomfret,tx,-25.83,23.58,5,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104700,,,ZA-FS,Senekal,tx,-28.26,27.51,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104700,,,ZA-NC,Victoria West,tx,-31.69,23.23,4,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104800,,,ZA-FS,Boesmanskop,tx,-30.01,27.21,22,,,,2,za-icasa-plan,2026-12-28
+za-t32rg,,,,104800,,,ZA-MP,Hectorspruit,tx,-25.48,31.61,0.4,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104800,,,ZA-NW,Klerksdorp,tx,-26.75,26.41,10,,,,2,za-icasa-plan,2026-12-28
+za-zsck9,,,,104800,,,ZA-FS,Vanderbijlpark 3,tx,-26.84,27.7,0.5,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104800,,,ZA-KZN,Vryheid,tx,-27.74,30.79,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104800,,,ZA-EC,Willowmore,tx,-33.23,23.46,4,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104900,,,ZA-KZN,Port Shepstone,tx,-30.74,30.29,10,,,,2,za-icasa-plan,2026-12-28
+za-r786k,,,,104900,,,ZA-MP,Sabie,tx,-25.13,30.76,0.02,,,,2,za-icasa-plan,2026-12-28
+za-gefxm,,,,104900,,,ZA-LP,Thabazimbi,tx,-24.47,27.61,2,,,,2,za-icasa-plan,2026-12-28
+za-05sbe,,,,104900,,,ZA-WC,Tygerberg,tx,-33.88,18.6,1.3,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,104900,,,ZA-FS,Witsieshoek,tx,-28.52,28.85,0.2,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105000,,,ZA-EC,Elliot,tx,-31.18,27.87,0.5,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105000,,,ZA-WC,Ladismith (Cape),tx,-33.63,21.42,2.5,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105000,,,ZA-EC,Noupoort,tx,-31.3,24.93,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105000,,,ZA-EC,Patensie,tx,-33.76,24.83,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105000,,,ZA-KZN,Pietermaritzburg,tx,-29.58,30.33,0.3,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105000,,,ZA-LP,Potgietersrus,tx,-24.16,29.24,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105100,,,ZA-NC,Calvinia,tx,-31.38,19.78,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105100,,,ZA-GP,Johannesburg,tx,-26.19,28.01,38,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105100,,,ZA-KZN ZA-EC,Matatiele,tx,-30.4,28.82,12,,,,2,za-icasa-plan,2026-12-28
+za-9zjy3,,,,105100,,,ZA-LP,Phalaborwa,tx,-23.94,31.03,0.5,,,,1,za-icasa-plan,2026-12-28
+za-xf2v5,,,,105100,,,ZA-KZN,The Bluff,tx,-29.91,31.01,0.1,,,,1,za-icasa-plan,2026-12-28
+za-b3qct,,,,105200,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,30,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105200,,,ZA-EC,East London,tx,-32.94,27.82,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105200,,,ZA-NW,Enzelsberg,tx,-25.42,26.22,0.3,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105200,,,ZA-WC,Paarl,tx,-33.71,18.94,0.3,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105200,,,ZA-NC,Springbok,tx,-29.58,17.81,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105300,,,ZA-EC,Aliwal North,tx,-30.78,26.57,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105300,,,ZA-WC,George,tx,-33.93,22.45,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105300,,,ZA-WC,Grabouw,tx,-34.1,18.97,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105300,,,ZA-KZN,Greytown,tx,-29.01,30.54,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,105300,,,ZA-EC,Mkobotwana,tx,-31.3,28.83,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105300,,,ZA-NC,Upington,tx,-28.88,21.74,8,,,,2,za-icasa-plan,2026-12-28
+za-96ctc,,,,105300,,,ZA-GP,Vanderbijlpark 2,tx,-26.72,27.88,0.001,,,,2,za-icasa-plan,2026-12-28
+za-0jsh3,,,,105400,,,ZA-LP,Louis Trichardt,tx,-23,29.76,15,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105400,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105400,,,ZA-EC,Suurberg,tx,-33.25,25.57,11,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105500,,,ZA-FS,Bethlehem,tx,-28.24,28.5,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,105500,,,ZA-EC,Hofmeyer,tx,-31.65,25.81,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105500,,,ZA-LP,Thabazimbi,tx,-24.47,27.61,11,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105600,,,ZA-NC,De Aar,tx,-30.46,23.99,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105600,,,ZA-WC,Hexrivier,tx,-33.52,19.66,0.02,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105600,,,ZA-MP ZA-LP,Hoedspruit,tx,-24.54,30.87,18,,,,2,za-icasa-plan,2026-12-28
+za-atv04,,,,105600,,,ZA-KZN,Newcastle,tx,-27.72,29.95,1,,,,2,za-icasa-plan,2026-12-28
+za-jgd6a,,,,105600,,,ZA-KZN,Pietermaritzburg,tx,-29.58,30.33,0.25,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105600,,,ZA-KZN,The Bluff,tx,-29.91,31.01,0.1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105600,,,ZA-EC,Umtata,tx,-31.6,28.74,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105600,,,ZA-GP ZA-NW,Welverdiend,tx,-26.45,27.25,60,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105700,,,ZA-WC,Cape Town,tx,-34.05,18.39,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105700,,,ZA-FS,Ladybrand,tx,-29.17,27.38,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,105700,,,ZA-KZN,Mandini,tx,-29.14,31.43,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105700,,,ZA-GP,Menlo Park,tx,-25.77,28.27,0.04,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105700,,,ZA-MP,Piet Retief,tx,-27.02,30.68,9,,,,2,za-icasa-plan,2026-12-28
+za-dkw8p,,,,105700,,,ZA-GP,Springs,tx,-26.25,28.44,0.5,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105800,,,ZA-NC,Alexander Bay,tx,-28.61,16.5,0.05,,,,2,za-icasa-plan,2026-12-28
+za-315xt,,,,105800,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,0.2,,,,2,za-icasa-plan,2026-12-28
+za-910xy,,,,105800,,,ZA-MP,Davel,tx,-26.46,29.62,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,105800,,,ZA-NW,Kgokgojane,tx,-26.75,23.98,0.02,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105800,,,ZA-WC,Knysna,tx,-34.07,23.04,0.2,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105800,,,ZA-KZN,Mooi River,tx,-29.19,29.87,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105800,,,ZA-EC,Queenstown,tx,-31.73,26.78,12,,,,2,za-icasa-plan,2026-12-28
+za-4as4e,,,,105800,,,ZA-GP,Soweto,tx,-26.18,27.84,0.1,,,,1,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105900,,,ZA-LP,Blouberg,tx,-23.07,28.99,0.2,,,,2,za-icasa-plan,2026-12-28
+za-kw4nf,,,,105900,,,ZA-WC,Ceres Dam,tx,-33.37,19.25,0.1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105900,,,ZA-NW,Groot Marico,tx,-25.62,26.44,0.13,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,105900,,,ZA-WC,Haarlem,tx,-33.72,23.2,0.01,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,105900,,,ZA-KZN,Ntanzi,tx,-29.27,30.87,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105900,,,ZA-FS,Petrus Steyn,tx,-27.52,28.32,11,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,105900,,,ZA-EC,Port Elizabeth,tx,-33.94,25.44,16,,,,2,za-icasa-plan,2026-12-28
+za-398j2,,,,106000,,,ZA-LP,Giyani,tx,-23.31,30.71,0.5,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106000,,,ZA-NC,Kuruman Hills,tx,-27.89,23.56,11,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106000,,,ZA-WC,Napier,tx,-34.53,19.89,3,,,,2,za-icasa-plan,2026-12-28
+za-bd25w,,,,106000,,,ZA-NW ZA-GP,Pretoria,tx,-25.69,27.98,33,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106000,,,ZA-KZN,Ubombo,tx,-27.56,32.08,15,,,,2,za-icasa-plan,2026-12-28
+za-zv5bs,,,,106100,,,ZA-EC,Butterworth,tx,-32.28,28.21,0.2,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106100,,,ZA-NC,Carnarvon,tx,-30.9,22.37,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106100,,,ZA-KZN,Durban North,tx,-29.76,31.04,6,,,,2,za-icasa-plan,2026-12-28
+za-gpw1q,,,,106100,,,ZA-EC,Grahamstown,tx,-33.29,26.71,1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106100,,,ZA-MP,Nelspruit,tx,-25.52,30.78,12,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106100,,,ZA-FS,Theunissen,tx,-28.2,26.58,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106200,,,ZA-WC,Oudtshoorn,tx,-33.67,22.27,9,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106200,,,ZA-FS,Springfontein,tx,-30.27,25.77,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106200,,,ZA-WC,Table Mountain,tx,-33.96,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106200,,,ZA-LP,Tzaneen,tx,-23.79,30,12,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106200,,,ZA-EC,Ugie,tx,-31.19,27.97,0.5,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106200,,,ZA-MP ZA-KZN,Volksrust,tx,-27.31,29.89,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106200,,,ZA-NW,Zeerust,tx,-25.86,26.05,11,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106300,,,ZA-EC,Cradock,tx,-32.3,25.54,12,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106300,,,ZA-KZN,Donnybrook,tx,-29.92,29.86,10,,,,2,za-icasa-plan,2026-12-28
+za-pvse7,,,,106300,,,ZA-GP,Johannesburg,tx,-26.19,28.01,11,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,106400,,,ZA-MP,Hectorspruit,tx,-25.48,31.61,0.4,,,,2,za-icasa-plan,2026-12-28
+za-r9rr0,,,,106400,,,ZA-MP,Hectorspruit,tx,-25.48,31.61,0.4,,,2026-12-28,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106400,,,ZA-MP,Lydenburg,tx,-25.11,30.43,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106400,,,ZA-WC,Matjiesfontein,tx,-33.28,20.51,10,,,,2,za-icasa-plan,2026-12-28
+za-910xy,,,,106400,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106400,,,ZA-NW,Piet Plessis,tx,-26.25,24.83,7.6,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106400,,,ZA-NC,Pofadder,tx,-29.24,18.94,5,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106500,,,ZA-NC,Douglas,tx,-29.07,23.53,9.3,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106500,,,ZA-EC,Kareedouw,tx,-34.02,24.43,6,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106500,,,ZA-KZN,Nongoma,tx,-27.9,31.66,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106500,,,ZA-LP,Nylstroom,tx,-24.8,28.43,0.2,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106600,,,ZA-FS,Bloemfontein,tx,-29.1,26.23,10,,,,2,za-icasa-plan,2026-12-28
+za-7ebhs,,,,106600,,,ZA-NW,Brits,tx,-25.71,27.89,0.5,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106600,,,ZA-MP,Carolina,tx,-26.18,30.63,9,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,106600,,,ZA-KZN,Durban,tx,-29.77,30.72,25,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106600,,,ZA-NC,Faans Grove,tx,-27.1,22.4,5,,,,2,za-icasa-plan,2026-12-28
+za-dv2g2,,,,106600,,,ZA-NW,Temba,tx,-25.39,28.26,1.2,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106600,,,ZA-WC,Tygerberg,tx,-33.88,18.6,1.3,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106700,,,ZA-KZN,Glencoe,tx,-28.15,29.95,10,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,106700,,,ZA-LP,Potgietersrus,tx,-24.16,29.24,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106800,,,ZA-EC,Andrieskraal,tx,-33.78,24.71,0.01,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,106800,,,ZA-GP,Johannesburg,tx,-26.19,28.01,2.4,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106800,,,ZA-EC ZA-KZN,Mount Ayliff,tx,-30.84,29.39,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106900,,,ZA-EC,Graaff-Reinet,tx,-32.08,24.45,10,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,106900,,,ZA-NC ZA-FS,Kimberley,tx,-28.85,24.9,10,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,106900,,,ZA-MP,Nelspruit,tx,-25.52,30.78,12,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,106900,,,ZA-LP,Sibasa,tx,-22.95,30.45,6,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,106900,,,ZA-WC,Villiersdorp,tx,-33.97,19.51,10,,,,2,za-icasa-plan,2026-12-28
+za-0jsh3,,,,107000,,,ZA-LP ZA-MP,Burgersfort,tx,-24.56,30.26,15,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107000,,,ZA-EC,Cala,tx,-31.55,27.75,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107000,,,ZA-KZN,Eshowe,tx,-28.86,31.29,10,,,,2,za-icasa-plan,2026-12-28
+za-05sbe,,,,107000,,,ZA-WC,Hout Bay,tx,-34.01,18.35,0.02,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107000,,,ZA-FS,Kroonstad,tx,-27.42,27.19,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107000,,,ZA-WC,Uniondale,tx,-33.72,23.05,0.8,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107000,,,ZA-WC,Vanrhynsdorp,tx,-31.75,18.69,17,,,,2,za-icasa-plan,2026-12-28
+za-endzs,,,,107000,,,ZA-FS,Welkom,tx,-27.98,26.73,1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107100,,,ZA-MP,Davel,tx,-26.46,29.62,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107100,,,ZA-EC,Grahamstown,tx,-33.29,26.71,10,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,107100,,,ZA-NW,Motswedi,tx,-25.28,25.87,5,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,107100,,,ZA-KZN,Port Shepstone,tx,-30.74,30.29,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107100,,,ZA-WC,Sea Point,tx,-33.91,18.4,0.02,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107200,,,ZA-NW ZA-NC,Christiana,tx,-27.88,24.93,11,,,,2,za-icasa-plan,2026-12-28
+za-p4hf3,,,,107200,,,ZA-KZN,Durban,tx,-29.77,30.72,0.1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107200,,,ZA-EC,Paul Sauer Dam,tx,-33.75,24.56,0.01,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,107200,,,ZA-NC,Petrusville,tx,-30.09,24.66,0.01,,,,2,za-icasa-plan,2026-12-28
+za-ga6aj,,,,107200,,,ZA-EC,Sterkspruit,tx,-30.7,27.27,1,,,,2,za-icasa-plan,2026-12-28
+za-nsskh,,,,107200,,,ZA-GP,Sunnyside,tx,-25.77,28.21,0.1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107300,,,ZA-WC,Ceres,tx,-33.25,19.46,20,,,,2,za-icasa-plan,2026-12-28
+za-sd691,,,,107300,,,ZA-EC,Cofimvaba 1,tx,-32,27.6,0.5,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107300,,,ZA-FS,Ficksburg Town,tx,-28.88,27.86,0.01,,,,2,za-icasa-plan,2026-12-28
+za-yhawd,,,,107300,,,ZA-MP,Kanyamazane,tx,-25.48,31.18,0.27,,,,1,za-icasa-plan,2026-12-28
+za-8ysrx,,,,107300,,,ZA-WC,Nature'S Valley,tx,-33.97,23.57,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107300,,,ZA-EC,Port St Johns,tx,-31.61,29.53,3,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,107300,,,ZA-GP ZA-NW,Welverdiend,tx,-26.45,27.25,20,,,,2,za-icasa-plan,2026-12-28
+za-9pk7v,,,,107400,,,ZA-EC,Kareedouw Lp,tx,-33.95,24.3,0.01,,,,2,za-icasa-plan,2026-12-28
+za-aerf2,,,,107400,,,ZA-NC,Kuruman 1,tx,-27.6,23.38,1,,,,1,za-icasa-plan,2026-12-28
+za-m5s10,,,,107400,,,ZA-MP,Middelburg,tx,-25.82,29.39,11,,,,2,za-icasa-plan,2026-12-28
+za-bv1gy,,,,107400,,,ZA-GP,Midrand,tx,-25.99,28.11,0.1,,,,2,za-icasa-plan,2026-12-28
+za-xq6n0,,,,107400,,,ZA-WC,Oudtshoorn,tx,-33.67,22.27,9,,,,2,za-icasa-plan,2026-12-28
+za-m5s10,,,,107400,,,ZA-KZN,Qudeni,tx,-28.63,30.87,30,,,,2,za-icasa-plan,2026-12-28
+za-p3d3n,,,,107400,,,ZA-FS,Thaba Nchu,tx,-29.26,26.76,1,,,,2,za-icasa-plan,2026-12-28
+za-v268s,,,,107400,,,ZA-KZN,The Bluff,tx,-29.91,31.01,0.1,,,,2,za-icasa-plan,2026-12-28
+za-75308,,,,107500,,,ZA-NW,Brits1,tx,-25.71,27.89,1.253,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107500,,,ZA-NC,Colesberg,tx,-30.71,25.06,0.02,,,,2,za-icasa-plan,2026-12-28
+za-r1bcy,,,,107500,,,ZA-NW,Koster,tx,-25.94,26.73,0.5,,,,1,za-icasa-plan,2026-12-28
+za-7g01q,,,,107500,,,ZA-EC,Port Elizabeth 3,tx,-34,25.49,0.5,,,,2,za-icasa-plan,2026-12-28
+za-fqhbe,,,,107500,,,ZA-LP,Tshamavudzi,tx,-22.65,30.53,0.25,,,,2,za-icasa-plan,2026-12-28
+za-wp7m0,,,,107600,,,ZA-MP ZA-GP,Balfour,tx,-26.67,28.72,12,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107600,,,ZA-EC,Burgersdorp,tx,-31,26.34,0.02,,,,2,za-icasa-plan,2026-12-28
+za-q8f79,,,,107600,,,ZA-MP ZA-GP,Greylingstad 1,tx,-26.67,28.72,12,,,,2,za-icasa-plan,2026-12-28
+za-k5p76,,,,107600,,,ZA-FS,Hennenman,tx,-27.9,27.03,5,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,107600,,,ZA-WC,Herberrtsdale,tx,-34.01,21.77,0.01,,,,2,za-icasa-plan,2026-12-28
+za-p46rw,,,,107600,,,ZA-LP,Mhinga,tx,-22.76,30.9,0.01,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,107600,,,ZA-LP,Tswenyane,tx,-24.48,30.61,0.01,,,,2,za-icasa-plan,2026-12-28
+za-pfv0r,,,,107600,,,ZA-KZN,Ubombo,tx,-27.56,32.08,7.6,,,,2,za-icasa-plan,2026-12-28
+za-pvse7,,,,107700,,,ZA-MP,Dullstroom,tx,-25.57,30.19,10,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,107700,,,ZA-EC,East London,tx,-32.94,27.82,10,,,,2,za-icasa-plan,2026-12-28
+za-8486y,,,,107700,,,ZA-KZN,Eshowe,tx,-28.86,31.29,10,,,,2,za-icasa-plan,2026-12-28
+za-7pck8,,,,107700,,,ZA-WC,Paarl,tx,-33.71,18.94,0.1,,,,2,za-icasa-plan,2026-12-28
+za-84hjq,,,,107700,,,ZA-LP,Tzaneen,tx,-23.79,30,12,,,,2,za-icasa-plan,2026-12-28
+za-fwt4h,,,,107700,,,ZA-NW,Zeerust,tx,-25.86,26.05,10.9,,,,2,za-icasa-plan,2026-12-28
+za-8ysrx,,,,107800,,,ZA-FS,Bethulie,tx,-30.49,25.97,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7sha4,,,,107800,,,ZA-WC,George 1,tx,-33.96,22.46,1,,,,2,za-icasa-plan,2026-12-28
+za-05sbe,,,,107800,,,ZA-WC,Grabouw,tx,-34.1,18.97,0.005,,,,2,za-icasa-plan,2026-12-28
+za-d8afp,,,,107800,,,ZA-EC,Holy Cross,tx,-31.14,29.49,30,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,107800,,,ZA-GP,Johannesburg,tx,-26.19,28.01,2.4,,,,2,za-icasa-plan,2026-12-28
+za-7s209,,,,107800,,,ZA-EC ZA-KZN,Mount Ayliff,tx,-30.84,29.39,10,,,,2,za-icasa-plan,2026-12-28
+za-vqdwm,,,,107900,,,ZA-WC,Atlantis,tx,-33.57,18.49,0.1,,,,2,za-icasa-plan,2026-12-28
+za-wew3q,,,,107900,,,ZA-EC,Barkly East,tx,-30.86,27.43,0.5,,,,2,za-icasa-plan,2026-12-28
+za-egfj7,,,,107900,,,ZA-KZN,Durban North,tx,-29.76,31.04,6,,,,2,za-icasa-plan,2026-12-28
+za-vaz73,,,,107900,,,ZA-WC,Fishhoek,tx,-34.15,18.44,0.02,,,,2,za-icasa-plan,2026-12-28
+za-gy79g,,,,107900,,,ZA-NC ZA-FS,Kimberley,tx,-28.85,24.9,10,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107900,,,ZA-WC,Kleinmond,tx,-34.39,19.14,0.08,,,,2,za-icasa-plan,2026-12-28
+za-2cnkc,,,,107900,,,ZA-MP,Kwaggafontein,tx,-25.24,28.96,1,,,,2,za-icasa-plan,2026-12-28
+za-2tx1h,,,,107900,,,ZA-LP,Masisi,tx,-22.42,30.86,0.01,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107900,,,ZA-WC,Montagu,tx,-33.79,20.14,0.02,,,,2,za-icasa-plan,2026-12-28
+za-gy79g,,,,107900,,,ZA-NC,Platfontein,tx,-28.71,24.65,0.2,,,,2,za-icasa-plan,2026-12-28
+za-vdcsr,,,,107900,,,ZA-KZN,Pongola,tx,-27.53,31.65,1,,,,1,za-icasa-plan,2026-12-28
+za-jta3m,,,,107900,,,ZA-EC,Port Elizabeth,tx,-33.94,25.44,15.8,,,,2,za-icasa-plan,2026-12-28
+za-wk13b,,,,107900,,,ZA-EC,Port Elizabeth 1,tx,-33.64,25.31,1,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107900,,,ZA-MP,Sabie,tx,-25.13,30.76,0.02,,,,2,za-icasa-plan,2026-12-28
+za-p09gd,,,,107900,,,ZA-NW,Supingstad,tx,-24.79,26.03,2.8,,,,2,za-icasa-plan,2026-12-28
+za-7k2x5,,,,107900,,,ZA-KZN,Underberg,tx,-29.81,29.5,0.0316,,,,2,za-icasa-plan,2026-12-28
+za-xy60g,,,,107900,,,ZA-FS,Vanderkloof,tx,-30,24.74,0.01,,,,2,za-icasa-plan,2026-12-28

@@ -1,0 +1,64 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+br-bcbcf,,,,87900,ZYC217,rc1848738,BR-AC,Acrelândia,tx,-10.08,-67.05,0.025,,,,3,br-mcom,2026-12-28
+br-c6k9k,,,,87900,ZYS214,rc3669911,BR-AC,Epitaciolândia,tx,-11.04,-68.73,0.025,,,,3,br-mcom,2026-12-28
+br-z2pfh,,,,87900,ZYC216,rc1571407,BR-AC,Rio Branco,tx,-9.98,-67.8,0.025,,,,3,br-mcom,2026-12-28
+br-kh2cc,,,,87900,ZYS213,rc3668392,BR-AC,Senador Guiomard,tx,-10.14,-67.74,0.025,,,,3,br-mcom,2026-12-28
+br-87dqv,,,,87900,ZYC205,rc46060,BR-AC,Tarauacá,tx,-8.15,-70.77,0.025,,,,3,br-mcom,2026-12-28
+br-eaarh,,,,88500,ZYS204,25401,BR-AC,Manoel Urbano,tx,-8.84,-69.26,0.569,,,,3,br-mcom,2026-12-28
+br-we3b7,,,,88500,ZYS210,25402,BR-AC,Marechal Thaumaturgo,tx,-8.95,-72.79,0.3893,,,,3,br-mcom,2026-12-28
+br-wwzza,,,,88700,,75503,BR-AC,Feijó,tx,-8.16,-70.35,2.4064,,,,3,br-mcom,2026-12-28
+br-qjn2a,,,,89300,,75606,BR-AC,Mâncio Lima,tx,-7.61,-72.91,0.3417,,,,3,br-mcom,2026-12-28
+br-v5gvw,,,,89500,,75599,BR-AC,Brasiléia,tx,-10.99,-68.76,0.1491,,,,3,br-mcom,2026-12-28
+br-2fdj4,,,,89500,ZYS202,25398,BR-AC,Feijó,tx,-8.17,-70.36,6.0425,,,,3,br-mcom,2026-12-28
+br-0dxf9,,,,89500,ZYC214,25417,BR-AC,Xapuri,tx,-10.65,-68.5,3.1081,,,,3,br-mcom,2026-12-28
+br-90x4f,,,,89700,,75605,BR-AC,Jordão,tx,-9.19,-71.97,0.52,,,,3,br-mcom,2026-12-28
+br-5c4v0,,,,89700,ZYS201,25404,BR-AC,Porto Acre,tx,-9.73,-67.69,0.077,,,,3,br-mcom,2026-12-28
+br-5f8f4,,,,89900,,75613,BR-AC,Santa Rosa do Purus,tx,-9.44,-70.49,0.6095,,,,3,br-mcom,2026-12-28
+br-t8pze,,,,90100,ZYC218,25405,BR-AC,Porto Walter,tx,-8.27,-72.74,5.1955,,,,3,br-mcom,2026-12-28
+br-y351y,,,,90300,ZYC208,25391,BR-AC,Brasiléia,tx,-11.02,-68.74,0.3953,,,,3,br-mcom,2026-12-28
+br-7rrq3,,,,90300,,75604,BR-AC,Feijó,tx,-8.17,-70.36,1.5066,,,,3,br-mcom,2026-12-28
+br-z0rda,,,,90300,,25413,BR-AC,Sena Madureira,tx,-9.07,-68.67,0.7129,,,,3,br-mcom,2026-12-28
+br-67y15,,,,90900,,75603,BR-AC,Epitaciolândia,tx,-11.03,-68.73,1.5049,,,,3,br-mcom,2026-12-28
+br-h19yh,,,,90900,,75608,BR-AC,Marechal Thaumaturgo,tx,-8.94,-72.79,0.6074,,,,3,br-mcom,2026-12-28
+br-t5yzk,,,,90900,,75527,BR-AC,Porto Acre,,,,1.1844,,,,3,br-mcom,2026-12-28
+br-w1z3r,,,,90900,,75614,BR-AC,Sena Madureira,tx,-9.07,-68.66,0.4916,,,,3,br-mcom,2026-12-28
+br-wshcg,,,,90900,,75616,BR-AC,Tarauacá,tx,-8.16,-70.77,1.5049,,,,3,br-mcom,2026-12-28
+br-n4gvj,,,,91100,,75600,BR-AC,Bujari,tx,-9.84,-67.94,0.2589,,,,3,br-mcom,2026-12-28
+br-5a874,,,,91100,,75612,BR-AC,Rodrigues Alves,tx,-7.74,-72.65,0.606,,,,3,br-mcom,2026-12-28
+br-v0wnk,,,,91300,,75617,BR-AC,Xapuri,tx,-10.65,-68.49,1.1859,,,,3,br-mcom,2026-12-28
+br-vefe6,,,,91500,ZYS215,68071,BR-AC,Brasiléia,,,,0.2514,,,,3,br-mcom,2026-12-28
+br-c65t4,,,,91700,,75511,BR-AC,Manoel Urbano,tx,-8.84,-69.26,0.3394,,,,3,br-mcom,2026-12-28
+br-g3tqp,,,,91700,,75528,BR-AC,Porto Walter,tx,-8.27,-72.75,2.3739,,,,3,br-mcom,2026-12-28
+br-bznxh,,,,91900,,75466,BR-AC,Acrelândia,tx,-10.07,-67.06,1.4689,,,,3,br-mcom,2026-12-28
+br-xzk1a,,,,91900,,75598,BR-AC,Assis Brasil,tx,-10.94,-69.57,0.5922,,,,3,br-mcom,2026-12-28
+br-v5hpq,,,,92300,,75611,BR-AC,Porto Walter,tx,-8.27,-72.75,0.6053,,,,3,br-mcom,2026-12-28
+br-a94p8,,,,92900,,75484,BR-AC,Capixaba,tx,-10.57,-67.68,0.2361,,,,3,br-mcom,2026-12-28
+br-hgmv7,,,,93300,ZYC200,25406,BR-AC,Rio Branco,tx,-9.99,-67.82,4.1239,,,,3,br-mcom,2026-12-28
+br-33yxa,,,,94100,ZYS203,25389,BR-AC,Acrelândia,tx,-10.07,-67.06,418.9973,,,,3,br-mcom,2026-12-28
+br-cdstv,,,,94700,ZYC215,25407,BR-AC,Rio Branco,tx,-9.96,-67.84,7.2676,,,,3,br-mcom,2026-12-28
+br-c45gg,,,,94700,,75539,BR-AC,Tarauacá,tx,-8.15,-70.78,2.4309,,,,3,br-mcom,2026-12-28
+br-bhepp,,,,95500,ZYS205,25403,BR-AC,Plácido de Castro,tx,-10.33,-67.19,2.1753,,,,3,br-mcom,2026-12-28
+br-fhyax,,,,95500,ZYC213,25416,BR-AC,Tarauacá,tx,-8.16,-70.78,3.1081,,,,3,br-mcom,2026-12-28
+br-5bj14,,,,95700,ZYS207,60619,BR-AC,Cruzeiro do Sul,tx,-7.63,-72.68,8.7422,,,,3,br-mcom,2026-12-28
+br-a9x31,,,,96300,,75523,BR-AC,Plácido de Castro,,,,1.4012,,,,3,br-mcom,2026-12-28
+br-yfzze,,,,96900,ZYC211,25408,BR-AC,Rio Branco,tx,-9.97,-67.81,0.6955,,,,3,br-mcom,2026-12-28
+br-sv1q6,,,,98100,ZYC202,25409,BR-AC,Rio Branco,tx,-9.94,-67.83,7.7963,,,,3,br-mcom,2026-12-28
+br-6gs22,,,,98700,,75502,BR-AC,Epitaciolândia,tx,-11.03,-68.73,2.3641,,,,3,br-mcom,2026-12-28
+br-4jtav,,,,99100,ZYS211,60621,BR-AC,Rio Branco,tx,-9.97,-67.81,37.478,,,,3,br-mcom,2026-12-28
+br-rzkk4,,,,99500,ZYS206,25397,BR-AC,Epitaciolândia,tx,-11.03,-68.74,8.679,,,,3,br-mcom,2026-12-28
+br-adak5,,,,99700,,75615,BR-AC,Senador Guiomard,tx,-10.14,-67.73,0.2965,,,,3,br-mcom,2026-12-28
+br-mwerb,,,,99900,ZYC201,25394,BR-AC,Cruzeiro do Sul,tx,-7.64,-72.67,,,,,3,br-mcom,2026-12-28
+br-ne176,,,,100900,ZYC209,25395,BR-AC,Cruzeiro do Sul,tx,-7.63,-72.67,5.0388,,,,3,br-mcom,2026-12-28
+br-7vcke,,,,100900,ZYS212,53670,BR-AC,Rio Branco,tx,-9.97,-67.81,3.0991,,,,3,br-mcom,2026-12-28
+br-aks6k,,,,104500,ZYS216,60622,BR-AC,Rio Branco,tx,-9.97,-67.81,4.9868,,,,3,br-mcom,2026-12-28
+br-6tb2t,,,,104900,ZYC203,rc46059,BR-AC,Sena Madureira,tx,-9.06,-68.66,0.025,,,,3,br-mcom,2026-12-28
+br-yvg5h,,,,104900,ZYS209,rc3382838,BR-AC,Sena Madureira,tx,-9.09,-68.68,0.025,,,,3,br-mcom,2026-12-28
+br-tdg4d,,,,105300,ZYS217,82740,BR-AC,Rio Branco,,,,0.2365,,,,3,br-mcom,2026-12-28
+br-se5y6,,,,105900,ZYC212,25414,BR-AC,Sena Madureira,tx,-9.07,-68.67,0.3239,,,,3,br-mcom,2026-12-28
+br-phyh9,,,,106300,,76758,BR-AC,Cruzeiro do Sul,,,,0.4885,,,,3,br-mcom,2026-12-28
+br-ye6q5,,,,106500,ZYS200,25415,BR-AC,Senador Guiomard,tx,-10.15,-67.74,51.8513,,,,3,br-mcom,2026-12-28
+br-5tsew,,,,106700,,75602,BR-AC,Cruzeiro do Sul,,,,6.9758,,,,3,br-mcom,2026-12-28
+br-2g3ka,,,,107100,ZYS208,60623,BR-AC,Rio Branco,tx,-9.94,-67.83,24.0952,,,,3,br-mcom,2026-12-28
+br-y1475,,,,107300,,75485,BR-AC,Cruzeiro do Sul,,,,9.8519,,,,3,br-mcom,2026-12-28
+br-8sc8m,,,,107900,ZYC210,25396,BR-AC,Cruzeiro do Sul,tx,-7.63,-72.67,0.757,,,,3,br-mcom,2026-12-28
+br-g4qnc,,,,107900,ZYC219,25410,BR-AC,Rio Branco,tx,-9.97,-67.81,67.8719,,,,3,br-mcom,2026-12-28

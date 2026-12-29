@@ -1,0 +1,19 @@
+code: RS
+name: Serbia
+rds: yes
+fm_total: 264
+fm_total_unit: stations
+fm_total_year: 2024
+fm_total_kind: official
+fm_total_source: https://www.ratel.rs/storage/upload/2025/03/ETF---Studija-optimalnog-broja-FM-stanica-u-Republici-Srbiji---korigovana---Decembar-2024.pdf
+fm_total_note: Radio services on terrestrial FM, by a study for the regulator of December 2024
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: national
+fm_as_of: 2026-12-28
+fm_basis: All sites of the three public programmes and the networks Radio S1, Hit FM and TDI Radio from their own pages; a few local stations from Wikipedia
+am_level: none
+dab_level: none
+notes: PI codes are not known. The regulator's register with PI and PS did not answer; its map service is marked all rights reserved and was not imported. Radio Beograd 3 shares the frequencies of programme 2.

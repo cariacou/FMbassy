@@ -1,0 +1,11 @@
+code,name,name_latin,neighbours,anchors
+DM-02,Saint Andrew,,DM-03 DM-05 DM-06 DM-11,"15.54,-61.28"
+DM-03,Saint David,,DM-02 DM-04 DM-06 DM-09 DM-10,"15.37,-61.27"
+DM-04,Saint George,,DM-03 DM-07 DM-08 DM-09 DM-10,"15.30,-61.39"
+DM-05,Saint John,,DM-02 DM-06 DM-11,"15.58,-61.46"
+DM-06,Saint Joseph,,DM-02 DM-03 DM-05 DM-10 DM-11,"15.41,-61.42"
+DM-07,Saint Luke,,DM-04 DM-08 DM-09,"15.26,-61.37"
+DM-08,Saint Mark,,DM-04 DM-07 DM-09,"15.23,-61.36"
+DM-09,Saint Patrick,,DM-03 DM-04 DM-07 DM-08,"15.23,-61.32"
+DM-10,Saint Paul,,DM-03 DM-04 DM-06,"15.37,-61.35"
+DM-11,Saint Peter,,DM-02 DM-05 DM-06,"15.48,-61.46"

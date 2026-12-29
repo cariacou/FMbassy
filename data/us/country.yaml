@@ -1,0 +1,22 @@
+code: US
+name: United States
+rds: yes
+fm_total: 22225
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://docs.fcc.gov/public/attachments/DA-26-652A1.pdf
+fm_total_note: FCC, Broadcast Station Totals as of 30 June 2026: 6,560 commercial and 4,806 educational FM stations, 8,846 translators and boosters, 2,013 low power stations
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 10
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: Every licensed station of the FCC's LMS public database files; stations licensed but silent are included
+am_level: complete
+am_as_of: 2026-12-28
+am_basis: Every licensed station of the FCC's LMS public database files; stations licensed but silent are included
+dab_level: n/a
+split: stations facts names fm
+notes: Names are call signs. The PI is computed from the call sign by the lookup, not listed. Channels are 200kHz apart from 88.1MHz; a few low power stations use 87.9MHz and below. A translator is filed under its primary station; one within 40km of an FM primary keeps its own call sign, as it mostly carries an HD Radio programme with another name.

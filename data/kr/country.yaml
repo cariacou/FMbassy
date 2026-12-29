@@ -1,0 +1,21 @@
+code: KR
+name: South Korea
+rds: partial
+fm_total: 514
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.data.go.kr/data/15173356/fileData.do
+fm_total_note: FM transmitters of the regulator's licence list and the spectrum agency's file, counted there
+fm_low_khz: 88000
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: The regulator's licence list of 2026-09-09 and the spectrum agency's file of 2026-10-19, with sites and call signs of the Korean Wikipedia's list
+am_level: major
+am_as_of: 2026-12-28
+am_basis: Listed AM transmitters; several commercial AM services closed in recent years
+dab_level: none
+notes: RDS: the Korean Wikipedia quotes the PS and RT that KBS sends (KBS1R_**); nothing found on other broadcasters or on PI codes. T-DMB is on air, but no open source gives its service ids.

@@ -1,0 +1,133 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "am.csv",
+ "description": "AM transmitters (long, medium and short wave). One object per CSV row; every value is a string, an empty cell is left out before validating. A file has every column of x-columns, in that order.",
+ "type": "object",
+ "properties": {
+  "station": {
+   "type": "string",
+   "description": "id of a station of this country (stations.csv)",
+   "pattern": "^[a-z]{2}-[0-9a-hjkmnp-tv-z]{5}$"
+  },
+  "freq_khz": {
+   "type": "string",
+   "description": "frequency in kHz (89.1MHz = 89100)",
+   "pattern": "^\\d{3,6}$"
+  },
+  "callsign": {
+   "type": "string",
+   "description": "call sign as the regulator writes it, with -FM, -LP where it has one",
+   "pattern": "^[A-ZÑ0-9][A-ZÑ0-9-]{1,11}$"
+  },
+  "facility": {
+   "type": "string",
+   "description": "the regulator's own permanent number for the licence or transmitter",
+   "pattern": "^\\S{1,24}$"
+  },
+  "region": {
+   "type": "string",
+   "description": "ISO 3166-2 code(s) where this frequency carries the station, separated by one space",
+   "pattern": "^[A-Z]{2}-[A-Z0-9]{1,3}( [A-Z]{2}-[A-Z0-9]{1,3})*$"
+  },
+  "site": {
+   "type": "string",
+   "description": "transmitter site or town, as the source writes it",
+   "maxLength": 80
+  },
+  "site_kind": {
+   "type": "string",
+   "description": "tx: lat/lon is the transmitter; town: the centre of the town",
+   "enum": [
+    "tx",
+    "town"
+   ]
+  },
+  "lat": {
+   "type": "string",
+   "description": "WGS84, at most 2 decimals",
+   "pattern": "^-?\\d{1,2}(\\.\\d{1,2})?$",
+   "x-min": -90,
+   "x-max": 90
+  },
+  "lon": {
+   "type": "string",
+   "description": "WGS84, at most 2 decimals",
+   "pattern": "^-?\\d{1,3}(\\.\\d{1,2})?$",
+   "x-min": -180,
+   "x-max": 180
+  },
+  "kw_day": {
+   "type": "string",
+   "description": "kW",
+   "pattern": "^\\d{1,5}(\\.\\d{1,5})?$"
+  },
+  "kw_night": {
+   "type": "string",
+   "description": "kW",
+   "pattern": "^\\d{1,5}(\\.\\d{1,5})?$"
+  },
+  "since": {
+   "type": "string",
+   "description": "on air under this row from: YYYY, YYYY-MM or YYYY-MM-DD",
+   "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+  },
+  "until": {
+   "type": "string",
+   "description": "closed on; rows are never deleted",
+   "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+  },
+  "conf": {
+   "type": "string",
+   "description": "3 regulator or the broadcaster itself; 2 two independent sources agree; 1 one other source (not in the default pack)",
+   "enum": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "src": {
+   "type": "string",
+   "description": "file name of data/_sources/<id>.yaml",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "seen": {
+   "type": "string",
+   "description": "when this row last changed, YYYY-MM-DD; when its source was last read says `fetched` in data/_sources/<id>.yaml",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  }
+ },
+ "required": [
+  "station",
+  "freq_khz",
+  "conf",
+  "src",
+  "seen"
+ ],
+ "additionalProperties": false,
+ "x-columns": [
+  "station",
+  "freq_khz",
+  "callsign",
+  "facility",
+  "region",
+  "site",
+  "site_kind",
+  "lat",
+  "lon",
+  "kw_day",
+  "kw_night",
+  "since",
+  "until",
+  "conf",
+  "src",
+  "seen"
+ ],
+ "x-sort": [
+  "freq_khz",
+  "site",
+  "station",
+  "facility",
+  "lat",
+  "lon"
+ ]
+}

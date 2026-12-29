@@ -1,0 +1,7 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+gb-00001,C201,E1,R ONE,,,,,,,,,,,,,3,x-test,2026-12-01
+gb-00002,C202,E1,,,,,,,,,,,,,,3,x-test,2026-12-01
+gb-00003,C203,E1,,,,,,,,,,,,,,1,x-test,2026-12-01
+gb-00004,C204,E1,,,,,,,,,,,,,,3,x-test,2026-12-01
+gb-00001,C205,E1,,,,,,,,,,,,,,3,x-test,2026-12-01
+gb-00004,C205,E1,,,,,,,,,,,,,,3,x-test,2026-12-01

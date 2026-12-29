@@ -1,0 +1,22 @@
+code: BR
+name: Brazil
+rds: partial
+fm_total: 9561
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.gov.br/mcom/pt-br/acesso-a-informacao/dados-abertos
+fm_total_note: Licensed FM entries of the ministry's two open data files, counted there: stations, relays, educational and community stations; double entries once
+fm_low_khz: 76100
+fm_high_khz: 107900
+fm_step_khz: 200
+am_step_khz: 10
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: The ministry's daily open data: every licensed FM station, relay and booster, and the licensed community stations
+am_level: complete
+am_as_of: 2026-12-28
+am_basis: The ministry's daily open data: every licensed medium wave station; short and tropical wave are not in it
+dab_level: n/a
+split: stations fm
+notes: Extended FM band 76.1 to 87.5MHz in use since 2021. No list of PI codes exists, pi is empty. A station whose brand no source gives has its call sign as name and kind=relay; owner is the licensee. Coordinates are the site of the frequency plan.

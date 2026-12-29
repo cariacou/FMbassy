@@ -1,0 +1,192 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "stations.csv",
+ "description": "One programme as its codes identify it, or a network others name in `network`. One object per CSV row; every value is a string, an empty cell is left out before validating. A file has every column of x-columns, in that order.",
+ "type": "object",
+ "properties": {
+  "id": {
+   "type": "string",
+   "description": "stable id, minted by tools/newid.py, never reused",
+   "pattern": "^[a-z]{2}-[0-9a-hjkmnp-tv-z]{5}$"
+  },
+  "kind": {
+   "type": "string",
+   "description": "station; network: a parent that is no programme itself, others name it in `network`; relay: a licence whose parent station is not known",
+   "enum": [
+    "station",
+    "network",
+    "relay"
+   ]
+  },
+  "name": {
+   "type": "string",
+   "description": "as the station writes it, in its own script",
+   "maxLength": 80
+  },
+  "lang": {
+   "type": "string",
+   "description": "BCP 47 tag of `name`: ja, fr, zh-Hant",
+   "pattern": "^[a-z]{2,3}(-[A-Z][a-z]{3})?(-[A-Z]{2})?$"
+  },
+  "name_latin": {
+   "type": "string",
+   "description": "one Latin-script name; empty when `name` is Latin",
+   "maxLength": 80
+  },
+  "network": {
+   "type": "string",
+   "description": "id of the parent: a network, or a normal station that has no parent itself (a brand and its local stations)",
+   "pattern": "^[a-z]{2}-[0-9a-hjkmnp-tv-z]{5}$"
+  },
+  "regional": {
+   "type": "string",
+   "description": "1 on a network with regional PI variants (second nibble 4-F)",
+   "enum": [
+    "1"
+   ]
+  },
+  "website": {
+   "type": "string",
+   "pattern": "^https?://\\S+$"
+  },
+  "wikidata": {
+   "type": "string",
+   "pattern": "^Q\\d+$"
+  },
+  "since": {
+   "type": "string",
+   "description": "on air under this row from: YYYY, YYYY-MM or YYYY-MM-DD",
+   "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+  },
+  "until": {
+   "type": "string",
+   "description": "closed on; rows are never deleted",
+   "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+  },
+  "replaced_by": {
+   "type": "string",
+   "description": "this row is a duplicate; the id that stays",
+   "pattern": "^[a-z]{2}-[0-9a-hjkmnp-tv-z]{5}$"
+  },
+  "genre": {
+   "type": "string",
+   "description": "RDS programme type; the second group is RBDS (North America) only",
+   "enum": [
+    "news",
+    "affairs",
+    "info",
+    "sport",
+    "education",
+    "drama",
+    "culture",
+    "science",
+    "varied",
+    "pop",
+    "rock",
+    "easy",
+    "light-classical",
+    "classical",
+    "other-music",
+    "weather",
+    "finance",
+    "children",
+    "social",
+    "religion",
+    "phone-in",
+    "travel",
+    "leisure",
+    "jazz",
+    "country",
+    "national",
+    "oldies",
+    "folk",
+    "documentary",
+    "talk",
+    "classic-rock",
+    "adult-hits",
+    "soft-rock",
+    "top-40",
+    "nostalgia",
+    "rnb",
+    "soft-rnb",
+    "language",
+    "religious-music",
+    "religious-talk",
+    "personality",
+    "public",
+    "college",
+    "spanish-talk",
+    "spanish-music",
+    "hip-hop"
+   ]
+  },
+  "languages": {
+   "type": "string",
+   "description": "languages spoken on air, BCP 47 tags separated by one space",
+   "pattern": "^[a-z]{2,3}(-[A-Z][a-z]{3})?(-[A-Z]{2})?( [a-z]{2,3}(-[A-Z][a-z]{3})?(-[A-Z]{2})?)*$"
+  },
+  "owner": {
+   "type": "string",
+   "description": "the broadcaster: company or institution, never a private person's address",
+   "maxLength": 120
+  },
+  "area": {
+   "type": "string",
+   "description": "where the licence is valid, as the regulator writes it; for a station whose transmitters are not known",
+   "maxLength": 120
+  },
+  "conf": {
+   "type": "string",
+   "description": "3 regulator or the broadcaster itself; 2 two independent sources agree; 1 one other source (not in the default pack)",
+   "enum": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "src": {
+   "type": "string",
+   "description": "file name of data/_sources/<id>.yaml",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "seen": {
+   "type": "string",
+   "description": "when this row last changed, YYYY-MM-DD; when its source was last read says `fetched` in data/_sources/<id>.yaml",
+   "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+  }
+ },
+ "required": [
+  "id",
+  "kind",
+  "name",
+  "lang",
+  "conf",
+  "src",
+  "seen"
+ ],
+ "additionalProperties": false,
+ "x-columns": [
+  "id",
+  "kind",
+  "name",
+  "lang",
+  "name_latin",
+  "network",
+  "regional",
+  "website",
+  "wikidata",
+  "since",
+  "until",
+  "replaced_by",
+  "genre",
+  "languages",
+  "owner",
+  "area",
+  "conf",
+  "src",
+  "seen"
+ ],
+ "x-sort": [
+  "id"
+ ]
+}

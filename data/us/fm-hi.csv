@@ -1,0 +1,176 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-mtp9k,,,,88100,KCQA,767248,US-HI,Anahola,tx,22.22,-159.40,0.095,,,,3,us-fcc-lms,2026-12-28
+us-qak2v,,,,88100,KLHE,767291,US-HI,Hilo,tx,19.73,-155.02,1.6,,,,3,us-fcc-lms,2026-12-28
+us-rb3cf,,,,88100,KHPR,26446,US-HI,Honolulu,tx,21.34,-157.82,3.5,,,,3,us-fcc-lms,2026-12-28
+us-rb3cf,,,,88100,KHPR-FM1,180585,US-HI,Makaha,tx,21.51,-158.15,4,,,,3,us-fcc-lms,2026-12-28
+us-90sx0,,,,88300,KIPH,172436,US-HI,Hana,tx,20.75,-156.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kdy9d,,,,88300,KKOI,767598,US-HI,Kahului,tx,20.70,-156.36,5.2,,,,3,us-fcc-lms,2026-12-28
+us-1hv79,,,,88500,K203EL,26432,US-HI,"Haleiwa, Etc.",tx,21.33,-157.81,0.085,,,,3,us-fcc-lms,2026-12-28
+us-qhqda,,,,88500,KAKU-LP,132284,US-HI,Kahului,tx,20.88,-156.46,0.1,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,88700,K204GM,84047,US-HI,Hilo,tx,19.73,-155.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wsmgp,,,,88700,KHPH,173751,US-HI,Kailua,tx,19.72,-155.92,6.5,,,,3,us-fcc-lms,2026-12-28
+us-948qa,,,,88900,K205FM,84395,US-HI,Honolulu,tx,21.40,-158.10,0.01,,,,3,us-fcc-lms,2026-12-28
+us-33wqs,,,,88900,KLNY,766309,US-HI,Lanai City,tx,20.84,-156.90,1.8,,,,3,us-fcc-lms,2026-12-28
+us-6j80g,,,,88900,KHJC,81138,US-HI,Lihue,tx,22.00,-159.36,2,,,,3,us-fcc-lms,2026-12-28
+us-9prj1,,,,88900,KOPO-LP,131709,US-HI,Paia,tx,20.92,-156.38,0.1,,,,3,us-fcc-lms,2026-12-28
+us-0pvd4,,,,89100,KANO,26449,US-HI,Hilo,tx,19.52,-155.30,18,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,89100,K206EJ,86906,US-HI,Kailua Kona,tx,19.72,-155.92,0.01,,,,3,us-fcc-lms,2026-12-28
+us-0pvd4,,,,89100,KANO-FM2,201946,US-HI,Ocean View Estates,tx,19.00,-155.67,1,,,,3,us-fcc-lms,2026-12-28
+us-0pvd4,,,,89100,KANO-FM1,199750,US-HI,Pahala,tx,19.20,-155.48,0.03,,,,3,us-fcc-lms,2026-12-28
+us-q9ez2,,,,89300,KIPO,26440,US-HI,Honolulu,tx,21.34,-157.82,3.5,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,89300,K212FS,91592,US-HI,Kihei,tx,20.71,-156.26,0.01,,,,3,us-fcc-lms,2026-12-28
+us-q9ez2,,,,89300,KIPO-FM1,180916,US-HI,Makaha,tx,21.51,-158.15,4,,,,3,us-fcc-lms,2026-12-28
+us-q7r81,,,,89700,KIPM-FM1,189415,US-HI,Haiku,tx,20.77,-156.24,0.095,,,,3,us-fcc-lms,2026-12-28
+us-q7r81,,,,89700,KIPM,172438,US-HI,Waikapu,tx,20.71,-156.26,14.5,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89900,K208GK,92769,US-HI,Hilo,tx,19.69,-155.05,0.23,,,,3,us-fcc-lms,2026-12-28
+us-hrm8n,,,,89900,KIPL-FM1,192106,US-HI,Kilauea,tx,22.22,-159.40,0.08,,,,3,us-fcc-lms,2026-12-28
+us-hrm8n,,,,89900,KIPL,174337,US-HI,Lihue,tx,21.97,-159.50,1,,,,3,us-fcc-lms,2026-12-28
+us-ptsfc,,,,90100,KOII,767585,US-HI,Holualoa,tx,19.72,-155.92,1.75,,,,3,us-fcc-lms,2026-12-28
+us-96bfn,,,,90100,KTUH,66592,US-HI,Honolulu,tx,21.33,-157.81,7,,,,3,us-fcc-lms,2026-12-28
+us-x378y,,,,90300,KCIF,81518,US-HI,Hilo,tx,19.59,-155.12,2,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,90300,K212GE,78522,US-HI,Lihue,tx,22.00,-159.36,0.05,,,,3,us-fcc-lms,2026-12-28
+us-z821t,,,,90700,KKUA-FM2,185404,US-HI,Haiku,tx,20.77,-156.24,0.095,,,,3,us-fcc-lms,2026-12-28
+us-z821t,,,,90700,KKUA-FM1,171161,US-HI,Hana,tx,20.75,-156.00,0.2,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90700,K215EH,89650,US-HI,Kailua,tx,21.33,-157.82,0.01,,,,3,us-fcc-lms,2026-12-28
+us-z821t,,,,90700,KKUA,26437,US-HI,Wailuku,tx,20.71,-156.26,14.5,,,,3,us-fcc-lms,2026-12-28
+us-xsra5,,,,90900,KKCR,33827,US-HI,Hanalei,tx,22.21,-159.48,1.3,,,,3,us-fcc-lms,2026-12-28
+us-sxp3v,,,,91100,KLHY,767285,US-HI,Kailua,tx,19.72,-155.92,0.7,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91100,K216GX,122260,US-HI,Lanai City,tx,20.84,-156.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-c37b3,,,,91100,K216GH,6905,US-HI,Waialua,tx,21.51,-158.15,0.095,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91300,K217GE,91593,US-HI,Kihei,tx,20.71,-156.26,0.01,,,,3,us-fcc-lms,2026-12-28
+us-h8z4y,,,,91300,KAHU,173928,US-HI,Pahala,tx,19.52,-155.30,18,,,,3,us-fcc-lms,2026-12-28
+us-h8z4y,,,,91300,KAHU-FM2,199751,US-HI,Pahala,tx,19.20,-155.48,0.03,,,,3,us-fcc-lms,2026-12-28
+us-ne2b2,,,,91500,KLHT-FM,81538,US-HI,Honolulu,tx,21.40,-158.10,100,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91500,K218FQ,92797,US-HI,Kalaoa,tx,19.72,-155.92,0.01,,,,3,us-fcc-lms,2026-12-28
+us-k94qn,,,,91700,KMNO-FM1,199511,US-HI,Lahaina,tx,20.92,-156.69,0.6,,,,3,us-fcc-lms,2026-12-28
+us-k94qn,,,,91700,KMNO,174896,US-HI,Wailuku,tx,20.77,-156.24,1.2,,,,3,us-fcc-lms,2026-12-28
+us-ypmat,,,,91900,K220EO,43688,US-HI,Hilo,tx,19.72,-155.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91900,K216FI,77051,US-HI,Honolulu,tx,21.33,-157.82,0.01,,,,3,us-fcc-lms,2026-12-28
+us-948qa,,,,91900,KAQA,33826,US-HI,Kilauea,tx,22.00,-159.36,1,,,,3,us-fcc-lms,2026-12-28
+us-948qa,,,,91900,KAQA-FM1,90090,US-HI,Kilauea,tx,22.22,-159.40,0.095,,,,3,us-fcc-lms,2026-12-28
+us-4pwfv,,,,92100,KHWI,164211,US-HI,Holualoa,tx,19.72,-155.92,4.5,,,,3,us-fcc-lms,2026-12-28
+us-fy8zj,,,,92300,KSSK-FM,48775,US-HI,Waipahu,tx,21.40,-158.10,100,,,,3,us-fcc-lms,2026-12-28
+us-zxg4h,,,,92500,KLHI-FM,166083,US-HI,Kahului,tx,20.70,-156.36,26,,,,3,us-fcc-lms,2026-12-28
+us-rzcq9,,,,92700,K224CQ,146232,US-HI,Anahola,tx,22.18,-159.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fxs0s,,,,92700,KHBC,70379,US-HI,Hilo,tx,19.84,-155.11,7.5,,,,3,us-fcc-lms,2026-12-28
+us-s6h9v,,,,92700,K224FR,202606,US-HI,Honolulu,tx,21.33,-157.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jh438,,,,92900,K225BD,35488,US-HI,"Maalaea, Etc.",tx,20.80,-156.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qh92k,,,,93100,KMWB,164099,US-HI,Captain Cook,tx,19.72,-155.92,10,,,,3,us-fcc-lms,2026-12-28
+us-433gh,,,,93100,KQMQ-FM,16745,US-HI,Honolulu,tx,21.39,-158.10,2.8,,,,3,us-fcc-lms,2026-12-28
+us-jh438,,,,93500,KPOA,35490,US-HI,Lahaina,tx,20.70,-156.36,51,,,,3,us-fcc-lms,2026-12-28
+us-admbe,,,,93500,KQNG-FM,58937,US-HI,Lihue,tx,21.99,-159.41,51,,,,3,us-fcc-lms,2026-12-28
+us-f9evq,,,,93900,KUBT,34592,US-HI,Honolulu,tx,21.32,-157.87,5.5,,,,3,us-fcc-lms,2026-12-28
+us-hcsvm,,,,93900,KLUA,60504,US-HI,Kailua Kona,tx,19.72,-155.92,7.3,,,,3,us-fcc-lms,2026-12-28
+us-cb3x0,,,,94300,KHKU,189523,US-HI,Hanapepe,tx,22.00,-159.36,5.5,,,,3,us-fcc-lms,2026-12-28
+us-gfspy,,,,94300,K232FL,142632,US-HI,Honolulu,tx,21.33,-157.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-d41vs,,,,94300,KSRR-FM1,185190,US-HI,Lahaina,tx,20.92,-156.69,0.1,,,,3,us-fcc-lms,2026-12-28
+us-d41vs,,,,94300,KSRR,14699,US-HI,Makawao,tx,20.77,-156.24,2,,,,3,us-fcc-lms,2026-12-28
+us-pkyge,,,,94500,K233DC,146163,US-HI,Kailua,tx,19.72,-155.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1a8ra,,,,94700,KWXX-FM,48679,US-HI,Hilo,tx,19.78,-155.09,51,,,,3,us-fcc-lms,2026-12-28
+us-bfjg5,,,,94700,KWXX-FM1,776291,US-HI,Hilo,tx,19.00,-155.67,2,,,,3,us-fcc-lms,2026-12-28
+us-qdpnc,,,,94700,KUMU-FM,31601,US-HI,Honolulu,tx,21.39,-158.10,2.8,,,,3,us-fcc-lms,2026-12-28
+us-vx3fp,,,,94700,K277AX,148150,US-HI,Paia,tx,20.71,-156.26,0.099,,,,3,us-fcc-lms,2026-12-28
+us-z821t,,,,94900,K235CN,144118,US-HI,Waimea,tx,19.88,-155.66,0.01,,,,3,us-fcc-lms,2026-12-28
+us-cyac6,,,,95100,K236CR,142637,US-HI,Honolulu,tx,21.33,-157.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nkz76,,,,95100,KIXK,70375,US-HI,Wailuku,tx,20.77,-156.24,3.5,,,,3,us-fcc-lms,2026-12-28
+us-8wpt1,,,,95500,KAIM-FM,10950,US-HI,Honolulu,tx,21.39,-158.10,4.31,,,,3,us-fcc-lms,2026-12-28
+us-v6vbj,,,,95700,K239BV,144121,US-HI,Waimea,tx,19.72,-155.92,0.11,,,,3,us-fcc-lms,2026-12-28
+us-xzr9e,,,,95900,KPVS,51240,US-HI,Hilo,tx,19.73,-155.09,39,,,,3,us-fcc-lms,2026-12-28
+us-pdf4c,,,,95900,KXRG-LP,132054,US-HI,Honolulu,tx,21.33,-157.86,0.1,,,,3,us-fcc-lms,2026-12-28
+us-pdk7d,,,,95900,KKHI,164280,US-HI,Kaunakakai,tx,20.84,-156.90,3,,,,3,us-fcc-lms,2026-12-28
+us-fgv8c,,,,95900,KSRF,39136,US-HI,Poipu,tx,21.94,-159.45,51,,,,3,us-fcc-lms,2026-12-28
+us-jnxsx,,,,96100,KNKR-LP,192387,US-HI,Hawi,tx,20.24,-155.83,0.1,,,,3,us-fcc-lms,2026-12-28
+us-nn5qe,,,,96300,KOKO-LP,192892,US-HI,Hana,tx,20.76,-155.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-vy0s0,,,,96300,KRTR-FM,50118,US-HI,Kailua,tx,21.33,-157.75,2.5,,,,3,us-fcc-lms,2026-12-28
+us-nkz76,,,,96500,K243BY,147949,US-HI,Honokawai,tx,20.84,-156.90,0.2,,,,3,us-fcc-lms,2026-12-28
+us-jyd4g,,,,96500,KKAU-LP,783000,US-HI,Ocean View,tx,19.08,-155.78,0.1,,,,3,us-fcc-lms,2026-12-28
+us-d8msq,,,,96700,K244EO,146666,US-HI,Honolulu,tx,21.40,-158.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wnwpz,,,,96700,K244AG,33392,US-HI,Maui,tx,20.71,-156.26,0.099,,,,3,us-fcc-lms,2026-12-28
+us-ya10d,,,,96900,KQNS-LP,194203,US-HI,Haleiwa,tx,21.64,-158.03,0.009,,,,3,us-fcc-lms,2026-12-28
+us-daec6,,,,96900,KFMN,21843,US-HI,Lihue,tx,21.98,-159.38,100,,,,3,us-fcc-lms,2026-12-28
+us-daec6,,,,96900,KFMN-FM1,21844,US-HI,"Waimea, Etc.",tx,21.96,-159.67,0.027,,,,3,us-fcc-lms,2026-12-28
+us-trysk,,,,97100,KNWB,69054,US-HI,Hilo,tx,19.78,-155.09,38,,,,3,us-fcc-lms,2026-12-28
+us-ww5ha,,,,97100,K246BR,151909,US-HI,Honolulu,tx,21.40,-158.10,0.099,,,,3,us-fcc-lms,2026-12-28
+us-nj1vx,,,,97300,KRKH,170964,US-HI,Wailea-Makena,tx,20.71,-156.26,0.32,,,,3,us-fcc-lms,2026-12-28
+us-wefjb,,,,97500,KHCM-FM,34620,US-HI,Honolulu,tx,21.28,-157.84,100,,,,3,us-fcc-lms,2026-12-28
+us-x6pr6,,,,97500,KESU-LP,195624,US-HI,Lihue,tx,22.00,-159.36,0.1,,,,3,us-fcc-lms,2026-12-28
+us-nkz76,,,,97700,K249EH,70376,US-HI,"Honokowa, Etc.",tx,20.84,-156.90,0.2,,,,3,us-fcc-lms,2026-12-28
+us-149rc,,,,97900,KKBG,52468,US-HI,Hilo,tx,19.84,-155.11,51,,,,3,us-fcc-lms,2026-12-28
+us-9kjsm,,,,97900,K250CC,148023,US-HI,Kihei,tx,20.71,-156.26,0.15,,,,3,us-fcc-lms,2026-12-28
+us-cqszc,,,,98100,KQHU-LP,196580,US-HI,Honolulu,tx,21.29,-157.84,0.049,,,,3,us-fcc-lms,2026-12-28
+us-j7cjz,,,,98100,KJMQ,49898,US-HI,Lihue,tx,21.97,-159.50,0.45,,,,3,us-fcc-lms,2026-12-28
+us-b58ta,,,,98300,KJMD,49958,US-HI,Pukalani,tx,20.70,-156.36,26,,,,3,us-fcc-lms,2026-12-28
+us-65xp7,,,,98500,K253CR,202212,US-HI,Hilo,tx,19.78,-155.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fxa9w,,,,98500,KDNN,40144,US-HI,Honolulu,tx,21.29,-157.86,51,,,,3,us-fcc-lms,2026-12-28
+us-wnwpz,,,,98700,K254CS,148061,US-HI,Kihei,tx,20.71,-156.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1qct3,,,,98900,KITH,70023,US-HI,Kapaa,tx,21.97,-159.50,0.45,,,,3,us-fcc-lms,2026-12-28
+us-pz75m,,,,98900,KIOM-LP,132182,US-HI,Kaunakakai,tx,21.09,-157.02,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ppfyq,,,,99100,K256AS,152379,US-HI,Honolulu,tx,21.31,-157.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-f94x4,,,,99100,KAGB,35507,US-HI,Waimea,tx,19.72,-155.92,7.3,,,,3,us-fcc-lms,2026-12-28
+us-tkdym,,,,99300,K257GV,203183,US-HI,Hilo,tx,19.59,-155.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vq50e,,,,99300,K257CQ,9669,US-HI,"Kahului, Etc.",tx,20.80,-156.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p8wxr,,,,99500,KGU-FM,641,US-HI,Honolulu,tx,21.40,-158.10,100,,,,3,us-fcc-lms,2026-12-28
+us-vq50e,,,,99900,KJKS,9674,US-HI,Kahului,tx,20.70,-156.36,51,,,,3,us-fcc-lms,2026-12-28
+us-f8dvj,,,,99900,KTOH,43732,US-HI,Kalaheo,tx,21.97,-159.37,0.5,,,,3,us-fcc-lms,2026-12-28
+us-y8rm8,,,,100300,KAPA,5254,US-HI,Hilo,tx,19.73,-155.09,35,,,,3,us-fcc-lms,2026-12-28
+us-vxbwh,,,,100300,KCCN-FM,34552,US-HI,Honolulu,tx,21.33,-157.75,2.2,,,,3,us-fcc-lms,2026-12-28
+us-2wn6n,,,,100500,KONA-LP,194958,US-HI,Kailua-Kona,tx,19.71,-155.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-d81a4,,,,100700,K264BL,6902,US-HI,Honolulu,tx,21.33,-157.81,0.021,,,,3,us-fcc-lms,2026-12-28
+us-nczv7,,,,100700,KMKV,189544,US-HI,Kihei,tx,20.71,-156.26,3.5,,,,3,us-fcc-lms,2026-12-28
+us-0hte7,,,,100900,KKFJ-LP,195600,US-HI,Kailua-Kona,tx,19.61,-155.97,0.072,,,,3,us-fcc-lms,2026-12-28
+us-34gcs,,,,101100,KUHH-LP,194991,US-HI,Hilo,tx,19.70,-155.08,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gfjpq,,,,101100,KORL-FM,36242,US-HI,Waianae,tx,21.40,-158.10,100,,,,3,us-fcc-lms,2026-12-28
+us-f46vq,,,,101300,K267BW,142623,US-HI,Kapaa,tx,21.97,-159.50,0.25,,,,3,us-fcc-lms,2026-12-28
+us-m2tg2,,,,101300,KUKE-LP,196271,US-HI,Kula,tx,20.75,-156.32,0.1,,,,3,us-fcc-lms,2026-12-28
+us-f5y8x,,,,101500,K268BE,148546,US-HI,Honolulu,tx,21.40,-158.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s9qba,,,,101500,KAOY,70377,US-HI,Kealakekua,tx,19.72,-155.92,6.5,,,,3,us-fcc-lms,2026-12-28
+us-gfjpq,,,,101700,K269FL,9671,US-HI,Kahului,tx,20.80,-156.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rb3cf,,,,101700,K269GD,146273,US-HI,Moloa'A,tx,22.22,-159.40,0.08,,,,3,us-fcc-lms,2026-12-28
+us-09mn8,,,,101900,KUCD,48778,US-HI,Pearl City,tx,21.40,-157.97,50,,,,3,us-fcc-lms,2026-12-28
+us-bdsf7,,,,102100,KQMY,164113,US-HI,Paia,tx,20.85,-156.18,0.33,,,,3,us-fcc-lms,2026-12-28
+us-tpy8n,,,,102300,K272GC,202609,US-HI,Honolulu,tx,21.33,-157.89,0.099,,,,3,us-fcc-lms,2026-12-28
+us-m0zpj,,,,102500,K273DN,202650,US-HI,Kahului,tx,20.70,-156.36,0.099,,,,3,us-fcc-lms,2026-12-28
+us-n3pvh,,,,102700,KKOA,164281,US-HI,Kurtistown,tx,19.59,-155.13,15,,,,3,us-fcc-lms,2026-12-28
+us-v47hg,,,,102700,KDDB,38244,US-HI,Waipahu,tx,21.39,-158.10,2.8,,,,3,us-fcc-lms,2026-12-28
+us-zqeea,,,,103100,KSHK,62228,US-HI,Hanamaulu,tx,21.99,-159.41,51,,,,3,us-fcc-lms,2026-12-28
+us-dndwp,,,,103100,KJHF,198744,US-HI,Kualapuu,tx,21.16,-157.05,3.4,,,,3,us-fcc-lms,2026-12-28
+us-ppqya,,,,103500,KLUU,164206,US-HI,Wahiawa,tx,21.40,-158.10,100,,,,3,us-fcc-lms,2026-12-28
+us-6jmvf,,,,103700,KIHL-LP,132082,US-HI,Hilo,tx,19.71,-155.13,0.1,,,,3,us-fcc-lms,2026-12-28
+us-z28ck,,,,103900,KNUQ-FM1,15966,US-HI,Kahului,tx,20.77,-156.24,0.095,,,,3,us-fcc-lms,2026-12-28
+us-z28ck,,,,103900,KNUQ,15969,US-HI,Paauilo,tx,20.71,-156.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-q2j3h,,,,103900,K280EZ,147891,US-HI,Princeville,tx,22.22,-159.50,0.008,,,,3,us-fcc-lms,2026-12-28
+us-ze5yv,,,,103900,K280FC,151517,US-HI,Waipahu,tx,21.40,-158.10,0.099,,,,3,us-fcc-lms,2026-12-28
+us-n4tqg,,,,104300,KPHW,27424,US-HI,Kaneohe,tx,21.33,-157.75,2.5,,,,3,us-fcc-lms,2026-12-28
+us-9s7mq,,,,104500,K283CQ,147681,US-HI,Lihue,tx,21.99,-159.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9zw7j,,,,104500,K283CR,144125,US-HI,Waimea,tx,19.88,-155.66,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ze5yv,,,,104700,K284AL,146130,US-HI,Honolulu,tx,21.40,-158.10,0.099,,,,3,us-fcc-lms,2026-12-28
+us-1prn6,,,,104700,KONI,17023,US-HI,Lanai City,tx,20.74,-156.31,29,,,,3,us-fcc-lms,2026-12-28
+us-n4jqf,,,,104700,KAUH-LP,778191,US-HI,Ocean View,tx,19.09,-155.76,0.1,,,,3,us-fcc-lms,2026-12-28
+us-znk5p,,,,105100,KINE-FM,34553,US-HI,Honolulu,tx,21.33,-157.75,2.2,,,,3,us-fcc-lms,2026-12-28
+us-yv38f,,,,105300,KBGX-FM2,162605,US-HI,Kailua-Kona,tx,19.72,-155.93,0.16,,,,3,us-fcc-lms,2026-12-28
+us-yv38f,,,,105300,KHNU,85061,US-HI,Keaau,tx,19.72,-155.46,28,,,,3,us-fcc-lms,2026-12-28
+us-yv38f,,,,105300,KBGX-FM5,166918,US-HI,Naalehu,tx,18.97,-155.67,1,,,,3,us-fcc-lms,2026-12-28
+us-vm2zf,,,,105500,K288GJ,147830,US-HI,Eleele,tx,21.91,-159.53,0.06,,,,3,us-fcc-lms,2026-12-28
+us-196kh,,,,105500,KPMW,56069,US-HI,Haliimaile,tx,20.74,-156.31,21,,,,3,us-fcc-lms,2026-12-28
+us-z4vfy,,,,105500,K288HK,85914,US-HI,Hanalei,tx,22.21,-159.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gy25f,,,,105500,K288FB,150317,US-HI,Honolulu,tx,21.40,-158.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-62mm7,,,,105900,KPOI-FM,33450,US-HI,Honolulu,tx,21.39,-158.10,2.8,,,,3,us-fcc-lms,2026-12-28
+us-39teb,,,,106100,KLEO-FM1,127963,US-HI,Honokaa,tx,20.07,-155.46,0.14,,,,3,us-fcc-lms,2026-12-28
+us-39teb,,,,106100,KLEO,52443,US-HI,Kahaluu,tx,19.72,-155.92,7.3,,,,3,us-fcc-lms,2026-12-28
+us-8fhqw,,,,106100,K291CZ,202651,US-HI,Wailuku,tx,20.70,-156.36,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wnme2,,,,106300,K292HM,203162,US-HI,Honolulu,tx,21.33,-157.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-abtch,,,,106500,KRYL,164100,US-HI,Haiku,tx,20.71,-156.26,0.34,,,,3,us-fcc-lms,2026-12-28
+us-ttx9s,,,,106700,KNAN,165992,US-HI,Nanakuli,tx,21.39,-158.14,1.85,,,,3,us-fcc-lms,2026-12-28
+us-r2t49,,,,106900,KOAH,12244,US-HI,Kawaihae,tx,19.72,-155.92,4.5,,,,3,us-fcc-lms,2026-12-28
+us-b58ta,,,,107100,K296GD,35489,US-HI,"Wailuku, Etc.",tx,20.80,-156.86,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9jntj,,,,107300,KFIP-LP,197667,US-HI,Kailua-Kona,tx,19.62,-155.95,0.1,,,,3,us-fcc-lms,2026-12-28
+us-cmkr9,,,,107300,KRKW-LP,196422,US-HI,Waimea,tx,21.95,-159.67,0.1,,,,3,us-fcc-lms,2026-12-28
+us-d8msq,,,,107500,K298BA,153520,US-HI,Honolulu,tx,21.40,-158.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sba7d,,,,107500,KBZB,170177,US-HI,Kihei,tx,20.77,-156.24,0.75,,,,3,us-fcc-lms,2026-12-28
+us-sba7d,,,,107500,KHEI-FM1,185191,US-HI,Lahaina,tx,20.92,-156.69,0.1,,,,3,us-fcc-lms,2026-12-28
+us-n4dqa,,,,107700,KKOA-FM1,83331,US-HI,Hilo,tx,19.59,-155.12,1,,,,3,us-fcc-lms,2026-12-28
+us-n4dqa,,,,107700,KKOA-FM5,166917,US-HI,Naalehu,tx,18.97,-155.67,1,,,,3,us-fcc-lms,2026-12-28
+us-n4dqa,,,,107700,KOPI,37211,US-HI,Volcano,tx,19.72,-155.93,0.02,,,,3,us-fcc-lms,2026-12-28
+us-pnrdg,,,,107900,KKOL-FM,70384,US-HI,Aiea,tx,21.39,-158.10,100,,,,3,us-fcc-lms,2026-12-28
+us-8x6d2,,,,107900,K300AT,142639,US-HI,Kalaheo,tx,21.97,-159.50,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z28ck,,,,107900,K277AW,148202,US-HI,Napili,tx,20.84,-156.90,0.25,,,,3,us-fcc-lms,2026-12-28

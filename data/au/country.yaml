@@ -1,0 +1,21 @@
+code: AU
+name: Australia
+rds: yes
+fm_total: 2737
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.acma.gov.au/list-transmitters-licence-broadcast
+fm_total_note: FM entries of the regulator's list, counted there; several antennas of one service at one place once. Temporary licences left out
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-10-15
+fm_basis: ACMA's list of licensed broadcasting transmitters, whole. A licence does not prove the transmitter is on. Low-power open narrowcasting (87.6 to 88.0MHz, class licence) is not in ACMA's list.
+am_level: complete
+am_as_of: 2026-10-15
+am_basis: ACMA's list of licensed broadcasting transmitters, whole
+dab_level: none
+notes: RDS is used by many stations, but nobody allocates or registers the PI codes, some stations send FFFF or change them, and no open list exists: pi is empty, use frequency and site. DAB+ is on air in the capitals, Canberra, Darwin, Hobart and some regional areas; ensembles.csv and dabtx.csv hold ACMA's 23 multiplexes and 63 transmitters (July 2026) by licence number; no source that may be used gives ensemble or service ids. Names: conf 2 where Wikipedia's list and ACMA agree on call sign or place and frequency; elsewhere the call sign stands as the name; relays with a licence number as name are narrowcast services ACMA lists without a call sign.

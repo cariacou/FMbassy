@@ -1,0 +1,21 @@
+code: HK
+name: Hong Kong
+rds: yes
+fm_total: 72
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://data.gov.hk/en-data/dataset/hk-ofca-ofca-ofca-dataset-21
+fm_total_note: FM entries of the regulator's table with its fill-ins, tunnels left out, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: The regulator's table with its fill-ins, tunnels excepted
+am_level: complete
+am_as_of: 2026-12-28
+am_basis: The regulator's table
+dab_level: n/a
+notes: RDS on air since 1991 (RDS Forum, milestones); no PI list is open. DAB closed in 2017.

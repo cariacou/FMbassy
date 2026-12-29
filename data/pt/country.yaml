@@ -1,0 +1,13 @@
+code: PT
+name: Portugal
+rds: yes
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: most
+fm_as_of: 2026-12-28
+fm_basis: The media regulator's list of every radio service of 2026-12-02 with frequency, municipality and registered PS; frequency pages of RTP, Comercial, M80, Smooth and RFM; codes of the Renascença group from its RadioDNS files, the other codes from one list only
+am_level: some
+dab_level: n/a
+notes: Missing: PI codes of nearly all local stations and a second source for those of RTP, Comercial, M80 and TSF; the regulator that assigns them publishes no list. The PS is the registered one.

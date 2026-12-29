@@ -1,0 +1,13 @@
+code: MY
+name: Malaysia
+rds: yes
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: major
+fm_as_of: 2026-12-28
+fm_basis: Wikipedia's list; the Klang Valley in full, RTM's state stations and the networks of the east coast and Sarawak; the national networks' frequencies outside the Klang Valley are missing
+am_level: n/a
+dab_level: none
+notes: RDS: the list marks nearly every Klang Valley station as sending it; no source gives a PI. The last medium wave station closed in 2015. RTM's and the regulator's sites give no list a program may read. No regular DAB+ service was found.

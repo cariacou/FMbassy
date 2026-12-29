@@ -1,0 +1,15 @@
+code: CN
+name: China
+rds: partial
+fm_low_khz: 87000
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: national
+fm_as_of: 2026-12-28
+fm_basis: Business Radio in the cities of the broadcaster's own list; every frequency on air in Jiangsu (its bureau); provincial and city stations of 17 other provinces from Wikipedia without their relays, 338 of their names confirmed by the national list of licensed programmes
+am_level: national
+am_as_of: 2026-12-28
+am_basis: All of Jiangsu, and listed provincial stations
+dab_level: none
+notes: RDS is not settled: the standard was planned (Kopitz and Marks 1999) and used for paging, no source shows PI codes on air today. Voice of China alone has 1979 FM transmitters. DAB trials ended; CDR (China's own digital radio) is not DAB.

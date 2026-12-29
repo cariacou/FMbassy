@@ -1,0 +1,533 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-13hck,,,,88100,KUCC,88292,US-WA,Clarkston,tx,46.46,-116.91,0.46,,,,3,us-fcc-lms,2026-12-28
+us-3ze1y,,,,88100,KLUW,85971,US-WA,East Wenatchee,tx,47.38,-120.29,0.6,,,,3,us-fcc-lms,2026-12-28
+us-pef7n,,,,88100,KCWU,87833,US-WA,Ellensburg,tx,47.00,-120.54,0.43,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,88100,K201EN,89734,US-WA,Everett,tx,47.95,-121.92,0.016,,,,3,us-fcc-lms,2026-12-28
+us-twsd2,,,,88100,KTCV,34022,US-WA,Kennewick,tx,46.22,-119.20,3.5,,,,3,us-fcc-lms,2026-12-28
+us-k9dqc,,,,88100,KYRS,173886,US-WA,Medical Lake,tx,48.18,-117.99,6.8,,,,3,us-fcc-lms,2026-12-28
+us-zdw3t,,,,88100,KAYB,78191,US-WA,Sunnyside,tx,46.33,-120.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rbhs2,,,,88100,KYTR,175692,US-WA,Union Gap,tx,46.63,-120.54,0.052,,,,3,us-fcc-lms,2026-12-28
+us-0tzv0,,,,88100,KWAO,121867,US-WA,Vashon,tx,46.98,-123.14,4.6,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,88100,K201DX,85377,US-WA,Walla Walla,tx,45.99,-118.18,0.01,,,,3,us-fcc-lms,2026-12-28
+us-qvvzx,,,,88300,KMRE,762145,US-WA,Bellingham,tx,48.80,-122.46,0.12,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88300,K201FD,92132,US-WA,Forks,tx,48.01,-124.41,0.023,,,,3,us-fcc-lms,2026-12-28
+us-bqrts,,,,88300,KHNW,172300,US-WA,Manson,tx,47.85,-120.17,0.34,,,,3,us-fcc-lms,2026-12-28
+us-4gprj,,,,88300,KMLW,43702,US-WA,Moses Lake,tx,46.94,-119.43,4,,,,3,us-fcc-lms,2026-12-28
+us-kj4nm,,,,88300,KSBC,83463,US-WA,Nile,tx,46.83,-120.94,0.2,,,,3,us-fcc-lms,2026-12-28
+us-xr3zv,,,,88300,KGTC,768228,US-WA,Oroville,tx,48.93,-119.44,0.5,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88500,K204ET,77003,US-WA,Aberdeen,tx,46.93,-123.73,0.115,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,88500,K203ER,143013,US-WA,Clarkston,tx,46.42,-116.98,0.063,,,,3,us-fcc-lms,2026-12-28
+us-b7g6a,,,,88500,K203EN,143119,US-WA,Ellensburg,tx,46.89,-120.44,0.066,,,,3,us-fcc-lms,2026-12-28
+us-xsdsa,,,,88500,K203FZ,71021,US-WA,Goldendale/The Dalle,tx,45.71,-121.09,0.013,,,,3,us-fcc-lms,2026-12-28
+us-jd57y,,,,88500,KOMQ,173719,US-WA,Omak,tx,48.45,-119.31,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88500,K203FS,91288,US-WA,Port Angeles,tx,48.11,-123.51,0.205,,,,3,us-fcc-lms,2026-12-28
+us-4sryg,,,,88500,KRLF,37807,US-WA,Pullman,tx,46.63,-117.09,0.4,,,,3,us-fcc-lms,2026-12-28
+us-9b5sy,,,,88500,KNKX,51199,US-WA,Tacoma,tx,47.50,-121.98,68,,,,3,us-fcc-lms,2026-12-28
+us-mwma3,,,,88500,KYVT,74320,US-WA,Yakima,tx,46.53,-120.51,0.65,,,,3,us-fcc-lms,2026-12-28
+us-9b5sy,,,,88700,K204BI,51195,US-WA,Bellingham,tx,48.80,-122.46,0.03,,,,3,us-fcc-lms,2026-12-28
+us-fxvr8,,,,88700,KTQR,768023,US-WA,Forks,tx,47.95,-124.37,0.27,,,,3,us-fcc-lms,2026-12-28
+us-5mkce,,,,88700,K204CZ,88517,US-WA,Kennewick,tx,46.10,-119.13,0.011,,,,3,us-fcc-lms,2026-12-28
+us-wewbn,,,,88700,KDMB,174689,US-WA,Moses Lake,tx,47.32,-119.71,4.6,,,,3,us-fcc-lms,2026-12-28
+us-d92bb,,,,88700,KLOY,93999,US-WA,Ocean Park,tx,46.26,-123.89,0.9,,,,3,us-fcc-lms,2026-12-28
+us-at7h1,,,,88700,KAGU,24560,US-WA,Spokane,tx,47.58,-117.30,5,,,,3,us-fcc-lms,2026-12-28
+us-ks8kb,,,,88900,KSWS,81162,US-WA,Chehalis,tx,46.55,-123.06,1,,,,3,us-fcc-lms,2026-12-28
+us-hemde,,,,88900,KPBY,764613,US-WA,Colville,tx,48.49,-118.07,0.025,,,,3,us-fcc-lms,2026-12-28
+us-qzctw,,,,88900,KCSH,81756,US-WA,Ellensburg,tx,47.17,-120.77,0.38,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,88900,K205DF,89775,US-WA,Enumclaw,tx,47.22,-121.84,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88900,K206DL,92481,US-WA,Granite Falls/Everett,tx,47.95,-121.92,0.023,,,,3,us-fcc-lms,2026-12-28
+us-x87xv,,,,88900,KMIH,41205,US-WA,Mercer Island,tx,47.57,-122.22,0.03,,,,3,us-fcc-lms,2026-12-28
+us-6a2p3,,,,88900,KOSW-FM,762146,US-WA,Ocean Shores,tx,47.01,-124.16,0.95,,,,3,us-fcc-lms,2026-12-28
+us-qvx15,,,,88900,K205AH,61943,US-WA,"Omak, Etc.",tx,48.45,-119.31,0.044,,,,3,us-fcc-lms,2026-12-28
+us-ypkbd,,,,88900,KPLK,173038,US-WA,Sedro-Woolley,tx,48.54,-122.30,4.2,,,,3,us-fcc-lms,2026-12-28
+us-et333,,,,88900,K205FT,71667,US-WA,Yakima,tx,46.51,-120.40,0.0155,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89100,K206DM,87314,US-WA,Bremerton,tx,47.55,-122.78,0.013,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89100,K206CJ,91156,US-WA,Issaquah,tx,47.51,-121.97,0.009,,,,3,us-fcc-lms,2026-12-28
+us-p7qhs,,,,89100,KDNC,766726,US-WA,Manson,tx,47.85,-120.17,0.19,,,,3,us-fcc-lms,2026-12-28
+us-zqmz5,,,,89100,KGHE,176823,US-WA,Montesano,tx,46.98,-123.60,0.255,,,,3,us-fcc-lms,2026-12-28
+us-z2khs,,,,89100,KVRY,766725,US-WA,Packwood,tx,46.60,-121.68,0.1,,,,3,us-fcc-lms,2026-12-28
+us-xsdsa,,,,89100,KFAE-FM,71022,US-WA,Richland,tx,46.10,-119.20,100,,,,3,us-fcc-lms,2026-12-28
+us-5dbfj,,,,89300,KJCF,106475,US-WA,Asotin,tx,46.33,-117.04,0.175,,,,3,us-fcc-lms,2026-12-28
+us-nvtzs,,,,89300,KUGS,72017,US-WA,Bellingham,tx,48.74,-122.48,0.81,,,,3,us-fcc-lms,2026-12-28
+us-cc8qp,,,,89300,KVRQ,766255,US-WA,Cathlamet,tx,46.46,-123.55,0.55,,,,3,us-fcc-lms,2026-12-28
+us-kk0cd,,,,89300,K207AZ,52166,US-WA,Gig Harbor,tx,47.25,-122.62,0.0325,,,,3,us-fcc-lms,2026-12-28
+us-3fgpj,,,,89300,KAOS,65611,US-WA,Olympia,tx,47.02,-122.92,1.25,,,,3,us-fcc-lms,2026-12-28
+us-jtfqa,,,,89300,KOPL,762282,US-WA,Omak,tx,48.45,-119.31,0.2,,,,3,us-fcc-lms,2026-12-28
+us-0btny,,,,89300,KVIX,91468,US-WA,Port Angeles,tx,48.15,-123.67,0.6,,,,3,us-fcc-lms,2026-12-28
+us-y3fjw,,,,89300,KGLU,764327,US-WA,Wishram,tx,45.68,-120.91,0.057,,,,3,us-fcc-lms,2026-12-28
+us-370p6,,,,89500,KGCF,768401,US-WA,Aberdeen,tx,46.98,-123.82,2.1,,,,3,us-fcc-lms,2026-12-28
+us-jktnp,,,,89500,KEWU-FM,18391,US-WA,Cheney,tx,47.58,-117.30,10,,,,3,us-fcc-lms,2026-12-28
+us-rz4e0,,,,89500,KJVH,20734,US-WA,Longview,tx,46.16,-122.85,0.1,,,,3,us-fcc-lms,2026-12-28
+us-et333,,,,89500,K208BY,43878,US-WA,Moses Lake,tx,46.95,-119.50,0.17,,,,3,us-fcc-lms,2026-12-28
+us-y7ssx,,,,89500,KNHC,59526,US-WA,Seattle,tx,47.69,-122.30,15,,,,3,us-fcc-lms,2026-12-28
+us-560qb,,,,89500,KUIN,768636,US-WA,Taholah,tx,47.34,-124.28,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89500,K208FX,88141,US-WA,Twisp,tx,48.32,-120.11,0.01,,,,3,us-fcc-lms,2026-12-28
+us-nb0ea,,,,89500,KSOH,10023,US-WA,Wapato,tx,46.53,-120.52,9.5,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89500,K208EY,86506,US-WA,Wenatchee,tx,47.46,-120.36,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s12v6,,,,89700,KVRJ,768926,US-WA,Mccleary,tx,47.05,-123.27,0.1,,,,3,us-fcc-lms,2026-12-28
+us-k6ybq,,,,89700,KMWS,60531,US-WA,Mount Vernon,tx,48.54,-122.30,1.5,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89700,K209FO,89649,US-WA,Olympia,tx,47.01,-122.94,0.009,,,,3,us-fcc-lms,2026-12-28
+us-6r3x6,,,,89700,KWFJ,8393,US-WA,Roy,tx,46.97,-122.55,1,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89700,K209FQ,91130,US-WA,Shelton,tx,47.20,-123.09,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kehm6,,,,89700,KWWS,71044,US-WA,Walla Walla,tx,45.98,-118.17,16,,,,3,us-fcc-lms,2026-12-28
+us-bbbjd,,,,89700,KAUC,92703,US-WA,West Clarkston,tx,46.44,-117.01,0.5,,,,3,us-fcc-lms,2026-12-28
+us-f9zw0,,,,89700,KCHB,764656,US-WA,Winlock,tx,46.55,-123.06,0.033,,,,3,us-fcc-lms,2026-12-28
+us-9y67g,,,,89900,K210ES,92410,US-WA,Aberdeen,tx,46.93,-123.73,0.115,,,,3,us-fcc-lms,2026-12-28
+us-5yws4,,,,89900,KGRG-FM,25168,US-WA,Auburn,tx,47.26,-122.22,0.23,,,,3,us-fcc-lms,2026-12-28
+us-jj594,,,,89900,KASB,4631,US-WA,Bellevue,tx,47.60,-122.20,0.06,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89900,K210CN,92022,US-WA,Bellingham,tx,48.78,-122.37,0.011,,,,3,us-fcc-lms,2026-12-28
+us-t7yjx,,,,89900,K210DK,71035,US-WA,Ellensburg,tx,46.89,-120.44,0.091,,,,3,us-fcc-lms,2026-12-28
+us-1v8jy,,,,89900,KXIR,173833,US-WA,Freeland,tx,48.06,-122.57,1.8,,,,3,us-fcc-lms,2026-12-28
+us-36sev,,,,89900,KGHP,52167,US-WA,Gig Harbor,tx,47.24,-122.77,1.35,,,,3,us-fcc-lms,2026-12-28
+us-fhdg9,,,,89900,KXPB-LP,132687,US-WA,Pacific Beach,tx,47.21,-124.20,0.1,,,,3,us-fcc-lms,2026-12-28
+us-3y0dk,,,,89900,KJEM,171613,US-WA,Pullman,tx,46.70,-117.25,2.3,,,,3,us-fcc-lms,2026-12-28
+us-n33gk,,,,89900,KPLW,25465,US-WA,Wenatchee,tx,47.27,-120.41,6.4,,,,3,us-fcc-lms,2026-12-28
+us-y42b9,,,,89900,K210CX,91521,US-WA,Yakima,tx,46.53,-120.51,0.019,,,,3,us-fcc-lms,2026-12-28
+us-9b5sy,,,,90100,K211AP,51201,US-WA,Centralia,tx,46.55,-123.06,0.019,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90100,K206CL,92352,US-WA,Chinook,tx,46.29,-123.90,0.0155,,,,3,us-fcc-lms,2026-12-28
+us-q4dn6,,,,90100,KETN,762156,US-WA,Eatonville,tx,46.84,-122.26,0.015,,,,3,us-fcc-lms,2026-12-28
+us-z85ym,,,,90100,KSVU,174175,US-WA,Hamilton,tx,48.54,-121.98,1,,,,3,us-fcc-lms,2026-12-28
+us-v2zqj,,,,90100,KHOD,767430,US-WA,Hoodsport,tx,47.41,-123.19,0.1,,,,3,us-fcc-lms,2026-12-28
+us-wejw7,,,,90100,KPLI,91212,US-WA,Olympia,tx,47.04,-122.90,0.1,,,,3,us-fcc-lms,2026-12-28
+us-zecr1,,,,90100,KQWS,81164,US-WA,Omak,tx,48.74,-119.62,3,,,,3,us-fcc-lms,2026-12-28
+us-et333,,,,90100,KOLU,56615,US-WA,Pasco,tx,46.08,-119.16,39,,,,3,us-fcc-lms,2026-12-28
+us-hv575,,,,90100,KNWP,81161,US-WA,Port Angeles,tx,48.15,-123.67,1.6,,,,3,us-fcc-lms,2026-12-28
+us-kpxj9,,,,90100,KBSG,174954,US-WA,Raymond,tx,46.70,-123.77,0.44,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,90100,K211FH,92828,US-WA,Shelton,tx,47.20,-123.09,0.05,,,,3,us-fcc-lms,2026-12-28
+us-xs0t8,,,,90100,KUPS,68996,US-WA,Tacoma,tx,47.26,-122.48,0.1,,,,3,us-fcc-lms,2026-12-28
+us-mz1qm,,,,90300,KQOW,174445,US-WA,Bellingham,tx,48.80,-122.46,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bs3x7,,,,90300,KLWO,12440,US-WA,Longview,tx,46.16,-122.85,0.4,,,,3,us-fcc-lms,2026-12-28
+us-vcrw7,,,,90300,KXML,767423,US-WA,Moses Lake,tx,47.09,-119.26,3.5,,,,3,us-fcc-lms,2026-12-28
+us-y3shn,,,,90300,KEXP-FM,68668,US-WA,Seattle,tx,47.62,-122.31,4.7,,,,3,us-fcc-lms,2026-12-28
+us-27e6f,,,,90300,KPBZ,90126,US-WA,Spokane,tx,47.81,-117.51,0.55,,,,3,us-fcc-lms,2026-12-28
+us-kwk4t,,,,90300,K212GL,155285,US-WA,Tacoma,tx,47.07,-122.29,0.065,,,,3,us-fcc-lms,2026-12-28
+us-t7yjx,,,,90300,K212FK,71037,US-WA,"Wenatchee, Etc.",tx,47.55,-120.37,0.05,,,,3,us-fcc-lms,2026-12-28
+us-dcvmm,,,,90300,KNWY,71031,US-WA,Yakima,tx,46.53,-120.51,1.9,,,,3,us-fcc-lms,2026-12-28
+us-af00e,,,,90500,KQBC,174194,US-WA,Benton City,tx,46.25,-119.56,0.2,,,,3,us-fcc-lms,2026-12-28
+us-s6wvc,,,,90500,KUUG-FM,762679,US-WA,Centerville,tx,45.71,-121.09,0.85,,,,3,us-fcc-lms,2026-12-28
+us-m5qaq,,,,90500,KACS,10685,US-WA,Chehalis,tx,46.97,-123.14,0.7,,,,3,us-fcc-lms,2026-12-28
+us-77gr6,,,,90500,KNWV,71042,US-WA,Clarkston,tx,46.46,-117.10,0.35,,,,3,us-fcc-lms,2026-12-28
+us-ad992,,,,90500,KTFL,764605,US-WA,Kettle Falls,tx,48.49,-118.07,0.21,,,,3,us-fcc-lms,2026-12-28
+us-js99y,,,,90500,KWCW,3073,US-WA,Walla Walla,tx,46.07,-118.33,0.16,,,,3,us-fcc-lms,2026-12-28
+us-f8k9c,,,,90700,K214EW,66609,US-WA,Bellingham,tx,48.80,-122.46,0.045,,,,3,us-fcc-lms,2026-12-28
+us-0m0th,,,,90700,KNWR,71028,US-WA,Ellensburg,tx,47.26,-120.39,5,,,,3,us-fcc-lms,2026-12-28
+us-pvvnp,,,,90700,KSER,29649,US-WA,Everett,tx,48.02,-122.11,5.8,,,,3,us-fcc-lms,2026-12-28
+us-73gt2,,,,90700,KZUU,71036,US-WA,Pullman,tx,46.73,-117.16,0.42,,,,3,us-fcc-lms,2026-12-28
+us-9b5sy,,,,90700,K214FI,51196,US-WA,Raymond,tx,46.70,-123.77,0.019,,,,3,us-fcc-lms,2026-12-28
+us-r5vx1,,,,90700,K214AR,61936,US-WA,South Spokane,tx,47.65,-117.41,0.048,,,,3,us-fcc-lms,2026-12-28
+us-nmsxn,,,,90900,K215AD,10686,US-WA,"Chelan, Etc.",tx,47.81,-120.03,0.075,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90900,K215FY,86755,US-WA,Mount Vernon,tx,48.48,-122.32,0.115,,,,3,us-fcc-lms,2026-12-28
+us-yv0vt,,,,90900,KPBG,173880,US-WA,Oroville,tx,48.79,-119.38,0.073,,,,3,us-fcc-lms,2026-12-28
+us-zpxfy,,,,90900,K215DP,51194,US-WA,Port Angeles,tx,48.10,-123.34,0.25,,,,3,us-fcc-lms,2026-12-28
+us-hty78,,,,90900,KVTI,12068,US-WA,Tacoma,tx,47.16,-122.58,51,,,,3,us-fcc-lms,2026-12-28
+us-zta24,,,,90900,KOLX,768402,US-WA,Warden,tx,47.01,-118.93,0.61,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,91100,K216GV,92023,US-WA,Bellingham,tx,48.78,-122.37,0.011,,,,3,us-fcc-lms,2026-12-28
+us-k6ybq,,,,91100,K216GE,138015,US-WA,Forks,tx,47.93,-124.40,0.13,,,,3,us-fcc-lms,2026-12-28
+us-qdx52,,,,91100,KTJC,92487,US-WA,Kelso,tx,46.33,-122.97,8,,,,3,us-fcc-lms,2026-12-28
+us-5w4nj,,,,91100,KROH,173495,US-WA,Port Townsend,tx,48.02,-122.93,0.037,,,,3,us-fcc-lms,2026-12-28
+us-qvx15,,,,91100,KPBX-FM,61942,US-WA,Spokane,tx,47.57,-117.08,56,,,,3,us-fcc-lms,2026-12-28
+us-4dcm6,,,,91100,KTWP,173815,US-WA,Twisp,tx,48.32,-120.12,0.11,,,,3,us-fcc-lms,2026-12-28
+us-7hx22,,,,91100,KGHI,177202,US-WA,Westport,tx,46.92,-123.96,1.9,,,,3,us-fcc-lms,2026-12-28
+us-d7se8,,,,91100,KYPL,25466,US-WA,Yakima,tx,46.51,-120.40,26,,,,3,us-fcc-lms,2026-12-28
+us-ga777,,,,91300,KBCS,4627,US-WA,Bellevue,tx,47.54,-122.11,1.8,,,,3,us-fcc-lms,2026-12-28
+us-qmse6,,,,91300,KCED,63026,US-WA,Centralia,tx,46.72,-122.96,1,,,,3,us-fcc-lms,2026-12-28
+us-yy7d3,,,,91300,K217GA,71026,US-WA,Clarkston,tx,46.46,-117.10,0.065,,,,3,us-fcc-lms,2026-12-28
+us-25r15,,,,91300,KGTS,70732,US-WA,College Place,tx,45.99,-118.18,7,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91300,K221DV,92815,US-WA,Kamilche,tx,47.14,-123.14,0.019,,,,3,us-fcc-lms,2026-12-28
+us-t7yjx,,,,91300,K217AJ,71017,US-WA,Leavenworth,tx,47.62,-120.68,0.1,,,,3,us-fcc-lms,2026-12-28
+us-nmsxn,,,,91300,K217ER,12928,US-WA,"Pateros, Etc.",tx,48.02,-119.98,0.04,,,,3,us-fcc-lms,2026-12-28
+us-zajp7,,,,91300,KACW,173182,US-WA,South Bend,tx,46.70,-123.77,0.225,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91500,K218DF,106582,US-WA,Cle Elum,tx,47.16,-120.79,0.028,,,,3,us-fcc-lms,2026-12-28
+us-t57cb,,,,91500,KNWU,172905,US-WA,Forks,tx,47.93,-124.40,0.17,,,,3,us-fcc-lms,2026-12-28
+us-rczme,,,,91500,KQXI,170239,US-WA,Granite Falls,tx,48.09,-121.97,1.6,,,,3,us-fcc-lms,2026-12-28
+us-t7yjx,,,,91500,KLWS,71043,US-WA,Moses Lake,tx,47.31,-119.58,7.2,,,,3,us-fcc-lms,2026-12-28
+us-k7p8t,,,,91500,KUBS,48751,US-WA,Newport,tx,48.21,-117.08,0.125,,,,3,us-fcc-lms,2026-12-28
+us-6x87y,,,,91500,K218FH,70733,US-WA,Omak,tx,48.45,-119.31,0.003,,,,3,us-fcc-lms,2026-12-28
+us-avm5w,,,,91500,KSQM,172153,US-WA,Sequim,tx,48.08,-123.27,2.05,,,,3,us-fcc-lms,2026-12-28
+us-xskae,,,,91500,K218FL,106445,US-WA,Spokane,tx,47.58,-117.30,0.18,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91500,K218CX,92020,US-WA,Yakima,tx,46.63,-120.41,0.011,,,,3,us-fcc-lms,2026-12-28
+us-313f4,,,,91700,K221BG,24917,US-WA,Aberdeen,tx,46.93,-123.73,0.115,,,,3,us-fcc-lms,2026-12-28
+us-hz9k9,,,,91700,KZAZ,49599,US-WA,Bellingham,tx,48.80,-122.46,0.12,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91700,K220HE,91974,US-WA,Chehalis,tx,46.55,-123.06,0.0155,,,,3,us-fcc-lms,2026-12-28
+us-461dw,,,,91700,KBLD,8411,US-WA,Kennewick,tx,46.08,-119.16,1.8,,,,3,us-fcc-lms,2026-12-28
+us-2s7p9,,,,91700,KSVR,83092,US-WA,Mount Vernon,tx,48.40,-122.31,0.17,,,,3,us-fcc-lms,2026-12-28
+us-qvx15,,,,91700,K220CR,61937,US-WA,"Oroville, Etc.",tx,48.79,-119.38,0.011,,,,3,us-fcc-lms,2026-12-28
+us-6x8kb,,,,91700,KYFQ,62470,US-WA,Tacoma,tx,47.55,-122.81,4.3,,,,3,us-fcc-lms,2026-12-28
+us-qkdhv,,,,91700,KHUC,766680,US-WA,Wenatchee,tx,47.40,-120.27,0.73,,,,3,us-fcc-lms,2026-12-28
+us-3rg17,,,,91900,KPBW,173803,US-WA,Brewster,tx,48.04,-119.99,1,,,,3,us-fcc-lms,2026-12-28
+us-qvx15,,,,91900,K220CQ,61941,US-WA,"Brewster, Etc,",tx,48.04,-119.99,0.046,,,,3,us-fcc-lms,2026-12-28
+us-qvx15,,,,91900,K220DV,35458,US-WA,Grand Coulee,tx,47.95,-119.00,0.046,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91900,K220FT,90750,US-WA,Moses Lake,tx,47.09,-119.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p3xn9,,,,91900,KPTZ,172517,US-WA,Port Townsend,tx,48.13,-122.83,1.95,,,,3,us-fcc-lms,2026-12-28
+us-2afwh,,,,91900,KSFC,61933,US-WA,Spokane,tx,47.68,-117.46,2.2,,,,3,us-fcc-lms,2026-12-28
+us-qvx15,,,,91900,K220CS,61939,US-WA,"Twisp, Etc.",tx,48.32,-120.12,0.046,,,,3,us-fcc-lms,2026-12-28
+us-qw8rv,,,,91900,KOUV-LP,196567,US-WA,Vancouver,tx,45.66,-122.39,0.1,,,,3,us-fcc-lms,2026-12-28
+us-etfv3,,,,91900,K220JL,155099,US-WA,Walla Walla,tx,46.03,-118.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nb0ea,,,,91900,K220GX,91144,US-WA,Wishram,tx,45.68,-120.91,0.008,,,,3,us-fcc-lms,2026-12-28
+us-63n3z,,,,91900,KDNA,49729,US-WA,Yakima,tx,46.53,-120.52,0.185,,,,3,us-fcc-lms,2026-12-28
+us-cwvqs,,,,92100,KCRK-FM,49196,US-WA,Colville,tx,48.58,-117.92,5.4,,,,3,us-fcc-lms,2026-12-28
+us-fj4a6,,,,92100,K221GR,202411,US-WA,Lacey,tx,47.06,-122.83,0.099,,,,3,us-fcc-lms,2026-12-28
+us-qrraj,,,,92100,KWJD-LP,135319,US-WA,Onalaska,tx,46.59,-122.61,0.1,,,,3,us-fcc-lms,2026-12-28
+us-y365d,,,,92100,K221FJ,149360,US-WA,Tacoma,tx,47.24,-122.47,0.15,,,,3,us-fcc-lms,2026-12-28
+us-j136p,,,,92100,K221BI,28633,US-WA,Wenatchee,tx,47.46,-120.36,0.099,,,,3,us-fcc-lms,2026-12-28
+us-9b5sy,,,,92100,K221FR,51202,US-WA,"West Seattle, Etc.",tx,47.48,-122.53,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k9dqc,,,,92300,K222BG,156481,US-WA,Dartford,tx,47.71,-117.33,0.05,,,,3,us-fcc-lms,2026-12-28
+us-pjgff,,,,92300,KZUS,4042,US-WA,Ephrata,tx,47.32,-119.55,26,,,,3,us-fcc-lms,2026-12-28
+us-8gr30,,,,92300,KWHJ-LP,197325,US-WA,Newport,tx,48.19,-117.05,0.1,,,,3,us-fcc-lms,2026-12-28
+us-et333,,,,92300,K222BP,138061,US-WA,Prosser,tx,46.19,-119.76,0.023,,,,3,us-fcc-lms,2026-12-28
+us-nktb5,,,,92500,KQMV,4630,US-WA,Bellevue,tx,47.50,-121.97,60,,,,3,us-fcc-lms,2026-12-28
+us-x1fq7,,,,92500,K223BK,147241,US-WA,Cashmere,tx,47.52,-120.45,0.145,,,,3,us-fcc-lms,2026-12-28
+us-g76n2,,,,92500,KZHR,35125,US-WA,Dayton,tx,46.32,-117.98,54,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,92500,K223BC,148441,US-WA,Naches,tx,46.63,-120.74,0.011,,,,3,us-fcc-lms,2026-12-28
+us-3geqg,,,,92700,K224DR,146608,US-WA,Aberdeen,tx,46.97,-123.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y11hd,,,,92700,KNCW,49164,US-WA,Omak,tx,48.39,-119.53,4.1,,,,3,us-fcc-lms,2026-12-28
+us-wewbn,,,,92700,K221BT,31024,US-WA,"Othello, Etc.",tx,46.95,-119.39,0.028,,,,3,us-fcc-lms,2026-12-28
+us-eqa3m,,,,92900,KISM,34469,US-WA,Bellingham,tx,48.68,-122.84,50,,,,3,us-fcc-lms,2026-12-28
+us-5acfk,,,,92900,KVNW,189494,US-WA,Napavine,tx,46.54,-123.02,4,,,,3,us-fcc-lms,2026-12-28
+us-fs01k,,,,92900,KRSR-LP,782939,US-WA,Roslyn,tx,47.22,-120.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rbe7j,,,,92900,KZZU-FM,38493,US-WA,Spokane,tx,47.59,-117.30,1.9,,,,3,us-fcc-lms,2026-12-28
+us-mz1jd,,,,92900,K225DI,146771,US-WA,Tacoma,tx,47.25,-122.46,0.06,,,,3,us-fcc-lms,2026-12-28
+us-1zs0z,,,,92900,KDBL,64507,US-WA,Toppenish,tx,46.50,-120.39,17,,,,3,us-fcc-lms,2026-12-28
+us-5nk50,,,,92900,K225CJ,147314,US-WA,Walla Walla,tx,45.99,-118.18,0.115,,,,3,us-fcc-lms,2026-12-28
+us-y9f5t,,,,92900,K225AR,139113,US-WA,Wenatchee,tx,47.38,-120.29,0.09,,,,3,us-fcc-lms,2026-12-28
+us-xsdsa,,,,93100,K226AK,71027,US-WA,Ephrata,tx,47.31,-119.58,0.041,,,,3,us-fcc-lms,2026-12-28
+us-n33gk,,,,93100,K226AW,147256,US-WA,Leavenworth,tx,47.62,-120.68,0.035,,,,3,us-fcc-lms,2026-12-28
+us-wt677,,,,93300,K227BW,71040,US-WA,Pullman,tx,46.68,-116.97,0.5,,,,3,us-fcc-lms,2026-12-28
+us-fag6h,,,,93300,KJR-FM,48387,US-WA,Seattle,tx,47.54,-122.11,87,,,,3,us-fcc-lms,2026-12-28
+us-m0811,,,,93300,K227CD,138774,US-WA,Spokane,tx,47.59,-117.30,0.01,,,,3,us-fcc-lms,2026-12-28
+us-3tqwg,,,,93300,KRKL,12512,US-WA,Walla Walla,tx,45.92,-118.39,42,,,,3,us-fcc-lms,2026-12-28
+us-84f27,,,,93500,KOZI-FM,49366,US-WA,Chelan,tx,47.85,-119.87,0.6,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,93500,K228DU,143019,US-WA,Clarkston,tx,46.46,-117.01,0.014,,,,3,us-fcc-lms,2026-12-28
+us-w2xqj,,,,93500,K228FA,2815,US-WA,Longview,tx,46.18,-122.96,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ay381,,,,93500,KTRI,166057,US-WA,Royal City,tx,46.81,-119.56,0.21,,,,3,us-fcc-lms,2026-12-28
+us-gs0dr,,,,93700,KLSY,164149,US-WA,Belfair,tx,47.32,-123.35,40,,,,3,us-fcc-lms,2026-12-28
+us-q9wq8,,,,93700,KDRK-FM,11242,US-WA,Spokane,tx,47.57,-117.08,0.3,,,,3,us-fcc-lms,2026-12-28
+us-j2rjb,,,,93700,KTRJ-LP,193196,US-WA,Twisp,tx,48.36,-120.12,0.1,,,,3,us-fcc-lms,2026-12-28
+us-9yjsj,,,,93700,K229AD,82285,US-WA,Yakima,tx,46.51,-120.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fwstq,,,,93900,KGDN,68158,US-WA,Ephrata,tx,47.32,-119.57,18,,,,3,us-fcc-lms,2026-12-28
+us-bnhbf,,,,93900,K230BW,155242,US-WA,Kennewick,tx,46.24,-119.32,0.08,,,,3,us-fcc-lms,2026-12-28
+us-t4v8y,,,,93900,K237GY,200284,US-WA,Prosser,tx,46.19,-119.75,0.175,,,,3,us-fcc-lms,2026-12-28
+us-jhbfy,,,,93900,K230AX,25360,US-WA,"Wenatchee, Etc.",tx,47.51,-120.24,0.048,,,,3,us-fcc-lms,2026-12-28
+us-gkvbw,,,,94100,KOYS-LP,195211,US-WA,Bellingham,tx,48.75,-122.48,0.05,,,,3,us-fcc-lms,2026-12-28
+us-63bm3,,,,94100,KCLK-FM,11721,US-WA,Clarkston,tx,46.46,-117.10,100,,,,3,us-fcc-lms,2026-12-28
+us-tv47v,,,,94100,K231BC,156970,US-WA,Colville,tx,48.58,-117.92,0.01,,,,3,us-fcc-lms,2026-12-28
+us-kfk6h,,,,94100,KSWD,20356,US-WA,Seattle,tx,47.50,-121.97,73,,,,3,us-fcc-lms,2026-12-28
+us-yysrk,,,,94100,K231CU,143870,US-WA,Spokane,tx,47.60,-117.30,0.099,,,,3,us-fcc-lms,2026-12-28
+us-4ja6y,,,,94100,K231CT,149014,US-WA,Walla Walla,tx,46.02,-118.36,0.155,,,,3,us-fcc-lms,2026-12-28
+us-e9jp6,,,,94300,KRKZ-FM,189499,US-WA,Chinook,tx,46.32,-124.05,0.4,,,,3,us-fcc-lms,2026-12-28
+us-cfscb,,,,94300,K232CV,64360,US-WA,Ellensburg,tx,46.89,-120.44,0.036,,,,3,us-fcc-lms,2026-12-28
+us-v1t0e,,,,94300,KSAE-LP,194114,US-WA,Kennewick,tx,46.29,-119.19,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ksrby,,,,94300,K232ED,139114,US-WA,Wenatchee,tx,47.46,-120.36,0.099,,,,3,us-fcc-lms,2026-12-28
+us-5wrr4,,,,94500,K233CJ,156936,US-WA,College Place,tx,45.99,-118.18,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dgha9,,,,94500,K233DT,202044,US-WA,Eastlake,tx,47.64,-122.33,0.037,,,,3,us-fcc-lms,2026-12-28
+us-cehdd,,,,94500,KLYK,71007,US-WA,Kelso,tx,46.28,-122.88,3,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,94500,K289AK,142691,US-WA,Orting,tx,47.05,-122.14,0.011,,,,3,us-fcc-lms,2026-12-28
+us-dgha9,,,,94500,K233BU,149900,US-WA,Seattle,tx,47.54,-122.11,0.099,,,,3,us-fcc-lms,2026-12-28
+us-d2f1f,,,,94500,KRXY,82527,US-WA,Shelton,tx,47.14,-123.14,0.83,,,,3,us-fcc-lms,2026-12-28
+us-2bzh4,,,,94500,KATS,64397,US-WA,Yakima,tx,46.53,-120.51,100,,,,3,us-fcc-lms,2026-12-28
+us-gmykv,,,,94700,K234AU,157470,US-WA,Aberdeen,tx,46.93,-123.73,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z1bje,,,,94700,KNRK,51213,US-WA,Camas,tx,45.45,-122.55,6,,,,3,us-fcc-lms,2026-12-28
+us-mbkx1,,,,94700,KZAL,162412,US-WA,Manson,tx,47.83,-120.17,10.3,,,,3,us-fcc-lms,2026-12-28
+us-wjvzk,,,,94700,KTNU-LP,788740,US-WA,Tonasket,tx,48.70,-119.44,0.1,,,,3,us-fcc-lms,2026-12-28
+us-mbkx1,,,,94700,KZAL-FM1,169817,US-WA,Wenatchee,tx,47.38,-120.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4g2m9,,,,94900,KZAX-LP,193504,US-WA,Bellingham,tx,48.75,-122.48,0.1,,,,3,us-fcc-lms,2026-12-28
+us-rmqb8,,,,94900,K235DF,138387,US-WA,Blaine,tx,49.00,-122.65,0.02,,,,3,us-fcc-lms,2026-12-28
+us-1wxbz,,,,94900,K235CU,140432,US-WA,Longview,tx,46.05,-122.92,0.02,,,,3,us-fcc-lms,2026-12-28
+us-dzhqc,,,,94900,KIOK,12455,US-WA,Richland,tx,46.10,-119.19,100,,,,3,us-fcc-lms,2026-12-28
+us-f8k9c,,,,94900,KUOW-FM,66571,US-WA,Seattle,tx,47.62,-122.31,100,,,,3,us-fcc-lms,2026-12-28
+us-mvf0a,,,,95100,K236AH,84431,US-WA,Synarep,tx,48.55,-119.24,0.001,,,,3,us-fcc-lms,2026-12-28
+us-y11hd,,,,95100,K236AE,79201,US-WA,Twisp,tx,48.32,-120.12,0.001,,,,3,us-fcc-lms,2026-12-28
+us-tt4bw,,,,95100,KITI-FM,53396,US-WA,Winlock,tx,46.54,-123.02,0.41,,,,3,us-fcc-lms,2026-12-28
+us-jhbfy,,,,95300,K237AW,3435,US-WA,Chelan,tx,47.81,-120.03,0.053,,,,3,us-fcc-lms,2026-12-28
+us-yk1pn,,,,95300,KPND,5992,US-WA,Deer Park,tx,47.66,-116.95,100,,,,3,us-fcc-lms,2026-12-28
+us-batek,,,,95300,KXLE-FM,35957,US-WA,Ellensburg,tx,47.16,-120.79,18,,,,3,us-fcc-lms,2026-12-28
+us-f1nv3,,,,95300,K237GN,24670,US-WA,Everett,tx,47.93,-122.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gjr84,,,,95300,KXXK,67897,US-WA,Hoquiam,tx,46.99,-124.00,0.04,,,,3,us-fcc-lms,2026-12-28
+us-ay381,,,,95300,K237DP,150553,US-WA,Kennewick,tx,46.16,-119.16,0.034,,,,3,us-fcc-lms,2026-12-28
+us-wx9ag,,,,95300,KTQA-LP,196485,US-WA,Tacoma,tx,47.24,-122.45,0.019,,,,3,us-fcc-lms,2026-12-28
+us-rbf5x,,,,95300,K237FR,140747,US-WA,Tumwater,tx,47.02,-122.92,0.22,,,,3,us-fcc-lms,2026-12-28
+us-0ayvf,,,,95300,K237DM,150562,US-WA,Walla Walla,tx,46.01,-118.28,0.115,,,,3,us-fcc-lms,2026-12-28
+us-0kddf,,,,95500,K238CH,201546,US-WA,Ephrata,tx,47.30,-119.60,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kampj,,,,95700,K239CY,202960,US-WA,Blaine,tx,49.00,-122.65,0.045,,,,3,us-fcc-lms,2026-12-28
+us-0fjq1,,,,95700,KJEB,48385,US-WA,Seattle,tx,47.54,-122.11,100,,,,3,us-fcc-lms,2026-12-28
+us-e0a7m,,,,95700,K239CL,147992,US-WA,Spokane,tx,47.60,-117.30,0.21,,,,3,us-fcc-lms,2026-12-28
+us-s0d5b,,,,95700,K239CS,201424,US-WA,Sunnyside,tx,46.33,-120.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-40g1y,,,,95700,KKSR,35717,US-WA,Walla Walla,tx,45.98,-118.17,100,,,,3,us-fcc-lms,2026-12-28
+us-mgkrr,,,,95900,KRSX,190372,US-WA,Goldendale,tx,45.71,-121.12,2.2,,,,3,us-fcc-lms,2026-12-28
+us-y9f5t,,,,95900,KZML,15137,US-WA,Quincy,tx,47.34,-119.63,11,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,95900,K275BW,93040,US-WA,Sequim,tx,48.14,-123.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-32q6n,,,,95900,K240DA,152925,US-WA,Stevenson,tx,45.72,-121.89,0.09,,,,3,us-fcc-lms,2026-12-28
+us-y9f5t,,,,95900,KZML-FM1,137979,US-WA,Wenatchee,tx,47.38,-120.29,0.9,,,,3,us-fcc-lms,2026-12-28
+us-kw04v,,,,96100,KXXO,67027,US-WA,Olympia,tx,46.64,-122.47,4,,,,3,us-fcc-lms,2026-12-28
+us-7cgbq,,,,96100,KFOO-FM,60422,US-WA,Opportunity,tx,47.57,-117.08,1,,,,3,us-fcc-lms,2026-12-28
+us-gqwz6,,,,96100,K241CV,200198,US-WA,Yakima,tx,46.51,-120.40,0.18,,,,3,us-fcc-lms,2026-12-28
+us-x9cys,,,,96300,KRCW,49731,US-WA,Royal City,tx,46.77,-119.28,19.5,,,,3,us-fcc-lms,2026-12-28
+us-c7qve,,,,96300,KRWW-LP,197470,US-WA,Walla Walla,tx,46.08,-118.32,0.1,,,,3,us-fcc-lms,2026-12-28
+us-xz9fp,,,,96300,KWEW-LP,135720,US-WA,Wenatchee,tx,47.49,-120.32,0.095,,,,3,us-fcc-lms,2026-12-28
+us-eadf6,,,,96500,K243BX,144175,US-WA,Bellingham,tx,48.78,-122.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wewbn,,,,96500,K243CD,155536,US-WA,Brewster,tx,48.02,-119.98,0.01,,,,3,us-fcc-lms,2026-12-28
+us-8mr26,,,,96500,KJAQ,1091,US-WA,Seattle,tx,47.50,-121.97,66,,,,3,us-fcc-lms,2026-12-28
+us-09j0z,,,,96500,K243CG,52265,US-WA,Spokane,tx,47.59,-117.30,0.225,,,,3,us-fcc-lms,2026-12-28
+us-t0kn3,,,,96700,KMMG,4758,US-WA,Benton City,tx,46.25,-120.43,0.82,,,,3,us-fcc-lms,2026-12-28
+us-pdqrb,,,,96700,K244ES,148275,US-WA,Carson,tx,45.73,-121.68,0.0075,,,,3,us-fcc-lms,2026-12-28
+us-rqsaq,,,,96700,KBDB-FM,28208,US-WA,Forks,tx,47.95,-124.39,0.93,,,,3,us-fcc-lms,2026-12-28
+us-6dyms,,,,96700,KWWW-FM,59050,US-WA,Quincy,tx,47.32,-119.80,0.44,,,,3,us-fcc-lms,2026-12-28
+us-9b5sy,,,,96700,K244EV,142359,US-WA,Woodland,tx,45.88,-122.82,0.055,,,,3,us-fcc-lms,2026-12-28
+us-h3eq4,,,,96900,K245DL,156877,US-WA,Everett,tx,47.93,-122.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-cbq6b,,,,96900,KYYO,34485,US-WA,Mccleary,tx,47.09,-123.19,11,,,,3,us-fcc-lms,2026-12-28
+us-36vft,,,,96900,KZTA,36006,US-WA,Naches,tx,46.60,-120.87,14,,,,3,us-fcc-lms,2026-12-28
+us-ecs15,,,,96900,KODX-LP,192326,US-WA,Seattle,tx,47.66,-122.31,0.046,,,,3,us-fcc-lms,2026-12-28
+us-78yxp,,,,96900,KZGI,191536,US-WA,Sedro-Woolley,tx,48.52,-122.22,1.15,,,,3,us-fcc-lms,2026-12-28
+us-n8bgx,,,,96900,KEZE,41119,US-WA,Spokane,tx,47.73,-117.17,8.2,,,,3,us-fcc-lms,2026-12-28
+us-re3he,,,,97100,KXRX,16727,US-WA,Walla Walla,tx,45.98,-118.17,2,,,,3,us-fcc-lms,2026-12-28
+us-m0811,,,,97300,KKRS,78008,US-WA,Davenport,tx,47.59,-117.89,5.1,,,,3,us-fcc-lms,2026-12-28
+us-wewbn,,,,97300,K247CH,142921,US-WA,Entiat,tx,47.81,-120.03,0.008,,,,3,us-fcc-lms,2026-12-28
+us-yc5y8,,,,97300,KIRO-FM,33682,US-WA,Tacoma,tx,47.50,-121.98,20,,,,3,us-fcc-lms,2026-12-28
+us-ks8kb,,,,97500,K248CN,142354,US-WA,Longview,tx,46.16,-122.85,0.0155,,,,3,us-fcc-lms,2026-12-28
+us-dqbmp,,,,97500,KTRT,164605,US-WA,Winthrop,tx,48.32,-120.11,0.33,,,,3,us-fcc-lms,2026-12-28
+us-spqhg,,,,97700,KJMR-LP,196626,US-WA,Chattaroy,tx,47.92,-117.33,0.1,,,,3,us-fcc-lms,2026-12-28
+us-zhf9a,,,,97700,KYSN,63883,US-WA,East Wenatchee,tx,47.38,-120.29,6,,,,3,us-fcc-lms,2026-12-28
+us-t1b32,,,,97700,KNWN-FM,51167,US-WA,Oakville,tx,47.31,-123.37,63,,,,3,us-fcc-lms,2026-12-28
+us-8zcj9,,,,97700,K249CV,31918,US-WA,Omak,tx,48.45,-119.31,0.026,,,,3,us-fcc-lms,2026-12-28
+us-9rpvv,,,,97700,K249FF,202149,US-WA,Spokane,tx,47.59,-117.30,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vnzza,,,,97900,K250BW,143909,US-WA,Bellingham,tx,48.78,-122.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wewbn,,,,97900,K250BL,155375,US-WA,Brewster,tx,48.02,-119.98,0.01,,,,3,us-fcc-lms,2026-12-28
+us-m5qaq,,,,97900,K250BB,37181,US-WA,Packwood,tx,46.60,-121.64,0.041,,,,3,us-fcc-lms,2026-12-28
+us-3b7tz,,,,97900,KYYR-LP,135089,US-WA,Yakima,tx,46.61,-120.56,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1xytg,,,,98100,K251CR,202904,US-WA,Goldendale,tx,45.82,-120.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8zcj9,,,,98100,K251AZ,157021,US-WA,Malaga,tx,47.32,-120.24,0.01,,,,3,us-fcc-lms,2026-12-28
+us-bzhrx,,,,98100,KING-FM,11755,US-WA,Seattle,tx,47.50,-121.98,68,,,,3,us-fcc-lms,2026-12-28
+us-9q947,,,,98100,KISC,60419,US-WA,Spokane,tx,47.58,-117.30,94,,,,3,us-fcc-lms,2026-12-28
+us-8qpsz,,,,98300,KELL-LP,785085,US-WA,Ellensburg,tx,47.00,-120.55,0.1,,,,3,us-fcc-lms,2026-12-28
+us-g3ycb,,,,98300,KEYW,68846,US-WA,Pasco,tx,46.15,-119.10,2,,,,3,us-fcc-lms,2026-12-28
+us-37hdc,,,,98500,KNBQ,189496,US-WA,Central Park,tx,46.95,-123.82,1.6,,,,3,us-fcc-lms,2026-12-28
+us-8zcj9,,,,98500,KLGW,72157,US-WA,Grand Coulee,tx,47.82,-118.93,100,,,,3,us-fcc-lms,2026-12-28
+us-6enqa,,,,98500,K253CG,142725,US-WA,Seattle,tx,47.62,-122.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wewbn,,,,98700,K254CJ,155805,US-WA,Chelan,tx,47.81,-120.03,0.013,,,,3,us-fcc-lms,2026-12-28
+us-tcm8s,,,,98700,KMNA,21602,US-WA,Mabton,tx,46.25,-120.05,11.5,,,,3,us-fcc-lms,2026-12-28
+us-zqyb5,,,,98700,K254DP,202331,US-WA,Pasco,tx,46.08,-119.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jdvxm,,,,98700,K254DK,202635,US-WA,Walla Walla,tx,45.99,-118.18,0.021,,,,3,us-fcc-lms,2026-12-28
+us-pe667,,,,98700,KFXP-LP,192468,US-WA,Wenatchee,tx,47.38,-120.29,0.1,,,,3,us-fcc-lms,2026-12-28
+us-r2p0f,,,,98900,K255DC,142903,US-WA,Bellingham,tx,48.78,-122.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5kz4g,,,,98900,KPNW-FM,57843,US-WA,Seattle,tx,47.50,-121.97,68,,,,3,us-fcc-lms,2026-12-28
+us-2vx8s,,,,98900,KKZX,53146,US-WA,Spokane,tx,47.59,-117.30,1.25,,,,3,us-fcc-lms,2026-12-28
+us-ncw0z,,,,99100,KUJ-FM,77777,US-WA,Burbank,tx,46.10,-119.13,52,,,,3,us-fcc-lms,2026-12-28
+us-z2wyx,,,,99100,K256CQ,148192,US-WA,Longview,tx,46.18,-122.96,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,99100,K256CL,88631,US-WA,Port Angeles,tx,48.10,-123.34,0.01,,,,3,us-fcc-lms,2026-12-28
+us-m5q2f,,,,99100,KORE-LP,192799,US-WA,Rock Island,tx,47.51,-120.30,0.1,,,,3,us-fcc-lms,2026-12-28
+us-y11hd,,,,99300,K257DN,6759,US-WA,Brewster,tx,48.07,-119.81,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s0rrd,,,,99300,KDDS-FM,33622,US-WA,Elma,tx,47.31,-123.37,64,,,,3,us-fcc-lms,2026-12-28
+us-4p09p,,,,99300,KDRM,35596,US-WA,Moses Lake,tx,47.10,-119.30,3,,,,3,us-fcc-lms,2026-12-28
+us-dg6q2,,,,99300,KMGW,88006,US-WA,Naches,tx,46.82,-120.80,0.79,,,,3,us-fcc-lms,2026-12-28
+us-tzaqs,,,,99300,K257FX,139340,US-WA,Spokane,tx,47.59,-117.30,0.099,,,,3,us-fcc-lms,2026-12-28
+us-gs0dr,,,,99500,K258BJ,155265,US-WA,Everett,tx,47.93,-122.25,0.09,,,,3,us-fcc-lms,2026-12-28
+us-gypqe,,,,99500,K258CW,140794,US-WA,Oak Harbor,tx,48.28,-122.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h4zsq,,,,99500,KZZL-FM,26412,US-WA,Pullman,tx,46.68,-116.97,81,,,,3,us-fcc-lms,2026-12-28
+us-97wa9,,,,99500,K258CN,156706,US-WA,Richland,tx,46.10,-119.13,0.25,,,,3,us-fcc-lms,2026-12-28
+us-njs2g,,,,99500,KAPL-FM,63882,US-WA,Rock Island,tx,47.38,-120.29,5.3,,,,3,us-fcc-lms,2026-12-28
+us-jqb87,,,,99700,K259CY,138079,US-WA,Bellingham,tx,48.80,-122.46,0.034,,,,3,us-fcc-lms,2026-12-28
+us-t1b32,,,,99700,K259BG,140810,US-WA,Chehalis,tx,46.73,-123.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g1hgd,,,,99700,KLMY,38910,US-WA,Long Beach,tx,46.38,-124.05,25,,,,3,us-fcc-lms,2026-12-28
+us-r9w2b,,,,99700,KHHK,36031,US-WA,Yakima,tx,46.52,-120.33,4.1,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,99900,K260AN,143010,US-WA,Clarkston,tx,46.46,-117.01,0.009,,,,3,us-fcc-lms,2026-12-28
+us-mz1jd,,,,99900,KGHO-LP,134721,US-WA,Hoquiam,tx,46.97,-123.85,0.1,,,,3,us-fcc-lms,2026-12-28
+us-sk583,,,,99900,K260DH,201361,US-WA,Longview,tx,46.18,-122.96,0.07,,,,3,us-fcc-lms,2026-12-28
+us-1ncp9,,,,99900,KISW,47750,US-WA,Seattle,tx,47.50,-121.98,68,,,,3,us-fcc-lms,2026-12-28
+us-24n1f,,,,99900,KXLY-FM,61946,US-WA,Spokane,tx,47.92,-117.11,1.9,,,,3,us-fcc-lms,2026-12-28
+us-1wgcj,,,,99900,KXRW-LP,197004,US-WA,Vancouver,tx,45.65,-122.60,0.049,,,,3,us-fcc-lms,2026-12-28
+us-fzndv,,,,99900,KDOA-LP,196313,US-WA,Vancouver,tx,45.53,-122.27,0.1,,,,3,us-fcc-lms,2026-12-28
+us-pdpqp,,,,100100,KQFO,78988,US-WA,Pasco,tx,46.10,-119.13,8.4,,,,3,us-fcc-lms,2026-12-28
+us-dw4cs,,,,100300,K262DE,201452,US-WA,Bremerton,tx,47.56,-122.66,0.1,,,,3,us-fcc-lms,2026-12-28
+us-yz3dy,,,,100300,KBWN-LP,195573,US-WA,Buena,tx,46.43,-120.31,0.1,,,,3,us-fcc-lms,2026-12-28
+us-dxae6,,,,100300,KXAA,87569,US-WA,Cle Elum,tx,47.16,-120.79,6,,,,3,us-fcc-lms,2026-12-28
+us-ka4vr,,,,100300,KUCP-LP,194116,US-WA,Kent,tx,47.34,-122.17,0.041,,,,3,us-fcc-lms,2026-12-28
+us-rgr9q,,,,100300,K262CY,149094,US-WA,Olympia,tx,47.14,-123.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-he70h,,,,100300,K262CX,146318,US-WA,Shoreline,tx,47.77,-122.35,0.23,,,,3,us-fcc-lms,2026-12-28
+us-59nfy,,,,100500,K263BE,143946,US-WA,Aberdeen,tx,46.93,-123.73,0.25,,,,3,us-fcc-lms,2026-12-28
+us-br2qb,,,,100500,K263BS,142916,US-WA,Centralia,tx,46.67,-122.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jjcpd,,,,100500,KWIQ-FM,35887,US-WA,Moses Lake,tx,47.10,-119.24,50,,,,3,us-fcc-lms,2026-12-28
+us-gm9sj,,,,100500,KETL-LP,135216,US-WA,Republic,tx,48.67,-118.66,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6f3jw,,,,100700,KEIT-LP,133042,US-WA,Colville,tx,48.53,-117.89,0.1,,,,3,us-fcc-lms,2026-12-28
+us-7vagb,,,,100700,K264CU,201531,US-WA,Kelso,tx,46.02,-122.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wmeb2,,,,100700,KKWF,6367,US-WA,Seattle,tx,47.63,-122.36,68,,,,3,us-fcc-lms,2026-12-28
+us-pft9x,,,,100700,K264CH,81398,US-WA,Spokane,tx,47.59,-117.30,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4gprj,,,,100700,K264BF,31468,US-WA,Wenatchee,tx,47.32,-120.24,0.01,,,,3,us-fcc-lms,2026-12-28
+us-9b5sy,,,,100900,K265DP,51200,US-WA,Aberdeen,tx,46.93,-123.73,0.09,,,,3,us-fcc-lms,2026-12-28
+us-bwga3,,,,100900,K265AX,49362,US-WA,Chelan And Manson,tx,47.81,-120.03,0.07,,,,3,us-fcc-lms,2026-12-28
+us-j9zk3,,,,100900,KARY-FM,53674,US-WA,Grandview,tx,46.46,-119.90,7.8,,,,3,us-fcc-lms,2026-12-28
+us-jk1n2,,,,101100,KEYF-FM,53147,US-WA,Cheney,tx,47.71,-117.86,100,,,,3,us-fcc-lms,2026-12-28
+us-669y6,,,,101100,KWDB,762400,US-WA,Coupeville,tx,48.32,-122.66,11.5,,,,3,us-fcc-lms,2026-12-28
+us-n33gk,,,,101100,K266AZ,147565,US-WA,Ephrata,tx,47.32,-119.57,0.06,,,,3,us-fcc-lms,2026-12-28
+us-cxzkj,,,,101100,KOHO-FM,47072,US-WA,Leavenworth,tx,47.60,-120.51,0.95,,,,3,us-fcc-lms,2026-12-28
+us-5aqtf,,,,101100,KMGP-LP,192796,US-WA,Magnuson Park,tx,47.66,-122.30,0.046,,,,3,us-fcc-lms,2026-12-28
+us-8bn0q,,,,101100,K266BM,150021,US-WA,Olympia,tx,46.97,-123.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e1t53,,,,101100,K266BL,138405,US-WA,Raymond,tx,46.70,-123.77,0.009,,,,3,us-fcc-lms,2026-12-28
+us-2he6p,,,,101300,K267AX,155378,US-WA,Brewster,tx,48.01,-119.99,0.01,,,,3,us-fcc-lms,2026-12-28
+us-8pf1e,,,,101300,KAKP,71636,US-WA,Pasco,tx,46.10,-119.19,2.75,,,,3,us-fcc-lms,2026-12-28
+us-6hk0n,,,,101300,K267CT,200256,US-WA,Sequim,tx,48.13,-123.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sfzxw,,,,101300,KLWA,164150,US-WA,Westport,tx,46.89,-124.10,4,,,,3,us-fcc-lms,2026-12-28
+us-jjr8r,,,,101300,K267CV,202333,US-WA,Yakima,tx,46.53,-120.50,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0143b,,,,101500,K268BN,91970,US-WA,Eufaula/Longview,tx,46.16,-122.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-158ga,,,,101500,K268DM,201423,US-WA,Othello,tx,46.76,-119.28,0.25,,,,3,us-fcc-lms,2026-12-28
+us-n31c5,,,,101500,KPLZ-FM,21663,US-WA,Seattle,tx,47.54,-122.11,100,,,,3,us-fcc-lms,2026-12-28
+us-02mr7,,,,101500,K268DL,200599,US-WA,Spokane,tx,47.59,-117.30,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bs3x7,,,,101700,K269FS,93815,US-WA,Centralia,tx,46.67,-122.97,0.205,,,,3,us-fcc-lms,2026-12-28
+us-8y4c4,,,,101700,K269FT,144004,US-WA,Hoquiam,tx,46.93,-123.74,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y11hd,,,,101700,K269AH,50163,US-WA,Oroville & Tonasket,tx,48.78,-119.39,0.018,,,,3,us-fcc-lms,2026-12-28
+us-6hk0n,,,,101700,K269FX,148754,US-WA,Port Angeles,tx,48.10,-123.41,0.06,,,,3,us-fcc-lms,2026-12-28
+us-rekc6,,,,101700,KZXR-FM,6266,US-WA,Prosser,tx,46.19,-119.75,3.5,,,,3,us-fcc-lms,2026-12-28
+us-gbe1y,,,,101700,K269HC,203007,US-WA,Wenatchee,tx,47.38,-120.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-n3v2h,,,,101700,K269HF,202157,US-WA,Yakima,tx,46.57,-120.46,0.099,,,,3,us-fcc-lms,2026-12-28
+us-1fkqy,,,,101900,KQES-LP,196999,US-WA,Bellevue,tx,47.61,-122.14,0.076,,,,3,us-fcc-lms,2026-12-28
+us-eq308,,,,101900,K270CL,140804,US-WA,Bellingham,tx,48.77,-122.52,0.205,,,,3,us-fcc-lms,2026-12-28
+us-xkgff,,,,101900,KTSL,63869,US-WA,Medical Lake,tx,47.70,-117.74,31,,,,3,us-fcc-lms,2026-12-28
+us-wm68a,,,,101900,KCSC-LP,194117,US-WA,Mukilteo,tx,47.86,-122.29,0.004,,,,3,us-fcc-lms,2026-12-28
+us-jhbfy,,,,101900,K270AU,139677,US-WA,Okanogan,tx,48.35,-119.57,0.05,,,,3,us-fcc-lms,2026-12-28
+us-ebayg,,,,101900,K270CJ,142952,US-WA,Olympia,tx,47.14,-123.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v4833,,,,101900,KTAH-LP,194570,US-WA,Tacoma,tx,47.22,-122.47,0.016,,,,3,us-fcc-lms,2026-12-28
+us-es5f2,,,,101900,KVSH-LP,194123,US-WA,Vashon,tx,47.44,-122.47,0.007,,,,3,us-fcc-lms,2026-12-28
+us-cd91p,,,,102100,K271BS,142716,US-WA,Auburn,tx,47.31,-122.25,0.25,,,,3,us-fcc-lms,2026-12-28
+us-63m92,,,,102100,K271CS,201580,US-WA,Everett,tx,47.97,-122.17,0.18,,,,3,us-fcc-lms,2026-12-28
+us-m5qaq,,,,102100,K295BO,24918,US-WA,Morton,tx,46.56,-122.29,0.1,,,,3,us-fcc-lms,2026-12-28
+us-75gaa,,,,102100,K271AH,148749,US-WA,Mount Vernon,tx,48.44,-122.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x05t1,,,,102100,KSWW,60544,US-WA,Ocean Shores,tx,46.88,-124.01,1.4,,,,3,us-fcc-lms,2026-12-28
+us-dqbz1,,,,102100,KSTI,190439,US-WA,Port Angeles,tx,48.10,-123.49,3.6,,,,3,us-fcc-lms,2026-12-28
+us-7n144,,,,102100,K271CU,200199,US-WA,Pullman,tx,46.81,-116.92,0.21,,,,3,us-fcc-lms,2026-12-28
+us-60p38,,,,102100,KXSU-LP,191766,US-WA,Seattle,tx,47.61,-122.32,0.007,,,,3,us-fcc-lms,2026-12-28
+us-acbch,,,,102100,KPQ-FM,71524,US-WA,Wenatchee,tx,47.27,-120.43,0.45,,,,3,us-fcc-lms,2026-12-28
+us-v52hb,,,,102300,K272EP,142657,US-WA,Chehalis,tx,46.67,-122.97,0.205,,,,3,us-fcc-lms,2026-12-28
+us-wr9jz,,,,102300,KYYT,12242,US-WA,Goldendale,tx,45.52,-120.78,0.46,,,,3,us-fcc-lms,2026-12-28
+us-ay381,,,,102300,K272ED,155040,US-WA,Kennewick,tx,46.16,-119.16,0.034,,,,3,us-fcc-lms,2026-12-28
+us-9dzbx,,,,102300,K272EZ,155104,US-WA,Walla Walla,tx,46.06,-118.37,0.2,,,,3,us-fcc-lms,2026-12-28
+us-d4e7k,,,,102500,K273AI,93257,US-WA,Ariel,tx,46.02,-122.78,0.01,,,,3,us-fcc-lms,2026-12-28
+us-gh9d7,,,,102500,KRAO-FM,15269,US-WA,Colfax,tx,46.86,-117.17,2.2,,,,3,us-fcc-lms,2026-12-28
+us-7zfcr,,,,102500,KAVZ-LP,135120,US-WA,Deming,tx,48.79,-122.19,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gvm0h,,,,102500,KZOK-FM,20357,US-WA,Seattle,tx,47.50,-121.97,73,,,,3,us-fcc-lms,2026-12-28
+us-pe27a,,,,102500,K273DK,202158,US-WA,Selah,tx,46.53,-120.46,0.099,,,,3,us-fcc-lms,2026-12-28
+us-3srgv,,,,102700,KIEV-LP,196496,US-WA,Camas,tx,45.66,-122.39,0.1,,,,3,us-fcc-lms,2026-12-28
+us-x3v9c,,,,102700,KCHW,185084,US-WA,Chewelah,tx,48.28,-117.71,0.74,,,,3,us-fcc-lms,2026-12-28
+us-hg6b0,,,,102700,KORD-FM,16726,US-WA,Richland,tx,46.10,-119.19,100,,,,3,us-fcc-lms,2026-12-28
+us-t5ry6,,,,102700,KVFS-LP,135324,US-WA,Spokane,tx,47.61,-117.40,0.051,,,,3,us-fcc-lms,2026-12-28
+us-5kxf8,,,,102900,KVAB,26862,US-WA,Clarkston,tx,46.41,-117.05,0.44,,,,3,us-fcc-lms,2026-12-28
+us-wsp4q,,,,102900,KLOI-LP,135113,US-WA,Lopez Island,tx,48.48,-122.90,0.017,,,,3,us-fcc-lms,2026-12-28
+us-3j15r,,,,102900,KZTM,33829,US-WA,Mckenna,tx,46.97,-123.14,76,,,,3,us-fcc-lms,2026-12-28
+us-cvc2y,,,,102900,K275CV,202087,US-WA,Mount Vernon,tx,48.44,-122.35,0.25,,,,3,us-fcc-lms,2026-12-28
+us-a9xd1,,,,102900,KEFA-LP,195791,US-WA,Wenatchee,tx,47.38,-120.29,0.1,,,,3,us-fcc-lms,2026-12-28
+us-3tqwg,,,,103100,K276EU,142759,US-WA,Kennewick,tx,46.24,-119.32,0.015,,,,3,us-fcc-lms,2026-12-28
+us-gqafx,,,,103100,K276CY,49363,US-WA,Manson,tx,47.85,-120.17,0.007,,,,3,us-fcc-lms,2026-12-28
+us-55k68,,,,103100,K276BY,49364,US-WA,"Pateros,Brewster And",tx,48.02,-119.98,0.048,,,,3,us-fcc-lms,2026-12-28
+us-de4zs,,,,103100,KYKV,52035,US-WA,Selah,tx,46.64,-120.40,5.4,,,,3,us-fcc-lms,2026-12-28
+us-84f27,,,,103100,K276CT,49367,US-WA,Twisp,tx,48.32,-120.12,0.048,,,,3,us-fcc-lms,2026-12-28
+us-c6jpc,,,,103300,KFUZ-LP,193078,US-WA,Clarkston,tx,46.44,-117.01,0.1,,,,3,us-fcc-lms,2026-12-28
+us-25r15,,,,103300,K277BG,155334,US-WA,Grandview,tx,46.19,-119.75,0.023,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,103300,K297BD,91810,US-WA,Greenwater,tx,47.22,-121.84,0.01,,,,3,us-fcc-lms,2026-12-28
+us-2nb8d,,,,103300,KUVB-LP,194327,US-WA,Leavenworth,tx,47.53,-120.53,0.1,,,,3,us-fcc-lms,2026-12-28
+us-zesqx,,,,103300,KZNW,191491,US-WA,Oak Harbor,tx,48.37,-122.27,1.4,,,,3,us-fcc-lms,2026-12-28
+us-mvxym,,,,103300,K277AE,18522,US-WA,Seattle,tx,47.61,-122.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fppg7,,,,103300,K277CZ,154893,US-WA,Shelton,tx,47.14,-123.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-d73n1,,,,103300,KWLN,72880,US-WA,Wilson Creek,tx,47.28,-119.00,25,,,,3,us-fcc-lms,2026-12-28
+us-4x90q,,,,103500,K278CU,200290,US-WA,Aberdeen,tx,46.95,-123.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-627gn,,,,103500,K278CS,200609,US-WA,Republic,tx,48.65,-118.72,0.25,,,,3,us-fcc-lms,2026-12-28
+us-98cge,,,,103500,K278CY,202782,US-WA,Spokane,tx,47.60,-117.30,0.099,,,,3,us-fcc-lms,2026-12-28
+us-41k9x,,,,103500,KZTR-LP,196402,US-WA,Yakima,tx,46.63,-120.54,0.015,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,103700,K279AK,151518,US-WA,Granger,tx,46.31,-120.05,0.19,,,,3,us-fcc-lms,2026-12-28
+us-ah4g4,,,,103700,KHTP,18513,US-WA,Tacoma,tx,47.12,-121.89,68,,,,3,us-fcc-lms,2026-12-28
+us-3k0dy,,,,103900,KVAS-FM,56236,US-WA,Ilwaco,tx,46.18,-123.80,11,,,,3,us-fcc-lms,2026-12-28
+us-25r15,,,,103900,K280GI,89603,US-WA,Richland,tx,46.23,-119.32,0.0155,,,,3,us-fcc-lms,2026-12-28
+us-eg70w,,,,103900,KBBD,36488,US-WA,Spokane,tx,47.70,-117.52,34,,,,3,us-fcc-lms,2026-12-28
+us-4jzy7,,,,103900,KSVM-LP,192856,US-WA,Walla Walla,tx,46.02,-118.36,0.1,,,,3,us-fcc-lms,2026-12-28
+us-73xtf,,,,103900,K280BZ,31467,US-WA,Wenatchee,tx,47.38,-120.29,0.05,,,,3,us-fcc-lms,2026-12-28
+us-823bk,,,,104100,K281DE,138383,US-WA,Aberdeen,tx,46.93,-123.73,0.25,,,,3,us-fcc-lms,2026-12-28
+us-32jkm,,,,104100,KAFE,58886,US-WA,Bellingham,tx,48.68,-122.84,60,,,,3,us-fcc-lms,2026-12-28
+us-ah4g4,,,,104100,K281AD,18515,US-WA,Olympia,tx,47.05,-122.85,0.05,,,,3,us-fcc-lms,2026-12-28
+us-6jff3,,,,104100,K281CQ,3062,US-WA,Seattle,tx,47.54,-122.11,0.099,,,,3,us-fcc-lms,2026-12-28
+us-bh9aq,,,,104100,KXDD,7919,US-WA,Yakima,tx,46.51,-120.40,100,,,,3,us-fcc-lms,2026-12-28
+us-gjv5y,,,,104300,KMNT,162476,US-WA,Chehalis,tx,46.56,-123.06,2.4,,,,3,us-fcc-lms,2026-12-28
+us-ybnzt,,,,104300,KZBE,31661,US-WA,Omak,tx,48.26,-119.53,3.5,,,,3,us-fcc-lms,2026-12-28
+us-yqgk9,,,,104300,KHTR,54722,US-WA,Pullman,tx,46.79,-117.07,24,,,,3,us-fcc-lms,2026-12-28
+us-9ba9f,,,,104300,K282CI,156912,US-WA,Walla Walla,tx,46.07,-118.40,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yxvkb,,,,104500,KJYR-FM4,201748,US-WA,Chewelah,tx,48.26,-117.78,0.021,,,,3,us-fcc-lms,2026-12-28
+us-g4s93,,,,104500,KJYR-FM2,198030,US-WA,Colville,tx,48.51,-117.97,0.038,,,,3,us-fcc-lms,2026-12-28
+us-kwk4t,,,,104500,KLSW,41861,US-WA,Covington,tx,47.54,-122.11,6.7,,,,3,us-fcc-lms,2026-12-28
+us-yxvkb,,,,104500,KJYR,29911,US-WA,Newport,tx,48.39,-117.24,87,,,,3,us-fcc-lms,2026-12-28
+us-yxvkb,,,,104500,KJYR-FM1,159514,US-WA,Spokane,tx,47.70,-117.52,9,,,,3,us-fcc-lms,2026-12-28
+us-krs4d,,,,104500,K283BX,156894,US-WA,Wapato,tx,46.53,-120.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1mw8x,,,,104500,KZJJ,203618,US-WA,West Richland,tx,46.23,-119.32,0.92,,,,3,us-fcc-lms,2026-12-28
+us-qsy3m,,,,104500,KPLP,198745,US-WA,White Salmon,tx,45.52,-121.48,18,,,,3,us-fcc-lms,2026-12-28
+us-w3q3a,,,,104700,K284BL,138227,US-WA,Bellingham,tx,48.78,-122.37,0.012,,,,3,us-fcc-lms,2026-12-28
+us-zkdsf,,,,104700,KTFJ-LP,195933,US-WA,Burlington,tx,48.48,-122.31,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ekyw4,,,,104700,KDUX-FM,52676,US-WA,Hoquiam,tx,46.93,-123.73,0.04,,,,3,us-fcc-lms,2026-12-28
+us-9b5sy,,,,104700,K284BM,38908,US-WA,Longview,tx,46.18,-122.95,0.041,,,,3,us-fcc-lms,2026-12-28
+us-vyv22,,,,104700,K284CG,146604,US-WA,Olympia,tx,47.01,-122.94,0.07,,,,3,us-fcc-lms,2026-12-28
+us-vxt2b,,,,104700,KKRV,28635,US-WA,Wenatchee,tx,47.48,-120.21,6.5,,,,3,us-fcc-lms,2026-12-28
+us-j5g0s,,,,104900,KAPY-LP,196829,US-WA,Duvall,tx,47.76,-121.91,0.09,,,,3,us-fcc-lms,2026-12-28
+us-c1yqe,,,,104900,KTDD,3915,US-WA,Eatonville,tx,46.84,-122.26,17,,,,3,us-fcc-lms,2026-12-28
+us-498b3,,,,104900,K285FN,139179,US-WA,Kennewick,tx,46.10,-119.13,0.25,,,,3,us-fcc-lms,2026-12-28
+us-eh0th,,,,104900,KHUH-LP,195500,US-WA,Seattle,tx,47.61,-122.31,0.015,,,,3,us-fcc-lms,2026-12-28
+us-2b64k,,,,104900,KZEG,191496,US-WA,Sequim,tx,48.13,-123.12,6,,,,3,us-fcc-lms,2026-12-28
+us-tgz9z,,,,104900,KEEH,63876,US-WA,Spokane,tx,47.65,-117.29,10.5,,,,3,us-fcc-lms,2026-12-28
+us-wxxcv,,,,104900,KYXE,183328,US-WA,Union Gap,tx,46.51,-120.40,0.68,,,,3,us-fcc-lms,2026-12-28
+us-yjf02,,,,105100,K286CA,138704,US-WA,East Wenatchee,tx,47.46,-120.36,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1twnm,,,,105300,K287CI,202963,US-WA,Blaine,tx,49.00,-122.65,0.045,,,,3,us-fcc-lms,2026-12-28
+us-313f4,,,,105300,KCMS,14505,US-WA,Edmonds,tx,47.77,-122.35,14,,,,3,us-fcc-lms,2026-12-28
+us-1rf11,,,,105300,KONA-FM,67669,US-WA,Kennewick,tx,46.10,-119.19,100,,,,3,us-fcc-lms,2026-12-28
+us-07rws,,,,105300,K287BV,152552,US-WA,Spokane,tx,47.59,-117.30,0.099,,,,3,us-fcc-lms,2026-12-28
+us-ccdd6,,,,105500,KUKN,38378,US-WA,Longview,tx,46.16,-122.85,0.7,,,,3,us-fcc-lms,2026-12-28
+us-9b5sy,,,,105500,K288GG,51198,US-WA,Mount Vernon,tx,48.59,-122.16,0.043,,,,3,us-fcc-lms,2026-12-28
+us-39c35,,,,105500,KFAC-LP,191843,US-WA,Twisp,tx,48.36,-120.12,0.091,,,,3,us-fcc-lms,2026-12-28
+us-de21q,,,,105700,K289BZ,86946,US-WA,Gig Harbor,tx,47.34,-122.60,0.06,,,,3,us-fcc-lms,2026-12-28
+us-t6hcv,,,,105700,KDIL-LP,192900,US-WA,Kennewick,tx,46.16,-119.15,0.008,,,,3,us-fcc-lms,2026-12-28
+us-233x0,,,,105700,KVRU-LP,192358,US-WA,Seattle,tx,47.57,-122.29,0.1,,,,3,us-fcc-lms,2026-12-28
+us-b3pv4,,,,105700,KZBD,11243,US-WA,Spokane,tx,47.58,-117.30,100,,,,3,us-fcc-lms,2026-12-28
+us-rmqb8,,,,105700,KJET,78160,US-WA,Union,tx,47.32,-123.35,0.51,,,,3,us-fcc-lms,2026-12-28
+us-z4gn6,,,,105700,KRSE,49876,US-WA,Yakima,tx,46.52,-120.34,20,,,,3,us-fcc-lms,2026-12-28
+us-5x52f,,,,105900,KFBW,60640,US-WA,Vancouver,tx,45.45,-122.55,22.5,,,,3,us-fcc-lms,2026-12-28
+us-4vshj,,,,105900,K290CH,142909,US-WA,Wenatchee,tx,47.50,-120.32,0.023,,,,3,us-fcc-lms,2026-12-28
+us-zg1m1,,,,106100,K291CS,200181,US-WA,Ephrata,tx,47.32,-119.57,0.225,,,,3,us-fcc-lms,2026-12-28
+us-rmqb8,,,,106100,K291BY,138899,US-WA,Raymond,tx,46.70,-123.77,0.013,,,,3,us-fcc-lms,2026-12-28
+us-zq9q1,,,,106100,K291BS,139173,US-WA,Richland,tx,46.24,-119.32,0.25,,,,3,us-fcc-lms,2026-12-28
+us-91akg,,,,106100,K291CO,142904,US-WA,Spokane,tx,47.62,-117.37,0.155,,,,3,us-fcc-lms,2026-12-28
+us-xv0xx,,,,106100,KBKS-FM,27020,US-WA,Tacoma,tx,47.50,-121.97,73,,,,3,us-fcc-lms,2026-12-28
+us-nzcnx,,,,106100,K291BV,156949,US-WA,Wapato,tx,46.53,-120.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gs0dr,,,,106300,K292HN,140751,US-WA,Centralia,tx,46.73,-123.03,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jhbfy,,,,106300,KCSY,41319,US-WA,Twisp,tx,48.32,-120.11,0.22,,,,3,us-fcc-lms,2026-12-28
+us-st1y2,,,,106500,KLSN,31495,US-WA,Dishman,tx,47.69,-117.34,2.25,,,,3,us-fcc-lms,2026-12-28
+us-m5qaq,,,,106500,K293AY,155196,US-WA,Enumclaw,tx,47.22,-121.84,0.01,,,,3,us-fcc-lms,2026-12-28
+us-q49wz,,,,106500,KWPZ,14506,US-WA,Lynden,tx,49.00,-122.65,8.2,,,,3,us-fcc-lms,2026-12-28
+us-dg7w1,,,,106500,K293DE,146938,US-WA,Olympia,tx,46.97,-123.14,0.01,,,,3,us-fcc-lms,2026-12-28
+us-d4wng,,,,106500,KLMN,198714,US-WA,Raymond,tx,46.70,-123.77,0.3,,,,3,us-fcc-lms,2026-12-28
+us-tz6e4,,,,106500,KEGX,53140,US-WA,Richland,tx,46.10,-119.13,100,,,,3,us-fcc-lms,2026-12-28
+us-0kck6,,,,106500,KQWZ-LP,195455,US-WA,Seatac,tx,47.39,-122.30,0.02,,,,3,us-fcc-lms,2026-12-28
+us-xr0ha,,,,106700,KKWN,5285,US-WA,Cashmere,tx,47.51,-120.52,6,,,,3,us-fcc-lms,2026-12-28
+us-ffjx2,,,,106700,KTYG-LP,196632,US-WA,Centralia,tx,46.74,-122.98,0.1,,,,3,us-fcc-lms,2026-12-28
+us-40hdz,,,,106900,KRWM,53870,US-WA,Bremerton,tx,47.62,-122.31,49,,,,3,us-fcc-lms,2026-12-28
+us-temd9,,,,106900,K295AV,155141,US-WA,Kennewick,tx,46.10,-119.13,0.136,,,,3,us-fcc-lms,2026-12-28
+us-25r15,,,,106900,K295AU,156740,US-WA,Moses Lake,tx,47.09,-119.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z9ebd,,,,106900,K295BT,156903,US-WA,Wapato,tx,46.53,-120.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-y11hd,,,,107100,K296ET,87714,US-WA,Bridgeport,tx,48.05,-119.71,0.002,,,,3,us-fcc-lms,2026-12-28
+us-pxv12,,,,107100,KRQT,2813,US-WA,Castle Rock,tx,46.34,-123.10,0.8,,,,3,us-fcc-lms,2026-12-28
+us-8zne0,,,,107100,KBNW-FM,3922,US-WA,Deer Park,tx,47.70,-117.41,0.2,,,,3,us-fcc-lms,2026-12-28
+us-pxv12,,,,107100,KRQT-FM1,92469,US-WA,Longview,tx,46.13,-122.94,2,,,,3,us-fcc-lms,2026-12-28
+us-8zne0,,,,107100,KBNW-FM1,190691,US-WA,Spokane,tx,47.70,-117.52,5,,,,3,us-fcc-lms,2026-12-28
+us-0bmrs,,,,107100,KVSG-LP,193077,US-WA,Twisp,tx,48.36,-120.12,0.1,,,,3,us-fcc-lms,2026-12-28
+us-md46y,,,,107300,K297BZ,202217,US-WA,Asotin,tx,46.46,-117.10,0.099,,,,3,us-fcc-lms,2026-12-28
+us-tfv06,,,,107300,KANY,166011,US-WA,Cosmopolis,tx,46.95,-123.83,4.1,,,,3,us-fcc-lms,2026-12-28
+us-x4672,,,,107300,KWJZ-LP,134276,US-WA,High Rock,tx,47.91,-122.04,0.1,,,,3,us-fcc-lms,2026-12-28
+us-qk81w,,,,107300,K297BE,156733,US-WA,Kennewick,tx,46.16,-119.15,0.05,,,,3,us-fcc-lms,2026-12-28
+us-4prty,,,,107300,K297CA,202136,US-WA,Lakewood,tx,47.15,-122.41,0.195,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,107300,K297BH,91872,US-WA,Mount Vernon,tx,48.37,-122.27,0.011,,,,3,us-fcc-lms,2026-12-28
+us-nwg6v,,,,107300,K297BK,140308,US-WA,Olympia,tx,47.01,-122.92,0.013,,,,3,us-fcc-lms,2026-12-28
+us-w2rhg,,,,107300,KBFG-LP,193253,US-WA,Seattle,tx,47.67,-122.36,0.009,,,,3,us-fcc-lms,2026-12-28
+us-k582v,,,,107300,KTNH-LP,197231,US-WA,Walla Walla,tx,46.02,-118.36,0.1,,,,3,us-fcc-lms,2026-12-28
+us-g07cj,,,,107300,KFFM,49723,US-WA,Yakima,tx,46.64,-120.40,100,,,,3,us-fcc-lms,2026-12-28
+us-xgb0x,,,,107500,KOUG-LP,192858,US-WA,Pullman,tx,46.72,-117.11,0.071,,,,3,us-fcc-lms,2026-12-28
+us-ay381,,,,107500,K298BR,157026,US-WA,Wenatchee,tx,47.38,-120.29,0.023,,,,3,us-fcc-lms,2026-12-28
+us-4vp20,,,,107700,K299AY,155369,US-WA,Brewster,tx,48.01,-119.99,0.01,,,,3,us-fcc-lms,2026-12-28
+us-cq67y,,,,107700,K299CC,52277,US-WA,Moses Lake,tx,47.10,-119.29,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3zxbb,,,,107700,KNDD,34530,US-WA,Seattle,tx,47.54,-122.11,68,,,,3,us-fcc-lms,2026-12-28
+us-xav3e,,,,107900,KAHS-LP,134347,US-WA,Aberdeen,tx,46.98,-123.82,0.1,,,,3,us-fcc-lms,2026-12-28
+us-h2wqr,,,,107900,K300EB,202510,US-WA,Centralia,tx,46.56,-123.06,0.155,,,,3,us-fcc-lms,2026-12-28
+us-scecr,,,,107900,KEBG-LP,787957,US-WA,Ellensburg,tx,46.98,-120.54,0.1,,,,3,us-fcc-lms,2026-12-28
+us-nmsxn,,,,107900,KMBI-FM,66099,US-WA,Spokane,tx,47.57,-117.08,64,,,,3,us-fcc-lms,2026-12-28
+us-de4zs,,,,107900,K300AP,142749,US-WA,Sunnyside,tx,46.31,-120.08,0.05,,,,3,us-fcc-lms,2026-12-28
+us-akcyc,,,,107900,KJHS-LP,192469,US-WA,Wenatchee,tx,47.38,-120.29,0.1,,,,3,us-fcc-lms,2026-12-28
+us-recyn,,,,107900,KYRF-LP,195641,US-WA,Yakima,tx,46.59,-120.49,0.1,,,,3,us-fcc-lms,2026-12-28

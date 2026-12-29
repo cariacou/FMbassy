@@ -1,0 +1,21 @@
+code: AT
+name: Austria
+rds: yes
+fm_total: 1776
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://data.rtr.at/api/v1/tables/MedienFrequenzbuch.csv
+fm_total_note: FM entries of the regulator's frequency book, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 50
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2026-12-28
+fm_basis: Every FM transmitter of RTR's Medien-Frequenzbuch, with its PI
+am_level: complete
+am_as_of: 2026-12-28
+am_basis: RTR's Medien-Frequenzbuch
+dab_level: none
+notes: RTR writes a PI whose area digit varies as A4v3FF; both codes (A4FF and A3FF) are listed, as the broadcasters register them at RadioDNS. Its DAB multiplexes have programme names but no service ids, so DAB is empty.

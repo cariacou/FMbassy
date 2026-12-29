@@ -1,0 +1,485 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+us-exnte,,,,88100,W201CN,93681,US-VA,Afton,tx,38.07,-78.80,0.125,,,,3,us-fcc-lms,2026-12-28
+us-8yw3n,,,,88100,W201AJ,2480,US-VA,Big Stone Gap,tx,36.84,-82.74,0.09,,,,3,us-fcc-lms,2026-12-28
+us-5h59y,,,,88100,WPRZ-FM,121978,US-VA,Brandy Station,tx,38.51,-78.06,10,,,,3,us-fcc-lms,2026-12-28
+us-jb9dt,,,,88100,W201AI,2472,US-VA,Coeburn,tx,36.94,-82.51,0.09,,,,3,us-fcc-lms,2026-12-28
+us-kvrdc,,,,88100,WWER,173456,US-VA,Colonial Beach,tx,38.26,-77.00,0.1,,,,3,us-fcc-lms,2026-12-28
+us-hvg4v,,,,88100,WHRL,175907,US-VA,Emporia,tx,36.68,-77.56,4.2,,,,3,us-fcc-lms,2026-12-28
+us-zh44c,,,,88100,WNBV,173198,US-VA,Grundy,tx,37.29,-82.09,0.1,,,,3,us-fcc-lms,2026-12-28
+us-degge,,,,88100,WHOV,25952,US-VA,Hampton,tx,37.02,-76.33,1,,,,3,us-fcc-lms,2026-12-28
+us-ewedc,,,,88100,WRIH,87808,US-VA,Richmond,tx,37.72,-77.36,5,,,,3,us-fcc-lms,2026-12-28
+us-1gvjz,,,,88300,WOTC,69673,US-VA,Edinburg,tx,38.80,-78.69,1,,,,3,us-fcc-lms,2026-12-28
+us-yjhfr,,,,88300,WRVL,37249,US-VA,Lynchburg,tx,37.20,-79.35,34,,,,3,us-fcc-lms,2026-12-28
+us-5hhxp,,,,88300,WQIQ,172441,US-VA,Spotsylvania,tx,38.13,-77.72,3.5,,,,3,us-fcc-lms,2026-12-28
+us-vms4c,,,,88300,WHCD,768654,US-VA,Wytheville,tx,36.95,-81.10,0.15,,,,3,us-fcc-lms,2026-12-28
+us-gnr7n,,,,88500,WVTW,63547,US-VA,Charlottesville,tx,37.98,-78.48,1,,,,3,us-fcc-lms,2026-12-28
+us-geyzp,,,,88500,WHRG,173962,US-VA,Gloucester Point,tx,37.44,-76.33,9.6,,,,3,us-fcc-lms,2026-12-28
+us-hv3dp,,,,88500,W203CB,54972,US-VA,Richmond,tx,37.51,-77.60,0.17,,,,3,us-fcc-lms,2026-12-28
+us-drd2e,,,,88500,WJLZ,69636,US-VA,Virginia Beach,tx,36.84,-76.09,4.3,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88700,W204BH,92374,US-VA,Boones Mill,tx,37.12,-80.02,0.01,,,,3,us-fcc-lms,2026-12-28
+us-y7chc,,,,88700,WFOS,10757,US-VA,Chesapeake,tx,36.72,-76.30,15.5,,,,3,us-fcc-lms,2026-12-28
+us-vxv9n,,,,88700,WGFW,174083,US-VA,Drakes Branch,tx,37.14,-78.55,50,,,,3,us-fcc-lms,2026-12-28
+us-26qwd,,,,88700,W204CH,5103,US-VA,Fredericksburg,tx,38.28,-77.49,0.027,,,,3,us-fcc-lms,2026-12-28
+us-g0pg8,,,,88700,WXJM,4247,US-VA,Harrisonburg,tx,38.44,-78.87,0.39,,,,3,us-fcc-lms,2026-12-28
+us-0558x,,,,88700,WIQR,173897,US-VA,Lexington,tx,37.89,-79.30,3.9,,,,3,us-fcc-lms,2026-12-28
+us-4yva2,,,,88900,WMVA,768791,US-VA,Painter,tx,37.71,-75.69,3.9,,,,3,us-fcc-lms,2026-12-28
+us-ssw0z,,,,88900,WCVE-FM,10016,US-VA,Richmond,tx,37.51,-77.60,10,,,,3,us-fcc-lms,2026-12-28
+us-wb981,,,,89100,WHAR,90265,US-VA,Cheriton,tx,37.18,-75.96,20,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89100,W218CV,93601,US-VA,Fredericksburg,tx,38.27,-77.50,0.019,,,,3,us-fcc-lms,2026-12-28
+us-h9346,,,,89100,WCNV,90292,US-VA,Heathsville,tx,37.91,-76.49,3.8,,,,3,us-fcc-lms,2026-12-28
+us-pqmgy,,,,89100,WRLP,172446,US-VA,Orange,tx,38.25,-78.12,0.1,,,,3,us-fcc-lms,2026-12-28
+us-mtxtw,,,,89100,WVTF,70338,US-VA,Roanoke,tx,37.20,-80.15,98,,,,3,us-fcc-lms,2026-12-28
+us-m6qwy,,,,89300,WVTU,70344,US-VA,Charlottesville,tx,38.07,-78.80,0.195,,,,3,us-fcc-lms,2026-12-28
+us-6mbsc,,,,89300,WPZR,88666,US-VA,Emporia,tx,36.90,-77.80,10.5,,,,3,us-fcc-lms,2026-12-28
+us-9whre,,,,89500,W208BN,5126,US-VA,Christiansburg,tx,37.19,-80.46,0.01,,,,3,us-fcc-lms,2026-12-28
+us-7b1gq,,,,89500,WARS,767599,US-VA,Farmville,tx,37.36,-78.37,25,,,,3,us-fcc-lms,2026-12-28
+us-1sstz,,,,89500,W208AP,84544,US-VA,Lynchburg,tx,37.36,-79.16,0.01,,,,3,us-fcc-lms,2026-12-28
+us-tgprs,,,,89500,WHRV,25933,US-VA,Norfolk,tx,36.81,-76.50,34,,,,3,us-fcc-lms,2026-12-28
+us-05xew,,,,89500,W208BX,70342,US-VA,"Roanoke, Etc.",tx,37.23,-80.05,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4az8e,,,,89500,WLJV,90679,US-VA,Spotsylvania,tx,38.25,-77.51,6.6,,,,3,us-fcc-lms,2026-12-28
+us-4j5kq,,,,89700,WRIQ,82970,US-VA,Charles City,tx,37.53,-77.38,27,,,,3,us-fcc-lms,2026-12-28
+us-f8zef,,,,89700,W209AA,70343,US-VA,Charlottesville,tx,37.98,-78.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pq3cf,,,,89700,WVLS,52866,US-VA,Monterey,tx,38.34,-79.60,0.36,,,,3,us-fcc-lms,2026-12-28
+us-xmjkq,,,,89700,WHFW,176296,US-VA,Winchester,tx,39.16,-78.11,0.185,,,,3,us-fcc-lms,2026-12-28
+us-v62g1,,,,89700,W209BY,155019,US-VA,Woodbridge,tx,38.66,-77.29,0.008,,,,3,us-fcc-lms,2026-12-28
+us-5ywat,,,,89900,WPIR,53095,US-VA,Culpeper,tx,38.68,-77.79,41,,,,3,us-fcc-lms,2026-12-28
+us-1sstz,,,,89900,WWVT-FM,21417,US-VA,Ferrum,tx,36.91,-79.95,1.1,,,,3,us-fcc-lms,2026-12-28
+us-tk4e7,,,,89900,WHRJ,173971,US-VA,Gloucester Courthous,tx,37.41,-76.55,0.75,,,,3,us-fcc-lms,2026-12-28
+us-6b6fq,,,,89900,WMRL,30177,US-VA,Lexington,tx,37.79,-79.43,0.1,,,,3,us-fcc-lms,2026-12-28
+us-5ya4a,,,,89900,WVRU-FM,54450,US-VA,Radford,tx,37.14,-80.55,0.5,,,,3,us-fcc-lms,2026-12-28
+us-c98vh,,,,89900,WNRS-FM,74157,US-VA,Sweet Briar,tx,37.53,-79.09,1.1,,,,3,us-fcc-lms,2026-12-28
+us-0dbfd,,,,89900,WXTR,175739,US-VA,Tappahannock,tx,37.87,-76.73,2.8,,,,3,us-fcc-lms,2026-12-28
+us-wk8cp,,,,90100,W211BF,92702,US-VA,Big Stone Gap,tx,36.84,-82.74,0.008,,,,3,us-fcc-lms,2026-12-28
+us-8ekww,,,,90100,WMVE,90273,US-VA,Chase City,tx,36.77,-78.34,8,,,,3,us-fcc-lms,2026-12-28
+us-gnt48,,,,90100,WARV-FM,176832,US-VA,Colonial Heights,tx,37.25,-77.31,0.56,,,,3,us-fcc-lms,2026-12-28
+us-ht07x,,,,90100,WVRS,122630,US-VA,Gore,tx,39.18,-78.39,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1sstz,,,,90100,W211BE,92700,US-VA,Lebanon,tx,36.82,-82.08,0.0085,,,,3,us-fcc-lms,2026-12-28
+us-hk7fm,,,,90100,WHRX,91505,US-VA,Nassawadox,tx,37.68,-75.73,46,,,,3,us-fcc-lms,2026-12-28
+us-kgghh,,,,90100,WDCE,69312,US-VA,Richmond,tx,37.57,-77.54,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1jmje,,,,90100,WPVA,53099,US-VA,Waynesboro,tx,38.01,-78.89,1.85,,,,3,us-fcc-lms,2026-12-28
+us-n4rwc,,,,90300,W212BP,121853,US-VA,Clintwood,tx,37.15,-82.45,0.001,,,,3,us-fcc-lms,2026-12-28
+us-m2dba,,,,90300,WXDM,171272,US-VA,Front Royal,tx,38.95,-78.15,0.19,,,,3,us-fcc-lms,2026-12-28
+us-4r598,,,,90300,WOKG,87377,US-VA,Galax,tx,36.66,-80.91,2.7,,,,3,us-fcc-lms,2026-12-28
+us-0kgjn,,,,90300,WHRO-FM,25940,US-VA,Norfolk,tx,36.81,-76.50,26.5,,,,3,us-fcc-lms,2026-12-28
+us-ce9da,,,,90300,WRXT,70358,US-VA,Roanoke,tx,37.39,-79.67,5.5,,,,3,us-fcc-lms,2026-12-28
+us-v62g1,,,,90500,WPER,18852,US-VA,Fredericksburg,tx,37.97,-77.37,47,,,,3,us-fcc-lms,2026-12-28
+us-5fs8z,,,,90500,WPIM,40508,US-VA,Martinsville,tx,36.70,-79.83,4,,,,3,us-fcc-lms,2026-12-28
+us-09t34,,,,90500,WISE-FM,85287,US-VA,Wise,tx,36.96,-82.52,0.22,,,,3,us-fcc-lms,2026-12-28
+us-hpg4r,,,,90700,WUVT-FM,70278,US-VA,Blacksburg,tx,37.19,-80.48,6.5,,,,3,us-fcc-lms,2026-12-28
+us-cepms,,,,90700,WZLV,85511,US-VA,Cape Charles,tx,37.18,-75.96,47,,,,3,us-fcc-lms,2026-12-28
+us-67v0j,,,,90700,WEHC,19527,US-VA,Emory,tx,36.77,-81.84,8.7,,,,3,us-fcc-lms,2026-12-28
+us-4msnf,,,,90700,WMRA,65447,US-VA,Harrisonburg,tx,38.56,-78.95,10.5,,,,3,us-fcc-lms,2026-12-28
+us-8n18q,,,,90900,WLNV,767735,US-VA,Appomattox,tx,37.37,-78.83,0.2,,,,3,us-fcc-lms,2026-12-28
+us-fkcba,,,,90900,WVRI,177072,US-VA,Clifton Forge,tx,37.90,-79.87,1,,,,3,us-fcc-lms,2026-12-28
+us-d988h,,,,90900,WFIJ,768519,US-VA,Rocky Mount,tx,36.95,-79.88,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1sstz,,,,90900,W215BJ,122133,US-VA,St. Paul,tx,36.89,-82.30,0.001,,,,3,us-fcc-lms,2026-12-28
+us-7t52q,,,,90900,WDLK,768387,US-VA,Woodlake,tx,37.50,-77.70,0.032,,,,3,us-fcc-lms,2026-12-28
+us-g7249,,,,91100,WTJU,69145,US-VA,Charlottesville,tx,37.98,-78.48,1.5,,,,3,us-fcc-lms,2026-12-28
+us-6n0d4,,,,91100,WOKD-FM,82092,US-VA,Danville,tx,36.74,-79.39,18,,,,3,us-fcc-lms,2026-12-28
+us-xkvrj,,,,91100,W216BO,92652,US-VA,Hansonville,tx,36.83,-82.06,0.01,,,,3,us-fcc-lms,2026-12-28
+us-qvqj7,,,,91100,WHCE,26916,US-VA,Highland Springs,tx,37.54,-77.32,3,,,,3,us-fcc-lms,2026-12-28
+us-fm7v9,,,,91100,WNSB,49021,US-VA,Norfolk,tx,36.78,-76.39,8.1,,,,3,us-fcc-lms,2026-12-28
+us-4x642,,,,91100,WTRM,67125,US-VA,Winchester,tx,39.18,-78.39,0.075,,,,3,us-fcc-lms,2026-12-28
+us-n5862,,,,91300,WARN,79157,US-VA,Culpeper,tx,38.74,-77.84,13.5,,,,3,us-fcc-lms,2026-12-28
+us-3d78p,,,,91300,WMLU,4311,US-VA,Farmville,tx,37.30,-78.39,0.5,,,,3,us-fcc-lms,2026-12-28
+us-fywrn,,,,91300,WVST-FM,70337,US-VA,Petersburg,tx,37.24,-77.41,2.2,,,,3,us-fcc-lms,2026-12-28
+us-xwnne,,,,91300,W217BF,121793,US-VA,Pound,tx,37.17,-82.62,0.001,,,,3,us-fcc-lms,2026-12-28
+us-603as,,,,91300,WPAR,53097,US-VA,Salem,tx,37.37,-79.93,3.3,,,,3,us-fcc-lms,2026-12-28
+us-9whre,,,,91500,W218CQ,92138,US-VA,Accomac,tx,37.72,-75.68,0.08,,,,3,us-fcc-lms,2026-12-28
+us-hajxv,,,,91500,WPIN-FM,53090,US-VA,Dublin,tx,37.02,-80.75,0.085,,,,3,us-fcc-lms,2026-12-28
+us-w3rz0,,,,91500,WLUR,70943,US-VA,Lexington,tx,37.80,-79.45,0.175,,,,3,us-fcc-lms,2026-12-28
+us-nae8x,,,,91500,WYCS,66672,US-VA,Yorktown,tx,37.21,-76.54,50,,,,3,us-fcc-lms,2026-12-28
+us-2vf89,,,,91700,WEMC,4308,US-VA,Harrisonburg,tx,38.47,-78.88,4.6,,,,3,us-fcc-lms,2026-12-28
+us-ya70d,,,,91700,W219CJ,92894,US-VA,Norton,tx,36.94,-82.63,0.05,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91700,W219CX,94033,US-VA,Richmond,tx,37.57,-77.48,0.01,,,,3,us-fcc-lms,2026-12-28
+us-pm065,,,,91700,WEQP,81316,US-VA,Rustburg,tx,37.29,-79.09,1.15,,,,3,us-fcc-lms,2026-12-28
+us-8mbdx,,,,91700,WWSD,766728,US-VA,Spotsylvania,tx,38.19,-77.69,5.5,,,,3,us-fcc-lms,2026-12-28
+us-rv52e,,,,91900,WNRN-FM,8710,US-VA,Charlottesville,tx,37.98,-78.48,0.56,,,,3,us-fcc-lms,2026-12-28
+us-yadec,,,,91900,WHRE,173972,US-VA,Eastville,tx,37.36,-75.94,4.4,,,,3,us-fcc-lms,2026-12-28
+us-7eehs,,,,91900,WVTR,70340,US-VA,Marion,tx,36.75,-81.30,4.5,,,,3,us-fcc-lms,2026-12-28
+us-6d2d0,,,,91900,W220BD,21086,US-VA,Roanoke,tx,37.19,-80.17,0.01,,,,3,us-fcc-lms,2026-12-28
+us-15fv8,,,,92100,WDIC-FM,16905,US-VA,Clinchco,tx,37.15,-82.39,2.5,,,,3,us-fcc-lms,2026-12-28
+us-x92kp,,,,92100,W221EQ,202519,US-VA,Front Royal,tx,38.96,-78.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rrnkj,,,,92100,W221CF,151081,US-VA,Harrisonburg,tx,38.45,-78.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7ad8n,,,,92100,WCDX,60473,US-VA,Mechanicsville,tx,37.71,-77.51,4.5,,,,3,us-fcc-lms,2026-12-28
+us-mey4k,,,,92300,WXRK-LP,192547,US-VA,Charlottesville,tx,38.08,-78.47,0.021,,,,3,us-fcc-lms,2026-12-28
+us-hvzzm,,,,92300,WTYD,86175,US-VA,Deltaville,tx,37.49,-76.44,2.4,,,,3,us-fcc-lms,2026-12-28
+us-0fmcy,,,,92300,WXLK,9692,US-VA,Roanoke,tx,37.20,-80.15,100,,,,3,us-fcc-lms,2026-12-28
+us-mwkb0,,,,92500,W223AA,69690,US-VA,Big Stone Gap,tx,36.91,-82.89,0.25,,,,3,us-fcc-lms,2026-12-28
+us-wzrr4,,,,92500,W223DE,201082,US-VA,Marion,tx,36.86,-81.50,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6m7mn,,,,92500,W223CT,156388,US-VA,Norfolk,tx,36.81,-76.28,0.21,,,,3,us-fcc-lms,2026-12-28
+us-3wzv0,,,,92500,W223AZ,157136,US-VA,Richmond,tx,37.61,-77.52,0.22,,,,3,us-fcc-lms,2026-12-28
+us-6e23p,,,,92500,WAIW,41810,US-VA,Winchester,tx,38.96,-78.02,22,,,,3,us-fcc-lms,2026-12-28
+us-24n37,,,,92700,W224DB,139541,US-VA,Blackstone,tx,37.05,-78.02,0.23,,,,3,us-fcc-lms,2026-12-28
+us-svxh1,,,,92700,WCVL-FM,74161,US-VA,Charlottesville,tx,37.99,-78.48,0.61,,,,3,us-fcc-lms,2026-12-28
+us-4x7fw,,,,92700,W224EB,202858,US-VA,Chester,tx,37.38,-77.43,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dhz6a,,,,92700,W224AF,5117,US-VA,Danville,tx,36.65,-79.50,0.023,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,92700,W224BS,140013,US-VA,Roanoke,tx,37.31,-80.16,0.01,,,,3,us-fcc-lms,2026-12-28
+us-p2vd5,,,,92700,W224DV,201341,US-VA,Stuart,tx,36.62,-80.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7pd33,,,,92700,WSWE-LP,192461,US-VA,Sweet Briar,tx,37.56,-79.08,0.1,,,,3,us-fcc-lms,2026-12-28
+us-dhz6a,,,,92700,W224AE,5107,US-VA,Wytheville,tx,36.91,-81.07,0.01,,,,3,us-fcc-lms,2026-12-28
+us-w4tvc,,,,92900,W225CN,142765,US-VA,Centreville,tx,38.85,-77.37,0.025,,,,3,us-fcc-lms,2026-12-28
+us-kt631,,,,92900,WVHL,76337,US-VA,Farmville,tx,37.30,-78.40,6,,,,3,us-fcc-lms,2026-12-28
+us-bs6vp,,,,92900,W225CU,200958,US-VA,Highland Springs,tx,37.71,-77.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1m80b,,,,92900,WTWV-FM,64000,US-VA,Suffolk,tx,36.88,-76.39,13.6,,,,3,us-fcc-lms,2026-12-28
+us-wqa8g,,,,93100,W226AT,140350,US-VA,Christiansburg,tx,37.19,-80.46,0.01,,,,3,us-fcc-lms,2026-12-28
+us-v2pss,,,,93100,WWLB,76313,US-VA,Ettrick,tx,37.27,-77.57,5.2,,,,3,us-fcc-lms,2026-12-28
+us-jxbey,,,,93100,WSVO,11665,US-VA,Staunton,tx,38.17,-79.07,3.9,,,,3,us-fcc-lms,2026-12-28
+us-1s5fd,,,,93100,W226CN,200318,US-VA,Vinton,tx,37.25,-80.08,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zw606,,,,93300,W227DT,200277,US-VA,Bristol,tx,36.63,-82.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1qpn8,,,,93300,WFLS-FM,65641,US-VA,Fredericksburg,tx,38.31,-77.44,50,,,,3,us-fcc-lms,2026-12-28
+us-7ehgn,,,,93300,W227BR,143849,US-VA,Portsmouth,tx,36.81,-76.28,0.25,,,,3,us-fcc-lms,2026-12-28
+us-awszm,,,,93300,W227DS,201231,US-VA,Rural Retreat,tx,36.91,-81.07,0.13,,,,3,us-fcc-lms,2026-12-28
+us-tnqd4,,,,93300,W227BG,152090,US-VA,Timberlake,tx,37.43,-79.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3r3s2,,,,93500,WAXM,69689,US-VA,Big Stone Gap,tx,36.89,-82.86,2.45,,,,3,us-fcc-lms,2026-12-28
+us-acxgk,,,,93500,WBBC-FM,16583,US-VA,Blackstone,tx,37.05,-78.02,17.5,,,,3,us-fcc-lms,2026-12-28
+us-5ywat,,,,93500,W228BA,18877,US-VA,Leesburg,tx,39.08,-77.86,0.01,,,,3,us-fcc-lms,2026-12-28
+us-f60p8,,,,93500,WJJS,73956,US-VA,Salem,tx,37.28,-79.99,5.8,,,,3,us-fcc-lms,2026-12-28
+us-q37m8,,,,93500,WCCA-LP,126026,US-VA,Scottsville,tx,37.84,-78.52,0.1,,,,3,us-fcc-lms,2026-12-28
+us-zvsnx,,,,93500,W228DX,201068,US-VA,Williamsburg,tx,37.28,-76.80,0.18,,,,3,us-fcc-lms,2026-12-28
+us-frkwa,,,,93700,WNOB,73184,US-VA,Chesapeake,tx,36.55,-76.19,1.8,,,,3,us-fcc-lms,2026-12-28
+us-kqcc8,,,,93700,WKHF,183352,US-VA,Lynchburg,tx,37.36,-79.16,1.75,,,,3,us-fcc-lms,2026-12-28
+us-1hdpp,,,,93700,WCFC-LP,126464,US-VA,Richmond,tx,37.56,-77.45,0.072,,,,3,us-fcc-lms,2026-12-28
+us-k1ewy,,,,93700,WAZR,57910,US-VA,Woodstock,tx,38.84,-78.56,15.5,,,,3,us-fcc-lms,2026-12-28
+us-mtxtw,,,,93900,W230BD,157729,US-VA,Lovingston,tx,37.80,-78.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-s9qkg,,,,93900,WMEV-FM,63711,US-VA,Marion,tx,36.90,-81.54,100,,,,3,us-fcc-lms,2026-12-28
+us-8y2m1,,,,93900,WRWK-LP,197068,US-VA,Midlothian,tx,37.50,-77.61,0.027,,,,3,us-fcc-lms,2026-12-28
+us-kb3cx,,,,93900,W230CH,139559,US-VA,Roanoke,tx,37.25,-80.08,0.25,,,,3,us-fcc-lms,2026-12-28
+us-j3wex,,,,94100,W231AD,11670,US-VA,Charlottesville,tx,37.98,-78.48,0.15,,,,3,us-fcc-lms,2026-12-28
+us-j0s2m,,,,94100,W231BJ,142770,US-VA,Fredericksburg,tx,38.27,-77.50,0.01,,,,3,us-fcc-lms,2026-12-28
+us-6pzc7,,,,94100,W231CE,81119,US-VA,Lynchburg,tx,37.42,-79.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4t6g9,,,,94100,WJHH-LP,195060,US-VA,Rice,tx,37.23,-78.30,0.091,,,,3,us-fcc-lms,2026-12-28
+us-ss2w6,,,,94100,W231DP,201399,US-VA,Richmond,tx,37.54,-77.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qms3z,,,,94100,WVSP-FM,19836,US-VA,Yorktown,tx,37.49,-76.44,40,,,,3,us-fcc-lms,2026-12-28
+us-cv2fs,,,,94300,WLZV,16819,US-VA,Buckland,tx,38.74,-77.83,2,,,,3,us-fcc-lms,2026-12-28
+us-y29fc,,,,94300,W232CS,140353,US-VA,Christiansburg,tx,37.19,-80.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7cybr,,,,94300,WTON-FM,50078,US-VA,Staunton,tx,38.17,-79.31,0.34,,,,3,us-fcc-lms,2026-12-28
+us-hpek8,,,,94500,WRMV-LP,126573,US-VA,Madison Heights,tx,37.42,-79.12,0.1,,,,3,us-fcc-lms,2026-12-28
+us-w170f,,,,94500,WRVQ,11963,US-VA,Richmond,tx,37.40,-77.32,21,,,,3,us-fcc-lms,2026-12-28
+us-yr5rt,,,,94500,W233CK,144940,US-VA,Troutville,tx,37.43,-79.87,0.2,,,,3,us-fcc-lms,2026-12-28
+us-4msnf,,,,94500,W233AA,6129,US-VA,Winchester,tx,39.19,-78.17,0.045,,,,3,us-fcc-lms,2026-12-28
+us-47fhd,,,,94700,W234AH,82407,US-VA,Harrisonburg,tx,38.45,-78.73,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rv52e,,,,94700,W234BA,157863,US-VA,Lovingston,tx,37.80,-78.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-twkcg,,,,94700,W234CT,142574,US-VA,Marion,tx,36.90,-81.54,0.099,,,,3,us-fcc-lms,2026-12-28
+us-mbcb3,,,,94900,W235BT,153337,US-VA,Fredericksburg,tx,38.31,-77.48,0.08,,,,3,us-fcc-lms,2026-12-28
+us-sp9gv,,,,94900,W235AI,150414,US-VA,Richmond,tx,37.61,-77.52,0.22,,,,3,us-fcc-lms,2026-12-28
+us-bv9vp,,,,94900,WSLC-FM,30156,US-VA,Roanoke,tx,37.20,-80.15,100,,,,3,us-fcc-lms,2026-12-28
+us-82kgd,,,,94900,WPTE,64004,US-VA,Virginia Beach,tx,36.85,-76.16,1.75,,,,3,us-fcc-lms,2026-12-28
+us-m56vm,,,,94900,WUDS-LP,193540,US-VA,Woodstock,tx,38.88,-78.51,0.1,,,,3,us-fcc-lms,2026-12-28
+us-b6qs2,,,,95100,W236DQ,200430,US-VA,Cedar Bluff,tx,37.19,-81.78,0.188,,,,3,us-fcc-lms,2026-12-28
+us-b2qee,,,,95100,WQMZ,10653,US-VA,Charlottesville,tx,38.05,-78.47,4.2,,,,3,us-fcc-lms,2026-12-28
+us-9xkca,,,,95300,WKHK,319,US-VA,Colonial Heights,tx,37.44,-77.43,17.5,,,,3,us-fcc-lms,2026-12-28
+us-pev4s,,,,95300,W237CA,139551,US-VA,Culpeper,tx,38.48,-77.99,0.178,,,,3,us-fcc-lms,2026-12-28
+us-fj8d2,,,,95300,WZRV,63529,US-VA,Front Royal,tx,38.97,-78.20,6,,,,3,us-fcc-lms,2026-12-28
+us-7cybr,,,,95300,W237DF,147184,US-VA,Lexington,tx,37.79,-79.49,0.01,,,,3,us-fcc-lms,2026-12-28
+us-9bwhn,,,,95300,W237FN,201306,US-VA,Lynchburg,tx,37.47,-79.38,0.135,,,,3,us-fcc-lms,2026-12-28
+us-f22p4,,,,95300,W237FM,201268,US-VA,Portsmouth,tx,36.81,-76.28,0.099,,,,3,us-fcc-lms,2026-12-28
+us-6taq2,,,,95300,WXBX,27189,US-VA,Rural Retreat,tx,36.92,-81.24,6,,,,3,us-fcc-lms,2026-12-28
+us-w0jk5,,,,95300,WHLF,31178,US-VA,South Boston,tx,36.71,-78.92,6,,,,3,us-fcc-lms,2026-12-28
+us-m6qwy,,,,95500,W238BN,156071,US-VA,Blacksburg,tx,37.19,-80.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-np5j6,,,,95500,WBOP,68304,US-VA,Buffalo Gap,tx,38.18,-79.23,6,,,,3,us-fcc-lms,2026-12-28
+us-0g4hf,,,,95500,W238DB,200906,US-VA,Tazewell,tx,37.13,-81.56,0.25,,,,3,us-fcc-lms,2026-12-28
+us-af7ex,,,,95700,WFLO-FM,12320,US-VA,Farmville,tx,37.33,-78.39,50,,,,3,us-fcc-lms,2026-12-28
+us-13bjz,,,,95700,WROF-LP,197268,US-VA,Floyd,tx,36.93,-80.42,0.002,,,,3,us-fcc-lms,2026-12-28
+us-8a5k2,,,,95700,WVKL,4672,US-VA,Norfolk,tx,36.85,-76.16,1.75,,,,3,us-fcc-lms,2026-12-28
+us-ppzfk,,,,95700,WROE-LP,192071,US-VA,Roanoke,tx,37.26,-79.99,0.1,,,,3,us-fcc-lms,2026-12-28
+us-4vqqx,,,,95700,WRXA-LP,196071,US-VA,Rocky Mount,tx,37.00,-79.90,0.1,,,,3,us-fcc-lms,2026-12-28
+us-gm9z0,,,,95700,W239BV,142766,US-VA,Winchester,tx,39.18,-78.26,0.045,,,,3,us-fcc-lms,2026-12-28
+us-26qwd,,,,95900,W240AF,5147,US-VA,Charlottesville,tx,37.98,-78.48,0.05,,,,3,us-fcc-lms,2026-12-28
+us-0qhvx,,,,95900,WGRQ,64922,US-VA,Fairview Beach,tx,38.23,-77.12,2.5,,,,3,us-fcc-lms,2026-12-28
+us-kzj8q,,,,95900,WFOG-LP,196248,US-VA,Hillsville,tx,36.74,-80.72,0.02,,,,3,us-fcc-lms,2026-12-28
+us-eb0h4,,,,95900,W237DR,87024,US-VA,Martinsville,tx,36.61,-79.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kjpcw,,,,96100,WMQR,40648,US-VA,Broadway,tx,38.61,-78.90,2.6,,,,3,us-fcc-lms,2026-12-28
+us-94nex,,,,96100,WROX-FM,60479,US-VA,Exmore,tx,37.26,-76.01,23,,,,3,us-fcc-lms,2026-12-28
+us-e2e4r,,,,96100,W241AL,142568,US-VA,Marion,tx,36.90,-81.54,0.01,,,,3,us-fcc-lms,2026-12-28
+us-y6srj,,,,96100,W241AP,139538,US-VA,Midlothian,tx,37.51,-77.58,0.145,,,,3,us-fcc-lms,2026-12-28
+us-rmk6b,,,,96300,W242CL,18866,US-VA,Charlottesville,tx,37.98,-78.48,0.01,,,,3,us-fcc-lms,2026-12-28
+us-v93qz,,,,96300,WROV-FM,37747,US-VA,Martinsville,tx,37.12,-80.02,14,,,,3,us-fcc-lms,2026-12-28
+us-5ywat,,,,96500,W243AF,18881,US-VA,Flint Hill,tx,38.96,-78.33,0.01,,,,3,us-fcc-lms,2026-12-28
+us-zjpmb,,,,96500,WKLR,71330,US-VA,Fort Lee,tx,37.34,-77.41,50,,,,3,us-fcc-lms,2026-12-28
+us-kzc0r,,,,96500,W243BS,142774,US-VA,Fredericksburg,tx,38.31,-77.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yk4x3,,,,96500,W243EH,201251,US-VA,Galax,tx,36.66,-80.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sd85s,,,,96500,W243EK,203167,US-VA,Hampton,tx,37.08,-76.45,0.165,,,,3,us-fcc-lms,2026-12-28
+us-69m29,,,,96500,W243DJ,141072,US-VA,Norfolk,tx,36.83,-76.21,0.12,,,,3,us-fcc-lms,2026-12-28
+us-rmk6b,,,,96500,W243BT,86730,US-VA,Waynesboro,tx,38.07,-78.80,0.01,,,,3,us-fcc-lms,2026-12-28
+us-erd25,,,,96700,WERA-LP,195167,US-VA,Arlington,tx,38.89,-77.09,0.021,,,,3,us-fcc-lms,2026-12-28
+us-nb61v,,,,96700,W244AV,37748,US-VA,"Blacksburg, Etc.",tx,37.19,-80.46,0.25,,,,3,us-fcc-lms,2026-12-28
+us-c37mz,,,,96700,WWZW,19672,US-VA,Buena Vista,tx,37.73,-79.31,2.65,,,,3,us-fcc-lms,2026-12-28
+us-57b76,,,,96700,W244EB,201212,US-VA,Burke,tx,38.79,-77.33,0.15,,,,3,us-fcc-lms,2026-12-28
+us-8w3f6,,,,96700,W244CP,150108,US-VA,South Hill,tx,36.74,-78.16,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sg00t,,,,96900,WWUZ,55174,US-VA,Bowling Green,tx,37.97,-77.37,2.95,,,,3,us-fcc-lms,2026-12-28
+us-7380g,,,,96900,WXBQ-FM,6876,US-VA,Bristol,tx,36.59,-82.18,75,,,,3,us-fcc-lms,2026-12-28
+us-pcvsr,,,,96900,W245BG,144992,US-VA,Cave Spring,tx,37.28,-79.99,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9spa7,,,,96900,W245CU,138712,US-VA,Hopewell,tx,37.30,-77.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r5e8y,,,,96900,WSIG,60105,US-VA,Mount Jackson,tx,38.74,-78.73,4.3,,,,3,us-fcc-lms,2026-12-28
+us-mh15w,,,,96900,WCCZ,162401,US-VA,Nassawadox,tx,37.53,-75.91,13.5,,,,3,us-fcc-lms,2026-12-28
+us-cepms,,,,96900,W245BB,143864,US-VA,Newport News,tx,37.08,-76.45,0.08,,,,3,us-fcc-lms,2026-12-28
+us-37d3n,,,,96900,W245CK,142427,US-VA,Suffolk,tx,36.81,-76.50,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rtf8m,,,,97100,W246DD,142781,US-VA,Charlottesville,tx,37.98,-78.48,0.099,,,,3,us-fcc-lms,2026-12-28
+us-2shzj,,,,97100,W246CR,140358,US-VA,Christiansburg,tx,37.02,-80.75,0.145,,,,3,us-fcc-lms,2026-12-28
+us-w5qvs,,,,97100,W246BZ,18871,US-VA,Crewe,tx,37.20,-78.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0p7xn,,,,97300,WCBG-LP,788435,US-VA,Christiansburg,tx,37.14,-80.40,0.1,,,,3,us-fcc-lms,2026-12-28
+us-p44vf,,,,97300,W247CQ,79178,US-VA,Lynchburg,tx,37.36,-79.16,0.01,,,,3,us-fcc-lms,2026-12-28
+us-49fy6,,,,97300,W247DC,201129,US-VA,Narrows,tx,37.34,-80.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5ybny,,,,97300,WGH-FM,72102,US-VA,Newport News,tx,36.88,-76.39,13.6,,,,3,us-fcc-lms,2026-12-28
+us-c56my,,,,97300,WRIR-LP,126872,US-VA,Richmond,tx,37.55,-77.44,0.042,,,,3,us-fcc-lms,2026-12-28
+us-33a7n,,,,97300,W247AD,67688,US-VA,Roanoke,tx,37.35,-80.04,0.099,,,,3,us-fcc-lms,2026-12-28
+us-w4tvc,,,,97500,W248BN,18863,US-VA,Alexandria,tx,38.96,-77.10,0.25,,,,3,us-fcc-lms,2026-12-28
+us-q6c27,,,,97500,WWWV,19837,US-VA,Charlottesville,tx,38.03,-78.42,8.9,,,,3,us-fcc-lms,2026-12-28
+us-44c4k,,,,97500,W248DG,202450,US-VA,Martinsville,tx,36.61,-79.92,0.15,,,,3,us-fcc-lms,2026-12-28
+us-mnnjd,,,,97700,W249CI,143583,US-VA,Bellwood,tx,37.51,-77.51,0.24,,,,3,us-fcc-lms,2026-12-28
+us-17fwh,,,,97700,WJEV-LP,193904,US-VA,Dale City,tx,38.65,-77.36,0.06,,,,3,us-fcc-lms,2026-12-28
+us-9xh4r,,,,97700,WVBB,54597,US-VA,Elliston-Lafayette,tx,37.26,-80.20,0.26,,,,3,us-fcc-lms,2026-12-28
+us-vgbm8,,,,97700,W249AL,5161,US-VA,Pulaski,tx,37.02,-80.75,0.023,,,,3,us-fcc-lms,2026-12-28
+us-xfzwn,,,,97700,W249DX,202056,US-VA,Reston,tx,38.95,-77.35,0.05,,,,3,us-fcc-lms,2026-12-28
+us-t5rg4,,,,97700,WRIC-FM,12044,US-VA,Richlands,tx,37.15,-81.90,3.2,,,,3,us-fcc-lms,2026-12-28
+us-h254x,,,,97700,W249CT,155050,US-VA,Williamsburg,tx,37.28,-76.80,0.013,,,,3,us-fcc-lms,2026-12-28
+us-4ptqe,,,,97900,WREN-LP,194996,US-VA,Charlottesville,tx,38.08,-78.47,0.021,,,,3,us-fcc-lms,2026-12-28
+us-1p7w7,,,,97900,WZZU,17407,US-VA,Lynchburg,tx,37.56,-79.19,0.58,,,,3,us-fcc-lms,2026-12-28
+us-9080k,,,,97900,W250BQ,155032,US-VA,Newport News,tx,37.08,-76.45,0.013,,,,3,us-fcc-lms,2026-12-28
+us-s9v8j,,,,97900,W250AE,18865,US-VA,Portsmouth,tx,36.81,-76.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-34gey,,,,97900,WSAY-LP,783973,US-VA,Stafford,tx,38.48,-77.42,0.1,,,,3,us-fcc-lms,2026-12-28
+us-q7jba,,,,98100,WBRF,5986,US-VA,Galax,tx,36.58,-80.97,100,,,,3,us-fcc-lms,2026-12-28
+us-qng55,,,,98100,W251CH,153145,US-VA,Manassas,tx,38.79,-77.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-50r0p,,,,98100,WTVR-FM,54387,US-VA,Richmond,tx,37.57,-77.48,50,,,,3,us-fcc-lms,2026-12-28
+us-k1ccs,,,,98300,WHRF,181073,US-VA,Belle Haven,tx,37.68,-75.73,6,,,,3,us-fcc-lms,2026-12-28
+us-th8j8,,,,98300,WLUS-FM,11723,US-VA,Clarksville,tx,36.71,-78.73,17.5,,,,3,us-fcc-lms,2026-12-28
+us-scbeg,,,,98300,W252DP,88511,US-VA,Moneta,tx,37.15,-79.62,0.25,,,,3,us-fcc-lms,2026-12-28
+us-js6yd,,,,98300,WKSI-FM,26998,US-VA,Stephens City,tx,39.18,-78.26,1.75,,,,3,us-fcc-lms,2026-12-28
+us-0g27w,,,,98300,W252CB,155042,US-VA,Virginia Beach,tx,36.82,-76.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-n1zx2,,,,98500,W253BH,53096,US-VA,Blacksburg,tx,37.19,-80.46,0.01,,,,3,us-fcc-lms,2026-12-28
+us-4dcke,,,,98500,WACL,63491,US-VA,Elkton,tx,38.38,-78.74,0.9,,,,3,us-fcc-lms,2026-12-28
+us-my2s6,,,,98500,W253BI,148159,US-VA,Glen Allen,tx,37.61,-77.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dh12x,,,,98500,W253BT,86509,US-VA,Madison Heights,tx,37.35,-79.17,0.13,,,,3,us-fcc-lms,2026-12-28
+us-dhz6a,,,,98500,W253BE,5122,US-VA,Salem,tx,37.35,-80.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1jmje,,,,98700,W254AH,18879,US-VA,Farmville,tx,37.32,-78.39,0.027,,,,3,us-fcc-lms,2026-12-28
+us-58z31,,,,98700,WNOR,67080,US-VA,Norfolk,tx,36.83,-76.27,50,,,,3,us-fcc-lms,2026-12-28
+us-fwvzj,,,,98900,W255CT,18875,US-VA,Charlottesville,tx,37.99,-78.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7c9q2,,,,98900,W255CK,18862,US-VA,Front Royal,tx,38.96,-78.33,0.002,,,,3,us-fcc-lms,2026-12-28
+us-rv52e,,,,98900,W255DS,141356,US-VA,Harrisonburg,tx,38.43,-78.90,0.08,,,,3,us-fcc-lms,2026-12-28
+us-58dqv,,,,98900,WLFV,54872,US-VA,Midlothian,tx,37.61,-77.52,1,,,,3,us-fcc-lms,2026-12-28
+us-47x85,,,,99100,WATO-LP,787808,US-VA,Elkton,tx,38.41,-78.61,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1dwm3,,,,99100,W256DH,200622,US-VA,Franklin,tx,36.69,-77.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x149j,,,,99100,WXGM-FM,74209,US-VA,Gloucester,tx,37.41,-76.55,6,,,,3,us-fcc-lms,2026-12-28
+us-zbbge,,,,99100,WJNV,78986,US-VA,Jonesville,tx,36.70,-83.17,4,,,,3,us-fcc-lms,2026-12-28
+us-zd7td,,,,99100,WSLQ,41112,US-VA,Roanoke,tx,37.20,-80.15,200,,,,3,us-fcc-lms,2026-12-28
+us-bhyq6,,,,99300,WOWZ-FM,18384,US-VA,Accomac,tx,37.75,-75.61,22,,,,3,us-fcc-lms,2026-12-28
+us-am9dm,,,,99300,W257EL,200674,US-VA,Chase City,tx,36.81,-78.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-gm982,,,,99300,WFQX,4675,US-VA,Front Royal,tx,39.00,-78.34,6,,,,3,us-fcc-lms,2026-12-28
+us-00v3x,,,,99300,W257AV,70293,US-VA,Lebanon,tx,36.90,-82.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1ax2w,,,,99300,WKJM,60477,US-VA,Petersburg,tx,37.23,-77.38,6,,,,3,us-fcc-lms,2026-12-28
+us-dqmsf,,,,99300,WVBX,22484,US-VA,Spotsylvania,tx,38.14,-77.70,3,,,,3,us-fcc-lms,2026-12-28
+us-dvq3a,,,,99300,W257BV,149921,US-VA,Virginia Beach,tx,36.82,-76.20,0.25,,,,3,us-fcc-lms,2026-12-28
+us-x9aas,,,,99500,WYTT,78379,US-VA,Emporia,tx,36.66,-77.57,1.27,,,,3,us-fcc-lms,2026-12-28
+us-mbpze,,,,99500,W258DC,20934,US-VA,Richmond,tx,37.61,-77.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-j7nt8,,,,99500,W258DN,202973,US-VA,Roanoke,tx,37.27,-79.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ey0xb,,,,99700,WGCK-FM,18155,US-VA,Coeburn,tx,37.05,-82.63,1.95,,,,3,us-fcc-lms,2026-12-28
+us-9851j,,,,99700,WWSO-LP,196545,US-VA,Hillsville,tx,36.75,-80.74,0.03,,,,3,us-fcc-lms,2026-12-28
+us-h4qs2,,,,99700,WYFI,5143,US-VA,Norfolk,tx,36.83,-76.25,50,,,,3,us-fcc-lms,2026-12-28
+us-vmsbt,,,,99700,WCYK-FM,70861,US-VA,Staunton,tx,38.06,-78.80,3.3,,,,3,us-fcc-lms,2026-12-28
+us-26qwd,,,,99900,WYFJ,5096,US-VA,Ashland,tx,37.56,-77.46,6,,,,3,us-fcc-lms,2026-12-28
+us-y7k7q,,,,99900,W260DJ,201069,US-VA,Farmville,tx,37.31,-78.39,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vbn6x,,,,99900,WZBB,73340,US-VA,Stanleytown,tx,36.81,-80.08,3.6,,,,3,us-fcc-lms,2026-12-28
+us-8xav8,,,,99900,W260DI,201234,US-VA,Wytheville,tx,36.91,-81.07,0.041,,,,3,us-fcc-lms,2026-12-28
+us-8gmc3,,,,100100,WBCM-LP,193386,US-VA,Bristol,tx,36.60,-82.16,0.1,,,,3,us-fcc-lms,2026-12-28
+us-g6q8p,,,,100100,WXTJ-LP,194838,US-VA,Charlottesville,tx,38.03,-78.52,0.028,,,,3,us-fcc-lms,2026-12-28
+us-3mn9j,,,,100100,W261CV,139550,US-VA,Harrisonburg,tx,38.45,-78.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4qj73,,,,100100,WRPK-LP,197263,US-VA,Kilmarnock,tx,37.67,-76.38,0.073,,,,3,us-fcc-lms,2026-12-28
+us-0vy81,,,,100100,WVBE-FM,9690,US-VA,Lynchburg,tx,37.47,-79.10,20,,,,3,us-fcc-lms,2026-12-28
+us-nmazq,,,,100100,W261DI,142287,US-VA,Norfolk,tx,36.81,-76.28,0.225,,,,3,us-fcc-lms,2026-12-28
+us-vgbm8,,,,100100,W261AH,5114,US-VA,Radford,tx,37.14,-80.56,0.032,,,,3,us-fcc-lms,2026-12-28
+us-10rz1,,,,100100,WKQY,64665,US-VA,Tazewell,tx,37.13,-81.60,4.2,,,,3,us-fcc-lms,2026-12-28
+us-0kgjn,,,,100100,W261CN,18874,US-VA,Williamsburg,tx,37.27,-76.73,0.019,,,,3,us-fcc-lms,2026-12-28
+us-pe64n,,,,100300,W262DG,201176,US-VA,Lexington,tx,37.77,-79.43,0.23,,,,3,us-fcc-lms,2026-12-28
+us-rvpty,,,,100300,W262BB,143254,US-VA,Max Meadows,tx,36.95,-80.88,0.038,,,,3,us-fcc-lms,2026-12-28
+us-h254x,,,,100300,WKYV,21826,US-VA,Petersburg,tx,37.17,-77.39,4.5,,,,3,us-fcc-lms,2026-12-28
+us-n7hz9,,,,100300,WRKE-LP,124498,US-VA,Salem,tx,37.30,-80.06,0.1,,,,3,us-fcc-lms,2026-12-28
+us-fk5p6,,,,100500,WLGW,166082,US-VA,Glade Spring,tx,36.85,-81.64,0.45,,,,3,us-fcc-lms,2026-12-28
+us-bdf44,,,,100500,WJFN-FM,87127,US-VA,Goochland,tx,37.79,-77.93,2.6,,,,3,us-fcc-lms,2026-12-28
+us-6pzc7,,,,100500,W263DD,200920,US-VA,Lynchburg,tx,37.30,-79.19,0.01,,,,3,us-fcc-lms,2026-12-28
+us-2yqbc,,,,100500,WVBW-FM,71287,US-VA,Norfolk,tx,36.88,-76.39,11.5,,,,3,us-fcc-lms,2026-12-28
+us-00bxt,,,,100500,WEBI-LP,196387,US-VA,Woodlawn,tx,36.74,-80.78,0.05,,,,3,us-fcc-lms,2026-12-28
+us-xdyw0,,,,100700,WVXL,69744,US-VA,Christiansburg,tx,37.13,-80.41,0.82,,,,3,us-fcc-lms,2026-12-28
+us-d6k9x,,,,100700,WXMM-LP,196365,US-VA,Galax,tx,36.69,-80.94,0.03,,,,3,us-fcc-lms,2026-12-28
+us-00v3x,,,,100700,WMJD,70346,US-VA,Grundy,tx,37.30,-82.12,2.3,,,,3,us-fcc-lms,2026-12-28
+us-32dxt,,,,100700,WQPO,39492,US-VA,Harrisonburg,tx,38.45,-78.91,50,,,,3,us-fcc-lms,2026-12-28
+us-23had,,,,100700,W264DB,158365,US-VA,Manassas,tx,38.79,-77.33,0.22,,,,3,us-fcc-lms,2026-12-28
+us-bfbpq,,,,100700,W264CM,93126,US-VA,Martinsville,tx,36.70,-79.83,0.18,,,,3,us-fcc-lms,2026-12-28
+us-hvgcp,,,,100900,WIQO-FM,73158,US-VA,Forest,tx,37.47,-79.38,0.2,,,,3,us-fcc-lms,2026-12-28
+us-61xs1,,,,100900,WJSR,27439,US-VA,Lakeside,tx,37.38,-77.43,5.5,,,,3,us-fcc-lms,2026-12-28
+us-c3j4d,,,,100900,W265EF,202208,US-VA,Newport News,tx,36.84,-76.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zma8h,,,,101100,W266BQ,91283,US-VA,Crozet,tx,38.07,-78.80,0.19,,,,3,us-fcc-lms,2026-12-28
+us-sj8h6,,,,101100,WXEZ-LP,127052,US-VA,Hillsville,tx,36.74,-80.72,0.03,,,,3,us-fcc-lms,2026-12-28
+us-2yzcf,,,,101100,W266CY,148906,US-VA,Roanoke,tx,37.35,-80.04,0.175,,,,3,us-fcc-lms,2026-12-28
+us-fsqss,,,,101100,W266BM,84775,US-VA,Rural Retreat,tx,36.90,-81.54,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2596f,,,,101300,WVAI-LP,193001,US-VA,Charlottesville,tx,38.08,-78.47,0.021,,,,3,us-fcc-lms,2026-12-28
+us-ampk7,,,,101300,WXJK,15825,US-VA,Farmville,tx,37.32,-78.39,6,,,,3,us-fcc-lms,2026-12-28
+us-q5qe7,,,,101300,WWDE-FM,40753,US-VA,Hampton,tx,36.85,-76.16,1.75,,,,3,us-fcc-lms,2026-12-28
+us-n1pty,,,,101300,W267BA,141357,US-VA,Harrisonburg,tx,38.45,-78.91,0.099,,,,3,us-fcc-lms,2026-12-28
+us-phb68,,,,101300,WZFM,50236,US-VA,Narrows,tx,37.33,-80.81,0.21,,,,3,us-fcc-lms,2026-12-28
+us-a906k,,,,101300,W267CB,141569,US-VA,Richmond,tx,37.51,-77.51,0.22,,,,3,us-fcc-lms,2026-12-28
+us-yhg04,,,,101300,W267AK,84899,US-VA,Winchester,tx,39.17,-78.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vbqab,,,,101500,WVES,198743,US-VA,Chincoteague,tx,37.93,-75.48,6,,,,3,us-fcc-lms,2026-12-28
+us-sc9gy,,,,101500,WBQB,41812,US-VA,Fredericksburg,tx,38.33,-77.39,11.5,,,,3,us-fcc-lms,2026-12-28
+us-rfanr,,,,101500,WYHR,9047,US-VA,Vinton,tx,37.25,-79.93,1.2,,,,3,us-fcc-lms,2026-12-28
+us-26qwd,,,,101500,W268AC,82262,US-VA,Waynesboro,tx,38.12,-78.92,0.013,,,,3,us-fcc-lms,2026-12-28
+us-5gb58,,,,101700,WLQM-FM,22316,US-VA,Franklin,tx,36.69,-77.02,3,,,,3,us-fcc-lms,2026-12-28
+us-2x899,,,,101700,WKWI,7773,US-VA,Kilmarnock,tx,37.72,-76.39,2.2,,,,3,us-fcc-lms,2026-12-28
+us-r5ckj,,,,101700,W269DH,141387,US-VA,Leesburg,tx,39.04,-77.60,0.1,,,,3,us-fcc-lms,2026-12-28
+us-z0z65,,,,101700,WAWX,70331,US-VA,Lynchburg,tx,37.46,-79.14,6,,,,3,us-fcc-lms,2026-12-28
+us-p0vqv,,,,101700,WRAD-FM,73918,US-VA,Radford,tx,37.14,-80.58,5.8,,,,3,us-fcc-lms,2026-12-28
+us-2crx2,,,,101700,W269DC,141393,US-VA,Richmond,tx,37.54,-77.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-mtkfw,,,,101700,W269BQ,148527,US-VA,Virginia Beach,tx,36.84,-76.14,0.25,,,,3,us-fcc-lms,2026-12-28
+us-scfsj,,,,101900,W270DA,200498,US-VA,Hampton,tx,37.03,-76.38,0.175,,,,3,us-fcc-lms,2026-12-28
+us-d2v6n,,,,101900,WJVR,190379,US-VA,Iron Gate,tx,37.79,-79.93,0.56,,,,3,us-fcc-lms,2026-12-28
+us-bsyd2,,,,101900,W270BJ,145668,US-VA,Lexington,tx,37.79,-79.46,0.025,,,,3,us-fcc-lms,2026-12-28
+us-3bgs6,,,,101900,W270CB,2474,US-VA,Pennington Gap,tx,36.73,-83.04,0.2,,,,3,us-fcc-lms,2026-12-28
+us-mahqp,,,,101900,W270CU,145165,US-VA,Roanoke,tx,37.25,-80.08,0.01,,,,3,us-fcc-lms,2026-12-28
+us-8t7dp,,,,101900,WHTE-FM,56361,US-VA,Ruckersville,tx,38.25,-78.41,6,,,,3,us-fcc-lms,2026-12-28
+us-15a15,,,,101900,WKSK-FM,50234,US-VA,South Hill,tx,36.74,-78.16,6,,,,3,us-fcc-lms,2026-12-28
+us-wc1tj,,,,101900,W270BO,139560,US-VA,Wytheville,tx,36.91,-81.07,0.097,,,,3,us-fcc-lms,2026-12-28
+us-xkq3z,,,,102100,W271CC,150808,US-VA,Broadway,tx,38.56,-78.95,0.094,,,,3,us-fcc-lms,2026-12-28
+us-69wnt,,,,102100,WRXL,11961,US-VA,Richmond,tx,37.61,-77.51,20,,,,3,us-fcc-lms,2026-12-28
+us-t1mwg,,,,102100,WXTG-FM,14327,US-VA,Virginia Beach,tx,36.75,-76.15,6,,,,3,us-fcc-lms,2026-12-28
+us-gytmw,,,,102100,W271BR,9722,US-VA,"Winchester, Etc.",tx,39.18,-78.26,0.099,,,,3,us-fcc-lms,2026-12-28
+us-09taf,,,,102300,WHUK,11672,US-VA,Crozet,tx,38.08,-78.74,4.9,,,,3,us-fcc-lms,2026-12-28
+us-y29fc,,,,102300,W272EA,201380,US-VA,Fairlawn,tx,37.02,-80.75,0.065,,,,3,us-fcc-lms,2026-12-28
+us-21w9d,,,,102300,W272EJ,201144,US-VA,Gloucester,tx,37.41,-76.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xr8z6,,,,102300,W272EO,200986,US-VA,Lynchburg,tx,37.35,-79.17,0.12,,,,3,us-fcc-lms,2026-12-28
+us-qnr1s,,,,102300,WDXC,71361,US-VA,Pound,tx,37.15,-82.63,0.35,,,,3,us-fcc-lms,2026-12-28
+us-td3s1,,,,102500,W273DZ,201653,US-VA,Hampton,tx,37.03,-76.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4pywy,,,,102500,WOLD-FM,19477,US-VA,Marion,tx,36.90,-81.54,0.44,,,,3,us-fcc-lms,2026-12-28
+us-m9ctr,,,,102500,W273BB,139558,US-VA,Richmond,tx,37.61,-77.52,0.22,,,,3,us-fcc-lms,2026-12-28
+us-fqkcg,,,,102500,WARJ,89133,US-VA,Shawsville,tx,37.20,-80.16,0.15,,,,3,us-fcc-lms,2026-12-28
+us-pjzf0,,,,102500,WUSQ-FM,74160,US-VA,Winchester,tx,39.18,-78.26,32,,,,3,us-fcc-lms,2026-12-28
+us-7b8yc,,,,102700,WJJX,36094,US-VA,Appomattox,tx,37.33,-78.80,0.35,,,,3,us-fcc-lms,2026-12-28
+us-ka5cm,,,,102700,WLMP-LP,126648,US-VA,Fredericksburg,tx,38.31,-77.44,0.1,,,,3,us-fcc-lms,2026-12-28
+us-2zx3v,,,,102700,W274BX,154012,US-VA,Petersburg,tx,37.23,-77.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kmad4,,,,102700,WVEK-FM,14721,US-VA,Weber City,tx,36.53,-82.59,1.85,,,,3,us-fcc-lms,2026-12-28
+us-k04yh,,,,102900,W275CL,141162,US-VA,Charlottesville,tx,37.99,-78.48,0.12,,,,3,us-fcc-lms,2026-12-28
+us-g2ge7,,,,102900,W275AW,145882,US-VA,Danville,tx,36.54,-79.39,0.038,,,,3,us-fcc-lms,2026-12-28
+us-fye5r,,,,102900,WLTK,12600,US-VA,New Market,tx,38.61,-78.90,2.05,,,,3,us-fcc-lms,2026-12-28
+us-3wn0y,,,,102900,WOWI,69558,US-VA,Norfolk,tx,36.76,-76.38,22.5,,,,3,us-fcc-lms,2026-12-28
+us-k0kzq,,,,102900,WKQB,52864,US-VA,Pocahontas,tx,37.22,-81.26,0.1,,,,3,us-fcc-lms,2026-12-28
+us-pdgrz,,,,102900,W275BO,142771,US-VA,Reston,tx,38.95,-77.35,0.05,,,,3,us-fcc-lms,2026-12-28
+us-fyddv,,,,102900,W275BQ,155027,US-VA,Richmond,tx,37.51,-77.60,0.24,,,,3,us-fcc-lms,2026-12-28
+us-x92kp,,,,102900,W275BV,144808,US-VA,Winchester,tx,39.18,-78.39,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5gc64,,,,103100,W276DN,200496,US-VA,Amherst,tx,37.57,-79.02,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qyy5r,,,,103100,WJMA,14710,US-VA,Culpeper,tx,38.48,-77.99,6,,,,3,us-fcc-lms,2026-12-28
+us-hazy5,,,,103100,W276DT,202256,US-VA,Falls Church,tx,38.87,-77.23,0.1,,,,3,us-fcc-lms,2026-12-28
+us-bbdr9,,,,103100,W276BA,87029,US-VA,Fancy Gap,tx,36.65,-80.68,0.01,,,,3,us-fcc-lms,2026-12-28
+us-72qgn,,,,103300,W277BT,143217,US-VA,Abingdon,tx,36.73,-81.97,0.19,,,,3,us-fcc-lms,2026-12-28
+us-qfqxs,,,,103300,WAKG,52545,US-VA,Danville,tx,36.74,-79.38,100,,,,3,us-fcc-lms,2026-12-28
+us-1jmje,,,,103300,W277CY,141355,US-VA,Harrisonburg,tx,38.45,-78.91,0.01,,,,3,us-fcc-lms,2026-12-28
+us-8mnjz,,,,103300,W277DF,150322,US-VA,Norfolk,tx,36.83,-76.21,0.25,,,,3,us-fcc-lms,2026-12-28
+us-pgsas,,,,103300,WESR-FM,18386,US-VA,Onley-Onancock,tx,37.72,-75.68,50,,,,3,us-fcc-lms,2026-12-28
+us-2833d,,,,103300,W277CT,18868,US-VA,Petersburg,tx,37.26,-77.39,0.25,,,,3,us-fcc-lms,2026-12-28
+us-td3s1,,,,103300,W277EB,158513,US-VA,Williamsburg,tx,37.39,-76.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-63cga,,,,103500,W278AJ,81543,US-VA,Blacksburg,tx,37.19,-80.48,0.2,,,,3,us-fcc-lms,2026-12-28
+us-0yqpd,,,,103500,W278BF,139546,US-VA,Covington,tx,37.79,-79.93,0.016,,,,3,us-fcc-lms,2026-12-28
+us-dmbtv,,,,103500,WMRY,6130,US-VA,Crozet,tx,37.97,-78.73,0.28,,,,3,us-fcc-lms,2026-12-28
+us-7jvw8,,,,103500,WZVA,30154,US-VA,Marion,tx,36.90,-81.38,3.7,,,,3,us-fcc-lms,2026-12-28
+us-v8jt7,,,,103500,W278BK,141969,US-VA,Wise,tx,37.17,-82.62,0.25,,,,3,us-fcc-lms,2026-12-28
+us-njrwb,,,,103700,W279AD,18864,US-VA,Chesapeake,tx,36.73,-76.24,0.055,,,,3,us-fcc-lms,2026-12-28
+us-bzpdh,,,,103700,W273CD,5088,US-VA,Danville,tx,36.59,-79.39,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bgezx,,,,103700,WRPC-LP,125841,US-VA,Hampton,tx,37.09,-76.43,0.009,,,,3,us-fcc-lms,2026-12-28
+us-v045y,,,,103700,WURV,37230,US-VA,Richmond,tx,37.51,-77.58,20,,,,3,us-fcc-lms,2026-12-28
+us-cd4r5,,,,103700,W279AC,70360,US-VA,Roanoke,tx,37.25,-80.08,0.233,,,,3,us-fcc-lms,2026-12-28
+us-5ywat,,,,103700,W279CV,142768,US-VA,Winchester,tx,39.18,-78.26,0.01,,,,3,us-fcc-lms,2026-12-28
+us-mkc24,,,,103900,WLYH-FM,28340,US-VA,Big Island,tx,37.47,-79.38,0.19,,,,3,us-fcc-lms,2026-12-28
+us-yhg04,,,,103900,WYFT,5110,US-VA,Luray,tx,38.64,-78.40,6,,,,3,us-fcc-lms,2026-12-28
+us-qww10,,,,103900,W280CX,18861,US-VA,Norfolk,tx,36.87,-76.31,0.17,,,,3,us-fcc-lms,2026-12-28
+us-mvb22,,,,103900,WWND-LP,194308,US-VA,White Stone,tx,37.65,-76.39,0.1,,,,3,us-fcc-lms,2026-12-28
+us-72qgn,,,,104100,W281CF,200961,US-VA,Abingdon,tx,36.73,-81.97,0.25,,,,3,us-fcc-lms,2026-12-28
+us-p855w,,,,104100,WEPV-LP,195988,US-VA,Hampton,tx,37.05,-76.39,0.1,,,,3,us-fcc-lms,2026-12-28
+us-4d86r,,,,104100,W281AW,139555,US-VA,Petersburg,tx,37.23,-77.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-s84fw,,,,104300,W282CN,201397,US-VA,Gretna,tx,36.93,-79.33,0.25,,,,3,us-fcc-lms,2026-12-28
+us-3mf8w,,,,104300,WKCY-FM,41811,US-VA,Harrisonburg,tx,38.39,-79.14,50,,,,3,us-fcc-lms,2026-12-28
+us-9qsav,,,,104300,W282CA,154008,US-VA,Richmond,tx,37.61,-77.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-eb7ga,,,,104300,W282CK,200522,US-VA,Roanoke,tx,37.27,-79.91,0.099,,,,3,us-fcc-lms,2026-12-28
+us-3bnr8,,,,104500,W283BN,154767,US-VA,Danville,tx,36.61,-79.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vvgwk,,,,104500,WGRX,62205,US-VA,Falmouth,tx,38.28,-77.54,2.7,,,,3,us-fcc-lms,2026-12-28
+us-4tj45,,,,104500,W283DA,200921,US-VA,Lynchburg,tx,37.30,-79.19,0.05,,,,3,us-fcc-lms,2026-12-28
+us-kftqp,,,,104500,WNVZ,40755,US-VA,Norfolk,tx,36.85,-76.16,1.75,,,,3,us-fcc-lms,2026-12-28
+us-z4x1h,,,,104500,W283CQ,2482,US-VA,Rocky Mount,tx,36.98,-79.90,0.25,,,,3,us-fcc-lms,2026-12-28
+us-44s2p,,,,104500,W283DG,202258,US-VA,Sterling,tx,39.02,-77.43,0.19,,,,3,us-fcc-lms,2026-12-28
+us-zp09s,,,,104700,WPZZ,321,US-VA,Crewe,tx,37.20,-78.17,100,,,,3,us-fcc-lms,2026-12-28
+us-e2e4r,,,,104700,W284BB,141155,US-VA,Wise,tx,36.90,-82.62,0.01,,,,3,us-fcc-lms,2026-12-28
+us-4pfp7,,,,104900,W285EF,81122,US-VA,Charlottesville,tx,38.03,-78.49,0.046,,,,3,us-fcc-lms,2026-12-28
+us-4ztkd,,,,104900,W285FM,93806,US-VA,Hampton,tx,37.04,-76.31,0.24,,,,3,us-fcc-lms,2026-12-28
+us-6jymg,,,,104900,WSTV,64082,US-VA,Roanoke,tx,37.45,-79.93,6,,,,3,us-fcc-lms,2026-12-28
+us-p2wzg,,,,104900,WVRX,60362,US-VA,Strasburg,tx,39.02,-78.43,4.1,,,,3,us-fcc-lms,2026-12-28
+us-sdc0w,,,,104900,WIGO-FM,72904,US-VA,White Stone,tx,37.72,-76.39,4.1,,,,3,us-fcc-lms,2026-12-28
+us-2kv8n,,,,105100,WAVA-FM,4644,US-VA,Arlington,tx,38.98,-77.11,18.5,,,,3,us-fcc-lms,2026-12-28
+us-2mfrw,,,,105100,WWRE,73935,US-VA,Bridgewater,tx,38.38,-78.98,6,,,,3,us-fcc-lms,2026-12-28
+us-4tj45,,,,105100,W286CX,145018,US-VA,Lynchburg,tx,37.42,-79.12,0.24,,,,3,us-fcc-lms,2026-12-28
+us-ta3xs,,,,105100,W286DG,201089,US-VA,Marion,tx,36.86,-81.50,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6ej6w,,,,105100,W286DJ,140347,US-VA,Richmond,tx,37.61,-77.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-n93h1,,,,105300,WBRW,5795,US-VA,Blacksburg,tx,37.27,-80.46,12,,,,3,us-fcc-lms,2026-12-28
+us-7kmdh,,,,105300,WEQF-FM,85488,US-VA,Dillwyn,tx,37.59,-78.62,6,,,,3,us-fcc-lms,2026-12-28
+us-ervep,,,,105300,WQCN-LP,193415,US-VA,Richmond,tx,37.51,-77.48,0.1,,,,3,us-fcc-lms,2026-12-28
+us-1105b,,,,105300,WNOH,69570,US-VA,Windsor,tx,36.81,-76.46,50,,,,3,us-fcc-lms,2026-12-28
+us-q69yq,,,,105500,WKDE-FM,21414,US-VA,Altavista,tx,37.16,-79.22,6,,,,3,us-fcc-lms,2026-12-28
+us-0k41z,,,,105500,WINC-FM,60363,US-VA,Berryville,tx,39.12,-77.97,3,,,,3,us-fcc-lms,2026-12-28
+us-5sxcr,,,,105500,W288ED,148345,US-VA,Charlottesville,tx,37.98,-78.48,0.25,,,,3,us-fcc-lms,2026-12-28
+us-dtcw6,,,,105500,WHLQ,72503,US-VA,Lawrenceville,tx,36.75,-77.86,6,,,,3,us-fcc-lms,2026-12-28
+us-6wmdc,,,,105500,WOJL,41899,US-VA,Louisa,tx,38.03,-78.02,6,,,,3,us-fcc-lms,2026-12-28
+us-gzgjv,,,,105500,WKPL,36894,US-VA,Pennington Gap,tx,36.73,-83.04,6,,,,3,us-fcc-lms,2026-12-28
+us-k2x2v,,,,105500,WGTH-FM,27167,US-VA,Richlands,tx,37.16,-81.77,0.45,,,,3,us-fcc-lms,2026-12-28
+us-bjdhy,,,,105500,WRAR-FM,55172,US-VA,Tappahannock,tx,37.95,-76.82,6,,,,3,us-fcc-lms,2026-12-28
+us-9x6c6,,,,105700,WMXH-FM,12625,US-VA,Luray,tx,38.51,-78.49,0.15,,,,3,us-fcc-lms,2026-12-28
+us-4xgp7,,,,105700,W289CE,157774,US-VA,Onley-Onancock,tx,37.72,-75.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-sdpr8,,,,105700,WKJS,3725,US-VA,Richmond,tx,37.51,-77.51,2.3,,,,3,us-fcc-lms,2026-12-28
+us-0s3d6,,,,105700,W289CI,81226,US-VA,Virginia Beach,tx,36.82,-76.20,0.099,,,,3,us-fcc-lms,2026-12-28
+us-7a657,,,,105900,W290CU,140362,US-VA,Christiansburg,tx,37.19,-80.46,0.01,,,,3,us-fcc-lms,2026-12-28
+us-r3rgt,,,,105900,W290DA,154006,US-VA,Danville,tx,36.61,-79.38,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bab64,,,,105900,WLNI,22663,US-VA,Lynchburg,tx,37.42,-79.14,6,,,,3,us-fcc-lms,2026-12-28
+us-g7skx,,,,105900,WMAL-FM,70037,US-VA,Woodbridge,tx,38.87,-77.22,28,,,,3,us-fcc-lms,2026-12-28
+us-y5590,,,,106100,WCNR,52394,US-VA,Keswick,tx,37.99,-78.48,0.6,,,,3,us-fcc-lms,2026-12-28
+us-4678h,,,,106100,WUSH,78447,US-VA,Poquoson,tx,36.86,-76.35,11,,,,3,us-fcc-lms,2026-12-28
+us-16w88,,,,106100,W291CL,155800,US-VA,Richmond,tx,37.61,-77.52,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z8gyh,,,,106100,WLRX,41635,US-VA,Vinton,tx,37.28,-79.99,6,,,,3,us-fcc-lms,2026-12-28
+us-g2ge7,,,,106300,W292DF,145951,US-VA,Bassett Forks,tx,36.61,-79.92,0.01,,,,3,us-fcc-lms,2026-12-28
+us-smxwa,,,,106300,WHKX,6004,US-VA,Bluefield,tx,37.25,-81.19,1.35,,,,3,us-fcc-lms,2026-12-28
+us-45vm9,,,,106300,W292EF,142780,US-VA,Fredericksburg,tx,38.27,-77.50,0.075,,,,3,us-fcc-lms,2026-12-28
+us-xfzwn,,,,106300,W292BC,147997,US-VA,Gainesville,tx,38.85,-77.37,0.08,,,,3,us-fcc-lms,2026-12-28
+us-tnqd4,,,,106300,WMNA-FM,9985,US-VA,Halifax,tx,36.93,-79.01,17,,,,3,us-fcc-lms,2026-12-28
+us-06zae,,,,106300,WQSN,54886,US-VA,Norton,tx,36.97,-82.59,0.157,,,,3,us-fcc-lms,2026-12-28
+us-rkrbk,,,,106300,WJPN-LP,191276,US-VA,Prince William,tx,38.57,-77.28,0.036,,,,3,us-fcc-lms,2026-12-28
+us-20pwx,,,,106300,WQSV-LP,192543,US-VA,Staunton,tx,38.15,-79.08,0.1,,,,3,us-fcc-lms,2026-12-28
+us-w0pe6,,,,106300,W292CI,18870,US-VA,Winchester,tx,38.93,-78.03,0.01,,,,3,us-fcc-lms,2026-12-28
+us-mmhaq,,,,106500,W293BQ,5135,US-VA,Harrisonburg,tx,38.45,-78.73,0.01,,,,3,us-fcc-lms,2026-12-28
+us-n5vmb,,,,106500,WJVA-LP,197612,US-VA,Portsmouth,tx,36.82,-76.46,0.086,,,,3,us-fcc-lms,2026-12-28
+us-yjhfr,,,,106500,W293AS,139561,US-VA,Pulaski,tx,37.02,-80.75,0.01,,,,3,us-fcc-lms,2026-12-28
+us-2nrk5,,,,106500,WBTJ,74168,US-VA,Richmond,tx,37.50,-77.70,4.2,,,,3,us-fcc-lms,2026-12-28
+us-61fqp,,,,106500,W293AX,147940,US-VA,Roanoke,tx,37.25,-80.08,0.25,,,,3,us-fcc-lms,2026-12-28
+us-0yd1z,,,,106700,W294BY,142782,US-VA,Charlottesville,tx,37.98,-78.48,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rxhmw,,,,106700,WJFK-FM,28625,US-VA,Manassas,tx,38.87,-77.22,40,,,,3,us-fcc-lms,2026-12-28
+us-gb5rw,,,,106900,WLGX,15188,US-VA,Bedford,tx,37.32,-79.63,0.29,,,,3,us-fcc-lms,2026-12-28
+us-bk922,,,,106900,W295CP,200014,US-VA,Harrisonburg,tx,38.45,-78.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-234gc,,,,106900,W295AI,142575,US-VA,Marion,tx,36.90,-81.54,0.01,,,,3,us-fcc-lms,2026-12-28
+us-d1w0g,,,,106900,WAFX,67082,US-VA,Suffolk,tx,36.83,-76.27,4,,,,3,us-fcc-lms,2026-12-28
+us-rmk6b,,,,107100,WTTX-FM,12061,US-VA,Appomattox,tx,37.37,-78.83,1.7,,,,3,us-fcc-lms,2026-12-28
+us-dhz6a,,,,107100,W296AM,5119,US-VA,Bassett,tx,36.73,-79.90,0.01,,,,3,us-fcc-lms,2026-12-28
+us-whyfj,,,,107100,WCHG,52868,US-VA,Hot Springs,tx,38.00,-79.83,0.16,,,,3,us-fcc-lms,2026-12-28
+us-0hbdr,,,,107100,WPSK-FM,48621,US-VA,Pulaski,tx,37.03,-80.80,1.75,,,,3,us-fcc-lms,2026-12-28
+us-8dwr3,,,,107100,WHFV,184899,US-VA,Shenandoah,tx,38.50,-78.65,0.33,,,,3,us-fcc-lms,2026-12-28
+us-r3x2r,,,,107300,WXLZ-FM,74349,US-VA,Lebanon,tx,36.84,-82.18,1,,,,3,us-fcc-lms,2026-12-28
+us-zanbs,,,,107300,WBBT-FM,31859,US-VA,Powhatan,tx,37.51,-77.60,0.19,,,,3,us-fcc-lms,2026-12-28
+us-yr5rt,,,,107300,W297BC,5146,US-VA,Roanoke,tx,37.35,-80.04,0.125,,,,3,us-fcc-lms,2026-12-28
+us-834qt,,,,107300,W297BH,155036,US-VA,Suffolk,tx,36.81,-76.50,0.25,,,,3,us-fcc-lms,2026-12-28
+us-zwk2w,,,,107500,WCHV-FM,61716,US-VA,Charlottesville,tx,37.98,-78.48,0.21,,,,3,us-fcc-lms,2026-12-28
+us-ade26,,,,107500,W298BQ,148092,US-VA,Covington,tx,37.79,-79.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-v62g1,,,,107500,W298BR,141360,US-VA,Harrisonburg,tx,38.45,-78.91,0.01,,,,3,us-fcc-lms,2026-12-28
+us-75jgd,,,,107500,W298CN,200317,US-VA,Lynchburg,tx,37.35,-79.17,0.25,,,,3,us-fcc-lms,2026-12-28
+us-knk49,,,,107500,W298CY,202306,US-VA,Pulaski,tx,37.07,-80.78,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rz7pn,,,,107500,WNNT-FM,49025,US-VA,Warsaw,tx,37.94,-76.75,6,,,,3,us-fcc-lms,2026-12-28
+us-effbt,,,,107700,WWDW,7305,US-VA,Alberta,tx,36.87,-77.89,2.2,,,,3,us-fcc-lms,2026-12-28
+us-pdgrz,,,,107700,WWWT-FM,21636,US-VA,Manassas,tx,38.74,-77.84,20,,,,3,us-fcc-lms,2026-12-28
+us-zq8yt,,,,107700,WMOV-FM,31123,US-VA,Norfolk,tx,36.81,-76.28,15,,,,3,us-fcc-lms,2026-12-28
+us-4x7fw,,,,107700,W299DB,51896,US-VA,Richmond,tx,37.51,-77.51,0.03,,,,3,us-fcc-lms,2026-12-28
+us-6ghmr,,,,107900,WYYD,74282,US-VA,Amherst,tx,37.47,-79.37,4,,,,3,us-fcc-lms,2026-12-28
+us-4wycr,,,,107900,W300CN,148178,US-VA,Harrisonburg,tx,38.39,-78.77,0.25,,,,3,us-fcc-lms,2026-12-28
+us-bwv3f,,,,107900,W300DS,201076,US-VA,Norton,tx,36.90,-82.62,0.17,,,,3,us-fcc-lms,2026-12-28
+us-6ghmr,,,,107900,WYYD-FM1,74283,US-VA,Roanoke,tx,37.28,-79.99,2.5,,,,3,us-fcc-lms,2026-12-28
+us-j18j8,,,,107900,WBQK,73906,US-VA,West Point,tx,37.53,-76.80,4,,,,3,us-fcc-lms,2026-12-28

@@ -1,0 +1,448 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+ch-tdw20,44B1,E1,,,,,,,,,,,,,,2,ch-bakom-srg-dab,2026-12-28
+ch-tdw20,45B1,E1,,,,,,,,,,,,,,2,ch-bakom-srg-dab,2026-12-28
+ch-tdw20,46B1,E1,,,,,,,,,,,,,,2,ch-bakom-srg-dab,2026-12-28
+ch-tdw20,47B1,E1,,,,,,,,,,,,,,2,ch-bakom-srg-dab,2026-12-28
+ch-tdw20,48B1,E1,,,,,,,,,,,,,,2,ch-bakom-srg-dab,2026-12-28
+ch-tdw20,49B1,E1,,,,,,,,,,,,,,2,ch-bakom-srg-dab,2026-12-28
+ch-tdw20,4AB1,E1,,,,,,,,,,,,,,2,ch-bakom-srg-dab,2026-12-28
+ch-htb8v,4F09,E1,,87600,,,CH-BE,Muehleberg Stockere,tx,46.95,7.28,2,,,,3,ch-bakom,2026-12-28
+ch-60ypr,4F18,E1,,87600,,,CH-VS,Port Valais Chalavornaire,tx,46.37,6.86,0.5,,,,3,ch-bakom,2026-12-28
+ch-gx8g7,4F1D,E1,,87600,,,CH-BE,Sonceboz Haute Joux,tx,47.18,7.17,0.02,,,,3,ch-bakom,2026-12-28
+ch-9sbrg,4F1B,E1,,87700,,,CH-JU,Montsevelier Champre 2,tx,47.35,7.53,0.02,,,,3,ch-bakom,2026-12-28
+ch-azbyd,42A1,E1,,87800,,,CH-VD,Chavannes S Moudon Velotty,tx,46.67,6.81,0.2,,,,3,ch-bakom,2026-12-28
+ch-azbyd,4AA1,E1,,87800,,,CH-VD,Chavannes S Moudon Velotty,tx,46.67,6.81,0.2,,,,3,ch-bakom,2026-12-28
+ch-4fmxv,4F03,E1,,87800,,,CH-BE,Leuzigen Mettle,tx,47.18,7.46,0.35,,,,3,ch-bakom,2026-12-28
+ch-1ghxd,4F04,E1,,87800,,,CH-SG,S Margrethen Industriestrasse,tx,47.45,9.65,0.05,,,,3,ch-bakom,2026-12-28
+ch-1ghxd,4F04,E1,,87800,,,CH-SG,Vaduz Erbi,tx,47.14,9.53,0.5,,,,3,ch-bakom,2026-12-28
+ch-jzmrv,4F28,E1,,87800,,,CH-SO,Oberbuchsiten Wildweid,tx,47.32,7.77,0.2,,,,3,ch-bakom,2026-12-28
+ch-yzcqk,4F2D,E1,,87800,,,CH-VS,Varen Schattufluee,tx,46.33,7.62,0.3,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,87900,,,CH-NE,Milvignes Cottendart,tx,46.97,6.85,0.078,,,,3,ch-bakom,2026-12-28
+ch-d015e,4F10,E1,,88000,,,CH-LU,Root Michelskreuz,tx,47.11,8.41,2.8,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,88100,,,CH-GL,Schaenis Biberlichopf,tx,47.13,9.07,0.34,,2026,,3,ch-srg-ukw,2026-12-22
+ch-c1m55,43E1,E1,,88100,,,CH-TI,Carona Mt S Salvatore,tx,45.98,8.95,19,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,88100,,,CH-GL,Schaenis Biberlichopf,tx,47.13,9.07,0.34,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,43B1,E1,,88200,,,CH-BE,Bolligen Bantiger,tx,46.98,7.53,5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,43B1,E1,,88200,,,CH-VS,Guttet Feschel Wilerzaelg,tx,46.32,7.67,1.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,88200,,,CH-BE,Bolligen Bantiger,tx,46.98,7.53,5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,88200,,,CH-VS,Guttet Feschel Wilerzaelg,tx,46.32,7.67,1.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-7hd65,4F0E,E1,,88200,,,CH-AG,Frick Frickberg,tx,47.51,8.04,0.015,,,,3,ch-bakom,2026-12-28
+ch-tjmg4,4F32,E1,,88300,,,CH-BL,Nenzlingen Uf Egg,tx,47.46,7.56,0.1,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,88400,,,CH-UR,Andermatt Baezberg,tx,46.64,8.58,0.15,,2026,,3,ch-srg-ukw,2026-12-22
+ch-c1m55,43E1,E1,,88400,,,CH-TI,Semione Pizzo Matro,tx,46.41,8.92,0.85,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,88400,,,CH-UR,Andermatt Baezberg,tx,46.64,8.58,0.15,,2026,,3,ch-srg-ukw,2026-12-22
+ch-7hd65,4F0E,E1,,88400,,,CH-BL,Sissach Sissacher Flue,tx,47.48,7.82,0.3,,,,3,ch-bakom,2026-12-28
+ch-7jvhz,4F14,E1,,88400,,,CH-SZ,Feusisberg Etzel,tx,47.18,8.77,0.5,,,,3,ch-bakom,2026-12-28
+ch-bc3jy,4F17,E1,,88400,,,CH-VD,Chavannes S Moudon Velotty,tx,46.67,6.81,0.2,,,,3,ch-bakom,2026-12-28
+ch-bc3jy,4F17,E1,,88400,,,CH-GE,Monnetier Mornex Petite Gorge,tx,46.15,6.19,1,,,,3,ch-bakom,2026-12-28
+ch-6spd7,4F1C,E1,,88400,,,CH-FR,Estavayer Le Lac Silo Landi,tx,46.84,6.84,0.08,,,,3,ch-bakom,2026-12-28
+ch-zagbf,4F2E,E1,,88400,,,CH-BE,Eggiwil Chnubel,tx,46.86,7.80,0.025,,,,3,ch-bakom,2026-12-28
+ch-dt55w,43A1,E1,,88500,,,CH-GR,Feldis Planign,tx,46.80,9.43,0.065,,2026,,3,ch-srg-ukw,2026-12-22
+ch-144j8,4F26,E1,,88600,,,CH-LU,Werthenstein Grossburst,tx,47.05,8.07,0.05,,,,3,ch-bakom,2026-12-28
+ch-dt55w,43A1,E1,,88800,,,CH-GR,Sta. Maria,town,46.59,10.42,0.25,,2026,,3,ch-srg-ukw,2026-12-22
+ch-dt55w,43A1,E1,,88800,,,CH-GR,Tinizong-Rona Ruegna,tx,46.56,9.62,0.015,,2026,,3,ch-srg-ukw,2026-12-22
+ch-c1m55,43E1,E1,,88800,,,CH-TI,Castel S Pietro Caviano,tx,45.88,9.01,7.3,,2026,,3,ch-srg-ukw,2026-12-22
+ch-882s1,4F05,E1,,88800,,,CH-BL,Nenzlingen Eggflue,tx,47.45,7.58,0.4,,,,3,ch-bakom,2026-12-28
+ch-b62yx,4F06,E1,,88800,,,CH-BE,Reichenbach Niesen,tx,46.65,7.65,0.2,,,,3,ch-bakom,2026-12-28
+ch-d015e,4F10,E1,,88800,,,CH-LU,Willisau Ankenloch,tx,47.12,8.01,0.03,,,,3,ch-bakom,2026-12-28
+ch-pam0d,4F23,E1,,88900,,,CH-TI,Mezzovico Vira La Cuntrada,tx,46.09,8.92,0.006,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,89000,,,CH-BE,Sonceboz Haute Joux,tx,47.18,7.17,0.02,,,,3,ch-bakom,2026-12-28
+ch-dt55w,43A1,E1,,89100,,,CH-GR,Celerina Laret,tx,46.51,9.84,2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-bc3jy,4F17,E1,,89100,,,CH-VS,S Gingolph Grand Devin,tx,46.38,6.81,0.3,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,89300,,,CH-ZH,Flurlingen Cholfirst,tx,47.68,8.65,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,89300,,,CH-ZH,Flurlingen Cholfirst,tx,47.68,8.65,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-1ghxd,4F04,E1,,89300,,,CH-SG,Rorschacherberg Hof,tx,47.47,9.52,1,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,89400,,,CH-UR,Attinghausen Schiltwald,tx,46.87,8.61,0.4,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,43B1,E1,,89400,,,CH-VS,Visperterminen Gebidem,tx,46.27,7.94,2.4,,2026,,3,ch-srg-ukw,2026-12-22
+ch-c1m55,43E1,E1,,89400,,,CH-TI,Pianezzo Mt Di Paudo,tx,46.17,9.04,2.8,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,89400,,,CH-UR,Attinghausen Schiltwald,tx,46.87,8.61,0.4,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,89400,,,CH-VS,Visperterminen Gebidem,tx,46.27,7.94,2.4,,2026,,3,ch-srg-ukw,2026-12-22
+ch-6spd7,4F1C,E1,,89400,,,CH-FR,Sorens Gibloux,tx,46.68,7.04,1.75,,,,3,ch-bakom,2026-12-28
+ch-144j8,4F26,E1,,89400,,,CH-SZ,Feusisberg Etzel,tx,47.18,8.77,0.4,,,,3,ch-bakom,2026-12-28
+ch-zagbf,4F2E,E1,,89400,,,CH-BE,Sumiswald Lerchenberg,tx,47.04,7.76,0.03,,,,3,ch-bakom,2026-12-28
+ch-gx8g7,4F1D,E1,,89500,,,CH-BE,Orvin Rochelles,tx,47.16,7.21,0.063,,,,3,ch-bakom,2026-12-28
+ch-cmr2q,4F25,E1,,89600,,,CH-GR,Ruschein Frundsberg,tx,46.78,9.19,0.6,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,89700,,,CH-SO,Oberdorf Nesselboden,tx,47.24,7.51,1.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,89700,,,CH-SO,Oberdorf Nesselboden,tx,47.24,7.51,1.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-gsxj8,4F20,E1,,89800,,,CH-VD,Pont M Du Lac,tx,46.66,6.34,0.5,,,,3,ch-bakom,2026-12-28
+ch-gsxj8,4F20,E1,,89900,,,CH-VD,Chavannes S Moudon Velotty,tx,46.67,6.81,0.2,,,,3,ch-bakom,2026-12-28
+ch-gsxj8,4F20,E1,,89900,,,CH-VD,Vallorbe Day Rosier,tx,46.72,6.40,0.06,,,,3,ch-bakom,2026-12-28
+ch-wnt5z,43E2,E1,,90000,,,CH-TI,Semione Pizzo Matro,tx,46.41,8.92,0.85,,2026,,3,ch-srg-ukw,2026-12-22
+ch-d015e,4F10,E1,,90000,,,CH-SZ,Ingenbohl Urmiberg,tx,47.01,8.59,0.3,,,,3,ch-bakom,2026-12-28
+ch-hxb5f,4F15,E1,,90000,,,CH-ZH,Zuerich Zuerichberg,tx,47.39,8.57,0.16,,,,3,ch-bakom,2026-12-28
+ch-gx8g7,4F1D,E1,,90000,,,CH-BE,Biel Magglingen Baspo,tx,47.14,7.21,0.1,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F1E,E1,,90100,,,CH-VS,Fully Sex Carro,tx,46.15,7.08,0.5,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F3E,E1,,90100,,,CH-VS,Fully Sex Carro,tx,46.15,7.08,0.5,,,,3,ch-bakom,2026-12-28
+ch-htb8v,4F09,E1,,90200,,,CH-FR,Bas Vully Tour Sarrasins,tx,46.96,7.10,0.4,,,,3,ch-bakom,2026-12-28
+ch-htb8v,4F09,E1,,90200,,,CH-FR,Flamatt Silo,tx,46.89,7.31,0.08,,,,3,ch-bakom,2026-12-28
+ch-htb8v,4F09,E1,,90200,,,CH-FR,Villars S Glane Belle Croix,tx,46.80,7.12,0.3,,,,3,ch-bakom,2026-12-28
+ch-7jvhz,4F14,E1,,90200,,,CH-ZH,Winterthur Brueelberg,tx,47.50,8.70,0.15,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,90200,,,CH-NE,Verrieres Les Fourneaux,tx,46.89,6.50,0.1,,,,3,ch-bakom,2026-12-28
+ch-dt55w,43A1,E1,,90300,,,CH-GR,Valzeina Mittagplatte,tx,46.95,9.59,1.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-5mrv3,43B2,E1,,90300,,,CH-VS,Guttet Feschel Wilerzaelg,tx,46.32,7.67,1.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-613p2,4F2B,E1,,90300,,,CH-AG,Moeriken Wildegg Chestenberg,tx,47.43,8.19,0.5,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,90300,,,CH-JU,Bourrignon Les Ordons,tx,47.39,7.23,0.5,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,90300,,,CH-JU,Muriaux Point De Vue,tx,47.20,6.97,0.63,,,,3,ch-bakom,2026-12-28
+ch-gx8g7,4F1D,E1,,90400,,,CH-BE,Plagne Vieux Grenier,tx,47.19,7.29,0.006,,,,3,ch-bakom,2026-12-28
+ch-144j8,4F26,E1,,90500,,,CH-SZ,Arth Rigi Kulm,tx,47.06,8.49,0.5,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,90600,,,CH-BL,Bettingen S Chrischona,tx,47.57,7.69,33,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,90600,,,CH-BL,Bettingen S Chrischona,tx,47.57,7.69,33,,2026,,3,ch-srg-ukw,2026-12-22
+ch-pam0d,4F23,E1,,90600,,,CH-TI,Pianezzo Mt Di Paudo,tx,46.17,9.04,1,,,,3,ch-bakom,2026-12-28
+ch-pam0d,4F23,E1,,90600,,,CH-GR,S Bernardino Acubona,tx,46.46,9.20,0.006,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,90900,,,CH-SZ,Arth Rigi Kulm,tx,47.06,8.49,12.1,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,90900,,,CH-SZ,Arth Rigi Kulm,tx,47.06,8.49,12.1,,2026,,3,ch-srg-ukw,2026-12-22
+ch-60ypr,4F18,E1,,90900,,,CH-VD,Ormont-Dessus Diablerets Cretat,tx,46.36,7.16,0.03,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,91000,,,CH-GR,Feldis Planign,tx,46.80,9.43,0.065,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,91000,,,CH-GR,Feldis Planign,tx,46.80,9.43,0.065,,2026,,3,ch-srg-ukw,2026-12-22
+ch-144j8,4F26,E1,,91100,,,CH-SZ,Wangen Buechberg,tx,47.20,8.91,0.2,,,,3,ch-bakom,2026-12-28
+ch-kr035,43D1,E1,,91200,,,CH-VD,Gingins Barillette,tx,46.43,6.13,19,,2026,,3,ch-srg-ukw,2026-12-22
+ch-yjtdr,43B3,E1,,91300,,,CH-SO,Lostorf Froburg,tx,47.38,7.90,1.2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-d015e,4F10,E1,,91300,,,CH-NW,Ennetbuergen Mattgrat,tx,47.00,8.42,0.1,,,,3,ch-bakom,2026-12-28
+ch-d015e,4F10,E1,,91300,,,CH-SZ,Feusisberg Etzel,tx,47.18,8.77,0.05,,,,3,ch-bakom,2026-12-28
+ch-9sbrg,4F1B,E1,,91400,,,CH-BE,Moutier Mt Graitery,tx,47.26,7.39,0.07,,,,3,ch-bakom,2026-12-28
+ch-gx8g7,4F1D,E1,,91400,,,CH-BE,Romont Hangar Pompiers,tx,47.19,7.34,0.002,,,,3,ch-bakom,2026-12-28
+ch-dt55w,43A1,E1,,91500,,,CH-GR,Ruschein Frundsberg,tx,46.78,9.19,0.22,,2026,,3,ch-srg-ukw,2026-12-22
+ch-wnt5z,43E2,E1,,91500,,,CH-TI,Carona Mt S Salvatore,tx,45.98,8.95,19,,2026,,3,ch-srg-ukw,2026-12-22
+ch-b62yx,4F06,E1,,91500,,,CH-BE,Saanen Rellerligrat,tx,46.51,7.26,0.1,,,,3,ch-bakom,2026-12-28
+ch-40hfx,4F0C,E1,,91500,,,CH-ZH,Flurlingen Cholfirst,tx,47.68,8.65,0.5,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F1E,E1,,91600,,,CH-VS,Orsieres Champex,tx,46.03,7.12,0.3,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F3E,E1,,91600,,,CH-VS,Orsieres Champex,tx,46.03,7.12,0.3,,,,3,ch-bakom,2026-12-28
+ch-5dea8,421F,E1,,91800,,,CH-GE,Monnetier Mornex Petite Gorge,tx,46.15,6.19,1,,,,3,ch-bakom,2026-12-28
+ch-5dea8,4A1F,E1,,91800,,,CH-GE,Monnetier Mornex Petite Gorge,tx,46.15,6.19,1,,,,3,ch-bakom,2026-12-28
+ch-gx8g7,4F1D,E1,,91800,,,CH-BE,Loveresse Moron,tx,47.25,7.24,0.3,,,,3,ch-bakom,2026-12-28
+ch-yzcqk,4F2D,E1,,91800,,,CH-VS,Eggerberg Finnu,tx,46.31,7.89,0.1,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,91900,,,CH-GR,Celerina Laret,tx,46.51,9.84,2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,91900,,,CH-GR,Celerina Laret,tx,46.51,9.84,2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-43x39,4F57,E1,,91900,,,CH-JU,Porrentruy Sur Le Banne,tx,47.41,7.07,0.1,,,,3,ch-bakom,2026-12-28
+ch-gsxj8,4F20,E1,,92100,,,CH-VS,S Gingolph Grand Devin,tx,46.38,6.81,0.3,,,,3,ch-bakom,2026-12-28
+ch-jzmrv,4F28,E1,,92200,,,CH-SO,Oberdorf Nesselboden,tx,47.24,7.51,0.5,,,,3,ch-bakom,2026-12-28
+ch-q3enf,4F2C,E1,,92200,,,CH-AG,Ennetbaden Schartenfels,tx,47.47,8.31,0.05,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,92200,,,CH-JU,Boncourt Deridez,tx,47.50,7.01,0.05,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,92200,,,CH-BE,Pery Prau,tx,47.20,7.25,0.05,,,,3,ch-bakom,2026-12-28
+ch-5dea8,421F,E1,,92300,,,CH-VD,Praz Champs Maitre,tx,46.67,6.43,4,,,,3,ch-bakom,2026-12-28
+ch-5dea8,421F,E1,,92300,,,CH-VD,Vallorbe Day Rosier,tx,46.72,6.40,0.05,,,,3,ch-bakom,2026-12-28
+ch-kr035,43D1,E1,,92300,,,CH-NE,Chaux De Fonds Cornu,tx,47.11,6.86,0.9,,2026,,3,ch-srg-ukw,2026-12-22
+ch-5dea8,4A1F,E1,,92300,,,CH-VD,Praz Champs Maitre,tx,46.67,6.43,4,,,,3,ch-bakom,2026-12-28
+ch-5dea8,4A1F,E1,,92300,,,CH-VD,Vallorbe Day Rosier,tx,46.72,6.40,0.05,,,,3,ch-bakom,2026-12-28
+ch-hxb5f,4F15,E1,,92300,,,CH-AG,Geltwil Vorderwald,tx,47.24,8.32,0.5,,,,3,ch-bakom,2026-12-28
+ch-60ypr,4F18,E1,,92600,,,CH-VS,Massongex Giettes,tx,46.23,6.97,1,,,,3,ch-bakom,2026-12-28
+ch-1ghxd,4F04,E1,,92700,,,CH-GR,Valzeina Mittagplatte,tx,46.95,9.59,3,,,,3,ch-bakom,2026-12-28
+ch-4fmxv,4F03,E1,,92800,,,CH-BE,Seedorf Elemoos,tx,47.02,7.33,1,,,,3,ch-bakom,2026-12-28
+ch-1dy78,4F0D,E1,,92800,,,CH-UR,Seelisberg Weid,tx,46.95,8.57,0.2,,,,3,ch-bakom,2026-12-28
+ch-1ghxd,4F04,E1,,92900,,,CH-SG,S Gallen Peter Und Paul,tx,47.45,9.38,0.3,,,,3,ch-bakom,2026-12-28
+ch-6spd7,4F1C,E1,,92900,,,CH-FR,Granges Paccot Tory,tx,46.82,7.15,0.05,,,,3,ch-bakom,2026-12-28
+ch-2ddt5,,,,93000,,,CH-ZH,Zürich,town,47.37,8.55,,,,,3,ch-station-sites,2026-12-28
+ch-tdw20,43B1,E1,,93000,,,CH-GR,Sta. Maria,town,46.59,10.42,0.25,,2026,,3,ch-srg-ukw,2026-12-22
+ch-5mrv3,43B2,E1,,93000,,,CH-GL,Schaenis Biberlichopf,tx,47.13,9.07,0.34,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,93000,,,CH-GR,Sta. Maria,town,46.59,10.42,0.25,,2026,,3,ch-srg-ukw,2026-12-22
+ch-pam0d,4F23,E1,,93000,,,CH-GR,Roveredo M Laura,tx,46.21,9.11,1,,,,3,ch-bakom,2026-12-28
+ch-144j8,4F26,E1,,93000,,,CH-LU,Geuensee Hoechweidwald,tx,47.20,8.14,0.25,,,,3,ch-bakom,2026-12-28
+ch-y973p,4A30,E1,,93100,,,CH-SG,Bronschhofen Hofberg,tx,47.48,9.05,0.1,,,,3,ch-bakom,2026-12-28
+ch-5mrv3,43B2,E1,,93200,,,CH-BE,Bolligen Bantiger,tx,46.98,7.53,5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-5mrv3,43B2,E1,,93200,,,CH-GR,Feldis Planign,tx,46.80,9.43,0.065,,2026,,3,ch-srg-ukw,2026-12-22
+ch-882s1,4F05,E1,,93200,,,CH-AG,Frick Frickberg,tx,47.51,8.04,0.015,,,,3,ch-bakom,2026-12-28
+ch-d015e,4F10,E1,,93200,,,CH-SZ,Arth Rigi Kulm,tx,47.06,8.49,0.5,,,,3,ch-bakom,2026-12-28
+ch-5dea8,421F,E1,,93300,,,CH-VD,Nyon Levratte,tx,46.39,6.23,0.2,,,,3,ch-bakom,2026-12-28
+ch-5dea8,4A1F,E1,,93300,,,CH-VD,Nyon Levratte,tx,46.39,6.23,0.2,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,93400,,,CH-NE,Noiraigue Les Oeillons,tx,46.95,6.72,0.1,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,93400,,,CH-VD,Cuarny Montela,tx,46.77,6.68,0.2,,,,3,ch-bakom,2026-12-28
+ch-wnt5z,43E2,E1,,93500,,,CH-TI,Pianezzo Mt Di Paudo,tx,46.17,9.04,2.8,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,43B1,E1,,93600,,,CH-BE,Beatenberg Niederhorn,tx,46.71,7.77,3.9,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,93600,,,CH-BE,Beatenberg Niederhorn,tx,46.71,7.77,3.9,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tjmg4,4F32,E1,,93600,,,CH-BL,Liestal Schleifenberg,tx,47.49,7.75,0.08,,,,3,ch-bakom,2026-12-28
+ch-raqd9,4F38,E1,,93600,,,CH-ZH,Zuerich Uetliberg,tx,47.35,8.49,1,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,93600,,,CH-JU,Saulcy Fin,tx,47.30,7.15,0.05,,,,3,ch-bakom,2026-12-28
+ch-1ghxd,4F04,E1,,93700,,,CH-SG,Widnau Viscosestrasse,tx,47.41,9.64,0.05,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,93800,,,CH-GR,Valzeina Mittagplatte,tx,46.95,9.59,1.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,93800,,,CH-GR,Valzeina Mittagplatte,tx,46.95,9.59,1.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-5mrv3,43B2,E1,,93900,,,CH-VS,Visperterminen Gebidem,tx,46.27,7.94,2.4,,2026,,3,ch-srg-ukw,2026-12-22
+ch-1dy78,4F0D,E1,,93900,,,CH-NW,Ennetbuergen Mattgrat,tx,47.00,8.42,0.1,,,,3,ch-bakom,2026-12-28
+ch-5dea8,421F,E1,,94000,,,CH-VD,Bonvillars Champ Lequet,tx,46.86,6.67,1,,,,3,ch-bakom,2026-12-28
+ch-5dea8,4A1F,E1,,94000,,,CH-VD,Bonvillars Champ Lequet,tx,46.86,6.67,1,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F1E,E1,,94000,,,CH-VS,Orsieres La Rosiere,tx,46.05,7.16,0.3,,,,3,ch-bakom,2026-12-28
+ch-613p2,4F2B,E1,,94000,,,CH-SO,Dulliken Engelberg,tx,47.34,7.94,0.1,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F3E,E1,,94000,,,CH-VS,Orsieres La Rosiere,tx,46.05,7.16,0.3,,,,3,ch-bakom,2026-12-28
+ch-kr035,43D1,E1,,94200,,,CH-JU,Bourrignon Les Ordons,tx,47.39,7.23,9,,2026,,3,ch-srg-ukw,2026-12-22
+ch-d015e,4F10,E1,,94200,,,CH-LU,Geuensee Hoechweidwald,tx,47.20,8.14,0.25,,,,3,ch-bakom,2026-12-28
+ch-d015e,4F10,E1,,94200,,,CH-OW,Sarnen Ramersberg,tx,46.90,8.24,0.2,,,,3,ch-bakom,2026-12-28
+ch-6spd7,4F1C,E1,,94200,,,CH-FR,Chatel S Denis,tx,46.53,6.90,0.1,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,94200,,,CH-NE,Fleurier Chapeau De Napoleon,tx,46.90,6.57,0.05,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,94200,,,CH-NE,Hauts Geneveys Silo,tx,47.05,6.87,0.3,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,94200,,,CH-NE,Neuchatel Avenue Gare,tx,46.99,6.93,0.006,,,,3,ch-bakom,2026-12-28
+ch-raqd9,4F38,E1,,94200,,,CH-ZH,Zuerich Zuerichberg,tx,47.39,8.57,0.16,,,,3,ch-bakom,2026-12-28
+ch-azbyd,42A1,E1,,94300,,,CH-VD,Vallorbe Day Rosier,tx,46.72,6.40,0.05,,,,3,ch-bakom,2026-12-28
+ch-azbyd,4AA1,E1,,94300,,,CH-VD,Vallorbe Day Rosier,tx,46.72,6.40,0.05,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,94400,,,CH-BE,Ruetschelen Dornegg,tx,47.16,7.76,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-kr035,43D1,E1,,94400,,,CH-VS,Haute Nendaz La Crete,tx,46.19,7.29,2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,94400,,,CH-BE,Ruetschelen Dornegg,tx,47.16,7.76,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-gx8g7,4F1D,E1,,94500,,,CH-BE,Preles Sur La Roche,tx,47.09,7.11,0.1,,,,3,ch-bakom,2026-12-28
+ch-cmr2q,4F25,E1,,94500,,,CH-GR,Sils I D Carschenna,tx,46.70,9.46,0.04,,,,3,ch-bakom,2026-12-28
+ch-tjmg4,4F32,E1,,94500,,,CH-BL,Bettingen S Chrischona,tx,47.57,7.69,1,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,94600,,,CH-ZH,Zuerich Uetliberg,tx,47.35,8.49,1.8,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,94600,,,CH-ZH,Zuerich Uetliberg,tx,47.35,8.49,1.8,,2026,,3,ch-srg-ukw,2026-12-22
+ch-kr035,43D1,E1,,94700,,,CH-VD,Premier Buclards,tx,46.71,6.43,7.2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-144j8,4F26,E1,,94800,,,CH-LU,Willisau Ankenloch,tx,47.12,8.01,0.03,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,94800,,,CH-NE,Noiraigue Les Oeillons,tx,46.95,6.72,0.05,,,,3,ch-bakom,2026-12-28
+ch-5dea8,421F,E1,,94900,,,CH-VD,Chavannes S Moudon Velotty,tx,46.67,6.81,0.2,,,,3,ch-bakom,2026-12-28
+ch-5dea8,4A1F,E1,,94900,,,CH-VD,Chavannes S Moudon Velotty,tx,46.67,6.81,0.2,,,,3,ch-bakom,2026-12-28
+ch-b62yx,4F06,E1,,94900,,,CH-BE,Hofstetten B Brienz Breiten,tx,46.76,8.07,0.5,,,,3,ch-bakom,2026-12-28
+ch-q3enf,4F2C,E1,,94900,,,CH-AG,Moeriken Wildegg Chestenberg,tx,47.43,8.19,0.5,,,,3,ch-bakom,2026-12-28
+ch-6spd7,4F1C,E1,,95000,,,CH-FR,Charmey Vounetse,tx,46.63,7.21,0.02,,,,3,ch-bakom,2026-12-28
+ch-yzcqk,4F2D,E1,,95000,,,CH-VS,Saas Fee Hannig,tx,46.11,7.92,0.1,,,,3,ch-bakom,2026-12-28
+ch-5mrv3,43B2,E1,,95100,,,CH-GR,Sta. Maria,town,46.59,10.42,0.25,,2026,,3,ch-srg-ukw,2026-12-22
+ch-yjtdr,43B3,E1,,95100,,,CH-GR,Tarasp,town,46.78,10.28,1.2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-cmr2q,4F25,E1,,95100,,,CH-GR,Feldis Planign,tx,46.80,9.43,0.12,,,,3,ch-bakom,2026-12-28
+ch-5dea8,421F,E1,,95200,,,CH-VS,S Gingolph Grand Devin,tx,46.38,6.81,0.3,,,,3,ch-bakom,2026-12-28
+ch-5dea8,4A1F,E1,,95200,,,CH-VS,S Gingolph Grand Devin,tx,46.38,6.81,0.3,,,,3,ch-bakom,2026-12-28
+ch-5mrv3,43B2,E1,,95400,,,CH-AI,Wildhaus Saentis,tx,47.25,9.34,60,,2026,,3,ch-srg-ukw,2026-12-22
+ch-60ypr,4F18,E1,,95400,,,CH-VS,Martigny Ravoire,tx,46.11,7.05,0.1,,,,3,ch-bakom,2026-12-28
+ch-gx8g7,4F1D,E1,,95500,,,CH-BE,Cormoret,tx,47.16,7.05,0.5,,,,3,ch-bakom,2026-12-28
+ch-gx8g7,4F1D,E1,,95500,,,CH-BE,Moutier Mt Graitery,tx,47.26,7.39,0.07,,,,3,ch-bakom,2026-12-28
+ch-5dea8,,,,95600,,,CH-VD,Publier Chez Demay,tx,46.38,6.56,,,,,3,ch-bakom,2026-12-28
+ch-rmapv,401A,E1,,95600,,,CH-BE,Bolligen Bantiger,tx,46.98,7.53,1,,,,3,ch-bakom,2026-12-28
+ch-b62yx,4F06,E1,,95700,,,CH-BE,Frutigen Hoechst,tx,46.52,7.60,0.1,,,,3,ch-bakom,2026-12-28
+ch-1dy78,4F0D,E1,,95700,,,CH-SZ,Arth Rigi Kulm,tx,47.06,8.49,0.5,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,95800,,,CH-NE,Marin Epagnier Fleur De Lys,tx,47.01,7.00,0.1,,,,3,ch-bakom,2026-12-28
+ch-b62yx,4F06,E1,,95900,,,CH-BE,Grindelwald Holenstein,tx,46.62,7.98,0.05,,,,3,ch-bakom,2026-12-28
+ch-7hd65,4F0E,E1,,95900,,,CH-BL,Nenzlingen Eggflue,tx,47.45,7.58,0.4,,,,3,ch-bakom,2026-12-28
+ch-9sbrg,4F1B,E1,,95900,,,CH-JU,Boncourt Deridez,tx,47.50,7.01,0.05,,,,3,ch-bakom,2026-12-28
+ch-gx8g7,4F1D,E1,,95900,,,CH-BE,Court Frete,tx,47.24,7.33,0.08,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,96000,,,CH-SO,Lostorf Froburg,tx,47.38,7.90,1.2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,96000,,,CH-SO,Lostorf Froburg,tx,47.38,7.90,1.2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-43x39,4F57,E1,,96000,,,CH-JU,Delemont Mexique,tx,47.38,7.36,0.2,,,,3,ch-bakom,2026-12-28
+ch-hxb5f,4F15,E1,,96100,,,CH-SZ,Feusisberg Etzel,tx,47.18,8.77,0.5,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,96300,,,CH-AG,Kuettigen Wasserfluh,tx,47.43,8.02,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-s8ygn,43D2,E1,,96300,,,CH-NE,Chaux De Fonds Cornu,tx,47.11,6.86,0.9,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,96300,,,CH-AG,Kuettigen Wasserfluh,tx,47.43,8.02,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-gx8g7,4F1D,E1,,96300,,,CH-BE,Ins Schalterain,tx,47.03,7.13,1,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,96400,,,CH-GR,Ruschein Frundsberg,tx,46.78,9.19,0.22,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,96400,,,CH-GR,Ruschein Frundsberg,tx,46.78,9.19,0.22,,2026,,3,ch-srg-ukw,2026-12-22
+ch-s8ygn,43D2,E1,,96500,,,CH-VS,Haute Nendaz La Crete,tx,46.19,7.29,2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-gsxj8,4F20,E1,,96500,,,CH-VD,Cuarny Montela,tx,46.77,6.68,0.3,,,,3,ch-bakom,2026-12-28
+ch-mpf85,4F24,E1,,96500,,,CH-TI,Isone Alpe Tiglio,tx,46.15,9.00,4,,,,3,ch-bakom,2026-12-28
+ch-5mrv3,43B2,E1,,96600,,,CH-SZ,Arth Rigi Kulm,tx,47.06,8.49,12.35,,2026,,3,ch-srg-ukw,2026-12-22
+ch-99h2b,4F1E,E1,,96700,,,CH-VS,Evolene La Forclaz,tx,46.09,7.51,0.02,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,96700,,,CH-NE,Cerneux-Pequignot Maix Rochat,tx,47.00,6.65,0.3,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F3E,E1,,96700,,,CH-VS,Evolene La Forclaz,tx,46.09,7.51,0.02,,,,3,ch-bakom,2026-12-28
+ch-b62yx,4F06,E1,,96800,,,CH-BE,Matten B I Rugen,tx,46.68,7.86,0.02,,,,3,ch-bakom,2026-12-28
+ch-azbyd,42A1,E1,,97000,,,CH-VD,Bonvillars Champ Lequet,tx,46.86,6.67,1,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,97000,,,CH-GR,Tinizong-Rona Ruegna,tx,46.56,9.62,0.015,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,97000,,,CH-GR,Tinizong-Rona Ruegna,tx,46.56,9.62,0.015,,2026,,3,ch-srg-ukw,2026-12-22
+ch-azbyd,4AA1,E1,,97000,,,CH-VD,Bonvillars Champ Lequet,tx,46.86,6.67,1,,,,3,ch-bakom,2026-12-28
+ch-60ypr,4F18,E1,,97100,,,CH-VD,Ollon Chamossaire,tx,46.33,7.06,1,,,,3,ch-bakom,2026-12-28
+ch-5mrv3,43B2,E1,,97200,,,CH-BE,Beatenberg Niederhorn,tx,46.71,7.77,3.9,,2026,,3,ch-srg-ukw,2026-12-22
+ch-pam0d,4F23,E1,,97200,,,CH-TI,Castel S Pietro Caviano,tx,45.88,9.01,0.5,,,,3,ch-bakom,2026-12-28
+ch-cmr2q,4F25,E1,,97200,,,CH-GR,Davos Braemabueel,tx,46.78,9.85,0.07,,,,3,ch-bakom,2026-12-28
+ch-5mrv3,43B2,E1,,97300,,,CH-UR,Attinghausen Schiltwald,tx,46.87,8.61,0.4,,2026,,3,ch-srg-ukw,2026-12-22
+ch-jzmrv,4F28,E1,,97300,,,CH-SO,Dulliken Engelberg,tx,47.34,7.94,0.1,,,,3,ch-bakom,2026-12-28
+ch-bc3jy,4F17,E1,,97400,,,CH-VD,Praz Champs Maitre,tx,46.67,6.43,4,,,,3,ch-bakom,2026-12-28
+ch-9sbrg,4F1B,E1,,97400,,,CH-JU,Damvant Lomont,tx,47.36,6.89,0.1,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,97400,,,CH-NE,Neuchatel Grand Chaumont,tx,47.05,6.98,0.1,,,,3,ch-bakom,2026-12-28
+ch-9q72t,4001,E1,,97500,,,CH-ZH,Zuerich Uetliberg,tx,47.35,8.49,1,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,97500,,,CH-BE,Ins Schalterain,tx,47.03,7.13,1,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,97500,,,CH-NE,Chaux De Fonds Loge,tx,47.10,6.86,0.5,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,97500,,,CH-JU,Delemont Rue 23 Juin,tx,47.37,7.34,0.01,,,,3,ch-bakom,2026-12-28
+ch-60ypr,4F18,E1,,97600,,,CH-VD,Chateau D Oex Sarouche,tx,46.45,7.13,0.1,,,,3,ch-bakom,2026-12-28
+ch-60ypr,4F18,E1,,97600,,,CH-VS,Troistorrents Foilleuse,tx,46.23,6.86,0.02,,,,3,ch-bakom,2026-12-28
+ch-gsxj8,4F20,E1,,97600,,,CH-GE,Monnetier Mornex Petite Gorge,tx,46.15,6.19,2,,,,3,ch-bakom,2026-12-28
+ch-xrdgw,4F08,E1,,97700,,,CH-BE,Bolligen Bantiger,tx,46.98,7.53,2,,,,3,ch-bakom,2026-12-28
+ch-yzcqk,4F2D,E1,,97800,,,CH-VS,Leuk Pulligen,tx,46.29,7.64,0.2,,,,3,ch-bakom,2026-12-28
+ch-yzcqk,4F2D,E1,,97800,,,CH-VS,Zermatt Riffelalp Station,tx,46.00,7.75,0.2,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,98000,,,CH-NE,Locle Primeveres,tx,47.05,6.75,0.1,,,,3,ch-bakom,2026-12-28
+ch-5mrv3,43B2,E1,,98100,,,CH-UR,Andermatt Baezberg,tx,46.64,8.58,0.15,,2026,,3,ch-srg-ukw,2026-12-22
+ch-hxb5f,4F15,E1,,98100,,,CH-ZH,Winterthur Brueelberg,tx,47.50,8.70,0.15,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,98200,,,CH-VD,Montmagny Chateau D Eau,tx,46.93,7.01,0.3,,,,3,ch-bakom,2026-12-28
+ch-4fmxv,4F03,E1,,98600,,,CH-BE,Biel Magglingen Baspo,tx,47.14,7.21,0.1,,,,3,ch-bakom,2026-12-28
+ch-dt55w,43A1,E1,,98700,,,CH-GR,Tarasp,town,46.78,10.28,1.2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-5mrv3,43B2,E1,,98700,,,CH-SO,Lostorf Froburg,tx,47.38,7.90,1.2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-wnt5z,43E2,E1,,98800,,,CH-TI,Castel S Pietro Caviano,tx,45.88,9.01,7.3,,2026,,3,ch-srg-ukw,2026-12-22
+ch-9sbrg,4F1B,E1,,98800,,,CH-JU,Rossemaison,tx,47.34,7.35,0.2,,,,3,ch-bakom,2026-12-28
+ch-y973p,4A30,E1,,98900,,,CH-ZH,Hinwil Schaufelbergegg,tx,47.30,8.89,0.4,,,,3,ch-bakom,2026-12-28
+ch-htb8v,4F09,E1,,98900,,,CH-FR,Fribourg Grand Places,tx,46.80,7.15,0.03,,,,3,ch-bakom,2026-12-28
+ch-zagbf,4F2E,E1,,98900,,,CH-BE,Burgdorf Rothoechi,tx,47.05,7.61,0.5,,,,3,ch-bakom,2026-12-28
+ch-5mrv3,43B2,E1,,99000,,,CH-BL,Bettingen S Chrischona,tx,47.57,7.69,33,,2026,,3,ch-srg-ukw,2026-12-22
+ch-99h2b,4F1E,E1,,99000,,,CH-VS,Nendaz Tracouet,tx,46.16,7.28,0.5,,,,3,ch-bakom,2026-12-28
+ch-144j8,4F26,E1,,99000,,,CH-OW,Sarnen Ramersberg,tx,46.90,8.24,0.2,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F3E,E1,,99000,,,CH-VS,Nendaz Tracouet,tx,46.16,7.28,0.5,,,,3,ch-bakom,2026-12-28
+ch-1ghxd,4F04,E1,,99100,,,CH-SG,Buchs Hinterberg,tx,47.16,9.45,0.3,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,99200,,,CH-ZH,Winterthur Brueelberg,tx,47.50,8.70,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,99200,,,CH-ZH,Winterthur Brueelberg,tx,47.50,8.70,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-1ghxd,4F04,E1,,99200,,,CH-AI,Appenzell Sammelplatz,tx,47.35,9.43,0.1,,,,3,ch-bakom,2026-12-28
+ch-cmr2q,4F25,E1,,99200,,,CH-GR,Malix Brambrueesch,tx,46.83,9.52,0.1,,,,3,ch-bakom,2026-12-28
+ch-144j8,4F26,E1,,99200,,,CH-LU,Root Michelskreuz,tx,47.11,8.41,1.5,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,99200,,,CH-JU,Boecourt Peute Cote,tx,47.35,7.20,0.5,,,,3,ch-bakom,2026-12-28
+ch-azbyd,42A1,E1,,99300,,,CH-VS,S Gingolph Grand Devin,tx,46.38,6.81,2,,,,3,ch-bakom,2026-12-28
+ch-yjtdr,43B3,E1,,99300,,,CH-BE,Bolligen Bantiger,tx,46.98,7.53,5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-azbyd,4AA1,E1,,99300,,,CH-VS,S Gingolph Grand Devin,tx,46.38,6.81,2,,,,3,ch-bakom,2026-12-28
+ch-613p2,4F2B,E1,,99300,,,CH-AG,Frick Frickberg,tx,47.51,8.04,0.015,,,,3,ch-bakom,2026-12-28
+ch-bc3jy,4F17,E1,,99500,,,CH-VD,Grandcour Bellevue,tx,46.88,6.94,0.5,,,,3,ch-bakom,2026-12-28
+ch-5mrv3,43B2,E1,,99600,,,CH-ZH,Flurlingen Cholfirst,tx,47.68,8.65,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-5mrv3,43B2,E1,,99600,,,CH-ZH,Zuerich Uetliberg,tx,47.35,8.49,0.7,,2026,,3,ch-srg-ukw,2026-12-22
+ch-s8ygn,43D2,E1,,99600,,,CH-JU,Bourrignon Les Ordons,tx,47.39,7.23,9,,2026,,3,ch-srg-ukw,2026-12-22
+ch-d015e,4F10,E1,,99600,,,CH-LU,Werthenstein Grossburst,tx,47.05,8.07,0.05,,,,3,ch-bakom,2026-12-28
+ch-1ghxd,4F04,E1,,99700,,,CH-SG,Thal Brunnenacker,tx,47.47,9.54,0.05,,,,3,ch-bakom,2026-12-28
+ch-cmr2q,4F25,E1,,99700,,,CH-GR,Davos Gotschnagrat Luftseilbahn,tx,46.86,9.85,0.2,,,,3,ch-bakom,2026-12-28
+ch-s8ygn,43D2,E1,,99800,,,CH-VS,Port Valais Chalavornaire,tx,46.37,6.86,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-bc3jy,4F17,E1,,99900,,,CH-VD,Cuarny Montela,tx,46.77,6.68,0.3,,,,3,ch-bakom,2026-12-28
+ch-htb8v,4F09,E1,,100000,,,CH-BE,Guggisberg Gusteren,tx,46.73,7.32,0.1,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F1E,E1,,100000,,,CH-VS,Chalais Vercorin Cret Midi,tx,46.23,7.53,0.5,,,,3,ch-bakom,2026-12-28
+ch-pam0d,4F23,E1,,100000,,,CH-TI,Carona Mt S Salvatore,tx,45.98,8.95,8,,,,3,ch-bakom,2026-12-28
+ch-pam0d,4F23,E1,,100000,,,CH-TI,Faido Osco,tx,46.49,8.78,0.006,,,,3,ch-bakom,2026-12-28
+ch-yzcqk,4F2D,E1,,100000,,,CH-VS,Saas Grund Tewald,tx,46.13,7.94,0.1,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F3E,E1,,100000,,,CH-VS,Chalais Vercorin Cret Midi,tx,46.23,7.53,0.5,,,,3,ch-bakom,2026-12-28
+ch-s8ygn,43D2,E1,,100100,,,CH-VD,Gingins Barillette,tx,46.43,6.13,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-144j8,4F26,E1,,100100,,,CH-LU,Kriens Sonnenberg,tx,47.04,8.27,1,,,,3,ch-bakom,2026-12-28
+ch-y973p,4A30,E1,,100200,,,CH-TG,Homburg Buechbueel,tx,47.65,9.03,0.5,,,,3,ch-bakom,2026-12-28
+ch-40hfx,4F0C,E1,,100200,,,CH-SH,Schleitheim Lendenberg,tx,47.75,8.48,0.03,,,,3,ch-bakom,2026-12-28
+ch-cmr2q,4F25,E1,,100200,,,CH-GR,Praez Balveins,tx,46.77,9.40,0.05,,,,3,ch-bakom,2026-12-28
+ch-5mrv3,43B2,E1,,100300,,,CH-GR,Celerina Laret,tx,46.51,9.84,2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-s8ygn,43D2,E1,,100300,,,CH-BE,Nods Chasseral,tx,47.13,7.06,20,,2026,,3,ch-srg-ukw,2026-12-22
+ch-5mrv3,43B2,E1,,100400,,,CH-GR,Ruschein Frundsberg,tx,46.78,9.19,0.22,,2026,,3,ch-srg-ukw,2026-12-22
+ch-7jvhz,4F14,E1,,100400,,,CH-ZH,Zuerich Zuerichberg,tx,47.39,8.57,0.36,,,,3,ch-bakom,2026-12-28
+ch-pam0d,4F23,E1,,100500,,,CH-TI,Airolo Pesciuem,tx,46.51,8.61,0.2,,,,3,ch-bakom,2026-12-28
+ch-pam0d,4F23,E1,,100500,,,CH-TI,Avegno Cimetta,tx,46.20,8.79,0.5,,,,3,ch-bakom,2026-12-28
+ch-9sbrg,4F1B,E1,,100600,,,CH-NE,Chaux De Fonds Loge,tx,47.10,6.86,1,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,100600,,,CH-BE,Ins Schalterain,tx,47.03,7.13,1,,,,3,ch-bakom,2026-12-28
+ch-1dy78,4F0D,E1,,100700,,,CH-LU,Willisau Ankenloch,tx,47.12,8.01,0.03,,,,3,ch-bakom,2026-12-28
+ch-zagbf,4F2E,E1,,100700,,,CH-BE,Belpberg Furen,tx,46.86,7.54,0.2,,,,3,ch-bakom,2026-12-28
+ch-5mrv3,43B2,E1,,100800,,,CH-GR,Tinizong-Rona Ruegna,tx,46.56,9.62,0.015,,2026,,3,ch-srg-ukw,2026-12-22
+ch-s8ygn,43D2,E1,,100800,,,CH-VD,Premier Buclards,tx,46.71,6.43,7.25,,2026,,3,ch-srg-ukw,2026-12-22
+ch-9sbrg,4F1B,E1,,100800,,,CH-JU,Bourrignon Les Ordons,tx,47.39,7.23,4.6,,,,3,ch-bakom,2026-12-28
+ch-kpkzd,4F13,E1,,100900,,,CH-ZH,Zuerich Uetliberg,tx,47.35,8.49,1,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,101000,,,CH-NE,Brot Plamboz Plature,tx,47.01,6.79,0.2,,,,3,ch-bakom,2026-12-28
+ch-yzcqk,4F2D,E1,,101000,,,CH-VS,Hohtenn Gampel,tx,46.32,7.75,0.37,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,101000,,,CH-NE,Neuchatel Grand Chaumont,tx,47.05,6.98,0.1,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,101200,,,CH-VD,Grandcour Bellevue,tx,46.88,6.94,0.6,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,101200,,,CH-BE,Loveresse Moron,tx,47.25,7.24,0.3,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,101300,,,CH-GR,Tarasp,town,46.78,10.28,1.2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,101300,,,CH-GR,Tarasp,town,46.78,10.28,1.2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,43B1,E1,,101500,,,CH-AI,Wildhaus Saentis,tx,47.25,9.34,60,,2026,,3,ch-srg-ukw,2026-12-22
+ch-yjtdr,43B3,E1,,101500,,,CH-VS,Guttet Feschel Wilerzaelg,tx,46.32,7.67,1.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,101500,,,CH-AI,Wildhaus Saentis,tx,47.25,9.34,60,,2026,,3,ch-srg-ukw,2026-12-22
+ch-7hd65,4F0E,E1,,101700,,,CH-BL,Bettingen S Chrischona,tx,47.57,7.69,4,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,101700,,,CH-NE,Chaux De Fonds Loge,tx,47.10,6.86,1,,,,3,ch-bakom,2026-12-28
+ch-7ydsv,4F56,E1,,101700,,,CH-BE,Bolligen Bantiger,tx,46.98,7.53,2,,,,3,ch-bakom,2026-12-28
+ch-144j8,4F26,E1,,101800,,,CH-UR,Andermatt Baezberg Kaserne,tx,46.64,8.58,0.16,,,,3,ch-bakom,2026-12-28
+ch-144j8,4F26,E1,,101800,,,CH-NW,Ennetbuergen Mattgrat,tx,47.00,8.42,0.2,,,,3,ch-bakom,2026-12-28
+ch-yzcqk,4F2D,E1,,101800,,,CH-VS,Binn Waldacher,tx,46.37,8.19,0.002,,,,3,ch-bakom,2026-12-28
+ch-yzcqk,4F2D,E1,,101800,,,CH-VS,Leukerbad Gemmi,tx,46.40,7.62,0.02,,,,3,ch-bakom,2026-12-28
+ch-yzcqk,4F2D,E1,,101800,,,CH-VS,Zwischbergen Seehorn,tx,46.18,8.12,0.025,,,,3,ch-bakom,2026-12-28
+ch-raqd9,4F38,E1,,101800,,,CH-SZ,Feusisberg Strickli,tx,47.18,8.77,0.4,,,,3,ch-bakom,2026-12-28
+ch-gsxj8,4F20,E1,,101900,,,CH-VD,Premier Tresillet,tx,46.71,6.45,4,,,,3,ch-bakom,2026-12-28
+ch-yjtdr,43B3,E1,,102000,,,CH-GR,Ruschein Frundsberg,tx,46.78,9.19,0.22,,2026,,3,ch-srg-ukw,2026-12-22
+ch-kr035,43D1,E1,,102000,,,CH-BE,Evilard Hohmatt,tx,47.13,7.20,0.1,,2026,,3,ch-srg-ukw,2026-12-22
+ch-gx8g7,4F1D,E1,,102000,,,CH-BE,Tramelan Lovieres,tx,47.22,7.11,0.05,,,,3,ch-bakom,2026-12-28
+ch-cmr2q,4F25,E1,,102000,,,CH-SG,Walenstadtberg Hintere Wisen,tx,47.14,9.26,0.4,,,,3,ch-bakom,2026-12-28
+ch-raqd9,4F38,E1,,102000,,,CH-ZH,Winterthur Brueelberg,tx,47.50,8.70,0.15,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,102000,,,CH-NE,Locle Primeveres,tx,47.05,6.75,0.1,,,,3,ch-bakom,2026-12-28
+ch-1dy78,4F0D,E1,,102100,,,CH-LU,Root Michelskreuz,tx,47.11,8.41,1.5,,,,3,ch-bakom,2026-12-28
+ch-144j8,4F26,E1,,102200,,,CH-UR,Silenen Schiltwald,tx,46.76,8.67,0.1,,,,3,ch-bakom,2026-12-28
+ch-613p2,4F2B,E1,,102200,,,CH-AG,Ennetbaden Schartenfels,tx,47.47,8.31,0.05,,,,3,ch-bakom,2026-12-28
+ch-yzcqk,4F2D,E1,,102200,,,CH-VS,Visperterminen Gebidem 2,tx,46.28,7.93,1.5,,,,3,ch-bakom,2026-12-28
+ch-kr035,43D1,E1,,102300,,,CH-BE,Nods Chasseral,tx,47.13,7.06,20,,2026,,3,ch-srg-ukw,2026-12-22
+ch-5mrv3,43B2,E1,,102500,,,CH-GR,Valzeina Mittagplatte,tx,46.95,9.59,1.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-144j8,4F26,E1,,102600,,,CH-SZ,Ingenbohl Urmiberg,tx,47.01,8.59,2,,,,3,ch-bakom,2026-12-28
+ch-s8ygn,43D2,E1,,102700,,,CH-BE,Evilard Hohmatt,tx,47.13,7.20,0.1,,2026,,3,ch-srg-ukw,2026-12-22
+ch-hxb5f,4F15,E1,,102800,,,CH-ZH,Zuerich Uetliberg,tx,47.35,8.49,1,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F1E,E1,,102800,,,CH-VS,Arbaz Ayent Pas Maimbre,tx,46.31,7.39,0.5,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F3E,E1,,102800,,,CH-VS,Arbaz Ayent Pas Maimbre,tx,46.31,7.39,0.5,,,,3,ch-bakom,2026-12-28
+ch-yzcqk,4F2D,E1,,102900,,,CH-VS,Toerbel Bina,tx,46.24,7.86,0.15,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,103000,,,CH-BE,Nods Chasseral,tx,47.13,7.06,20,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,103000,,,CH-BE,Nods Chasseral,tx,47.13,7.06,20,,2026,,3,ch-srg-ukw,2026-12-22
+ch-144j8,4F26,E1,,103000,,,CH-UR,Attinghausen Schiltwald,tx,46.87,8.61,0.4,,,,3,ch-bakom,2026-12-28
+ch-tdw20,43B1,E1,,103200,,,CH-ZH,Hinwil Bachtel,tx,47.29,8.89,0.4,,2026,,3,ch-srg-ukw,2026-12-22
+ch-tdw20,44B1,E1,,103200,,,CH-ZH,Hinwil Bachtel,tx,47.29,8.89,0.4,,2026,,3,ch-srg-ukw,2026-12-22
+ch-1ghxd,4F04,E1,,103200,,,CH-SG,Altstaetten Hoher Kasten,tx,47.28,9.49,0.05,,,,3,ch-bakom,2026-12-28
+ch-bc3jy,,,,103300,,,CH-VD,Publier Chez Demay,tx,46.38,6.56,,,,,3,ch-bakom,2026-12-28
+ch-y973p,4A30,E1,,103300,,,CH-ZH,Flurlingen Cholfirst,tx,47.68,8.65,0.2,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F1E,E1,,103300,,,CH-VS,Bagnes Bruson Cot 2,tx,46.06,7.20,0.03,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F3E,E1,,103300,,,CH-VS,Bagnes Bruson Cot 2,tx,46.06,7.20,0.03,,,,3,ch-bakom,2026-12-28
+ch-mh9td,43D3,E1,,103400,,,CH-NE,Chaux De Fonds Cornu,tx,47.11,6.86,0.9,,2026,,3,ch-srg-ukw,2026-12-22
+ch-1dy78,4F0D,E1,,103400,,,CH-SZ,Ingenbohl Urmiberg,tx,47.01,8.59,0.3,,,,3,ch-bakom,2026-12-28
+ch-1dy78,4F0D,E1,,103400,,,CH-OW,Sarnen Ramersberg,tx,46.90,8.24,0.2,,,,3,ch-bakom,2026-12-28
+ch-gx8g7,4F1D,E1,,103400,,,CH-JU,Delemont Mexique,tx,47.38,7.36,0.2,,,,3,ch-bakom,2026-12-28
+ch-yjtdr,43B3,E1,,103500,,,CH-GL,Schaenis Biberlichopf,tx,47.13,9.07,0.34,,2026,,3,ch-srg-ukw,2026-12-22
+ch-y973p,4A30,E1,,103500,,,CH-ZH,Winterthur Brueelberg,tx,47.50,8.70,0.2,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,103500,,,CH-BE,Tramelan Lovieres,tx,47.22,7.11,0.05,,,,3,ch-bakom,2026-12-28
+ch-yjtdr,43B3,E1,,103600,,,CH-BL,Bettingen S Chrischona,tx,47.57,7.69,33,,2026,,3,ch-srg-ukw,2026-12-22
+ch-htb8v,4F09,E1,,103600,,,CH-FR,Gurmels Schapula,tx,46.89,7.17,0.2,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F1E,E1,,103600,,,CH-VS,Mollens Aminona Zironde,tx,46.33,7.52,0.4,,,,3,ch-bakom,2026-12-28
+ch-zagbf,4F2E,E1,,103600,,,CH-BE,Niederhuenigen Barschwandhubel,tx,46.85,7.65,0.15,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F3E,E1,,103600,,,CH-VS,Mollens Aminona Zironde,tx,46.33,7.52,0.4,,,,3,ch-bakom,2026-12-28
+ch-yjtdr,43B3,E1,,103800,,,CH-SZ,Arth Rigi Kulm,tx,47.06,8.49,11.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-kr035,43D1,E1,,103800,,,CH-VS,Port Valais Chalavornaire,tx,46.37,6.86,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-5mrv3,43B2,E1,,103900,,,CH-GR,Tarasp,town,46.78,10.28,1.2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-yjtdr,43B3,E1,,103900,,,CH-VS,Visperterminen Gebidem,tx,46.27,7.94,2.4,,2026,,3,ch-srg-ukw,2026-12-22
+ch-1ghxd,4F04,E1,,103900,,,CH-SG,Thal Steiniger Tisch,tx,47.47,9.57,0.05,,,,3,ch-bakom,2026-12-28
+ch-40hfx,4F0C,E1,,104100,,,CH-SH,Altdorf Ried,tx,47.79,8.66,0.03,,,,3,ch-bakom,2026-12-28
+ch-yjtdr,43B3,E1,,104200,,,CH-UR,Attinghausen Schiltwald,tx,46.87,8.61,0.4,,2026,,3,ch-srg-ukw,2026-12-22
+ch-mh9td,43D3,E1,,104200,,,CH-BE,Nods Chasseral,tx,47.13,7.06,20,,2026,,3,ch-srg-ukw,2026-12-22
+ch-yjtdr,43B3,E1,,104300,,,CH-GR,Valzeina Mittagplatte,tx,46.95,9.59,1.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-99h2b,4F1E,E1,,104300,,,CH-VS,Martigny Chemin Sur Frete,tx,46.09,7.08,0.5,,,,3,ch-bakom,2026-12-28
+ch-99h2b,4F3E,E1,,104300,,,CH-VS,Martigny Chemin Sur Frete,tx,46.09,7.08,0.5,,,,3,ch-bakom,2026-12-28
+ch-1dy78,4F0D,E1,,104400,,,CH-LU,Geuensee Hoechweidwald,tx,47.20,8.14,0.25,,,,3,ch-bakom,2026-12-28
+ch-ttmt0,43E3,E1,,104500,,,CH-TI,Castel S Pietro Caviano,tx,45.88,9.01,7.3,,2026,,3,ch-srg-ukw,2026-12-22
+ch-y973p,4A30,E1,,104500,,,CH-ZH,Zuerich Zuerichberg,tx,47.39,8.57,0.5,,,,3,ch-bakom,2026-12-28
+ch-gx8g7,4F1D,E1,,104500,,,CH-BE,Pery Prau,tx,47.20,7.25,0.05,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,104500,,,CH-BE,Biel Magglingen Baspo,tx,47.14,7.21,0.1,,,,3,ch-bakom,2026-12-28
+ch-yjtdr,43B3,E1,,104700,,,CH-ZH,Flurlingen Cholfirst,tx,47.68,8.65,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-mh9td,43D3,E1,,104700,,,CH-VD,Premier Buclards,tx,46.71,6.43,7.2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-7jvhz,4F14,E1,,104700,,,CH-AG,Geltwil Vorderwald,tx,47.24,8.32,0.5,,,,3,ch-bakom,2026-12-28
+ch-zagbf,4F2E,E1,,104700,,,CH-BE,Ruetschelen Dornegg,tx,47.16,7.76,0.15,,,,3,ch-bakom,2026-12-28
+ch-yjtdr,43B3,E1,,104800,,,CH-UR,Andermatt Baezberg,tx,46.64,8.58,0.15,,2026,,3,ch-srg-ukw,2026-12-22
+ch-mh9td,43D3,E1,,104800,,,CH-JU,Bourrignon Les Ordons,tx,47.39,7.23,9,,2026,,3,ch-srg-ukw,2026-12-22
+ch-1dy78,4F0D,E1,,104900,,,CH-LU,Kriens Sonnenberg,tx,47.04,8.27,1,,,,3,ch-bakom,2026-12-28
+ch-gx8g7,4F1D,E1,,104900,,,CH-BE,Gals Jolimont,tx,47.04,7.08,0.1,,,,3,ch-bakom,2026-12-28
+ch-2ddt5,,,,105000,,,CH-ZH,Zürich,town,47.37,8.55,,,,,3,ch-station-sites,2026-12-28
+ch-mh9td,43D3,E1,,105000,,,CH-BE,Evilard Hohmatt,tx,47.13,7.20,0.1,,2026,,3,ch-srg-ukw,2026-12-22
+ch-cmr2q,4F25,E1,,105000,,,CH-GR,Laax Crap Sogn Gion,tx,46.84,9.22,0.2,,,,3,ch-bakom,2026-12-28
+ch-1ghxd,4F04,E1,,105200,,,CH-AR,Herisau Ramsen,tx,47.39,9.25,0.15,,,,3,ch-bakom,2026-12-28
+ch-yjtdr,43B3,E1,,105300,,,CH-BE,Nods Chasseral,tx,47.13,7.06,20,,2026,,3,ch-srg-ukw,2026-12-22
+ch-yjtdr,43B3,E1,,105600,,,CH-AI,Wildhaus Saentis,tx,47.25,9.34,60,,2026,,3,ch-srg-ukw,2026-12-22
+ch-mh9td,43D3,E1,,105600,,,CH-VD,Gingins Barillette,tx,46.43,6.13,19,,2026,,3,ch-srg-ukw,2026-12-22
+ch-yjtdr,43B3,E1,,105800,,,CH-BE,Beatenberg Niederhorn,tx,46.71,7.77,3.9,,2026,,3,ch-srg-ukw,2026-12-22
+ch-yjtdr,43B3,E1,,105800,,,CH-ZH,Zuerich Uetliberg,tx,47.35,8.49,1.8,,2026,,3,ch-srg-ukw,2026-12-22
+ch-mh9td,43D3,E1,,105800,,,CH-VS,Port Valais Chalavornaire,tx,46.37,6.86,0.5,,2026,,3,ch-srg-ukw,2026-12-22
+ch-43x39,4F57,E1,,105800,,,CH-BE,Cormoret,tx,47.16,7.05,0.5,,,,3,ch-bakom,2026-12-28
+ch-ttmt0,43E3,E1,,105900,,,CH-TI,Semione Pizzo Matro,tx,46.41,8.92,0.85,,2026,,3,ch-srg-ukw,2026-12-22
+ch-40hfx,4F0C,E1,,105900,,,CH-TG,Kaltenbach Späckhof,tx,47.64,8.84,0.02,,,,3,ch-bakom,2026-12-28
+ch-mh9td,43D3,E1,,106000,,,CH-VS,Haute Nendaz La Crete,tx,46.19,7.29,2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-ttmt0,43E3,E1,,106000,,,CH-TI,Carona Mt S Salvatore,tx,45.98,8.95,19,,2026,,3,ch-srg-ukw,2026-12-22
+ch-6spd7,4F1C,E1,,106000,,,CH-VD,Grandcour Bellevue,tx,46.88,6.94,0.5,,,,3,ch-bakom,2026-12-28
+ch-zagbf,4F2E,E1,,106000,,,CH-BE,Langnau I E Duersrueti,tx,46.95,7.77,0.2,,,,3,ch-bakom,2026-12-28
+ch-9sbrg,4F1B,E1,,106100,,,CH-NE,Locle Primeveres,tx,47.05,6.75,0.1,,,,3,ch-bakom,2026-12-28
+ch-6spd7,4F1C,E1,,106100,,,CH-FR,Fribourg Grand Places,tx,46.80,7.15,0.03,,,,3,ch-bakom,2026-12-28
+ch-43x39,4F57,E1,,106200,,,CH-BE,Moutier Mt Graitery,tx,47.26,7.39,0.05,,,,3,ch-bakom,2026-12-28
+ch-yjtdr,43B3,E1,,106300,,,CH-GR,Celerina Laret,tx,46.51,9.84,2,,2026,,3,ch-srg-ukw,2026-12-22
+ch-gsxj8,,,,106500,,,CH-VD,Publier Chez Demay,tx,46.38,6.56,,,,,3,ch-bakom,2026-12-28
+ch-1dy78,4F0D,E1,,106500,,,CH-LU,Werthenstein Grossburst,tx,47.05,8.07,0.05,,,,3,ch-bakom,2026-12-28
+ch-9sbrg,4F1B,E1,,106500,,,CH-JU,Muriaux Point De Vue,tx,47.20,6.97,0.63,,,,3,ch-bakom,2026-12-28
+ch-9sbrg,4F1B,E1,,106500,,,CH-JU,Porrentruy Sur Le Banne,tx,47.41,7.07,0.1,,,,3,ch-bakom,2026-12-28
+ch-mpf85,4F24,E1,,106500,,,CH-TI,Castel S Pietro Caviano,tx,45.88,9.01,10,,,,3,ch-bakom,2026-12-28
+ch-yjtdr,43B3,E1,,106600,,,CH-GR,Feldis Planign,tx,46.80,9.43,0.065,,2026,,3,ch-srg-ukw,2026-12-22
+ch-7jvhz,4F14,E1,,106700,,,CH-ZH,Zuerich Uetliberg,tx,47.35,8.49,1,,,,3,ch-bakom,2026-12-28
+ch-gsxj8,4F20,E1,,106700,,,CH-VD,Grandcour Bellevue,tx,46.88,6.94,0.5,,,,3,ch-bakom,2026-12-28
+ch-yjtdr,43B3,E1,,106800,,,CH-GR,Tinizong-Rona Ruegna,tx,46.56,9.62,0.015,,2026,,3,ch-srg-ukw,2026-12-22
+ch-mpf85,4F24,E1,,106800,,,CH-TI,Carona Mt S Salvatore,tx,45.98,8.95,2.6,,,,3,ch-bakom,2026-12-28
+ch-882s1,4F05,E1,,106900,,,CH-BL,Sissach Sissacher Flue,tx,47.48,7.82,0.3,,,,3,ch-bakom,2026-12-28
+ch-htb8v,4F09,E1,,106900,,,CH-FR,S Antoni Chutz,tx,46.82,7.28,0.2,,,,3,ch-bakom,2026-12-28
+ch-azbyd,42A1,E1,,107000,,,CH-GE,Monnetier Mornex Petite Gorge,tx,46.15,6.19,2,,,,3,ch-bakom,2026-12-28
+ch-azbyd,4AA1,E1,,107000,,,CH-GE,Monnetier Mornex Petite Gorge,tx,46.15,6.19,2,,,,3,ch-bakom,2026-12-28
+ch-cmr2q,4F25,E1,,107000,,,CH-GR,Valzeina Mittagplatte,tx,46.95,9.59,3,,,,3,ch-bakom,2026-12-28
+ch-7pz6n,4035,E1,,107100,,,CH-SG,S Gallen Peter Und Paul,tx,47.45,9.38,0.15,,,,3,ch-bakom,2026-12-28
+ch-9sbrg,4F1B,E1,,107100,,,CH-JU,Delemont Rue 23 Juin,tx,47.37,7.34,0.01,,,,3,ch-bakom,2026-12-28
+ch-pam0d,4F23,E1,,107100,,,CH-TI,Gerra Lutri,tx,46.12,8.80,4,,,,3,ch-bakom,2026-12-28
+ch-gnpjc,40DA,E1,,107200,,,CH-SH,Schaffhausen Wepferstrasse,tx,47.71,8.64,0.05,,,,3,ch-bakom,2026-12-28
+ch-azbyd,42A1,E1,,107200,,,CH-VD,Publier Chez Demay,tx,46.38,6.56,3,,,,3,ch-bakom,2026-12-28
+ch-azbyd,42A1,E1,,107200,,,CH-VD,Publier Rue De La Bennaz,tx,46.38,6.55,3,,,,3,ch-bakom,2026-12-28
+ch-azbyd,4AA1,E1,,107200,,,CH-VD,Publier Chez Demay,tx,46.38,6.56,3,,,,3,ch-bakom,2026-12-28
+ch-azbyd,4AA1,E1,,107200,,,CH-VD,Publier Rue De La Bennaz,tx,46.38,6.55,3,,,,3,ch-bakom,2026-12-28
+ch-5mrv3,,,,107300,,,CH-BE,Nods Chasseral,tx,47.13,7.06,,,2026,,3,ch-srg-ukw,2026-12-22
+ch-yjtdr,43B3,E1,,107400,,,CH-GR,Sta. Maria,town,46.59,10.42,0.25,,2026,,3,ch-srg-ukw,2026-12-22
+ch-ttmt0,43E3,E1,,107400,,,CH-TI,Pianezzo Mt Di Paudo,tx,46.17,9.04,2.8,,2026,,3,ch-srg-ukw,2026-12-22
+ch-7jvhz,4F14,E1,,107400,,,CH-ZH,Hinwil Bachtel,tx,47.29,8.89,0.5,,,,3,ch-bakom,2026-12-28
+ch-40hfx,4F0C,E1,,107500,,,CH-SH,Hallau Bergstrasse,tx,47.71,8.46,0.08,,,,3,ch-bakom,2026-12-28
+ch-882s1,4F05,E1,,107600,,,CH-BL,Bettingen S Chrischona,tx,47.57,7.69,4,,,,3,ch-bakom,2026-12-28
+ch-pnd7s,4F22,E1,,107600,,,CH-VD,Cuarny Montela,tx,46.77,6.68,0.3,,,,3,ch-bakom,2026-12-28
+ch-azbyd,42A1,E1,,107900,,,CH-VD,Praz Champs Maitre,tx,46.67,6.43,4,,,,3,ch-bakom,2026-12-28
+ch-azbyd,4AA1,E1,,107900,,,CH-VD,Praz Champs Maitre,tx,46.67,6.43,4,,,,3,ch-bakom,2026-12-28

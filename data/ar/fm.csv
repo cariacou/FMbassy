@@ -1,0 +1,1990 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+ar-ezfbp,,,,87500,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-4tajp,,,,87900,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y1t4k,,,,87900,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cjgxf,,,,87900,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zkf9n,,,,87900,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-vyvkw,,,,88100,,,AR-R,Adolfo Alsina,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-e7ajd,,,,88100,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-ybdwb,,,,88100,,,AR-B,Chacabuco,town,-34.64,-60.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-8x4j1,,,,88100,,,AR-B,Coronel Rosales,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ab2nv,,,,88100,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5n0ps,,,,88100,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-6b1k2,,,,88100,,,AR-H,General Donovan,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qshhm,,,,88100,,,AR-N,General Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-nk4sq,,,,88100,,,AR-B,Mar Chiquita,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-w8wse,,,,88100,,,AR-P,Pilcomayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-d8r99,,,,88100,,,AR-N,Posadas,town,-27.39,-55.92,,,,,3,ar-enacom-dine,2026-12-28
+ar-nvhcd,,,,88300,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-1989q,,,,88300,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-p3r4x,,,,88300,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xdgqt,,,,88300,,,AR-X,Cruz del Eje,town,-30.73,-64.8,,,,,3,ar-enacom-dine,2026-12-28
+ar-dfz1t,,,,88300,,,AR-U,Escalante,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h1p83,,,,88300,,,AR-J,Guaymallen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-her6r,,,,88300,,,AR-S,Iriondo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vf8gz,,,,88300,,,AR-D,Junin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-b9we6,,,,88300,,,AR-B,La Matanza,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-tfqha,,,,88300,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-219ew,,,,88300,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-aqgq9,,,,88300,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7kgd6,,,,88300,,,AR-H,Quitilipi,town,-26.87,-60.22,,,,,3,ar-enacom-dine,2026-12-28
+ar-d4qmb,,,,88300,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-46w1g,,,,88300,,,AR-R,San Javier,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-rs1gm,,,,88300,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-svezj,,,,88300,,,AR-A,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-shhh9,,,,88300,,,AR-Y,San Pedro,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ejpmc,,,,88300,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-r5gcz,,,,88500,,,AR-B,Azul,town,-36.78,-59.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-0rzfs,,,,88500,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zx6r0,,,,88500,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-q09qa,,,,88500,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-fj2e0,,,,88500,,,AR-W,Monte Caseros,town,-30.25,-57.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-8yqv6,,,,88500,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-t1c1h,,,,88500,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-fsxfr,,,,88500,,,AR-N,Posadas,town,-27.39,-55.92,,,,,3,ar-enacom-dine,2026-12-28
+ar-j08d9,,,,88500,,,AR-A,Rosario de Lerma,town,-24.99,-65.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-85jw6,,,,88500,,,AR-X,San Javier,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zw8m4,,,,88500,,,AR-S,San Justo,town,-30.79,-60.59,,,,,3,ar-enacom-dine,2026-12-28
+ar-ebz26,,,,88500,,,AR-M,San Martin,town,-33.08,-68.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-8fxxm,,,,88500,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-9ed3e,,,,88500,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-d7cnq,,,,88500,,,AR-D,Villa Maria,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-j229d,,,,88700,,,AR-W,Bella Vista,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wemcc,,,,88700,,,AR-B,Berazategui,town,-34.77,-58.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-1qx5n,,,,88700,,,AR-B,Bragado,town,-35.12,-60.49,,,,,3,ar-enacom-dine,2026-12-28
+ar-2y3b5,,,,88700,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-q8dxw,,,,88700,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-vm317,,,,88700,,,AR-Z,Deseado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-m9w2t,,,,88700,,,AR-W,Empedrado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7qtyt,,,,88700,,,AR-U,Escalante,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8j476,,,,88700,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-rfx1a,,,,88700,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-58fjc,,,,88700,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-vr57n,,,,88700,,,AR-M,Las Heras,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ejsza,,,,88700,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-353dk,,,,88700,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-18qx2,,,,88700,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-why0k,,,,88700,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-s1tt3,,,,88700,,,AR-E,San Jose,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5y509,,,,88700,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-pr9y9,,,,88700,,,AR-B,San Pedro,town,-33.68,-59.67,,,,,3,ar-enacom-dine,2026-12-28
+ar-tk116,,,,88900,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9mhwh,,,,88900,,,AR-S,Caseros,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-awm77,,,,88900,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vtz50,,,,88900,,,AR-W,Corrientes,town,-27.47,-58.83,,,,,3,ar-enacom-dine,2026-12-28
+ar-6ra74,,,,88900,,,AR-N,El Dorado,town,-26.4,-54.62,,,,,3,ar-enacom-dine,2026-12-28
+ar-kdf0k,,,,88900,,,AR-B,Ezeiza,town,-34.85,-58.52,,,,,3,ar-enacom-dine,2026-12-28
+ar-y2j34,,,,88900,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5h1jv,,,,88900,,,AR-B,General Villegas,town,-35.03,-63.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-12mew,,,,88900,,,AR-E,Gualeguaychu,town,-33.01,-58.52,,,,,3,ar-enacom-dine,2026-12-28
+ar-j9h98,,,,88900,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-2mfgr,,,,88900,,,AR-M,Lavalle,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-n8a4g,,,,88900,,,AR-B,Mar del Plata,town,-38,-57.56,,,,,3,ar-enacom-dine,2026-12-28
+ar-2apph,,,,88900,,,AR-H,Mayor Luis J Fontana,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1sqnv,,,,88900,,,AR-P,Pirane,town,-25.73,-59.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-6g0z3,,,,88900,,,AR-B,Quilmes,town,-34.72,-58.25,,,,,3,ar-enacom-dine,2026-12-28
+ar-bqanx,,,,88900,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-s0qq5,,,,88900,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-4tr29,,,,88900,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-ja2mf,,,,88900,,,AR-T,Tafi Viejo,town,-26.73,-65.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-92h49,,,,89100,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-p0geh,,,,89100,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pkta2,,,,89100,,,AR-U,Escalante,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pcrx7,,,,89100,,,AR-W,Esquina,town,-30.01,-59.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-mrfj4,,,,89100,,,AR-Z,Guer Aike,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1vqef,,,,89100,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-w250h,,,,89100,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-7g77q,,,,89100,,,AR-M,Las Heras,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-k7b2w,,,,89100,,,AR-Q,Loncopue,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-tsp3c,,,,89100,,,AR-B,Puan,town,-37.55,-62.77,,,,,3,ar-enacom-dine,2026-12-28
+ar-kewdx,,,,89100,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-ndmy8,,,,89100,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-fw7xk,,,,89100,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-4hxjw,,,,89100,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0jtwr,,,,89100,,,AR-E,San Salvador,town,-31.62,-58.51,,,,,3,ar-enacom-dine,2026-12-28
+ar-69hyp,,,,89100,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-4spnj,,,,89300,,,AR-N,25 de Mayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-60mv6,,,,89300,,,AR-B,Ayacucho,town,-37.15,-58.49,,,,,3,ar-enacom-dine,2026-12-28
+ar-4d230,,,,89300,,,AR-B,Bragado,town,-35.12,-60.49,,,,,3,ar-enacom-dine,2026-12-28
+ar-67xh2,,,,89300,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-n1fzs,,,,89300,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-ckscv,,,,89300,,,AR-E,Concordia,town,-31.39,-58.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-9mv3p,,,,89300,,,AR-S,Constitucion,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0cbkz,,,,89300,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-34h82,,,,89300,,,AR-W,General Paz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0pvk0,,,,89300,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-r7370,,,,89300,,,AR-M,Godoy Cruz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-c8cxc,,,,89300,,,AR-B,La Matanza,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bbwv1,,,,89300,,,AR-B,Lomas de Zamora,town,-34.76,-58.4,,,,,3,ar-enacom-dine,2026-12-28
+ar-2907t,,,,89300,,,AR-B,Navarro,town,-35.01,-59.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-04s7j,,,,89300,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-p7408,,,,89300,,,AR-M,San Martin,town,-33.08,-68.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-czrf6,,,,89300,,,AR-W,Santo Tome,town,-28.55,-56.04,,,,,3,ar-enacom-dine,2026-12-28
+ar-7wyax,,,,89500,,,AR-B,Almirante Brown,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-tm821,,,,89500,,,AR-B,Almirante Brown,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1rxxw,,,,89500,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-pydat,,,,89500,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cmzma,,,,89500,,,AR-B,Coronel Pringles,town,-37.99,-61.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-q0jwc,,,,89500,,,AR-B,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h041p,,,,89500,,,AR-S,Iriondo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kvzy9,,,,89500,,,AR-E,La Paz,town,-30.74,-59.65,,,,,3,ar-enacom-dine,2026-12-28
+ar-xbq14,,,,89500,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-kv07j,,,,89500,,,AR-M,Malargue,town,-35.48,-69.59,,,,,3,ar-enacom-dine,2026-12-28
+ar-zz282,,,,89500,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-ya1tq,,,,89500,,,AR-W,Monte Caseros,town,-30.25,-57.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-mvgd8,,,,89500,,,AR-B,Pergamino,town,-33.89,-60.57,,,,,3,ar-enacom-dine,2026-12-28
+ar-jkm6p,,,,89500,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-snmy5,,,,89500,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xyhd1,,,,89500,,,AR-S,San Justo,town,-30.79,-60.59,,,,,3,ar-enacom-dine,2026-12-28
+ar-w96w3,,,,89500,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-mrkbh,,,,89500,,,AR-M,San Martin,town,-33.08,-68.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-pshme,,,,89500,,,AR-D,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-c29pf,,,,89500,,,AR-B,San Nicolas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9ys02,,,,89500,,,AR-B,Villa Gesell,town,-37.26,-56.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-jdw56,,,,89500,,,AR-E,Villaguay,town,-31.87,-59.03,,,,,3,ar-enacom-dine,2026-12-28
+ar-6tf05,,,,89700,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-m7n9f,,,,89700,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-vkhak,,,,89700,,,AR-Y,El Carmen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3b0pw,,,,89700,,,AR-U,Futaleufu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-316q8,,,,89700,,,AR-B,General Alvarado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0dy6k,,,,89700,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-q361s,,,,89700,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vser0,,,,89700,,,AR-N,Libertador Gral San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8cndy,,,,89700,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-50d2k,,,,89700,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-vz2w4,,,,89700,,,AR-P,Pilcomayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-w89de,,,,89700,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-fw7xk,,,,89700,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-41vf8,,,,89700,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h5xam,,,,89700,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-bxdxh,,,,89700,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-3fgbh,,,,89700,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-w4chb,,,,89700,,,AR-B,Tres de Febrero,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ds10j,,,,89900,,,AR-S,9 de Julio,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-e8rhy,,,,89900,,,AR-S,Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4fq4a,,,,89900,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-5jka8,,,,89900,,,AR-B,Carmen de Areco,town,-34.38,-59.82,,,,,3,ar-enacom-dine,2026-12-28
+ar-hhw9d,,,,89900,,,AR-L,Chapaleufu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bjnxb,,,,89900,,,AR-B,Ciudad Autónoma de Bs. As,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-55m5f,,,,89900,,,AR-H,Comandante Fernandez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5rdn3,,,,89900,,,AR-M,La Paz,town,-33.46,-67.55,,,,,3,ar-enacom-dine,2026-12-28
+ar-de4hf,,,,89900,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-y0hk9,,,,89900,,,AR-B,Pellegrini,town,-36.27,-63.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-cp39j,,,,89900,,,AR-X,Presidente Roque Saenz Peña,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-x1yy1,,,,89900,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-56agf,,,,89900,,,AR-L,Rancul,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9gd8h,,,,89900,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-rsk7n,,,,89900,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-f1vzt,,,,89900,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-53zd1,,,,89900,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-a3xw2,,,,89900,,,AR-B,San Andres de Giles,town,-34.45,-59.44,,,,,3,ar-enacom-dine,2026-12-28
+ar-r1fth,,,,89900,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-7552e,,,,89900,,,AR-J,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kxkz6,,,,89900,,,AR-B,San Nicolas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-fgmeg,,,,89900,,,AR-B,Trenque Lauquen,town,-35.97,-62.73,,,,,3,ar-enacom-dine,2026-12-28
+ar-3948x,,,,90100,,,AR-B,25 de Mayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jfzcx,,,,90100,,,AR-B,Baradero,town,-33.81,-59.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-bbdf7,,,,90100,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-mx442,,,,90100,,,AR-S,Caseros,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9re95,,,,90100,,,AR-B,Colon,town,-33.9,-61.1,,,,,3,ar-enacom-dine,2026-12-28
+ar-4deyx,,,,90100,,,AR-E,Concordia,town,-31.39,-58.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-ptttt,,,,90100,,,AR-W,Corrientes,town,-27.47,-58.83,,,,,3,ar-enacom-dine,2026-12-28
+ar-5cfzj,,,,90100,,,AR-T,Cruz Alta,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4c523,,,,90100,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-fg3wz,,,,90100,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-74bg7,,,,90100,,,AR-Z,Deseado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mqmy7,,,,90100,,,AR-Z,Deseado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0rqg8,,,,90100,,,AR-B,Dolores,town,-36.32,-57.68,,,,,3,ar-enacom-dine,2026-12-28
+ar-0ha62,,,,90100,,,AR-M,General Alvear,town,-34.98,-67.7,,,,,3,ar-enacom-dine,2026-12-28
+ar-y4crp,,,,90100,,,AR-B,General Paz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zbtr9,,,,90100,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cxttn,,,,90100,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-mwv4g,,,,90100,,,AR-B,Hurlingham,town,-34.59,-58.63,,,,,3,ar-enacom-dine,2026-12-28
+ar-c979f,,,,90100,,,AR-X,Ischilin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wb0my,,,,90100,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-y71cd,,,,90100,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-791cn,,,,90100,,,AR-B,Lincoln,town,-34.87,-61.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-g5w92,,,,90100,,,AR-B,Monte,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-m5pyz,,,,90100,,,AR-B,Pehuajo,town,-35.81,-61.9,,,,,3,ar-enacom-dine,2026-12-28
+ar-183e1,,,,90100,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-9c8yc,,,,90100,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-rc4bs,,,,90100,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-jb4rn,,,,90100,,,AR-A,Rivadavia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mnm2g,,,,90100,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-tkwcs,,,,90100,,,AR-S,San Jeronimo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-d4ss7,,,,90100,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-3xmc6,,,,90100,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-t7599,,,,90100,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-v305k,,,,90100,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-kh1e9,,,,90100,,,AR-E,Tala,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vnf3b,,,,90300,,,AR-B,Chacabuco,town,-34.64,-60.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-m6hhe,,,,90300,,,AR-S,Constitucion,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-c46xv,,,,90300,,,AR-E,Diamante,town,-32.07,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-gkvdr,,,,90300,,,AR-W,Goya,town,-29.14,-59.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-vm113,,,,90300,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-3c8gq,,,,90300,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xvj27,,,,90300,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hd9b0,,,,90300,,,AR-J,Rawson,town,-31.58,-68.54,,,,,3,ar-enacom-dine,2026-12-28
+ar-fspve,,,,90300,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-agbcf,,,,90300,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z41vw,,,,90300,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-cvqrs,,,,90300,,,AR-B,San Pedro,town,-33.68,-59.67,,,,,3,ar-enacom-dine,2026-12-28
+ar-43w83,,,,90300,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-nrw53,,,,90300,,,AR-B,Tapalque,town,-36.36,-60.03,,,,,3,ar-enacom-dine,2026-12-28
+ar-at5nk,,,,90300,,,AR-B,Tornquist,town,-38.1,-62.22,,,,,3,ar-enacom-dine,2026-12-28
+ar-x7fnr,,,,90300,,,AR-X,Totoral,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-fnsc8,,,,90300,,,AR-X,Union,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wymzk,,,,90300,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-qntjx,,,,90300,,,AR-E,Victoria,town,-32.62,-60.15,,,,,3,ar-enacom-dine,2026-12-28
+ar-9fkdm,,,,90500,,,AR-Q,Añelo,town,-38.35,-68.79,,,,,3,ar-enacom-dine,2026-12-28
+ar-pn7xq,,,,90500,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-nev35,,,,90500,,,AR-E,Concordia,town,-31.39,-58.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-14sr5,,,,90500,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-p2mav,,,,90500,,,AR-W,Corrientes,town,-27.47,-58.83,,,,,3,ar-enacom-dine,2026-12-28
+ar-2m1rc,,,,90500,,,AR-W,Curuzu Cuatia,town,-29.79,-58.05,,,,,3,ar-enacom-dine,2026-12-28
+ar-b7er1,,,,90500,,,AR-U,Cushamen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kvyg7,,,,90500,,,AR-Z,Deseado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zds91,,,,90500,,,AR-B,Dolores,town,-36.32,-57.68,,,,,3,ar-enacom-dine,2026-12-28
+ar-y1d2f,,,,90500,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1e383,,,,90500,,,AR-U,Futaleufu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-n7dra,,,,90500,,,AR-B,General Belgrano,town,-35.77,-58.49,,,,,3,ar-enacom-dine,2026-12-28
+ar-6391h,,,,90500,,,AR-Q,Huiliches,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-53xp3,,,,90500,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-my8qh,,,,90500,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-p9kwj,,,,90500,,,AR-Q,Lacar,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4swn8,,,,90500,,,AR-B,Lincoln,town,-34.87,-61.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-9fxd9,,,,90500,,,AR-B,Mercedes,town,-34.65,-59.43,,,,,3,ar-enacom-dine,2026-12-28
+ar-0az61,,,,90500,,,AR-B,Monte Hermoso,town,-38.98,-61.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-w6g36,,,,90500,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-4dh4s,,,,90500,,,AR-B,Patagones,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z2yr6,,,,90500,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7yy06,,,,90500,,,AR-H,Quitilipi,town,-26.87,-60.22,,,,,3,ar-enacom-dine,2026-12-28
+ar-nk3hm,,,,90500,,,AR-S,San Cristobal,town,-30.31,-61.23,,,,,3,ar-enacom-dine,2026-12-28
+ar-d6f24,,,,90500,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gkr48,,,,90500,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-fpy3p,,,,90500,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-3vah1,,,,90500,,,AR-H,Tapenaga,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4jz29,,,,90500,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-d17nq,,,,90500,,,AR-X,Tulumba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ghyfc,,,,90500,,,AR-X,Union,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-j3z3k,,,,90500,,,AR-B,Villarino,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-24sy8,,,,90700,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-0q2c2,,,,90700,,,AR-N,Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2ddq9,,,,90700,,,AR-S,Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1wehf,,,,90700,,,AR-B,Berazategui,town,-34.77,-58.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-gjcfq,,,,90700,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-c4gw5,,,,90700,,,AR-S,Caseros,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zkbyv,,,,90700,,,AR-H,Comandante Fernandez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0k4qt,,,,90700,,,AR-B,Coronel Pringles,town,-37.99,-61.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-1697c,,,,90700,,,AR-E,Diamante,town,-32.07,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-5tj7r,,,,90700,,,AR-B,General las Heras,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-03fmz,,,,90700,,,AR-X,Juarez Celman,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y5h6f,,,,90700,,,AR-N,Obera,town,-27.49,-55.12,,,,,3,ar-enacom-dine,2026-12-28
+ar-jt8p9,,,,90700,,,AR-B,Olavarria,town,-36.89,-60.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-qh9qe,,,,90700,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-k54g8,,,,90700,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-25x3w,,,,90700,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-r62yw,,,,90700,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-rcgjd,,,,90700,,,AR-B,San Isidro,town,-34.47,-58.52,,,,,3,ar-enacom-dine,2026-12-28
+ar-wk0gk,,,,90700,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qpax7,,,,90700,,,AR-Y,San Pedro,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-s3n11,,,,90700,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-4epqa,,,,90700,,,AR-X,Totoral,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-a04c6,,,,90700,,,AR-B,Villa Gesell,town,-37.26,-56.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-hr3jn,,,,90900,,,AR-B,Arrecifes,town,-34.06,-60.1,,,,,3,ar-enacom-dine,2026-12-28
+ar-n06ww,,,,90900,,,AR-B,Balcarce,town,-37.85,-58.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-s04an,,,,90900,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ssv69,,,,90900,,,AR-B,Bragado,town,-35.12,-60.49,,,,,3,ar-enacom-dine,2026-12-28
+ar-re84w,,,,90900,,,AR-B,Chascomus,town,-35.58,-58.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-3rb26,,,,90900,,,AR-G,Ciudad Autónoma de Bs. As,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-v0k57,,,,90900,,,AR-Y,Ciudad Autónoma de Bs. As,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bgtqw,,,,90900,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y5kyd,,,,90900,,,AR-W,Corrientes,town,-27.47,-58.83,,,,,3,ar-enacom-dine,2026-12-28
+ar-1r4nn,,,,90900,,,AR-W,Curuzu Cuatia,town,-29.79,-58.05,,,,,3,ar-enacom-dine,2026-12-28
+ar-cn76n,,,,90900,,,AR-B,Dolores,town,-36.32,-57.68,,,,,3,ar-enacom-dine,2026-12-28
+ar-qczta,,,,90900,,,AR-W,General Alvear,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qwvb3,,,,90900,,,AR-H,General Guemes,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2yfr2,,,,90900,,,AR-B,General Piran,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-b8k0g,,,,90900,,,AR-M,Guaymallen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2j0j2,,,,90900,,,AR-X,Ischilin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y6agk,,,,90900,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-n3f0x,,,,90900,,,AR-Z,Lago Buenos Aires,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wm5a3,,,,90900,,,AR-B,Lomas de Zamora,town,-34.76,-58.4,,,,,3,ar-enacom-dine,2026-12-28
+ar-cb8jd,,,,90900,,,AR-A,Oran,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7pem5,,,,90900,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-3k1bt,,,,90900,,,AR-B,Patagones,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yzbsc,,,,90900,,,AR-B,Quilmes,town,-34.72,-58.25,,,,,3,ar-enacom-dine,2026-12-28
+ar-n73ez,,,,90900,,,AR-A,Rosario de Lerma,town,-24.99,-65.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-60rs1,,,,90900,,,AR-B,San Isidro,town,-34.47,-58.52,,,,,3,ar-enacom-dine,2026-12-28
+ar-ej2h5,,,,90900,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-8vwgx,,,,90900,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-1v7r9,,,,90900,,,AR-M,Santa Rosa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y7p8d,,,,90900,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-16q77,,,,91100,,,AR-B,Alberti,town,-35.03,-60.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-0datz,,,,91100,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-cy3hb,,,,91100,,,AR-X,Cruz del Eje,town,-30.73,-64.8,,,,,3,ar-enacom-dine,2026-12-28
+ar-x6esr,,,,91100,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-n7pnv,,,,91100,,,AR-T,Famailla,town,-27.05,-65.4,,,,,3,ar-enacom-dine,2026-12-28
+ar-wzgap,,,,91100,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-rbfvk,,,,91100,,,AR-B,Guamini,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6w5z5,,,,91100,,,AR-Z,Guer Aike,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jkmaa,,,,91100,,,AR-S,Iriondo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ckbkz,,,,91100,,,AR-B,Lujan,town,-34.57,-59.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-e4575,,,,91100,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-hazmd,,,,91100,,,AR-B,Merlo,town,-34.67,-58.73,,,,,3,ar-enacom-dine,2026-12-28
+ar-9rqqs,,,,91100,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-smseg,,,,91100,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-wm0xx,,,,91100,,,AR-W,Saladas,town,-28.26,-58.62,,,,,3,ar-enacom-dine,2026-12-28
+ar-6g38g,,,,91100,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-2tjrf,,,,91100,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kghjs,,,,91100,,,AR-S,San Lorenzo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jzm5w,,,,91300,,,AR-B,Adrogue,town,-34.8,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-5zm14,,,,91300,,,AR-U,Biedma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-w3sqy,,,,91300,,,AR-B,Carlos Tejedor,town,-35.39,-62.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-5w59r,,,,91300,,,AR-H,Chacabuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yz8zb,,,,91300,,,AR-B,Chascomus,town,-35.58,-58.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-hraa7,,,,91300,,,AR-A,Chicoana,town,-25.11,-65.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-pzqaw,,,,91300,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-rkgt8,,,,91300,,,AR-B,Coronel Pringles,town,-37.99,-61.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-haqf6,,,,91300,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-ex81j,,,,91300,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-jsyfw,,,,91300,,,AR-B,General Alvarado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-w2kfm,,,,91300,,,AR-A,General Guemes,town,-24.67,-65.05,,,,,3,ar-enacom-dine,2026-12-28
+ar-r1h84,,,,91300,,,AR-S,General Obligado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-an1n9,,,,91300,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h3ak8,,,,91300,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-7x9wz,,,,91300,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-zzz5f,,,,91300,,,AR-S,Marcos Juarez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zgmwj,,,,91300,,,AR-M,Mendoza,town,-32.89,-68.85,,,,,3,ar-enacom-dine,2026-12-28
+ar-j5921,,,,91300,,,AR-W,Monte Caseros,town,-30.25,-57.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-8pqyz,,,,91300,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-96gj4,,,,91300,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7a5f0,,,,91300,,,AR-B,Rauch,town,-36.77,-59.09,,,,,3,ar-enacom-dine,2026-12-28
+ar-2w8yg,,,,91300,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-d6f24,,,,91300,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gy896,,,,91300,,,AR-B,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zap9z,,,,91300,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-gbtd8,,,,91300,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-a5jqz,,,,91300,,,AR-B,Villarino,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5bj09,,,,91500,,,AR-H,25 de Mayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h3cmb,,,,91500,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-sv290,,,,91500,,,AR-B,Bolivar,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-e7ch7,,,,91500,,,AR-B,Bragado,town,-35.12,-60.49,,,,,3,ar-enacom-dine,2026-12-28
+ar-qsjp3,,,,91500,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-3ywsw,,,,91500,,,AR-N,Candelaria,town,-27.46,-55.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-rapy9,,,,91500,,,AR-V,Comodoro Rivadavia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0c1z9,,,,91500,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zv6rj,,,,91500,,,AR-N,General Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xavyn,,,,91500,,,AR-L,Guatrache,town,-37.67,-63.54,,,,,3,ar-enacom-dine,2026-12-28
+ar-pps12,,,,91500,,,AR-N,Iguazu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9ntt0,,,,91500,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-a31qc,,,,91500,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-zz4ms,,,,91500,,,AR-B,Las Flores,town,-36.01,-59.1,,,,,3,ar-enacom-dine,2026-12-28
+ar-6vmkv,,,,91500,,,AR-N,Palermo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-f7a1c,,,,91500,,,AR-B,Pergamino,town,-33.89,-60.57,,,,,3,ar-enacom-dine,2026-12-28
+ar-h7mys,,,,91500,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1mhqm,,,,91500,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-4wbwn,,,,91500,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-6gf7s,,,,91500,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-fgf24,,,,91500,,,AR-B,Roque Perez,town,-35.4,-59.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-s7qpj,,,,91500,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-ewgv5,,,,91500,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-n4j7y,,,,91500,,,AR-S,San Cristobal,town,-30.31,-61.23,,,,,3,ar-enacom-dine,2026-12-28
+ar-a4htf,,,,91500,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7tv7r,,,,91500,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-tx885,,,,91500,,,AR-B,Tres Arroyos,town,-38.38,-60.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-0r448,,,,91500,,,AR-B,Villa Gesell,town,-37.26,-56.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-1y0g8,,,,91700,,,AR-B,Balcarce,town,-37.85,-58.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-mryqe,,,,91700,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h5fmm,,,,91700,,,AR-B,Berazategui,town,-34.77,-58.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-2vbnt,,,,91700,,,AR-B,Campana,town,-34.16,-58.96,,,,,3,ar-enacom-dine,2026-12-28
+ar-y477p,,,,91700,,,AR-A,Cerrillos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-p1vz1,,,,91700,,,AR-B,Chascomus,town,-35.58,-58.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-w46g9,,,,91700,,,AR-E,Colon,town,-32.22,-58.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-v8vyd,,,,91700,,,AR-E,Concordia,town,-31.39,-58.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-xs8yr,,,,91700,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mfxkg,,,,91700,,,AR-W,Corrientes,town,-27.47,-58.83,,,,,3,ar-enacom-dine,2026-12-28
+ar-nc5f4,,,,91700,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-t77pp,,,,91700,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1rt25,,,,91700,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-qqs0k,,,,91700,,,AR-M,Godoy Cruz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-chm8p,,,,91700,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-h3ak8,,,,91700,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-86r5h,,,,91700,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-5y94d,,,,91700,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-gg4yq,,,,91700,,,AR-S,San Cristobal,town,-30.31,-61.23,,,,,3,ar-enacom-dine,2026-12-28
+ar-xh3hm,,,,91700,,,AR-S,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z5s44,,,,91700,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-9qyxz,,,,91700,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-9zg1w,,,,91700,,,AR-J,Ullum,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ff9e3,,,,91900,,,AR-B,Avellaneda,town,-34.66,-58.37,,,,,3,ar-enacom-dine,2026-12-28
+ar-aqqx7,,,,91900,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-cvs16,,,,91900,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z91ym,,,,91900,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-pmbh2,,,,91900,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-b25aj,,,,91900,,,AR-W,Esquina,town,-30.01,-59.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-bkzzk,,,,91900,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-60gfn,,,,91900,,,AR-E,Islas del Ibicuy,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jpsyb,,,,91900,,,AR-B,Lanus,town,-34.71,-58.39,,,,,3,ar-enacom-dine,2026-12-28
+ar-484tb,,,,91900,,,AR-A,Oran,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jsg3q,,,,91900,,,AR-J,Rawson,town,-31.58,-68.54,,,,,3,ar-enacom-dine,2026-12-28
+ar-8hrqr,,,,91900,,,AR-B,Recoleta,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dx23y,,,,91900,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-t5mwe,,,,91900,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-12qft,,,,91900,,,AR-F,Rosario Vera Peñaloza,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-524n0,,,,91900,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-d129j,,,,91900,,,AR-B,Salto,town,-34.29,-60.25,,,,,3,ar-enacom-dine,2026-12-28
+ar-3z2jf,,,,91900,,,AR-M,Tunuyan,town,-33.58,-69.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-9715a,,,,92100,,,AR-R,Adolfo Alsina,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-818h4,,,,92100,,,AR-B,Balcarce,town,-37.85,-58.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-bsywv,,,,92100,,,AR-W,Bella Vista,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3v6tg,,,,92100,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-yzakk,,,,92100,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6fh9z,,,,92100,,,AR-J,Caucete,town,-31.65,-68.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-add4f,,,,92100,,,AR-B,Chacabuco,town,-34.64,-60.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-aptd1,,,,92100,,,AR-H,Comandante Fernandez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jdtk2,,,,92100,,,AR-B,Coronel Dorrego,town,-38.72,-61.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-xv5sm,,,,92100,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-017y3,,,,92100,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3kgxf,,,,92100,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hww6t,,,,92100,,,AR-J,Guaymallen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-x6rts,,,,92100,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-6c7mk,,,,92100,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-v9ykq,,,,92100,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-1d1nt,,,,92100,,,AR-P,Pirane,town,-25.73,-59.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-15a0w,,,,92100,,,AR-B,Quilmes,town,-34.72,-58.25,,,,,3,ar-enacom-dine,2026-12-28
+ar-7xa64,,,,92100,,,AR-R,Recoleta,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-khhsw,,,,92100,,,AR-M,San Nicolas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-p5sh5,,,,92100,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-w767h,,,,92100,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-qve45,,,,92100,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-fnfpc,,,,92100,,,AR-B,Tres de Febrero,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h42k8,,,,92100,,,AR-X,Union,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4570w,,,,92100,,,AR-B,Villa Gesell,town,-37.26,-56.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-gzcft,,,,92300,,,AR-B,Alberti,town,-35.03,-60.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-sfk88,,,,92300,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-csk3c,,,,92300,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-rn43t,,,,92300,,,AR-Y,Cochinoca,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bcd03,,,,92300,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-vw456,,,,92300,,,AR-Y,El Carmen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-202st,,,,92300,,,AR-W,Empedrado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0ggwy,,,,92300,,,AR-U,Escalante,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0r3sv,,,,92300,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-xpnf2,,,,92300,,,AR-L,Guatrache,town,-37.67,-63.54,,,,,3,ar-enacom-dine,2026-12-28
+ar-6rzqx,,,,92300,,,AR-M,Guaymallen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xbq14,,,,92300,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-tzfx1,,,,92300,,,AR-B,Lanus,town,-34.71,-58.39,,,,,3,ar-enacom-dine,2026-12-28
+ar-x41m5,,,,92300,,,AR-M,Malargue,town,-35.48,-69.59,,,,,3,ar-enacom-dine,2026-12-28
+ar-5z0je,,,,92300,,,AR-B,Malvinas Argentinas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mnhk3,,,,92300,,,AR-A,Rosario de la Frontera,town,-25.8,-64.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-szd3v,,,,92300,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-wm5z1,,,,92300,,,AR-W,San Cosme,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wd41f,,,,92300,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2c1ej,,,,92300,,,AR-S,San Lorenzo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-s6esp,,,,92300,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-8e96w,,,,92300,,,AR-B,San Pedro,town,-33.68,-59.67,,,,,3,ar-enacom-dine,2026-12-28
+ar-edn2e,,,,92300,,,AR-Y,San Pedro,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mzmvs,,,,92300,,,AR-E,San Salvador,town,-31.62,-58.51,,,,,3,ar-enacom-dine,2026-12-28
+ar-2rp3z,,,,92300,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6mz1p,,,,92300,,,AR-M,Tunuyan,town,-33.58,-69.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-cjj0x,,,,92500,,,AR-H,12 de Octubre,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hvpcv,,,,92500,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-hze00,,,,92500,,,AR-B,Chascomus,town,-35.58,-58.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-5xbqm,,,,92500,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-f1fga,,,,92500,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7wkrs,,,,92500,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-030vq,,,,92500,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-cf8d2,,,,92500,,,AR-M,General Alvear,town,-34.98,-67.7,,,,,3,ar-enacom-dine,2026-12-28
+ar-phtjz,,,,92500,,,AR-A,General Guemes,town,-24.67,-65.05,,,,,3,ar-enacom-dine,2026-12-28
+ar-rrk57,,,,92500,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-n1hc6,,,,92500,,,AR-E,Gualeguaychu,town,-33.01,-58.52,,,,,3,ar-enacom-dine,2026-12-28
+ar-njwrj,,,,92500,,,AR-B,Hipolito Yrigoyen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-whr4h,,,,92500,,,AR-Y,La Quiaca,town,-22.1,-65.6,,,,,3,ar-enacom-dine,2026-12-28
+ar-p7sy0,,,,92500,,,AR-P,Laishi,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-c13vg,,,,92500,,,AR-T,Leales,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4jgbc,,,,92500,,,AR-B,Lincoln,town,-34.87,-61.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-76ap7,,,,92500,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-pxn36,,,,92500,,,AR-N,Obera,town,-27.49,-55.12,,,,,3,ar-enacom-dine,2026-12-28
+ar-8ceyq,,,,92500,,,AR-P,Pirane,town,-25.73,-59.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-zgeam,,,,92500,,,AR-L,Rancul,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-v444j,,,,92500,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-36wgk,,,,92500,,,AR-B,Rivadavia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bxjvj,,,,92500,,,AR-B,Rojas,town,-34.2,-60.73,,,,,3,ar-enacom-dine,2026-12-28
+ar-qnzyw,,,,92500,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-vyn8a,,,,92500,,,AR-S,San Cristobal,town,-30.31,-61.23,,,,,3,ar-enacom-dine,2026-12-28
+ar-n2d9y,,,,92500,,,AR-M,San Martin,town,-33.08,-68.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-z8bgs,,,,92500,,,AR-S,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-c2t8n,,,,92500,,,AR-Q,San Martin de los Andes,town,-40.16,-71.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-dsg67,,,,92500,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-t5e4w,,,,92500,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-r5wtg,,,,92500,,,AR-J,Valle Fertil,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-n4k7y,,,,92500,,,AR-S,Vera,town,-29.46,-60.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-47mee,,,,92500,,,AR-B,Vicente Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7t31j,,,,92700,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-q8m6g,,,,92700,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-s5606,,,,92700,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-qafj6,,,,92700,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jnt4z,,,,92700,,,AR-N,Iguazu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cyde0,,,,92700,,,AR-S,Iriondo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-a31qc,,,,92700,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-crryx,,,,92700,,,AR-A,Oran,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9vajg,,,,92700,,,AR-H,Presidencia de la Plaza,town,-27,-59.84,,,,,3,ar-enacom-dine,2026-12-28
+ar-hgkmg,,,,92700,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-3bm1p,,,,92700,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-p8acm,,,,92700,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-djdwh,,,,92700,,,AR-X,San Javier,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vt16h,,,,92700,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-4v5c4,,,,92700,,,AR-W,San Miguel,town,-28,-57.59,,,,,3,ar-enacom-dine,2026-12-28
+ar-rqy21,,,,92700,,,AR-B,San Nicolas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-q5mv5,,,,92700,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-204wr,,,,92700,,,AR-M,Tunuyan,town,-33.58,-69.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-05zj1,,,,92900,,,AR-R,Adolfo Alsina,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dmt6t,,,,92900,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-c454b,,,,92900,,,AR-B,Chacabuco,town,-34.64,-60.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-mtjy7,,,,92900,,,AR-D,Chacabuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4xk6m,,,,92900,,,AR-D,Ciudad Autónoma de Bs. As,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qccfs,,,,92900,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-peryk,,,,92900,,,AR-E,General Francisco Ramirez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ewkqr,,,,92900,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-kfhaj,,,,92900,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0nh06,,,,92900,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-cr96n,,,,92900,,,AR-D,Pringles,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-699na,,,,92900,,,AR-B,Quilmes,town,-34.72,-58.25,,,,,3,ar-enacom-dine,2026-12-28
+ar-rchn6,,,,92900,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-a117v,,,,92900,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-57tzd,,,,92900,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-gpcgs,,,,92900,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-yz4js,,,,92900,,,AR-W,Santo Tome,town,-28.55,-56.04,,,,,3,ar-enacom-dine,2026-12-28
+ar-60qcz,,,,92900,,,AR-Q,Zapala,town,-38.9,-70.07,,,,,3,ar-enacom-dine,2026-12-28
+ar-sbhay,,,,92900,,,AR-J,Zonda,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-f7hzs,,,,93100,,,AR-B,Campana,town,-34.16,-58.96,,,,,3,ar-enacom-dine,2026-12-28
+ar-dmsf1,,,,93100,,,AR-H,Chacabuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-myzfq,,,,93100,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-nvejz,,,,93100,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-n60rr,,,,93100,,,AR-L,Guatrache,town,-37.67,-63.54,,,,,3,ar-enacom-dine,2026-12-28
+ar-mr54d,,,,93100,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-6r4gx,,,,93100,,,AR-B,Mercedes,town,-34.65,-59.43,,,,,3,ar-enacom-dine,2026-12-28
+ar-6bmm8,,,,93100,,,AR-B,Pergamino,town,-33.89,-60.57,,,,,3,ar-enacom-dine,2026-12-28
+ar-fzwg7,,,,93100,,,AR-B,Puerto Madero,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0q08m,,,,93100,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-nq7hc,,,,93100,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-prqqy,,,,93100,,,AR-B,Roque Perez,town,-35.4,-59.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-f3fm2,,,,93100,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-wfcad,,,,93100,,,AR-W,San Cosme,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zgtqg,,,,93100,,,AR-S,San Cristobal,town,-30.31,-61.23,,,,,3,ar-enacom-dine,2026-12-28
+ar-2dg08,,,,93100,,,AR-S,San Jeronimo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4g3fx,,,,93100,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-tetas,,,,93100,,,AR-E,Uruguay,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-c1hwt,,,,93100,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-22j20,,,,93100,,,AR-B,Villa Gesell,town,-37.26,-56.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-7masj,,,,93300,,,AR-B,9 de Julio,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-r264h,,,,93300,,,AR-B,Arrecifes,town,-34.06,-60.1,,,,,3,ar-enacom-dine,2026-12-28
+ar-myhca,,,,93300,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wbmfq,,,,93300,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zxfgz,,,,93300,,,AR-B,Chascomus,town,-35.58,-58.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-1mana,,,,93300,,,AR-H,Comandante Fernandez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4m2er,,,,93300,,,AR-B,Coronel Rosales,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zwsay,,,,93300,,,AR-B,General Madariaga,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ewkqr,,,,93300,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-gvzxm,,,,93300,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gb4g6,,,,93300,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-fcy2b,,,,93300,,,AR-B,Rivadavia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cv4a2,,,,93300,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-hd8j3,,,,93300,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kecx5,,,,93300,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-vv50q,,,,93300,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-gsmh4,,,,93300,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-tyqd7,,,,93300,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-tmeh1,,,,93300,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-84mcr,,,,93300,,,AR-B,Zarate,town,-34.1,-59.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-ay70y,,,,93500,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-a7px2,,,,93500,,,AR-K,Belen,town,-27.65,-67.03,,,,,3,ar-enacom-dine,2026-12-28
+ar-8mt3t,,,,93500,,,AR-N,Cainguas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-w6fj4,,,,93500,,,AR-X,Calamuchita,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-c15hh,,,,93500,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ja2n5,,,,93500,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-va9a4,,,,93500,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-63pg7,,,,93500,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-k0ejv,,,,93500,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-e1ss0,,,,93500,,,AR-M,Malargue,town,-35.48,-69.59,,,,,3,ar-enacom-dine,2026-12-28
+ar-qjz4t,,,,93500,,,AR-B,Pergamino,town,-33.89,-60.57,,,,,3,ar-enacom-dine,2026-12-28
+ar-hbsej,,,,93500,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-90emz,,,,93500,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-3z29c,,,,93500,,,AR-S,San Lorenzo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qjpry,,,,93500,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-qaarc,,,,93500,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-36k91,,,,93500,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-d1rre,,,,93500,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-84rmr,,,,93500,,,AR-B,Trenque Lauquen,town,-35.97,-62.73,,,,,3,ar-enacom-dine,2026-12-28
+ar-rv631,,,,93500,,,AR-X,Union,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-t1y76,,,,93500,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-sh38m,,,,93700,,,AR-A,Anta,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qztnz,,,,93700,,,AR-W,Bella Vista,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8cjrg,,,,93700,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-h6c4z,,,,93700,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gafdp,,,,93700,,,AR-B,Castelli,town,-36.09,-57.81,,,,,3,ar-enacom-dine,2026-12-28
+ar-cs1jn,,,,93700,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pm1m2,,,,93700,,,AR-E,Colon,town,-32.22,-58.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-qx0b0,,,,93700,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zpp4m,,,,93700,,,AR-D,Coronel Pringles,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-p8eps,,,,93700,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-v7vks,,,,93700,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z600a,,,,93700,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-9xnz4,,,,93700,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cj1hp,,,,93700,,,AR-B,General Villegas,town,-35.03,-63.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-byg6r,,,,93700,,,AR-S,Iriondo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gzw4n,,,,93700,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-2qv35,,,,93700,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6d17c,,,,93700,,,AR-M,Las Heras,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9dhsf,,,,93700,,,AR-N,Libertador Gral San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-r6w26,,,,93700,,,AR-H,Libertador Gral San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ym29j,,,,93700,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-d1mhf,,,,93700,,,AR-W,Paso de los Libres,town,-29.71,-57.09,,,,,3,ar-enacom-dine,2026-12-28
+ar-3vkdz,,,,93700,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-ejhea,,,,93900,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-303xh,,,,93900,,,AR-B,Carmen de Areco,town,-34.38,-59.82,,,,,3,ar-enacom-dine,2026-12-28
+ar-7ftqy,,,,93900,,,AR-E,Concordia,town,-31.39,-58.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-x0qgc,,,,93900,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0r0qt,,,,93900,,,AR-Z,Guer Aike,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y1ez9,,,,93900,,,AR-S,Iriondo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hvs88,,,,93900,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-qhzyf,,,,93900,,,AR-B,Moron,town,-34.65,-58.62,,,,,3,ar-enacom-dine,2026-12-28
+ar-7kfn1,,,,93900,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-cr2cr,,,,93900,,,AR-P,Patiño,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3asjz,,,,93900,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qnzvj,,,,93900,,,AR-H,Quitilipi,town,-26.87,-60.22,,,,,3,ar-enacom-dine,2026-12-28
+ar-tsdne,,,,93900,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-wrjkm,,,,93900,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-5wryz,,,,93900,,,AR-S,San Jeronimo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-k7xm9,,,,93900,,,AR-B,San Telmo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-17hbr,,,,94100,,,AR-J,25 de Mayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3scw2,,,,94100,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5r5vx,,,,94100,,,AR-W,Curuzu Cuatia,town,-29.79,-58.05,,,,,3,ar-enacom-dine,2026-12-28
+ar-k3typ,,,,94100,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-wrmkn,,,,94100,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-nz8bg,,,,94100,,,AR-X,General Roca,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-rmm7q,,,,94100,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-b1wyf,,,,94100,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-k429j,,,,94100,,,AR-M,Las Heras,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-b36vn,,,,94100,,,AR-B,Patagones,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7jx4w,,,,94100,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z1xp9,,,,94100,,,AR-B,Ramallo,town,-33.49,-60.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-6gd59,,,,94100,,,AR-G,Robles,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1w3wf,,,,94100,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-j981x,,,,94100,,,AR-S,San Jeronimo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-g2tcp,,,,94100,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-bk2k5,,,,94100,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-pezce,,,,94100,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-p5neb,,,,94100,,,AR-W,Santo Tome,town,-28.55,-56.04,,,,,3,ar-enacom-dine,2026-12-28
+ar-31t1g,,,,94300,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-nv5ba,,,,94300,,,AR-E,Colon,town,-32.22,-58.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-azmz4,,,,94300,,,AR-B,Coronel Dorrego,town,-38.72,-61.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-2z3st,,,,94300,,,AR-A,General Guemes,town,-24.67,-65.05,,,,,3,ar-enacom-dine,2026-12-28
+ar-fx6sv,,,,94300,,,AR-S,Maximo Paz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1vza8,,,,94300,,,AR-P,Patiño,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zwcn0,,,,94300,,,AR-B,Pergamino,town,-33.89,-60.57,,,,,3,ar-enacom-dine,2026-12-28
+ar-ft2dc,,,,94300,,,AR-B,Rojas,town,-34.2,-60.73,,,,,3,ar-enacom-dine,2026-12-28
+ar-4dh1d,,,,94300,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-r4zm2,,,,94300,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-gcsp1,,,,94300,,,AR-B,San Nicolas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2j3de,,,,94300,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-gbxa6,,,,94300,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-wt1ge,,,,94300,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-pypnm,,,,94500,,,AR-H,9 de Julio,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-phmqj,,,,94500,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-x0frd,,,,94500,,,AR-G,Choya,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-txw28,,,,94500,,,AR-H,Comandante Fernandez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cfedj,,,,94500,,,AR-V,Comodoro Rivadavia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-myzfq,,,,94500,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wtbja,,,,94500,,,AR-L,Conhelo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-w3yq3,,,,94500,,,AR-S,Constitucion,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-k0ejv,,,,94500,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-tcxz2,,,,94500,,,AR-S,General Obligado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-t1tke,,,,94500,,,AR-Q,Lacar,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6gdzv,,,,94500,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-sq99m,,,,94500,,,AR-P,Pilagas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pwzt9,,,,94500,,,AR-J,Rawson,town,-31.58,-68.54,,,,,3,ar-enacom-dine,2026-12-28
+ar-68x2t,,,,94500,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-sp7f3,,,,94500,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-amdfh,,,,94500,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-r4mt4,,,,94500,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z9kgf,,,,94500,,,AR-S,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y0nhq,,,,94500,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0kvsj,,,,94500,,,AR-X,Union,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1rxxw,,,,94700,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-t0eh4,,,,94700,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-x7j2e,,,,94700,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-8c3qv,,,,94700,,,AR-U,Futaleufu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-46vqb,,,,94700,,,AR-M,General Alvear,town,-34.98,-67.7,,,,,3,ar-enacom-dine,2026-12-28
+ar-9d0yt,,,,94700,,,AR-B,General Arenales,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-afzy9,,,,94700,,,AR-W,Goya,town,-29.14,-59.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-48xsz,,,,94700,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-thphh,,,,94700,,,AR-B,Lomas de Zamora,town,-34.76,-58.4,,,,,3,ar-enacom-dine,2026-12-28
+ar-fjndr,,,,94700,,,AR-B,Monte Hermoso,town,-38.98,-61.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-a42br,,,,94700,,,AR-A,Oran,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0eqvp,,,,94700,,,AR-N,Posadas,town,-27.39,-55.92,,,,,3,ar-enacom-dine,2026-12-28
+ar-j2g4g,,,,94700,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-rcdts,,,,94700,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ebee2,,,,94700,,,AR-B,Quilmes,town,-34.72,-58.25,,,,,3,ar-enacom-dine,2026-12-28
+ar-yh60a,,,,94700,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-0m0yd,,,,94700,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-v4y77,,,,94700,,,AR-G,Rivadavia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jb77k,,,,94700,,,AR-G,Robles,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-83575,,,,94700,,,AR-B,San Andres de Giles,town,-34.45,-59.44,,,,,3,ar-enacom-dine,2026-12-28
+ar-d6f24,,,,94700,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bh646,,,,94700,,,AR-S,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-f0hn1,,,,94700,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-ftaxn,,,,94700,,,AR-X,Totoral,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-af1gv,,,,94700,,,AR-B,Villa Gesell,town,-37.26,-56.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-hmhf1,,,,94900,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mbhce,,,,94900,,,AR-B,Dolores,town,-36.32,-57.68,,,,,3,ar-enacom-dine,2026-12-28
+ar-cda5f,,,,94900,,,AR-S,General Obligado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-rmya2,,,,94900,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cwp4z,,,,94900,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5609v,,,,94900,,,AR-Q,Lacar,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-nskmr,,,,94900,,,AR-M,Las Heras,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-geadc,,,,94900,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-ewgv5,,,,94900,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-pc1va,,,,94900,,,AR-A,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yty3r,,,,94900,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-bb11x,,,,94900,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-ayecn,,,,94900,,,AR-B,Tigre,town,-34.43,-58.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-g6yhh,,,,94900,,,AR-X,Union,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2njab,,,,95100,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-65f4m,,,,95100,,,AR-N,Candelaria,town,-27.46,-55.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-g281x,,,,95100,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-b6y8s,,,,95100,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-825m3,,,,95100,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pg0zz,,,,95100,,,AR-B,Lincoln,town,-34.87,-61.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-62yb9,,,,95100,,,AR-A,Metan,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-krz63,,,,95100,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0ed7n,,,,95100,,,AR-T,Rio Chico,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ba4xh,,,,95100,,,AR-L,Rio Colorado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mcae7,,,,95100,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-bx02x,,,,95100,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-y15nz,,,,95100,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-djhff,,,,95100,,,AR-B,Salto,town,-34.29,-60.25,,,,,3,ar-enacom-dine,2026-12-28
+ar-teqj9,,,,95100,,,AR-S,San Justo,town,-30.79,-60.59,,,,,3,ar-enacom-dine,2026-12-28
+ar-qfpet,,,,95100,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-avrhj,,,,95100,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-j4zyy,,,,95100,,,AR-A,Santa Victoria,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6hw1f,,,,95100,,,AR-G,Taboada,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2k0pj,,,,95100,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ehsgw,,,,95100,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-tnj7f,,,,95300,,,AR-N,Apostoles,town,-27.91,-55.75,,,,,3,ar-enacom-dine,2026-12-28
+ar-d7wkg,,,,95300,,,AR-B,Ayacucho,town,-37.15,-58.49,,,,,3,ar-enacom-dine,2026-12-28
+ar-jdxzz,,,,95300,,,AR-B,Carlos Casares,town,-35.62,-61.37,,,,,3,ar-enacom-dine,2026-12-28
+ar-20636,,,,95300,,,AR-B,Chascomus,town,-35.58,-58.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-wvxgc,,,,95300,,,AR-W,Corrientes,town,-27.47,-58.83,,,,,3,ar-enacom-dine,2026-12-28
+ar-wy0dh,,,,95300,,,AR-M,General Alvear,town,-34.98,-67.7,,,,,3,ar-enacom-dine,2026-12-28
+ar-3fm8r,,,,95300,,,AR-M,La Paz,town,-33.46,-67.55,,,,,3,ar-enacom-dine,2026-12-28
+ar-481f9,,,,95300,,,AR-B,Las Flores,town,-36.01,-59.1,,,,,3,ar-enacom-dine,2026-12-28
+ar-ccvp3,,,,95300,,,AR-M,Mendoza,town,-32.89,-68.85,,,,,3,ar-enacom-dine,2026-12-28
+ar-dc4p1,,,,95300,,,AR-B,Navarro,town,-35.01,-59.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-6fapj,,,,95300,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-bytqq,,,,95300,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1qxt6,,,,95300,,,AR-X,Rio Primero,town,-31.33,-63.62,,,,,3,ar-enacom-dine,2026-12-28
+ar-ewnns,,,,95300,,,AR-A,Rosario de la Frontera,town,-25.8,-64.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-w2fx8,,,,95300,,,AR-K,San Fdo del Valle de Catamarca,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jzsg6,,,,95300,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-d9t4y,,,,95300,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-f5vqv,,,,95300,,,AR-X,Santiago del Estero,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jwskf,,,,95300,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-yb7q3,,,,95300,,,AR-B,Tres Arroyos,town,-38.38,-60.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-krrhd,,,,95500,,,AR-R,Adolfo Alsina,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zszp6,,,,95500,,,AR-S,Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3zy2c,,,,95500,,,AR-B,Bolivar,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-t3wmv,,,,95500,,,AR-N,Cainguas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3er42,,,,95500,,,AR-T,Chicligasta,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-k8wny,,,,95500,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-jc37z,,,,95500,,,AR-U,Cushamen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dj4gd,,,,95500,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-zn199,,,,95500,,,AR-Y,El Carmen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jcwn2,,,,95500,,,AR-H,Federacion,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dw0wz,,,,95500,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-67ewz,,,,95500,,,AR-M,Godoy Cruz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9e139,,,,95500,,,AR-B,La Matanza,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0ftk8,,,,95500,,,AR-B,Mar Chiquita,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cdxwz,,,,95500,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-0fbx0,,,,95500,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4h4a2,,,,95500,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-6tv87,,,,95500,,,AR-S,San Cristobal,town,-30.31,-61.23,,,,,3,ar-enacom-dine,2026-12-28
+ar-rbmva,,,,95500,,,AR-B,San Isidro,town,-34.47,-58.52,,,,,3,ar-enacom-dine,2026-12-28
+ar-c46b7,,,,95500,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-84bnf,,,,95500,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-3ndhc,,,,95500,,,AR-T,Santiago del Estero,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-sp8z5,,,,95500,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-t5wtq,,,,95500,,,AR-B,Villa Gesell,town,-37.26,-56.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-bw0r1,,,,95700,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-rey3s,,,,95700,,,AR-H,Chacabuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-r3svz,,,,95700,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-9bz2t,,,,95700,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-203bz,,,,95700,,,AR-B,Rauch,town,-36.77,-59.09,,,,,3,ar-enacom-dine,2026-12-28
+ar-8hg8g,,,,95700,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-v0y2h,,,,95700,,,AR-A,Rosario de la Frontera,town,-25.8,-64.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-cgt4m,,,,95700,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-aneys,,,,95700,,,AR-M,San Martin,town,-33.08,-68.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-ecedc,,,,95700,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-p28my,,,,95700,,,AR-M,Tunuyan,town,-33.58,-69.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-bh96e,,,,95900,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-maw2h,,,,95900,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-4geh3,,,,95900,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mx1pw,,,,95900,,,AR-Y,El Carmen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-482eq,,,,95900,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-n5773,,,,95900,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-g7c17,,,,95900,,,AR-M,Godoy Cruz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-g4xcd,,,,95900,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-ae12s,,,,95900,,,AR-W,Paso de los Libres,town,-29.71,-57.09,,,,,3,ar-enacom-dine,2026-12-28
+ar-7m196,,,,95900,,,AR-P,Pirane,town,-25.73,-59.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-vt44h,,,,95900,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-dm3w1,,,,95900,,,AR-V,Rosario,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0rb4s,,,,95900,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-v1p5n,,,,96100,,,AR-A,Anta,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0sbc6,,,,96100,,,AR-U,Biedma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mkcqh,,,,96100,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-x5m89,,,,96100,,,AR-D,Chacabuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-26bbv,,,,96100,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5w63r,,,,96100,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-saabq,,,,96100,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-2jk44,,,,96100,,,AR-H,General Guemes,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9kw57,,,,96100,,,AR-M,Las Heras,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gs6z9,,,,96100,,,AR-L,Maraco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gajy4,,,,96100,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-raaj7,,,,96100,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-3kzg4,,,,96100,,,AR-N,Posadas,town,-27.39,-55.92,,,,,3,ar-enacom-dine,2026-12-28
+ar-1c8a2,,,,96100,,,AR-B,Rivadavia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-q6g81,,,,96100,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-gj7gf,,,,96100,,,AR-A,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8e1g6,,,,96100,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-hf438,,,,96300,,,AR-E,Diamante,town,-32.07,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-kg7bm,,,,96300,,,AR-Y,El Carmen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zygq4,,,,96300,,,AR-M,General Alvear,town,-34.98,-67.7,,,,,3,ar-enacom-dine,2026-12-28
+ar-acewx,,,,96300,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-5b6b0,,,,96300,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-k7vvp,,,,96300,,,AR-M,Guaymallen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-w8q7d,,,,96300,,,AR-B,Las Flores,town,-36.01,-59.1,,,,,3,ar-enacom-dine,2026-12-28
+ar-a5063,,,,96300,,,AR-M,Las Heras,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-p3t55,,,,96300,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-54ymf,,,,96300,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-kq7eh,,,,96300,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-463c9,,,,96300,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-40wy0,,,,96300,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kq2zk,,,,96300,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-psbk4,,,,96300,,,AR-M,San Martin,town,-33.08,-68.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-74vzd,,,,96300,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-8v4jw,,,,96300,,,AR-B,Zarate,town,-34.1,-59.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-3b7zg,,,,96500,,,AR-B,Ayacucho,town,-37.15,-58.49,,,,,3,ar-enacom-dine,2026-12-28
+ar-nzbnn,,,,96500,,,AR-B,Balcarce,town,-37.85,-58.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-ymqrw,,,,96500,,,AR-N,Cainguas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3y2vd,,,,96500,,,AR-B,Carmen de Areco,town,-34.38,-59.82,,,,,3,ar-enacom-dine,2026-12-28
+ar-462w2,,,,96500,,,AR-S,Caseros,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-k7a21,,,,96500,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h3ckn,,,,96500,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-m9jzs,,,,96500,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ptrdz,,,,96500,,,AR-S,Constitucion,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2cjqs,,,,96500,,,AR-W,Curuzu Cuatia,town,-29.79,-58.05,,,,,3,ar-enacom-dine,2026-12-28
+ar-13ts5,,,,96500,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-gx5ag,,,,96500,,,AR-Z,Deseado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-v990q,,,,96500,,,AR-H,General Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0tea9,,,,96500,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5fj0s,,,,96500,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-chz0w,,,,96500,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ceana,,,,96500,,,AR-B,General Viamonte,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-t34v7,,,,96500,,,AR-Q,Huiliches,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-de30e,,,,96500,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-1rqca,,,,96500,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3h8gv,,,,96500,,,AR-Z,Lago Argentino,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7hhw2,,,,96500,,,AR-M,Mendoza,town,-32.89,-68.85,,,,,3,ar-enacom-dine,2026-12-28
+ar-5a0c4,,,,96500,,,AR-G,Moreno,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-m4t6x,,,,96500,,,AR-A,Oran,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-25ybw,,,,96500,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-wdhem,,,,96500,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-7wpgf,,,,96500,,,AR-N,Posadas,town,-27.39,-55.92,,,,,3,ar-enacom-dine,2026-12-28
+ar-dq6h4,,,,96500,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-fzer3,,,,96500,,,AR-W,Saladas,town,-28.26,-58.62,,,,,3,ar-enacom-dine,2026-12-28
+ar-19bvc,,,,96500,,,AR-L,Trenel,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-v4jat,,,,96700,,,AR-U,Barracas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hktkf,,,,96700,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-qhdmf,,,,96700,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-5hnxz,,,,96700,,,AR-B,Colon,town,-33.9,-61.1,,,,,3,ar-enacom-dine,2026-12-28
+ar-f9mbp,,,,96700,,,AR-X,Cruz del Eje,town,-30.73,-64.8,,,,,3,ar-enacom-dine,2026-12-28
+ar-hf87q,,,,96700,,,AR-X,Ischilin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-fmx6y,,,,96700,,,AR-A,Metan,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qzhhd,,,,96700,,,AR-B,Patagones,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2j9dh,,,,96700,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kvtzr,,,,96700,,,AR-T,Recoleta,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-m9ne7,,,,96700,,,AR-F,Rosario Vera Peñaloza,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5pbt2,,,,96700,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-kf263,,,,96700,,,AR-S,San Lorenzo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vpbv9,,,,96700,,,AR-A,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hke7s,,,,96700,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-d7ynq,,,,96700,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-wwa21,,,,96700,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-a4amk,,,,96700,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-vp2mz,,,,96700,,,AR-B,Villa Gesell,town,-37.26,-56.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-3v1yw,,,,96700,,,AR-B,Villarino,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1cp4n,,,,96900,,,AR-G,Banda,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vq0fs,,,,96900,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-20hf9,,,,96900,,,AR-B,Chascomus,town,-35.58,-58.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-2t1zc,,,,96900,,,AR-F,Chilecito,town,-29.16,-67.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-xfwp0,,,,96900,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-nfsv6,,,,96900,,,AR-B,Coronel Suarez,town,-37.46,-61.93,,,,,3,ar-enacom-dine,2026-12-28
+ar-17wsb,,,,96900,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-fp2t0,,,,96900,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-0s549,,,,96900,,,AR-S,General Obligado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-abpat,,,,96900,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-362eg,,,,96900,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-t60v3,,,,96900,,,AR-X,Minas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-c7947,,,,96900,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-00qpb,,,,96900,,,AR-N,Posadas,town,-27.39,-55.92,,,,,3,ar-enacom-dine,2026-12-28
+ar-cs43h,,,,96900,,,AR-B,Rauch,town,-36.77,-59.09,,,,,3,ar-enacom-dine,2026-12-28
+ar-tz6fq,,,,96900,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-aj72y,,,,96900,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-3e038,,,,96900,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-a8355,,,,96900,,,AR-B,San Nicolas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9fvbd,,,,96900,,,AR-W,Santo Tome,town,-28.55,-56.04,,,,,3,ar-enacom-dine,2026-12-28
+ar-yhpx5,,,,96900,,,AR-B,Suipacha,town,-34.77,-59.69,,,,,3,ar-enacom-dine,2026-12-28
+ar-6fxp5,,,,96900,,,AR-B,Tornquist,town,-38.1,-62.22,,,,,3,ar-enacom-dine,2026-12-28
+ar-dmzwv,,,,96900,,,AR-E,Uruguay,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hnbhf,,,,96900,,,AR-J,Zonda,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vqpyt,,,,97100,,,AR-B,Adolfo Alsina,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1j6g0,,,,97100,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-b1jwh,,,,97100,,,AR-L,Conhelo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jaxe3,,,,97100,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-vjfxw,,,,97100,,,AR-B,Dolores,town,-36.32,-57.68,,,,,3,ar-enacom-dine,2026-12-28
+ar-sw5kp,,,,97100,,,AR-U,Escalante,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cjb7t,,,,97100,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1cr4e,,,,97100,,,AR-W,Lavalle,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4a11j,,,,97100,,,AR-Y,Ledesma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-s97dk,,,,97100,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-6ep1b,,,,97100,,,AR-N,Obera,town,-27.49,-55.12,,,,,3,ar-enacom-dine,2026-12-28
+ar-gh1gj,,,,97100,,,AR-B,Patagones,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-t2py6,,,,97100,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6mmdr,,,,97100,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-a0h58,,,,97100,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-8f0yh,,,,97100,,,AR-A,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bn7dz,,,,97100,,,AR-B,San Nicolas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-j4rgh,,,,97100,,,AR-B,Trenque Lauquen,town,-35.97,-62.73,,,,,3,ar-enacom-dine,2026-12-28
+ar-8td78,,,,97100,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-g1ysx,,,,97300,,,AR-B,Balcarce,town,-37.85,-58.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-d031w,,,,97300,,,AR-B,Campana,town,-34.16,-58.96,,,,,3,ar-enacom-dine,2026-12-28
+ar-rvc20,,,,97300,,,AR-B,Capitan Sarmiento,town,-34.17,-59.79,,,,,3,ar-enacom-dine,2026-12-28
+ar-0hfrt,,,,97300,,,AR-B,Chascomus,town,-35.58,-58.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-ejhew,,,,97300,,,AR-G,Ciudad Autónoma de Bs. As,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3n3dp,,,,97300,,,AR-B,Coronel Rosales,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pbn6f,,,,97300,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-sz8zw,,,,97300,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-v1g07,,,,97300,,,AR-E,Gualeguaychu,town,-33.01,-58.52,,,,,3,ar-enacom-dine,2026-12-28
+ar-ygg1a,,,,97300,,,AR-J,Jachal,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7te2t,,,,97300,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-81dy6,,,,97300,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-1z0mx,,,,97300,,,AR-N,Montecarlo,town,-26.57,-54.76,,,,,3,ar-enacom-dine,2026-12-28
+ar-mpart,,,,97300,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-jdfx7,,,,97300,,,AR-B,Rojas,town,-34.2,-60.73,,,,,3,ar-enacom-dine,2026-12-28
+ar-5a9g2,,,,97300,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-e9nyh,,,,97300,,,AR-B,Saavedra,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jp16z,,,,97300,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-b59x1,,,,97300,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-y4kwe,,,,97300,,,AR-F,Sanagasta,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2gz08,,,,97500,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-cy9fm,,,,97500,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-550fw,,,,97500,,,AR-B,Chacabuco,town,-34.64,-60.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-eznze,,,,97500,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wb0f7,,,,97500,,,AR-E,Feliciano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-r07gh,,,,97500,,,AR-B,General Lamadrid,town,-37.25,-61.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-cyt1n,,,,97500,,,AR-S,General Obligado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vrb1t,,,,97500,,,AR-Z,Guer Aike,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-m6enc,,,,97500,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-s5r4y,,,,97500,,,AR-P,Pirane,town,-25.73,-59.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-bns48,,,,97500,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-xsb07,,,,97500,,,AR-L,Realico,town,-35.04,-64.25,,,,,3,ar-enacom-dine,2026-12-28
+ar-rm8y4,,,,97500,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cc3tn,,,,97500,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-f3ts5,,,,97500,,,AR-B,San Pedro,town,-33.68,-59.67,,,,,3,ar-enacom-dine,2026-12-28
+ar-dm7gj,,,,97500,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-0aq9b,,,,97500,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-x3k32,,,,97500,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-da3k8,,,,97500,,,AR-B,Tapalque,town,-36.36,-60.03,,,,,3,ar-enacom-dine,2026-12-28
+ar-zf8f8,,,,97500,,,AR-T,Yerba Buena,town,-26.81,-65.3,,,,,3,ar-enacom-dine,2026-12-28
+ar-7tk03,,,,97500,,,AR-J,Zonda,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y0a6z,,,,97700,,,AR-N,Apostoles,town,-27.91,-55.75,,,,,3,ar-enacom-dine,2026-12-28
+ar-ycv4n,,,,97700,,,AR-U,Biedma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6xvjg,,,,97700,,,AR-X,Calamuchita,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2qr35,,,,97700,,,AR-J,Caucete,town,-31.65,-68.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-4aj4c,,,,97700,,,AR-M,Córdoba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qyz77,,,,97700,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-r8kwz,,,,97700,,,AR-M,General Alvear,town,-34.98,-67.7,,,,,3,ar-enacom-dine,2026-12-28
+ar-qqs3e,,,,97700,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5pdqs,,,,97700,,,AR-X,General Roca,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dkvyd,,,,97700,,,AR-W,Goya,town,-29.14,-59.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-wry59,,,,97700,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mmvwr,,,,97700,,,AR-Q,Neuquén,town,-38.95,-68.06,,,,,3,ar-enacom-dine,2026-12-28
+ar-jfvre,,,,97700,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-86a2r,,,,97700,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-5wt3z,,,,97700,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-hhc4a,,,,97700,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-8mdzt,,,,97900,,,AR-B,9 de Julio,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8dyx0,,,,97900,,,AR-Q,Alumine,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-fdvy4,,,,97900,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-kwcz2,,,,97900,,,AR-B,Baradero,town,-33.81,-59.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-7qvr3,,,,97900,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-t3wwn,,,,97900,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1np72,,,,97900,,,AR-U,Futaleufu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7tfcj,,,,97900,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-8vmwz,,,,97900,,,AR-B,Laprida,town,-37.54,-60.8,,,,,3,ar-enacom-dine,2026-12-28
+ar-219ew,,,,97900,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-00nyp,,,,97900,,,AR-T,Lules,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7myz6,,,,97900,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-07vzc,,,,97900,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-awgce,,,,97900,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5xtpm,,,,97900,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-d1m6s,,,,97900,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-6125g,,,,97900,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kxxhg,,,,97900,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-9pntw,,,,97900,,,AR-B,Santa Teresita,town,-36.54,-56.69,,,,,3,ar-enacom-dine,2026-12-28
+ar-ft82e,,,,97900,,,AR-J,Sarmiento,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4mc3c,,,,97900,,,AR-B,Tres Arroyos,town,-38.38,-60.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-j6epp,,,,98100,,,AR-B,Berazategui,town,-34.77,-58.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-84qsb,,,,98100,,,AR-B,Bolivar,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5spc9,,,,98100,,,AR-N,Cainguas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-r2nk6,,,,98100,,,AR-X,Calamuchita,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dfq7k,,,,98100,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z8fg6,,,,98100,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-m7k3x,,,,98100,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bg85y,,,,98100,,,AR-B,Coronel Rosales,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3ptxy,,,,98100,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gg42w,,,,98100,,,AR-W,General Paz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mhqgz,,,,98100,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ws9h1,,,,98100,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-mehya,,,,98100,,,AR-E,Gualeguaychu,town,-33.01,-58.52,,,,,3,ar-enacom-dine,2026-12-28
+ar-s8yr5,,,,98100,,,AR-N,Guarani,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-k24tr,,,,98100,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-d4gq3,,,,98100,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-xpwej,,,,98100,,,AR-M,Las Heras,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ktq0v,,,,98100,,,AR-N,Libertador Gral San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-b3twr,,,,98100,,,AR-B,Lomas de Zamora,town,-34.76,-58.4,,,,,3,ar-enacom-dine,2026-12-28
+ar-mc0p5,,,,98100,,,AR-B,Monte Hermoso,town,-38.98,-61.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-7wkvp,,,,98100,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-38x4t,,,,98100,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-d3x4w,,,,98100,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-b13sy,,,,98100,,,AR-B,Ramallo,town,-33.49,-60.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-zd1p4,,,,98100,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-jd8ag,,,,98100,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-sscdw,,,,98100,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-3bbfm,,,,98100,,,AR-N,San Pedro,town,-26.62,-54.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-zg59f,,,,98100,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-vh6hp,,,,98100,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-1qphr,,,,98100,,,AR-J,Ullum,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-c76mg,,,,98300,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-09433,,,,98300,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-b9kt7,,,,98300,,,AR-U,Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9dfyb,,,,98300,,,AR-B,Bragado,town,-35.12,-60.49,,,,,3,ar-enacom-dine,2026-12-28
+ar-dwdqd,,,,98300,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-4c101,,,,98300,,,AR-B,Carlos Tejedor,town,-35.39,-62.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-ya2xf,,,,98300,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-q392n,,,,98300,,,AR-E,Concordia,town,-31.39,-58.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-76bc6,,,,98300,,,AR-B,Coronel Dorrego,town,-38.72,-61.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-y5vrx,,,,98300,,,AR-B,General Pinto,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-94cqr,,,,98300,,,AR-Y,Ledesma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wxqf8,,,,98300,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-8r0c2,,,,98300,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-9j71k,,,,98300,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-mzrz2,,,,98300,,,AR-W,Paso de los Libres,town,-29.71,-57.09,,,,,3,ar-enacom-dine,2026-12-28
+ar-v3ass,,,,98300,,,AR-B,Patagones,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bx71k,,,,98300,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-n8q5z,,,,98300,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-q5h3y,,,,98300,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-6125g,,,,98300,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h40kn,,,,98300,,,AR-M,San Martin,town,-33.08,-68.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-h2z63,,,,98300,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-x2j4z,,,,98500,,,AR-B,Alberti,town,-35.03,-60.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-cq8dg,,,,98500,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-23rs7,,,,98500,,,AR-E,Colon,town,-32.22,-58.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-786b1,,,,98500,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dswy1,,,,98500,,,AR-H,Comandante Fernandez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2kyrk,,,,98500,,,AR-S,Constitucion,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1v9g3,,,,98500,,,AR-B,Coronel Rosales,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jtwxw,,,,98500,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qwp0x,,,,98500,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ad233,,,,98500,,,AR-B,General Villegas,town,-35.03,-63.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-gns5c,,,,98500,,,AR-Q,Lacar,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ehk8e,,,,98500,,,AR-B,Navarro,town,-35.01,-59.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-ba5pt,,,,98500,,,AR-B,Ramallo,town,-33.49,-60.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-9q4rg,,,,98500,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-s9ng6,,,,98500,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-2va38,,,,98500,,,AR-B,San Antonio de Areco,town,-34.25,-59.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-19ba0,,,,98500,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-r6gwx,,,,98500,,,AR-B,Tornquist,town,-38.1,-62.22,,,,,3,ar-enacom-dine,2026-12-28
+ar-4a29h,,,,98500,,,AR-M,Tunuyan,town,-33.58,-69.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-ydeq8,,,,98700,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-fe26a,,,,98700,,,AR-S,Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-en4pm,,,,98700,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-dnr3y,,,,98700,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h30t5,,,,98700,,,AR-U,Escalante,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ssm3f,,,,98700,,,AR-D,Junin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ha6ay,,,,98700,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-fvyd2,,,,98700,,,AR-E,Nogoya,town,-32.39,-59.79,,,,,3,ar-enacom-dine,2026-12-28
+ar-08kyq,,,,98700,,,AR-B,Olavarria,town,-36.89,-60.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-p0ckc,,,,98700,,,AR-A,Oran,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yqbds,,,,98700,,,AR-B,Pergamino,town,-33.89,-60.57,,,,,3,ar-enacom-dine,2026-12-28
+ar-sa8jx,,,,98700,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yqzhk,,,,98700,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-0xv49,,,,98700,,,AR-A,Rosario de la Frontera,town,-25.8,-64.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-s80d9,,,,98700,,,AR-R,San Antonio,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ej92j,,,,98700,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-xv07t,,,,98700,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-mnxh2,,,,98700,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-b8kne,,,,98900,,,AR-B,Bragado,town,-35.12,-60.49,,,,,3,ar-enacom-dine,2026-12-28
+ar-020yc,,,,98900,,,AR-H,Comandante Fernandez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-96b4r,,,,98900,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mprzm,,,,98900,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-p15zj,,,,98900,,,AR-Y,Flores,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ebc2s,,,,98900,,,AR-M,General Alvear,town,-34.98,-67.7,,,,,3,ar-enacom-dine,2026-12-28
+ar-h1t2z,,,,98900,,,AR-N,General Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-tjdzf,,,,98900,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-86g8p,,,,98900,,,AR-Q,Lacar,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zn941,,,,98900,,,AR-B,Monte,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ngj0t,,,,98900,,,AR-R,Pichi Mahuida,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mtxw9,,,,98900,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-v13jd,,,,98900,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-nxrty,,,,98900,,,AR-E,San Salvador,town,-31.62,-58.51,,,,,3,ar-enacom-dine,2026-12-28
+ar-99a8t,,,,99100,,,AR-B,25 de Mayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-56cbe,,,,99100,,,AR-R,Adolfo Alsina,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-epjrv,,,,99100,,,AR-B,Alberti,town,-35.03,-60.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-1jxze,,,,99100,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-b2zck,,,,99100,,,AR-B,Balcarce,town,-37.85,-58.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-bfwv7,,,,99100,,,AR-X,Calamuchita,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9vzng,,,,99100,,,AR-E,Colon,town,-32.22,-58.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-2xgs1,,,,99100,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gfbkf,,,,99100,,,AR-N,Puerto Iguazu,town,-25.6,-54.57,,,,,3,ar-enacom-dine,2026-12-28
+ar-vfpse,,,,99100,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-k0ns9,,,,99100,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-z1zan,,,,99100,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-8czx0,,,,99100,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-qg2yv,,,,99100,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-nysvk,,,,99100,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-8a5ha,,,,99100,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-t2x10,,,,99100,,,AR-B,San Nicolas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yeakd,,,,99100,,,AR-Q,Zapala,town,-38.9,-70.07,,,,,3,ar-enacom-dine,2026-12-28
+ar-xwer8,,,,99300,,,AR-H,Comandante Fernandez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-skp63,,,,99300,,,AR-R,Córdoba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6cer1,,,,99300,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-mf5zj,,,,99300,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h4j5r,,,,99300,,,AR-D,Junin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-sy25a,,,,99300,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-51h01,,,,99300,,,AR-M,Maipu,town,-32.98,-68.79,,,,,3,ar-enacom-dine,2026-12-28
+ar-b83js,,,,99300,,,AR-W,Paso de los Libres,town,-29.71,-57.09,,,,,3,ar-enacom-dine,2026-12-28
+ar-t78dm,,,,99300,,,AR-D,Pringles,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4typv,,,,99300,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-1x7py,,,,99300,,,AR-K,San Fdo del Valle de Catamarca,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pfgjr,,,,99300,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-9tqxx,,,,99500,,,AR-B,Adolfo Alsina,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-exs33,,,,99500,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-2qszk,,,,99500,,,AR-X,Calamuchita,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2ffxp,,,,99500,,,AR-B,Coronel Suarez,town,-37.46,-61.93,,,,,3,ar-enacom-dine,2026-12-28
+ar-q568y,,,,99500,,,AR-X,Cruz del Eje,town,-30.73,-64.8,,,,,3,ar-enacom-dine,2026-12-28
+ar-p02x4,,,,99500,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8nwqk,,,,99500,,,AR-Y,El Carmen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-730c6,,,,99500,,,AR-U,Escalante,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-81e9g,,,,99500,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ss24w,,,,99500,,,AR-X,Ischilin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-r6m5s,,,,99500,,,AR-M,Malargue,town,-35.48,-69.59,,,,,3,ar-enacom-dine,2026-12-28
+ar-7j4q0,,,,99500,,,AR-B,Monte Hermoso,town,-38.98,-61.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-2gfc0,,,,99500,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0fmq3,,,,99500,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-nvkwm,,,,99500,,,AR-N,Puerto el Dorado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z5xdj,,,,99500,,,AR-T,Recoleta,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xnrb1,,,,99500,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-fb1fm,,,,99500,,,AR-B,San Miguel,town,-34.54,-58.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-xtk2p,,,,99500,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-kdaft,,,,99500,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-59q6m,,,,99500,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pmh5c,,,,99500,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-csepr,,,,99500,,,AR-B,Villarino,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gwsn3,,,,99700,,,AR-H,9 de Julio,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zmjjg,,,,99700,,,AR-B,Chascomus,town,-35.58,-58.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-nk55k,,,,99700,,,AR-F,Coronel Felipe Varela,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-p02x4,,,,99700,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0gckq,,,,99700,,,AR-B,General Madariaga,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kdy1e,,,,99700,,,AR-X,Juarez Celman,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-e8zsn,,,,99700,,,AR-F,San Blas de los Sauces,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-w4cyh,,,,99700,,,AR-S,San Javier,town,-30.58,-59.93,,,,,3,ar-enacom-dine,2026-12-28
+ar-4gzdx,,,,99900,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-m5agg,,,,99900,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-r7tf3,,,,99900,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-aby0r,,,,99900,,,AR-Y,El Carmen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-awpxw,,,,99900,,,AR-U,Florentino Ameghino,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-703qz,,,,99900,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-bytj3,,,,99900,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-547wk,,,,99900,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-ytx91,,,,99900,,,AR-E,Gualeguaychu,town,-33.01,-58.52,,,,,3,ar-enacom-dine,2026-12-28
+ar-ct9jv,,,,99900,,,AR-L,Loventue,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-t6396,,,,99900,,,AR-M,Malargue,town,-35.48,-69.59,,,,,3,ar-enacom-dine,2026-12-28
+ar-xwn3w,,,,99900,,,AR-L,Maraco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5y4fq,,,,99900,,,AR-E,Nogoya,town,-32.39,-59.79,,,,,3,ar-enacom-dine,2026-12-28
+ar-wr8m9,,,,99900,,,AR-B,Olavarria,town,-36.89,-60.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-vtm0e,,,,99900,,,AR-B,Patagones,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3db56,,,,99900,,,AR-B,Pergamino,town,-33.89,-60.57,,,,,3,ar-enacom-dine,2026-12-28
+ar-b0sp8,,,,99900,,,AR-N,Posadas,town,-27.39,-55.92,,,,,3,ar-enacom-dine,2026-12-28
+ar-77tvw,,,,99900,,,AR-M,Recoleta,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-thwb3,,,,99900,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-h0jc0,,,,99900,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-qb1w4,,,,99900,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-qn5ct,,,,99900,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-phk87,,,,99900,,,AR-S,San Justo,town,-30.79,-60.59,,,,,3,ar-enacom-dine,2026-12-28
+ar-qthwq,,,,99900,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-gfk2b,,,,99900,,,AR-Y,Tilcara,town,-23.58,-65.4,,,,,3,ar-enacom-dine,2026-12-28
+ar-qfq29,,,,99900,,,AR-B,Trenque Lauquen,town,-35.97,-62.73,,,,,3,ar-enacom-dine,2026-12-28
+ar-xsdm5,,,,100100,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-c6749,,,,100100,,,AR-B,Carmen de Areco,town,-34.38,-59.82,,,,,3,ar-enacom-dine,2026-12-28
+ar-ehbca,,,,100100,,,AR-A,Cerrillos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-873eb,,,,100100,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8dp2k,,,,100100,,,AR-B,Coronel Suarez,town,-37.46,-61.93,,,,,3,ar-enacom-dine,2026-12-28
+ar-3ttwm,,,,100100,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vc1sf,,,,100100,,,AR-B,General Viamonte,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xbs4k,,,,100100,,,AR-W,Goya,town,-29.14,-59.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-fbyza,,,,100100,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-zeb70,,,,100100,,,AR-Q,Lacar,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xpfc2,,,,100100,,,AR-A,Oran,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gh1gj,,,,100100,,,AR-B,Patagones,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-p3r3q,,,,100100,,,AR-S,Retiro,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-e65d0,,,,100100,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-pf6w2,,,,100100,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-yvchb,,,,100100,,,AR-B,Villa Gesell,town,-37.26,-56.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-0dprg,,,,100300,,,AR-B,Adolfo Alsina,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wy092,,,,100300,,,AR-B,Almirante Brown,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-sbnjh,,,,100300,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-0sbc6,,,,100300,,,AR-U,Biedma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-efjk6,,,,100300,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-2hg36,,,,100300,,,AR-B,Coronel Pringles,town,-37.99,-61.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-c0z4x,,,,100300,,,AR-W,Corrientes,town,-27.47,-58.83,,,,,3,ar-enacom-dine,2026-12-28
+ar-wmpw3,,,,100300,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7a4cg,,,,100300,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-72bap,,,,100300,,,AR-Z,Lago Argentino,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-w3rxf,,,,100300,,,AR-B,Lomas de Zamora,town,-34.76,-58.4,,,,,3,ar-enacom-dine,2026-12-28
+ar-17c37,,,,100300,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-4aj5s,,,,100300,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-tzskk,,,,100300,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-zw2ab,,,,100300,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-zsyek,,,,100300,,,AR-B,San Isidro,town,-34.47,-58.52,,,,,3,ar-enacom-dine,2026-12-28
+ar-v1kw0,,,,100300,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-r5bjt,,,,100300,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-aat8c,,,,100300,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-t3c4g,,,,100300,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-81abr,,,,100300,,,AR-B,Tres Arroyos,town,-38.38,-60.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-nx6x3,,,,100500,,,AR-B,25 de Mayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-58hbq,,,,100500,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2c4x9,,,,100500,,,AR-F,Chilecito,town,-29.16,-67.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-vrayy,,,,100500,,,AR-E,Colon,town,-32.22,-58.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-39eh7,,,,100500,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-551mb,,,,100500,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hkgpj,,,,100500,,,AR-U,Escalante,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-25dpa,,,,100500,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-pyncq,,,,100500,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0nh06,,,,100500,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-776kk,,,,100500,,,AR-L,Maraco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h73yp,,,,100500,,,AR-N,Obera,town,-27.49,-55.12,,,,,3,ar-enacom-dine,2026-12-28
+ar-mvt19,,,,100500,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-vqfs2,,,,100500,,,AR-B,Pehuajo,town,-35.81,-61.9,,,,,3,ar-enacom-dine,2026-12-28
+ar-eftx1,,,,100500,,,AR-T,Rio Chico,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-c5c14,,,,100500,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-2af8v,,,,100500,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-kgqyx,,,,100500,,,AR-S,San Justo,town,-30.79,-60.59,,,,,3,ar-enacom-dine,2026-12-28
+ar-q8vmm,,,,100500,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-fyvep,,,,100500,,,AR-W,Santo Tome,town,-28.55,-56.04,,,,,3,ar-enacom-dine,2026-12-28
+ar-rmwkx,,,,100500,,,AR-B,Tornquist,town,-38.1,-62.22,,,,,3,ar-enacom-dine,2026-12-28
+ar-9mwe9,,,,100700,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-tb4cf,,,,100700,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-azx2s,,,,100700,,,AR-B,Carlos Casares,town,-35.62,-61.37,,,,,3,ar-enacom-dine,2026-12-28
+ar-5k826,,,,100700,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ktqmx,,,,100700,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-c30em,,,,100700,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-t6wh4,,,,100700,,,AR-D,Junin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-q21sp,,,,100700,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-08kyq,,,,100700,,,AR-B,Olavarria,town,-36.89,-60.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-8ph2z,,,,100700,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-cybnv,,,,100700,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-w07kw,,,,100700,,,AR-S,San Jeronimo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6m3mf,,,,100700,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8qm6a,,,,100700,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-bh9n0,,,,100700,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-bt0eg,,,,100700,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-krat3,,,,100700,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-d0jp0,,,,100700,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-nkjv8,,,,100900,,,AR-S,9 de Julio,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-d247k,,,,100900,,,AR-B,Azul,town,-36.78,-59.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-b2ndg,,,,100900,,,AR-S,Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jqbvc,,,,100900,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vfkxh,,,,100900,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-2sweq,,,,100900,,,AR-A,La Viña,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-x35wk,,,,100900,,,AR-M,Mendoza,town,-32.89,-68.85,,,,,3,ar-enacom-dine,2026-12-28
+ar-e8sh9,,,,100900,,,AR-L,Realico,town,-35.04,-64.25,,,,,3,ar-enacom-dine,2026-12-28
+ar-hvc7n,,,,100900,,,AR-B,Rojas,town,-34.2,-60.73,,,,,3,ar-enacom-dine,2026-12-28
+ar-7ztsw,,,,100900,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xkmm3,,,,100900,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-ryy4e,,,,100900,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-zs7jk,,,,100900,,,AR-S,Vera,town,-29.46,-60.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-zaf18,,,,100900,,,AR-B,Villarino,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-nx6z3,,,,101100,,,AR-B,Adolfo Gonzales Chaves,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jemqf,,,,101100,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-3t986,,,,101100,,,AR-A,Cafayate,town,-26.07,-65.98,,,,,3,ar-enacom-dine,2026-12-28
+ar-ng0e0,,,,101100,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-zman7,,,,101100,,,AR-S,General Obligado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7gm62,,,,101100,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mwjtz,,,,101100,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-844g2,,,,101100,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-n985e,,,,101100,,,AR-B,Ramallo,town,-33.49,-60.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-dqsbb,,,,101100,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-a62ng,,,,101100,,,AR-G,Rio Hondo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1ebwd,,,,101100,,,AR-B,Rosario,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hwcxs,,,,101100,,,AR-K,San Fdo del Valle de Catamarca,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hh48q,,,,101100,,,AR-S,San Jeronimo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hzx1m,,,,101100,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-qwg5z,,,,101100,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-h3sng,,,,101100,,,AR-W,Santo Tome,town,-28.55,-56.04,,,,,3,ar-enacom-dine,2026-12-28
+ar-pz4gr,,,,101100,,,AR-T,Simoca,town,-27.26,-65.36,,,,,3,ar-enacom-dine,2026-12-28
+ar-v7cnx,,,,101300,,,AR-B,Almirante Brown,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-warw9,,,,101300,,,AR-A,Cachi,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pnans,,,,101300,,,AR-F,Chilecito,town,-29.16,-67.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-0mrjj,,,,101300,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-rvdtk,,,,101300,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7e9tv,,,,101300,,,AR-U,Escalante,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wfdjt,,,,101300,,,AR-A,General Guemes,town,-24.67,-65.05,,,,,3,ar-enacom-dine,2026-12-28
+ar-wtrs3,,,,101300,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jeqn2,,,,101300,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9wp3v,,,,101300,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yaxb6,,,,101300,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z87cx,,,,101300,,,AR-B,Lincoln,town,-34.87,-61.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-2m9tj,,,,101300,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-1605w,,,,101300,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1va9r,,,,101300,,,AR-A,Rosario de la Frontera,town,-25.8,-64.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-e7j49,,,,101300,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-yf8dn,,,,101300,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-x5m13,,,,101300,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-81vjy,,,,101500,,,AR-R,25 de Mayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dx2hh,,,,101500,,,AR-B,25 de Mayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-253we,,,,101500,,,AR-R,Adolfo Alsina,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kc3qg,,,,101500,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-hqjeg,,,,101500,,,AR-B,Carlos Casares,town,-35.62,-61.37,,,,,3,ar-enacom-dine,2026-12-28
+ar-s98qn,,,,101500,,,AR-S,Caseros,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8swv3,,,,101500,,,AR-B,Castelli,town,-36.09,-57.81,,,,,3,ar-enacom-dine,2026-12-28
+ar-xgvk2,,,,101500,,,AR-B,Colegiales,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-a21nh,,,,101500,,,AR-L,Conhelo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zpfd9,,,,101500,,,AR-B,Coronel Dorrego,town,-38.72,-61.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-hqjwh,,,,101500,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-fc37k,,,,101500,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-9ynd0,,,,101500,,,AR-X,Juarez Celman,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hf5wt,,,,101500,,,AR-B,Lincoln,town,-34.87,-61.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-bkhhr,,,,101500,,,AR-Q,Los Lagos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-x1h62,,,,101500,,,AR-M,Mendoza,town,-32.89,-68.85,,,,,3,ar-enacom-dine,2026-12-28
+ar-dsfwv,,,,101500,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-45er1,,,,101500,,,AR-B,Olavarria,town,-36.89,-60.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-cn71h,,,,101500,,,AR-N,Posadas,town,-27.39,-55.92,,,,,3,ar-enacom-dine,2026-12-28
+ar-22h8q,,,,101500,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-yhf67,,,,101500,,,AR-G,Rio Hondo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z4y51,,,,101500,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-0sh34,,,,101500,,,AR-A,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6hprq,,,,101500,,,AR-U,Sarmiento,town,-45.59,-69.07,,,,,3,ar-enacom-dine,2026-12-28
+ar-2c4x9,,,,101700,,,AR-F,Chilecito,town,-29.16,-67.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-hsw8k,,,,101700,,,AR-B,General Alvarado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-t8nqg,,,,101700,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xhgh5,,,,101700,,,AR-D,Junin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-b7bk7,,,,101700,,,AR-L,Maraco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zttvj,,,,101700,,,AR-P,Pirane,town,-25.73,-59.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-y8hby,,,,101700,,,AR-S,Retiro,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yzyg5,,,,101700,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-gpcgs,,,,101700,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-4ed9d,,,,101700,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-rr4qz,,,,101700,,,AR-B,Tres Arroyos,town,-38.38,-60.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-yqwkb,,,,101700,,,AR-Y,Yavi,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-751x2,,,,101900,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-cyyyq,,,,101900,,,AR-U,Biedma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3g42m,,,,101900,,,AR-B,Bragado,town,-35.12,-60.49,,,,,3,ar-enacom-dine,2026-12-28
+ar-s2h65,,,,101900,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-a935h,,,,101900,,,AR-Y,Monserrat,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jc6yh,,,,101900,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-sskjt,,,,101900,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-72md2,,,,101900,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-058kj,,,,101900,,,AR-T,Simoca,town,-27.26,-65.36,,,,,3,ar-enacom-dine,2026-12-28
+ar-s2c2c,,,,101900,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-w8b9c,,,,102100,,,AR-B,Ayacucho,town,-37.15,-58.49,,,,,3,ar-enacom-dine,2026-12-28
+ar-v0f41,,,,102100,,,AR-B,Capitan Sarmiento,town,-34.17,-59.79,,,,,3,ar-enacom-dine,2026-12-28
+ar-6w8fb,,,,102100,,,AR-L,Catrilo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-54fxn,,,,102100,,,AR-D,Chacabuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hev16,,,,102100,,,AR-B,Chascomus,town,-35.58,-58.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-rhk5b,,,,102100,,,AR-F,Chilecito,town,-29.16,-67.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-vzjyw,,,,102100,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-kw8gw,,,,102100,,,AR-U,Cushamen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5vbce,,,,102100,,,AR-B,Dolores,town,-36.32,-57.68,,,,,3,ar-enacom-dine,2026-12-28
+ar-n744s,,,,102100,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-brzbq,,,,102100,,,AR-U,Futaleufu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-25nh8,,,,102100,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3q39c,,,,102100,,,AR-B,Lobos,town,-35.19,-59.1,,,,,3,ar-enacom-dine,2026-12-28
+ar-0bydt,,,,102100,,,AR-B,Olavarria,town,-36.89,-60.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-rtrwe,,,,102100,,,AR-X,Presidente Roque Saenz Peña,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y2k6g,,,,102100,,,AR-L,Rancul,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-m8qtp,,,,102100,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-g2jmc,,,,102100,,,AR-B,Rivadavia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9w8pd,,,,102100,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-qksst,,,,102100,,,AR-B,San Andres de Giles,town,-34.45,-59.44,,,,,3,ar-enacom-dine,2026-12-28
+ar-5qxzr,,,,102100,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-gbex7,,,,102100,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-2fd0d,,,,102100,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-x3jrx,,,,102300,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-hdtkx,,,,102300,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-m2vxf,,,,102300,,,AR-B,Carlos Casares,town,-35.62,-61.37,,,,,3,ar-enacom-dine,2026-12-28
+ar-858bt,,,,102300,,,AR-B,Carlos Tejedor,town,-35.39,-62.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-1n0en,,,,102300,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-0yztw,,,,102300,,,AR-N,El Dorado,town,-26.4,-54.62,,,,,3,ar-enacom-dine,2026-12-28
+ar-m4r1m,,,,102300,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-h50qg,,,,102300,,,AR-S,General Obligado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vw3sm,,,,102300,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-v4njm,,,,102300,,,AR-E,La Paz,town,-30.74,-59.65,,,,,3,ar-enacom-dine,2026-12-28
+ar-pkp00,,,,102300,,,AR-Q,Los Lagos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-frba7,,,,102300,,,AR-L,Maraco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kc8jv,,,,102300,,,AR-W,Paso de los Libres,town,-29.71,-57.09,,,,,3,ar-enacom-dine,2026-12-28
+ar-94hhq,,,,102300,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xq5zh,,,,102300,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-wbbsc,,,,102300,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-5506r,,,,102300,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-yjqsb,,,,102300,,,AR-S,San Lorenzo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gxaxk,,,,102300,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-s02wt,,,,102300,,,AR-B,San Nicolas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-apbx4,,,,102300,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-90bc4,,,,102300,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-c14yr,,,,102300,,,AR-T,Santiago del Estero,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wwptv,,,,102300,,,AR-W,Sauce,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zba43,,,,102500,,,AR-L,Atreuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-f3hy3,,,,102500,,,AR-H,Chacabuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-e5jkg,,,,102500,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-68d2s,,,,102500,,,AR-S,General Obligado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cf10e,,,,102500,,,AR-X,Ischilin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xewsd,,,,102500,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-a6877,,,,102500,,,AR-P,Patiño,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-fsvpj,,,,102500,,,AR-P,Patiño,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y2ynp,,,,102500,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-j9yhv,,,,102500,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-84yrp,,,,102500,,,AR-W,Saladas,town,-28.26,-58.62,,,,,3,ar-enacom-dine,2026-12-28
+ar-mpr3q,,,,102500,,,AR-S,San Cristobal,town,-30.31,-61.23,,,,,3,ar-enacom-dine,2026-12-28
+ar-b9ted,,,,102500,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cwyhe,,,,102500,,,AR-X,Santa Fe,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1kntc,,,,102500,,,AR-B,Tapalque,town,-36.36,-60.03,,,,,3,ar-enacom-dine,2026-12-28
+ar-z80d0,,,,102500,,,AR-Y,Yavi,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ky087,,,,102700,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-3k4n6,,,,102700,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-9x98t,,,,102700,,,AR-H,Comandante Fernandez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9fc88,,,,102700,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-69p5h,,,,102700,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gq7rb,,,,102700,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8xhar,,,,102700,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-96pm7,,,,102700,,,AR-M,Godoy Cruz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h3ak8,,,,102700,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-6py45,,,,102700,,,AR-M,Mendoza,town,-32.89,-68.85,,,,,3,ar-enacom-dine,2026-12-28
+ar-gta06,,,,102700,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-vyc4y,,,,102700,,,AR-S,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1r5fh,,,,102700,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-01t7n,,,,102900,,,AR-B,Balcarce,town,-37.85,-58.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-a9kz1,,,,102900,,,AR-T,Chicligasta,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-rwjr2,,,,102900,,,AR-X,Cruz del Eje,town,-30.73,-64.8,,,,,3,ar-enacom-dine,2026-12-28
+ar-xm8d5,,,,102900,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-c8mt8,,,,102900,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1ft9k,,,,102900,,,AR-W,Goya,town,-29.14,-59.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-g075j,,,,102900,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-a6eh8,,,,102900,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-s5mj5,,,,102900,,,AR-B,Las Flores,town,-36.01,-59.1,,,,,3,ar-enacom-dine,2026-12-28
+ar-v9xcy,,,,102900,,,AR-L,Maraco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dcca9,,,,102900,,,AR-P,Patiño,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-m9r2d,,,,102900,,,AR-X,Presidente Roque Saenz Peña,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-nxe2w,,,,102900,,,AR-U,Puerto Madryn,town,-42.77,-65.04,,,,,3,ar-enacom-dine,2026-12-28
+ar-ysqg2,,,,102900,,,AR-B,Rauch,town,-36.77,-59.09,,,,,3,ar-enacom-dine,2026-12-28
+ar-y5ngj,,,,102900,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-yh9t5,,,,102900,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-zyjp1,,,,102900,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ybmx3,,,,102900,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-cq81z,,,,102900,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-9pymh,,,,102900,,,AR-X,Union,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zmcjh,,,,102900,,,AR-B,Villa Gesell,town,-37.26,-56.97,,,,,3,ar-enacom-dine,2026-12-28
+ar-5ge1h,,,,103100,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-x0rpv,,,,103100,,,AR-R,Bahia Blanca,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-nw42k,,,,103100,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dcegj,,,,103100,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3te5y,,,,103100,,,AR-H,Chacabuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-68e4w,,,,103100,,,AR-Z,Córdoba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-s1r97,,,,103100,,,AR-T,Famailla,town,-27.05,-65.4,,,,,3,ar-enacom-dine,2026-12-28
+ar-1z2j6,,,,103100,,,AR-H,General Guemes,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-76phe,,,,103100,,,AR-M,Godoy Cruz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5p6tq,,,,103100,,,AR-N,Iguazu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dnnyc,,,,103100,,,AR-B,Olavarria,town,-36.89,-60.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-b70q9,,,,103100,,,AR-B,Palermo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5gmvs,,,,103100,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-ptns7,,,,103100,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zn541,,,,103100,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-6gjg2,,,,103100,,,AR-E,San Salvador,town,-31.62,-58.51,,,,,3,ar-enacom-dine,2026-12-28
+ar-5x18r,,,,103100,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-5x31h,,,,103100,,,AR-B,Tres Arroyos,town,-38.38,-60.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-w5qmc,,,,103100,,,AR-E,Villaguay,town,-31.87,-59.03,,,,,3,ar-enacom-dine,2026-12-28
+ar-q2m5f,,,,103300,,,AR-H,Chacabuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zyw1n,,,,103300,,,AR-F,Chilecito,town,-29.16,-67.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-tm8a9,,,,103300,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yamfd,,,,103300,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pp2wf,,,,103300,,,AR-U,Escalante,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-k0rsp,,,,103300,,,AR-E,Federacion,town,-30.99,-57.92,,,,,3,ar-enacom-dine,2026-12-28
+ar-7ey9f,,,,103300,,,AR-M,General Alvear,town,-34.98,-67.7,,,,,3,ar-enacom-dine,2026-12-28
+ar-p98dp,,,,103300,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yyr4e,,,,103300,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-r7qve,,,,103300,,,AR-J,Iglesia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mtbc2,,,,103300,,,AR-D,Junin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jc6jt,,,,103300,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-41jeq,,,,103300,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-zjky8,,,,103300,,,AR-B,Monte Hermoso,town,-38.98,-61.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-12jac,,,,103300,,,AR-Q,Neuquén,town,-38.95,-68.06,,,,,3,ar-enacom-dine,2026-12-28
+ar-0zt3b,,,,103300,,,AR-U,Parque Chacabuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pmy1k,,,,103300,,,AR-D,Pringles,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-08h54,,,,103300,,,AR-H,Quitilipi,town,-26.87,-60.22,,,,,3,ar-enacom-dine,2026-12-28
+ar-n64wk,,,,103300,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-n069b,,,,103300,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-9j64g,,,,103300,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-9nha6,,,,103300,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-mnnyf,,,,103300,,,AR-Y,Yavi,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7pb8v,,,,103500,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-n0xsx,,,,103500,,,AR-B,Coronel Dorrego,town,-38.72,-61.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-rx91s,,,,103500,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-7qbp6,,,,103500,,,AR-S,General Obligado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9a410,,,,103500,,,AR-N,Guarani,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9xwph,,,,103500,,,AR-Z,Guer Aike,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-80r36,,,,103500,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-ttred,,,,103500,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-rpst9,,,,103500,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-nzyf5,,,,103500,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-1305w,,,,103500,,,AR-M,Rivadavia,town,-33.19,-68.46,,,,,3,ar-enacom-dine,2026-12-28
+ar-mzkh2,,,,103500,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-50zbp,,,,103500,,,AR-R,San Antonio,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jdgy2,,,,103500,,,AR-N,San Ignacio,town,-27.26,-55.54,,,,,3,ar-enacom-dine,2026-12-28
+ar-3aw44,,,,103500,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-d8x03,,,,103500,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-sbbf0,,,,103500,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-pas1s,,,,103700,,,AR-U,Almagro,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9p67x,,,,103700,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-saw1g,,,,103700,,,AR-E,Concordia,town,-31.39,-58.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-ab7bx,,,,103700,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-344tq,,,,103700,,,AR-B,Daireaux,town,-36.6,-61.75,,,,,3,ar-enacom-dine,2026-12-28
+ar-cqmkh,,,,103700,,,AR-U,Gaiman,town,-43.29,-65.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-9ay7r,,,,103700,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xy39w,,,,103700,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-daq07,,,,103700,,,AR-D,Guaymallen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bvft3,,,,103700,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-y86ab,,,,103700,,,AR-B,Lincoln,town,-34.87,-61.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-tv00p,,,,103700,,,AR-B,Palermo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cvzd5,,,,103700,,,AR-B,Patagones,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ewwn8,,,,103700,,,AR-T,Rio Chico,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bz7q9,,,,103700,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-xc71b,,,,103700,,,AR-B,San Nicolas,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6ewh4,,,,103700,,,AR-B,Tornquist,town,-38.1,-62.22,,,,,3,ar-enacom-dine,2026-12-28
+ar-tvy2n,,,,103900,,,AR-R,Adolfo Alsina,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-v8wwg,,,,103900,,,AR-G,Alberdi,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-e76je,,,,103900,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-n5mqa,,,,103900,,,AR-B,Ciudad Autónoma de Bs. As,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-70pfw,,,,103900,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-szhpq,,,,103900,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jdxmm,,,,103900,,,AR-Z,Guer Aike,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7p26r,,,,103900,,,AR-T,Juan B Alberdi,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-442jy,,,,103900,,,AR-T,Monteros,town,-27.17,-65.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-f6z7s,,,,103900,,,AR-B,Olavarria,town,-36.89,-60.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-hkkn4,,,,103900,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-d2v5w,,,,103900,,,AR-B,Quilmes,town,-34.72,-58.25,,,,,3,ar-enacom-dine,2026-12-28
+ar-8h91v,,,,103900,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-9cvpp,,,,103900,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yzhdb,,,,103900,,,AR-S,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-p76fj,,,,103900,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-pcy78,,,,103900,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-havx0,,,,103900,,,AR-Q,Zapala,town,-38.9,-70.07,,,,,3,ar-enacom-dine,2026-12-28
+ar-9wj6g,,,,104100,,,AR-G,Banda,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ympef,,,,104100,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pby30,,,,104100,,,AR-S,Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-geekj,,,,104100,,,AR-B,Chascomus,town,-35.58,-58.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-9j9rh,,,,104100,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-4xqxp,,,,104100,,,AR-X,Ciudad Autónoma de Bs. As,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-27aq4,,,,104100,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4bqfr,,,,104100,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dff0k,,,,104100,,,AR-E,Diamante,town,-32.07,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-qg892,,,,104100,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1z7pn,,,,104100,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3ty3n,,,,104100,,,AR-W,Goya,town,-29.14,-59.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-pjaxq,,,,104100,,,AR-D,Junin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h3ak8,,,,104100,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-bj75r,,,,104100,,,AR-B,Marcos Paz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qrhwv,,,,104100,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9skt7,,,,104100,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-azdcj,,,,104100,,,AR-L,Realico,town,-35.04,-64.25,,,,,3,ar-enacom-dine,2026-12-28
+ar-892sq,,,,104100,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-x71nb,,,,104100,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-3rjkq,,,,104100,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-5n48y,,,,104100,,,AR-B,Rivadavia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vbjr6,,,,104100,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-1fhw9,,,,104100,,,AR-B,Salto,town,-34.29,-60.25,,,,,3,ar-enacom-dine,2026-12-28
+ar-b5geb,,,,104100,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-pevq9,,,,104100,,,AR-M,San Rafael,town,-34.62,-68.33,,,,,3,ar-enacom-dine,2026-12-28
+ar-gefnb,,,,104100,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-1hhmk,,,,104100,,,AR-E,Tala,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-sekrs,,,,104100,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-61281,,,,104100,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7je4e,,,,104100,,,AR-S,Vera,town,-29.46,-60.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-6wxd5,,,,104300,,,AR-B,25 de Mayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-484z5,,,,104300,,,AR-N,Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kj9qp,,,,104300,,,AR-S,Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-pnhvn,,,,104300,,,AR-B,Benito Juarez,town,-37.67,-59.81,,,,,3,ar-enacom-dine,2026-12-28
+ar-rqwt4,,,,104300,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-c3vza,,,,104300,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-av4aa,,,,104300,,,AR-D,Chacabuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-jzytf,,,,104300,,,AR-E,Diamante,town,-32.07,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-114zz,,,,104300,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-yqc15,,,,104300,,,AR-Z,Guer Aike,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0nh06,,,,104300,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-6gct4,,,,104300,,,AR-L,Maraco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bdxny,,,,104300,,,AR-A,Oran,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gy3ze,,,,104300,,,AR-W,Paso de los Libres,town,-29.71,-57.09,,,,,3,ar-enacom-dine,2026-12-28
+ar-t47cy,,,,104300,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xbxfs,,,,104300,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-brvv5,,,,104300,,,AR-S,San Jeronimo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-11a7k,,,,104300,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-s2zrf,,,,104300,,,AR-W,Santo Tome,town,-28.55,-56.04,,,,,3,ar-enacom-dine,2026-12-28
+ar-7s168,,,,104300,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-eqec2,,,,104500,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-z3q5s,,,,104500,,,AR-B,Campana,town,-34.16,-58.96,,,,,3,ar-enacom-dine,2026-12-28
+ar-0z6t7,,,,104500,,,AR-B,Carmen de Areco,town,-34.38,-59.82,,,,,3,ar-enacom-dine,2026-12-28
+ar-nr19n,,,,104500,,,AR-F,Chilecito,town,-29.16,-67.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-hr40x,,,,104500,,,AR-G,Choya,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-j2d5a,,,,104500,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hca2e,,,,104500,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-nvrva,,,,104500,,,AR-B,General Alvarado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ytbfn,,,,104500,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vdasj,,,,104500,,,AR-E,Islas del Ibicuy,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0nh06,,,,104500,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-pr0p5,,,,104500,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-7yh2k,,,,104500,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-wynem,,,,104500,,,AR-B,Las Flores,town,-36.01,-59.1,,,,,3,ar-enacom-dine,2026-12-28
+ar-r61ft,,,,104500,,,AR-M,Maipu,town,-32.98,-68.79,,,,,3,ar-enacom-dine,2026-12-28
+ar-jfj5f,,,,104500,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-k8yaj,,,,104500,,,AR-B,Monte Hermoso,town,-38.98,-61.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-2rqwx,,,,104500,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2b8kt,,,,104500,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-5dd3n,,,,104500,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-j3jg3,,,,104500,,,AR-S,San Cristobal,town,-30.31,-61.23,,,,,3,ar-enacom-dine,2026-12-28
+ar-ry67j,,,,104500,,,AR-S,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cqp4t,,,,104500,,,AR-Y,San Pedro,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-swtzf,,,,104500,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-5phhb,,,,104500,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-esqs9,,,,104500,,,AR-M,Tupungato,town,-33.37,-69.15,,,,,3,ar-enacom-dine,2026-12-28
+ar-57xr0,,,,104500,,,AR-T,Yerba Buena,town,-26.81,-65.3,,,,,3,ar-enacom-dine,2026-12-28
+ar-q7hpv,,,,104700,,,AR-L,Atreuco,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5pzs4,,,,104700,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-ppc8m,,,,104700,,,AR-U,Biedma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4rhqx,,,,104700,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-qw1kt,,,,104700,,,AR-U,Gaiman,town,-43.29,-65.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-5fry2,,,,104700,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0nh06,,,,104700,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-1argh,,,,104700,,,AR-D,Pedernera,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yk2zm,,,,104700,,,AR-B,Pergamino,town,-33.89,-60.57,,,,,3,ar-enacom-dine,2026-12-28
+ar-wfxt7,,,,104700,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-pbd5a,,,,104700,,,AR-K,San Fdo del Valle de Catamarca,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-fxffa,,,,104700,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-pd6z9,,,,104700,,,AR-U,Sarmiento,town,-45.59,-69.07,,,,,3,ar-enacom-dine,2026-12-28
+ar-sfh55,,,,104700,,,AR-T,Simoca,town,-27.26,-65.36,,,,,3,ar-enacom-dine,2026-12-28
+ar-5tkw2,,,,104700,,,AR-T,Trancas,town,-26.23,-65.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-09433,,,,104900,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qy28m,,,,104900,,,AR-B,Benito Juarez,town,-37.67,-59.81,,,,,3,ar-enacom-dine,2026-12-28
+ar-12fj7,,,,104900,,,AR-A,Cerrillos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3ps7q,,,,104900,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-bs947,,,,104900,,,AR-E,Colon,town,-32.22,-58.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-25e0y,,,,104900,,,AR-S,Constitucion,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xnt9q,,,,104900,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-wvrsb,,,,104900,,,AR-E,Gualeguay,town,-33.14,-59.31,,,,,3,ar-enacom-dine,2026-12-28
+ar-pfxw8,,,,104900,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zy4gd,,,,104900,,,AR-M,Mendoza,town,-32.89,-68.85,,,,,3,ar-enacom-dine,2026-12-28
+ar-ndvmz,,,,104900,,,AR-S,San Cristobal,town,-30.31,-61.23,,,,,3,ar-enacom-dine,2026-12-28
+ar-3gg8k,,,,104900,,,AR-E,San Jose,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-a3m11,,,,104900,,,AR-S,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9fkfs,,,,104900,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-8smpk,,,,104900,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-rchv1,,,,105100,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-a348x,,,,105100,,,AR-B,Berisso,town,-34.87,-57.88,,,,,3,ar-enacom-dine,2026-12-28
+ar-hsh69,,,,105100,,,AR-U,Biedma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-s90m3,,,,105100,,,AR-X,Calamuchita,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4smfx,,,,105100,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xjfjk,,,,105100,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-g7w8y,,,,105100,,,AR-B,Coronel Suarez,town,-37.46,-61.93,,,,,3,ar-enacom-dine,2026-12-28
+ar-qwwbm,,,,105100,,,AR-T,Cruz Alta,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-bvwv3,,,,105100,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-xwxtp,,,,105100,,,AR-B,Escobar,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mvgah,,,,105100,,,AR-B,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-d5ne0,,,,105100,,,AR-Q,Lacar,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8vg5d,,,,105100,,,AR-Y,Ledesma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-h0vm0,,,,105100,,,AR-B,Lomas de Zamora,town,-34.76,-58.4,,,,,3,ar-enacom-dine,2026-12-28
+ar-n3vam,,,,105100,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-qam41,,,,105100,,,AR-S,Recreo,town,-31.49,-60.73,,,,,3,ar-enacom-dine,2026-12-28
+ar-1c8cz,,,,105100,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-5tkj0,,,,105100,,,AR-X,San Javier,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-j9vap,,,,105100,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-4c7xc,,,,105100,,,AR-S,San Lorenzo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-m90fg,,,,105100,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-9kz5p,,,,105100,,,AR-M,Tunuyan,town,-33.58,-69.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-3jsjh,,,,105100,,,AR-E,Uruguay,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-habts,,,,105300,,,AR-S,Caseros,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-rq16g,,,,105300,,,AR-B,General Alvarado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8why2,,,,105300,,,AR-N,General Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0npkd,,,,105300,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-csb34,,,,105300,,,AR-D,Junin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-tf8es,,,,105300,,,AR-T,Leales,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3m8bk,,,,105300,,,AR-B,Pehuajo,town,-35.81,-61.9,,,,,3,ar-enacom-dine,2026-12-28
+ar-yqvcx,,,,105300,,,AR-T,Rio Chico,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dsdqe,,,,105300,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-fy7v6,,,,105300,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-d25wv,,,,105300,,,AR-M,Rivadavia,town,-33.19,-68.46,,,,,3,ar-enacom-dine,2026-12-28
+ar-36rwr,,,,105300,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-hyz0e,,,,105300,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-191n9,,,,105300,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-d3ave,,,,105300,,,AR-S,San Jeronimo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yc4w3,,,,105300,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-8p61b,,,,105300,,,AR-B,San Miguel,town,-34.54,-58.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-84gma,,,,105300,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-qve45,,,,105300,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-w1rmd,,,,105500,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-vsxjx,,,,105500,,,AR-S,Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-nv1na,,,,105500,,,AR-U,Biedma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8x1zh,,,,105500,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-h3yef,,,,105500,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-v86z3,,,,105500,,,AR-B,Ensenada,town,-34.86,-57.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-nzwz5,,,,105500,,,AR-U,Futaleufu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z1s6t,,,,105500,,,AR-S,General Obligado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7pjfk,,,,105500,,,AR-Q,Huiliches,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xp1ex,,,,105500,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-cghkm,,,,105500,,,AR-Y,Ledesma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8w39v,,,,105500,,,AR-M,Mendoza,town,-32.89,-68.85,,,,,3,ar-enacom-dine,2026-12-28
+ar-bw8j9,,,,105500,,,AR-E,Parana,town,-31.73,-60.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-a16az,,,,105500,,,AR-Q,Pehuenches,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-phsa4,,,,105500,,,AR-H,Presidencia de la Plaza,town,-27,-59.84,,,,,3,ar-enacom-dine,2026-12-28
+ar-jaby9,,,,105500,,,AR-B,Puan,town,-37.55,-62.77,,,,,3,ar-enacom-dine,2026-12-28
+ar-h2690,,,,105500,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-whr92,,,,105500,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-0e9ev,,,,105500,,,AR-K,San Antonio Fray M Esquiu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qrye6,,,,105500,,,AR-W,San Cosme,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9khsz,,,,105500,,,AR-X,San Justo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2dpvh,,,,105500,,,AR-Y,San Pedro,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z1a8v,,,,105500,,,AR-U,Sarmiento,town,-45.59,-69.07,,,,,3,ar-enacom-dine,2026-12-28
+ar-3je0c,,,,105500,,,AR-Y,Tilcara,town,-23.58,-65.4,,,,,3,ar-enacom-dine,2026-12-28
+ar-w8qw0,,,,105500,,,AR-B,Tres Arroyos,town,-38.38,-60.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-vjsbk,,,,105500,,,AR-D,Villa Mercedes,town,-33.68,-65.46,,,,,3,ar-enacom-dine,2026-12-28
+ar-mzcd9,,,,105700,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-kww2m,,,,105700,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-q55ba,,,,105700,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-1yhy9,,,,105700,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-tpesm,,,,105700,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-r9cb3,,,,105700,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-nrhfk,,,,105700,,,AR-P,Formosa,town,-26.18,-58.17,,,,,3,ar-enacom-dine,2026-12-28
+ar-7t8nn,,,,105700,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-eevva,,,,105700,,,AR-S,General Lopez,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dpc6d,,,,105700,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-0nh06,,,,105700,,,AR-B,La Plata,town,-34.92,-57.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-xcpg2,,,,105700,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5ayxh,,,,105700,,,AR-Y,Palpala,town,-24.26,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-v34tg,,,,105700,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vkgzb,,,,105700,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-5xyy3,,,,105700,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-1kh35,,,,105700,,,AR-M,Rivadavia,town,-33.19,-68.46,,,,,3,ar-enacom-dine,2026-12-28
+ar-rmsvj,,,,105700,,,AR-N,San Ignacio,town,-27.26,-55.54,,,,,3,ar-enacom-dine,2026-12-28
+ar-59n4x,,,,105700,,,AR-S,San Lorenzo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-e7qyd,,,,105700,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-zns1s,,,,105700,,,AR-Q,Zapala,town,-38.9,-70.07,,,,,3,ar-enacom-dine,2026-12-28
+ar-833w0,,,,105900,,,AR-B,9 de Julio,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zqwgd,,,,105900,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-q1990,,,,105900,,,AR-S,Ciudad Autónoma de Bs. As,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-tzhc7,,,,105900,,,AR-B,Comodoro Rivadavia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-wq5ns,,,,105900,,,AR-S,Constitucion,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-s2em9,,,,105900,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-4tdc3,,,,105900,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-78vsf,,,,105900,,,AR-B,La Matanza,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ymjqr,,,,105900,,,AR-B,La Matanza,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hctc0,,,,105900,,,AR-B,Maipu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3sgc4,,,,105900,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-1apyc,,,,105900,,,AR-B,Pilar,town,-34.46,-58.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-91bf2,,,,105900,,,AR-B,Pinamar,town,-37.11,-56.87,,,,,3,ar-enacom-dine,2026-12-28
+ar-rtbfa,,,,105900,,,AR-B,Ramallo,town,-33.49,-60.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-jp5wh,,,,105900,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-885v5,,,,105900,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-twbf2,,,,105900,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-s8aj8,,,,105900,,,AR-R,San Antonio,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5h6tv,,,,105900,,,AR-A,San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-chtka,,,,105900,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-zwrzv,,,,106100,,,AR-N,Apostoles,town,-27.91,-55.75,,,,,3,ar-enacom-dine,2026-12-28
+ar-p3pnv,,,,106100,,,AR-B,Azul,town,-36.78,-59.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-m0ndg,,,,106100,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4mtk4,,,,106100,,,AR-K,Belen,town,-27.65,-67.03,,,,,3,ar-enacom-dine,2026-12-28
+ar-j1fax,,,,106100,,,AR-B,Chascomus,town,-35.58,-58.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-b209z,,,,106100,,,AR-X,Colon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ageta,,,,106100,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1vk5t,,,,106100,,,AR-W,Corrientes,town,-27.47,-58.83,,,,,3,ar-enacom-dine,2026-12-28
+ar-52rvn,,,,106100,,,AR-X,Cruz del Eje,town,-30.73,-64.8,,,,,3,ar-enacom-dine,2026-12-28
+ar-825tt,,,,106100,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-w4h5g,,,,106100,,,AR-V,Córdoba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-j7y7w,,,,106100,,,AR-T,Famailla,town,-27.05,-65.4,,,,,3,ar-enacom-dine,2026-12-28
+ar-3mc70,,,,106100,,,AR-U,Futaleufu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7wga9,,,,106100,,,AR-M,Godoy Cruz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-eade9,,,,106100,,,AR-B,Lincoln,town,-34.87,-61.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-aw6bd,,,,106100,,,AR-D,Merlo,town,-32.34,-65.01,,,,,3,ar-enacom-dine,2026-12-28
+ar-72awm,,,,106100,,,AR-W,Paso de los Libres,town,-29.71,-57.09,,,,,3,ar-enacom-dine,2026-12-28
+ar-6rwq4,,,,106100,,,AR-J,Pocito,town,-31.68,-68.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-r4h92,,,,106100,,,AR-V,Rio Grande,town,-53.79,-67.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-3zej0,,,,106100,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-t0m9w,,,,106100,,,AR-B,San Antonio de Areco,town,-34.25,-59.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-ym1ec,,,,106100,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-4k7b6,,,,106100,,,AR-X,Santa Maria,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4zrae,,,,106100,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-n444w,,,,106100,,,AR-L,Toay,town,-36.67,-64.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-q7xsg,,,,106300,,,AR-B,25 de Mayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0275t,,,,106300,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-t8gjt,,,,106300,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-78aez,,,,106300,,,AR-S,Castellanos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-vcpcg,,,,106300,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2een8,,,,106300,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-hg14y,,,,106300,,,AR-X,Córdoba,town,-31.41,-64.19,,,,,3,ar-enacom-dine,2026-12-28
+ar-rq1mt,,,,106300,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-w5mve,,,,106300,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-2p8xj,,,,106300,,,AR-M,Guaymallen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qdx7g,,,,106300,,,AR-B,Necochea,town,-38.55,-58.74,,,,,3,ar-enacom-dine,2026-12-28
+ar-fawn5,,,,106300,,,AR-A,Oran,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ar85r,,,,106300,,,AR-H,San Fernando,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y42cz,,,,106300,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-g94xp,,,,106300,,,AR-M,Santa Rosa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-aq26q,,,,106300,,,AR-G,Taboada,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-734pz,,,,106500,,,AR-B,Chivilcoy,town,-34.9,-60.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-sz8m2,,,,106500,,,AR-G,Ciudad Autónoma de Bs. As,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hx9sr,,,,106500,,,AR-R,Conesa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ypmae,,,,106500,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3f316,,,,106500,,,AR-S,Constitucion,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8k771,,,,106500,,,AR-S,General Obligado,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y3vdd,,,,106500,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-ykhc9,,,,106500,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-dc598,,,,106500,,,AR-N,Guarani,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ejndg,,,,106500,,,AR-M,Guaymallen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z1z8p,,,,106500,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-s89xs,,,,106500,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3p6ea,,,,106500,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-rape4,,,,106500,,,AR-M,Las Heras,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7xxdg,,,,106500,,,AR-Q,Los Lagos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-3fn4b,,,,106500,,,AR-P,Pirane,town,-25.73,-59.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-e867x,,,,106500,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-y78jv,,,,106500,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-r2bsf,,,,106500,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-bapgt,,,,106500,,,AR-S,San Justo,town,-30.79,-60.59,,,,,3,ar-enacom-dine,2026-12-28
+ar-vkg8g,,,,106500,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-jykyv,,,,106500,,,AR-L,Santa Rosa,town,-36.62,-64.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-drp3n,,,,106700,,,AR-N,Apostoles,town,-27.91,-55.75,,,,,3,ar-enacom-dine,2026-12-28
+ar-hm15b,,,,106700,,,AR-B,Bahia Blanca,town,-38.72,-62.27,,,,,3,ar-enacom-dine,2026-12-28
+ar-gwbxe,,,,106700,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-75ndf,,,,106700,,,AR-L,Conhelo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-424at,,,,106700,,,AR-B,General Pueyrredon,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-hk8pz,,,,106700,,,AR-X,General San Martin,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-m7d5j,,,,106700,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-x5j38,,,,106700,,,AR-B,Pergamino,town,-33.89,-60.57,,,,,3,ar-enacom-dine,2026-12-28
+ar-vrgnr,,,,106700,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-z01ef,,,,106700,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-n9f9m,,,,106700,,,AR-K,San Fdo del Valle de Catamarca,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-7kcsx,,,,106700,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-6rng3,,,,106700,,,AR-T,Trancas,town,-26.23,-65.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-dkpgq,,,,106700,,,AR-X,Union,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-0510y,,,,106700,,,AR-E,Villaguay,town,-31.87,-59.03,,,,,3,ar-enacom-dine,2026-12-28
+ar-pdsy4,,,,106900,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-27b9y,,,,106900,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-q8gvc,,,,106900,,,AR-U,Escalante,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-6hg71,,,,106900,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-a7k6d,,,,106900,,,AR-F,La Rioja,town,-29.41,-66.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-djg81,,,,106900,,,AR-S,Las Colonias,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-k95nq,,,,106900,,,AR-X,Los Hornillos,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-z70b8,,,,106900,,,AR-X,Punilla,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-x5txc,,,,106900,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-246qd,,,,106900,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-rrkj2,,,,106900,,,AR-B,Saladillo,town,-35.64,-59.78,,,,,3,ar-enacom-dine,2026-12-28
+ar-j9ghv,,,,106900,,,AR-D,San Luis,town,-33.29,-66.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-xm1gd,,,,106900,,,AR-X,Santa Maria,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-929tf,,,,106900,,,AR-J,Sarmiento,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-fabgf,,,,106900,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-6v8fa,,,,106900,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-5c5ge,,,,106900,,,AR-B,Tigre,town,-34.43,-58.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-h4zjt,,,,106900,,,AR-B,Tres Arroyos,town,-38.38,-60.28,,,,,3,ar-enacom-dine,2026-12-28
+ar-k7yke,,,,106900,,,AR-B,Zarate,town,-34.1,-59.02,,,,,3,ar-enacom-dine,2026-12-28
+ar-xmm4f,,,,107100,,,AR-R,Adolfo Alsina,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gq3tt,,,,107100,,,AR-U,Biedma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-mgba1,,,,107100,,,AR-Y,Dr Manuel Belgrano,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-xvkdx,,,,107100,,,AR-U,Futaleufu,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qkbtv,,,,107100,,,AR-R,General Roca,town,-39.03,-67.58,,,,,3,ar-enacom-dine,2026-12-28
+ar-hm2br,,,,107100,,,AR-X,Juarez Celman,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-f094s,,,,107100,,,AR-Y,Ledesma,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-qnr0j,,,,107100,,,AR-M,Lujan de Cuyo,town,-33.04,-68.88,,,,,3,ar-enacom-dine,2026-12-28
+ar-kkyc0,,,,107100,,,AR-B,Olavarria,town,-36.89,-60.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-4wx2w,,,,107100,,,AR-L,Rancul,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-ms0h0,,,,107100,,,AR-X,Rio Primero,town,-31.33,-63.62,,,,,3,ar-enacom-dine,2026-12-28
+ar-jq56f,,,,107100,,,AR-X,Rio Segundo,town,-31.65,-63.91,,,,,3,ar-enacom-dine,2026-12-28
+ar-x2p2e,,,,107100,,,AR-A,Salta,town,-24.81,-65.42,,,,,3,ar-enacom-dine,2026-12-28
+ar-fbt3a,,,,107100,,,AR-B,San Antonio de Areco,town,-34.25,-59.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-wj3cb,,,,107100,,,AR-K,San Fdo del Valle de Catamarca,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-fjf0w,,,,107100,,,AR-T,San Miguel de Tucuman,town,-26.82,-65.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-5enxd,,,,107100,,,AR-Y,San Pedro,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-gzd8a,,,,107300,,,AR-B,Avellaneda,town,-34.66,-58.37,,,,,3,ar-enacom-dine,2026-12-28
+ar-d0pxw,,,,107300,,,AR-R,Bariloche,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-yk86p,,,,107300,,,AR-W,Bella Vista,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-q3j2g,,,,107300,,,AR-E,Colon,town,-32.22,-58.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-ch9xk,,,,107300,,,AR-Y,El Carmen,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-e44qp,,,,107300,,,AR-S,Iriondo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-a3kzk,,,,107300,,,AR-B,Jose Clemente Paz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-e32jp,,,,107300,,,AR-B,Junin,town,-34.59,-60.95,,,,,3,ar-enacom-dine,2026-12-28
+ar-52fgg,,,,107300,,,AR-B,La Costa,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-fawgz,,,,107300,,,AR-B,Monte Hermoso,town,-38.98,-61.29,,,,,3,ar-enacom-dine,2026-12-28
+ar-m0rjy,,,,107300,,,AR-X,Rio Primero,town,-31.33,-63.62,,,,,3,ar-enacom-dine,2026-12-28
+ar-7ehea,,,,107300,,,AR-B,San Miguel,town,-34.54,-58.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-mmrra,,,,107300,,,AR-X,Santiago del Estero,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-w9hxt,,,,107300,,,AR-G,Taboada,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-k3ga9,,,,107300,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-53d6c,,,,107300,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-w3p2b,,,,107300,,,AR-X,Tercero Arriba,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zw6dv,,,,107300,,,AR-V,Ushuaia,town,-54.81,-68.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-5epb5,,,,107300,,,AR-J,Zonda,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-zspak,,,,107500,,,AR-M,Godoy Cruz,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-8mf5f,,,,107500,,,AR-B,Laprida,town,-37.54,-60.8,,,,,3,ar-enacom-dine,2026-12-28
+ar-38tgt,,,,107500,,,AR-B,Lomas de Zamora,town,-34.76,-58.4,,,,,3,ar-enacom-dine,2026-12-28
+ar-ktr10,,,,107500,,,AR-M,Mendoza,town,-32.89,-68.85,,,,,3,ar-enacom-dine,2026-12-28
+ar-f87cj,,,,107500,,,AR-B,Patagones,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-grwyd,,,,107500,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-k5vp4,,,,107500,,,AR-X,Rio Cuarto,town,-33.13,-64.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-jvyvz,,,,107500,,,AR-S,Rosario,town,-32.95,-60.64,,,,,3,ar-enacom-dine,2026-12-28
+ar-9mx5j,,,,107500,,,AR-K,San Fdo del Valle de Catamarca,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-j9bcr,,,,107500,,,AR-E,Tala,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-m3ays,,,,107500,,,AR-X,Union,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-67rv5,,,,107700,,,AR-B,Berazategui,town,-34.77,-58.21,,,,,3,ar-enacom-dine,2026-12-28
+ar-0rkb7,,,,107700,,,AR-B,Chacabuco,town,-34.64,-60.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-xhpgk,,,,107700,,,AR-F,Chilecito,town,-29.16,-67.5,,,,,3,ar-enacom-dine,2026-12-28
+ar-5mpky,,,,107700,,,AR-X,Ciudad Autónoma de Bs. As,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-9htkv,,,,107700,,,AR-S,Ciudad Autónoma de Bs. As,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-apq5v,,,,107700,,,AR-B,Coronel Rosales,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-fws52,,,,107700,,,AR-W,Corrientes,town,-27.47,-58.83,,,,,3,ar-enacom-dine,2026-12-28
+ar-n74f0,,,,107700,,,AR-U,Escalante,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-1qa3f,,,,107700,,,AR-E,Federacion,town,-30.99,-57.92,,,,,3,ar-enacom-dine,2026-12-28
+ar-j5kvx,,,,107700,,,AR-B,La Matanza,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-rkj33,,,,107700,,,AR-B,Las Flores,town,-36.01,-59.1,,,,,3,ar-enacom-dine,2026-12-28
+ar-1jjd9,,,,107700,,,AR-X,Marcos Juarez,town,-32.7,-62.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-fsarf,,,,107700,,,AR-U,Rawson,town,-43.3,-65.11,,,,,3,ar-enacom-dine,2026-12-28
+ar-8342d,,,,107700,,,AR-N,San Ignacio,town,-27.26,-55.54,,,,,3,ar-enacom-dine,2026-12-28
+ar-p856h,,,,107700,,,AR-J,San Juan,town,-31.54,-68.53,,,,,3,ar-enacom-dine,2026-12-28
+ar-0dnws,,,,107700,,,AR-M,San Martin,town,-33.08,-68.47,,,,,3,ar-enacom-dine,2026-12-28
+ar-pxvrf,,,,107700,,,AR-S,Santa Fe,town,-31.65,-60.71,,,,,3,ar-enacom-dine,2026-12-28
+ar-3g7f6,,,,107700,,,AR-G,Santiago del Estero,town,-27.8,-64.26,,,,,3,ar-enacom-dine,2026-12-28
+ar-b2mj6,,,,107700,,,AR-B,Tandil,town,-37.33,-59.14,,,,,3,ar-enacom-dine,2026-12-28
+ar-ykr65,,,,107900,,,AR-N,25 de Mayo,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-sz5q4,,,,107900,,,AR-B,Azul,town,-36.78,-59.86,,,,,3,ar-enacom-dine,2026-12-28
+ar-ekbph,,,,107900,,,AR-C,Buenos Aires,town,-34.61,-58.38,,,,,3,ar-enacom-dine,2026-12-28
+ar-kkby5,,,,107900,,,AR-Q,Confluencia,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4d8e4,,,,107900,,,AR-B,Coronel Pringles,town,-37.99,-61.35,,,,,3,ar-enacom-dine,2026-12-28
+ar-byv7y,,,,107900,,,AR-B,Olavarria,town,-36.89,-60.32,,,,,3,ar-enacom-dine,2026-12-28
+ar-yng3v,,,,107900,,,AR-B,Pehuajo,town,-35.81,-61.9,,,,,3,ar-enacom-dine,2026-12-28
+ar-2eada,,,,107900,,,AR-X,San Alberto,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-j0s5c,,,,107900,,,AR-K,San Fdo del Valle de Catamarca,,,,,,,,3,ar-enacom-dine,2026-12-28
+ar-4xne0,,,,107900,,,AR-B,Tres Arroyos,town,-38.38,-60.28,,,,,3,ar-enacom-dine,2026-12-28

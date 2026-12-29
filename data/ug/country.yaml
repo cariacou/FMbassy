@@ -1,0 +1,19 @@
+code: UG
+name: Uganda
+rds: partial
+fm_total: 280
+fm_total_unit: transmitters
+fm_total_year: 2024
+fm_total_kind: official
+fm_total_source: https://www.ucc.co.ug/wp-content/uploads/2025/02/LICENSED-RADIOS-AS-AT-30-DECEMBER-2024.pdf
+fm_total_note: Entries of the regulator's list of 30 December 2024, counted there; three online stations left out
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: complete
+fm_as_of: 2024-12-30
+fm_basis: UCC list of licensed radios, 30 December 2024
+am_level: none
+dab_level: none
+notes: The regulator's list of December 2024 (location, name, frequency). Region codes: districts; those created after 2016 count under their old district.

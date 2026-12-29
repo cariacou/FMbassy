@@ -1,0 +1,17 @@
+code: NO
+name: Norway
+rds: yes
+fm_total: 130
+fm_total_unit: stations
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.medietilsynet.no/tv-film-radio/radio/oversikt-over-konsesjonarer-og-ledige-sendernett-for-radio/
+fm_total_note: Stations by name in the media authority's list of local FM licences, counted there
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: some
+am_level: some
+dab_level: some
+notes: DAB: the ensembles and programmes are NRK's and Norkring's own list, but no office or broadcaster publishes service ids: all here are confidence 1, from a hint list and for Riksblokk I from Wikipedia. National FM ended in 2017; about 130 local stations keep FM licences; the regulator lists them with their area and no frequency (stations.csv, area), 14 name one on their own page. The local DAB multiplexes have a licence number and block, their ensemble and service ids are not published. Service ids of P12 Hitmix, NRJ, P24-7 Fun and P24-7 Hot Country are left out: sources disagree

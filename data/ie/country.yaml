@@ -1,0 +1,19 @@
+code: IE
+name: Ireland
+rds: yes
+fm_total: 61
+fm_total_unit: stations
+fm_total_year: 2026
+fm_total_kind: official
+fm_total_source: https://www.cnam.ie/general-public/tv-radio-on-demand/broadcasters/
+fm_total_note: Radio services in the regulator's list, counted there; digital-only ones left out
+fm_low_khz: 87500
+fm_high_khz: 108000
+fm_step_khz: 100
+am_step_khz: 9
+fm_level: national
+fm_as_of: 2026-12-28
+fm_basis: 28 local, regional and special stations from their own sites, 14 more from Wikipedia articles only (confidence 1); Today FM and Newstalk from RadioDNS name records with our own list of names; the RTÉ codes from one list only
+am_level: none
+dab_level: none
+notes: Missing: the frequencies of RTÉ's networks and of Classic Hits, iRadio, Beat, C103, 96FM, Red FM, SPIN South West, Midwest Radio and Radio Maria (their sites name none or refuse programs; the regulator's list of licensed stations, all here, has no frequencies), all PI codes but the national ones, DAB.

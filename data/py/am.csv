@@ -1,0 +1,51 @@
+station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+py-g69gd,550,ZP16,,PY-10,Ciudad del Este,town,-25.50,-54.65,,,,,3,py-conatel-am,2026-12-28
+py-y5jth,570,ZP39,,PY-8,Ayolas,town,-27.38,-56.84,,,,,3,py-conatel-am,2026-12-28
+py-q4pht,570,ZP15,,PY-13,Pedro Juan Caballero,town,-22.55,-55.74,,,,,3,py-conatel-am,2026-12-28
+py-xp25b,590,ZP32,,PY-2,Villa de San Pedro,,,,,,,,3,py-conatel-am,2026-12-28
+py-vxeaa,610,ZP30,,PY-19,Filadelfia,town,-22.34,-60.03,,,,,3,py-conatel-am,2026-12-28
+py-hzvkj,620,ZP40,,PY-2,San Estanislao,,,,,,,,3,py-conatel-am,2026-12-28
+py-y6xce,630,ZPA374,,PY-19,La Patria,,,,,,,,3,py-conatel-am,2026-12-28
+py-e16q2,640,ZP19,,PY-5,Coronel Oviedo,town,-25.45,-56.44,,,,,3,py-conatel-am,2026-12-28
+py-c0yfx,650,ZP4,,PY-ASU,Asunción,town,-25.29,-57.65,,,,,3,py-conatel-am,2026-12-28
+py-2d5sv,660,ZP26,,PY-10,Ciudad del Este,town,-25.50,-54.65,,,,,3,py-conatel-am,2026-12-28
+py-hy7m6,660,ZP74,,PY-1,Concepción,town,-23.40,-57.43,,,,,3,py-conatel-am,2026-12-28
+py-8re7b,680,ZP11,,PY-ASU,Asunción,town,-25.29,-57.65,,,,,3,py-conatel-am,2026-12-28
+py-g1hsk,700,ZP12,,PY-12,Pilar,town,-26.86,-58.31,,,,,3,py-conatel-am,2026-12-28
+py-wx2zn,720,ZP17,,PY-15,Teniente Irala Fernández,,,,,,,,3,py-conatel-am,2026-12-28
+py-jn0zv,730,ZP7,,PY-11,Lambaré,,,,,,,,3,py-conatel-am,2026-12-28
+py-r8vp7,760,ZP80,,PY-7,Encarnación,town,-27.33,-55.87,,,,,3,py-conatel-am,2026-12-28
+py-wde1e,780,ZP70,,PY-ASU,Asunción,town,-25.29,-57.65,,,,,3,py-conatel-am,2026-12-28
+py-dfv5e,800,ZP73,,PY-ASU,Asunción,town,-25.29,-57.65,,,,,3,py-conatel-am,2026-12-28
+py-bz075,800,ZP27,,PY-14,Salto del Guairá,town,-24.06,-54.31,,,,,3,py-conatel-am,2026-12-28
+py-b2tz0,840,ZP6,,PY-4,Villarrica,town,-25.75,-56.44,,,,,3,py-conatel-am,2026-12-28
+py-3z92s,860,ZP28,,PY-3,Caacupé,town,-25.39,-57.14,,,,,3,py-conatel-am,2026-12-28
+py-dz3qj,890,ZP33,,PY-11,Itá,town,-25.50,-57.37,,,,,3,py-conatel-am,2026-12-28
+py-m2vxw,920,ZP1,,PY-ASU,Asunción,town,-25.29,-57.65,,,,,3,py-conatel-am,2026-12-28
+py-0njpr,970,ZP9,,,Chaco'i,,,,,,,,3,py-conatel-am,2026-12-28
+py-1fwp7,980,ZP31,,PY-13,Pedro Juan Caballero,town,-22.55,-55.74,,,,,3,py-conatel-am,2026-12-28
+py-nmt2x,1000,ZP36,,PY-ASU,Asunción,town,-25.29,-57.65,,,,,3,py-conatel-am,2026-12-28
+py-2xz5j,1020,ZP14,,PY-ASU,Asunción,town,-25.29,-57.65,,,,,3,py-conatel-am,2026-12-28
+py-e5bs1,1040,ZP43,,PY-8,San Ignacio,,,,,,,,3,py-conatel-am,2026-12-28
+py-qp4w6,1080,ZP25,,PY-11,Asunción,,,,,,,,3,py-conatel-am,2026-12-28
+py-3yzap,1100,ZP71,,PY-13,Capitán Bado,town,-23.27,-55.54,,,,,3,py-conatel-am,2026-12-28
+py-waz9j,1120,ZP24,,PY-11,San Lorenzo,town,-25.34,-57.51,,,,,3,py-conatel-am,2026-12-28
+py-ppmdx,1140,ZP22,,PY-11,Ypané,,,,,,,,3,py-conatel-am,2026-12-28
+py-ngeb0,1160,ZP72,,PY-ASU,Asunción,town,-25.29,-57.65,,,,,3,py-conatel-am,2026-12-28
+py-4v0h2,1180,ZP52,,PY-5,Coronel Oviedo,town,-25.45,-56.44,,,,,3,py-conatel-am,2026-12-28
+py-j4qap,1190,ZP45,,PY-10,Hernandarias,,,,,,,,3,py-conatel-am,2026-12-28
+py-7t3v9,1200,ZP44,,PY-11,Luque,,,,,,,,3,py-conatel-am,2026-12-28
+py-fnzbd,1230,ZP21,,PY-5,Caaguazú,town,-25.47,-56.02,,,,,3,py-conatel-am,2026-12-28
+py-h18kh,1250,ZP3,,PY-11,Mariano Roque Alonso,town,-25.21,-57.53,,,,,3,py-conatel-am,2026-12-28
+py-1tt7f,1260,ZP34,,PY-4,Villarrica,town,-25.75,-56.44,,,,,3,py-conatel-am,2026-12-28
+py-wr5jv,1300,ZP10,,PY-ASU,Asunción,town,-25.29,-57.65,,,,,3,py-conatel-am,2026-12-28
+py-wp4jm,1310,ZP53,,PY-5,Juan Eulogio Estigarribia,town,-25.37,-55.70,,,,,3,py-conatel-am,2026-12-28
+py-npc6x,1330,ZP13,,PY-ASU,Asunción,town,-25.29,-57.65,,,,,3,py-conatel-am,2026-12-28
+py-wdsp5,1360,ZP37,,PY-1,Yby Yaú,town,-22.97,-56.54,,,,,3,py-conatel-am,2026-12-28
+py-6d75m,1380,ZP8,,PY-1,Concepción,town,-23.40,-57.43,,,,,3,py-conatel-am,2026-12-28
+py-a1kv6,1400,ZPA373,,PY-9,Carapeguá,town,-25.76,-57.25,,,,,3,py-conatel-am,2026-12-28
+py-me080,1420,ZP42,,PY-1,Horqueta,town,-23.34,-57.05,,,,,3,py-conatel-am,2026-12-28
+py-cbnq7,1430,ZP35,,PY-8,San Juan Bautista,town,-26.67,-57.14,,,,,3,py-conatel-am,2026-12-28
+py-5qbkc,1450,ZP29,,PY-1,Vallemí,town,-22.16,-57.95,,,,,3,py-conatel-am,2026-12-28
+py-6yzxd,1480,ZP23,,PY-13,Bella Vista Norte,town,-22.12,-56.52,,,,,3,py-conatel-am,2026-12-28
+py-5wbmb,1480,ZP20,,PY-11,Ñemby,town,-25.39,-57.54,,,,,3,py-conatel-am,2026-12-28

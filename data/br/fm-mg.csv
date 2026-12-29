@@ -1,0 +1,1321 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+br-zsh2z,,,,78100,ZYN174,74159,BR-MG,Pedro Leopoldo,,,,21.7992,,,,3,br-mcom,2026-12-28
+br-6a4pn,,,,79300,ZYN402,74195,BR-MG,Belo Horizonte,,,,2.0642,,,,3,br-mcom,2026-12-28
+br-ccwr0,,,,80100,ZYN430,74194,BR-MG,Belo Horizonte,,,,2.2397,,,,3,br-mcom,2026-12-28
+br-e761t,,,,87100,ZYN419,83812,BR-MG,Belo Horizonte,,,,3.2732,,,,3,br-mcom,2026-12-28
+br-7yzrz,,,,87500,ZYR356,rc2556926,BR-MG,Alvorada de Minas,tx,-18.73,-43.36,0.025,,,,3,br-mcom,2026-12-28
+br-pd3fz,,,,87500,ZYR348,rc2541950,BR-MG,Congonhas do Norte,tx,-18.81,-43.67,0.025,,,,3,br-mcom,2026-12-28
+br-mp3gk,,,,87500,ZYC876,rc46640,BR-MG,Diamantina,tx,-18.24,-43.61,0.025,,,,3,br-mcom,2026-12-28
+br-g73rc,,,,87500,ZYX468,rc1608875,BR-MG,Dom Joaquim,tx,-18.97,-43.26,0.025,,,,3,br-mcom,2026-12-28
+br-g6hxq,,,,87500,ZYX547,rc1819081,BR-MG,Inimutaba,tx,-18.74,-44.37,0.025,,,,3,br-mcom,2026-12-28
+br-c564c,,,,87500,ZYT400,rc46732,BR-MG,Manga,tx,-14.75,-43.94,0.025,,,,3,br-mcom,2026-12-28
+br-m2jq7,,,,87500,ZYR341,rc2537732,BR-MG,Manga,tx,-14.69,-43.94,0.025,,,,3,br-mcom,2026-12-28
+br-kr3r5,,,,87500,ZYL620,rc46749,BR-MG,Monte Sião,tx,-22.43,-46.57,0.025,,,,3,br-mcom,2026-12-28
+br-8v732,,,,87500,ZYT481,rc46825,BR-MG,Santana de Pirapama,tx,-19,-44.05,0.025,,,,3,br-mcom,2026-12-28
+br-56mvt,,,,87700,ZYT460,rc46869,BR-MG,Uberlândia,tx,-18.94,-48.3,0.025,,,,3,br-mcom,2026-12-28
+br-7vqkv,,,,87700,ZYX400,rc1346936,BR-MG,Uberlândia,tx,-18.97,-48.23,0.025,,,,3,br-mcom,2026-12-28
+br-9wkj6,,,,87700,ZYL640,rc46870,BR-MG,Uberlândia,tx,-18.91,-48.32,0.025,,,,3,br-mcom,2026-12-28
+br-b9bs5,,,,87700,ZYT482,rc46871,BR-MG,Uberlândia,tx,-18.93,-48.23,0.025,,,,3,br-mcom,2026-12-28
+br-cvpvy,,,,87700,ZYX495,rc1679111,BR-MG,Uberlândia,tx,-18.96,-48.35,0.025,,,,3,br-mcom,2026-12-28
+br-dgyny,,,,87700,ZYX405,rc1361712,BR-MG,Uberlândia,tx,-18.91,-48.28,0.025,,,,3,br-mcom,2026-12-28
+br-2xqyc,,,,87900,ZYR278,rc2025141,BR-MG,Abadia dos Dourados,tx,-18.47,-47.4,0.025,,,,3,br-mcom,2026-12-28
+br-tryp5,,,,87900,ZYL569,rc46538,BR-MG,Abaeté,tx,-19.16,-45.45,0.025,,,,3,br-mcom,2026-12-28
+br-qdaqy,,,,87900,ZYX514,rc1749682,BR-MG,Abre Campo,tx,-20.3,-42.48,0.025,,,,3,br-mcom,2026-12-28
+br-63kby,,,,87900,ZYX447,rc1596423,BR-MG,Aimorés,tx,-19.5,-41.07,0.025,,,,3,br-mcom,2026-12-28
+br-jmmfv,,,,87900,ZYX250,rc46541,BR-MG,Alfenas,tx,-21.41,-45.94,0.025,,,,3,br-mcom,2026-12-28
+br-r3bqs,,,,87900,ZYX450,rc1601057,BR-MG,Alfenas,tx,-21.42,-45.99,0.025,,,,3,br-mcom,2026-12-28
+br-wyv1s,,,,87900,ZYL642,rc46544,BR-MG,Alterosa,tx,-21.26,-46.15,0.025,,,,3,br-mcom,2026-12-28
+br-xjqdt,,,,87900,ZYR302,rc2367374,BR-MG,Alto Caparaó,tx,-20.44,-41.87,0.025,,,,3,br-mcom,2026-12-28
+br-xj58b,,,,87900,ZYL597,rc46545,BR-MG,Alto Rio Doce,tx,-21.03,-43.41,0.025,,,,3,br-mcom,2026-12-28
+br-54jfm,,,,87900,ZYX251,rc46546,BR-MG,Alvinópolis,tx,-20.11,-43.06,0.025,,,,3,br-mcom,2026-12-28
+br-7t26v,,,,87900,ZYL552,rc46547,BR-MG,Andrelândia,tx,-21.74,-44.31,0.025,,,,3,br-mcom,2026-12-28
+br-bdpy7,,,,87900,ZYX308,rc48601,BR-MG,Angelândia,tx,-17.73,-42.27,0.025,,,,3,br-mcom,2026-12-28
+br-fc545,,,,87900,ZYX311,rc48604,BR-MG,Araponga,tx,-20.67,-42.52,0.025,,,,3,br-mcom,2026-12-28
+br-34w9k,,,,87900,ZYX595,rc1958950,BR-MG,Araxá,tx,-19.63,-46.93,0.025,,,,3,br-mcom,2026-12-28
+br-dy6bf,,,,87900,ZYX474,rc1627536,BR-MG,Araxá,tx,-19.59,-46.94,0.025,,,,3,br-mcom,2026-12-28
+br-1s3gp,,,,87900,ZYX310,rc48603,BR-MG,Araçuaí,tx,-16.85,-42.06,0.025,,,,3,br-mcom,2026-12-28
+br-kfqdp,,,,87900,ZYR277,rc1976757,BR-MG,Arceburgo,tx,-21.36,-46.94,0.025,,,,3,br-mcom,2026-12-28
+br-9vecz,,,,87900,ZYC858,rc46551,BR-MG,Arcos,tx,-20.3,-45.54,0.025,,,,3,br-mcom,2026-12-28
+br-qccka,,,,87900,ZYX573,rc1886880,BR-MG,Aricanduva,tx,-17.88,-42.55,0.025,,,,3,br-mcom,2026-12-28
+br-h0gne,,,,87900,ZYC869,rc46552,BR-MG,Arinos,tx,-15.91,-46.11,0.025,,,,3,br-mcom,2026-12-28
+br-z1am6,,,,87900,ZYL638,rc46554,BR-MG,Ataléia,tx,-18.04,-41.11,0.025,,,,3,br-mcom,2026-12-28
+br-js87n,,,,87900,ZYX575,rc1886771,BR-MG,Augusto de Lima,tx,-18.1,-44.25,0.025,,,,3,br-mcom,2026-12-28
+br-s97tm,,,,87900,ZYX371,rc1163908,BR-MG,Bandeira do Sul,tx,-21.73,-46.39,0.025,,,,3,br-mcom,2026-12-28
+br-nskcd,,,,87900,ZYR309,rc2460519,BR-MG,Barra Longa,tx,-20.28,-43.04,0.025,,,,3,br-mcom,2026-12-28
+br-grzge,,,,87900,ZYX253,rc46556,BR-MG,Barão de Cocais,tx,-19.94,-43.49,0.025,,,,3,br-mcom,2026-12-28
+br-3hpcc,,,,87900,ZYX342,rc46558,BR-MG,Bela Vista de Minas,tx,-19.83,-43.09,0.025,,,,3,br-mcom,2026-12-28
+br-1f5rz,,,,87900,ZYC902,rc46560,BR-MG,Belo Horizonte,tx,-19.97,-43.94,0.025,,,,3,br-mcom,2026-12-28
+br-1hgyv,,,,87900,ZYC904,rc46561,BR-MG,Belo Horizonte,tx,-19.89,-43.93,0.025,,,,3,br-mcom,2026-12-28
+br-1vhg4,,,,87900,ZYL577,rc46562,BR-MG,Belo Horizonte,tx,-19.93,-43.95,0.025,,,,3,br-mcom,2026-12-28
+br-29amf,,,,87900,ZYX256,rc46563,BR-MG,Belo Horizonte,tx,-19.97,-43.99,0.025,,,,3,br-mcom,2026-12-28
+br-2empb,,,,87900,ZYX257,rc46564,BR-MG,Belo Horizonte,tx,-19.86,-43.95,0.025,,,,3,br-mcom,2026-12-28
+br-3dvd2,,,,87900,ZYT433,rc46565,BR-MG,Belo Horizonte,tx,-19.92,-43.85,0.025,,,,3,br-mcom,2026-12-28
+br-54kn7,,,,87900,ZYT442,rc46566,BR-MG,Belo Horizonte,tx,-19.92,-43.96,0.025,,,,3,br-mcom,2026-12-28
+br-j4ck4,,,,87900,ZYX367,rc1123442,BR-MG,Belo Horizonte,tx,-19.79,-43.96,0.025,,,,3,br-mcom,2026-12-28
+br-j6xj1,,,,87900,ZYX369,rc1161223,BR-MG,Belo Horizonte,tx,-19.96,-43.86,0.025,,,,3,br-mcom,2026-12-28
+br-k30fr,,,,87900,ZYX380,rc1258861,BR-MG,Belo Horizonte,tx,-19.82,-43.99,0.025,,,,3,br-mcom,2026-12-28
+br-tnbma,,,,87900,ZYR310,rc2460975,BR-MG,Belo Horizonte,tx,-19.82,-43.9,0.025,,,,3,br-mcom,2026-12-28
+br-hj9r0,,,,87900,ZYX492,rc1679117,BR-MG,Berilo,tx,-16.95,-42.46,0.025,,,,3,br-mcom,2026-12-28
+br-5apge,,,,87900,ZYL594,rc46569,BR-MG,Betim,tx,-19.97,-44.2,0.025,,,,3,br-mcom,2026-12-28
+br-6q2yk,,,,87900,ZYT401,rc46570,BR-MG,Betim,tx,-20.02,-44.23,0.025,,,,3,br-mcom,2026-12-28
+br-echff,,,,87900,ZYV444,rc2941291,BR-MG,Betim,tx,-19.98,-44.14,0.025,,,,3,br-mcom,2026-12-28
+br-s4g8g,,,,87900,ZYX561,rc1858694,BR-MG,Betim,tx,-19.93,-44.2,0.025,,,,3,br-mcom,2026-12-28
+br-wdycj,,,,87900,ZYR282,rc2354571,BR-MG,Betim,tx,-19.93,-44.1,0.025,,,,3,br-mcom,2026-12-28
+br-xyhqt,,,,87900,ZYR312,rc2460530,BR-MG,Betim,tx,-19.91,-44.28,0.025,,,,3,br-mcom,2026-12-28
+br-g60ya,,,,87900,ZYL586,rc46572,BR-MG,Biquinhas,tx,-18.78,-45.5,0.025,,,,3,br-mcom,2026-12-28
+br-cd81h,,,,87900,ZYR300,rc2364053,BR-MG,Bocaina de Minas,tx,-22.17,-44.4,0.025,,,,3,br-mcom,2026-12-28
+br-msd99,,,,87900,ZYT484,rc46575,BR-MG,Bom Despacho,tx,-19.74,-45.25,0.025,,,,3,br-mcom,2026-12-28
+br-rtnzb,,,,87900,ZYR321,rc2512145,BR-MG,Bom Despacho,tx,-19.75,-45.28,0.025,,,,3,br-mcom,2026-12-28
+br-t5xyr,,,,87900,ZYC897,rc46576,BR-MG,Bom Jardim de Minas,tx,-21.95,-44.19,0.025,,,,3,br-mcom,2026-12-28
+br-y0pjm,,,,87900,ZYR285,rc2356212,BR-MG,Bom Jesus da Penha,tx,-21.02,-46.52,0.025,,,,3,br-mcom,2026-12-28
+br-47x3v,,,,87900,ZYL512,rc46578,BR-MG,Bom Sucesso,tx,-21.03,-44.76,0.025,,,,3,br-mcom,2026-12-28
+br-09t62,,,,87900,ZYT434,rc46579,BR-MG,Bonfim,tx,-20.32,-44.25,0.025,,,,3,br-mcom,2026-12-28
+br-8qdha,,,,87900,ZYX313,rc48606,BR-MG,Bonfinópolis de Minas,tx,-16.56,-45.98,0.025,,,,3,br-mcom,2026-12-28
+br-b2v37,,,,87900,ZYX315,rc48475,BR-MG,Botelhos,tx,-21.67,-46.39,0.025,,,,3,br-mcom,2026-12-28
+br-ds652,,,,87900,ZYX316,rc48608,BR-MG,Botumirim,tx,-16.86,-43.01,0.025,,,,3,br-mcom,2026-12-28
+br-0q8h3,,,,87900,ZYX340,rc46580,BR-MG,Brasilândia de Minas,tx,-17,-46.01,0.025,,,,3,br-mcom,2026-12-28
+br-fvfw7,,,,87900,ZYX317,rc48609,BR-MG,Brasília de Minas,tx,-16.21,-44.43,0.025,,,,3,br-mcom,2026-12-28
+br-wfwqj,,,,87900,ZYR374,rc2744728,BR-MG,Braúnas,tx,-19.05,-42.72,0.025,,,,3,br-mcom,2026-12-28
+br-74fsm,,,,87900,ZYL568,rc46581,BR-MG,Brumadinho,tx,-20.16,-44.2,0.025,,,,3,br-mcom,2026-12-28
+br-ktpf5,,,,87900,ZYV456,rc3005952,BR-MG,Brás Pires,tx,-20.85,-43.25,0.025,,,,3,br-mcom,2026-12-28
+br-p2ajn,,,,87900,ZYX521,rc1779172,BR-MG,Buritis,tx,-15.63,-46.42,0.025,,,,3,br-mcom,2026-12-28
+br-0rwr9,,,,87900,ZYX344,rc46583,BR-MG,Cabeceira Grande,tx,-16.03,-47.09,0.025,,,,3,br-mcom,2026-12-28
+br-6f592,,,,87900,ZYT403,rc46584,BR-MG,Cabo Verde,tx,-21.47,-46.4,0.025,,,,3,br-mcom,2026-12-28
+br-e3h6d,,,,87900,ZYR329,rc2534296,BR-MG,Cachoeira de Pajeú,tx,-15.97,-41.5,0.025,,,,3,br-mcom,2026-12-28
+br-cbc8b,,,,87900,ZYX451,rc1601048,BR-MG,Caetanópolis,tx,-19.31,-44.43,0.025,,,,3,br-mcom,2026-12-28
+br-2pq60,,,,87900,ZYC857,rc46586,BR-MG,Caeté,tx,-19.9,-43.67,0.025,,,,3,br-mcom,2026-12-28
+br-rjyex,,,,87900,ZYR375,rc2743952,BR-MG,Caiana,tx,-20.7,-41.92,0.025,,,,3,br-mcom,2026-12-28
+br-dxg39,,,,87900,ZYX534,rc1799286,BR-MG,Camacho,tx,-20.63,-45.15,0.025,,,,3,br-mcom,2026-12-28
+br-vetxd,,,,87900,ZYX420,rc1431365,BR-MG,Campina Verde,tx,-19.54,-49.49,0.025,,,,3,br-mcom,2026-12-28
+br-kcbh2,,,,87900,ZYX376,rc1236442,BR-MG,Campo Florido,tx,-19.77,-48.57,0.025,,,,3,br-mcom,2026-12-28
+br-nt139,,,,87900,ZYL548,rc46589,BR-MG,Campo do Meio,tx,-21.11,-45.83,0.025,,,,3,br-mcom,2026-12-28
+br-ff8db,,,,87900,ZYL531,rc46590,BR-MG,Campos Altos,tx,-19.69,-46.17,0.025,,,,3,br-mcom,2026-12-28
+br-56q3s,,,,87900,ZYL655,rc46591,BR-MG,Campos Gerais,tx,-21.24,-45.76,0.025,,,,3,br-mcom,2026-12-28
+br-yzvz4,,,,87900,ZYR347,rc2541883,BR-MG,Campos Gerais,tx,-21.37,-45.78,0.025,,,,3,br-mcom,2026-12-28
+br-m67tf,,,,87900,ZYV453,rc2990027,BR-MG,Canaã,tx,-20.69,-42.62,0.025,,,,3,br-mcom,2026-12-28
+br-k7tg4,,,,87900,ZYC894,rc46594,BR-MG,Capelinha,tx,-17.7,-42.52,0.025,,,,3,br-mcom,2026-12-28
+br-b9vch,,,,87900,ZYL606,rc46596,BR-MG,Capim Branco,tx,-19.55,-44.14,0.025,,,,3,br-mcom,2026-12-28
+br-xdj9j,,,,87900,ZYT426,rc46597,BR-MG,Capitão Enéas,tx,-16.32,-43.7,0.025,,,,3,br-mcom,2026-12-28
+br-369f1,,,,87900,ZYX258,rc46598,BR-MG,Capitólio,tx,-20.61,-46.05,0.025,,,,3,br-mcom,2026-12-28
+br-3qv5t,,,,87900,ZYT490,rc46599,BR-MG,Caputira,tx,-20.17,-42.26,0.025,,,,3,br-mcom,2026-12-28
+br-2k96j,,,,87900,ZYX486,rc1655844,BR-MG,Carangola,tx,-20.74,-42.03,0.025,,,,3,br-mcom,2026-12-28
+br-avvx8,,,,87900,ZYX259,rc46600,BR-MG,Caratinga,tx,-19.39,-42.12,0.025,,,,3,br-mcom,2026-12-28
+br-wka8v,,,,87900,ZYX321,rc48613,BR-MG,Caraí,tx,-17.19,-41.7,0.025,,,,3,br-mcom,2026-12-28
+br-c5qm7,,,,87900,ZYX422,rc1447913,BR-MG,Carbonita,tx,-17.53,-43.01,0.025,,,,3,br-mcom,2026-12-28
+br-nhj24,,,,87900,ZYX260,rc46602,BR-MG,Carmo da Cachoeira,tx,-21.46,-45.22,0.025,,,,3,br-mcom,2026-12-28
+br-dk33k,,,,87900,ZYC874,rc46606,BR-MG,Carmo do Paranaíba,tx,-19,-46.3,0.025,,,,3,br-mcom,2026-12-28
+br-8873q,,,,87900,ZYX507,rc1735616,BR-MG,Carmo do Rio Claro,tx,-21.02,-46.14,0.025,,,,3,br-mcom,2026-12-28
+br-fh8a5,,,,87900,ZYL524,rc46608,BR-MG,Carmópolis de Minas,tx,-20.54,-44.63,0.025,,,,3,br-mcom,2026-12-28
+br-b9ec2,,,,87900,ZYL656,rc46609,BR-MG,Carneirinho,tx,-19.7,-50.68,0.025,,,,3,br-mcom,2026-12-28
+br-q4jxz,,,,87900,ZYX444,rc1571617,BR-MG,Carrancas,tx,-21.49,-44.64,0.025,,,,3,br-mcom,2026-12-28
+br-88gmh,,,,87900,ZYX509,rc1747174,BR-MG,Carvalhos,tx,-21.99,-44.46,0.025,,,,3,br-mcom,2026-12-28
+br-g4xgr,,,,87900,ZYX488,rc1667920,BR-MG,Carvalhópolis,tx,-21.78,-45.85,0.025,,,,3,br-mcom,2026-12-28
+br-qev13,,,,87900,ZYX479,rc1648588,BR-MG,Catuji,tx,-17.31,-41.35,0.025,,,,3,br-mcom,2026-12-28
+br-j58n5,,,,87900,ZYR297,rc2992418,BR-MG,Catuti,tx,-15.36,-42.96,0.025,,,,3,br-mcom,2026-12-28
+br-m2bxe,,,,87900,ZYV475,rc3259058,BR-MG,Chalé,tx,-20.05,-41.69,0.025,,,,3,br-mcom,2026-12-28
+br-2btty,,,,87900,ZYX589,rc1855133,BR-MG,Chapada Gaúcha,tx,-15.51,-45.39,0.025,,,,3,br-mcom,2026-12-28
+br-hqfwm,,,,87900,ZYX592,rc1955005,BR-MG,Chapada Gaúcha,tx,-15.3,-45.63,0.025,,,,3,br-mcom,2026-12-28
+br-qy9r6,,,,87900,ZYL534,rc46613,BR-MG,Chácara,tx,-21.67,-43.22,0.025,,,,3,br-mcom,2026-12-28
+br-32nzj,,,,87900,ZYV445,rc2954757,BR-MG,Cipotânea,tx,-20.9,-43.36,0.025,,,,3,br-mcom,2026-12-28
+br-eepbz,,,,87900,ZYX462,rc1623159,BR-MG,Coluna,tx,-18.22,-42.84,0.025,,,,3,br-mcom,2026-12-28
+br-fw6pv,,,,87900,ZYX440,rc1568122,BR-MG,Comendador Gomes,tx,-19.69,-49.08,0.025,,,,3,br-mcom,2026-12-28
+br-jqwss,,,,87900,ZYT461,rc46617,BR-MG,Conceição da Aparecida,tx,-21.09,-46.21,0.025,,,,3,br-mcom,2026-12-28
+br-j3e5w,,,,87900,ZYN226,rc3332090,BR-MG,Conceição das Alagoas,tx,-19.91,-48.34,0.025,,,,3,br-mcom,2026-12-28
+br-qe28v,,,,87900,ZYX435,rc1545728,BR-MG,Conceição das Alagoas,tx,-19.92,-48.38,0.025,,,,3,br-mcom,2026-12-28
+br-5cw8m,,,,87900,ZYC867,rc46618,BR-MG,Conceição de Ipanema,tx,-19.93,-41.69,0.025,,,,3,br-mcom,2026-12-28
+br-828fq,,,,87900,ZYL507,rc46622,BR-MG,Contagem,tx,-19.96,-44.08,0.025,,,,3,br-mcom,2026-12-28
+br-qwm2x,,,,87900,ZYX417,rc1417528,BR-MG,Contagem,tx,-19.96,-44.04,0.025,,,,3,br-mcom,2026-12-28
+br-y6yj6,,,,87900,ZYR353,rc2542697,BR-MG,Contagem,tx,-19.93,-44.06,0.025,,,,3,br-mcom,2026-12-28
+br-4rjm5,,,,87900,ZYX262,rc46624,BR-MG,Coração de Jesus,tx,-16.68,-44.36,0.025,,,,3,br-mcom,2026-12-28
+br-kstgk,,,,87900,ZYL622,rc46625,BR-MG,Cordisburgo,tx,-19.12,-44.32,0.025,,,,3,br-mcom,2026-12-28
+br-s76rq,,,,87900,ZYX365,rc1115119,BR-MG,Coronel Murta,tx,-16.62,-42.18,0.025,,,,3,br-mcom,2026-12-28
+br-grqaj,,,,87900,ZYT405,rc46631,BR-MG,Couto de Magalhães de Minas,tx,-18.06,-43.41,0.025,,,,3,br-mcom,2026-12-28
+br-ay5j0,,,,87900,ZYX265,rc46634,BR-MG,Cristália,tx,-16.72,-42.87,0.025,,,,3,br-mcom,2026-12-28
+br-4263m,,,,87900,ZYX264,rc46632,BR-MG,Crisólita,tx,-17.25,-40.93,0.025,,,,3,br-mcom,2026-12-28
+br-sze30,,,,87900,ZYX370,rc1161230,BR-MG,Crucilândia,tx,-20.4,-44.34,0.025,,,,3,br-mcom,2026-12-28
+br-we2yb,,,,87900,ZYX556,rc1855127,BR-MG,Cuparaque,tx,-18.97,-41.1,0.025,,,,3,br-mcom,2026-12-28
+br-hzxy4,,,,87900,ZYR376,rc2744707,BR-MG,Curral de Dentro,tx,-15.94,-41.86,0.025,,,,3,br-mcom,2026-12-28
+br-msbxz,,,,87900,ZYL505,rc46629,BR-MG,Córrego Danta,tx,-19.82,-45.9,0.025,,,,3,br-mcom,2026-12-28
+br-cg2ap,,,,87900,ZYX263,rc46630,BR-MG,Córrego Fundo,tx,-20.45,-45.55,0.025,,,,3,br-mcom,2026-12-28
+br-6hbxg,,,,87900,ZYR372,rc2744721,BR-MG,Divino,tx,-20.61,-42.15,0.025,,,,3,br-mcom,2026-12-28
+br-e6yw3,,,,87900,ZYT466,rc46643,BR-MG,Divisa Nova,tx,-21.51,-46.2,0.025,,,,3,br-mcom,2026-12-28
+br-nkv7k,,,,87900,ZYR350,rc2541958,BR-MG,Dom Bosco,tx,-16.65,-46.26,0.025,,,,3,br-mcom,2026-12-28
+br-1c7c0,,,,87900,ZYC888,rc46644,BR-MG,Dom Silvério,tx,-20.16,-42.97,0.025,,,,3,br-mcom,2026-12-28
+br-5jmqq,,,,87900,ZYL591,rc46646,BR-MG,Dores de Campos,tx,-21.12,-44.02,0.025,,,,3,br-mcom,2026-12-28
+br-aqjcc,,,,87900,ZYL565,rc46647,BR-MG,Dores do Indaiá,tx,-19.47,-45.6,0.025,,,,3,br-mcom,2026-12-28
+br-grmrj,,,,87900,ZYN192,rc3655023,BR-MG,Dores do Turvo,tx,-20.98,-43.18,0.025,,,,3,br-mcom,2026-12-28
+br-rzz6q,,,,87900,ZYX449,rc1596639,BR-MG,Durandé,tx,-20.2,-41.8,0.025,,,,3,br-mcom,2026-12-28
+br-as8ee,,,,87900,ZYX403,rc1365839,BR-MG,Elói Mendes,tx,-21.61,-45.57,0.025,,,,3,br-mcom,2026-12-28
+br-gb90v,,,,87900,ZYX392,rc1318722,BR-MG,Elói Mendes,tx,-21.61,-45.53,0.025,,,,3,br-mcom,2026-12-28
+br-j0ahf,,,,87900,ZYR324,rc2517426,BR-MG,Esmeraldas,tx,-19.76,-44.31,0.025,,,,3,br-mcom,2026-12-28
+br-47vp9,,,,87900,ZYX490,rc1674268,BR-MG,Espera Feliz,tx,-20.65,-41.91,0.025,,,,3,br-mcom,2026-12-28
+br-r2sr5,,,,87900,ZYX598,rc1964797,BR-MG,Fama,tx,-21.41,-45.82,0.025,,,,3,br-mcom,2026-12-28
+br-h7fvs,,,,87900,ZYR283,rc2354575,BR-MG,Faria Lemos,tx,-20.77,-42.11,0.025,,,,3,br-mcom,2026-12-28
+br-w0zk5,,,,87900,ZYX459,rc1611346,BR-MG,Felício dos Santos,tx,-18.08,-43.25,0.025,,,,3,br-mcom,2026-12-28
+br-28m40,,,,87900,ZYL553,rc46655,BR-MG,Ferros,tx,-19.23,-43.02,0.025,,,,3,br-mcom,2026-12-28
+br-w0waj,,,,87900,ZYR340,rc2538145,BR-MG,Florestal,tx,-19.89,-44.43,0.025,,,,3,br-mcom,2026-12-28
+br-kb58b,,,,87900,ZYL513,rc46656,BR-MG,Formiga,tx,-20.46,-45.44,0.025,,,,3,br-mcom,2026-12-28
+br-vapme,,,,87900,ZYR357,rc2553177,BR-MG,Formiga,tx,-20.48,-45.42,0.025,,,,3,br-mcom,2026-12-28
+br-0e7mb,,,,87900,ZYX326,rc48618,BR-MG,Formoso,tx,-14.95,-46.23,0.025,,,,3,br-mcom,2026-12-28
+br-750w4,,,,87900,ZYX512,rc1749371,BR-MG,Fortaleza de Minas,tx,-20.85,-46.72,0.025,,,,3,br-mcom,2026-12-28
+br-pjtkq,,,,87900,ZYX483,rc1654592,BR-MG,Francisco Badaró,tx,-16.99,-42.35,0.025,,,,3,br-mcom,2026-12-28
+br-vv362,,,,87900,ZYL538,rc46658,BR-MG,Francisco Sá,tx,-16.48,-43.49,0.025,,,,3,br-mcom,2026-12-28
+br-xe6a8,,,,87900,ZYL510,rc46659,BR-MG,Francisco Sá,tx,-16.45,-43.47,0.025,,,,3,br-mcom,2026-12-28
+br-mh92z,,,,87900,ZYL624,rc46661,BR-MG,Fronteira,tx,-20.27,-49.22,0.025,,,,3,br-mcom,2026-12-28
+br-397sr,,,,87900,ZYT467,rc46662,BR-MG,Fruta de Leite,tx,-16.11,-42.53,0.025,,,,3,br-mcom,2026-12-28
+br-avvk5,,,,87900,ZYX419,rc1418862,BR-MG,Gameleiras,tx,-15.08,-43.12,0.025,,,,3,br-mcom,2026-12-28
+br-bp6z9,,,,87900,ZYL567,rc46665,BR-MG,Goiabeira,tx,-18.98,-41.22,0.025,,,,3,br-mcom,2026-12-28
+br-rvt7r,,,,87900,ZYR399,rc2836371,BR-MG,Guanhães,tx,-18.77,-42.94,0.025,,,,3,br-mcom,2026-12-28
+br-7dy5k,,,,87900,ZYX518,rc1765784,BR-MG,Guapé,tx,-20.8,-45.99,0.025,,,,3,br-mcom,2026-12-28
+br-ftkde,,,,87900,ZYX353,rc1077578,BR-MG,Guapé,tx,-20.76,-45.92,0.025,,,,3,br-mcom,2026-12-28
+br-ktf85,,,,87900,ZYX596,rc1956188,BR-MG,Guaranésia,tx,-21.3,-46.8,0.025,,,,3,br-mcom,2026-12-28
+br-58r5g,,,,87900,ZYT468,rc46672,BR-MG,Guarda-Mor,tx,-17.76,-47.09,0.025,,,,3,br-mcom,2026-12-28
+br-htyvq,,,,87900,ZYL514,rc46673,BR-MG,Guaxupé,tx,-21.31,-46.71,0.025,,,,3,br-mcom,2026-12-28
+br-3x5f5,,,,87900,ZYX272,rc46675,BR-MG,Gurinhatã,tx,-19.21,-49.79,0.025,,,,3,br-mcom,2026-12-28
+br-91pzd,,,,87900,ZYL532,rc46677,BR-MG,Ibiá,tx,-19.49,-46.55,0.025,,,,3,br-mcom,2026-12-28
+br-twh77,,,,87900,ZYN405,rc3662036,BR-MG,Ibiá,tx,-19.47,-46.52,0.025,,,,3,br-mcom,2026-12-28
+br-k5qze,,,,87900,ZYX501,rc1717198,BR-MG,Icaraí de Minas,tx,-16.22,-44.89,0.025,,,,3,br-mcom,2026-12-28
+br-895ks,,,,87900,ZYT428,rc46679,BR-MG,Igarapé,tx,-20.07,-44.3,0.025,,,,3,br-mcom,2026-12-28
+br-s14d5,,,,87900,ZYX439,rc1554730,BR-MG,Iguatama,tx,-20.18,-45.71,0.025,,,,3,br-mcom,2026-12-28
+br-7zw6m,,,,87900,ZYX522,rc1780978,BR-MG,Ijaci,tx,-21.17,-44.91,0.025,,,,3,br-mcom,2026-12-28
+br-2dj07,,,,87900,ZYT447,rc46680,BR-MG,Ilicínea,tx,-20.94,-45.83,0.025,,,,3,br-mcom,2026-12-28
+br-a41mk,,,,87900,ZYT485,rc46681,BR-MG,Imbé de Minas,tx,-19.59,-41.96,0.025,,,,3,br-mcom,2026-12-28
+br-m3r24,,,,87900,ZYX349,rc1059980,BR-MG,Inhaúma,tx,-19.49,-44.39,0.025,,,,3,br-mcom,2026-12-28
+br-mnw0p,,,,87900,ZYC886,rc46685,BR-MG,Ipanema,tx,-19.8,-41.72,0.025,,,,3,br-mcom,2026-12-28
+br-17xm8,,,,87900,ZYX585,rc1904531,BR-MG,Ipiaçu,tx,-18.69,-49.95,0.025,,,,3,br-mcom,2026-12-28
+br-50vev,,,,87900,ZYR377,rc2744630,BR-MG,Itabira,tx,-19.59,-43.2,0.025,,,,3,br-mcom,2026-12-28
+br-c067n,,,,87900,ZYX387,rc1299942,BR-MG,Itabira,tx,-19.62,-43.23,0.025,,,,3,br-mcom,2026-12-28
+br-c5w7e,,,,87900,ZYR319,rc2493795,BR-MG,Itabira,tx,-19.66,-43.24,0.025,,,,3,br-mcom,2026-12-28
+br-jpnck,,,,87900,ZYX274,rc46687,BR-MG,Itabirito,tx,-20.26,-43.8,0.025,,,,3,br-mcom,2026-12-28
+br-epffj,,,,87900,ZYN425,rc3671337,BR-MG,Itamarandiba,tx,-17.88,-42.87,0.025,,,,3,br-mcom,2026-12-28
+br-zwvhc,,,,87900,ZYR308,rc2460209,BR-MG,Itamarandiba,tx,-17.85,-42.85,0.025,,,,3,br-mcom,2026-12-28
+br-tnqz1,,,,87900,ZYX548,rc1819257,BR-MG,Itambacuri,tx,-18.02,-41.64,0.025,,,,3,br-mcom,2026-12-28
+br-wrndw,,,,87900,ZYL508,rc46690,BR-MG,Itambacuri,tx,-18.03,-41.68,0.025,,,,3,br-mcom,2026-12-28
+br-vrnqk,,,,87900,ZYN410,rc3664177,BR-MG,Itaobim,tx,-16.55,-41.51,0.025,,,,3,br-mcom,2026-12-28
+br-gmts9,,,,87900,ZYX277,rc46694,BR-MG,Itapagipe,tx,-19.9,-49.37,0.025,,,,3,br-mcom,2026-12-28
+br-8kz78,,,,87900,ZYX278,rc46696,BR-MG,Itatiaiuçu,tx,-20.2,-44.42,0.025,,,,3,br-mcom,2026-12-28
+br-j5z6w,,,,87900,ZYL515,rc46698,BR-MG,Itaúna,tx,-20.09,-44.62,0.025,,,,3,br-mcom,2026-12-28
+br-v9kje,,,,87900,ZYL506,rc46699,BR-MG,Itaúna,tx,-20.07,-44.56,0.025,,,,3,br-mcom,2026-12-28
+br-k7p4s,,,,87900,ZYL621,rc46700,BR-MG,Itinga,tx,-16.61,-41.77,0.025,,,,3,br-mcom,2026-12-28
+br-0ap6a,,,,87900,ZYX354,rc1077627,BR-MG,Ituiutaba,tx,-18.97,-49.46,0.025,,,,3,br-mcom,2026-12-28
+br-4btgf,,,,87900,ZYX331,rc48623,BR-MG,Itumirim,tx,-21.33,-44.86,0.025,,,,3,br-mcom,2026-12-28
+br-8qd1y,,,,87900,ZYX332,rc48624,BR-MG,Iturama,tx,-19.72,-50.19,0.025,,,,3,br-mcom,2026-12-28
+br-6dsjp,,,,87900,ZYC906,rc46701,BR-MG,Itutinga,tx,-21.3,-44.66,0.025,,,,3,br-mcom,2026-12-28
+br-2gz6h,,,,87900,ZYC907,rc46703,BR-MG,Jaboticatubas,tx,-19.55,-43.76,0.025,,,,3,br-mcom,2026-12-28
+br-4h55h,,,,87900,ZYC887,rc46702,BR-MG,Jaboticatubas,tx,-19.52,-43.75,0.025,,,,3,br-mcom,2026-12-28
+br-hz3ph,,,,87900,ZYX540,rc1812606,BR-MG,Jacinto,tx,-16.15,-40.29,0.025,,,,3,br-mcom,2026-12-28
+br-a1mhj,,,,87900,ZYX463,rc1623176,BR-MG,Jacuí,tx,-21.02,-46.74,0.025,,,,3,br-mcom,2026-12-28
+br-e9em1,,,,87900,ZYT469,rc46707,BR-MG,Janaúba,tx,-15.8,-43.31,0.025,,,,3,br-mcom,2026-12-28
+br-cptc1,,,,87900,ZYC877,rc46705,BR-MG,Jaíba,tx,-15.34,-43.68,0.025,,,,3,br-mcom,2026-12-28
+br-4ab7p,,,,87900,ZYN408,rc3665026,BR-MG,Jenipapo de Minas,tx,-17.08,-42.26,0.025,,,,3,br-mcom,2026-12-28
+br-012s3,,,,87900,ZYN286,rc3420884,BR-MG,Jequitibá,tx,-19.25,-44.03,0.025,,,,3,br-mcom,2026-12-28
+br-hmfyd,,,,87900,ZYR273,rc1971538,BR-MG,Jordânia,tx,-15.9,-40.19,0.025,,,,3,br-mcom,2026-12-28
+br-v6rxa,,,,87900,ZYX553,rc1831516,BR-MG,Josenópolis,tx,-16.51,-42.51,0.025,,,,3,br-mcom,2026-12-28
+br-67mgj,,,,87900,ZYX393,rc1318611,BR-MG,João Monlevade,tx,-19.82,-43.17,0.025,,,,3,br-mcom,2026-12-28
+br-dqsrh,,,,87900,ZYX510,rc1747660,BR-MG,João Monlevade,tx,-19.79,-43.2,0.025,,,,3,br-mcom,2026-12-28
+br-cwbsn,,,,87900,ZYT448,rc46712,BR-MG,João Pinheiro,tx,-17.73,-46.16,0.025,,,,3,br-mcom,2026-12-28
+br-s3yx1,,,,87900,ZYR391,rc2775131,BR-MG,João Pinheiro,tx,-17.39,-45.83,0.025,,,,3,br-mcom,2026-12-28
+br-t7wrt,,,,87900,ZYX516,rc1759082,BR-MG,João Pinheiro,tx,-17.99,-45.61,0.025,,,,3,br-mcom,2026-12-28
+br-97jzd,,,,87900,ZYL579,rc46713,BR-MG,Juatuba,tx,-19.95,-44.34,0.025,,,,3,br-mcom,2026-12-28
+br-rw7rs,,,,87900,ZYX499,rc1700634,BR-MG,Juatuba,tx,-19.97,-44.28,0.025,,,,3,br-mcom,2026-12-28
+br-9d1qv,,,,87900,ZYT438,rc46716,BR-MG,Juiz de Fora,tx,-21.76,-43.34,0.025,,,,3,br-mcom,2026-12-28
+br-kja4e,,,,87900,ZYT419,rc46715,BR-MG,Juiz de Fora,tx,-21.74,-43.39,0.025,,,,3,br-mcom,2026-12-28
+br-zb15v,,,,87900,ZYT418,rc46714,BR-MG,Juiz de Fora,tx,-21.69,-43.43,0.025,,,,3,br-mcom,2026-12-28
+br-pp9dv,,,,87900,ZYX334,rc48626,BR-MG,Juruaia,tx,-21.26,-46.59,0.025,,,,3,br-mcom,2026-12-28
+br-jq8xk,,,,87900,ZYX453,rc1607815,BR-MG,Ladainha,tx,-17.63,-41.74,0.025,,,,3,br-mcom,2026-12-28
+br-jw3sk,,,,87900,ZYL560,rc46717,BR-MG,Lagamar,tx,-18.17,-46.8,0.025,,,,3,br-mcom,2026-12-28
+br-yvgta,,,,87900,ZYC890,rc46720,BR-MG,Lagoa Formosa,tx,-18.77,-46.4,0.025,,,,3,br-mcom,2026-12-28
+br-zqmyw,,,,87900,ZYX347,rc745471,BR-MG,Lagoa Grande,tx,-17.84,-46.52,0.025,,,,3,br-mcom,2026-12-28
+br-aeje5,,,,87900,ZYT416,rc46722,BR-MG,Lagoa Santa,tx,-19.59,-43.91,0.025,,,,3,br-mcom,2026-12-28
+br-q6vk3,,,,87900,ZYL557,rc46721,BR-MG,Lagoa Santa,tx,-19.63,-43.9,0.025,,,,3,br-mcom,2026-12-28
+br-9rwjw,,,,87900,ZYX279,rc46718,BR-MG,Lagoa da Prata,tx,-20.02,-45.55,0.025,,,,3,br-mcom,2026-12-28
+br-p9gdm,,,,87900,ZYX491,rc1672492,BR-MG,Lagoa da Prata,tx,-20,-45.51,0.025,,,,3,br-mcom,2026-12-28
+br-9jjy5,,,,87900,ZYR271,rc1964045,BR-MG,Lajinha,tx,-20.15,-41.62,0.025,,,,3,br-mcom,2026-12-28
+br-tr5pz,,,,87900,ZYX281,rc46723,BR-MG,Lassance,tx,-17.87,-44.57,0.025,,,,3,br-mcom,2026-12-28
+br-aavs2,,,,87900,ZYC909,rc46724,BR-MG,Lavras,tx,-21.22,-45,0.025,,,,3,br-mcom,2026-12-28
+br-xrtkh,,,,87900,ZYL561,rc46725,BR-MG,Lavras,tx,-21.26,-45,0.025,,,,3,br-mcom,2026-12-28
+br-0hqkm,,,,87900,ZYX485,rc1655380,BR-MG,Leme do Prado,tx,-17.08,-42.69,0.025,,,,3,br-mcom,2026-12-28
+br-fa5dj,,,,87900,ZYC889,rc46726,BR-MG,Liberdade,tx,-22.03,-44.32,0.025,,,,3,br-mcom,2026-12-28
+br-ksxz1,,,,87900,ZYX578,rc1891283,BR-MG,Lima Duarte,tx,-21.84,-43.79,0.025,,,,3,br-mcom,2026-12-28
+br-dezct,,,,87900,ZYX352,rc1075086,BR-MG,Limeira do Oeste,tx,-19.56,-50.57,0.025,,,,3,br-mcom,2026-12-28
+br-jzaph,,,,87900,ZYR385,rc2774565,BR-MG,Luislândia,tx,-16.12,-44.59,0.025,,,,3,br-mcom,2026-12-28
+br-4mjtq,,,,87900,ZYC908,rc46727,BR-MG,Luminárias,tx,-21.51,-44.9,0.025,,,,3,br-mcom,2026-12-28
+br-xxezx,,,,87900,ZYC872,rc46728,BR-MG,Luz,tx,-19.79,-45.68,0.025,,,,3,br-mcom,2026-12-28
+br-67g10,,,,87900,ZYT492,rc46729,BR-MG,Machacalis,tx,-17.08,-40.72,0.025,,,,3,br-mcom,2026-12-28
+br-69djm,,,,87900,ZYT475,rc46730,BR-MG,Machado,tx,-21.68,-45.92,0.025,,,,3,br-mcom,2026-12-28
+br-rjrg4,,,,87900,ZYV440,rc2838196,BR-MG,Malacacheta,tx,-17.85,-42.08,0.025,,,,3,br-mcom,2026-12-28
+br-rrkbv,,,,87900,ZYX357,rc1085839,BR-MG,Mantena,tx,-18.78,-40.99,0.025,,,,3,br-mcom,2026-12-28
+br-dxf38,,,,87900,ZYV441,rc2838467,BR-MG,Maravilhas,tx,-19.52,-44.68,0.025,,,,3,br-mcom,2026-12-28
+br-5tmka,,,,87900,ZYR342,rc2539334,BR-MG,Mariana,tx,-20.39,-43.46,0.025,,,,3,br-mcom,2026-12-28
+br-n9n8v,,,,87900,ZYL628,rc46736,BR-MG,Mariana,tx,-20.37,-43.42,0.025,,,,3,br-mcom,2026-12-28
+br-ncy6z,,,,87900,ZYL629,rc46738,BR-MG,Martinho Campos,tx,-19.34,-45.24,0.025,,,,3,br-mcom,2026-12-28
+br-jbxhn,,,,87900,ZYR363,rc2601968,BR-MG,Mata Verde,tx,-15.69,-40.74,0.025,,,,3,br-mcom,2026-12-28
+br-9kr9r,,,,87900,ZYT478,rc46739,BR-MG,Mateus Leme,tx,-20,-44.43,0.025,,,,3,br-mcom,2026-12-28
+br-jqygh,,,,87900,ZYX284,rc46740,BR-MG,Matias Barbosa,tx,-21.87,-43.33,0.025,,,,3,br-mcom,2026-12-28
+br-2w10x,,,,87900,ZYT470,rc46741,BR-MG,Matipó,tx,-20.29,-42.34,0.025,,,,3,br-mcom,2026-12-28
+br-rbgzx,,,,87900,ZYN421,rc3669654,BR-MG,Matozinhos,tx,-19.56,-44.08,0.025,,,,3,br-mcom,2026-12-28
+br-dn00y,,,,87900,ZYX337,rc48629,BR-MG,Matutina,tx,-19.22,-45.97,0.025,,,,3,br-mcom,2026-12-28
+br-fzj9a,,,,87900,ZYR314,rc2460505,BR-MG,Medeiros,tx,-20,-46.22,0.025,,,,3,br-mcom,2026-12-28
+br-8f9ar,,,,87900,ZYL533,rc46743,BR-MG,Mercês,tx,-21.2,-43.35,0.025,,,,3,br-mcom,2026-12-28
+br-fv04r,,,,87900,ZYR384,rc2774590,BR-MG,Minas Novas,tx,-17.22,-42.59,0.025,,,,3,br-mcom,2026-12-28
+br-56619,,,,87900,ZYX338,rc48630,BR-MG,Minduri,tx,-21.68,-44.6,0.025,,,,3,br-mcom,2026-12-28
+br-m1mpp,,,,87900,ZYT457,rc46744,BR-MG,Mirabela,tx,-16.25,-44.17,0.025,,,,3,br-mcom,2026-12-28
+br-zpv4q,,,,87900,ZYX289,rc48631,BR-MG,Miradouro,tx,-20.92,-42.35,0.025,,,,3,br-mcom,2026-12-28
+br-av2bs,,,,87900,ZYX511,rc1749350,BR-MG,Moeda,tx,-20.33,-44.05,0.025,,,,3,br-mcom,2026-12-28
+br-gdx5m,,,,87900,ZYX290,rc48632,BR-MG,Moema,tx,-19.85,-45.41,0.025,,,,3,br-mcom,2026-12-28
+br-5fxww,,,,87900,ZYT472,rc46745,BR-MG,Monsenhor Paulo,tx,-21.76,-45.54,0.025,,,,3,br-mcom,2026-12-28
+br-kr99c,,,,87900,ZYX389,rc1304564,BR-MG,Monte Belo,tx,-21.32,-46.37,0.025,,,,3,br-mcom,2026-12-28
+br-4edcx,,,,87900,ZYR358,rc2571546,BR-MG,Monte Carmelo,tx,-18.91,-47.4,0.025,,,,3,br-mcom,2026-12-28
+br-rzz8g,,,,87900,ZYR315,rc2461008,BR-MG,Monte Carmelo,tx,-18.75,-47.47,0.025,,,,3,br-mcom,2026-12-28
+br-sx9m2,,,,87900,ZYT480,rc46747,BR-MG,Monte Carmelo,tx,-18.73,-47.5,0.025,,,,3,br-mcom,2026-12-28
+br-xq0yj,,,,87900,ZYX382,rc1290791,BR-MG,Monte Carmelo,tx,-18.69,-47.51,0.025,,,,3,br-mcom,2026-12-28
+br-p2n4m,,,,87900,ZYX460,rc1611362,BR-MG,Monte Santo de Minas,tx,-21.31,-47.01,0.025,,,,3,br-mcom,2026-12-28
+br-q644r,,,,87900,ZYT408,rc46748,BR-MG,Monte Santo de Minas,tx,-21.2,-46.98,0.025,,,,3,br-mcom,2026-12-28
+br-p7a74,,,,87900,ZYX527,rc1739764,BR-MG,Montezuma,tx,-15.17,-42.5,0.025,,,,3,br-mcom,2026-12-28
+br-qzc1d,,,,87900,ZYN257,rc3369770,BR-MG,Morada Nova de Minas,tx,-18.6,-45.36,0.025,,,,3,br-mcom,2026-12-28
+br-6g2bq,,,,87900,ZYX523,rc1780951,BR-MG,Morro da Garça,tx,-18.55,-44.6,0.025,,,,3,br-mcom,2026-12-28
+br-ngm99,,,,87900,ZYL570,rc46752,BR-MG,Mutum,tx,-19.81,-41.44,0.025,,,,3,br-mcom,2026-12-28
+br-z11e9,,,,87900,ZYC880,rc46753,BR-MG,Muzambinho,tx,-21.37,-46.52,0.025,,,,3,br-mcom,2026-12-28
+br-9gv6q,,,,87900,ZYX283,rc46737,BR-MG,Mário Campos,tx,-20.05,-44.19,0.025,,,,3,br-mcom,2026-12-28
+br-yc9eg,,,,87900,ZYR274,rc1971557,BR-MG,Natalândia,tx,-16.51,-46.49,0.025,,,,3,br-mcom,2026-12-28
+br-by2zh,,,,87900,ZYL544,rc46754,BR-MG,Nazareno,tx,-21.22,-44.62,0.025,,,,3,br-mcom,2026-12-28
+br-zqj33,,,,87900,ZYT430,rc46756,BR-MG,Nova Era,tx,-19.76,-43.03,0.025,,,,3,br-mcom,2026-12-28
+br-9n6an,,,,87900,ZYC875,rc46757,BR-MG,Nova Lima,tx,-19.99,-43.85,0.025,,,,3,br-mcom,2026-12-28
+br-vaybn,,,,87900,ZYX377,rc1247493,BR-MG,Nova Ponte,tx,-19.17,-47.67,0.025,,,,3,br-mcom,2026-12-28
+br-6sn2v,,,,87900,ZYX286,rc46758,BR-MG,Nova Resende,tx,-21.11,-46.41,0.025,,,,3,br-mcom,2026-12-28
+br-vkhhv,,,,87900,ZYX524,rc1780942,BR-MG,Nova União,tx,-19.68,-43.58,0.025,,,,3,br-mcom,2026-12-28
+br-xfngf,,,,87900,ZYX291,rc48633,BR-MG,Novo Cruzeiro,tx,-17.47,-41.88,0.025,,,,3,br-mcom,2026-12-28
+br-ydpme,,,,87900,ZYX593,rc1957151,BR-MG,Novo Cruzeiro,tx,-17.42,-41.83,0.025,,,,3,br-mcom,2026-12-28
+br-6vy39,,,,87900,ZYX480,rc1648647,BR-MG,Novo Oriente de Minas,tx,-17.41,-41.22,0.025,,,,3,br-mcom,2026-12-28
+br-x0zrp,,,,87900,ZYX574,rc1889015,BR-MG,Novorizonte,tx,-16.02,-42.4,0.025,,,,3,br-mcom,2026-12-28
+br-1pdmn,,,,87900,ZYC881,rc46760,BR-MG,Oliveira,tx,-20.71,-44.84,0.025,,,,3,br-mcom,2026-12-28
+br-7x280,,,,87900,ZYX287,rc46761,BR-MG,Oliveira,tx,-20.77,-44.58,0.025,,,,3,br-mcom,2026-12-28
+br-kb9pf,,,,87900,ZYN260,rc3328952,BR-MG,Onça de Pitangui,tx,-19.73,-44.79,0.025,,,,3,br-mcom,2026-12-28
+br-jrrrg,,,,87900,ZYX397,rc1344575,BR-MG,Oratórios,tx,-20.43,-42.81,0.025,,,,3,br-mcom,2026-12-28
+br-my61c,,,,87900,ZYL639,rc46763,BR-MG,Ouro Preto,tx,-20.35,-43.67,0.025,,,,3,br-mcom,2026-12-28
+br-xzpmq,,,,87900,ZYL631,rc46762,BR-MG,Ouro Preto,tx,-20.39,-43.5,0.025,,,,3,br-mcom,2026-12-28
+br-0gr68,,,,87900,ZYX292,rc48634,BR-MG,Padre Paraíso,tx,-17.08,-41.48,0.025,,,,3,br-mcom,2026-12-28
+br-h1m9b,,,,87900,ZYX343,rc46764,BR-MG,Paineiras,tx,-18.9,-45.53,0.025,,,,3,br-mcom,2026-12-28
+br-rgegm,,,,87900,ZYR270,rc1963915,BR-MG,Pains,tx,-20.37,-45.66,0.025,,,,3,br-mcom,2026-12-28
+br-8zbjm,,,,87900,ZYX412,rc1381633,BR-MG,Papagaios,tx,-19.45,-44.74,0.025,,,,3,br-mcom,2026-12-28
+br-ayvz5,,,,87900,ZYL649,rc46766,BR-MG,Paracatu,tx,-17.22,-46.87,0.025,,,,3,br-mcom,2026-12-28
+br-d8mta,,,,87900,ZYX384,rc1290648,BR-MG,Paracatu,tx,-17.24,-46.84,0.025,,,,3,br-mcom,2026-12-28
+br-p834a,,,,87900,ZYX571,rc1883702,BR-MG,Paracatu,tx,-17.26,-46.88,0.025,,,,3,br-mcom,2026-12-28
+br-dvy6n,,,,87900,ZYT458,rc46767,BR-MG,Paraguaçu,tx,-21.55,-45.74,0.025,,,,3,br-mcom,2026-12-28
+br-pf51p,,,,87900,ZYT465,rc46768,BR-MG,Paraopeba,tx,-19.28,-44.4,0.025,,,,3,br-mcom,2026-12-28
+br-0j2bs,,,,87900,ZYX476,rc1633217,BR-MG,Pará de Minas,tx,-19.83,-44.6,0.025,,,,3,br-mcom,2026-12-28
+br-0yjgd,,,,87900,ZYT449,rc46765,BR-MG,Pará de Minas,tx,-19.87,-44.62,0.025,,,,3,br-mcom,2026-12-28
+br-atzmn,,,,87900,ZYT305,rc46770,BR-MG,Passa Tempo,tx,-20.65,-44.5,0.025,,,,3,br-mcom,2026-12-28
+br-3fbph,,,,87900,ZYX436,rc1549778,BR-MG,Passos,tx,-20.69,-46.65,0.025,,,,3,br-mcom,2026-12-28
+br-7s4hh,,,,87900,ZYX454,rc1607132,BR-MG,Passos,tx,-20.76,-46.6,0.025,,,,3,br-mcom,2026-12-28
+br-kqaph,,,,87900,ZYC896,rc46771,BR-MG,Passos,tx,-20.72,-46.6,0.025,,,,3,br-mcom,2026-12-28
+br-4cj29,,,,87900,ZYX293,rc48635,BR-MG,Patos de Minas,tx,-18.57,-46.48,0.025,,,,3,br-mcom,2026-12-28
+br-4qggf,,,,87900,ZYX288,rc46772,BR-MG,Patos de Minas,tx,-18.6,-46.52,0.025,,,,3,br-mcom,2026-12-28
+br-mg710,,,,87900,ZYX545,rc1816739,BR-MG,Patos de Minas,tx,-18.68,-46.25,0.025,,,,3,br-mcom,2026-12-28
+br-73g9v,,,,87900,ZYT585,rc46776,BR-MG,Paulistas,tx,-18.42,-42.88,0.025,,,,3,br-mcom,2026-12-28
+br-zn7df,,,,87900,ZYR304,rc2401538,BR-MG,Pedra Bonita,tx,-20.52,-42.33,0.025,,,,3,br-mcom,2026-12-28
+br-ef3g0,,,,87900,ZYL650,rc46780,BR-MG,Pedro Leopoldo,tx,-19.62,-44.05,0.025,,,,3,br-mcom,2026-12-28
+br-zsdck,,,,87900,ZYT413,rc46781,BR-MG,Pedro Leopoldo,tx,-19.58,-44.04,0.025,,,,3,br-mcom,2026-12-28
+br-3vzrv,,,,87900,ZYT476,rc46782,BR-MG,Pequeri,tx,-21.84,-43.12,0.025,,,,3,br-mcom,2026-12-28
+br-y69yj,,,,87900,ZYX295,rc48637,BR-MG,Pequi,tx,-19.63,-44.66,0.025,,,,3,br-mcom,2026-12-28
+br-6vx0n,,,,87900,ZYL587,rc46784,BR-MG,Piedade dos Gerais,tx,-20.47,-44.22,0.025,,,,3,br-mcom,2026-12-28
+br-3s405,,,,87900,ZYX428,rc1462230,BR-MG,Pintópolis,tx,-16.06,-45.15,0.025,,,,3,br-mcom,2026-12-28
+br-7jw9m,,,,87900,ZYT421,rc46785,BR-MG,Piracema,tx,-20.51,-44.48,0.025,,,,3,br-mcom,2026-12-28
+br-h9kt5,,,,87900,ZYX567,rc1873568,BR-MG,Pirajuba,tx,-19.91,-48.7,0.025,,,,3,br-mcom,2026-12-28
+br-24g8c,,,,87900,ZYL571,rc46788,BR-MG,Pitangui,tx,-19.68,-44.89,0.025,,,,3,br-mcom,2026-12-28
+br-z2gzf,,,,87900,ZYL578,rc46789,BR-MG,Piumhi,tx,-20.47,-45.96,0.025,,,,3,br-mcom,2026-12-28
+br-den80,,,,87900,ZYL615,rc46791,BR-MG,Pocrane,tx,-19.61,-41.63,0.025,,,,3,br-mcom,2026-12-28
+br-96x2d,,,,87900,ZYC893,rc46792,BR-MG,Pompéu,tx,-19.22,-44.99,0.025,,,,3,br-mcom,2026-12-28
+br-df8z7,,,,87900,ZYX550,rc1819139,BR-MG,Ponte Nova,tx,-20.42,-42.9,0.025,,,,3,br-mcom,2026-12-28
+br-jdxhz,,,,87900,ZYR351,rc2540763,BR-MG,Ponto Chique,tx,-16.63,-45.06,0.025,,,,3,br-mcom,2026-12-28
+br-g3s3n,,,,87900,ZYR381,rc2775099,BR-MG,Ponto dos Volantes,tx,-16.76,-41.51,0.025,,,,3,br-mcom,2026-12-28
+br-nen5q,,,,87900,ZYL653,rc46793,BR-MG,Porteirinha,tx,-15.74,-43.03,0.025,,,,3,br-mcom,2026-12-28
+br-qm9bj,,,,87900,ZYX418,rc1417998,BR-MG,Porto Firme,tx,-20.66,-43.09,0.025,,,,3,br-mcom,2026-12-28
+br-51z9n,,,,87900,ZYN282,rc3349170,BR-MG,Poté,tx,-17.78,-41.77,0.025,,,,3,br-mcom,2026-12-28
+br-m7e4a,,,,87900,ZYX464,rc1622999,BR-MG,Poté,tx,-17.81,-41.79,0.025,,,,3,br-mcom,2026-12-28
+br-py9fh,,,,87900,ZYX478,rc1643824,BR-MG,Poços de Caldas,tx,-21.85,-46.57,0.025,,,,3,br-mcom,2026-12-28
+br-vtmq7,,,,87900,ZYX531,rc1794613,BR-MG,Poços de Caldas,tx,-21.79,-46.56,0.025,,,,3,br-mcom,2026-12-28
+br-bcq85,,,,87900,ZYC870,rc46798,BR-MG,Pratinha,tx,-19.75,-46.38,0.025,,,,3,br-mcom,2026-12-28
+br-7kr0e,,,,87900,ZYT415,rc46799,BR-MG,Presidente Bernardes,tx,-20.76,-43.19,0.025,,,,3,br-mcom,2026-12-28
+br-emvmz,,,,87900,ZYX427,rc1466076,BR-MG,Presidente Olegário,tx,-18.42,-46.42,0.025,,,,3,br-mcom,2026-12-28
+br-dzkaa,,,,87900,ZYX587,rc1923751,BR-MG,Prudente de Morais,tx,-19.47,-44.16,0.025,,,,3,br-mcom,2026-12-28
+br-bke00,,,,87900,ZYX298,rc48640,BR-MG,Raposos,tx,-19.97,-43.81,0.025,,,,3,br-mcom,2026-12-28
+br-bp4nh,,,,87900,ZYT486,rc46800,BR-MG,Raul Soares,tx,-20.1,-42.45,0.025,,,,3,br-mcom,2026-12-28
+br-ppvtz,,,,87900,ZYT451,rc46802,BR-MG,Resende Costa,tx,-20.93,-44.24,0.025,,,,3,br-mcom,2026-12-28
+br-gynjk,,,,87900,ZYT471,rc46803,BR-MG,Resplendor,tx,-19.33,-41.26,0.025,,,,3,br-mcom,2026-12-28
+br-6gtng,,,,87900,ZYR303,rc2398744,BR-MG,Riachinho,tx,-16.22,-46,0.025,,,,3,br-mcom,2026-12-28
+br-jk9ex,,,,87900,ZYX375,rc1235963,BR-MG,Ribeirão das Neves,tx,-19.8,-44,0.025,,,,3,br-mcom,2026-12-28
+br-vb90y,,,,87900,ZYR346,rc2535343,BR-MG,Ribeirão das Neves,tx,-19.77,-44.08,0.025,,,,3,br-mcom,2026-12-28
+br-y1c2y,,,,87900,ZYR343,rc2538100,BR-MG,Ribeirão das Neves,tx,-19.77,-44.03,0.025,,,,3,br-mcom,2026-12-28
+br-zz61c,,,,87900,ZYR364,rc2552439,BR-MG,Ribeirão das Neves,tx,-19.78,-44.13,0.025,,,,3,br-mcom,2026-12-28
+br-sjp29,,,,87900,ZYX570,rc1874905,BR-MG,Rio Acima,tx,-20.09,-43.79,0.025,,,,3,br-mcom,2026-12-28
+br-bw8ne,,,,87900,ZYL616,rc46805,BR-MG,Rio Casca,tx,-20,-42.65,0.025,,,,3,br-mcom,2026-12-28
+br-jkc7w,,,,87900,ZYX590,rc1951510,BR-MG,Rio Doce,tx,-20.24,-42.9,0.025,,,,3,br-mcom,2026-12-28
+br-9zmmg,,,,87900,ZYL528,rc46806,BR-MG,Rio Manso,tx,-20.27,-44.31,0.025,,,,3,br-mcom,2026-12-28
+br-z0scw,,,,87900,ZYX413,rc1392114,BR-MG,Rio Pardo de Minas,tx,-15.6,-42.51,0.025,,,,3,br-mcom,2026-12-28
+br-0b4t4,,,,87900,ZYX477,rc1633666,BR-MG,Rio Piracicaba,tx,-19.93,-43.17,0.025,,,,3,br-mcom,2026-12-28
+br-86787,,,,87900,ZYT587,rc46808,BR-MG,Rio Preto,tx,-22.09,-43.83,0.025,,,,3,br-mcom,2026-12-28
+br-03vgn,,,,87900,ZYT437,rc46809,BR-MG,Rio Vermelho,tx,-18.29,-43.01,0.025,,,,3,br-mcom,2026-12-28
+br-v0b0v,,,,87900,ZYC900,rc46812,BR-MG,Romaria,tx,-18.89,-47.6,0.025,,,,3,br-mcom,2026-12-28
+br-bedrb,,,,87900,ZYL582,rc46813,BR-MG,Sabará,tx,-19.88,-43.86,0.025,,,,3,br-mcom,2026-12-28
+br-gsk2b,,,,87900,ZYX346,rc745930,BR-MG,Sabará,tx,-19.89,-43.8,0.025,,,,3,br-mcom,2026-12-28
+br-jcb4d,,,,87900,ZYX529,rc1785705,BR-MG,Sacramento,tx,-19.88,-47.44,0.025,,,,3,br-mcom,2026-12-28
+br-tvjts,,,,87900,ZYC885,rc46814,BR-MG,Salinas,tx,-16.17,-42.29,0.025,,,,3,br-mcom,2026-12-28
+br-tqdnh,,,,87900,ZYX361,rc1096684,BR-MG,Salto da Divisa,tx,-16,-39.95,0.025,,,,3,br-mcom,2026-12-28
+br-wecax,,,,87900,ZYT588,rc46815,BR-MG,Santa Bárbara,tx,-19.97,-43.39,0.025,,,,3,br-mcom,2026-12-28
+br-g08sy,,,,87900,ZYL509,rc46816,BR-MG,Santa Bárbara do Monte Verde,tx,-21.96,-43.7,0.025,,,,3,br-mcom,2026-12-28
+br-97k9m,,,,87900,ZYX502,rc1712685,BR-MG,Santa Fé de Minas,tx,-16.7,-45.41,0.025,,,,3,br-mcom,2026-12-28
+br-aj620,,,,87900,ZYX494,rc1679106,BR-MG,Santa Helena de Minas,tx,-16.94,-40.68,0.025,,,,3,br-mcom,2026-12-28
+br-qr8cs,,,,87900,ZYT431,rc46818,BR-MG,Santa Juliana,tx,-19.32,-47.54,0.025,,,,3,br-mcom,2026-12-28
+br-p86sn,,,,87900,ZYX388,rc1299894,BR-MG,Santa Luzia,tx,-19.78,-43.92,0.025,,,,3,br-mcom,2026-12-28
+br-wsj8q,,,,87900,ZYX348,rc745637,BR-MG,Santa Margarida,tx,-20.38,-42.25,0.025,,,,3,br-mcom,2026-12-28
+br-vjw4j,,,,87900,ZYX482,rc1652306,BR-MG,Santa Maria do Suaçuí,tx,-18.19,-42.41,0.025,,,,3,br-mcom,2026-12-28
+br-w7qep,,,,87900,ZYX299,rc48641,BR-MG,Santa Rita de Jacutinga,tx,-22.15,-44.09,0.025,,,,3,br-mcom,2026-12-28
+br-ghrca,,,,87900,ZYX394,rc1318597,BR-MG,Santa Rita do Itueto,tx,-19.35,-41.46,0.025,,,,3,br-mcom,2026-12-28
+br-h62b8,,,,87900,ZYX465,rc1623189,BR-MG,Santa Rosa da Serra,tx,-19.53,-45.97,0.025,,,,3,br-mcom,2026-12-28
+br-dks8q,,,,87900,ZYX300,rc48642,BR-MG,Santana do Deserto,tx,-21.94,-43.17,0.025,,,,3,br-mcom,2026-12-28
+br-7w8ec,,,,87900,ZYL608,rc46826,BR-MG,Santana do Manhuaçu,tx,-20.11,-41.93,0.025,,,,3,br-mcom,2026-12-28
+br-x6g3w,,,,87900,ZYN278,rc3398641,BR-MG,Santo Antônio do Jacinto,tx,-16.54,-40.18,0.025,,,,3,br-mcom,2026-12-28
+br-q1fz2,,,,87900,ZYX586,rc1900971,BR-MG,Sarzedo,tx,-20.04,-44.14,0.025,,,,3,br-mcom,2026-12-28
+br-h62k2,,,,87900,ZYC901,rc46849,BR-MG,Senador Firmino,tx,-20.92,-43.1,0.025,,,,3,br-mcom,2026-12-28
+br-whypn,,,,87900,ZYX528,rc1785909,BR-MG,Senhora de Oliveira,tx,-20.8,-43.35,0.025,,,,3,br-mcom,2026-12-28
+br-r4nte,,,,87900,ZYT454,rc46851,BR-MG,Sericita,tx,-20.48,-42.48,0.025,,,,3,br-mcom,2026-12-28
+br-jhf08,,,,87900,ZYX554,rc1830324,BR-MG,Seritinga,tx,-21.91,-44.52,0.025,,,,3,br-mcom,2026-12-28
+br-0nvvv,,,,87900,ZYL652,rc46853,BR-MG,Serrania,tx,-21.55,-46.04,0.025,,,,3,br-mcom,2026-12-28
+br-nmnf3,,,,87900,ZYR338,rc2535368,BR-MG,Serranos,tx,-21.87,-44.47,0.025,,,,3,br-mcom,2026-12-28
+br-3gr94,,,,87900,ZYC895,rc46855,BR-MG,Sete Lagoas,tx,-19.46,-44.24,0.025,,,,3,br-mcom,2026-12-28
+br-dfx9j,,,,87900,ZYN403,rc3661592,BR-MG,Sete Lagoas,tx,-19.59,-44.23,0.025,,,,3,br-mcom,2026-12-28
+br-jtzrc,,,,87900,ZYL555,rc46856,BR-MG,Sete Lagoas,tx,-19.41,-44.25,0.025,,,,3,br-mcom,2026-12-28
+br-rt6h9,,,,87900,ZYR326,rc2517574,BR-MG,Sete Lagoas,tx,-19.49,-44.27,0.025,,,,3,br-mcom,2026-12-28
+br-x9cbw,,,,87900,ZYR281,rc2353284,BR-MG,Sete Lagoas,tx,-19.44,-44.2,0.025,,,,3,br-mcom,2026-12-28
+br-wbtd8,,,,87900,ZYN199,rc3658255,BR-MG,São Domingos das Dores,tx,-19.53,-42.01,0.025,,,,3,br-mcom,2026-12-28
+br-h2mca,,,,87900,ZYX398,rc1346791,BR-MG,São Francisco,tx,-15.96,-44.86,0.025,,,,3,br-mcom,2026-12-28
+br-h84km,,,,87900,ZYN412,rc3666589,BR-MG,São Francisco,tx,-16.04,-44.68,0.025,,,,3,br-mcom,2026-12-28
+br-1azkj,,,,87900,ZYC873,rc46829,BR-MG,São Francisco de Paula,tx,-20.71,-44.98,0.025,,,,3,br-mcom,2026-12-28
+br-7s1xv,,,,87900,ZYX363,rc1101082,BR-MG,São Francisco de Sales,tx,-19.86,-49.77,0.025,,,,3,br-mcom,2026-12-28
+br-5v15b,,,,87900,ZYT453,rc46832,BR-MG,São Gonçalo do Rio Abaixo,tx,-19.83,-43.36,0.025,,,,3,br-mcom,2026-12-28
+br-1qn0y,,,,87900,ZYT406,rc46833,BR-MG,São Gonçalo do Rio Preto,tx,-18,-43.39,0.025,,,,3,br-mcom,2026-12-28
+br-w01dv,,,,87900,ZYR336,rc2531265,BR-MG,São Joaquim de Bicas,tx,-20.05,-44.26,0.025,,,,3,br-mcom,2026-12-28
+br-t2hvb,,,,87900,ZYT593,rc46840,BR-MG,São José da Barra,tx,-20.72,-46.31,0.025,,,,3,br-mcom,2026-12-28
+br-v99bf,,,,87900,ZYR316,rc2460960,BR-MG,São José da Barra,tx,-20.69,-46.33,0.025,,,,3,br-mcom,2026-12-28
+br-wz0jg,,,,87900,ZYR390,rc2774987,BR-MG,São José da Lapa,tx,-19.71,-43.97,0.025,,,,3,br-mcom,2026-12-28
+br-cmp62,,,,87900,ZYX433,rc1513532,BR-MG,São José da Varginha,tx,-19.7,-44.56,0.025,,,,3,br-mcom,2026-12-28
+br-t6v5q,,,,87900,ZYR286,rc2360169,BR-MG,São José do Goiabal,tx,-19.92,-42.71,0.025,,,,3,br-mcom,2026-12-28
+br-zr8md,,,,87900,ZYX372,rc1182012,BR-MG,São João Batista do Glória,tx,-20.64,-46.51,0.025,,,,3,br-mcom,2026-12-28
+br-s97re,,,,87900,ZYR335,rc2535060,BR-MG,São João Evangelista,tx,-18.54,-42.76,0.025,,,,3,br-mcom,2026-12-28
+br-7acvq,,,,87900,ZYT591,rc46836,BR-MG,São João da Lagoa,tx,-16.85,-44.35,0.025,,,,3,br-mcom,2026-12-28
+br-7rg7w,,,,87900,ZYT592,rc46837,BR-MG,São João da Ponte,tx,-15.93,-44.01,0.025,,,,3,br-mcom,2026-12-28
+br-tg1pz,,,,87900,ZYX525,rc1780939,BR-MG,São João da Ponte,tx,-15.9,-44.02,0.025,,,,3,br-mcom,2026-12-28
+br-f7pzr,,,,87900,ZYT402,rc46839,BR-MG,São João do Manhuaçu,tx,-20.39,-42.15,0.025,,,,3,br-mcom,2026-12-28
+br-s1agw,,,,87900,ZYR334,rc2531198,BR-MG,São João do Manteninha,tx,-18.73,-41.16,0.025,,,,3,br-mcom,2026-12-28
+br-fhk6w,,,,87900,ZYN284,rc3360400,BR-MG,São João do Paraíso,tx,-15.32,-42.02,0.025,,,,3,br-mcom,2026-12-28
+br-j7zye,,,,87900,ZYT463,rc46842,BR-MG,São Miguel do Anta,tx,-20.71,-42.71,0.025,,,,3,br-mcom,2026-12-28
+br-tbd9r,,,,87900,ZYT594,rc46843,BR-MG,São Pedro da União,tx,-21.13,-46.61,0.025,,,,3,br-mcom,2026-12-28
+br-bq8a1,,,,87900,ZYX425,rc1453018,BR-MG,São Pedro dos Ferros,tx,-20.17,-42.52,0.025,,,,3,br-mcom,2026-12-28
+br-br8gq,,,,87900,ZYN155,rc3633942,BR-MG,São Romão,tx,-16.37,-45.07,0.025,,,,3,br-mcom,2026-12-28
+br-r2yxg,,,,87900,ZYX543,rc1820428,BR-MG,São Sebastião do Maranhão,tx,-18.09,-42.57,0.025,,,,3,br-mcom,2026-12-28
+br-3tbx7,,,,87900,ZYL549,rc46846,BR-MG,São Tiago,tx,-20.91,-44.51,0.025,,,,3,br-mcom,2026-12-28
+br-43ym7,,,,87900,ZYT595,rc46847,BR-MG,São Vicente de Minas,tx,-21.7,-44.44,0.025,,,,3,br-mcom,2026-12-28
+br-s5dy0,,,,87900,ZYN194,rc3657715,BR-MG,Tabuleiro,tx,-21.36,-43.25,0.025,,,,3,br-mcom,2026-12-28
+br-jnmfp,,,,87900,ZYX591,rc1951279,BR-MG,Taiobeiras,tx,-15.8,-42.23,0.025,,,,3,br-mcom,2026-12-28
+br-hhz9y,,,,87900,ZYL562,rc46859,BR-MG,Tapira,tx,-19.93,-46.83,0.025,,,,3,br-mcom,2026-12-28
+br-s95yf,,,,87900,ZYX438,rc1549586,BR-MG,Taquaraçu de Minas,tx,-19.66,-43.69,0.025,,,,3,br-mcom,2026-12-28
+br-mthqh,,,,87900,ZYL603,rc46861,BR-MG,Teixeiras,tx,-20.65,-42.86,0.025,,,,3,br-mcom,2026-12-28
+br-nd207,,,,87900,ZYX487,rc1655399,BR-MG,Teófilo Otoni,tx,-17.88,-41.5,0.025,,,,3,br-mcom,2026-12-28
+br-24rk5,,,,87900,ZYT597,rc46863,BR-MG,Tiros,tx,-19,-45.96,0.025,,,,3,br-mcom,2026-12-28
+br-769ze,,,,87900,ZYL593,rc46866,BR-MG,Três Marias,tx,-18.21,-45.22,0.025,,,,3,br-mcom,2026-12-28
+br-1efe4,,,,87900,ZYX555,rc1848721,BR-MG,Três Pontas,tx,-21.39,-45.48,0.025,,,,3,br-mcom,2026-12-28
+br-wm2b2,,,,87900,ZYX443,rc1544455,BR-MG,Três Pontas,tx,-21.36,-45.51,0.025,,,,3,br-mcom,2026-12-28
+br-g87py,,,,87900,ZYX356,rc1077047,BR-MG,Turmalina,tx,-17.28,-42.73,0.025,,,,3,br-mcom,2026-12-28
+br-956xj,,,,87900,ZYC879,rc46868,BR-MG,Uberaba,tx,-19.75,-47.94,0.025,,,,3,br-mcom,2026-12-28
+br-xatjp,,,,87900,ZYR386,rc2775046,BR-MG,Uberaba,tx,-19.75,-47.96,0.025,,,,3,br-mcom,2026-12-28
+br-crx5b,,,,87900,ZYT598,rc46872,BR-MG,Unaí,tx,-16.37,-46.9,0.025,,,,3,br-mcom,2026-12-28
+br-q9m2e,,,,87900,ZYX364,rc1101997,BR-MG,Unaí,tx,-16.32,-46.9,0.025,,,,3,br-mcom,2026-12-28
+br-gsy0g,,,,87900,ZYX366,rc1114887,BR-MG,União de Minas,tx,-19.53,-50.34,0.025,,,,3,br-mcom,2026-12-28
+br-czzkc,,,,87900,ZYX391,rc1308517,BR-MG,Uruana de Minas,tx,-16.06,-46.26,0.025,,,,3,br-mcom,2026-12-28
+br-zw329,,,,87900,ZYX437,rc1547936,BR-MG,Urucânia,tx,-20.36,-42.74,0.025,,,,3,br-mcom,2026-12-28
+br-tgcc1,,,,87900,ZYL564,rc46874,BR-MG,Varginha,tx,-21.56,-45.44,0.025,,,,3,br-mcom,2026-12-28
+br-qajhs,,,,87900,ZYT411,rc46875,BR-MG,Varjão de Minas,tx,-18.38,-46.03,0.025,,,,3,br-mcom,2026-12-28
+br-4277n,,,,87900,ZYL556,rc46877,BR-MG,Vazante,tx,-17.98,-46.91,0.025,,,,3,br-mcom,2026-12-28
+br-jhj3v,,,,87900,ZYX305,rc48647,BR-MG,Verdelândia,tx,-15.59,-43.61,0.025,,,,3,br-mcom,2026-12-28
+br-nvg55,,,,87900,ZYX583,rc1898460,BR-MG,Veredinha,tx,-17.4,-42.74,0.025,,,,3,br-mcom,2026-12-28
+br-z50fy,,,,87900,ZYX350,rc1058071,BR-MG,Vermelho Novo,tx,-20.04,-42.27,0.025,,,,3,br-mcom,2026-12-28
+br-162xt,,,,87900,ZYT599,rc46878,BR-MG,Vespasiano,tx,-19.68,-43.91,0.025,,,,3,br-mcom,2026-12-28
+br-cbgc1,,,,87900,ZYV454,rc2992440,BR-MG,Vespasiano,tx,-19.75,-43.95,0.025,,,,3,br-mcom,2026-12-28
+br-882r0,,,,87900,ZYX306,rc48648,BR-MG,Virginópolis,tx,-18.84,-42.69,0.025,,,,3,br-mcom,2026-12-28
+br-1acwz,,,,87900,ZYX452,rc1601712,BR-MG,Viçosa,tx,-20.7,-42.86,0.025,,,,3,br-mcom,2026-12-28
+br-t1cd0,,,,87900,ZYL546,rc46879,BR-MG,Viçosa,tx,-20.75,-42.88,0.025,,,,3,br-mcom,2026-12-28
+br-0dkvx,,,,87900,ZYN124,rc3436246,BR-MG,Água Boa,tx,-18,-42.39,0.025,,,,3,br-mcom,2026-12-28
+br-1bey4,,,,87900,ZYX307,rc48600,BR-MG,Águas Formosas,tx,-17.04,-41.05,0.025,,,,3,br-mcom,2026-12-28
+br-f77t1,,,,87900,ZYX401,rc1358918,BR-MG,Águas Formosas,tx,-17.08,-40.93,0.025,,,,3,br-mcom,2026-12-28
+br-nwz57,,,,87900,ZYT432,rc46539,BR-MG,Águas Vermelhas,tx,-15.72,-41.47,0.025,,,,3,br-mcom,2026-12-28
+br-jkw6r,,,,88100,ZYN149,71960,BR-MG,Araguari,,,,0.0501,,,,3,br-mcom,2026-12-28
+br-em35n,,,,88100,ZYE336,70328,BR-MG,Três Corações,,,,1.6274,,,,3,br-mcom,2026-12-28
+br-28ze1,,,,88300,ZYN288,27158,BR-MG,Belo Oriente,tx,-19.22,-42.48,0.2507,,,,3,br-mcom,2026-12-28
+br-kjmx7,,,,88300,ZYN315,67700,BR-MG,Bueno Brandão,,,,0.374,,,,3,br-mcom,2026-12-28
+br-t8cbk,,,,88300,ZYN119,74563,BR-MG,Itabirito,,,,0.8562,,,,3,br-mcom,2026-12-28
+br-fv01b,,,,88300,ZYC726,27652,BR-MG,Manhuaçu,tx,-20.24,-42.03,11.8821,,,,3,br-mcom,2026-12-28
+br-7etpd,,,,88300,ZYN407,82455,BR-MG,São João del Rei,,,,15.5124,,,,3,br-mcom,2026-12-28
+br-26jev,,,,88500,ZYV472,62541,BR-MG,Boa Esperança,tx,-21.09,-45.56,2.6807,,,,3,br-mcom,2026-12-28
+br-xkxwj,,,,88500,ZYN297,62546,BR-MG,Buritis,tx,-15.62,-46.42,0.4026,,,,3,br-mcom,2026-12-28
+br-fgtd8,,,,88500,ZYC783,27253,BR-MG,Carandaí,tx,-20.96,-43.8,12.55,,,,3,br-mcom,2026-12-28
+br-sz8na,,,,88500,ZYN277,27282,BR-MG,Cássia,tx,-20.58,-46.92,0.5848,,,,3,br-mcom,2026-12-28
+br-dpk8c,,,,88500,ZYC770,27610,BR-MG,Lagoa da Prata,tx,-20.03,-45.53,4.2035,,,,3,br-mcom,2026-12-28
+br-ea920,,,,88700,ZYC721,27144,BR-MG,Belo Horizonte,tx,-19.98,-43.96,44.9312,,,,3,br-mcom,2026-12-28
+br-bc9d0,,,,88700,ZYN162,62604,BR-MG,Itapagipe,tx,-19.91,-49.38,0.1548,,,,3,br-mcom,2026-12-28
+br-cyzxn,,,,88700,ZYE966,28046,BR-MG,Setubinha,tx,-17.73,-42.27,0.0263,,,,3,br-mcom,2026-12-28
+br-rkk5q,,,,88900,ZYC767,27597,BR-MG,Juiz de Fora,tx,-21.77,-43.33,4.8422,,,,3,br-mcom,2026-12-28
+br-b4bb9,,,,88900,ZYE360,27674,BR-MG,Mato Verde,tx,-15.4,-42.87,2.4574,,,,3,br-mcom,2026-12-28
+br-z87jj,,,,88900,ZYR296,27721,BR-MG,Mutum,tx,-19.8,-41.44,0.0207,,,,3,br-mcom,2026-12-28
+br-y8yps,,,,88900,ZYN243,27857,BR-MG,Pouso Alegre,tx,-22.23,-45.93,7.0317,,,,3,br-mcom,2026-12-28
+br-dr82e,,,,88900,,27972,BR-MG,São Gonçalo do Pará,tx,-19.98,-44.86,0.2587,,,,3,br-mcom,2026-12-28
+br-0k5yv,,,,89100,ZYE349,27087,BR-MG,Alto Rio Doce,tx,-21.03,-43.41,0.3395,,,,3,br-mcom,2026-12-28
+br-f7j3n,,,,89100,ZYE976,27096,BR-MG,Angelândia,tx,-17.6,-42.16,0.0331,,,,3,br-mcom,2026-12-28
+br-f8w02,,,,89100,ZYN330,62535,BR-MG,Bambuí,tx,-20.02,-45.98,4.9233,,,,3,br-mcom,2026-12-28
+br-1b1df,,,,89100,ZYC777,27258,BR-MG,Caratinga,tx,-19.79,-42.12,0.536,,,,3,br-mcom,2026-12-28
+br-7npy7,,,,89100,ZYN126,27308,BR-MG,Conceição da Aparecida,tx,-21.1,-46.2,0.0432,,,,3,br-mcom,2026-12-28
+br-dbt06,,,,89100,ZYT521,27330,BR-MG,Coqueiral,tx,-21.17,-45.44,40.5482,,,,3,br-mcom,2026-12-28
+br-4q55f,,,,89100,ZYT537,27522,BR-MG,Itaguara,tx,-20.41,-44.49,74.6142,,,,3,br-mcom,2026-12-28
+br-4m9h8,,,,89100,ZYC811,27589,BR-MG,João Pinheiro,tx,-17.75,-46.16,225.4046,,,,3,br-mcom,2026-12-28
+br-ydg57,,,,89100,ZYN417,27619,BR-MG,Lajinha,tx,-20.15,-41.62,0.0337,,,,3,br-mcom,2026-12-28
+br-1xvqd,,,,89100,ZYN165,74229,BR-MG,Leopoldina,,,,30.9073,,,,3,br-mcom,2026-12-28
+br-2nxy8,,,,89100,ZYV452,27740,BR-MG,Nova Porteirinha,tx,-15.79,-43.25,0.1774,,,,3,br-mcom,2026-12-28
+br-x82jk,,,,89300,ZYC784,27176,BR-MG,Bom Despacho,tx,-19.79,-45.22,1.98,,,,3,br-mcom,2026-12-28
+br-k1898,,,,89300,ZYN112,27457,BR-MG,Gouveia,tx,-18.45,-43.74,55.784,,,,3,br-mcom,2026-12-28
+br-ayp7v,,,,89300,ZYN289,27680,BR-MG,Mendes Pimentel,tx,-18.66,-41.4,0.2057,,,,3,br-mcom,2026-12-28
+br-gvvfd,,,,89300,ZYN100,62557,BR-MG,Ouro Preto,tx,-20.39,-43.49,2.1623,,,,3,br-mcom,2026-12-28
+br-byyck,,,,89300,ZYN279,27861,BR-MG,Prados,tx,-21.06,-44.08,38.6244,,,,3,br-mcom,2026-12-28
+br-xxd8r,,,,89300,ZYN302,27061,BR-MG,Água Comprida,tx,-20.06,-48.11,67.2512,,,,3,br-mcom,2026-12-28
+br-e0g1y,,,,89500,ZYC710,27283,BR-MG,Cataguases,tx,-21.39,-42.7,1.625,,,,3,br-mcom,2026-12-28
+br-eaxdg,,,,89500,ZYN121,27405,BR-MG,Engenheiro Navarro,tx,-17.28,-43.95,46.9202,,,,3,br-mcom,2026-12-28
+br-4ampa,,,,89500,ZYT546,27617,BR-MG,Lagoa Santa,tx,-19.64,-43.93,44.92,,,,3,br-mcom,2026-12-28
+br-yk81p,,,,89500,ZYV477,65588,BR-MG,Poços de Caldas,tx,-21.77,-46.57,1.7633,,,,3,br-mcom,2026-12-28
+br-c2fd5,,,,89500,ZYN198,62575,BR-MG,Raul Soares,tx,-20.11,-42.45,62.4585,,,,3,br-mcom,2026-12-28
+br-y2ef8,,,,89700,ZYC782,27104,BR-MG,Araguari,tx,-18.7,-48.19,66.6841,,,,3,br-mcom,2026-12-28
+br-c29kt,,,,89700,ZYN160,62536,BR-MG,João Pinheiro,tx,-17.74,-46.17,75.9574,,,,3,br-mcom,2026-12-28
+br-eqn39,,,,89700,ZYT558,27764,BR-MG,Padre Paraíso,tx,-17.07,-41.48,227.9351,,,,3,br-mcom,2026-12-28
+br-jc5sj,,,,89700,ZYN240,63465,BR-MG,Ponte Nova,tx,-20.41,-42.91,38.4821,,,,3,br-mcom,2026-12-28
+br-1bzrn,,,,89700,ZYC755,28014,BR-MG,São Sebastião do Paraíso,tx,-21.03,-46.96,5.3052,,,,3,br-mcom,2026-12-28
+br-d9sdc,,,,89900,ZYN422,62517,BR-MG,Almenara,tx,-16.18,-40.69,37.5362,,,,3,br-mcom,2026-12-28
+br-ke9ew,,,,89900,ZYT503,27129,BR-MG,Baependi,tx,-21.98,-44.89,30.737,,,,3,br-mcom,2026-12-28
+br-9k75n,,,,89900,ZYC728,27324,BR-MG,Conselheiro Lafaiete,tx,-20.65,-43.79,150.9879,,,,3,br-mcom,2026-12-28
+br-w1nwp,,,,89900,ZYV468,62590,BR-MG,Governador Valadares,tx,-18.89,-41.92,0.3646,,,,3,br-mcom,2026-12-28
+br-efbm6,,,,89900,ZYN101,62616,BR-MG,Janaúba,tx,-15.8,-43.31,0.6406,,,,3,br-mcom,2026-12-28
+br-mxc7k,,,,89900,ZYE968,63463,BR-MG,Lagoa da Prata,tx,-20.02,-45.54,29.1459,,,,3,br-mcom,2026-12-28
+br-v02rj,,,,89900,ZYT576,28008,BR-MG,São Roque de Minas,tx,-20.25,-46.37,365.1836,,,,3,br-mcom,2026-12-28
+br-c5b3q,,,,89900,,28076,BR-MG,Três Pontas,tx,-21.37,-45.51,0.1,,,,3,br-mcom,2026-12-28
+br-9qb0f,,,,89900,ZYN163,62610,BR-MG,Uberaba,tx,-19.75,-47.94,1.2855,,,,3,br-mcom,2026-12-28
+br-9gpaj,,,,90100,ZYN122,27504,BR-MG,Ipaba,tx,-19.41,-42.42,0.8982,,,,3,br-mcom,2026-12-28
+br-1vc82,,,,90100,ZYE362,62586,BR-MG,Santos Dumont,tx,-21.46,-43.55,0.0544,,,,3,br-mcom,2026-12-28
+br-6nz59,,,,90300,ZYC851,27067,BR-MG,Aimorés,tx,-19.5,-41.06,,,,,3,br-mcom,2026-12-28
+br-k8g4r,,,,90300,ZYN415,27268,BR-MG,Carmo da Mata,tx,-20.56,-44.87,0.0205,,,,3,br-mcom,2026-12-28
+br-p05f0,,,,90300,ZYC759,27292,BR-MG,Caxambu,tx,-21.98,-44.94,12.0778,,,,3,br-mcom,2026-12-28
+br-zr5tk,,,,90300,ZYN235,27426,BR-MG,Fervedouro,tx,-20.73,-42.28,0.0421,,,,3,br-mcom,2026-12-28
+br-akym1,,,,90300,ZYN433,27452,BR-MG,Glaucilândia,tx,-16.85,-43.7,0.385,,,,3,br-mcom,2026-12-28
+br-vxy6j,,,,90300,ZYT540,27539,BR-MG,Itapagipe,tx,-19.9,-49.37,0.079,,,,3,br-mcom,2026-12-28
+br-13ckc,,,,90300,ZYR393,27596,BR-MG,Juatuba,tx,-19.88,-44.24,30.1689,,,,3,br-mcom,2026-12-28
+br-z6eky,,,,90300,ZYV466,65589,BR-MG,Poços de Caldas,tx,-21.79,-46.56,0.7339,,,,3,br-mcom,2026-12-28
+br-n9gnd,,,,90500,ZYX564,27167,BR-MG,Bicas,tx,-21.72,-43.05,0.021,,,,3,br-mcom,2026-12-28
+br-2hbkb,,,,90500,ZYE990,68099,BR-MG,Carmo do Rio Claro,,,,0.4075,,,,3,br-mcom,2026-12-28
+br-b5dkg,,,,90500,ZYN316,27345,BR-MG,Córrego Danta,tx,-19.82,-45.9,0.0974,,,,3,br-mcom,2026-12-28
+br-04qdb,,,,90500,ZYC819,27514,BR-MG,Itabira,tx,-19.65,-43.24,0.7496,,,,3,br-mcom,2026-12-28
+br-jng6c,,,,90500,ZYN301,27771,BR-MG,Papagaios,tx,-19.45,-44.75,1.5055,,,,3,br-mcom,2026-12-28
+br-b4p16,,,,90500,ZYE980,62568,BR-MG,Piranga,tx,-20.68,-43.3,1.9803,,,,3,br-mcom,2026-12-28
+br-z7e51,,,,90700,ZYC694,27145,BR-MG,Belo Horizonte,tx,-19.97,-43.93,19.306,,,,3,br-mcom,2026-12-28
+br-60msh,,,,90700,ZYE338,27534,BR-MG,Itamonte,tx,-22.28,-44.87,0.324,,,,3,br-mcom,2026-12-28
+br-efpcz,,,,90700,ZYC841,27572,BR-MG,Januária,tx,-15.52,-44.48,18.053,,,,3,br-mcom,2026-12-28
+br-127m9,,,,90700,ZYN331,67844,BR-MG,Santa Vitória,,,,69.7204,,,,3,br-mcom,2026-12-28
+br-bh0tc,,,,90900,ZYR299,27314,BR-MG,Conceição do Pará,tx,-19.74,-44.92,8.0333,,,,3,br-mcom,2026-12-28
+br-n8mzd,,,,90900,ZYT527,27357,BR-MG,Cuparaque,tx,-18.97,-41.1,0.4914,,,,3,br-mcom,2026-12-28
+br-dr8hd,,,,90900,ZYX484,27408,BR-MG,Ervália,tx,-20.84,-42.66,0.075,,,,3,br-mcom,2026-12-28
+br-fvz61,,,,90900,ZYN154,62549,BR-MG,Montes Claros,tx,-16.73,-43.86,8.9681,,,,3,br-mcom,2026-12-28
+br-7c70q,,,,90900,ZYC698,27784,BR-MG,Passos,tx,-20.66,-46.57,8.3461,,,,3,br-mcom,2026-12-28
+br-g294n,,,,90900,ZYE960,62562,BR-MG,Patos de Minas,tx,-18.57,-46.5,3.9299,,,,3,br-mcom,2026-12-28
+br-60qfy,,,,90900,ZYL589,rc46794,BR-MG,Pouso Alegre,tx,-22.23,-45.94,0.025,,,,3,br-mcom,2026-12-28
+br-pz0qg,,,,90900,ZYX551,rc1833731,BR-MG,Pouso Alegre,tx,-22.27,-45.92,0.025,,,,3,br-mcom,2026-12-28
+br-sbdmp,,,,90900,ZYX559,rc1855152,BR-MG,Pouso Alegre,tx,-22.2,-45.96,0.025,,,,3,br-mcom,2026-12-28
+br-1rpbv,,,,90900,ZYC801,27843,BR-MG,Poços de Caldas,tx,-21.77,-46.58,1.5538,,,,3,br-mcom,2026-12-28
+br-0bqgb,,,,90900,ZYV465,62619,BR-MG,Uberlândia,tx,-18.89,-48.26,11.4702,,,,3,br-mcom,2026-12-28
+br-cr5sm,,,,90900,ZYC861,27064,BR-MG,Águas Formosas,tx,-17.07,-40.98,0.414,,,,3,br-mcom,2026-12-28
+br-77jc8,,,,91100,ZYE353,72007,BR-MG,Bom Despacho,,,,0.3979,,,,3,br-mcom,2026-12-28
+br-81tfq,,,,91100,ZYC787,27586,BR-MG,João Monlevade,tx,-19.87,-43.19,2.1462,,,,3,br-mcom,2026-12-28
+br-2pdqg,,,,91100,ZYN168,27588,BR-MG,João Pinheiro,tx,-17.74,-46.17,0.3489,,,,3,br-mcom,2026-12-28
+br-nma1m,,,,91100,ZYV476,63467,BR-MG,São Lourenço,tx,-22.12,-45.05,0.2562,,,,3,br-mcom,2026-12-28
+br-5zp1t,,,,91100,ZYE963,62597,BR-MG,Teófilo Otoni,tx,-17.86,-41.51,14.4476,,,,3,br-mcom,2026-12-28
+br-8se2w,,,,91300,ZYE363,27264,BR-MG,Careaçu,tx,-22.04,-45.7,0.0211,,,,3,br-mcom,2026-12-28
+br-th3yy,,,,91300,ZYN287,63460,BR-MG,Congonhas,tx,-20.47,-43.9,1.8674,,,,3,br-mcom,2026-12-28
+br-kdr7v,,,,91300,ZYT529,27397,BR-MG,Dores do Indaiá,tx,-19.46,-45.6,0.589,,,,3,br-mcom,2026-12-28
+br-kr9mh,,,,91300,ZYN159,66277,BR-MG,Ipatinga,,,,0.3213,,,,3,br-mcom,2026-12-28
+br-5tywd,,,,91300,ZYN329,67863,BR-MG,Juiz de Fora,,,,2.3421,,,,3,br-mcom,2026-12-28
+br-mamh2,,,,91300,ZYN167,27653,BR-MG,Manhuaçu,tx,-20.26,-42.03,4.6121,,,,3,br-mcom,2026-12-28
+br-zx6jm,,,,91300,ZYX396,27759,BR-MG,Ouro Fino,tx,-22.16,-46.38,2.6179,,,,3,br-mcom,2026-12-28
+br-v84fy,,,,91300,ZYC830,27945,BR-MG,Santo Antônio do Amparo,tx,-20.94,-44.92,3.5579,,,,3,br-mcom,2026-12-28
+br-tk0nr,,,,91500,ZYN427,62821,BR-MG,Alfenas,tx,-21.43,-45.95,3.5631,,,,3,br-mcom,2026-12-28
+br-cn65b,,,,91500,ZYV462,62531,BR-MG,Araxá,tx,-19.59,-46.94,3.1463,,,,3,br-mcom,2026-12-28
+br-x719w,,,,91500,ZYE974,62542,BR-MG,Bocaiúva,tx,-17.11,-43.81,3.7149,,,,3,br-mcom,2026-12-28
+br-2vqs1,,,,91500,ZYN150,65551,BR-MG,Desterro do Melo,tx,-21.14,-43.52,0.1032,,,,3,br-mcom,2026-12-28
+br-9svxe,,,,91500,ZYC788,27465,BR-MG,Guanhães,tx,-18.79,-42.92,3.6595,,,,3,br-mcom,2026-12-28
+br-50st4,,,,91500,ZYT564,27833,BR-MG,Pitangui,tx,-19.66,-44.89,0.4579,,,,3,br-mcom,2026-12-28
+br-mpv9k,,,,91500,ZYN191,63468,BR-MG,Ubá,tx,-21.12,-42.94,1.0475,,,,3,br-mcom,2026-12-28
+br-36ahk,,,,91700,ZYC827,27146,BR-MG,Belo Horizonte,tx,-19.97,-43.93,101.4095,,,,3,br-mcom,2026-12-28
+br-z5fd4,,,,91700,ZYN120,66304,BR-MG,Capinópolis,,,,19.7789,,,,3,br-mcom,2026-12-28
+br-r0zbm,,,,91700,ZYN185,80064,BR-MG,Coronel Fabriciano,,,,7.7223,,,,3,br-mcom,2026-12-28
+br-k6b9z,,,,91700,ZYE967,62588,BR-MG,Fronteira,tx,-20.27,-49.2,0.3775,,,,3,br-mcom,2026-12-28
+br-h82mv,,,,91700,ZYC812,27570,BR-MG,Janaúba,tx,-15.79,-43.25,6.531,,,,3,br-mcom,2026-12-28
+br-1n9g8,,,,91700,ZYC793,27991,BR-MG,São João Nepomuceno,tx,-21.55,-42.98,1.1202,,,,3,br-mcom,2026-12-28
+br-w1s8j,,,,91700,ZYN178,62599,BR-MG,Teófilo Otoni,tx,-17.86,-41.51,3.1628,,,,3,br-mcom,2026-12-28
+br-qck03,,,,91900,,27171,BR-MG,Boa Esperança,tx,-21.08,-45.57,0.3385,,,,3,br-mcom,2026-12-28
+br-9xynk,,,,91900,ZYX542,27200,BR-MG,Buritis,tx,-15.56,-46.42,6.6688,,,,3,br-mcom,2026-12-28
+br-eezne,,,,91900,ZYN180,27272,BR-MG,Carmo do Paranaíba,tx,-19,-46.32,1.2388,,,,3,br-mcom,2026-12-28
+br-tjs2r,,,,91900,ZYN294,62581,BR-MG,Conselheiro Lafaiete,tx,-20.66,-43.79,31.3746,,,,3,br-mcom,2026-12-28
+br-w56zk,,,,91900,ZYN309,67842,BR-MG,Frutal,,,,0.257,,,,3,br-mcom,2026-12-28
+br-1qk07,,,,91900,ZYN109,62600,BR-MG,Itabira,tx,-19.6,-43.24,0.6581,,,,3,br-mcom,2026-12-28
+br-0p3t8,,,,91900,ZYN177,80745,BR-MG,Jequitinhonha,,,,13.1903,,,,3,br-mcom,2026-12-28
+br-9cs1t,,,,91900,ZYE962,67864,BR-MG,Juiz de Fora,,,,4.9825,,,,3,br-mcom,2026-12-28
+br-2febc,,,,91900,ZYE351,28000,BR-MG,São Lourenço,tx,-22.12,-45.05,3.9146,,,,3,br-mcom,2026-12-28
+br-saerv,,,,91900,ZYT580,28079,BR-MG,Tupaciguara,tx,-18.61,-48.69,0.624,,,,3,br-mcom,2026-12-28
+br-49s6s,,,,92100,ZYC842,27879,BR-MG,Resplendor,tx,-19.34,-41.32,0.351,,,,3,br-mcom,2026-12-28
+br-f4ym5,,,,92100,ZYC709,28043,BR-MG,Sete Lagoas,tx,-19.45,-44.27,15.0745,,,,3,br-mcom,2026-12-28
+br-sgp23,,,,92300,ZYE344,27381,BR-MG,Divinópolis,tx,-20.13,-44.88,1.6306,,,,3,br-mcom,2026-12-28
+br-m8swb,,,,92300,ZYN414,81769,BR-MG,Dores do Indaiá,,,,0.443,,,,3,br-mcom,2026-12-28
+br-qq8d7,,,,92300,ZYN172,68103,BR-MG,Ipanema,,,,0.0614,,,,3,br-mcom,2026-12-28
+br-e1fda,,,,92300,ZYN107,67843,BR-MG,Paraisópolis,,,,0.0471,,,,3,br-mcom,2026-12-28
+br-3egkm,,,,92300,ZYC750,27955,BR-MG,Santos Dumont,tx,-21.51,-43.53,27.1326,,,,3,br-mcom,2026-12-28
+br-rr04w,,,,92500,ZYT509,27189,BR-MG,Botelhos,tx,-21.63,-46.4,0.015,,,,3,br-mcom,2026-12-28
+br-z7j9n,,,,92500,ZYE958,62558,BR-MG,Paracatu,tx,-17.23,-46.87,34.236,,,,3,br-mcom,2026-12-28
+br-494w1,,,,92500,ZYC814,27907,BR-MG,Santa Bárbara,tx,-19.89,-43.5,,,,,3,br-mcom,2026-12-28
+br-84978,,,,92500,ZYR362,27963,BR-MG,São Francisco,tx,-15.97,-44.85,0.3239,,,,3,br-mcom,2026-12-28
+br-amfzk,,,,92700,ZYT511,27214,BR-MG,Camanducaia,tx,-22.75,-46.11,1.0105,,,,3,br-mcom,2026-12-28
+br-cxr4a,,,,92700,ZYC716,27255,BR-MG,Carangola,tx,-20.75,-42.06,0.0548,,,,3,br-mcom,2026-12-28
+br-swk4k,,,,92700,ZYC829,27620,BR-MG,Lambari,tx,-21.95,-45.37,1.2199,,,,3,br-mcom,2026-12-28
+br-8yadg,,,,92700,ZYV478,63466,BR-MG,Santa Cruz de Minas,tx,-21.12,-44.22,12.2464,,,,3,br-mcom,2026-12-28
+br-80nd7,,,,92700,ZYV467,27918,BR-MG,Santa Juliana,tx,-19.31,-47.53,6.8,,,,3,br-mcom,2026-12-28
+br-rn7gd,,,,92900,ZYC735,27164,BR-MG,Betim,tx,-19.97,-43.93,78.5187,,,,3,br-mcom,2026-12-28
+br-y9rcy,,,,92900,ZYX432,27518,BR-MG,Itabirinha,tx,-18.55,-41.24,0.1824,,,,3,br-mcom,2026-12-28
+br-vtm71,,,,93100,ZYN156,80925,BR-MG,Capelinha,,,,4.6518,,,,3,br-mcom,2026-12-28
+br-dr0yf,,,,93100,ZYC824,27382,BR-MG,Divinópolis,tx,-20.18,-44.92,13.1786,,,,3,br-mcom,2026-12-28
+br-qxyvj,,,,93100,ZYC797,27507,BR-MG,Ipatinga,tx,-19.49,-42.58,0.3608,,,,3,br-mcom,2026-12-28
+br-pv02x,,,,93100,ZYN186,27512,BR-MG,Ipuiúna,tx,-22.1,-46.19,0.2675,,,,3,br-mcom,2026-12-28
+br-1mh5p,,,,93100,ZYN166,27630,BR-MG,Leopoldina,tx,-21.53,-42.64,3.1771,,,,3,br-mcom,2026-12-28
+br-dp5b7,,,,93100,ZYT582,28096,BR-MG,Uberlândia,tx,-18.88,-48.26,4.0592,,,,3,br-mcom,2026-12-28
+br-70g08,,,,93100,ZYE347,68108,BR-MG,Unaí,,,,26.1349,,,,3,br-mcom,2026-12-28
+br-m79dt,,,,93300,ZYC855,27137,BR-MG,Barbacena,tx,-21.23,-43.76,2.2773,,,,3,br-mcom,2026-12-28
+br-1mffp,,,,93300,ZYN183,70402,BR-MG,Caxambu,,,,0.6446,,,,3,br-mcom,2026-12-28
+br-1yj7z,,,,93300,ZYC732,27429,BR-MG,Formiga,tx,-20.5,-45.37,2.5246,,,,3,br-mcom,2026-12-28
+br-4thfc,,,,93300,ZYC748,27515,BR-MG,Itabira,tx,-19.61,-43.22,19.53,,,,3,br-mcom,2026-12-28
+br-zpvqe,,,,93500,ZYC734,27105,BR-MG,Araguari,tx,-18.65,-48.19,0.2132,,,,3,br-mcom,2026-12-28
+br-y6pyr,,,,93500,ZYN225,62532,BR-MG,Araxá,tx,-19.59,-46.94,0.0808,,,,3,br-mcom,2026-12-28
+br-je68r,,,,93500,ZYN110,62592,BR-MG,Governador Valadares,tx,-18.89,-41.92,0.6171,,,,3,br-mcom,2026-12-28
+br-cdk72,,,,93500,ZYC771,27549,BR-MG,Itaúna,tx,-20.07,-44.58,0.8344,,,,3,br-mcom,2026-12-28
+br-4qw5z,,,,93500,ZYC800,27598,BR-MG,Juiz de Fora,tx,-21.76,-43.36,2.8532,,,,3,br-mcom,2026-12-28
+br-b7r90,,,,93500,ZYC866,27661,BR-MG,Mariana,tx,-20.42,-43.39,0.8224,,,,3,br-mcom,2026-12-28
+br-bd61y,,,,93500,ZYV450,27675,BR-MG,Matozinhos,tx,-19.63,-44.14,2.9592,,,,3,br-mcom,2026-12-28
+br-ny970,,,,93500,ZYC826,27706,BR-MG,Montes Claros,tx,-16.79,-43.85,3.4011,,,,3,br-mcom,2026-12-28
+br-gkq5g,,,,93500,ZYT417,27816,BR-MG,Perdões,tx,-21.09,-45.09,1.4995,,,,3,br-mcom,2026-12-28
+br-vhv98,,,,93500,ZYR295,62624,BR-MG,Vazante,tx,-17.98,-46.91,2.7982,,,,3,br-mcom,2026-12-28
+br-w0g10,,,,93700,ZYT499,27098,BR-MG,Antônio Dias,tx,-19.65,-42.87,0.0212,,,,3,br-mcom,2026-12-28
+br-ensax,,,,93700,ZYC850,27611,BR-MG,Lagoa da Prata,tx,-20.03,-45.53,3.6791,,,,3,br-mcom,2026-12-28
+br-bmj38,,,,93700,ZYV448,27656,BR-MG,Mantena,tx,-18.79,-41.02,0.9165,,,,3,br-mcom,2026-12-28
+br-r03n5,,,,93700,ZYE985,62569,BR-MG,Pirapora,tx,-17.34,-44.93,1.3797,,,,3,br-mcom,2026-12-28
+br-7bqqx,,,,93700,ZYC837,27852,BR-MG,Porteirinha,tx,-15.71,-43.04,1.7124,,,,3,br-mcom,2026-12-28
+br-7bjw3,,,,93700,ZYN152,28082,BR-MG,Ubá,tx,-21.12,-42.93,0.2581,,,,3,br-mcom,2026-12-28
+br-6v1m1,,,,93900,ZYT510,27193,BR-MG,Brasília de Minas,tx,-16.21,-44.43,0.251,,,,3,br-mcom,2026-12-28
+br-8npma,,,,93900,ZYN189,63459,BR-MG,Cataguases,tx,-21.39,-42.7,1.9507,,,,3,br-mcom,2026-12-28
+br-fse92,,,,93900,ZYC798,27785,BR-MG,Passos,tx,-20.66,-46.58,8.0162,,,,3,br-mcom,2026-12-28
+br-fh1vj,,,,93900,ZYC779,27847,BR-MG,Ponte Nova,tx,-20.42,-42.88,,,,,3,br-mcom,2026-12-28
+br-w3q8e,,,,93900,ZYC818,27906,BR-MG,Salto da Divisa,tx,-16.01,-39.95,0.676,,,,3,br-mcom,2026-12-28
+br-w8jyd,,,,93900,ZYC703,28088,BR-MG,Uberaba,tx,-19.78,-47.93,53.7001,,,,3,br-mcom,2026-12-28
+br-tec83,,,,94100,ZYV447,27196,BR-MG,Brumadinho,tx,-20.01,-43.98,15.2641,,,,3,br-mcom,2026-12-28
+br-hz5mg,,,,94100,ZYC712,27259,BR-MG,Caratinga,tx,-19.75,-42.18,0.8608,,,,3,br-mcom,2026-12-28
+br-x5ypn,,,,94100,ZYR292,65856,BR-MG,Ouro Fino,tx,-22.16,-46.38,0.1984,,,,3,br-mcom,2026-12-28
+br-7282t,,,,94100,ZYX566,28075,BR-MG,Três Pontas,tx,-21.41,-45.49,5.8613,,,,3,br-mcom,2026-12-28
+br-9fy9z,,,,94300,ZYE340,62518,BR-MG,Araguari,tx,-18.7,-48.19,4.8854,,,,3,br-mcom,2026-12-28
+br-n59xn,,,,94300,ZYN238,62533,BR-MG,Arcos,tx,-20.29,-45.54,5.2945,,,,3,br-mcom,2026-12-28
+br-dgaqd,,,,94300,ZYC836,27359,BR-MG,Curvelo,tx,-18.77,-44.43,13.3036,,,,3,br-mcom,2026-12-28
+br-4f680,,,,94300,ZYN292,27395,BR-MG,Dores de Campos,tx,-21.11,-44.02,0.06,,,,3,br-mcom,2026-12-28
+br-x2xm4,,,,94300,ZYC744,28001,BR-MG,São Lourenço,tx,-22.12,-45.05,1.3777,,,,3,br-mcom,2026-12-28
+br-feskr,,,,94300,ZYN139,62594,BR-MG,São Sebastião do Paraíso,tx,-20.93,-47.01,19.2992,,,,3,br-mcom,2026-12-28
+br-64fhy,,,,94500,ZYC751,27114,BR-MG,Araxá,tx,-19.59,-46.91,16.1317,,,,3,br-mcom,2026-12-28
+br-xez5m,,,,94500,ZYT501,27118,BR-MG,Arceburgo,tx,-21.36,-46.94,0.8589,,,,3,br-mcom,2026-12-28
+br-w515z,,,,94500,ZYC758,27726,BR-MG,Nanuque,tx,-17.85,-40.35,1.608,,,,3,br-mcom,2026-12-28
+br-4y5mv,,,,94500,ZYN170,74198,BR-MG,Nova Lima,,,,17.4622,,,,3,br-mcom,2026-12-28
+br-9k3q8,,,,94500,ZYC828,27853,BR-MG,Nova Porteirinha,tx,-15.74,-43.07,,,,,3,br-mcom,2026-12-28
+br-e2tcv,,,,94500,ZYE987,67849,BR-MG,Pouso Alegre,,,,12.5141,,,,3,br-mcom,2026-12-28
+br-mv3k5,,,,94500,ZYC720,28083,BR-MG,Ubá,tx,-21.13,-42.94,3.6401,,,,3,br-mcom,2026-12-28
+br-rkpe4,,,,94700,ZYT495,27054,BR-MG,Abaeté,tx,-19.15,-45.45,9.2822,,,,3,br-mcom,2026-12-28
+br-zkz1t,,,,94700,ZYN222,62539,BR-MG,Barbacena,tx,-21.23,-43.8,7.9218,,,,3,br-mcom,2026-12-28
+br-tz4nb,,,,94700,ZYC717,27383,BR-MG,Divinópolis,tx,-20.14,-44.9,5.0389,,,,3,br-mcom,2026-12-28
+br-nyqgj,,,,94700,ZYX395,27510,BR-MG,Ipatinga,tx,-19.5,-42.58,2.395,,,,3,br-mcom,2026-12-28
+br-vqdpd,,,,94700,ZYC740,27626,BR-MG,Lavras,tx,-21.25,-45,7.93,,,,3,br-mcom,2026-12-28
+br-w9caj,,,,94700,ZYC821,27716,BR-MG,Muriaé,tx,-21.08,-42.48,2.4169,,,,3,br-mcom,2026-12-28
+br-37vbq,,,,94700,ZYN307,62559,BR-MG,Passos,tx,-20.72,-46.61,2.5158,,,,3,br-mcom,2026-12-28
+br-7x9q3,,,,94700,ZYN140,28089,BR-MG,Uberaba,tx,-19.75,-47.93,6.6,,,,3,br-mcom,2026-12-28
+br-rkawq,,,,94900,ZYC810,27093,BR-MG,Andradas,tx,-22.07,-46.57,0.8352,,,,3,br-mcom,2026-12-28
+br-x7cf0,,,,94900,ZYC708,27147,BR-MG,Belo Horizonte,tx,-19.97,-43.93,95.6826,,,,3,br-mcom,2026-12-28
+br-n0xdx,,,,95100,ZYR397,27119,BR-MG,Arcos,tx,-20.29,-45.5,0.52,,,,3,br-mcom,2026-12-28
+br-menwn,,,,95100,ZYC719,27707,BR-MG,Montes Claros,tx,-16.79,-43.85,19.383,,,,3,br-mcom,2026-12-28
+br-a5djc,,,,95100,ZYC847,27777,BR-MG,Paraguaçu,tx,-21.57,-45.75,1.511,,,,3,br-mcom,2026-12-28
+br-0jmmj,,,,95100,ZYV474,63464,BR-MG,Passa Quatro,tx,-22.41,-44.93,42.4197,,,,3,br-mcom,2026-12-28
+br-vzpxc,,,,95100,ZYC697,28097,BR-MG,Uberlândia,tx,-18.89,-48.26,4.6062,,,,3,br-mcom,2026-12-28
+br-dpfbm,,,,95100,ZYC769,28127,BR-MG,Viçosa,tx,-20.74,-42.84,2.291,,,,3,br-mcom,2026-12-28
+br-wgpmh,,,,95300,ZYC848,27384,BR-MG,Divinópolis,tx,-20.18,-44.92,10.6143,,,,3,br-mcom,2026-12-28
+br-ybwn7,,,,95300,ZYC731,27508,BR-MG,Ipatinga,tx,-19.49,-42.58,9.9952,,,,3,br-mcom,2026-12-28
+br-21grm,,,,95300,ZYN305,62564,BR-MG,Patrocínio,tx,-18.94,-46.99,0.2999,,,,3,br-mcom,2026-12-28
+br-acfpv,,,,95300,ZYC764,27930,BR-MG,Santa Rita do Sapucaí,tx,-22.21,-45.72,1.7544,,,,3,br-mcom,2026-12-28
+br-930fe,,,,95300,ZYT575,27984,BR-MG,São João del Rei,tx,-21.13,-44.26,1.38,,,,3,br-mcom,2026-12-28
+br-qv123,,,,95300,ZYN114,74564,BR-MG,Vespasiano,,,,2.8332,,,,3,br-mcom,2026-12-28
+br-0zdrr,,,,95500,ZYN108,62573,BR-MG,Campina Verde,tx,-19.54,-49.49,6.802,,,,3,br-mcom,2026-12-28
+br-g4d71,,,,95500,ZYN281,27336,BR-MG,Coromandel,tx,-18.45,-47.17,1.4271,,,,3,br-mcom,2026-12-28
+br-4d9ke,,,,95500,ZYC772,27360,BR-MG,Curvelo,tx,-18.75,-44.41,13.9008,,,,3,br-mcom,2026-12-28
+br-kzn9f,,,,95500,ZYC843,27428,BR-MG,Formiga,tx,-20.5,-45.37,6.2654,,,,3,br-mcom,2026-12-28
+br-3kj61,,,,95500,ZYN313,27473,BR-MG,Guarani,tx,-21.36,-43.04,85.0394,,,,3,br-mcom,2026-12-28
+br-w46m2,,,,95500,ZYN125,62545,BR-MG,Minas Novas,tx,-17.22,-42.59,9.8022,,,,3,br-mcom,2026-12-28
+br-9y9r3,,,,95500,ZYX445,27685,BR-MG,Minduri,tx,-21.61,-44.61,0.8344,,,,3,br-mcom,2026-12-28
+br-6t328,,,,95500,ZYN188,81986,BR-MG,São Francisco,,,,2.4271,,,,3,br-mcom,2026-12-28
+br-wmzvg,,,,95500,ZYR294,62608,BR-MG,Uberaba,tx,-19.75,-47.94,2.5116,,,,3,br-mcom,2026-12-28
+br-504dn,,,,95700,ZYC765,27554,BR-MG,Ituiutaba,tx,-18.97,-49.46,,,,,3,br-mcom,2026-12-28
+br-m4e2h,,,,95700,ZYC860,27809,BR-MG,Pedro Leopoldo,tx,-19.97,-43.93,202.32,,,,3,br-mcom,2026-12-28
+br-snbsb,,,,95700,ZYC743,28072,BR-MG,Três Corações,tx,-21.69,-45.26,4.9559,,,,3,br-mcom,2026-12-28
+br-brvc7,,,,95900,ZYX446,27524,BR-MG,Itajubá,tx,-22.43,-45.45,0.1,,,,3,br-mcom,2026-12-28
+br-hfst5,,,,95900,ZYN182,27528,BR-MG,Itamarandiba,tx,-17.86,-42.86,1.6491,,,,3,br-mcom,2026-12-28
+br-25fe0,,,,95900,ZYE979,27641,BR-MG,Luz,tx,-19.8,-45.68,1.2237,,,,3,br-mcom,2026-12-28
+br-fjprn,,,,95900,ZYN231,62552,BR-MG,Nepomuceno,tx,-21.21,-45.2,1.5155,,,,3,br-mcom,2026-12-28
+br-3y83r,,,,96100,ZYN179,74193,BR-MG,Belo Horizonte,,,,16.443,,,,3,br-mcom,2026-12-28
+br-kmr3s,,,,96100,ZYT514,27246,BR-MG,Capinópolis,tx,-18.68,-49.58,0.105,,,,3,br-mcom,2026-12-28
+br-t0dn0,,,,96100,ZYT555,27742,BR-MG,Nova Serrana,tx,-19.88,-44.98,2.3407,,,,3,br-mcom,2026-12-28
+br-c5bcd,,,,96100,ZYN103,27779,BR-MG,Paraopeba,tx,-19.27,-44.4,0.2423,,,,3,br-mcom,2026-12-28
+br-4v8xn,,,,96100,ZYT562,27793,BR-MG,Patrocínio,tx,-18.94,-46.99,3.1548,,,,3,br-mcom,2026-12-28
+br-p5jr2,,,,96100,ZYV458,27957,BR-MG,São Brás do Suaçuí,tx,-20.62,-43.95,2.2681,,,,3,br-mcom,2026-12-28
+br-vmwnw,,,,96100,ZYR306,28065,BR-MG,Timóteo,tx,-19.55,-42.61,12.8318,,,,3,br-mcom,2026-12-28
+br-zt8pk,,,,96300,ZYN148,68097,BR-MG,Aimorés,,,,0.9356,,,,3,br-mcom,2026-12-28
+br-32grf,,,,96300,ZYN227,27362,BR-MG,Curvelo,tx,-18.77,-44.43,5.0292,,,,3,br-mcom,2026-12-28
+br-y081a,,,,96300,ZYR320,27646,BR-MG,Machado,tx,-21.7,-45.89,4.0866,,,,3,br-mcom,2026-12-28
+br-jeg6m,,,,96300,ZYC742,27717,BR-MG,Muriaé,tx,-21.21,-42.39,10.95,,,,3,br-mcom,2026-12-28
+br-mbr6x,,,,96300,ZYT414,27752,BR-MG,Oliveira,tx,-20.71,-44.8,0.19,,,,3,br-mcom,2026-12-28
+br-7b42e,,,,96500,ZYC692,27148,BR-MG,Belo Horizonte,tx,-19.97,-43.93,,,,,3,br-mcom,2026-12-28
+br-v6dh0,,,,96500,ZYE970,68955,BR-MG,Lavras,tx,-21.33,-45.01,2.9031,,,,3,br-mcom,2026-12-28
+br-2de41,,,,96500,ZYC723,27775,BR-MG,Paracatu,tx,-17.18,-46.92,16.8178,,,,3,br-mcom,2026-12-28
+br-77ba2,,,,96700,ZYN169,27102,BR-MG,Araçuaí,tx,-16.85,-42.07,1.1374,,,,3,br-mcom,2026-12-28
+br-fvzc5,,,,96700,ZYN308,27125,BR-MG,Arinos,tx,-15.92,-46.11,0.246,,,,3,br-mcom,2026-12-28
+br-g3fbh,,,,96700,ZYT497,27057,BR-MG,Açucena,tx,-19.09,-42.56,0.1838,,,,3,br-mcom,2026-12-28
+br-wh8fp,,,,96700,ZYT515,27256,BR-MG,Carangola,tx,-20.73,-42.03,0.33,,,,3,br-mcom,2026-12-28
+br-h4y9h,,,,96700,ZYC839,27599,BR-MG,Juiz de Fora,tx,-21.77,-43.36,24.3291,,,,3,br-mcom,2026-12-28
+br-kesy9,,,,96700,ZYR371,27700,BR-MG,Monte Carmelo,tx,-18.78,-47.48,0.029,,,,3,br-mcom,2026-12-28
+br-fansd,,,,96700,ZYN176,63715,BR-MG,Pouso Alegre,tx,-22.23,-45.94,0.4102,,,,3,br-mcom,2026-12-28
+br-e8raj,,,,96700,ZYC718,27839,BR-MG,Poços de Caldas,tx,-21.77,-46.58,7.4058,,,,3,br-mcom,2026-12-28
+br-rzdeg,,,,96900,ZYC792,27072,BR-MG,Além Paraíba,tx,-21.89,-42.66,16.7144,,,,3,br-mcom,2026-12-28
+br-sajwy,,,,96900,ZYN113,27466,BR-MG,Guanhães,tx,-18.77,-42.93,0.1205,,,,3,br-mcom,2026-12-28
+br-39qbg,,,,96900,ZYT542,27548,BR-MG,Itaúna,tx,-20.06,-44.58,2.3489,,,,3,br-mcom,2026-12-28
+br-w4hj5,,,,96900,ZYN291,62561,BR-MG,Passos,tx,-20.72,-46.61,1.6252,,,,3,br-mcom,2026-12-28
+br-kav5y,,,,96900,ZYC729,27982,BR-MG,São João del Rei,tx,-21.13,-44.27,3.7942,,,,3,br-mcom,2026-12-28
+br-yf2xs,,,,97100,ZYT508,27178,BR-MG,Bom Despacho,tx,-19.79,-45.23,17.163,,,,3,br-mcom,2026-12-28
+br-shgn8,,,,97100,ZYC802,27233,BR-MG,Campos Gerais,tx,-21.21,-45.74,0.4306,,,,3,br-mcom,2026-12-28
+br-g26dn,,,,97100,ZYN306,66279,BR-MG,Timóteo,,,,1.3898,,,,3,br-mcom,2026-12-28
+br-g796x,,,,97100,ZYC813,28090,BR-MG,Uberaba,tx,-19.77,-47.92,16.6696,,,,3,br-mcom,2026-12-28
+br-q5ee7,,,,97100,ZYN151,74232,BR-MG,Ubá,,,,2.3362,,,,3,br-mcom,2026-12-28
+br-0xsdk,,,,97300,ZYN411,81897,BR-MG,Carangola,,,,17.1366,,,,3,br-mcom,2026-12-28
+br-54wzz,,,,97300,ZYC741,27555,BR-MG,Ituiutaba,tx,-18.97,-49.47,23.7309,,,,3,br-mcom,2026-12-28
+br-qkq6z,,,,97300,ZYN146,27776,BR-MG,Paracatu,tx,-17.22,-46.87,5.0228,,,,3,br-mcom,2026-12-28
+br-a4jcb,,,,97300,ZYC738,27810,BR-MG,Pedro Leopoldo,tx,-19.97,-43.93,49.1263,,,,3,br-mcom,2026-12-28
+br-6wx4r,,,,97300,ZYT574,27975,BR-MG,São Gonçalo do Sapucaí,tx,-21.86,-45.61,1.3511,,,,3,br-mcom,2026-12-28
+br-nestr,,,,97300,ZYN223,62589,BR-MG,São João Nepomuceno,tx,-21.54,-43.01,1.059,,,,3,br-mcom,2026-12-28
+br-q3bcc,,,,97300,ZYR287,28080,BR-MG,Turmalina,tx,-17.29,-42.73,1.7602,,,,3,br-mcom,2026-12-28
+br-v2a47,,,,97500,ZYT519,27319,BR-MG,Congonhas,tx,-20.47,-43.9,0.4,,,,3,br-mcom,2026-12-28
+br-9efac,,,,97500,ZYC840,27370,BR-MG,Diamantina,tx,-18.22,-43.59,7.4181,,,,3,br-mcom,2026-12-28
+br-cj42f,,,,97500,ZYN242,62587,BR-MG,Formiga,tx,-20.46,-45.43,1.2457,,,,3,br-mcom,2026-12-28
+br-b5w8m,,,,97500,ZYC786,27445,BR-MG,Frutal,tx,-20.03,-48.91,3.869,,,,3,br-mcom,2026-12-28
+br-8j6kb,,,,97500,ZYN175,27506,BR-MG,Ipanema,tx,-19.8,-41.72,0.1825,,,,3,br-mcom,2026-12-28
+br-arj97,,,,97500,ZYE345,62614,BR-MG,Iturama,tx,-19.75,-50.19,2.356,,,,3,br-mcom,2026-12-28
+br-v0vm8,,,,97500,ZYC725,27840,BR-MG,Poços de Caldas,tx,-21.77,-46.58,0.7045,,,,3,br-mcom,2026-12-28
+br-d4xe4,,,,97700,ZYN233,27438,BR-MG,Francisco Sá,tx,-16.48,-43.49,7.7477,,,,3,br-mcom,2026-12-28
+br-g16d1,,,,97700,ZYC706,27459,BR-MG,Governador Valadares,tx,-18.89,-41.92,3.0954,,,,3,br-mcom,2026-12-28
+br-c04z1,,,,97700,ZYE981,27662,BR-MG,Mariana,tx,-20.38,-43.42,0.0297,,,,3,br-mcom,2026-12-28
+br-7jyxg,,,,97700,ZYT563,27804,BR-MG,Pedra do Indaiá,tx,-20.26,-45.21,0.0542,,,,3,br-mcom,2026-12-28
+br-3sw0p,,,,97700,ZYV471,62601,BR-MG,Três Corações,tx,-21.69,-45.25,12.892,,,,3,br-mcom,2026-12-28
+br-r6p5y,,,,97700,ZYE959,62621,BR-MG,Uberlândia,tx,-18.89,-48.26,7.8767,,,,3,br-mcom,2026-12-28
+br-8w1fg,,,,97900,ZYC849,27337,BR-MG,Coromandel,tx,-18.45,-47.21,5.13,,,,3,br-mcom,2026-12-28
+br-hjm8k,,,,97900,ZYN272,27419,BR-MG,Fama,tx,-21.41,-45.83,0.11,,,,3,br-mcom,2026-12-28
+br-qd6ea,,,,97900,ZYC833,27845,BR-MG,Pompéu,tx,-19.19,-44.96,17.402,,,,3,br-mcom,2026-12-28
+br-zbfkg,,,,97900,ZYC865,28128,BR-MG,Viçosa,tx,-20.77,-42.88,11.2514,,,,3,br-mcom,2026-12-28
+br-xwf01,,,,98100,ZYL647,rc46593,BR-MG,Canápolis,tx,-18.72,-49.2,0.025,,,,3,br-mcom,2026-12-28
+br-dg6eh,,,,98100,ZYX322,rc48614,BR-MG,Centralina,tx,-18.59,-49.2,0.025,,,,3,br-mcom,2026-12-28
+br-wqk0b,,,,98100,ZYR288,66278,BR-MG,Ipatinga,,,,13.3307,,,,3,br-mcom,2026-12-28
+br-vf0wy,,,,98100,ZYN116,74170,BR-MG,Muzambinho,,,,3.3026,,,,3,br-mcom,2026-12-28
+br-xy31q,,,,98100,ZYE964,27778,BR-MG,Paraisópolis,tx,-22.55,-45.78,0.0965,,,,3,br-mcom,2026-12-28
+br-g82dy,,,,98100,ZYR369,27820,BR-MG,Piedade de Caratinga,tx,-19.76,-42.07,0.2137,,,,3,br-mcom,2026-12-28
+br-gm5cm,,,,98100,ZYX297,rc48639,BR-MG,Prata,tx,-19.3,-48.92,0.025,,,,3,br-mcom,2026-12-28
+br-bswfc,,,,98100,ZYC852,27983,BR-MG,São João del Rei,tx,-21.13,-44.26,17.086,,,,3,br-mcom,2026-12-28
+br-1e49a,,,,98100,ZYC707,28091,BR-MG,Uberaba,tx,-19.73,-47.92,17.7377,,,,3,br-mcom,2026-12-28
+br-8pd7y,,,,98100,ZYC753,28104,BR-MG,Unaí,tx,-16.37,-46.88,2.7005,,,,3,br-mcom,2026-12-28
+br-wbgvq,,,,98300,ZYC693,27149,BR-MG,Belo Horizonte,tx,-19.97,-43.93,47.9809,,,,3,br-mcom,2026-12-28
+br-te8x8,,,,98300,ZYN296,27218,BR-MG,Cambuquira,tx,-21.92,-45.31,1.59,,,,3,br-mcom,2026-12-28
+br-q32rd,,,,98300,ZYR330,rc2533833,BR-MG,Capinópolis,tx,-18.68,-49.57,0.025,,,,3,br-mcom,2026-12-28
+br-9q6n2,,,,98300,ZYE348,62563,BR-MG,Patos de Minas,tx,-18.57,-46.5,9.0778,,,,3,br-mcom,2026-12-28
+br-1t59d,,,,98300,ZYX532,27801,BR-MG,Pedra Azul,tx,-16.02,-41.28,6.0933,,,,3,br-mcom,2026-12-28
+br-vs4bj,,,,98300,ZYV464,62603,BR-MG,Tupaciguara,tx,-18.61,-48.7,4.1283,,,,3,br-mcom,2026-12-28
+br-q3jsk,,,,98500,ZYT464,rc46582,BR-MG,Bueno Brandão,tx,-22.43,-46.36,0.025,,,,3,br-mcom,2026-12-28
+br-stwwb,,,,98500,ZYR366,27221,BR-MG,Campestre,tx,-21.71,-46.23,1.7378,,,,3,br-mcom,2026-12-28
+br-5b5cq,,,,98500,,27236,BR-MG,Canápolis,tx,-18.73,-49.2,0.6479,,,,3,br-mcom,2026-12-28
+br-dx154,,,,98500,ZYC807,27371,BR-MG,Diamantina,tx,-18.21,-43.6,1.3077,,,,3,br-mcom,2026-12-28
+br-jxm4j,,,,98500,ZYT534,27446,BR-MG,Frutal,tx,-20.02,-48.91,0.0621,,,,3,br-mcom,2026-12-28
+br-x7s1r,,,,98500,ZYE352,72042,BR-MG,Inhapim,,,,13.1344,,,,3,br-mcom,2026-12-28
+br-e57av,,,,98500,ZYX473,27976,BR-MG,São Gotardo,tx,-19.32,-46.04,0.12,,,,3,br-mcom,2026-12-28
+br-nnrjr,,,,98700,ZYR355,rc2553178,BR-MG,Alfredo Vasconcelos,tx,-21.15,-43.77,0.025,,,,3,br-mcom,2026-12-28
+br-drty9,,,,98700,ZYX309,rc48602,BR-MG,Antônio Dias,tx,-19.66,-42.86,0.025,,,,3,br-mcom,2026-12-28
+br-0vahe,,,,98700,ZYL610,rc46550,BR-MG,Araújos,tx,-19.95,-45.16,0.025,,,,3,br-mcom,2026-12-28
+br-4pf1e,,,,98700,ZYN184,rc3444204,BR-MG,Barbacena,tx,-21.22,-43.76,0.025,,,,3,br-mcom,2026-12-28
+br-10fbw,,,,98700,ZYT422,rc46557,BR-MG,Barroso,tx,-21.19,-43.97,0.025,,,,3,br-mcom,2026-12-28
+br-vn0y2,,,,98700,ZYX508,rc1747448,BR-MG,Barroso,tx,-21.19,-43.93,0.025,,,,3,br-mcom,2026-12-28
+br-dcawc,,,,98700,ZYR311,rc2460514,BR-MG,Belo Vale,tx,-20.41,-44.03,0.025,,,,3,br-mcom,2026-12-28
+br-2qhek,,,,98700,ZYL595,rc46577,BR-MG,Bom Jesus do Galho,tx,-19.83,-42.32,0.025,,,,3,br-mcom,2026-12-28
+br-vvb45,,,,98700,ZYX314,rc48607,BR-MG,Borda da Mata,tx,-22.28,-46.16,0.025,,,,3,br-mcom,2026-12-28
+br-xe2py,,,,98700,ZYN429,rc3671769,BR-MG,Borda da Mata,tx,-22.32,-46.06,0.025,,,,3,br-mcom,2026-12-28
+br-dqmqe,,,,98700,ZYX594,rc1958231,BR-MG,Buritizeiro,tx,-17.36,-44.96,0.025,,,,3,br-mcom,2026-12-28
+br-53jys,,,,98700,ZYX471,rc1625200,BR-MG,Carandaí,tx,-20.96,-43.8,0.025,,,,3,br-mcom,2026-12-28
+br-03q1d,,,,98700,ZYV442,27267,BR-MG,Carmo da Cachoeira,tx,-21.45,-45.25,15.0882,,,,3,br-mcom,2026-12-28
+br-9tstz,,,,98700,ZYL636,rc46603,BR-MG,Carmo da Mata,tx,-20.56,-44.87,0.025,,,,3,br-mcom,2026-12-28
+br-kmedc,,,,98700,ZYC891,rc46605,BR-MG,Carmo do Cajuru,tx,-20.19,-44.77,0.025,,,,3,br-mcom,2026-12-28
+br-0tnks,,,,98700,ZYX581,rc1891071,BR-MG,Catas Altas da Noruega,tx,-20.69,-43.5,0.025,,,,3,br-mcom,2026-12-28
+br-wb8bp,,,,98700,ZYX261,rc46615,BR-MG,Cláudio,tx,-20.44,-44.77,0.025,,,,3,br-mcom,2026-12-28
+br-8v5ca,,,,98700,ZYC796,27313,BR-MG,Conceição do Mato Dentro,tx,-19.04,-43.41,15.2757,,,,3,br-mcom,2026-12-28
+br-r9kme,,,,98700,ZYX455,rc1608521,BR-MG,Conceição do Pará,tx,-19.75,-44.9,0.025,,,,3,br-mcom,2026-12-28
+br-q0wbf,,,,98700,ZYX323,rc48615,BR-MG,Congonhal,tx,-22.13,-46.04,0.025,,,,3,br-mcom,2026-12-28
+br-982dq,,,,98700,ZYT445,rc46619,BR-MG,Congonhas,tx,-20.5,-43.86,0.025,,,,3,br-mcom,2026-12-28
+br-8pt5x,,,,98700,ZYR354,rc2546044,BR-MG,Conselheiro Lafaiete,tx,-20.68,-43.77,0.025,,,,3,br-mcom,2026-12-28
+br-gkdqz,,,,98700,ZYT489,rc46620,BR-MG,Conselheiro Lafaiete,tx,-20.66,-43.8,0.025,,,,3,br-mcom,2026-12-28
+br-zb9kn,,,,98700,ZYV455,rc2983969,BR-MG,Coronel Fabriciano,tx,-19.52,-42.62,0.025,,,,3,br-mcom,2026-12-28
+br-9xg38,,,,98700,ZYC892,rc46628,BR-MG,Coronel Xavier Chaves,tx,-21.02,-44.22,0.025,,,,3,br-mcom,2026-12-28
+br-8f0wn,,,,98700,ZYX325,rc48617,BR-MG,Cristiano Otoni,tx,-20.83,-43.81,0.025,,,,3,br-mcom,2026-12-28
+br-apf2z,,,,98700,ZYX577,rc1891259,BR-MG,Dionísio,tx,-19.86,-42.77,0.025,,,,3,br-mcom,2026-12-28
+br-75g8e,,,,98700,ZYR349,rc2541882,BR-MG,Divinópolis,tx,-20.16,-44.85,0.025,,,,3,br-mcom,2026-12-28
+br-dq7e2,,,,98700,ZYL612,rc46642,BR-MG,Divinópolis,tx,-20.14,-44.88,0.025,,,,3,br-mcom,2026-12-28
+br-sr79k,,,,98700,ZYR323,rc2517562,BR-MG,Divinópolis,tx,-20.11,-44.97,0.025,,,,3,br-mcom,2026-12-28
+br-qam1h,,,,98700,ZYX267,rc46648,BR-MG,Engenheiro Caldas,tx,-19.2,-42.05,0.025,,,,3,br-mcom,2026-12-28
+br-j337d,,,,98700,ZYL596,rc46649,BR-MG,Entre Folhas,tx,-19.62,-42.23,0.025,,,,3,br-mcom,2026-12-28
+br-srtkc,,,,98700,ZYX456,rc1608581,BR-MG,Entre Rios de Minas,tx,-20.67,-44.07,0.025,,,,3,br-mcom,2026-12-28
+br-4anes,,,,98700,ZYX328,rc48620,BR-MG,Guarará,tx,-21.73,-43.04,0.025,,,,3,br-mcom,2026-12-28
+br-wf9ae,,,,98700,ZYX330,rc48622,BR-MG,Inconfidentes,tx,-22.32,-46.33,0.025,,,,3,br-mcom,2026-12-28
+br-405q8,,,,98700,ZYN275,rc3403450,BR-MG,Ipatinga,tx,-19.51,-42.55,0.025,,,,3,br-mcom,2026-12-28
+br-eynm7,,,,98700,ZYX406,rc1373693,BR-MG,Ipatinga,tx,-19.48,-42.59,0.025,,,,3,br-mcom,2026-12-28
+br-f485q,,,,98700,ZYX466,rc1617532,BR-MG,Ipatinga,tx,-19.45,-42.55,0.025,,,,3,br-mcom,2026-12-28
+br-99twy,,,,98700,ZYL580,rc46686,BR-MG,Ipuiúna,tx,-22.11,-46.16,0.025,,,,3,br-mcom,2026-12-28
+br-54wbp,,,,98700,ZYN273,27519,BR-MG,Itabirito,tx,-20.25,-43.8,19.6476,,,,3,br-mcom,2026-12-28
+br-byebb,,,,98700,ZYC752,27525,BR-MG,Itajubá,tx,-22.42,-45.44,6.471,,,,3,br-mcom,2026-12-28
+br-4fg2m,,,,98700,ZYL617,rc46695,BR-MG,Itapecerica,tx,-20.45,-45.15,0.025,,,,3,br-mcom,2026-12-28
+br-jbqq9,,,,98700,ZYX469,rc1608955,BR-MG,Itapeva,tx,-22.77,-46.23,0.025,,,,3,br-mcom,2026-12-28
+br-83gec,,,,98700,ZYR322,rc2516800,BR-MG,Jeceaba,tx,-20.54,-43.98,0.025,,,,3,br-mcom,2026-12-28
+br-fp8qm,,,,98700,ZYX280,rc46719,BR-MG,Lagoa Dourada,tx,-20.92,-44.07,0.025,,,,3,br-mcom,2026-12-28
+br-wg827,,,,98700,ZYX544,rc1816767,BR-MG,Lamim,tx,-20.79,-43.47,0.025,,,,3,br-mcom,2026-12-28
+br-n7jat,,,,98700,ZYX341,rc48628,BR-MG,Leandro Ferreira,tx,-19.72,-45.02,0.025,,,,3,br-mcom,2026-12-28
+br-t4hn3,,,,98700,ZYR327,rc2516968,BR-MG,Marliéria,tx,-19.71,-42.73,0.025,,,,3,br-mcom,2026-12-28
+br-75dyy,,,,98700,ZYC794,27718,BR-MG,Muriaé,tx,-21.2,-42.4,,,,,3,br-mcom,2026-12-28
+br-mhevz,,,,98700,ZYL641,rc46759,BR-MG,Nova Serrana,tx,-19.88,-44.98,0.025,,,,3,br-mcom,2026-12-28
+br-3j36m,,,,98700,ZYX383,rc1290796,BR-MG,Ouro Branco,tx,-20.53,-43.7,0.025,,,,3,br-mcom,2026-12-28
+br-39md7,,,,98700,ZYX296,rc48638,BR-MG,Perdigão,tx,-19.95,-45.08,0.025,,,,3,br-mcom,2026-12-28
+br-74epf,,,,98700,ZYX536,rc1816606,BR-MG,Pingo-d'Água,tx,-19.73,-42.41,0.025,,,,3,br-mcom,2026-12-28
+br-j8z75,,,,98700,ZYT450,rc46796,BR-MG,Prados,tx,-21.05,-44.08,0.025,,,,3,br-mcom,2026-12-28
+br-0xsxt,,,,98700,ZYT452,rc46804,BR-MG,Ressaquinha,tx,-21.06,-43.78,0.025,,,,3,br-mcom,2026-12-28
+br-y7cr8,,,,98700,ZYX563,rc1858560,BR-MG,Rio Espera,tx,-20.86,-43.48,0.025,,,,3,br-mcom,2026-12-28
+br-fwv6y,,,,98700,ZYL576,rc46817,BR-MG,Santa Bárbara do Tugúrio,tx,-21.25,-43.56,0.025,,,,3,br-mcom,2026-12-28
+br-9jzxq,,,,98700,ZYX301,rc48643,BR-MG,Santo Antônio do Monte,tx,-20.09,-45.3,0.025,,,,3,br-mcom,2026-12-28
+br-msqph,,,,98700,ZYL563,rc46827,BR-MG,Santos Dumont,tx,-21.46,-43.55,0.025,,,,3,br-mcom,2026-12-28
+br-hb5pw,,,,98700,ZYX303,rc48645,BR-MG,Sapucaí-Mirim,tx,-22.75,-45.74,0.025,,,,3,br-mcom,2026-12-28
+br-gye4y,,,,98700,ZYX597,rc1964774,BR-MG,Senador José Bento,tx,-22.15,-46.17,0.025,,,,3,br-mcom,2026-12-28
+br-m431f,,,,98700,ZYL529,rc46850,BR-MG,Senhora dos Remédios,tx,-21.03,-43.58,0.025,,,,3,br-mcom,2026-12-28
+br-7r2q6,,,,98700,ZYL633,rc46858,BR-MG,Soledade de Minas,tx,-22.06,-45.04,0.025,,,,3,br-mcom,2026-12-28
+br-5y9tp,,,,98700,ZYT473,rc46828,BR-MG,São Brás do Suaçuí,tx,-20.62,-43.9,0.025,,,,3,br-mcom,2026-12-28
+br-f7n3h,,,,98700,ZYL583,rc46831,BR-MG,São Gonçalo do Pará,tx,-19.99,-44.85,0.025,,,,3,br-mcom,2026-12-28
+br-kazpz,,,,98700,ZYL581,rc46838,BR-MG,São João del Rei,tx,-21.13,-44.27,0.025,,,,3,br-mcom,2026-12-28
+br-pshab,,,,98700,ZYX421,rc1431371,BR-MG,São João del Rei,tx,-21.11,-44.22,0.025,,,,3,br-mcom,2026-12-28
+br-ga7bm,,,,98700,ZYN144,rc3631559,BR-MG,São Sebastião do Oeste,tx,-20.28,-45,0.025,,,,3,br-mcom,2026-12-28
+br-dd7v1,,,,98700,ZYX497,rc1701139,BR-MG,Timóteo,tx,-19.54,-42.67,0.025,,,,3,br-mcom,2026-12-28
+br-gvta6,,,,98700,ZYX520,rc1772429,BR-MG,Timóteo,tx,-19.58,-42.64,0.025,,,,3,br-mcom,2026-12-28
+br-3j76m,,,,98700,ZYR378,rc2743968,BR-MG,Tocos do Moji,tx,-22.37,-46.08,0.025,,,,3,br-mcom,2026-12-28
+br-ncj58,,,,98700,ZYC714,28098,BR-MG,Uberlândia,tx,-18.87,-48.27,7.7978,,,,3,br-mcom,2026-12-28
+br-975d0,,,,98700,ZYC878,rc46873,BR-MG,Vargem Alegre,tx,-19.6,-42.3,0.025,,,,3,br-mcom,2026-12-28
+br-zb134,,,,98900,ZYT507,27177,BR-MG,Bom Despacho,tx,-19.79,-45.23,0.8034,,,,3,br-mcom,2026-12-28
+br-42jqy,,,,98900,ZYC785,27216,BR-MG,Cambuí,tx,-22.59,-46.18,0.945,,,,3,br-mcom,2026-12-28
+br-ey0ck,,,,98900,ZYC804,27225,BR-MG,Campo Belo,tx,-20.9,-45.28,1.7381,,,,3,br-mcom,2026-12-28
+br-rd6z2,,,,98900,ZYE972,27409,BR-MG,Espera Feliz,tx,-20.65,-41.91,0.0124,,,,3,br-mcom,2026-12-28
+br-444s7,,,,98900,ZYN221,62595,BR-MG,Guanhães,tx,-18.77,-42.93,0.969,,,,3,br-mcom,2026-12-28
+br-a8aw5,,,,98900,ZYN102,62611,BR-MG,Ituiutaba,tx,-18.98,-49.46,3.7146,,,,3,br-mcom,2026-12-28
+br-a7xsr,,,,98900,ZYC724,27708,BR-MG,Montes Claros,tx,-16.79,-43.85,27.4789,,,,3,br-mcom,2026-12-28
+br-s4wfg,,,,98900,ZYC746,27794,BR-MG,Patrocínio,tx,-18.92,-47.01,3.8749,,,,3,br-mcom,2026-12-28
+br-ys58b,,,,98900,ZYC711,28061,BR-MG,Teófilo Otoni,tx,-17.86,-41.46,6.8446,,,,3,br-mcom,2026-12-28
+br-jnq0d,,,,99100,ZYN400,27080,BR-MG,Alpercata,tx,-18.97,-41.97,0.4626,,,,3,br-mcom,2026-12-28
+br-8p87j,,,,99100,ZYC820,27165,BR-MG,Betim,tx,-19.97,-43.93,46.5445,,,,3,br-mcom,2026-12-28
+br-yt6ck,,,,99100,ZYT553,27723,BR-MG,Muzambinho,tx,-21.41,-46.52,1.6968,,,,3,br-mcom,2026-12-28
+br-e54cd,,,,99100,ZYT570,27903,BR-MG,Sacramento,tx,-19.77,-47.43,9.7501,,,,3,br-mcom,2026-12-28
+br-w66f8,,,,99300,ZYT496,27055,BR-MG,Abre Campo,tx,-20.3,-42.47,13.6815,,,,3,br-mcom,2026-12-28
+br-q5awf,,,,99300,ZYT516,27270,BR-MG,Carmo do Cajuru,tx,-20.17,-44.79,5.0966,,,,3,br-mcom,2026-12-28
+br-ysarg,,,,99300,ZYT518,27284,BR-MG,Cataguases,tx,-21.39,-42.7,0.2757,,,,3,br-mcom,2026-12-28
+br-fv5y6,,,,99300,ZYX472,27295,BR-MG,Centralina,tx,-18.59,-49.19,1.673,,,,3,br-mcom,2026-12-28
+br-0p4vv,,,,99300,ZYC760,28114,BR-MG,Varginha,tx,-21.5,-45.44,0.313,,,,3,br-mcom,2026-12-28
+br-5enwx,,,,99500,ZYN136,27120,BR-MG,Arcos,tx,-20.28,-45.54,0.2117,,,,3,br-mcom,2026-12-28
+br-ak63p,,,,99500,ZYT520,27325,BR-MG,Conselheiro Lafaiete,tx,-20.67,-43.8,2.2229,,,,3,br-mcom,2026-12-28
+br-7hafm,,,,99500,ZYC736,27339,BR-MG,Coronel Fabriciano,tx,-19.57,-42.68,,,,,3,br-mcom,2026-12-28
+br-qzes7,,,,99500,ZYN234,65854,BR-MG,Muriaé,tx,-21.15,-42.37,6.8485,,,,3,br-mcom,2026-12-28
+br-f1802,,,,99500,ZYN404,74610,BR-MG,Nova Lima,,,,34.2476,,,,3,br-mcom,2026-12-28
+br-ba08d,,,,99500,ZYC695,27841,BR-MG,Poços de Caldas,tx,-21.77,-46.58,,,,,3,br-mcom,2026-12-28
+br-am790,,,,99500,ZYE342,62578,BR-MG,Rio Paranaíba,tx,-19.19,-46.25,0.2351,,,,3,br-mcom,2026-12-28
+br-vjbgz,,,,99500,ZYV457,27933,BR-MG,Santa Vitória,tx,-18.83,-50.15,0.752,,,,3,br-mcom,2026-12-28
+br-9rtfb,,,,99500,ZYN237,65858,BR-MG,Uberaba,tx,-19.75,-47.93,0.6241,,,,3,br-mcom,2026-12-28
+br-srg2q,,,,99500,ZYN332,62623,BR-MG,Várzea da Palma,tx,-17.61,-44.74,7.737,,,,3,br-mcom,2026-12-28
+br-p24v2,,,,99700,ZYN130,27138,BR-MG,Barbacena,tx,-21.22,-43.78,12.8634,,,,3,br-mcom,2026-12-28
+br-167c4,,,,99700,ZYN416,27372,BR-MG,Diamantina,tx,-18.2,-43.57,2.4508,,,,3,br-mcom,2026-12-28
+br-x91w6,,,,99700,ZYT541,27542,BR-MG,Itapecerica,tx,-20.47,-45.13,0.3795,,,,3,br-mcom,2026-12-28
+br-af2th,,,,99700,ZYN274,62543,BR-MG,Mantena,tx,-18.78,-40.99,0.1372,,,,3,br-mcom,2026-12-28
+br-tkt74,,,,99700,ZYC727,27789,BR-MG,Patos de Minas,tx,-18.57,-46.47,1.0889,,,,3,br-mcom,2026-12-28
+br-sa9j6,,,,99900,ZYC832,27106,BR-MG,Araguari,tx,-18.7,-48.19,23.6124,,,,3,br-mcom,2026-12-28
+br-cxnfk,,,,99900,ZYC730,27150,BR-MG,Belo Horizonte,tx,-19.97,-43.93,21.1661,,,,3,br-mcom,2026-12-28
+br-ba7eq,,,,99900,ZYT549,27688,BR-MG,Miraí,tx,-19.56,-44.05,3.5069,,,,3,br-mcom,2026-12-28
+br-95xwh,,,,99900,ZYC761,28077,BR-MG,Três Pontas,tx,-21.41,-45.49,16.1139,,,,3,br-mcom,2026-12-28
+br-az8hg,,,,100100,ZYV460,27185,BR-MG,Bom Sucesso,tx,-21.03,-44.77,1.31,,,,3,br-mcom,2026-12-28
+br-nd9ct,,,,100100,ZYC834,27194,BR-MG,Brasópolis,tx,-22.47,-45.61,0.3429,,,,3,br-mcom,2026-12-28
+br-ppcw1,,,,100100,ZYC823,27231,BR-MG,Campos Altos,tx,-19.69,-46.18,26.7094,,,,3,br-mcom,2026-12-28
+br-agsgt,,,,100100,ZYC705,27460,BR-MG,Governador Valadares,tx,-18.85,-41.91,7.2405,,,,3,br-mcom,2026-12-28
+br-wf1qw,,,,100100,ZYR298,65853,BR-MG,Jacutinga,tx,-22.27,-46.6,13.5341,,,,3,br-mcom,2026-12-28
+br-n6p21,,,,100100,ZYC702,27600,BR-MG,Juiz de Fora,tx,-21.77,-43.38,13.8315,,,,3,br-mcom,2026-12-28
+br-v79qj,,,,100300,ZYN145,62550,BR-MG,Campanha,tx,-21.84,-45.4,6.3304,,,,3,br-mcom,2026-12-28
+br-bs5hh,,,,100300,ZYE343,68100,BR-MG,Coromandel,,,,15.3713,,,,3,br-mcom,2026-12-28
+br-81ez0,,,,100300,ZYC789,27375,BR-MG,Dionísio,tx,-19.78,-42.85,1.8196,,,,3,br-mcom,2026-12-28
+br-8763t,,,,100300,ZYT543,27556,BR-MG,Ituiutaba,tx,-18.98,-49.51,0.2498,,,,3,br-mcom,2026-12-28
+br-5bb2a,,,,100300,ZYC859,27709,BR-MG,Montes Claros,tx,-16.79,-43.85,10.2864,,,,3,br-mcom,2026-12-28
+br-fz9sr,,,,100300,ZYN239,65587,BR-MG,Pará de Minas,tx,-19.87,-44.62,8.0264,,,,3,br-mcom,2026-12-28
+br-57qw4,,,,100300,ZYN111,27823,BR-MG,Piedade dos Gerais,tx,-20.47,-44.23,0.1314,,,,3,br-mcom,2026-12-28
+br-g7ngg,,,,100300,ZYX504,27835,BR-MG,Piumhi,tx,-20.44,-45.9,15.4533,,,,3,br-mcom,2026-12-28
+br-am7k9,,,,100300,ZYN311,62580,BR-MG,Sacramento,tx,-19.86,-47.45,4.7843,,,,3,br-mcom,2026-12-28
+br-4ht2b,,,,100500,ZYN118,27094,BR-MG,Andradas,,,,0.6503,,,,3,br-mcom,2026-12-28
+br-80d0y,,,,100500,ZYN181,27126,BR-MG,Astolfo Dutra,tx,-21.32,-42.86,1.5601,,,,3,br-mcom,2026-12-28
+br-gpwhc,,,,100500,ZYT523,27334,BR-MG,Corinto,tx,-18.32,-44.47,2.9864,,,,3,br-mcom,2026-12-28
+br-61hew,,,,100500,ZYC781,27385,BR-MG,Divinópolis,tx,-20.18,-44.92,16.2464,,,,3,br-mcom,2026-12-28
+br-vb9vh,,,,100500,ZYN195,53931,BR-MG,Resplendor,tx,-19.33,-41.26,0.07,,,,3,br-mcom,2026-12-28
+br-g2ne4,,,,100500,ZYE957,57965,BR-MG,Santa Luzia,tx,-19.75,-43.9,27.2207,,,,3,br-mcom,2026-12-28
+br-zrf46,,,,100700,ZYC846,27215,BR-MG,Cambuí,tx,-22.69,-45.96,26.9528,,,,3,br-mcom,2026-12-28
+br-qnyv1,,,,100700,ZYC845,27274,BR-MG,Carmo do Rio Claro,tx,-20.99,-46.1,2.3236,,,,3,br-mcom,2026-12-28
+br-pxrz0,,,,100700,ZYC700,28099,BR-MG,Uberlândia,tx,-18.89,-48.26,16.3569,,,,3,br-mcom,2026-12-28
+br-dvscq,,,,100900,ZYE973,68098,BR-MG,Além Paraíba,,,,0.5225,,,,3,br-mcom,2026-12-28
+br-dyv8f,,,,100900,ZYC713,27115,BR-MG,Araxá,tx,-19.61,-46.95,30.0642,,,,3,br-mcom,2026-12-28
+br-t3673,,,,100900,ZYC696,27151,BR-MG,Belo Horizonte,tx,-19.97,-43.9,13.3587,,,,3,br-mcom,2026-12-28
+br-30ppw,,,,100900,ZYT531,27403,BR-MG,Elói Mendes,tx,-21.6,-45.55,12.9598,,,,3,br-mcom,2026-12-28
+br-dd5sc,,,,100900,ZYT544,27560,BR-MG,Iturama,tx,-19.74,-50.18,25.4346,,,,3,br-mcom,2026-12-28
+br-zxbn2,,,,100900,ZYN317,62530,BR-MG,Januária,tx,-15.48,-44.36,8.8063,,,,3,br-mcom,2026-12-28
+br-c5fbb,,,,100900,ZYN224,62570,BR-MG,Pirapora,tx,-17.34,-44.93,0.6223,,,,3,br-mcom,2026-12-28
+br-bnda2,,,,100900,ZYC780,28062,BR-MG,Teófilo Otoni,tx,-17.85,-41.5,8.6883,,,,3,br-mcom,2026-12-28
+br-4bt5q,,,,101100,ZYN280,62547,BR-MG,Monte Alegre de Minas,tx,-18.87,-48.88,1.5201,,,,3,br-mcom,2026-12-28
+br-p4vsh,,,,101100,ZYT551,27710,BR-MG,Montes Claros,tx,-16.78,-43.87,0.979,,,,3,br-mcom,2026-12-28
+br-adzy0,,,,101100,ZYN299,62554,BR-MG,Oliveira,tx,-20.7,-44.83,7.1236,,,,3,br-mcom,2026-12-28
+br-5y1ka,,,,101100,ZYC816,27790,BR-MG,Patos de Minas,tx,-18.57,-46.48,3.0835,,,,3,br-mcom,2026-12-28
+br-cj2m4,,,,101100,ZYC754,27858,BR-MG,Pouso Alegre,tx,-22.22,-45.98,2.58,,,,3,br-mcom,2026-12-28
+br-zkwda,,,,101100,ZYE961,28136,BR-MG,Visconde do Rio Branco,tx,-21.02,-42.83,2.4844,,,,3,br-mcom,2026-12-28
+br-cay78,,,,101300,ZYE978,54465,BR-MG,Alfenas,tx,-21.43,-45.95,0.1926,,,,3,br-mcom,2026-12-28
+br-td4p3,,,,101300,ZYN295,65583,BR-MG,Conselheiro Lafaiete,tx,-20.66,-43.78,0.1057,,,,3,br-mcom,2026-12-28
+br-anpp6,,,,101300,ZYN342,27328,BR-MG,Conselheiro Pena,tx,-19.17,-41.47,2.6817,,,,3,br-mcom,2026-12-28
+br-mj4r8,,,,101300,ZYT525,27354,BR-MG,Crucilândia,tx,-20.38,-44.33,0.255,,,,3,br-mcom,2026-12-28
+br-07b0k,,,,101300,ZYT535,27467,BR-MG,Guanhães,tx,-18.78,-42.95,0.21,,,,3,br-mcom,2026-12-28
+br-q9f1w,,,,101300,ZYC863,27557,BR-MG,Ituiutaba,tx,-18.76,-49.54,11.0414,,,,3,br-mcom,2026-12-28
+br-83nxq,,,,101300,ZYR293,27960,BR-MG,São Domingos do Prata,tx,-19.86,-42.97,0.066,,,,3,br-mcom,2026-12-28
+br-2eghh,,,,101500,ZYT506,27175,BR-MG,Bocaiúva,tx,-17.05,-43.82,2.2,,,,3,br-mcom,2026-12-28
+br-vzf1f,,,,101500,ZYC815,27226,BR-MG,Campo Belo,tx,-20.9,-45.29,,,,,3,br-mcom,2026-12-28
+br-ea9ke,,,,101500,ZYE986,27616,BR-MG,Lagoa Grande,tx,-17.84,-46.51,0.1286,,,,3,br-mcom,2026-12-28
+br-pcmtb,,,,101500,ZYN428,27848,BR-MG,Ponte Nova,tx,-20.42,-42.92,0.0463,,,,3,br-mcom,2026-12-28
+br-kg2x7,,,,101500,ZYT569,27890,BR-MG,Rio Paranaíba,tx,-19.2,-46.23,0.2649,,,,3,br-mcom,2026-12-28
+br-a6342,,,,101500,ZYT573,27942,BR-MG,Santana do Paraíso,tx,-19.45,-42.54,3.4904,,,,3,br-mcom,2026-12-28
+br-phv86,,,,101500,ZYN171,74139,BR-MG,Uberlândia,,,,6.3122,,,,3,br-mcom,2026-12-28
+br-v8p4v,,,,101700,ZYC747,27139,BR-MG,Barbacena,tx,-21.21,-43.76,17.2504,,,,3,br-mcom,2026-12-28
+br-bdrcy,,,,101700,ZYC773,27211,BR-MG,Caldas,tx,-21.93,-46.41,,,,,3,br-mcom,2026-12-28
+br-4emh4,,,,101700,ZYT559,27774,BR-MG,Pará de Minas,tx,-19.86,-44.61,0.8821,,,,3,br-mcom,2026-12-28
+br-bv2pe,,,,101700,ZYV463,62615,BR-MG,Uberaba,tx,-19.75,-47.94,2.0329,,,,3,br-mcom,2026-12-28
+br-ejqkh,,,,101900,ZYE341,62577,BR-MG,Carmo do Paranaíba,tx,-18.99,-46.32,0.6286,,,,3,br-mcom,2026-12-28
+br-gfsvf,,,,101900,ZYC756,27285,BR-MG,Cataguases,tx,-21.39,-42.7,1.2777,,,,3,br-mcom,2026-12-28
+br-vz04r,,,,101900,,62583,BR-MG,Corinto,tx,-18.37,-44.45,0.3747,,,,3,br-mcom,2026-12-28
+br-2afgh,,,,101900,ZYN290,27931,BR-MG,Santa Rita do Sapucaí,tx,-22.25,-45.7,0.6491,,,,3,br-mcom,2026-12-28
+br-jhxhv,,,,101900,ZYC691,28100,BR-MG,Uberlândia,tx,-18.89,-48.26,17.715,,,,3,br-mcom,2026-12-28
+br-mn4s9,,,,102100,ZYC690,27152,BR-MG,Belo Horizonte,tx,-19.97,-43.93,62.5501,,,,3,br-mcom,2026-12-28
+br-wgpcv,,,,102300,ZYE339,27376,BR-MG,Divinésia,tx,-20.99,-43,0.3263,,,,3,br-mcom,2026-12-28
+br-vs3vc,,,,102300,ZYN230,63461,BR-MG,Divinópolis,tx,-20.15,-44.86,6.8355,,,,3,br-mcom,2026-12-28
+br-vj5t4,,,,102300,ZYC737,27509,BR-MG,Ipatinga,tx,-19.5,-42.58,4.6831,,,,3,br-mcom,2026-12-28
+br-ccm90,,,,102300,ZYR365,27601,BR-MG,Juiz de Fora,tx,-21.76,-43.35,7.9362,,,,3,br-mcom,2026-12-28
+br-57170,,,,102300,ZYC776,28115,BR-MG,Varginha,tx,-21.57,-45.45,,,,,3,br-mcom,2026-12-28
+br-abkaa,,,,102500,ZYE988,27197,BR-MG,Bueno Brandão,tx,-22.44,-46.35,1.654,,,,3,br-mcom,2026-12-28
+br-rhwp4,,,,102500,ZYC853,27431,BR-MG,Formiga,tx,-20.5,-45.37,13.328,,,,3,br-mcom,2026-12-28
+br-d7xsz,,,,102500,ZYN157,68104,BR-MG,Monte Santo de Minas,,,,0.0328,,,,3,br-mcom,2026-12-28
+br-4f0ej,,,,102500,ZYV451,27757,BR-MG,Ouro Branco,tx,-20.49,-43.71,146.9569,,,,3,br-mcom,2026-12-28
+br-s6y0h,,,,102500,ZYN432,27842,BR-MG,Poços de Caldas,tx,-21.79,-46.56,0.0102,,,,3,br-mcom,2026-12-28
+br-1tz08,,,,102500,ZYN314,28042,BR-MG,Serro,tx,-18.6,-43.38,1.1224,,,,3,br-mcom,2026-12-28
+br-8m9vz,,,,102500,ZYE346,62617,BR-MG,Uberlândia,tx,-18.91,-48.27,2.147,,,,3,br-mcom,2026-12-28
+br-7jgps,,,,102700,ZYC864,27084,BR-MG,Alterosa,tx,-21.24,-46.15,4.7275,,,,3,br-mcom,2026-12-28
+br-7vxgd,,,,102700,ZYC791,27073,BR-MG,Além Paraíba,tx,-21.89,-42.66,9.843,,,,3,br-mcom,2026-12-28
+br-7r4k4,,,,102700,ZYC775,27461,BR-MG,Governador Valadares,tx,-18.89,-41.91,0.5417,,,,3,br-mcom,2026-12-28
+br-pq7d1,,,,102700,ZYR368,27550,BR-MG,Itaúna,tx,-20.05,-44.58,0.3508,,,,3,br-mcom,2026-12-28
+br-pz0ne,,,,102700,ZYC838,27831,BR-MG,Pirapora,tx,-17.34,-44.94,5.1966,,,,3,br-mcom,2026-12-28
+br-cjnkp,,,,102900,ZYX431,27153,BR-MG,Belo Horizonte,tx,-19.97,-43.93,13.6243,,,,3,br-mcom,2026-12-28
+br-ephbr,,,,102900,ZYT528,27377,BR-MG,Divino,tx,-20.61,-42.15,0.6335,,,,3,br-mcom,2026-12-28
+br-w67zd,,,,102900,ZYC817,27448,BR-MG,Frutal,tx,-20.02,-48.91,9.6978,,,,3,br-mcom,2026-12-28
+br-5pr3p,,,,102900,ZYC805,27584,BR-MG,Joaíma,tx,-16.66,-41.02,,,,,3,br-mcom,2026-12-28
+br-dwdvp,,,,102900,ZYN304,62551,BR-MG,Montes Claros,tx,-16.73,-43.86,7.9232,,,,3,br-mcom,2026-12-28
+br-6qt5b,,,,103100,ZYT572,27921,BR-MG,Santa Maria de Itabira,tx,-19.4,-43.13,7.0539,,,,3,br-mcom,2026-12-28
+br-qq369,,,,103100,ZYE359,27992,BR-MG,São João Nepomuceno,tx,-21.55,-42.98,1.2655,,,,3,br-mcom,2026-12-28
+br-92w78,,,,103100,ZYN431,68107,BR-MG,São Sebastião do Paraíso,,,,0.4065,,,,3,br-mcom,2026-12-28
+br-p92p4,,,,103100,ZYC701,28116,BR-MG,Varginha,tx,-21.5,-45.44,13.1135,,,,3,br-mcom,2026-12-28
+br-0ty4m,,,,103300,ZYC856,27131,BR-MG,Bambuí,tx,-20.02,-45.97,8.4818,,,,3,br-mcom,2026-12-28
+br-x1ps1,,,,103300,ZYC831,27472,BR-MG,Guaranésia,tx,-21.29,-46.82,2.913,,,,3,br-mcom,2026-12-28
+br-x9nnc,,,,103300,ZYN127,62612,BR-MG,Ituiutaba,tx,-18.98,-49.46,29.9471,,,,3,br-mcom,2026-12-28
+br-mjc3j,,,,103300,ZYN115,74234,BR-MG,Mateus Leme,,,,75.5144,,,,3,br-mcom,2026-12-28
+br-rfj85,,,,103300,ZYX588,27791,BR-MG,Patos de Minas,tx,-18.57,-46.51,9.303,,,,3,br-mcom,2026-12-28
+br-m21hp,,,,103500,ZYT502,27122,BR-MG,Areado,tx,-21.34,-46.18,4.9982,,,,3,br-mcom,2026-12-28
+br-99wby,,,,103500,ZYR290,27159,BR-MG,Belo Oriente,tx,-19.19,-42.52,16.7765,,,,3,br-mcom,2026-12-28
+br-1ze3c,,,,103500,,27271,BR-MG,Carmo do Cajuru,tx,-20.17,-44.79,0.0271,,,,3,br-mcom,2026-12-28
+br-081m2,,,,103500,ZYC763,27526,BR-MG,Itajubá,tx,-22.45,-45.38,0.8322,,,,3,br-mcom,2026-12-28
+br-z2ggq,,,,103500,ZYE989,63719,BR-MG,Sete Lagoas,tx,-19.45,-44.27,0.2219,,,,3,br-mcom,2026-12-28
+br-6x61q,,,,103500,ZYN312,28084,BR-MG,Ubá,tx,-21.13,-42.94,3.66,,,,3,br-mcom,2026-12-28
+br-r8cg9,,,,103700,ZYR394,27121,BR-MG,Arcos,tx,-20.27,-45.52,1.7242,,,,3,br-mcom,2026-12-28
+br-46bc3,,,,103700,ZYT526,27356,BR-MG,Cruzília,tx,-21.84,-44.79,1.5871,,,,3,br-mcom,2026-12-28
+br-tyn94,,,,103700,ZYN129,27846,BR-MG,Pompéu,tx,-19.22,-44.94,0.251,,,,3,br-mcom,2026-12-28
+br-ktn9r,,,,103700,ZYC835,28093,BR-MG,Uberaba,tx,-19.77,-47.92,2.3332,,,,3,br-mcom,2026-12-28
+br-1ag2h,,,,103700,ZYE983,28119,BR-MG,Várzea da Palma,tx,-17.61,-44.74,0.0628,,,,3,br-mcom,2026-12-28
+br-pvys5,,,,103900,ZYC699,27154,BR-MG,Belo Horizonte,tx,-19.97,-43.93,77.5926,,,,3,br-mcom,2026-12-28
+br-q7w52,,,,103900,ZYN193,27482,BR-MG,Gurinhatã,tx,-19.2,-49.76,4.7275,,,,3,br-mcom,2026-12-28
+br-mdtee,,,,103900,ZYT545,27571,BR-MG,Janaúba,tx,-15.8,-43.27,6.2772,,,,3,br-mcom,2026-12-28
+br-b4ff2,,,,103900,ZYC822,27645,BR-MG,Machado,tx,-21.64,-45.94,1.9631,,,,3,br-mcom,2026-12-28
+br-h12nd,,,,103900,ZYN232,62567,BR-MG,Perdizes,tx,-19.34,-47.3,1.612,,,,3,br-mcom,2026-12-28
+br-2jkbq,,,,103900,ZYN161,28070,BR-MG,Tombos,tx,-20.9,-42.02,0.116,,,,3,br-mcom,2026-12-28
+br-7k2ft,,,,104100,ZYV473,27373,BR-MG,Diamantina,tx,-18.25,-43.6,1.3226,,,,3,br-mcom,2026-12-28
+br-931cw,,,,104100,ZYN236,63462,BR-MG,Divinópolis,tx,-20.15,-44.86,13.1177,,,,3,br-mcom,2026-12-28
+br-ywjn0,,,,104100,ZYE971,68101,BR-MG,Guaranésia,,,,7.1794,,,,3,br-mcom,2026-12-28
+br-1rvxb,,,,104100,ZYN190,62574,BR-MG,Pouso Alegre,tx,-22.23,-45.94,21.3634,,,,3,br-mcom,2026-12-28
+br-kdm75,,,,104100,ZYN241,63469,BR-MG,Ubá,tx,-21.12,-42.94,4.2738,,,,3,br-mcom,2026-12-28
+br-k12mx,,,,104300,ZYC844,27516,BR-MG,Itabira,tx,-19.6,-43.24,11.5937,,,,3,br-mcom,2026-12-28
+br-7n3c2,,,,104300,ZYC795,27631,BR-MG,Leopoldina,tx,-21.54,-42.65,,,,,3,br-mcom,2026-12-28
+br-hrm3n,,,,104300,ZYC739,27836,BR-MG,Piumhi,tx,-20.47,-45.97,16.4703,,,,3,br-mcom,2026-12-28
+br-jn93b,,,,104300,ZYN106,28066,BR-MG,Tiradentes,tx,-21.12,-44.16,1.695,,,,3,br-mcom,2026-12-28
+br-94fh2,,,,104500,ZYX414,27329,BR-MG,Contagem,tx,-19.92,-44.03,27.0914,,,,3,br-mcom,2026-12-28
+br-dsp69,,,,104500,ZYT566,27859,BR-MG,Pouso Alegre,tx,-22.24,-45.9,5.7,,,,3,br-mcom,2026-12-28
+br-s07tb,,,,104700,ZYC778,27078,BR-MG,Almenara,tx,-16.18,-40.7,0.1142,,,,3,br-mcom,2026-12-28
+br-xw6yp,,,,104700,ZYC854,27107,BR-MG,Araguari,tx,-18.65,-48.2,0.6063,,,,3,br-mcom,2026-12-28
+br-tqjn6,,,,104700,ZYC808,27321,BR-MG,Congonhas,tx,-20.46,-43.9,7.1202,,,,3,br-mcom,2026-12-28
+br-tx6r3,,,,104700,ZYC790,28074,BR-MG,Três Marias,tx,-18.25,-45.21,,,,,3,br-mcom,2026-12-28
+br-8vs7r,,,,104900,ZYT404,rc46540,BR-MG,Aiuruoca,tx,-21.98,-44.6,0.025,,,,3,br-mcom,2026-12-28
+br-jxxp8,,,,104900,ZYX386,rc1292442,BR-MG,Alvarenga,tx,-19.42,-41.73,0.025,,,,3,br-mcom,2026-12-28
+br-4tmm5,,,,104900,ZYL637,rc46549,BR-MG,Araporã,tx,-18.43,-49.19,0.025,,,,3,br-mcom,2026-12-28
+br-xg1vf,,,,104900,ZYL572,rc46553,BR-MG,Astolfo Dutra,tx,-21.32,-42.87,0.025,,,,3,br-mcom,2026-12-28
+br-9ncnb,,,,104900,ZYX359,rc1095764,BR-MG,Belo Oriente,tx,-19.32,-42.37,0.025,,,,3,br-mcom,2026-12-28
+br-gmred,,,,104900,ZYL605,rc46567,BR-MG,Belo Oriente,tx,-19.22,-42.48,0.025,,,,3,br-mcom,2026-12-28
+br-h0xts,,,,104900,ZYX312,rc48605,BR-MG,Bias Fortes,tx,-21.61,-43.76,0.025,,,,3,br-mcom,2026-12-28
+br-5wd9n,,,,104900,ZYN276,rc3412054,BR-MG,Boa Esperança,tx,-21.13,-45.58,0.025,,,,3,br-mcom,2026-12-28
+br-c4yag,,,,104900,ZYT423,rc46573,BR-MG,Boa Esperança,tx,-21.1,-45.55,0.025,,,,3,br-mcom,2026-12-28
+br-8p33d,,,,104900,ZYL559,rc46574,BR-MG,Bocaiúva,tx,-17.11,-43.83,0.025,,,,3,br-mcom,2026-12-28
+br-w5qyb,,,,104900,ZYX360,rc1096814,BR-MG,Bom Repouso,tx,-22.47,-46.15,0.025,,,,3,br-mcom,2026-12-28
+br-e7r39,,,,104900,ZYR313,rc2460910,BR-MG,Bonito de Minas,tx,-15.32,-44.76,0.025,,,,3,br-mcom,2026-12-28
+br-m2vgq,,,,104900,ZYN426,rc3671356,BR-MG,Brazópolis,tx,-22.5,-45.58,0.025,,,,3,br-mcom,2026-12-28
+br-zkqzp,,,,104900,ZYR339,rc2538129,BR-MG,Bugre,tx,-19.43,-42.26,0.025,,,,3,br-mcom,2026-12-28
+br-js21z,,,,104900,ZYX558,rc1855024,BR-MG,Cachoeira Dourada,tx,-18.52,-49.5,0.025,,,,3,br-mcom,2026-12-28
+br-ejy9a,,,,104900,ZYL573,rc46585,BR-MG,Cachoeira de Minas,tx,-22.35,-45.78,0.025,,,,3,br-mcom,2026-12-28
+br-0kmpd,,,,104900,ZYX569,rc1874842,BR-MG,Cambuquira,tx,-21.85,-45.3,0.025,,,,3,br-mcom,2026-12-28
+br-pb7dk,,,,104900,ZYL536,rc46587,BR-MG,Campanha,tx,-21.84,-45.41,0.025,,,,3,br-mcom,2026-12-28
+br-dkajk,,,,104900,ZYX408,rc1378812,BR-MG,Campo Belo,tx,-20.9,-45.29,0.025,,,,3,br-mcom,2026-12-28
+br-xx99e,,,,104900,ZYL574,rc46592,BR-MG,Cana Verde,tx,-21.03,-45.17,0.025,,,,3,br-mcom,2026-12-28
+br-g0m4y,,,,104900,ZYL521,rc46601,BR-MG,Careaçu,tx,-22.05,-45.7,0.025,,,,3,br-mcom,2026-12-28
+br-69yn8,,,,104900,ZYX407,rc1372148,BR-MG,Carlos Chagas,tx,-17.7,-40.76,0.025,,,,3,br-mcom,2026-12-28
+br-zvhe5,,,,104900,ZYL588,rc46604,BR-MG,Carmo de Minas,tx,-22.12,-45.13,0.025,,,,3,br-mcom,2026-12-28
+br-9sr4q,,,,104900,ZYX530,rc1786170,BR-MG,Cataguases,tx,-21.33,-42.66,0.025,,,,3,br-mcom,2026-12-28
+br-qnjdd,,,,104900,ZYL585,rc46611,BR-MG,Cataguases,tx,-21.39,-42.69,0.025,,,,3,br-mcom,2026-12-28
+br-qnxhh,,,,104900,ZYL543,rc46612,BR-MG,Caxambu,tx,-21.98,-44.93,0.025,,,,3,br-mcom,2026-12-28
+br-s335s,,,,104900,ZYX599,rc1963891,BR-MG,Central de Minas,tx,-18.81,-41.26,0.025,,,,3,br-mcom,2026-12-28
+br-vrxja,,,,104900,ZYX415,rc1411041,BR-MG,Central de Minas,tx,-18.76,-41.3,0.025,,,,3,br-mcom,2026-12-28
+br-ngx99,,,,104900,ZYX533,rc1798956,BR-MG,Claro dos Poções,tx,-17.08,-44.2,0.025,,,,3,br-mcom,2026-12-28
+br-4284x,,,,104900,ZYL547,rc46616,BR-MG,Coimbra,tx,-20.86,-42.8,0.025,,,,3,br-mcom,2026-12-28
+br-8zdjf,,,,104900,ZYX562,rc1858644,BR-MG,Conceição do Rio Verde,tx,-21.89,-45.1,0.025,,,,3,br-mcom,2026-12-28
+br-z3j0e,,,,104900,ZYX373,rc1232825,BR-MG,Conceição dos Ouros,tx,-22.41,-45.8,0.025,,,,3,br-mcom,2026-12-28
+br-wcx7f,,,,104900,ZYL539,rc46621,BR-MG,Conselheiro Pena,tx,-19.17,-41.47,0.025,,,,3,br-mcom,2026-12-28
+br-jpvx9,,,,104900,ZYT479,rc46626,BR-MG,Cordislândia,tx,-21.79,-45.7,0.025,,,,3,br-mcom,2026-12-28
+br-ymaje,,,,104900,ZYR388,rc2775076,BR-MG,Corinto,tx,-18.37,-44.45,0.025,,,,3,br-mcom,2026-12-28
+br-s22jc,,,,104900,ZYR279,rc1859589,BR-MG,Coroaci,tx,-18.62,-42.28,0.025,,,,3,br-mcom,2026-12-28
+br-kq491,,,,104900,ZYT435,rc46627,BR-MG,Coromandel,tx,-18.47,-47.19,0.025,,,,3,br-mcom,2026-12-28
+br-fbmpy,,,,104900,ZYL518,rc46633,BR-MG,Cristais,tx,-20.87,-45.52,0.025,,,,3,br-mcom,2026-12-28
+br-ch27n,,,,104900,ZYL527,rc46635,BR-MG,Cristina,tx,-22.21,-45.26,0.025,,,,3,br-mcom,2026-12-28
+br-tg98k,,,,104900,ZYX448,rc1596579,BR-MG,Cruzeiro da Fortaleza,tx,-18.95,-46.67,0.025,,,,3,br-mcom,2026-12-28
+br-7aaag,,,,104900,ZYX513,rc1750015,BR-MG,Cruzília,tx,-21.84,-44.79,0.025,,,,3,br-mcom,2026-12-28
+br-2jagg,,,,104900,ZYL611,rc46637,BR-MG,Datas,tx,-18.45,-43.66,0.025,,,,3,br-mcom,2026-12-28
+br-fnfre,,,,104900,ZYX266,rc46641,BR-MG,Divino das Laranjeiras,tx,-18.76,-41.52,0.025,,,,3,br-mcom,2026-12-28
+br-fvpbp,,,,104900,ZYN133,rc3630706,BR-MG,Divinolândia de Minas,tx,-18.8,-42.61,0.025,,,,3,br-mcom,2026-12-28
+br-z1e1y,,,,104900,ZYN138,rc3631515,BR-MG,Dom Cavati,tx,-19.38,-42.11,0.025,,,,3,br-mcom,2026-12-28
+br-7fahy,,,,104900,ZYR396,rc2821071,BR-MG,Dom Viçoso,tx,-22.25,-45.16,0.025,,,,3,br-mcom,2026-12-28
+br-1wy3g,,,,104900,ZYT488,rc46645,BR-MG,Dona Eusébia,tx,-21.32,-42.81,0.025,,,,3,br-mcom,2026-12-28
+br-0g94s,,,,104900,ZYX538,rc1812429,BR-MG,Douradoquara,tx,-18.43,-47.61,0.025,,,,3,br-mcom,2026-12-28
+br-v29e9,,,,104900,ZYX368,rc1124238,BR-MG,Engenheiro Navarro,tx,-17.28,-43.95,0.025,,,,3,br-mcom,2026-12-28
+br-eb5jj,,,,104900,ZYX268,rc46651,BR-MG,Espinosa,tx,-14.9,-42.79,0.025,,,,3,br-mcom,2026-12-28
+br-p2h1y,,,,104900,ZYR373,rc2743962,BR-MG,Estrela do Sul,tx,-18.75,-47.69,0.025,,,,3,br-mcom,2026-12-28
+br-mdgvn,,,,104900,ZYL542,rc46652,BR-MG,Eugenópolis,tx,-21.1,-42.18,0.025,,,,3,br-mcom,2026-12-28
+br-efvj6,,,,104900,ZYT446,rc46654,BR-MG,Felisburgo,tx,-16.64,-40.76,0.025,,,,3,br-mcom,2026-12-28
+br-w4w0p,,,,104900,ZYX390,rc1304559,BR-MG,Felixlândia,tx,-18.75,-44.9,0.025,,,,3,br-mcom,2026-12-28
+br-zx4cg,,,,104900,ZYX546,rc1819301,BR-MG,Felixlândia,tx,-18.72,-44.86,0.025,,,,3,br-mcom,2026-12-28
+br-9bxa4,,,,104900,ZYT436,rc46657,BR-MG,Francisco Dumont,tx,-17.31,-44.24,0.025,,,,3,br-mcom,2026-12-28
+br-8g64y,,,,104900,ZYL537,rc46663,BR-MG,Frutal,tx,-20.05,-48.94,0.025,,,,3,br-mcom,2026-12-28
+br-c1jhs,,,,104900,ZYN187,rc3653297,BR-MG,Frutal,tx,-20.01,-48.93,0.025,,,,3,br-mcom,2026-12-28
+br-k61p6,,,,104900,ZYX434,rc1541808,BR-MG,Frutal,tx,-20.03,-48.9,0.025,,,,3,br-mcom,2026-12-28
+br-6x7j7,,,,104900,ZYX327,rc48619,BR-MG,Galiléia,tx,-19,-41.54,0.025,,,,3,br-mcom,2026-12-28
+br-s879z,,,,104900,ZYL590,rc46664,BR-MG,Glaucilândia,tx,-16.85,-43.7,0.025,,,,3,br-mcom,2026-12-28
+br-sz8w4,,,,104900,ZYT407,rc46667,BR-MG,Gouveia,tx,-18.46,-43.74,0.025,,,,3,br-mcom,2026-12-28
+br-m3ae4,,,,104900,ZYN105,27462,BR-MG,Governador Valadares,tx,-18.85,-41.93,0.041,,,,3,br-mcom,2026-12-28
+br-c0jwv,,,,104900,ZYX271,rc46670,BR-MG,Guaraciama,tx,-17.02,-43.67,0.025,,,,3,br-mcom,2026-12-28
+br-nnref,,,,104900,ZYN141,rc3634073,BR-MG,Guidoval,tx,-21.15,-42.8,0.025,,,,3,br-mcom,2026-12-28
+br-21a4r,,,,104900,ZYL627,rc46674,BR-MG,Guimarânia,tx,-18.84,-46.79,0.025,,,,3,br-mcom,2026-12-28
+br-4dmn6,,,,104900,ZYX362,rc1098517,BR-MG,Heliodora,tx,-22.07,-45.54,0.025,,,,3,br-mcom,2026-12-28
+br-wjm79,,,,104900,ZYL545,rc46676,BR-MG,Iapu,tx,-19.44,-42.22,0.025,,,,3,br-mcom,2026-12-28
+br-zkm4t,,,,104900,ZYR379,rc2744744,BR-MG,Ibiaí,tx,-16.85,-44.91,0.025,,,,3,br-mcom,2026-12-28
+br-z0gt9,,,,104900,ZYL648,rc46682,BR-MG,Indianópolis,tx,-19.04,-47.92,0.025,,,,3,br-mcom,2026-12-28
+br-1cxzj,,,,104900,ZYL614,rc46684,BR-MG,Ipaba,tx,-19.42,-42.42,0.025,,,,3,br-mcom,2026-12-28
+br-dzcwe,,,,104900,ZYX526,rc1785541,BR-MG,Iraí de Minas,tx,-18.99,-47.47,0.025,,,,3,br-mcom,2026-12-28
+br-41d31,,,,104900,ZYX275,rc46688,BR-MG,Itacarambi,tx,-15.09,-44.1,0.025,,,,3,br-mcom,2026-12-28
+br-jtp5k,,,,104900,ZYX539,rc1812532,BR-MG,Itamonte,tx,-22.28,-44.87,0.025,,,,3,br-mcom,2026-12-28
+br-egqgb,,,,104900,ZYX345,rc46692,BR-MG,Itanhandu,tx,-22.3,-44.93,0.025,,,,3,br-mcom,2026-12-28
+br-a0aeq,,,,104900,ZYL500,rc46706,BR-MG,Jampruca,tx,-18.46,-41.81,0.025,,,,3,br-mcom,2026-12-28
+br-t5qqc,,,,104900,ZYL541,rc46708,BR-MG,Januária,tx,-15.48,-44.36,0.025,,,,3,br-mcom,2026-12-28
+br-td036,,,,104900,ZYT456,rc46709,BR-MG,Japonvar,tx,-16,-44.27,0.025,,,,3,br-mcom,2026-12-28
+br-vm2d4,,,,104900,ZYR389,rc2774622,BR-MG,Japonvar,tx,-15.97,-44.38,0.025,,,,3,br-mcom,2026-12-28
+br-769q8,,,,104900,ZYX535,rc1816465,BR-MG,Jequitaí,tx,-17.23,-44.43,0.025,,,,3,br-mcom,2026-12-28
+br-hegc5,,,,104900,ZYT477,rc46710,BR-MG,Joaíma,tx,-16.65,-41.02,0.025,,,,3,br-mcom,2026-12-28
+br-989a0,,,,104900,ZYR331,rc2533801,BR-MG,Juramento,tx,-16.84,-43.59,0.025,,,,3,br-mcom,2026-12-28
+br-swr3z,,,,104900,ZYX335,rc48627,BR-MG,Lambari,tx,-21.98,-45.35,0.025,,,,3,br-mcom,2026-12-28
+br-7g960,,,,104900,ZYX457,rc1608597,BR-MG,Laranjal,tx,-21.36,-42.48,0.025,,,,3,br-mcom,2026-12-28
+br-3tqs1,,,,104900,ZYX381,rc1291244,BR-MG,Leopoldina,tx,-21.53,-42.64,0.025,,,,3,br-mcom,2026-12-28
+br-m38vd,,,,104900,ZYX282,rc46731,BR-MG,Mamonas,tx,-15.05,-42.95,0.025,,,,3,br-mcom,2026-12-28
+br-2exd5,,,,104900,ZYX506,rc1733491,BR-MG,Manhuaçu,tx,-20.26,-42.04,0.025,,,,3,br-mcom,2026-12-28
+br-b5jm0,,,,104900,ZYX505,rc1733632,BR-MG,Manhuaçu,tx,-20.23,-42.17,0.025,,,,3,br-mcom,2026-12-28
+br-hnzb5,,,,104900,ZYX549,rc1819318,BR-MG,Manhuaçu,tx,-20.05,-42.18,0.025,,,,3,br-mcom,2026-12-28
+br-xssja,,,,104900,ZYX557,rc1855196,BR-MG,Manhuaçu,tx,-20.2,-42.18,0.025,,,,3,br-mcom,2026-12-28
+br-7sk7f,,,,104900,ZYT425,rc46733,BR-MG,Manhumirim,tx,-20.36,-41.97,0.025,,,,3,br-mcom,2026-12-28
+br-gqjfd,,,,104900,ZYL630,rc46734,BR-MG,Mar de Espanha,tx,-21.87,-43.01,0.025,,,,3,br-mcom,2026-12-28
+br-2qhtd,,,,104900,ZYT429,rc46735,BR-MG,Maria da Fé,tx,-22.31,-45.38,0.025,,,,3,br-mcom,2026-12-28
+br-yv1y3,,,,104900,ZYX404,rc1367784,BR-MG,Marilac,tx,-18.51,-42.08,0.025,,,,3,br-mcom,2026-12-28
+br-mbxyg,,,,104900,ZYX496,rc1690284,BR-MG,Maripá de Minas,tx,-21.7,-42.96,0.025,,,,3,br-mcom,2026-12-28
+br-40e5a,,,,104900,ZYN413,rc3666582,BR-MG,Marmelópolis,tx,-22.45,-45.17,0.025,,,,3,br-mcom,2026-12-28
+br-j0jk7,,,,104900,ZYX458,rc1608536,BR-MG,Martins Soares,tx,-20.25,-41.88,0.025,,,,3,br-mcom,2026-12-28
+br-cr4rw,,,,104900,ZYN409,rc3664763,BR-MG,Mendes Pimentel,tx,-18.65,-41.41,0.025,,,,3,br-mcom,2026-12-28
+br-n4msf,,,,104900,ZYX285,rc46746,BR-MG,Montalvânia,tx,-14.42,-44.37,0.025,,,,3,br-mcom,2026-12-28
+br-xzaev,,,,104900,ZYX519,rc1765735,BR-MG,Montalvânia,tx,-14.43,-44.48,0.025,,,,3,br-mcom,2026-12-28
+br-ef982,,,,104900,ZYR395,rc2821074,BR-MG,Monte Azul,tx,-15.15,-42.87,0.025,,,,3,br-mcom,2026-12-28
+br-c6r8t,,,,104900,ZYV470,rc3092731,BR-MG,Montes Claros,tx,-16.72,-43.82,0.025,,,,3,br-mcom,2026-12-28
+br-h96kd,,,,104900,ZYL592,rc46750,BR-MG,Montes Claros,tx,-16.76,-43.9,0.025,,,,3,br-mcom,2026-12-28
+br-k33e2,,,,104900,ZYL646,rc46751,BR-MG,Montes Claros,tx,-16.72,-43.86,0.025,,,,3,br-mcom,2026-12-28
+br-h9xjr,,,,104900,ZYR284,rc2356200,BR-MG,Nanuque,tx,-17.85,-40.34,0.025,,,,3,br-mcom,2026-12-28
+br-a9bdz,,,,104900,ZYR332,rc2534972,BR-MG,Naque,tx,-19.22,-42.33,0.025,,,,3,br-mcom,2026-12-28
+br-3w0q6,,,,104900,ZYX515,rc1752881,BR-MG,Natércia,tx,-22.12,-45.51,0.025,,,,3,br-mcom,2026-12-28
+br-40bth,,,,104900,ZYL517,rc46755,BR-MG,Nepomuceno,tx,-21.23,-45.23,0.025,,,,3,br-mcom,2026-12-28
+br-7yk0w,,,,104900,ZYE984,62823,BR-MG,Nova Serrana,tx,-19.87,-44.97,1.2295,,,,3,br-mcom,2026-12-28
+br-zxvs4,,,,104900,ZYX423,rc1453004,BR-MG,Olhos-d'Água,tx,-17.4,-43.56,0.025,,,,3,br-mcom,2026-12-28
+br-01ed4,,,,104900,ZYX481,rc1652359,BR-MG,Paiva,tx,-21.29,-43.42,0.025,,,,3,br-mcom,2026-12-28
+br-7rc4h,,,,104900,ZYR359,rc2566176,BR-MG,Palma,tx,-21.38,-42.31,0.025,,,,3,br-mcom,2026-12-28
+br-465bp,,,,104900,ZYR345,rc2538678,BR-MG,Paraisópolis,tx,-22.55,-45.77,0.025,,,,3,br-mcom,2026-12-28
+br-2mc7k,,,,104900,ZYT439,rc46773,BR-MG,Patrocínio,tx,-18.93,-47,0.025,,,,3,br-mcom,2026-12-28
+br-98tnz,,,,104900,ZYL625,rc46774,BR-MG,Patrocínio,tx,-18.96,-46.99,0.025,,,,3,br-mcom,2026-12-28
+br-9hfsj,,,,104900,ZYX493,rc1679063,BR-MG,Patrocínio,tx,-18.84,-46.84,0.025,,,,3,br-mcom,2026-12-28
+br-hpb4g,,,,104900,ZYR387,rc2775117,BR-MG,Patrocínio,tx,-18.9,-46.93,0.025,,,,3,br-mcom,2026-12-28
+br-pfhwn,,,,104900,ZYX489,rc1668102,BR-MG,Patrocínio,tx,-18.93,-46.96,0.025,,,,3,br-mcom,2026-12-28
+br-s6n3f,,,,104900,ZYN424,rc3670459,BR-MG,Patrocínio do Muriaé,tx,-21.14,-42.28,0.025,,,,3,br-mcom,2026-12-28
+br-wy9a8,,,,104900,ZYT424,rc46775,BR-MG,Patrocínio do Muriaé,tx,-21.15,-42.21,0.025,,,,3,br-mcom,2026-12-28
+br-1pmpe,,,,104900,ZYL600,rc46777,BR-MG,Pedra Azul,tx,-16,-41.27,0.025,,,,3,br-mcom,2026-12-28
+br-j9ybj,,,,104900,ZYL619,rc46778,BR-MG,Pedralva,tx,-22.25,-45.46,0.025,,,,3,br-mcom,2026-12-28
+br-7921j,,,,104900,ZYT586,rc46779,BR-MG,Pedrinópolis,tx,-19.23,-47.47,0.025,,,,3,br-mcom,2026-12-28
+br-s8hrw,,,,104900,ZYX378,rc1252809,BR-MG,Perdizes,tx,-19.34,-47.29,0.025,,,,3,br-mcom,2026-12-28
+br-7zqss,,,,104900,ZYR333,rc2534456,BR-MG,Perdões,tx,-21.1,-45.09,0.025,,,,3,br-mcom,2026-12-28
+br-a54eq,,,,104900,ZYL602,rc46783,BR-MG,Piedade do Rio Grande,tx,-21.47,-44.2,0.025,,,,3,br-mcom,2026-12-28
+br-abc1b,,,,104900,ZYR398,rc2828117,BR-MG,Piedade do Rio Grande,tx,-21.45,-44.24,0.025,,,,3,br-mcom,2026-12-28
+br-56bke,,,,104900,ZYN197,rc3657863,BR-MG,Piranguinho,tx,-22.4,-45.53,0.025,,,,3,br-mcom,2026-12-28
+br-qng7b,,,,104900,ZYT440,rc46786,BR-MG,Pirapetinga,tx,-21.66,-42.34,0.025,,,,3,br-mcom,2026-12-28
+br-vmv63,,,,104900,ZYX541,rc1812565,BR-MG,Pirapora,tx,-17.34,-44.94,0.025,,,,3,br-mcom,2026-12-28
+br-559xy,,,,104900,ZYR328,rc2516717,BR-MG,Planura,tx,-20.14,-48.71,0.025,,,,3,br-mcom,2026-12-28
+br-7tpnf,,,,104900,ZYN423,rc3670379,BR-MG,Planura,tx,-20.15,-48.66,0.025,,,,3,br-mcom,2026-12-28
+br-szg79,,,,104900,ZYT462,rc46795,BR-MG,Pouso Alto,tx,-22.2,-44.98,0.025,,,,3,br-mcom,2026-12-28
+br-q1jzp,,,,104900,ZYL550,rc46801,BR-MG,Recreio,tx,-21.53,-42.47,0.025,,,,3,br-mcom,2026-12-28
+br-1myx5,,,,104900,ZYX430,rc1499986,BR-MG,Reduto,tx,-20.22,-41.98,0.025,,,,3,br-mcom,2026-12-28
+br-sbdjf,,,,104900,ZYR344,rc2539317,BR-MG,Ribeirão Vermelho,tx,-21.19,-45.06,0.025,,,,3,br-mcom,2026-12-28
+br-bewk6,,,,104900,ZYN128,27889,BR-MG,Rio Novo,tx,-21.46,-43.13,0.2171,,,,3,br-mcom,2026-12-28
+br-m77rv,,,,104900,ZYC898,rc46811,BR-MG,Rodeiro,tx,-21.2,-42.87,0.025,,,,3,br-mcom,2026-12-28
+br-t8nyz,,,,104900,ZYR325,rc2517874,BR-MG,Rubim,tx,-16.37,-40.54,0.025,,,,3,br-mcom,2026-12-28
+br-hgqbj,,,,104900,ZYX429,rc1489992,BR-MG,Sabinópolis,tx,-18.66,-43.08,0.025,,,,3,br-mcom,2026-12-28
+br-0pymh,,,,104900,ZYL522,rc46820,BR-MG,Santa Rita do Sapucaí,tx,-22.2,-45.74,0.025,,,,3,br-mcom,2026-12-28
+br-qrgdd,,,,104900,ZYC884,rc46821,BR-MG,Santa Rita do Sapucaí,tx,-22.25,-45.7,0.025,,,,3,br-mcom,2026-12-28
+br-750zc,,,,104900,ZYT409,rc46822,BR-MG,Santa Vitória,tx,-18.85,-50.13,0.025,,,,3,br-mcom,2026-12-28
+br-e0nhc,,,,104900,ZYL558,rc46824,BR-MG,Santana de Cataguases,tx,-21.29,-42.55,0.025,,,,3,br-mcom,2026-12-28
+br-pa44e,,,,104900,ZYX560,rc1855862,BR-MG,Santana do Jacaré,tx,-20.9,-45.13,0.025,,,,3,br-mcom,2026-12-28
+br-vc70r,,,,104900,ZYX470,rc1608698,BR-MG,Santo Antônio do Aventureiro,tx,-21.76,-42.82,0.025,,,,3,br-mcom,2026-12-28
+br-rrdqp,,,,104900,ZYX410,rc1379095,BR-MG,Sardoá,tx,-18.78,-42.36,0.025,,,,3,br-mcom,2026-12-28
+br-pdncd,,,,104900,ZYX568,rc1876304,BR-MG,Senador Amaral,tx,-22.58,-46.17,0.025,,,,3,br-mcom,2026-12-28
+br-cpraz,,,,104900,ZYL654,rc46848,BR-MG,Senador Cortes,tx,-21.8,-42.95,0.025,,,,3,br-mcom,2026-12-28
+br-389e1,,,,104900,ZYT410,rc46852,BR-MG,Serra do Salitre,tx,-19.11,-46.68,0.025,,,,3,br-mcom,2026-12-28
+br-7wf07,,,,104900,ZYX582,rc1891052,BR-MG,Serra dos Aimorés,tx,-17.79,-40.25,0.025,,,,3,br-mcom,2026-12-28
+br-sarfv,,,,104900,ZYT493,rc46854,BR-MG,Serro,tx,-18.61,-43.38,0.025,,,,3,br-mcom,2026-12-28
+br-3m9he,,,,104900,ZYX402,rc1358924,BR-MG,Silvianópolis,tx,-22.03,-45.84,0.025,,,,3,br-mcom,2026-12-28
+br-0p8px,,,,104900,ZYL635,rc46857,BR-MG,Simonésia,tx,-20.12,-42,0.025,,,,3,br-mcom,2026-12-28
+br-2h6x6,,,,104900,ZYX411,rc1379041,BR-MG,Sobrália,tx,-19.23,-42.1,0.025,,,,3,br-mcom,2026-12-28
+br-b8rsp,,,,104900,ZYX579,rc1891412,BR-MG,São Félix de Minas,tx,-18.59,-41.49,0.025,,,,3,br-mcom,2026-12-28
+br-f7w7p,,,,104900,ZYX385,rc1290789,BR-MG,São Geraldo,tx,-20.92,-42.83,0.025,,,,3,br-mcom,2026-12-28
+br-j6g80,,,,104900,ZYT589,rc46830,BR-MG,São Geraldo do Baixio,tx,-18.9,-41.36,0.025,,,,3,br-mcom,2026-12-28
+br-4hnf8,,,,104900,ZYX374,rc1233021,BR-MG,São Gonçalo do Sapucaí,tx,-21.89,-45.6,0.025,,,,3,br-mcom,2026-12-28
+br-mpnqp,,,,104900,ZYL535,rc46834,BR-MG,São Gonçalo do Sapucaí,tx,-21.89,-45.55,0.025,,,,3,br-mcom,2026-12-28
+br-mabeq,,,,104900,ZYT590,rc46835,BR-MG,São Gotardo,tx,-19.33,-46.06,0.025,,,,3,br-mcom,2026-12-28
+br-p75aw,,,,104900,ZYX537,rc1816679,BR-MG,São Gotardo,tx,-19.37,-46.13,0.025,,,,3,br-mcom,2026-12-28
+br-5pg9n,,,,104900,ZYX552,rc1833757,BR-MG,São José do Alegre,tx,-22.33,-45.53,0.025,,,,3,br-mcom,2026-12-28
+br-hwbp4,,,,104900,ZYR317,rc2460487,BR-MG,São José do Divino,tx,-18.48,-41.39,0.025,,,,3,br-mcom,2026-12-28
+br-pknp2,,,,104900,ZYN401,rc3634095,BR-MG,São João do Oriente,tx,-19.34,-42.16,0.025,,,,3,br-mcom,2026-12-28
+br-86jyt,,,,104900,ZYX339,rc46844,BR-MG,São Sebastião da Bela Vista,tx,-22.14,-45.76,0.025,,,,3,br-mcom,2026-12-28
+br-crn68,,,,104900,ZYX461,rc1612468,BR-MG,São Sebastião do Anta,tx,-19.5,-41.98,0.025,,,,3,br-mcom,2026-12-28
+br-5k637,,,,104900,ZYN420,rc3670001,BR-MG,São Thomé das Letras,tx,-21.73,-44.98,0.025,,,,3,br-mcom,2026-12-28
+br-kpss2,,,,104900,ZYT491,rc46860,BR-MG,Tarumirim,tx,-19.28,-42.01,0.025,,,,3,br-mcom,2026-12-28
+br-2avhn,,,,104900,ZYT596,rc46862,BR-MG,Tiradentes,tx,-21.12,-44.18,0.025,,,,3,br-mcom,2026-12-28
+br-mew2k,,,,104900,ZYL623,rc46864,BR-MG,Tocantins,tx,-21.17,-43.03,0.025,,,,3,br-mcom,2026-12-28
+br-xa2t9,,,,104900,ZYX580,rc1891209,BR-MG,Toledo,tx,-22.74,-46.37,0.025,,,,3,br-mcom,2026-12-28
+br-z4mgv,,,,104900,ZYX351,rc1070818,BR-MG,Tombos,tx,-20.91,-42.03,0.025,,,,3,br-mcom,2026-12-28
+br-ph0mx,,,,104900,ZYT459,rc46865,BR-MG,Três Corações,tx,-21.69,-45.26,0.025,,,,3,br-mcom,2026-12-28
+br-z071p,,,,104900,ZYR382,rc2775089,BR-MG,Turvolândia,tx,-21.88,-45.79,0.025,,,,3,br-mcom,2026-12-28
+br-jgtny,,,,104900,ZYL643,rc46867,BR-MG,Ubaporanga,tx,-19.64,-42.1,0.025,,,,3,br-mcom,2026-12-28
+br-9jnq5,,,,104900,ZYC799,28094,BR-MG,Uberaba,tx,-19.74,-47.91,8.4285,,,,3,br-mcom,2026-12-28
+br-gs8hn,,,,104900,ZYN196,rc3658908,BR-MG,Ubá,tx,-21.11,-42.95,0.025,,,,3,br-mcom,2026-12-28
+br-9zd7y,,,,104900,ZYR383,rc2774600,BR-MG,Varzelândia,tx,-15.7,-44.01,0.025,,,,3,br-mcom,2026-12-28
+br-a4ybr,,,,104900,ZYN123,rc3628743,BR-MG,Virgolândia,tx,-18.47,-42.31,0.025,,,,3,br-mcom,2026-12-28
+br-wpvqx,,,,104900,ZYL634,rc46881,BR-MG,Visconde do Rio Branco,tx,-21.02,-42.84,0.025,,,,3,br-mcom,2026-12-28
+br-swmrs,,,,104900,ZYT412,rc46882,BR-MG,Volta Grande,tx,-21.77,-42.54,0.025,,,,3,br-mcom,2026-12-28
+br-7kh10,,,,104900,ZYX576,rc1887580,BR-MG,Várzea da Palma,tx,-17.63,-44.72,0.025,,,,3,br-mcom,2026-12-28
+br-7kpj0,,,,104900,ZYL604,rc46876,BR-MG,Várzea da Palma,tx,-17.6,-44.75,0.025,,,,3,br-mcom,2026-12-28
+br-w2xqs,,,,105100,ZYC704,27155,BR-MG,Belo Horizonte,tx,-19.97,-43.93,66.3651,,,,3,br-mcom,2026-12-28
+br-rxma5,,,,105100,ZYT560,27786,BR-MG,Passos,tx,-20.66,-46.57,5.7,,,,3,br-mcom,2026-12-28
+br-j3sad,,,,105100,ZYX565,49528,BR-MG,Resplendor,tx,-19.32,-41.25,2.5066,,,,3,br-mcom,2026-12-28
+br-8pwye,,,,105100,ZYN158,74160,BR-MG,Visconde do Rio Branco,,,,10.9858,,,,3,br-mcom,2026-12-28
+br-sm4cx,,,,105300,ZYC715,27074,BR-MG,Alfenas,tx,-21.45,-45.9,2.9037,,,,3,br-mcom,2026-12-28
+br-6dtmq,,,,105300,ZYC825,27243,BR-MG,Capelinha,tx,-17.69,-42.52,9.631,,,,3,br-mcom,2026-12-28
+br-4md09,,,,105300,ZYC809,27602,BR-MG,Juiz de Fora,tx,-21.69,-43.36,16.9208,,,,3,br-mcom,2026-12-28
+br-2b7gw,,,,105300,ZYT554,27737,BR-MG,Nova Era,tx,-19.81,-43.08,1.334,,,,3,br-mcom,2026-12-28
+br-hx7hx,,,,105300,ZYC768,27951,BR-MG,Santo Antônio do Monte,tx,-20.07,-45.3,24.2375,,,,3,br-mcom,2026-12-28
+br-gdza9,,,,105500,ZYC766,27477,BR-MG,Guaxupé,tx,-21.27,-46.71,11.1518,,,,3,br-mcom,2026-12-28
+br-j5d75,,,,105500,,27678,BR-MG,Medina,tx,-16.22,-41.48,0.237,,,,3,br-mcom,2026-12-28
+br-7501k,,,,105500,ZYN135,68105,BR-MG,Montes Claros,,,,10.3817,,,,3,br-mcom,2026-12-28
+br-8r0p4,,,,105500,ZYT556,27760,BR-MG,Ouro Preto,tx,-20.38,-43.5,0.7486,,,,3,br-mcom,2026-12-28
+br-b9qrh,,,,105500,ZYC722,27773,BR-MG,Pará de Minas,tx,-19.87,-44.62,11.956,,,,3,br-mcom,2026-12-28
+br-s16jh,,,,105500,ZYT568,27885,BR-MG,Rio Casca,tx,-20.22,-42.63,0.4856,,,,3,br-mcom,2026-12-28
+br-eg2xh,,,,105500,ZYN228,27893,BR-MG,Rio Pomba,tx,-21.27,-43.18,3.29,,,,3,br-mcom,2026-12-28
+br-qp08e,,,,105500,ZYX379,28002,BR-MG,São Lourenço,tx,-22.09,-45.07,0.065,,,,3,br-mcom,2026-12-28
+br-01bed,,,,105500,ZYN298,62618,BR-MG,Uberlândia,tx,-18.91,-48.27,1.0408,,,,3,br-mcom,2026-12-28
+br-g5hr2,,,,105700,ZYC806,27286,BR-MG,Cataguases,tx,-21.39,-42.7,,,,,3,br-mcom,2026-12-28
+br-f3bqz,,,,105700,ZYX500,27563,BR-MG,Jaboticatubas,tx,-19.67,-43.75,12.92,,,,3,br-mcom,2026-12-28
+br-gpzqs,,,,105700,ZYR367,27582,BR-MG,Jequitinhonha,tx,-16.43,-41,16.194,,,,3,br-mcom,2026-12-28
+br-1cc46,,,,105700,ZYC762,27627,BR-MG,Lavras,tx,-21.24,-44.96,0.7665,,,,3,br-mcom,2026-12-28
+br-w5ag3,,,,105700,ZYC862,27655,BR-MG,Manhumirim,tx,-20.36,-41.97,0.95,,,,3,br-mcom,2026-12-28
+br-nkvqv,,,,105900,ZYL523,rc46542,BR-MG,Alpercata,tx,-19,-41.99,0.025,,,,3,br-mcom,2026-12-28
+br-yg257,,,,105900,ZYC882,rc46571,BR-MG,Bicas,tx,-21.72,-43.06,0.025,,,,3,br-mcom,2026-12-28
+br-hdf0f,,,,105900,ZYX318,rc48610,BR-MG,Caldas,tx,-21.92,-46.39,0.025,,,,3,br-mcom,2026-12-28
+br-n16bn,,,,105900,ZYL540,rc46588,BR-MG,Campestre,tx,-21.71,-46.24,0.025,,,,3,br-mcom,2026-12-28
+br-7w7x8,,,,105900,ZYT443,rc46595,BR-MG,Capetinga,tx,-20.62,-47.06,0.025,,,,3,br-mcom,2026-12-28
+br-h649b,,,,105900,ZYR275,rc1970285,BR-MG,Capitão Andrade,tx,-19.08,-41.87,0.025,,,,3,br-mcom,2026-12-28
+br-ya30x,,,,105900,ZYR392,27254,BR-MG,Carandaí,tx,-20.96,-43.8,3.0206,,,,3,br-mcom,2026-12-28
+br-44z0z,,,,105900,ZYT444,rc46614,BR-MG,Claraval,tx,-20.4,-47.28,0.025,,,,3,br-mcom,2026-12-28
+br-22rgb,,,,105900,ZYX324,rc48616,BR-MG,Conquista,tx,-19.94,-47.54,0.025,,,,3,br-mcom,2026-12-28
+br-gtt7v,,,,105900,ZYL607,rc46623,BR-MG,Coqueiral,tx,-21.19,-45.43,0.025,,,,3,br-mcom,2026-12-28
+br-hcvg3,,,,105900,ZYE977,62584,BR-MG,Curvelo,tx,-18.75,-44.41,4.1065,,,,3,br-mcom,2026-12-28
+br-6qq86,,,,105900,ZYT455,rc46610,BR-MG,Cássia,tx,-20.58,-46.92,0.025,,,,3,br-mcom,2026-12-28
+br-pt2rv,,,,105900,ZYT427,rc46638,BR-MG,Delta,tx,-19.99,-47.79,0.025,,,,3,br-mcom,2026-12-28
+br-e8nv2,,,,105900,ZYC871,rc46639,BR-MG,Descoberto,tx,-21.46,-42.96,0.025,,,,3,br-mcom,2026-12-28
+br-xey12,,,,105900,ZYL601,rc46650,BR-MG,Ervália,tx,-20.84,-42.66,0.025,,,,3,br-mcom,2026-12-28
+br-q5nsw,,,,105900,ZYX269,rc46660,BR-MG,Frei Inocêncio,tx,-18.56,-41.91,0.025,,,,3,br-mcom,2026-12-28
+br-40yy8,,,,105900,ZYR272,rc1971549,BR-MG,Goianá,tx,-21.53,-43.2,0.025,,,,3,br-mcom,2026-12-28
+br-1w8sv,,,,105900,ZYX270,rc46666,BR-MG,Gonçalves,tx,-22.66,-45.85,0.025,,,,3,br-mcom,2026-12-28
+br-v0t21,,,,105900,ZYX358,rc1090917,BR-MG,Governador Valadares,tx,-18.64,-42.04,0.025,,,,3,br-mcom,2026-12-28
+br-wqxtd,,,,105900,ZYL599,rc46668,BR-MG,Governador Valadares,tx,-18.86,-41.94,0.025,,,,3,br-mcom,2026-12-28
+br-yrm1b,,,,105900,ZYN283,rc3417928,BR-MG,Governador Valadares,tx,-18.91,-41.94,0.025,,,,3,br-mcom,2026-12-28
+br-djxcg,,,,105900,ZYC903,rc46671,BR-MG,Guarani,tx,-21.35,-43.05,0.025,,,,3,br-mcom,2026-12-28
+br-b001t,,,,105900,ZYR352,rc2541914,BR-MG,Guiricema,tx,-21.01,-42.72,0.025,,,,3,br-mcom,2026-12-28
+br-avsan,,,,105900,ZYR361,rc2566193,BR-MG,Ibiraci,tx,-20.31,-47.11,0.025,,,,3,br-mcom,2026-12-28
+br-wb889,,,,105900,ZYX409,rc1378830,BR-MG,Ibitiúra de Minas,tx,-22.04,-46.44,0.025,,,,3,br-mcom,2026-12-28
+br-qmazh,,,,105900,ZYL618,rc46691,BR-MG,Itamogi,tx,-21.08,-47.05,0.025,,,,3,br-mcom,2026-12-28
+br-347b0,,,,105900,ZYX276,rc46693,BR-MG,Itanhomi,tx,-19.17,-41.86,0.025,,,,3,br-mcom,2026-12-28
+br-8cn52,,,,105900,ZYX442,rc1555602,BR-MG,Itaú de Minas,tx,-20.78,-46.74,0.025,,,,3,br-mcom,2026-12-28
+br-n5x42,,,,105900,ZYL575,rc46697,BR-MG,Itaú de Minas,tx,-20.74,-46.75,0.025,,,,3,br-mcom,2026-12-28
+br-271he,,,,105900,ZYL551,rc46704,BR-MG,Jacutinga,tx,-22.3,-46.62,0.025,,,,3,br-mcom,2026-12-28
+br-xfzhp,,,,105900,ZYN142,62534,BR-MG,João Monlevade,tx,-19.87,-43.19,0.4035,,,,3,br-mcom,2026-12-28
+br-detjz,,,,105900,ZYR307,27657,BR-MG,Mantena,tx,-18.79,-41.02,0.016,,,,3,br-mcom,2026-12-28
+br-sqaa0,,,,105900,ZYE956,27720,BR-MG,Muriaé,tx,-21.13,-42.37,1.78,,,,3,br-mcom,2026-12-28
+br-9bwev,,,,105900,ZYX424,rc1453008,BR-MG,Ouro Fino,tx,-22.28,-46.36,0.025,,,,3,br-mcom,2026-12-28
+br-rj5jz,,,,105900,ZYT561,27792,BR-MG,Patos de Minas,tx,-18.57,-46.48,0.398,,,,3,br-mcom,2026-12-28
+br-jdtv5,,,,105900,ZYL584,rc46787,BR-MG,Piraúba,tx,-21.27,-43.03,0.025,,,,3,br-mcom,2026-12-28
+br-d9cxn,,,,105900,ZYT420,rc46790,BR-MG,Poço Fundo,tx,-21.79,-45.97,0.025,,,,3,br-mcom,2026-12-28
+br-4vnth,,,,105900,ZYL651,rc46797,BR-MG,Pratápolis,tx,-20.75,-46.86,0.025,,,,3,br-mcom,2026-12-28
+br-tkg8f,,,,105900,ZYL657,rc46807,BR-MG,Rio Novo,tx,-21.47,-43.13,0.025,,,,3,br-mcom,2026-12-28
+br-hkhtz,,,,105900,ZYR305,rc2408154,BR-MG,Rochedo de Minas,tx,-21.63,-43.02,0.025,,,,3,br-mcom,2026-12-28
+br-82dfx,,,,105900,ZYL626,rc46823,BR-MG,Santana da Vargem,tx,-21.25,-45.51,0.025,,,,3,br-mcom,2026-12-28
+br-gn09n,,,,105900,ZYX399,rc1346897,BR-MG,São João Nepomuceno,tx,-21.53,-43.02,0.025,,,,3,br-mcom,2026-12-28
+br-7yj79,,,,105900,ZYX355,rc1077492,BR-MG,São Sebastião do Paraíso,tx,-20.89,-47.04,0.025,,,,3,br-mcom,2026-12-28
+br-8h3xc,,,,105900,ZYL613,rc46845,BR-MG,São Sebastião do Paraíso,tx,-20.91,-46.98,0.025,,,,3,br-mcom,2026-12-28
+br-ata41,,,,105900,ZYX302,rc48644,BR-MG,São Sebastião do Paraíso,tx,-20.93,-47.03,0.025,,,,3,br-mcom,2026-12-28
+br-jta8q,,,,105900,ZYR337,rc2535486,BR-MG,São Sebastião do Paraíso,tx,-20.91,-47.16,0.025,,,,3,br-mcom,2026-12-28
+br-2sk5y,,,,105900,ZYX517,rc1753907,BR-MG,São Tomás de Aquino,tx,-20.78,-47.1,0.025,,,,3,br-mcom,2026-12-28
+br-4qmr5,,,,105900,ZYT579,28073,BR-MG,Três Corações,tx,-21.69,-45.26,8.4972,,,,3,br-mcom,2026-12-28
+br-j5dn6,,,,106100,ZYT500,27116,BR-MG,Araxá,tx,-19.62,-46.9,0.055,,,,3,br-mcom,2026-12-28
+br-tawb9,,,,106100,ZYC733,27208,BR-MG,Caeté,tx,-19.97,-43.93,11.471,,,,3,br-mcom,2026-12-28
+br-ev57z,,,,106100,ZYN434,27590,BR-MG,João Pinheiro,tx,-17.73,-46.17,0.0232,,,,3,br-mcom,2026-12-28
+br-yqjve,,,,106300,ZYX416,rc1417510,BR-MG,Andradas,tx,-22.07,-46.59,0.025,,,,3,br-mcom,2026-12-28
+br-htfmh,,,,106300,ZYT539,27530,BR-MG,Itambacuri,tx,-18.02,-41.66,1.342,,,,3,br-mcom,2026-12-28
+br-ypf51,,,,106300,ZYN300,27666,BR-MG,Martinho Campos,tx,-19.36,-45.26,1.6816,,,,3,br-mcom,2026-12-28
+br-nhrd3,,,,106300,,27761,BR-MG,Ouro Preto,tx,-20.38,-43.5,0.007,,,,3,br-mcom,2026-12-28
+br-vm65p,,,,106300,ZYT567,27870,BR-MG,Presidente Olegário,tx,-18.41,-46.41,0.8082,,,,3,br-mcom,2026-12-28
+br-j6n6p,,,,106300,ZYR291,rc3321366,BR-MG,Rio Pomba,tx,-21.26,-43.14,0.025,,,,3,br-mcom,2026-12-28
+br-pz3m3,,,,106300,ZYX498,rc1701757,BR-MG,Rio Pomba,tx,-21.26,-43.18,0.025,,,,3,br-mcom,2026-12-28
+br-8zxcs,,,,106300,ZYT584,28134,BR-MG,Virginópolis,tx,-18.84,-42.69,5.8433,,,,3,br-mcom,2026-12-28
+br-y4bza,,,,106500,ZYN143,27220,BR-MG,Campanha,tx,-21.83,-45.4,13.277,,,,3,br-mcom,2026-12-28
+br-vwsx3,,,,106500,ZYN303,27404,BR-MG,Engenheiro Caldas,tx,-19.2,-42.02,6.7759,,,,3,br-mcom,2026-12-28
+br-3cntt,,,,106500,ZYT533,27418,BR-MG,Extrema,tx,-22.85,-46.32,1.35,,,,3,br-mcom,2026-12-28
+br-w7xz0,,,,106500,ZYN164,27432,BR-MG,Formiga,tx,-20.47,-45.43,0.1577,,,,3,br-mcom,2026-12-28
+br-naths,,,,106500,ZYN310,62596,BR-MG,Guaxupé,tx,-21.3,-46.71,0.0384,,,,3,br-mcom,2026-12-28
+br-t8xtb,,,,106500,,27517,BR-MG,Itabira,tx,-19.6,-43.23,0.335,,,,3,br-mcom,2026-12-28
+br-zg047,,,,106500,ZYN293,62607,BR-MG,Itaúna,tx,-20.06,-44.58,1.5389,,,,3,br-mcom,2026-12-28
+br-55s13,,,,106500,ZYN104,27648,BR-MG,Malacacheta,tx,-17.84,-42.08,1.5006,,,,3,br-mcom,2026-12-28
+br-a022k,,,,106500,ZYT547,27654,BR-MG,Manhuaçu,tx,-20.25,-42.03,0.835,,,,3,br-mcom,2026-12-28
+br-4k4v7,,,,106500,ZYV469,62620,BR-MG,Uberlândia,tx,-18.91,-48.27,14.6735,,,,3,br-mcom,2026-12-28
+br-2npj5,,,,106500,ZYN271,63470,BR-MG,Viçosa,tx,-20.77,-42.88,4.9467,,,,3,br-mcom,2026-12-28
+br-k7xp5,,,,106700,ZYC745,27075,BR-MG,Alfenas,tx,-21.43,-45.95,0.8695,,,,3,br-mcom,2026-12-28
+br-jxr8k,,,,106700,ZYT504,27156,BR-MG,Belo Horizonte,tx,-19.94,-43.9,5.4232,,,,3,br-mcom,2026-12-28
+br-gmfta,,,,106700,ZYT522,27331,BR-MG,Coração de Jesus,tx,-16.67,-44.3,0.0498,,,,3,br-mcom,2026-12-28
+br-1es7k,,,,106700,ZYN418,27615,BR-MG,Lagoa Formosa,tx,-18.78,-46.41,0.0319,,,,3,br-mcom,2026-12-28
+br-1a28m,,,,106900,ZYT498,27095,BR-MG,Andrelândia,tx,-21.73,-44.32,0.016,,,,3,br-mcom,2026-12-28
+br-tstf0,,,,106900,ZYT512,27222,BR-MG,Campina Verde,tx,-19.54,-49.49,0.5044,,,,3,br-mcom,2026-12-28
+br-8ycs1,,,,106900,ZYV446,27238,BR-MG,Candeias,tx,-20.78,-45.27,0.0757,,,,3,br-mcom,2026-12-28
+br-3hfex,,,,106900,ZYT441,27287,BR-MG,Cataguases,tx,-21.41,-42.69,5.0478,,,,3,br-mcom,2026-12-28
+br-yvg09,,,,106900,ZYT538,27527,BR-MG,Itajubá,tx,-22.44,-45.45,0.05,,,,3,br-mcom,2026-12-28
+br-wvm4q,,,,106900,ZYE361,27587,BR-MG,João Monlevade,tx,-19.83,-43.13,0.1686,,,,3,br-mcom,2026-12-28
+br-1cq5j,,,,106900,ZYN153,74233,BR-MG,Manhuaçu,,,,14.898,,,,3,br-mcom,2026-12-28
+br-dsh3n,,,,106900,ZYT578,28044,BR-MG,Sete Lagoas,tx,-19.47,-44.25,0.012,,,,3,br-mcom,2026-12-28
+br-m5jrp,,,,107100,ZYN229,62544,BR-MG,Botelhos,tx,-21.65,-46.4,0.2138,,,,3,br-mcom,2026-12-28
+br-0kpha,,,,107100,ZYC774,27303,BR-MG,Cláudio,tx,-20.46,-44.74,11.3436,,,,3,br-mcom,2026-12-28
+br-337xe,,,,107100,ZYN134,74175,BR-MG,Contagem,,,,2.9779,,,,3,br-mcom,2026-12-28
+br-r2f1m,,,,107100,ZYT524,27341,BR-MG,Coronel Fabriciano,tx,-19.53,-42.63,4.9133,,,,3,br-mcom,2026-12-28
+br-qtj0y,,,,107100,ZYV459,27592,BR-MG,Jordânia,tx,-15.92,-40.18,1.0842,,,,3,br-mcom,2026-12-28
+br-3yzpy,,,,107100,ZYN137,27621,BR-MG,Lambari,tx,-21.97,-45.37,1.7478,,,,3,br-mcom,2026-12-28
+br-beq4q,,,,107100,ZYR318,28053,BR-MG,Taiobeiras,tx,-15.81,-42.23,8.0434,,,,3,br-mcom,2026-12-28
+br-zgq8q,,,,107300,ZYN132,27406,BR-MG,Entre Folhas,tx,-19.63,-42.23,0.5621,,,,3,br-mcom,2026-12-28
+br-a6zt4,,,,107300,ZYT532,27407,BR-MG,Entre Rios de Minas,tx,-20.68,-44.06,0.6508,,,,3,br-mcom,2026-12-28
+br-044x1,,,,107300,ZYN117,65855,BR-MG,Muriaé,tx,-21.09,-42.5,7.092,,,,3,br-mcom,2026-12-28
+br-c8w2m,,,,107300,ZYT565,27834,BR-MG,Pitangui,tx,-19.68,-44.89,0.08,,,,3,br-mcom,2026-12-28
+br-q1sr5,,,,107300,ZYV479,65857,BR-MG,Santa Rita do Sapucaí,tx,-22.21,-45.72,0.0105,,,,3,br-mcom,2026-12-28
+br-whrw1,,,,107300,ZYE965,62622,BR-MG,Varginha,tx,-21.5,-45.44,0.7232,,,,3,br-mcom,2026-12-28
+br-m9sw3,,,,107500,ZYC749,27157,BR-MG,Belo Horizonte,tx,-19.97,-43.93,14.4254,,,,3,br-mcom,2026-12-28
+br-1vy62,,,,107500,ZYN147,68496.0,BR-MG,Manhuaçu,,,,0.2375,,,,3,br-mcom,2026-12-28
+br-mrtz4,,,,107500,ZYR380,27677,BR-MG,Medeiros,tx,-19.99,-46.22,6.5548,,,,3,br-mcom,2026-12-28
+br-b1pwe,,,,107500,ZYC757,28101,BR-MG,Uberlândia,tx,-18.91,-48.28,1.548,,,,3,br-mcom,2026-12-28
+br-4cfkv,,,,107700,ZYE969,62593,BR-MG,Governador Valadares,tx,-18.89,-41.92,0.4899,,,,3,br-mcom,2026-12-28
+br-w89b3,,,,107700,ZYE975,62602,BR-MG,Itajubá,tx,-22.43,-45.46,8.4092,,,,3,br-mcom,2026-12-28
+br-cjvx0,,,,107700,ZYC803,27603,BR-MG,Juiz de Fora,tx,-21.77,-43.36,6.9058,,,,3,br-mcom,2026-12-28
+br-g01p1,,,,107700,ZYN131,74231,BR-MG,Machado,,,,6.2172,,,,3,br-mcom,2026-12-28
+br-44qz6,,,,107700,ZYT571,27905,BR-MG,Salinas,tx,-16.16,-42.26,0.2,,,,3,br-mcom,2026-12-28
+br-j67wq,,,,107700,ZYE350,28045,BR-MG,Sete Lagoas,tx,-19.47,-44.25,0.0246,,,,3,br-mcom,2026-12-28
+br-wmp4a,,,,107900,ZYX503,rc1726939,BR-MG,Araguari,tx,-18.64,-48.2,0.025,,,,3,br-mcom,2026-12-28
+br-zm9h0,,,,107900,ZYL644,rc46555,BR-MG,Baependi,tx,-21.96,-44.89,0.025,,,,3,br-mcom,2026-12-28
+br-a8pzs,,,,107900,ZYX320,rc48611,BR-MG,Camanducaia,tx,-22.75,-46.13,0.025,,,,3,br-mcom,2026-12-28
+br-q4yh4,,,,107900,ZYX319,rc48612,BR-MG,Camanducaia,tx,-22.86,-46.03,0.025,,,,3,br-mcom,2026-12-28
+br-3q5pm,,,,107900,ZYN285,62576,BR-MG,Campo Belo,tx,-20.9,-45.29,1.7917,,,,3,br-mcom,2026-12-28
+br-jc02q,,,,107900,ZYN173,27257,BR-MG,Carangola,tx,-20.73,-42.03,0.1687,,,,3,br-mcom,2026-12-28
+br-02tn6,,,,107900,,27312,BR-MG,Conceição de Ipanema,tx,-19.93,-41.69,0.0304,,,,3,br-mcom,2026-12-28
+br-jvx59,,,,107900,ZYX329,rc48621,BR-MG,Igaratinga,tx,-19.96,-44.71,0.025,,,,3,br-mcom,2026-12-28
+br-1zfdv,,,,107900,ZYV449,27695,BR-MG,Monte Alegre de Minas,tx,-18.86,-48.86,0.755,,,,3,br-mcom,2026-12-28
+br-360nn,,,,107900,ZYR289,27698,BR-MG,Monte Belo,tx,-21.33,-46.39,2.6278,,,,3,br-mcom,2026-12-28
+br-96dve,,,,107900,ZYV443,27758,BR-MG,Ouro Branco,tx,-20.49,-43.71,0.2551,,,,3,br-mcom,2026-12-28
+br-8fepc,,,,107900,ZYM464,rc46841,BR-MG,São Lourenço,tx,-22.12,-45.05,0.025,,,,3,br-mcom,2026-12-28

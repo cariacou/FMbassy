@@ -1,0 +1,364 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+nl-z0q4e,,,,87600,,,NL-NB,Zuidoost-Brabant,,,,,,,,3,nl-station-sites,2026-12-28
+nl-xckhc,8204,E3,,87600,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-4pf1m,83D3,E3,,87800,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-3vdkc,,,,87900,,,NL-ZE,Zeeland,,,,,,,,3,nl-station-sites,2026-12-28
+nl-7pb9y,8202,E3,,88000,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-7pb9y,8202,E3,,88200,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-4pf1m,83D3,E3,,88200,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-4d2k3,83E1,E3,,88200,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-4pf1m,83D3,E3,,88300,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-4d2k3,83E1,E3,,88400,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-msp7d,8203,E3,,88600,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-017ph,83D1,E3,,88600,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-4d2k3,83E1,E3,,88600,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-3d8xy,,,,88700,,,NL-NH,Hilversum,tx,52.24,5.16,0.3236,,,,2,nl-wikipedia-nl,2026-12-28
+nl-b82gd,,,,88800,,,NL-NB,Waalwijk,tx,51.69,5.09,0.5012,,,,3,nl-station-sites,2026-12-28
+nl-4d2k3,83E1,E3,,88800,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-3d8xy,,,,88900,,,NL-NH,Amsterdam,tx,52.34,4.89,9.3325,,,,2,nl-wikipedia-nl,2026-12-28
+nl-v9mv3,,,,88900,,,NL-GE,Arnhem,tx,51.99,5.88,0.1,,,,2,nl-wikipedia-nl,2026-12-28
+nl-b82gd,,,,88900,,,NL-NB,De Meierij,,,,,,,,3,nl-station-sites,2026-12-28
+nl-4pf1m,83D3,E3,,89000,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-v9mv3,,,,89100,,,NL-GE,"Rivierengebied, Arnhem, Nijmegen",,,,,,,,2,nl-wikipedia-nl,2026-12-28
+nl-w635x,83D2,E3,,89100,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-b82gd,,,,89200,,,NL-NB,Breda,tx,51.58,4.80,1,,,,3,nl-station-sites,2026-12-28
+nl-8mmtm,,,,89200,,,NL-LI,Landgraaf,tx,50.88,6.03,0.5012,,,,3,nl-station-sites,2026-12-28
+nl-4d2k3,83E1,E3,,89200,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-b82gd,,,,89300,,,NL-NB,Eindhoven,tx,51.45,5.53,1.349,,,,3,nl-station-sites,2026-12-28
+nl-42pfr,,,,89300,,,NL-ZH,Zuid-Holland-Noord,,,,,,,,3,nl-station-sites,2026-12-28
+nl-ph19r,,,,89400,,,NL-OV,Hengelo (O),tx,52.29,6.78,10,,,,3,nl-station-sites,2026-12-28
+nl-4pf1m,83D3,E3,,89500,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-wc1jj,,,,89600,,,NL-LI,Bergen (L),tx,51.60,6.06,1,,,,3,nl-station-sites,2026-12-28
+nl-017ph,83D1,E3,,89600,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-4pf1m,83D3,E3,,89600,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-d2qvh,,,,89800,,,NL-FL,Flevoland,,,,,,,,3,nl-station-sites,2026-12-28
+nl-dkr2n,,,,89800,,,NL-GR,Winschoten,,,,,,,,3,nl-station-sites,2026-12-28
+nl-ted0w,,,,89900,,,NL-NH,Haarlem,tx,52.39,4.67,0.0398,,,,2,nl-wikipedia-nl,2026-12-28
+nl-msp7d,8203,E3,,89900,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-1m0nv,,,,90000,,,NL-ZH,Alphen aan den Rijn,tx,52.14,4.68,0.5012,,,,3,nl-station-sites,2026-12-28
+nl-4pf1m,83D3,E3,,90000,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-4d2k3,83E1,E3,,90000,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-x3ycc,,,,90100,,,NL-NB,Oss,tx,51.78,5.55,0.3981,,,,3,nl-station-sites,2026-12-28
+nl-4d2k3,83E1,E3,,90100,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-dvvbn,,,,90200,,,NL-LI,Venray,tx,51.53,5.97,0.1,,,,3,nl-station-sites,2026-12-28
+nl-4pf1m,83D3,E3,,90200,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-x3ycc,,,,90300,,,NL-NB,Eindhoven,tx,51.45,5.53,2.138,,,,3,nl-station-sites,2026-12-28
+nl-v9mv3,,,,90400,,,NL-GE,"Achterhoek, Liemers",,,,,,,,2,nl-wikipedia-nl,2026-12-28
+nl-x3ycc,,,,90500,,,NL-NB,Helmond,tx,51.45,5.69,3.02,,,,3,nl-station-sites,2026-12-28
+nl-4pf1m,83D3,E3,,90500,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-msp7d,8203,E3,,90900,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-4d2k3,83E1,E3,,90900,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-z0q4e,,,,91000,,,NL-NB,West-Brabant,,,,,,,,3,nl-station-sites,2026-12-28
+nl-4d2k3,83E1,E3,,91000,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-4d2k3,83E1,E3,,91100,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-017ph,83D1,E3,,91200,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-4d2k3,83E1,E3,,91200,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-j58za,83BE,E3,,91300,,,,,,,,,,,,2,nl-radiodns-names,2026-12-28
+nl-017ph,83D1,E3,,91300,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-xckhc,8204,E3,,91400,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-017ph,83D1,E3,,91500,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-w635x,83D2,E3,,91600,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-xaeyt,,,,91700,,,NL-UT,Utrechtse Heuvelrug,tx,52.03,5.40,0.302,,,,3,nl-station-sites,2026-12-28
+nl-tancj,,,,91800,,,NL-ZH,Rotterdam,tx,51.88,4.45,3.9811,,,,3,nl-station-sites,2026-12-28
+nl-akyzq,8201,E3,,91800,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-z0q4e,,,,91900,,,NL-NB,Midden-Brabant,,,,,,,,3,nl-station-sites,2026-12-28
+nl-4pf1m,83D3,E3,,91900,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-fy8t7,,,,92000,,,NL-NH,Hilversum,tx,52.24,5.16,0.3981,,,,3,nl-station-sites,2026-12-28
+nl-4pf1m,83D3,E3,,92000,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-akyzq,8201,E3,,92100,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-xckhc,8204,E3,,92100,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-4pf1m,83D3,E3,,92100,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-f8ajf,,,,92200,,,NL-FR,Fryslân,,,,,,,,2,nl-wikipedia-nl,2026-12-28
+nl-rw1dx,,,,92200,,,NL-ZH,Lansingerland,tx,51.98,4.50,0.0813,,,,2,nl-wikipedia-nl,2026-12-28
+nl-dkr2n,,,,92300,,,NL-GE,Aalten,tx,51.92,6.56,0.1349,,,,3,nl-station-sites,2026-12-28
+nl-dkr2n,,,,92300,,,NL-DR,Emmen,tx,52.79,6.94,0.2455,,,,3,nl-station-sites,2026-12-28
+nl-bwdfy,,,,92300,,,NL-OV,Rijssen-Holten,tx,52.30,6.52,1,,,,3,nl-station-sites,2026-12-28
+nl-7pb9y,8202,E3,,92300,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-dkr2n,,,,92400,,,NL-GR,Hoogezand,,,,,,,,3,nl-station-sites,2026-12-28
+nl-f8ajf,,,,92500,,,NL-FR,Fryslân,,,,,,,,2,nl-wikipedia-nl,2026-12-28
+nl-dkr2n,,,,92600,,,NL-GR,Ter Apel,,,,,,,,3,nl-station-sites,2026-12-28
+nl-7pb9y,8202,E3,,92600,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-dkr2n,,,,92700,,,NL-DR,Zuidwolde (Drenthe),tx,52.67,6.44,0.0977,,,,3,nl-station-sites,2026-12-28
+nl-x3ycc,,,,92800,,,NL-LI,Roermond,tx,51.18,5.98,0.0617,,,,3,nl-station-sites,2026-12-28
+nl-7pb9y,8202,E3,,92900,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-j58za,83BE,E3,,93000,,,,,,,,,,,,2,nl-radiodns-names,2026-12-28
+nl-n7j8t,,,,93100,,,NL-UT,Utrecht,,,,,,,,3,nl-station-sites,2026-12-28
+nl-4d2k3,83E1,E3,,93100,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-x3ycc,,,,93300,,,NL-NB,Loon op Zand,,,,,,,,3,nl-station-sites,2026-12-28
+nl-j58za,83BE,E3,,93300,,,,,,,,,,,,2,nl-radiodns-names,2026-12-28
+nl-t28vm,,,,93400,,,NL-ZH,Rijnmond,,,,,,,,3,nl-station-sites,2026-12-28
+nl-7pb9y,8202,E3,,93400,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-4ywqg,,,,93500,,,NL-GE,Barneveld,tx,52.14,5.59,0.5012,,,,3,nl-station-sites,2026-12-28
+nl-f6yqj,,,,93500,,,NL-NB,Land van Cuijk,tx,51.72,5.83,1,,,,2,nl-wikipedia-nl,2026-12-28
+nl-4d2k3,83E1,E3,,93600,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-4d2k3,83E1,E3,,93700,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-4pf1m,83D3,E3,,93800,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-4d2k3,83E1,E3,,93800,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-3d8xy,,,,93900,,,NL-NH,Den Helder,,,,,,,,2,nl-wikipedia-nl,2026-12-28
+nl-b82gd,,,,93900,,,NL-NB,Roosendaal,tx,51.52,4.46,4.2658,,,,3,nl-station-sites,2026-12-28
+nl-x3ycc,,,,94000,,,NL-GE,Apeldoorn,tx,52.23,5.91,0.1738,,,,3,nl-station-sites,2026-12-28
+nl-f6yqj,,,,94000,,,NL-NB,Land van Cuijk,tx,51.62,5.87,0.2512,,,,2,nl-wikipedia-nl,2026-12-28
+nl-w635x,83D2,E3,,94000,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-x3ycc,,,,94100,,,NL-NB,Vught,tx,51.67,5.30,1.4454,,,,3,nl-station-sites,2026-12-28
+nl-xckhc,8204,E3,,94100,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-x3ycc,,,,94200,,,NL-GE,Nijmegen,tx,51.82,5.87,0.3715,,,,3,nl-station-sites,2026-12-28
+nl-4pf1m,83D3,E3,,94200,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-xckhc,8204,E3,,94300,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-7pb9y,8202,E3,,94400,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-x3ycc,,,,94500,,,NL-NB,Etten-Leur,tx,51.57,4.66,0.389,,,,3,nl-station-sites,2026-12-28
+nl-xckhc,8204,E3,,94500,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-5ppxm,,,,94700,,,NL-GE,Montferland,tx,51.91,6.30,0.7943,,,,2,nl-wikipedia-nl,2026-12-28
+nl-xckhc,8204,E3,,94700,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-xckhc,8204,E3,,94800,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-4pf1m,83D3,E3,,94900,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-akyzq,8201,E3,,95000,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-xckhc,8204,E3,,95000,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-4pf1m,83D3,E3,,95000,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-x3ycc,,,,95200,,,NL-LI,Weert,tx,51.26,5.71,2.5119,,,,3,nl-station-sites,2026-12-28
+nl-4d2k3,83E1,E3,,95200,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-x3ycc,,,,95300,,,NL-NB,Cuijk,,,,,,,,3,nl-station-sites,2026-12-28
+nl-017ph,83D1,E3,,95300,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-4d2k3,83E1,E3,,95300,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-w2cb2,851D,E3,,95300,,,,,,,,,,,,2,nl-wikipedia-de,2026-12-28
+nl-dkr2n,,,,95400,,,NL-GE,Ruurlo,,,,,,,,3,nl-station-sites,2026-12-28
+nl-yahs2,82A5,E3,,95400,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-017ph,83D1,E3,,95400,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-7w3jb,,,,95500,,,NL-FL,Almere,tx,52.38,5.22,0.0355,,,,2,nl-wikipedia-nl,2026-12-28
+nl-b82gd,,,,95500,,,NL-NB,Helmond,,,,,,,,3,nl-station-sites,2026-12-28
+nl-017ph,83D1,E3,,95500,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-ph19r,,,,95600,,,NL-OV,Hof van Twente,tx,52.24,6.44,5.0119,,,,3,nl-station-sites,2026-12-28
+nl-27edg,,,,95600,,,NL-GE,Vijfheerenlanden,tx,51.99,5.10,1.9953,,,,3,nl-station-sites,2026-12-28
+nl-yahs2,82A5,E3,,95600,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-yahs2,82A5,E3,,95700,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-z0q4e,,,,95800,,,NL-NB,Noordoost-Brabant,,,,,,,,3,nl-station-sites,2026-12-28
+nl-7pb9y,8202,E3,,95900,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-yahs2,82A5,E3,,95900,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-x3ycc,,,,96000,,,NL-GE,Ede,tx,52.03,5.65,0.4898,,,,3,nl-station-sites,2026-12-28
+nl-bxcnj,,,,96000,,,NL-ZH,Hoeksche Waard,tx,51.81,4.56,0.4169,,,,3,nl-station-sites,2026-12-28
+nl-dkr2n,,,,96000,,,NL-GR,Stadskanaal,tx,52.99,6.95,0.1288,,,,3,nl-station-sites,2026-12-28
+nl-tancj,,,,96100,,,NL-NH,Amsterdam,tx,52.34,4.89,0.3715,,,,3,nl-station-sites,2026-12-28
+nl-tancj,,,,96100,,,NL-UT,Utrecht,tx,52.09,5.11,0.3981,,,,3,nl-station-sites,2026-12-28
+nl-w0r0j,,,,96200,,,NL-LI,Stein,tx,51.00,5.77,0.5012,,,,3,nl-station-sites,2026-12-28
+nl-0yar1,,,,96200,,,NL-ZH,Zoetermeer,tx,52.06,4.48,0.8913,,,,2,nl-wikipedia-nl,2026-12-28
+nl-msp7d,8203,E3,,96200,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-w635x,83D2,E3,,96300,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-q9dkz,,,,96400,,,NL-FR,De Fryske Marren,tx,52.90,5.58,0.3162,,,,3,nl-station-sites,2026-12-28
+nl-msp7d,8203,E3,,96500,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-w635x,83D2,E3,,96600,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-msp7d,8203,E3,,96800,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-84a6b,,,,96900,,,NL-LI,Venlo,tx,51.37,6.16,0.5012,,,,2,nl-wikipedia-nl,2026-12-28
+nl-msp7d,8203,E3,,97100,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-w635x,83D2,E3,,97100,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-7pb9y,8202,E3,,97200,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-dkr2n,,,,97300,,,NL-DR,Coevorden,tx,52.66,6.74,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-x3ycc,,,,97300,,,NL-NB,Roosendaal,tx,51.52,4.46,0.3162,,,,3,nl-station-sites,2026-12-28
+nl-b82gd,,,,97400,,,NL-NB,'s-Hertogenbosch,,,,,,,,3,nl-station-sites,2026-12-28
+nl-4d2k3,83E1,E3,,97400,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-2y7qq,,,,97500,,,NL-GR,Groningen,tx,53.20,6.62,19.9526,,,,3,nl-station-sites,2026-12-28
+nl-4d2k3,83E1,E3,,97500,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-4pf1m,83D3,E3,,97600,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-w635x,83D2,E3,,97700,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-dkr2n,,,,97800,,,NL-FR,Leeuwarden,tx,53.19,5.86,0.309,,,,3,nl-station-sites,2026-12-28
+nl-7pb9y,8202,E3,,97800,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-w635x,83D2,E3,,97800,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-ph19r,,,,97900,,,NL-OV,Deventer,tx,52.24,6.17,0.302,,,,3,nl-station-sites,2026-12-28
+nl-n7j8t,,,,97900,,,NL-UT,Rhenen,tx,51.97,5.57,1.2589,,,,3,nl-station-sites,2026-12-28
+nl-dkr2n,,,,98000,,,NL-FR,Tjerkgaast,,,,,,,,3,nl-station-sites,2026-12-28
+nl-ffgaa,8421,E3,,98100,,,,,,,,,,,,2,nl-wikipedia-de,2026-12-28
+nl-dkr2n,,,,98200,,,NL-DR,Hoogersmilde,,,,,,,,3,nl-station-sites,2026-12-28
+nl-xckhc,8204,E3,,98200,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-tancj,,,,98400,,,NL-ZH,Den Haag,tx,52.08,4.34,0.5012,,,,3,nl-station-sites,2026-12-28
+nl-3vdkc,,,,98400,,,NL-ZE,West-Walcheren en West-Zeeuws-Vlaanderen,,,,,,,,3,nl-station-sites,2026-12-28
+nl-akyzq,8201,E3,,98400,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-rrwv3,83C7,E3,,98400,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-akyzq,8201,E3,,98600,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-xckhc,8204,E3,,98700,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-akyzq,8201,E3,,98900,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-4pf1m,83D3,E3,,99100,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-4d2k3,83E1,E3,,99200,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-ph19r,,,,99400,,,NL-OV,Zwolle,tx,52.53,6.14,25.1189,,,,3,nl-station-sites,2026-12-28
+nl-4d2k3,83E1,E3,,99400,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-x3ycc,,,,99500,,,NL-UT,Amersfoort,tx,52.14,5.36,0.4169,,,,3,nl-station-sites,2026-12-28
+nl-vq52y,,,,99500,,,NL-GE,Bronckhorst,tx,52.04,6.31,1,,,,3,nl-station-sites,2026-12-28
+nl-v9mv3,,,,99600,,,NL-GE,Rivierengebied-West,,,,,,,,2,nl-wikipedia-nl,2026-12-28
+nl-4d2k3,83E1,E3,,99600,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-msp7d,8203,E3,,99800,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-017ph,83D1,E3,,99800,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-017ph,83D1,E3,,99900,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-017ph,83D1,E3,,100100,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-017ph,83D1,E3,,100200,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-0wre2,83C8,E3,,100300,,,,,,,,,,,,3,nl-qmusic-radiodns,2026-12-28
+nl-0wre2,83C8,E3,,100400,,,,,,,,,,,,3,nl-qmusic-radiodns,2026-12-28
+nl-0wre2,83C8,E3,,100500,,,,,,,,,,,,3,nl-qmusic-radiodns,2026-12-28
+nl-0wre2,83C8,E3,,100700,,,,,,,,,,,,3,nl-qmusic-radiodns,2026-12-28
+nl-0wre2,83C8,E3,,100900,,,,,,,,,,,,3,nl-qmusic-radiodns,2026-12-28
+nl-13nna,83C6,E3,,101000,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-0wre2,83C8,E3,,101000,,,,,,,,,,,,3,nl-qmusic-radiodns,2026-12-28
+nl-13nna,83C6,E3,,101100,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-13nna,83C6,E3,,101200,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-13nna,83C6,E3,,101300,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-13nna,83C6,E3,,101400,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-13nna,83C6,E3,,101500,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-xckhc,8204,E3,,101600,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-13nna,83C6,E3,,101600,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-j58za,83BE,E3,,101700,,,,,,,,,,,,2,nl-radiodns-names,2026-12-28
+nl-13nna,83C6,E3,,101700,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-rrwv3,83C7,E3,,101800,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-017ph,83D1,E3,,101800,,,,,,,,,,,,3,nl-businessnieuwsholdingbv-radiodns,2026-12-28
+nl-13nna,83C6,E3,,101900,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-rrwv3,83C7,E3,,101900,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-rrwv3,83C7,E3,,102100,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-rrwv3,83C7,E3,,102200,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-rrwv3,83C7,E3,,102300,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-rrwv3,83C7,E3,,102400,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-rrwv3,83C7,E3,,102500,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-rrwv3,83C7,E3,,102600,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-rrwv3,83C7,E3,,102700,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-w635x,83D2,E3,,102800,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-rrwv3,83C7,E3,,102900,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-w635x,83D2,E3,,102900,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-w635x,83D2,E3,,103000,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-w635x,83D2,E3,,103100,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-w635x,83D2,E3,,103200,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-w635x,83D2,E3,,103300,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-yahs2,82A5,E3,,103400,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-w635x,83D2,E3,,103400,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-v9mv3,,,,103500,,,NL-GE,"Veluwe, Vallei",,,,,,,,2,nl-wikipedia-nl,2026-12-28
+nl-w635x,83D2,E3,,103500,,,,,,,,,,,,3,nl-talpanetworkradio-radiodns,2026-12-28
+nl-dkr2n,,,,103600,,,NL-GR,Appingedam,,,,,,,,3,nl-station-sites,2026-12-28
+nl-b82gd,,,,103600,,,NL-NB,Tilburg,tx,51.55,5.06,7.7625,,,,3,nl-station-sites,2026-12-28
+nl-x09mr,,,,103900,,,NL-NH,Hoorn,tx,52.64,5.10,1,,,,3,nl-station-sites,2026-12-28
+nl-msp7d,8203,E3,,103900,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-x3ycc,,,,104300,,,NL-NB,Breda,tx,51.58,4.80,1.4125,,,,3,nl-station-sites,2026-12-28
+nl-akyzq,8201,E3,,104300,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-akyzq,8201,E3,,104400,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-4pf1m,83D3,E3,,104400,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-akyzq,8201,E3,,104600,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-7pb9y,8202,E3,,104600,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-4pf1m,83D3,E3,,104600,,,,,,,,,,,,3,nl-radiocorp-radiodns,2026-12-28
+nl-akyzq,8201,E3,,104800,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-c3qhq,,,,104900,,,NL-NH,Purmerend,tx,52.50,4.96,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-5x7ad,,,,104900,,,NL-UT,Veenendaal,tx,52.00,5.57,0.0079,,,,3,nl-station-sites,2026-12-28
+nl-wzw7t,,,,105000,,,NL-ZH,Alphen aan den Rijn,tx,52.14,4.68,0.0631,,,,3,nl-station-sites,2026-12-28
+nl-aejah,,,,105000,,,NL-NH,Castricum,tx,52.55,4.67,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-ecc1c,,,,105000,,,NL-OV,Dinkelland,tx,52.42,6.87,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-v07hm,,,,105000,,,NL-ZH,Papendrecht,tx,51.84,4.68,0.02,,,,3,nl-station-sites,2026-12-28
+nl-9zfc0,,,,105000,,,NL-FR,Weststellingwerf,tx,52.89,5.99,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-gyqbm,,,,105000,,,NL-GE,Winterswijk,tx,51.96,6.72,0.1,,,,3,nl-station-sites,2026-12-28
+nl-9rf37,,,,105000,,,NL-OV,Zwolle,tx,52.53,6.08,0.0603,,,,3,nl-station-sites,2026-12-28
+nl-n6yyv,,,,105100,,,NL-ZH,Nissewaard,tx,51.83,4.32,0.01,,,,3,nl-station-sites,2026-12-28
+nl-j1m72,,,,105100,,,NL-OV,Raalte,tx,52.38,6.27,0.0631,,,,3,nl-station-sites,2026-12-28
+nl-27edg,,,,105100,,,NL-GE,Tiel,tx,51.92,5.43,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-jzceg,,,,105100,,,NL-NB,Woensdrecht,tx,51.42,4.32,0.0631,,,,3,nl-station-sites,2026-12-28
+nl-7pb9y,8202,E3,,105100,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-5ppxm,,,,105300,,,NL-GE,Berkelland,tx,52.09,6.64,0.4365,,,,2,nl-wikipedia-nl,2026-12-28
+nl-f25cj,,,,105300,,,NL-ZH,Capelle aan den IJssel,tx,51.94,4.60,0.012,,,,2,nl-wikipedia-nl,2026-12-28
+nl-fd59e,,,,105300,,,NL-ZH,Noordwijk,tx,52.25,4.47,0.0631,,,,3,nl-station-sites,2026-12-28
+nl-5x7ad,,,,105300,,,NL-UT,Rhenen,tx,51.96,5.59,0.0309,,,,3,nl-station-sites,2026-12-28
+nl-p2x7t,,,,105300,,,NL-GR,Stadskanaal,tx,52.99,6.95,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-y5sqe,,,,105300,,,NL-OV,Twenterand,tx,52.46,6.56,0.1,,,,3,nl-station-sites,2026-12-28
+nl-yfgw3,,,,105300,,,NL-GE,Voorst,tx,52.23,6.09,0.1,,,,3,nl-station-sites,2026-12-28
+nl-akyzq,8201,E3,,105300,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-3fjgw,,,,105400,,,NL-GE,Beuningen,tx,51.85,5.79,0.0251,,,,2,nl-wikipedia-nl,2026-12-28
+nl-2aqhh,,,,105400,,,NL-DR,Coevorden,tx,52.66,6.74,1,,,,3,nl-station-sites,2026-12-28
+nl-07rmd,,,,105500,,,NL-UT,Baarn,tx,52.21,5.28,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-6w3vn,,,,105500,,,NL-NB,Geldrop-Mierlo,tx,51.45,5.63,0.1,,,,2,nl-wikipedia-nl,2026-12-28
+nl-95qk8,,,,105500,,,NL-NH,Haarlemmermeer,tx,52.31,4.69,0.1,,,,3,nl-station-sites,2026-12-28
+nl-5ppxm,,,,105500,,,NL-GE,Oude IJsselstreek,tx,51.94,6.48,0.1995,,,,2,nl-wikipedia-nl,2026-12-28
+nl-27edg,,,,105500,,,NL-GE,Tiel,tx,51.90,5.44,0.0251,,,,3,nl-station-sites,2026-12-28
+nl-akyzq,8201,E3,,105500,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-vvtpg,,,,105600,,,NL-DR,Aa en Hunze,tx,53.06,6.73,0.1,,,,3,nl-station-sites,2026-12-28
+nl-n43sz,,,,105600,,,NL-UT,De Ronde Venen,tx,52.21,4.88,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-9m8k3,,,,105600,,,NL-NB,Goirle,tx,51.52,5.06,0.0398,,,,2,nl-wikipedia-nl,2026-12-28
+nl-3z875,,,,105600,,,NL-LI,Horst aan de Maas,tx,51.52,6.09,0.1,,,,3,nl-station-sites,2026-12-28
+nl-5ppxm,,,,105600,,,NL-GE,Montferland,tx,51.94,6.14,0.1,,,,2,nl-wikipedia-nl,2026-12-28
+nl-q7dyc,,,,105600,,,NL-ZH,Pijnacker-Nootdorp,tx,52.01,4.44,0.1,,,,3,nl-station-sites,2026-12-28
+nl-ey555,,,,105700,,,NL-NB,Bladel,tx,51.37,5.25,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-3fjgw,,,,105700,,,NL-GE,Druten,tx,51.90,5.58,0.0794,,,,2,nl-wikipedia-nl,2026-12-28
+nl-j1m72,,,,105700,,,NL-OV,Olst-Wijhe,tx,52.38,6.13,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-jzceg,,,,105800,,,NL-NB,Bergen op Zoom,tx,51.50,4.31,0.0229,,,,3,nl-station-sites,2026-12-28
+nl-27edg,,,,105800,,,NL-GE,Culemborg,tx,51.95,5.24,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-h2v1d,,,,105800,,,NL-GR,Oldambt,tx,53.15,7.04,0.1,,,,3,nl-station-sites,2026-12-28
+nl-chj97,,,,105900,,,NL-NH,Bergen (NH),tx,52.62,4.62,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-n2s76,,,,105900,,,NL-ZH,Goeree-Overflakkee,tx,51.75,4.12,0.5012,,,,3,nl-station-sites,2026-12-28
+nl-6w3vn,,,,105900,,,NL-NB,"Nuenen, Gerwen en Nederwetten",tx,51.47,5.53,0.0501,,,,2,nl-wikipedia-nl,2026-12-28
+nl-q7dyc,,,,105900,,,NL-ZH,Rijswijk,tx,52.03,4.32,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-07rmd,,,,105900,,,NL-UT,Soest,tx,52.18,5.29,0.1,,,,3,nl-station-sites,2026-12-28
+nl-jb6p5,,,,105900,,,NL-DR,Tynaarlo,tx,53.15,6.57,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-p2x7t,,,,106000,,,NL-DR,Borger-Odoorn,tx,52.92,6.79,0.1,,,,3,nl-station-sites,2026-12-28
+nl-d7gsk,,,,106100,,,NL-GE,Hattem,tx,52.47,6.07,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-mw3xz,,,,106100,,,NL-GE,Oost Gelre,tx,51.99,6.62,0.0501,,,,2,nl-wikipedia-nl,2026-12-28
+nl-dp4c4,,,,106100,,,NL-GE,Zutphen,tx,52.14,6.22,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-47tv7,,,,106100,,,NL-ZH,Zwijndrecht,tx,51.81,4.64,0.1,,,,3,nl-station-sites,2026-12-28
+nl-wbwzk,,,,106200,,,NL-NB,Deurne,tx,51.45,5.81,0.0562,,,,3,nl-station-sites,2026-12-28
+nl-5ppxm,,,,106200,,,NL-GE,Doetinchem,tx,51.97,6.26,0.0316,,,,2,nl-wikipedia-nl,2026-12-28
+nl-jg65n,,,,106200,,,NL-ZH,Gouda,tx,52.03,4.71,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-31m8d,,,,106200,,,NL-FR,Harlingen,tx,53.18,5.43,0.0398,,,,2,nl-wikipedia-nl,2026-12-28
+nl-p2x7t,,,,106200,,,NL-GR,Stadskanaal,tx,52.99,6.95,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-27edg,,,,106200,,,NL-GE,West Betuwe,tx,51.87,5.30,0.0398,,,,3,nl-station-sites,2026-12-28
+nl-2aqhh,,,,106300,,,NL-DR,Coevorden,tx,52.80,6.73,0.3162,,,,3,nl-station-sites,2026-12-28
+nl-n6mjy,,,,106300,,,NL-ZH,Delft,tx,52.01,4.36,0.0398,,,,3,nl-station-sites,2026-12-28
+nl-kna49,,,,106300,,,NL-NH,Uithoorn,tx,52.25,4.83,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-22rdw,,,,106400,,,NL-OV,Kampen,tx,52.55,5.91,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-mw3xz,,,,106400,,,NL-GE,Oost Gelre,tx,52.04,6.63,0.1,,,,2,nl-wikipedia-nl,2026-12-28
+nl-27edg,,,,106400,,,NL-GE,Tiel,tx,51.92,5.43,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-9vh3h,,,,106400,,,NL-FL,Zeewolde,tx,52.33,5.54,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-1m0nv,,,,106500,,,NL-ZH,Alphen aan den Rijn,tx,52.13,4.59,0.1,,,,3,nl-station-sites,2026-12-28
+nl-w71m1,,,,106500,,,NL-FR,Smallingerland,tx,53.11,6.13,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-h2v1d,,,,106500,,,NL-GR,Westerwolde,tx,52.88,7.06,0.1,,,,3,nl-station-sites,2026-12-28
+nl-xaeyt,,,,106600,,,NL-UT,De Bilt,tx,52.12,5.18,0.0398,,,,3,nl-station-sites,2026-12-28
+nl-et832,,,,106600,,,NL-NH,Edam-Volendam,tx,52.49,5.07,0.0398,,,,3,nl-station-sites,2026-12-28
+nl-6w3vn,,,,106600,,,NL-NB,Eindhoven,tx,51.44,5.48,0.0501,,,,2,nl-wikipedia-nl,2026-12-28
+nl-yx2b6,,,,106600,,,NL-GR,Groningen,tx,53.22,6.57,0.3162,,,,3,nl-station-sites,2026-12-28
+nl-95qk8,,,,106600,,,NL-NH,Haarlemmermeer,tx,52.31,4.69,0.1,,,,3,nl-station-sites,2026-12-28
+nl-h2v1d,,,,106600,,,NL-GR,Westerwolde,tx,53.10,7.17,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-6qpnf,,,,106700,,,NL-NH,Dijk en Waard,tx,52.66,4.82,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-jzceg,,,,106700,,,NL-NB,Halderberge,tx,51.59,4.54,0.3162,,,,3,nl-station-sites,2026-12-28
+nl-q9dkz,,,,106700,,,NL-FR,Heerenveen,tx,52.95,5.92,0.1,,,,3,nl-station-sites,2026-12-28
+nl-vq52y,,,,106700,,,NL-GE,Lochem,tx,52.15,6.41,0.302,,,,3,nl-station-sites,2026-12-28
+nl-3wzq8,,,,106800,,,NL-DR,Hoogeveen,tx,52.72,6.48,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-hp73e,,,,106800,,,NL-ZH,Katwijk,tx,52.20,4.41,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-tpaj0,,,,106800,,,NL-LI,Meerssen,tx,50.89,5.75,0.1,,,,3,nl-station-sites,2026-12-28
+nl-sbtpd,,,,106800,,,NL-UT,Montfoort,tx,52.04,4.94,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-27edg,,,,106800,,,NL-GE,Neder-Betuwe,tx,51.93,5.63,0.02,,,,3,nl-station-sites,2026-12-28
+nl-4ywqg,,,,106800,,,NL-GE,Nijkerk,tx,52.23,5.48,0.1,,,,3,nl-station-sites,2026-12-28
+nl-3fjgw,,,,106800,,,NL-GE,Nijmegen,tx,51.80,5.80,0.0251,,,,2,nl-wikipedia-nl,2026-12-28
+nl-hp2et,,,,106900,,,NL-GE,Rheden,tx,52.04,6.11,0.1,,,,3,nl-station-sites,2026-12-28
+nl-p2x7t,,,,106900,,,NL-GR,Veendam,tx,53.11,6.88,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-n6yyv,,,,106900,,,NL-ZH,Voorne aan Zee,tx,51.83,4.13,0.1,,,,3,nl-station-sites,2026-12-28
+nl-8n3j4,,,,106900,,,NL-NH,Zandvoort,tx,52.38,4.53,0.0251,,,,3,nl-station-sites,2026-12-28
+nl-h2v1d,,,,107000,,,NL-GR,Westerwolde,tx,53.03,7.11,0.1,,,,3,nl-station-sites,2026-12-28
+nl-xaeyt,,,,107000,,,NL-UT,Zeist,tx,52.10,5.23,0.2239,,,,3,nl-station-sites,2026-12-28
+nl-3z875,,,,107100,,,NL-LI,Horst aan de Maas,tx,51.45,6.08,0.1,,,,3,nl-station-sites,2026-12-28
+nl-jzceg,,,,107100,,,NL-NB,Roosendaal,tx,51.53,4.45,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-7pb9y,8202,E3,,107100,,,,,,,,,,,,3,nl-npo-radiodns,2026-12-28
+nl-jyxet,,,,107200,,,NL-LI,Gulpen-Wittem,tx,50.83,5.93,0.1,,,,3,nl-station-sites,2026-12-28
+nl-3myk2,,,,107200,,,NL-GE,Oldebroek,tx,52.44,5.94,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-hp2et,,,,107200,,,NL-GE,Rheden,tx,51.99,5.97,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-6pbs2,,,,107300,,,NL-OV,Deventer,tx,52.27,6.17,0.0316,,,,3,nl-station-sites,2026-12-28
+nl-5x7ad,,,,107300,,,NL-GE,Ede,tx,52.03,5.66,0.1,,,,3,nl-station-sites,2026-12-28
+nl-ecc1c,,,,107300,,,NL-OV,Haaksbergen,tx,52.16,6.73,0.0631,,,,3,nl-station-sites,2026-12-28
+nl-h2v1d,,,,107300,,,NL-GR,Pekela,tx,53.11,7.02,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-96dd2,,,,107400,,,NL-FL,Dronten,tx,52.52,5.72,0.1,,,,3,nl-station-sites,2026-12-28
+nl-1m0nv,,,,107400,,,NL-ZH,Nieuwkoop,tx,52.18,4.71,0.1,,,,3,nl-station-sites,2026-12-28
+nl-3fjgw,,,,107400,,,NL-GE,Overbetuwe,tx,51.91,5.86,0.0501,,,,2,nl-wikipedia-nl,2026-12-28
+nl-7mvct,,,,107400,,,NL-NB,Sint-Michielsgestel,tx,51.66,5.37,0.1,,,,3,nl-station-sites,2026-12-28
+nl-9zfc0,,,,107400,,,NL-FR,Weststellingwerf,tx,52.89,6.14,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-yfgw3,,,,107500,,,NL-GE,Brummen,tx,52.10,6.08,0.0631,,,,3,nl-station-sites,2026-12-28
+nl-07rmd,,,,107500,,,NL-UT,Bunschoten,tx,52.24,5.37,0.0631,,,,3,nl-station-sites,2026-12-28
+nl-jyxet,,,,107500,,,NL-LI,Maastricht,tx,50.84,5.66,0.0324,,,,3,nl-station-sites,2026-12-28
+nl-mw3xz,,,,107500,,,NL-GE,Oost Gelre,tx,51.99,6.57,0.0501,,,,2,nl-wikipedia-nl,2026-12-28
+nl-31m8d,,,,107500,,,NL-FR,Waadhoeke,tx,53.21,5.67,0.1778,,,,2,nl-wikipedia-nl,2026-12-28
+nl-6qpnf,,,,107600,,,NL-NH,Alkmaar,tx,52.57,4.77,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-2aqhh,,,,107600,,,NL-DR,Emmen,tx,52.77,6.92,0.3981,,,,3,nl-station-sites,2026-12-28
+nl-3myk2,,,,107600,,,NL-GE,Oldebroek,tx,52.47,6.01,0.0251,,,,3,nl-station-sites,2026-12-28
+nl-q7dyc,,,,107600,,,NL-ZH,Pijnacker-Nootdorp,tx,52.05,4.41,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-7061y,,,,107600,,,NL-NB,Someren,tx,51.38,5.71,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-3pn1c,,,,107600,,,NL-NB,Tilburg,tx,51.56,5.08,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-wc1jj,,,,107700,,,NL-LI,Gennep,tx,51.68,5.97,0.0794,,,,3,nl-station-sites,2026-12-28
+nl-9gqrq,,,,107700,,,NL-UT,Utrecht,tx,52.08,5.14,0.0158,,,,3,nl-station-sites,2026-12-28
+nl-1nf56,,,,107700,,,NL-NB,Veldhoven,tx,51.41,5.41,0.0631,,,,3,nl-station-sites,2026-12-28
+nl-7w3jb,,,,107800,,,NL-FL,Almere,tx,52.40,5.32,0.0398,,,,2,nl-wikipedia-nl,2026-12-28
+nl-3fjgw,,,,107800,,,NL-GE,Nijmegen,tx,51.84,5.85,0.0794,,,,2,nl-wikipedia-nl,2026-12-28
+nl-346sv,,,,107800,,,NL-NH,Velsen,tx,52.46,4.59,0.0501,,,,3,nl-station-sites,2026-12-28
+nl-07rmd,,,,107900,,,NL-UT,Soest,tx,52.12,5.28,0.0251,,,,3,nl-station-sites,2026-12-28
