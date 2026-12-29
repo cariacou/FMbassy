@@ -110,7 +110,7 @@ makes it `major`, all of them `none`; `some` stays `some` while a row is left.
 `docs/numbers.json` has the percentage made of it: `fm_percent`, by country code, with `percent`, `have`, `total`, `unit`, `year`, `kind`, `source`. `have` is counted in the unit of the
 total: active rows of confidence 2 and 3, as the packs take them; only those with a frequency as transmitters. It is rounded down to a tenth. More here than the total is an error of the check. A country without a
 credible count has no entry and gets no percentage. 
-With a total the word follows from the percentage: `complete` from 95%, `most` from 80%, `major` from 50%; below that `national` where the national networks are in, else `some`. The check refuses another word.
+With a total the word follows from the percentage: `complete` from 95% (only against an official total of transmitters: one of stations says nothing of missing relays, an estimate mostly counts what is here), `most` from 80%, `major` from 50%; below that `national` where the national networks are in, else `some`. The check refuses another word.
 Without a total the word is a judgement. A total that counts AM stations too is not one of FM and stays out.
 
 ## Keys
@@ -133,13 +133,21 @@ a station and its certainty (`exact`, `network`, `region`), or nothing.
 **FM with a PI**
 1. Outside the Americas: the rows with exactly this PI in the countries it can mean. With an ECC that is the country of first digit and ECC (`rds_country`); without one, the
    receiver's own country and its neighbours (`neighbour`), those of them that have this first digit.
-2. If any of these rows has the tuned frequency (within 50kHz), only it and those without a frequency, which fit every one.
+2. If any of these rows has the tuned frequency (within 50kHz), only it. Rows without a frequency count when none has it.
 3. One station, and no row `ambiguous`: `exact`, under its own name. Several, all of one family (a parent and its stations, or some of these): the parent, `network`.
 4. Else a steady PS that is that of one of them; else, by place (below), the rows that are not `ambiguous`; else their parent, if they all have the same.
 5. No row at all, and the second digit is 4 to F: the network (`kind=network`, `regional=1`) that has a row of its own, or stations with regional codes, with the same first and the
    same last two digits. Exactly one: `network`.
-6. A receiver in US, CA or MX: a PI counts only together with the frequency. The rows with both; if there are none, the call sign computed from the PI (NRSC-4-B annex D, exceptions in
-   `rbds_special`), if it has a row on this very frequency.
+6. A receiver in US, CA or MX: a PI counts only together with the frequency. The rows with both; if there are none, the station with a row on this very frequency whose call sign gives the PI:
+   - United States: NRSC-4-B annex D, exceptions in `rbds_special`. A first digit 1 also stands for the call sign's own (D.7.4, for traffic data): WMIA is 7528 or 1528.
+   - Canada: the calls CFA, CFAA to CFZZ, then CH, CI, CJ and CK in the same way, are counted from C101 on, codes ending in 00 left out (CJXY = CBCB, CKZZ = CEC3); VOAR is CEC4, VOCM CEC5. A rebroadcaster
+     (CJXY-FM-1) has its station's code. The two countries' codes never meet.
+   - Mexico has no such rule.
+
+   Several such stations: the one within reach by place (below), else nothing. A booster (KPCC-FM2) counts as its station.
+7. A PI the pack doesn't know here (no active row of the countries it can mean has it, step 5 finds no network, and in the US, CA and MX it stands for no call sign and no row on this
+   frequency has it): as without a code, below, with three differences. Only rows without a code count, because another code is another station. Only those of the countries the PI's first
+   digit (and ECC) can mean. And the answer is `region`, also where the place found it. So a known PI that steps 1 to 6 leave open stays without an answer.
 
 **FM or AM without a code**: the rows on the frequency (FM within 50kHz, AM within 1kHz) in the receiver's country, and in its neighbours only when the own country is `most` or `complete` for the
 system.
@@ -226,9 +234,12 @@ Version: `YYYY.MM.N`, without leading zeros; every release has a higher one than
 | `seen`, `src2`, `station.area`, `links.dead`, `links.note` | | not in the pack |
 
 - Frequencies are integers in kHz, `system` is lower case (`fm`, `am`, `dab`, `hd`, `drm`), codes are upper-case hex.
-- `station.callsign` equal to `name`: no name on air is known, it is a call sign or, in Brazil, a kind of licence with its number. Don't show it as a brand.
+- `station.callsign` equal to `name`: no name on air is known, it is a call sign or what the licence says (Brazil: its kind and number; Spain: "Emisora municipal de" a town).
+  Don't show it as the station's name; `bearer.site` has the town. `tools/lookup.py` marks such an answer `nameless`.
 - `hd`: `facility` and `scope`, the subchannel. 1 is the station itself.
 - An ensemble whose id is not published has `eid` NULL and `mux`; such a row never answers a lookup by ensemble id.
+- `reach_km` is how far a transmitter is usually heard, from its power. It is shorter where a source that is not in the pack (one weak list, or a licence this edition may not carry)
+  has another station on the frequency nearby: then nobody but the clearly nearer station is answered.
 - `bearer_region` has the transmitter's own region and every one with an anchor point within its reach: "the only one here" must know all that can be heard.
 - A field whose own source (`origin`) is left out of a pack is empty in it.
 - `country` has every country of the repository, also one without a station in the pack: its only rows come from one source (confidence 1), or all its sources are left out of the open pack.
@@ -240,6 +251,7 @@ Version: `YYYY.MM.N`, without leading zeros; every release has a higher one than
 ## Logos
 - `logos/<cc>/<first character of the id>/<station id>.webp`, `-dark` for the variant on dark ground; `logos/logos.csv` is the index. WebP, square canvas, the logo whole with its own margins, never
   cropped, stretched or enlarged, at most 512px.
+- `weak` in logos.csv: why a better picture should replace this one first; not in the packs.
 - **Frozen**: a picture's key in the packs is the first 16 hex digits of the SHA-256 of the published WebP (`hash` in logos.csv is another one, the master file's). `PACK` = 512 (the
   longer side at most) and `QUALITY` = 80 in `tools/logos/pictures.py` stay as they are, and a published WebP is encoded once: only a changed logo is encoded again, because another encoder
   gives other bytes and every device would load every picture anew.

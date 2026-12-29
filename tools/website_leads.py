@@ -15,6 +15,7 @@ import net
 import stationdb as db
 
 COPY = os.path.join(os.path.dirname(db.REPO), "fmbassy-cache", "logos", "work", "wikidata.json.gz")
+STREAMS = os.path.join(os.path.dirname(db.REPO), "fmbassy-cache", "core", "rb", "radiobrowser_stations_20261227_212851.json.gz")
 CALLS = ("us", "ca", "mx", "ph", "jp", "au", "br", "ar", "cl")
 _copy = []
 
@@ -117,12 +118,42 @@ def by_name(cc, pages, one, used):
     return out
 
 
+def radio_browser(cc, one):
+    """station: the home page Radio-Browser's daily file gives it, by the same name, or in North America by its call sign; only where all its entries agree on the host."""
+    todo, _ = missing(cc)
+    names = collections.defaultdict(set)
+    for s in todo:
+        names[one(s["name"])].add(s["id"])
+    for r in db.read(cc, "names") if db.files(cc, "names") else ():
+        if r["kind"] == "brand" and r["station"] in {s["id"] for s in todo}:
+            names[one(r["name"])].add(r["station"])
+    calls = {re.sub(r"-(FM|AM|LP)$", "", s["name"]): s["id"] for s in todo if cc in CALLS and re.fullmatch(r"[KWCX][A-Z]{2,5}(-(FM|AM|LP))?", s["name"])}
+    out = collections.defaultdict(set)
+    with gzip.open(STREAMS, "rt", encoding="utf-8") as f:
+        for e in json.load(f):
+            url = (e["url_homepage"] or "").strip()
+            if (e["iso_3166_1"] or "").lower() != cc or not re.match(r"https?://[^\s/]+\.[a-z]{2,}", url):
+                continue
+            hit = names.get(one(e["name"] or ""), set())
+            found = {calls[c] for c in re.findall(r"\b[KWCX][A-Z]{2,5}\b", e["name"] or "") if c in calls}
+            for i in found if len(found) == 1 else hit if len(hit) == 1 else ():
+                out[i].add(url)
+    return {i: min(urls, key=len) for i, urls in out.items() if len({re.sub(r"^https?://(www\.)?|/.*$", "", u.lower()) for u in urls}) == 1}
+
+
 def listed(cc, refuses, one, extra):
     """[extra]: {station: (address, source, page)} of an association's list."""
     rows = {}
     for i, (url, q, how) in wikidata(cc, one).items():
         if refuses(url):
             rows[i] = dict(station=i, website=url, src="listed-wikidata", page=f"https://www.wikidata.org/wiki/{q}", how=how)
+    for i, url in radio_browser(cc, one).items():
+        if refuses(url):
+            same = i in rows and re.sub(r"^https?://(www\.)?", "", rows[i]["website"]).rstrip("/").lower() == re.sub(r"^https?://(www\.)?", "", url).rstrip("/").lower()
+            if same:  # two lists that know nothing of each other
+                rows[i].update(src2="listed-radio-browser", conf="2")
+            elif i not in rows:
+                rows[i] = dict(station=i, website=url, src="listed-radio-browser", page="https://backups.radio-browser.info/", how="name")
     for i, (url, src, page) in extra.items():
         if refuses(url):
             rows[i] = dict(station=i, website=url, src=src, page=page, how="list")

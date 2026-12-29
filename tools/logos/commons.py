@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Logos of Wikimedia Commons for stations whose own logo is held back (held_sites.csv): one file after the other, never the English Wikipedia.
+"""Logos of Wikimedia Commons for stations whose own site gives none that may be public: one file after the other, never the English Wikipedia.
 
-  python -I commons.py [FILE]      the stations of the list (ids), or every station whose only logo is held; then: collect.py collect
+  python -I commons.py [FILE]      the stations of the list (ids, or: id, tab, name of a file), or every station whose only logo is held; then: collect.py collect
 
 First all file pages: only a stated free licence or public domain counts; page, author and licence are recorded. Then the pictures at a standard width.
 Wikimedia's rules: robots.txt, a name with a contact (the project's own address, <cache>/contact.txt, for these hosts only), standard widths, one
@@ -15,17 +15,22 @@ from urllib.parse import unquote
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import collect  # noqa: E402
 import net  # noqa: E402
+import stations  # noqa: E402
 import store  # noqa: E402
 import wikimedia  # noqa: E402
 
 
 def wanted(only):
-    """station -> its Commons files in the candidates of the last full run."""
-    out = {}
-    with open(store.path("work", "wanted-wikimedia.csv"), encoding="utf-8", newline="") as f:
-        for r in csv.DictReader(f):
-            if r["station"] in only and "/wikipedia/commons/thumb/" in r["url"]:
-                out.setdefault(r["station"], []).append(r["url"])
+    """station -> the Commons files of its items and those a person found (searched.csv, `page` = the file's page)."""
+    out, wiki = {}, collect.Wiki()
+    for v in stations.load().values():
+        for s in v:
+            if s["id"] in only:
+                found = [u for it, _ in wiki.of(s) for u, where, _ in wikimedia.candidates(it, s["country"]) if where == "commons"]
+                found += [wikimedia.address(name, "commons", 960 if name.lower().endswith(".svg") else 500)
+                          for r in collect.searched().get(s["id"], []) for name in [collect.on_commons(r["page"])] if name]
+                if found:
+                    out[s["id"]] = list({u.split("/")[-2]: u for u in reversed(found)}.values())
     return out
 
 
@@ -54,10 +59,16 @@ def main():
         net.CONTACT = f.read().strip()
     if len(sys.argv) > 1:
         with open(sys.argv[1], encoding="utf-8") as f:
-            ids = {x.split()[0] for x in f if x.strip()}
+            lines = [x.rstrip("\n").split("\t") for x in f if x.strip()]
+        ids = {x[0].split()[0] for x in lines}
     else:
         ids = held()
-    todo, free, rows = wanted(ids), [], []
+    todo, free, rows = {}, [], []
+    if len(sys.argv) > 1 and len(lines[0]) > 1:  # a list of station, tab, name of the file
+        for s, name in lines:
+            todo.setdefault(s, []).append(wikimedia.address(name, "commons", 960 if name.lower().endswith(".svg") else 500))
+    else:
+        todo = wanted(ids)
     print("%d stations, %d with a file on Commons" % (len(ids), len(todo)), flush=True)
     for s, urls in sorted(todo.items()):
         for u in urls:

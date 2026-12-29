@@ -6,10 +6,10 @@ fm_high_khz: 108000
 fm_step_khz: 100
 am_step_khz: 9
 fm_level: major
-fm_as_of: 2026-12-28
-fm_basis: Flanders: the regulator's lists of VRT, national, network and all recognised local private radio with town and frequency; codes from the broadcasters' RadioDNS files (VRT) and RadioDNS name records with our own list of names; the French-speaking part: RTBF and the big private networks from RadioDNS name records with our own list of names, independent stations from the regulator's 2019 plan; BRF from transmitter tables
+fm_as_of: 2026-12-29
+fm_basis: Flanders: the regulator's lists of VRT, national, network and all recognised local private radio with town and frequency; the French Community: the decree with the frequencies and places of every private network, checked against the networks' own pages and RadioDNS names, RTBF from its own guide of 2016 and its RadioDNS names, independent stations from the regulator's 2019 plan; BRF from its own page
 am_level: none
 dab_level: some
 dab_as_of: 2026-12-28
 dab_basis: Only VRT's ensemble, from its RadioDNS file
-notes: Missing: PI codes of the local stations (neither regulator publishes them), changes in the French Community since 2019, DAB of RTBF and the private networks (their files need a key).
+notes: A place is the centre of the town a list names. Tipik in Brussels and Wavre, Classic 21 in Brussels and Liège and a few of VivaCité's frequencies lack a second source or a place. Missing: PI codes of the local stations and of Tipik (neither regulator publishes them), changes among the independent stations of the French Community since 2019 (the regulator's register is only in its web pages), Willy, DAB of RTBF and the private networks (their files need a key).

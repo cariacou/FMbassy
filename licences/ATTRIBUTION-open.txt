@@ -7,15 +7,21 @@ Open sources:
 
 - Dirección Nacional Electoral / ENACOM, argentina.gob.ar, CC BY 4.0, processed. (CC-BY-4.0) https://www.argentina.gob.ar/dine/listado-de-servicios-de-comunicacion-audiovisual
 - Data: RTR-GmbH - data.rtr.at, CC BY 4.0, processed. (CC-BY-4.0) https://data.rtr.at/api/v1/tables/MedienFrequenzbuch.csv
+- Data: RTR-GmbH - data.rtr.at, CC BY 4.0, processed. (CC-BY-4.0) https://data.rtr.at/api/v1/tables/MedienFrequenzbuch.csv
 - Based on Australian Communications and Media Authority (ACMA) data, CC BY 2.5 AU, processed. (CC-BY-2.5-AU) https://www.acma.gov.au/list-transmitters-licence-broadcast
 - Source: Ministério das Comunicações / Anatel (Brazil), open data, processed. (LicenseRef-BR-public-domain) https://www.gov.br/mcom/pt-br/acesso-a-informacao/dados-abertos
 - Radio-Browser (CC0-1.0) https://www.radio-browser.info/
 - Contains information licensed under the Open Government Licence - Canada. (OGL-Canada-2.0) https://open.canada.ca/data/en/dataset/508040d7-6fa9-46e4-afbc-aa61f3ca317e
 - Data: Bundesamt für Kommunikation (BAKOM), geo.admin.ch, processed. (LicenseRef-opendata-swiss-open-use) https://data.geo.admin.ch/ch.bakom.radio-fernsehsender/
 - Data: Český telekomunikační úřad, processed. (LicenseRef-CZ-open-data-no-rights) https://data.ctu.gov.cz/dataset/prehled-rozhlasovych-vysilacu
+- Czech Republic (Sbírka zákonů) (LicenseRef-public-domain) https://www.epravo.cz/top/zakony/sbirka-zakonu/vyhlaska-ze-dne-31-kvetna-2018-kterou-se-meni-vyhlaska-c-1552005-sb-o-zpusobu-tvorby-volacich-znacek-identifikacnich-cisel-a-kodu-jejich-pouzivani-a-o-druzich-radiokomunikacnich-sluzeb-pro-ktere-jsou-vyzadovany-22141.html
 - Wikidata (CC0-1.0) https://www.wikidata.org/wiki/Property:P7576
 - Junta de Castilla y León (CC-BY-4.0) https://datosabiertos.jcyl.es/web/jcyl/risp/es/ciencia-tecnologia/emisoras-fm-titularidad-privada/1284843864772.csv
+- Origen de los datos: Ministerio para la Transformación Digital y de la Función Pública (LicenseRef-ES-MTDFP-reuse) https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/areas-interes/espectro-radioelectrico/servicio-radiodifusion-sonora-tv/estaciones-radiodifusion-fm
+- radio-browser.info (LicenseRef-public-domain) https://backups.radio-browser.info/
 - Data: Traficom, CC BY 4.0, processed. (CC-BY-4.0) https://opendata.traficom.fi/api/v13/Radioasematiedot
+- Agence nationale des fréquences, données de novembre 2026 (etalab-2.0) https://www.data.gouv.fr/datasets/donnees-sur-les-installations-radioelectriques-de-plus-de-5-watts-1/
+- Direction de l'information légale et administrative (DILA), Journal officiel de la République française, articles published up to 2026-11 (etalab-2.0) https://echanges.dila.gouv.fr/OPENDATA/JORF/
 - Direction de l'information légale et administrative (DILA), Journal officiel de la République française, articles published up to 2026-11 (etalab-2.0) https://echanges.dila.gouv.fr/OPENDATA/JORF/
 - Contains Ofcom information licensed under the Open Government Licence v3.0. (OGL-UK-3.0) https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
 - Town coordinates: GeoNames, CC BY 4.0. (CC-BY-4.0) https://download.geonames.org/export/dump/
@@ -25,9 +31,13 @@ Open sources:
 - 出典：総務省ホームページ（全国民放FM局・ワイドFM局一覧）を加工して作成 (LicenseRef-PDL-1.0) https://www.soumu.go.jp/menu_seisaku/ictseisaku/housou_suishin/fm-list.html
 - 한국방송통신전파진흥원, 공공데이터포털 (data.go.kr) (LicenseRef-KOGL-0) https://www.data.go.kr/data/15173356/fileData.do
 - 방송미디어통신위원회, 공공데이터포털 (data.go.kr) (LicenseRef-KOGL-0) https://www.data.go.kr/data/15164116/fileData.do
+- Radio-Browser (LicenseRef-public-domain) https://backups.radio-browser.info/
+- Wikidata contributors (CC0) (CC0-1.0) https://www.wikidata.org/wiki/Property:P856
 - Consiliul Audiovizualului (CC-BY-4.0) https://dataset.gov.md/ru/dataset/registrul-furnizorilor-de-servicii-media-de-radiodifuziune-sonora
 - Station data: CRT (ex IFT), datos.gob.mx, CC BY 4.0, processed. (CC-BY-4.0) https://www.datos.gob.mx/dataset/infraestructura_estaciones_am_fm
 - Rijksinspectie Digitale Infrastructuur (CC0-1.0) https://www.rdi.nl/documenten/2024/08/13/overzicht-dab-en-dvb-t2-zenders
+- Rijksinspectie Digitale Infrastructuur (CC0-1.0) https://www.rdi.nl/documenten/2023/08/28/vergunningen-lco
+- adswill/OnAir-channels and its contributors (CC0-1.0) https://github.com/adswill/OnAir-channels
 - Source: Urząd Komunikacji Elektronicznej (bip.uke.gov.pl), processed. (LicenseRef-PL-public-sector-information) https://bip.uke.gov.pl/pozwolenia-radiowe/
 - Radio-Browser (LicenseRef-public-domain) https://backups.radio-browser.info/
 - 國家通訊傳播委員會，廣播電臺資料 (data.gov.tw 6445, 6446)，政府資料開放授權條款第1版 (OGDL-Taiwan-1.0) https://data.gov.tw/dataset/6445
@@ -47,10 +57,22 @@ Logos from Wikimedia Commons under a Creative Commons licence, which is that of 
 - Grupo ACIR, CC BY 4.0, https://commons.wikimedia.org/wiki/File:XHDFM-FM.png, scaled
 - Grupo ACIR, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:XHSH-FM.png, scaled
 - IHeartMedia, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KUCDlogo2023.png, scaled
+- Jeremy Shipe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KCNI_Hat_logo.png, scaled
+- JuanE0906, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KNOR_LOGO.jpg, scaled
+- KSLM Radio, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KSLM_LOGO.png, scaled
+- Mdc0791, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Canal_B.png, scaled
+- Media Bohemia, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hitrádio_FM_Plus_(2026-.png, scaled
+- Media Bohemia, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hitrádio_Orion_(2026-.png, scaled
 - MichellelynchiHeart, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:983try2015.png, scaled
+- ONAIR9214, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Europe1_FLAT.png, scaled
+- Prgi907, CC BY 4.0, https://commons.wikimedia.org/wiki/File:KBAYLogo.png, scaled
+- Radiodifusora Del Plata S.A., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Radio_Del_Plata_%28Logo_2020%29.jpg, scaled
 - Radiofabrik - Verein Freier Rundfunk Salzburg, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Rf_logo2008badge.svg, scaled
 - Reeves12, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KGOU_logo.png, scaled
+- SJConsulting, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Logo_Champagne_FM.png, scaled
+- Socialist Distancing, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hits_Radio.png, scaled
 - TMETSJETSYT, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:98.7_The_Gator_Logo.webp, scaled
+- TaiTietäväinen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Radio-helsinki.png, scaled
 - WCDB Albany, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wcdbsmalllogo.png, scaled
 - iHeartMedia, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KSSKHawaii-MAIN.png, scaled
 - iHeartMedia, Inc., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:MIX_102.9_LOGO.webp, scaled

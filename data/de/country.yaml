@@ -1,16 +1,16 @@
 code: DE
 name: Germany
 rds: yes
-fm_total: 3062
+fm_total: 2777
 fm_total_unit: transmitters
 fm_total_year: 2026
 fm_total_kind: estimate
 fm_total_source: https://de.wikipedia.org/wiki/Liste_der_UKW-H%C3%B6rfunksender_in_Deutschland
-fm_total_note: Entries of the German Wikipedia list of all FM transmitters, counted there in December 2026; no official count found
+fm_total_note: Counted in Wikipedia's list of German FM transmitters in December 2026, without its 286 entries that name no programme; no official count found
 fm_low_khz: 87500
 fm_high_khz: 108000
 fm_step_khz: 100
-fm_level: major
+fm_level: most
 fm_as_of: 2026-12-28
 fm_basis: The state media authorities' public-value list of 2026-11-27 (every public programme and the private ones with that status, with PI and frequencies per area) and the private broadcasters' open RadioDNS files
 am_level: none

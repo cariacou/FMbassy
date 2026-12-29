@@ -1,187 +1,419 @@
 station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
-ie-6atr1,,,,87600,,,IE-WH,Mullingar,,,,,,,,3,ie-station-sites,2026-12-28
-ie-c6sg8,,,,87700,,,IE-CO,Cork,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-hrxyh,,,,87700,,,IE-CO,Cork,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-003hc,,,,87700,,,IE-CO,Cork City,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-6atr1,,,,87700,,,IE-DL,Letterkenny,,,,,,,,3,ie-station-sites,2026-12-28
-ie-003hc,,,,87700,,,IE-LS,Portlaoise,,,,,,,,1,ie-cnam-temporary,2026-12-28
+ie-6atr1,,,,87600,,,IE-WH,Mullingar,town,53.52,-7.34,,,,,3,ie-station-sites,2026-12-29
+ie-c6sg8,,,,87700,,,IE-CO,Cork,town,51.90,-8.47,,,,,1,ie-cnam-temporary,2026-12-29
+ie-hrxyh,,,,87700,,,IE-CO,Cork,town,51.90,-8.47,,,,,1,ie-cnam-temporary,2026-12-29
+ie-003hc,,,,87700,,,IE-CO,Cork City,town,51.90,-8.47,,,,,1,ie-cnam-temporary,2026-12-29
+ie-6atr1,,,,87700,,,IE-DL,Letterkenny,town,54.95,-7.73,,,,,3,ie-station-sites,2026-12-29
+ie-003hc,,,,87700,,,IE-LS,Portlaoise,town,53.03,-7.30,,,,,1,ie-cnam-temporary,2026-12-29
 ie-e5feq,,,,87800,,,IE-G,,,,,,,,,3,ie-station-sites,2026-12-28
-ie-c6sg8,,,,87900,,,IE-G,Galway,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-hrxyh,,,,87900,,,IE-G,Galway,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-003hc,,,,87900,,,IE-G,Galway City,,,,,,,,1,ie-cnam-temporary,2026-12-28
+ie-97ckm,2201,E3,,87800,,,IE-LH,Clermont Carn,tx,54.08,-6.32,39.8,,,,3,ie-comreg-rte,2026-12-29
+ie-c6sg8,,,,87900,,,IE-G,Galway,town,53.27,-9.05,,,,,1,ie-cnam-temporary,2026-12-29
+ie-hrxyh,,,,87900,,,IE-G,Galway,town,53.27,-9.05,,,,,1,ie-cnam-temporary,2026-12-29
+ie-003hc,,,,87900,,,IE-G,Galway City,town,53.27,-9.05,,,,,1,ie-cnam-temporary,2026-12-29
 ie-003hc,,,,87900,,,IE-CO,North Cork,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-6atr1,,,,88000,,,IE-KY,Tralee,,,,,,,,3,ie-station-sites,2026-12-28
+ie-6atr1,,,,88000,,,IE-KY,Tralee,town,52.27,-9.70,,,,,3,ie-station-sites,2026-12-29
 ie-003hc,,,,88100,,,IE-KE,Part Kildare,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-jzhpx,,,,88400,,,IE-WH,Athlone,,,,,,,,3,ie-station-sites,2026-12-28
+ie-97ckm,2201,E3,,88200,,,IE-CO,Crosshaven,tx,51.79,-8.30,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88200,,,IE-SO,Truskmore,tx,54.37,-8.37,126,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88300,,,IE-CO,Castletownbere,tx,51.64,-10.00,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88300,,,IE-TA,Clonmel,tx,52.34,-7.69,1,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88300,,,IE-DL,Moville,tx,55.22,-7.02,1,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88300,,,IE-WD,Waterford City,tx,52.26,-7.13,0.1,,,,3,ie-comreg-rte,2026-12-29
+ie-jzhpx,,,,88400,,,IE-WH,Athlone,town,53.42,-7.94,,,,,3,ie-station-sites,2026-12-29
+ie-97ckm,2201,E3,,88400,,,IE-G,Casla,tx,53.29,-9.56,2,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88400,,,IE-KY,Knockmoyle,tx,52.21,-9.71,1,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88500,,,IE-WD,Dungarvan,tx,52.07,-7.73,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88500,,,IE-D,Three Rock,tx,53.24,-6.24,10,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88600,,,IE-CO,Mitchelstown,tx,52.31,-8.31,0.1,,,,3,ie-comreg-rte,2026-12-29
 ie-hj57w,,,,88700,,,IE-CO,"Coláiste Stiofáin, Cork",,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-7hmp2,,,,88700,,,IE-KK,Kilkenny,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,89800,,,IE-LK,Limerick,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,89900,,,IE-D,Dublin,,,,,,,,3,ie-station-sites,2026-12-28
+ie-7hmp2,,,,88700,,,IE-KK,Kilkenny,town,52.65,-7.25,,,,,3,ie-station-sites,2026-12-29
+ie-97ckm,2201,E3,,88700,,,IE-CO,Bantry,tx,51.67,-9.44,1,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88700,,,IE-KY,Mám Clasach,tx,52.14,-10.43,0.0501,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88800,,,IE-CE,Maghera,tx,52.97,-8.72,158,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88800,,,IE-DL,Magheraroarty,tx,55.14,-8.18,0.151,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88900,,,IE-DL,Malin,tx,55.33,-7.29,2,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,88900,,,IE-MN,Monaghan (Lugad),tx,54.19,-7.03,2.51,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89000,,,IE-CO,Kinsale,tx,51.70,-8.50,0.01,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89000,,,IE-KK,Suir Valley,tx,52.37,-7.27,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89100,,,IE-KY,Ballydavid,tx,52.20,-10.37,0.0302,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89100,,,IE-WW,Kippure,tx,53.18,-6.33,50.1,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89200,,,IE-KY,Cnoc an Óir,tx,52.52,-9.61,1,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89200,,,IE-DL,Holywell Hill,tx,55.00,-7.40,6.03,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89200,,,IE-CO,Spur Hill,tx,51.86,-8.52,5.01,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89300,,,IE-WH,Athlone,tx,53.42,-7.88,0.251,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89300,,,IE-MO,Castlebar,tx,53.93,-9.37,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89400,,,IE-CO,Fermoy,tx,52.15,-8.28,0.0501,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89400,,,IE-CE,Woodcock Hill,tx,52.72,-8.69,2.51,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89500,,,IE-KY,Cahirciveen,tx,51.87,-10.33,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89500,,,IE-G,Clifden,tx,53.51,-9.94,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89500,,,IE-WW,Greystones,tx,53.15,-6.10,1,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89600,,,IE-CW,Mount Leinster,tx,52.62,-6.78,200,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89600,,,IE-DL,Árainn Mhór,tx,54.98,-8.51,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89700,,,IE-DL,Ballybofey,tx,54.79,-7.75,0.501,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89700,,,IE-CO,Collins Barracks,tx,51.90,-8.47,0.0501,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89700,,,IE-CE,Lehinch,tx,52.99,-9.37,0.1,,,,3,ie-comreg-rte,2026-12-29
+ie-6atr1,,,,89800,,,IE-LK,Limerick,town,52.66,-8.62,,,,,3,ie-station-sites,2026-12-29
+ie-97ckm,2201,E3,,89800,,,IE-LD,Cairn Hill,tx,53.81,-7.72,19.9,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,89800,,,IE-DL,Fanad,tx,55.23,-7.66,3.98,,,,3,ie-comreg-rte,2026-12-29
+ie-6atr1,,,,89900,,,IE-D,Dublin,town,53.33,-6.25,,,,,3,ie-station-sites,2026-12-29
+ie-97ckm,2201,E3,,89900,,,IE-MO,Achill,tx,53.96,-10.03,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-97ckm,2201,E3,,90000,,,IE-KY,Mullaghanish,tx,51.98,-9.14,158,,,,3,ie-comreg-rte,2026-12-29
 ie-6atr1,,,,90100,,,IE-WW,"Bray, Greystones",,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,90100,,,IE-WD,Waterford,,,,,,,,3,ie-station-sites,2026-12-28
-ie-9kt4h,,,,90300,,,IE-D,Dublin,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-6atr1,,,,90300,,,IE-CE,Ennis,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,90400,,,IE-LH,Dundalk,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,90500,,,IE-CW,Carlow,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,90600,,,IE-WH,Athlone,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,90900,,,IE-CO,Cork,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,91200,,,IE-KY,Killarney,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,91700,,,IE-G,Galway,,,,,,,,3,ie-station-sites,2026-12-28
-ie-a4wb8,,,,92000,,,IE-LK,Limerick City,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-6atr1,,,,92100,,,IE-LH,Drogheda,,,,,,,,3,ie-station-sites,2026-12-28
+ie-6atr1,,,,90100,,,IE-WD,Waterford,town,52.26,-7.11,,,,,3,ie-station-sites,2026-12-29
+ie-97ckm,2201,E3,,90200,,,IE-TA,Kilduff,tx,52.84,-7.91,2.95,,,,3,ie-comreg-rte,2026-12-29
+ie-9kt4h,,,,90300,,,IE-D,Dublin,town,53.33,-6.25,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-6atr1,,,,90300,,,IE-CE,Ennis,town,52.84,-8.99,,,,,3,ie-station-sites,2026-12-29
+ie-6atr1,,,,90400,,,IE-LH,Dundalk,town,54.00,-6.42,,,,,3,ie-station-sites,2026-12-29
+ie-8tbk4,2202,E3,,90400,,,IE-CO,Crosshaven,tx,51.79,-8.30,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,90400,,,IE-SO,Truskmore,tx,54.37,-8.37,126,,,,3,ie-comreg-rte,2026-12-29
+ie-6atr1,,,,90500,,,IE-CW,Carlow,town,52.84,-6.93,,,,,3,ie-station-sites,2026-12-29
+ie-8tbk4,2202,E3,,90500,,,IE-CO,Castletownbere,tx,51.64,-10.00,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,90500,,,IE-TA,Clonmel,tx,52.34,-7.69,1,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,90500,,,IE-DL,Moville,tx,55.22,-7.02,1,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,90500,,,IE-WD,Waterford City,tx,52.26,-7.13,0.1,,,,3,ie-comreg-rte,2026-12-29
+ie-6atr1,,,,90600,,,IE-WH,Athlone,town,53.42,-7.94,,,,,3,ie-station-sites,2026-12-29
+ie-8tbk4,2202,E3,,90600,,,IE-G,Casla,tx,53.29,-9.56,2,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,90600,,,IE-KY,Knockmoyle,tx,52.21,-9.71,1,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,90700,,,IE-WD,Dungarvan,tx,52.07,-7.73,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,90700,,,IE-D,Three Rock,tx,53.24,-6.24,10,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,90800,,,IE-CO,Mitchelstown,tx,52.31,-8.31,0.1,,,,3,ie-comreg-rte,2026-12-29
+ie-6atr1,,,,90900,,,IE-CO,Cork,town,51.90,-8.47,,,,,3,ie-station-sites,2026-12-29
+ie-8tbk4,2202,E3,,90900,,,IE-CO,Bantry,tx,51.67,-9.44,1,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,90900,,,IE-KY,Mám Clasach,tx,52.14,-10.43,0.0501,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91000,,,IE-CE,Maghera,tx,52.97,-8.72,158,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91000,,,IE-DL,Magheraroarty,tx,55.14,-8.18,0.151,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91100,,,IE-DL,Malin,tx,55.33,-7.29,2,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91100,,,IE-MN,Monaghan (Lugad),tx,54.19,-7.03,2.51,,,,3,ie-comreg-rte,2026-12-29
+ie-6atr1,,,,91200,,,IE-KY,Killarney,town,52.06,-9.51,,,,,3,ie-station-sites,2026-12-29
+ie-8tbk4,2202,E3,,91200,,,IE-CO,Kinsale,tx,51.70,-8.50,0.01,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91200,,,IE-KK,Suir Valley,tx,52.37,-7.27,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91300,,,IE-KY,Ballydavid,tx,52.20,-10.37,0.0302,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91300,,,IE-WW,Kippure,tx,53.18,-6.33,50.1,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91400,,,IE-KY,Cnoc an Óir,tx,52.52,-9.61,1,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91400,,,IE-DL,Holywell Hill,tx,55.00,-7.40,6.03,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91400,,,IE-CO,Spur Hill,tx,51.86,-8.52,5.01,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91500,,,IE-WH,Athlone,tx,53.42,-7.88,0.251,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91500,,,IE-MO,Castlebar,tx,53.93,-9.37,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91600,,,IE-CO,Fermoy,tx,52.15,-8.28,0.0501,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91600,,,IE-CE,Woodcock Hill,tx,52.72,-8.69,2.51,,,,3,ie-comreg-rte,2026-12-29
+ie-6atr1,,,,91700,,,IE-G,Galway,town,53.27,-9.05,,,,,3,ie-station-sites,2026-12-29
+ie-8tbk4,2202,E3,,91700,,,IE-KY,Cahirciveen,tx,51.87,-10.33,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91700,,,IE-G,Clifden,tx,53.51,-9.94,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91700,,,IE-WW,Greystones,tx,53.15,-6.10,1,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91800,,,IE-CW,Mount Leinster,tx,52.62,-6.78,200,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91800,,,IE-DL,Árainn Mhór,tx,54.98,-8.51,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91900,,,IE-DL,Ballybofey,tx,54.79,-7.75,0.501,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,91900,,,IE-CE,Lehinch,tx,52.99,-9.37,0.1,,,,3,ie-comreg-rte,2026-12-29
+ie-a4wb8,,,,92000,,,IE-LK,Limerick City,town,52.66,-8.62,,,,,1,ie-cnam-temporary,2026-12-29
+ie-8tbk4,2202,E3,,92000,,,IE-LD,Cairn Hill,tx,53.81,-7.72,19.9,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,92000,,,IE-CO,Collins Barracks,tx,51.90,-8.47,0.0501,,,,3,ie-comreg-rte,2026-12-29
+ie-8tbk4,2202,E3,,92000,,,IE-DL,Fanad,tx,55.23,-7.66,3.98,,,,3,ie-comreg-rte,2026-12-29
+ie-6atr1,,,,92100,,,IE-LH,Drogheda,town,53.72,-6.35,,,,,3,ie-station-sites,2026-12-29
+ie-8tbk4,2202,E3,,92100,,,IE-MO,Achill,tx,53.96,-10.03,3.02,,,,3,ie-comreg-rte,2026-12-29
 ie-6atr1,,,,92200,,,IE-KE,"Newbridge, Naas",,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,92400,,,IE-MH,Navan,,,,,,,,3,ie-station-sites,2026-12-28
+ie-8tbk4,2202,E3,,92200,,,IE-KY,Mullaghanish,tx,51.98,-9.14,158,,,,3,ie-comreg-rte,2026-12-29
+ie-6atr1,,,,92400,,,IE-MH,Navan,town,53.65,-6.68,,,,,3,ie-station-sites,2026-12-29
 ie-3ag91,,,,92500,,,IE-CE,,,,,,,,,3,ie-station-sites,2026-12-28
-ie-2xeta,,,,92500,,,IE-D,Blanchardstown,,,,,,,,3,ie-station-sites,2026-12-28
-ie-003hc,,,,92800,,,IE-CN,Cavan,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-yz8jv,,,,93100,,,IE-CO,Cork,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,93100,,,IE-KK,Kilkenny,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,93400,,,IE-SO,Sligo,,,,,,,,3,ie-station-sites,2026-12-28
-ie-ng15p,,,,93900,,,IE-D,Dublin,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,94500,,,IE-WX,Wexford,,,,,,,,3,ie-station-sites,2026-12-28
-ie-g1gze,,,,94600,,,IE-KK,Graiguenamanagh,,,,,,,,3,ie-station-sites,2026-12-28
-ie-645g5,,,,94600,,,IE-RN,Roscommon,,,,,,,,3,ie-station-sites,2026-12-28
-ie-p81vw,,,,94700,,,IE-DL,Ballyshannon,,,,,,,,1,ie-wikipedia-stations,2026-12-28
+ie-2xeta,,,,92500,,,IE-D,Blanchardstown,town,53.39,-6.38,,,,,3,ie-station-sites,2026-12-29
+ie-z0n5d,2204,E3,,92600,,,IE-CO,Crosshaven,tx,51.79,-8.30,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,92600,,,IE-SO,Truskmore,tx,54.37,-8.37,126,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,92700,,,IE-CO,Castletownbere,tx,51.64,-10.00,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,92700,,,IE-TA,Clonmel,tx,52.34,-7.69,1,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,92700,,,IE-DL,Moville,tx,55.22,-7.02,1,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,92700,,,IE-WD,Waterford City,tx,52.26,-7.13,0.1,,,,3,ie-comreg-rte,2026-12-29
+ie-003hc,,,,92800,,,IE-CN,Cavan,town,53.99,-7.36,,,,,1,ie-cnam-temporary,2026-12-29
+ie-z0n5d,2204,E3,,92800,,,IE-G,Casla,tx,53.29,-9.56,2,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,92800,,,IE-KY,Knockmoyle,tx,52.21,-9.71,1,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,92900,,,IE-WD,Dungarvan,tx,52.07,-7.73,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,92900,,,IE-D,Three Rock,tx,53.24,-6.24,10,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93000,,,IE-CO,Mitchelstown,tx,52.31,-8.31,0.1,,,,3,ie-comreg-rte,2026-12-29
+ie-yz8jv,,,,93100,,,IE-CO,Cork,town,51.90,-8.47,,,,,3,ie-station-sites,2026-12-29
+ie-6atr1,,,,93100,,,IE-KK,Kilkenny,town,52.65,-7.25,,,,,3,ie-station-sites,2026-12-29
+ie-z0n5d,2204,E3,,93100,,,IE-CO,Bantry,tx,51.67,-9.44,1,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93100,,,IE-KY,Mám Clasach,tx,52.14,-10.43,0.0501,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93200,,,IE-CE,Maghera,tx,52.97,-8.72,158,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93200,,,IE-DL,Magheraroarty,tx,55.14,-8.18,0.151,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93300,,,IE-DL,Malin,tx,55.33,-7.29,2,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93300,,,IE-MN,Monaghan (Lugad),tx,54.19,-7.03,2.51,,,,3,ie-comreg-rte,2026-12-29
+ie-6atr1,,,,93400,,,IE-SO,Sligo,town,54.27,-8.47,,,,,3,ie-station-sites,2026-12-29
+ie-z0n5d,2204,E3,,93400,,,IE-CO,Kinsale,tx,51.70,-8.50,0.01,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93400,,,IE-KK,Suir Valley,tx,52.37,-7.27,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93500,,,IE-KY,Ballydavid,tx,52.20,-10.37,0.0302,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93500,,,IE-WW,Kippure,tx,53.18,-6.33,50.1,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93600,,,IE-KY,Cnoc an Óir,tx,52.52,-9.61,1,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93600,,,IE-DL,Holywell Hill,tx,55.00,-7.40,6.03,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93600,,,IE-CO,Spur Hill,tx,51.86,-8.52,5.01,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93700,,,IE-WH,Athlone,tx,53.42,-7.88,0.251,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93700,,,IE-MO,Castlebar,tx,53.93,-9.37,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93800,,,IE-CO,Fermoy,tx,52.15,-8.28,0.0501,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93800,,,IE-CE,Woodcock Hill,tx,52.72,-8.69,2.51,,,,3,ie-comreg-rte,2026-12-29
+ie-ng15p,,,,93900,,,IE-D,Dublin,town,53.33,-6.25,,,,,3,ie-station-sites,2026-12-29
+ie-z0n5d,2204,E3,,93900,,,IE-KY,Cahirciveen,tx,51.87,-10.33,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93900,,,IE-G,Clifden,tx,53.51,-9.94,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,93900,,,IE-WW,Greystones,tx,53.15,-6.10,1,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,94000,,,IE-CW,Mount Leinster,tx,52.62,-6.78,200,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,94000,,,IE-DL,Árainn Mhór,tx,54.98,-8.51,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,94100,,,IE-DL,Ballybofey,tx,54.79,-7.75,0.501,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,94100,,,IE-CO,Collins Barracks,tx,51.90,-8.47,0.0501,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,94100,,,IE-CE,Lehinch,tx,52.99,-9.37,0.1,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,94200,,,IE-LD,Cairn Hill,tx,53.81,-7.72,19.9,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,94200,,,IE-DL,Fanad,tx,55.23,-7.66,3.98,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,94300,,,IE-MO,Achill,tx,53.96,-10.03,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-z0n5d,2204,E3,,94400,,,IE-KY,Mullaghanish,tx,51.98,-9.14,158,,,,3,ie-comreg-rte,2026-12-29
+ie-6atr1,,,,94500,,,IE-WX,Wexford,town,52.33,-6.46,,,,,3,ie-station-sites,2026-12-29
+ie-g1gze,,,,94600,,,IE-KK,Graiguenamanagh,town,52.54,-6.95,,,,,3,ie-station-sites,2026-12-29
+ie-645g5,,,,94600,,,IE-RN,Roscommon,town,53.63,-8.18,,,,,3,ie-station-sites,2026-12-29
+ie-255pj,2207,E3,,94600,,,IE-WW,Bray,town,53.20,-6.10,,,,,3,ie-frequency-pages,2026-12-29
+ie-255pj,2207,E3,,94600,,,IE-KE,Naas,town,53.22,-6.67,,,,,3,ie-frequency-pages,2026-12-29
+ie-p81vw,,,,94700,,,IE-DL,Ballyshannon,town,54.50,-8.18,,,,,1,ie-wikipedia-stations,2026-12-29
 ie-4pfe2,,,,94700,,,IE-DL,Finn Valley,,,,,,,,3,ie-station-sites,2026-12-28
+ie-e6kr0,,,,94700,,,IE-TA,Keeper Hill,tx,52.75,-8.26,1,,,,2,ie-wikipedia-stations,2026-12-29
 ie-3ag91,,,,94800,,,IE-CE,,,,,,,,,3,ie-station-sites,2026-12-28
-ie-m994h,,,,94800,,,IE-WD,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-4xw91,,,,94800,,,IE-CN,Cavan,,,,,,,,3,ie-station-sites,2026-12-28
-ie-yv85a,,,,94900,,,IE-WW,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-jkfv4,,,,95000,,,IE-LK,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-003hc,,,,95000,,,IE-SO,Sligo,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-m994h,,,,95100,,,IE-WD,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
+ie-4xw91,,,,94800,,,IE-CN,Cavan,town,53.99,-7.36,,,,,3,ie-station-sites,2026-12-29
+ie-m994h,,,,94800,,,IE-WD,Dunmore East,town,52.15,-7.00,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-255pj,2207,E3,,94800,,,IE-CO,Bantry,town,51.68,-9.45,,,,,3,ie-frequency-pages,2026-12-29
+ie-255pj,2207,E3,,94800,,,IE-CO,Cork,town,51.90,-8.47,,,,,3,ie-frequency-pages,2026-12-29
+ie-yv85a,,,,94900,,,IE-WW,Avoca,town,52.85,-6.22,,,,,3,ie-frequency-pages,2026-12-29
+ie-255pj,2207,E3,,94900,,,IE-G,Clifden,town,53.49,-10.02,,,,,3,ie-frequency-pages,2026-12-29
+ie-255pj,2207,E3,,94900,,,IE-D,Three Rock,tx,53.24,-6.24,,,,,3,ie-frequency-pages,2026-12-29
+ie-003hc,,,,95000,,,IE-SO,Sligo,town,54.27,-8.47,,,,,1,ie-cnam-temporary,2026-12-29
+ie-jkfv4,,,,95000,,,IE-CE,Woodcock Hill,tx,52.72,-8.69,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-m994h,,,,95100,,,IE-WD,Dungarvan,town,52.09,-7.63,,,,,2,ie-wikipedia-stations,2026-12-29
 ie-ehz28,,,,95200,,,IE-CE,,,,,,,,,3,ie-station-sites,2026-12-28
 ie-4pfe2,,,,95200,,,IE-DL,West Donegal,,,,,,,,3,ie-station-sites,2026-12-28
-ie-ax93k,,,,95300,,,IE-TA,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-jkfv4,,,,95300,,,IE-LK,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-qc5mj,,,,95400,,,IE-WH,Athlone,,,,,,,,3,ie-station-sites,2026-12-28
+ie-yebw4,2203,E3,,95200,,,IE-LH,Clermont Carn,tx,54.08,-6.32,39.8,,,,3,ie-comreg-rte,2026-12-29
+ie-255pj,2207,E3,,95200,,,IE-CO,Fermoy,town,52.14,-8.28,,,,,3,ie-frequency-pages,2026-12-29
+ie-jkfv4,,,,95300,,,IE-LK,Barnagh,tx,52.42,-9.15,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-ax93k,,,,95300,,,IE-TA,Carrick-on-Suir,town,52.35,-7.41,,,,,2,ie-wikipedia-stations,2026-12-29
+ie-ax93k,,,,95300,,,IE-TA,Mullinahone,town,52.51,-7.50,,,,,2,ie-wikipedia-stations,2026-12-29
+ie-ax93k,,,,95300,,,IE-TA,Newcastle,town,52.27,-7.81,,,,,2,ie-wikipedia-stations,2026-12-29
+ie-ax93k,,,,95300,,,IE-TA,Newport,town,52.71,-8.41,,,,,2,ie-wikipedia-stations,2026-12-29
+ie-qc5mj,,,,95400,,,IE-WH,Athlone,town,53.42,-7.94,,,,,3,ie-station-sites,2026-12-29
+ie-rmzpp,241E,E3,,95400,,,IE-MO,Westport,town,53.80,-9.52,,,,,1,ie-wikipedia-stations,2026-12-29
 ie-ehz28,,,,95500,,,IE-CE,,,,,,,,,3,ie-station-sites,2026-12-28
-ie-94j3b,,,,95500,,,IE-D,Saggart,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-w4rav,,,,95600,,,IE-WX,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-4yw84,,,,95700,,,IE-RN,Boyle,,,,,,,,3,ie-station-sites,2026-12-28
-ie-z93d6,,,,95700,,,IE-WW,Bray Head,,,,,,,,3,ie-station-sites,2026-12-28
-ie-qc5mj,,,,95700,,,IE-OY,Tullamore,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6atr1,,,,95800,,,IE-TA,Clonmel,,,,,,,,3,ie-station-sites,2026-12-28
+ie-94j3b,,,,95500,,,IE-D,Saggart,town,53.28,-6.44,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-rmzpp,241E,E3,,95500,,,IE-MO,Ballina,town,54.12,-9.17,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-sj2eq,,,,95600,,,IE-CO,Mitchelstown,town,52.27,-8.27,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-w4rav,,,,95600,,,IE-CW,Mount Leinster,tx,52.62,-6.78,4,,,,1,ie-wikipedia-stations,2026-12-29
+ie-4yw84,,,,95700,,,IE-RN,Boyle,town,53.97,-8.30,,,,,3,ie-station-sites,2026-12-29
+ie-z93d6,,,,95700,,,IE-WW,Bray Head,tx,53.19,-6.08,,,,,3,ie-station-sites,2026-12-29
+ie-qc5mj,,,,95700,,,IE-OY,Tullamore,town,53.27,-7.49,,,,,3,ie-station-sites,2026-12-29
+ie-6atr1,,,,95800,,,IE-TA,Clonmel,town,52.35,-7.70,,,,,3,ie-station-sites,2026-12-29
+ie-sj2eq,,,,95800,,,IE-CO,Fermoy,town,52.14,-8.28,,,,,1,ie-wikipedia-stations,2026-12-29
 ie-kce7j,,,,95800,,,IE-DL,Finn Valley,,,,,,,,1,ie-cnam-temporary,2026-12-28
 ie-d2caq,,,,95800,,,IE-G,"Galway, Clifden",,,,,,,,3,ie-station-sites,2026-12-28
-ie-94j3b,,,,95800,,,IE-LH,Mount Oriel,,,,,,,,1,ie-wikipedia-stations,2026-12-28
+ie-94j3b,,,,95800,,,IE-LH,Mount Oriel,tx,53.79,-6.51,,,,,2,ie-wikipedia-stations,2026-12-29
 ie-ehz28,,,,95900,,,IE-CE,,,,,,,,,3,ie-station-sites,2026-12-28
-ie-evbgc,,,,96000,,,IE-D,Ballyfermot,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-g1gze,,,,96000,,,IE-KK,Kilkenny,,,,,,,,3,ie-station-sites,2026-12-28
-ie-qc5mj,,,,96100,,,IE-WH,Castlepollard,,,,,,,,3,ie-station-sites,2026-12-28
-ie-sech1,,,,96200,,,IE-KY,,,,,,,,,3,ie-station-sites,2026-12-28
+ie-evbgc,,,,96000,,,IE-D,Ballyfermot,town,53.34,-6.35,,,,,1,ie-cnam-temporary,2026-12-29
+ie-sj2eq,,,,96000,,,IE-CO,Carrigaline,town,51.81,-8.40,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-g1gze,,,,96000,,,IE-KK,Kilkenny,town,52.65,-7.25,,,,,3,ie-station-sites,2026-12-29
+ie-qc5mj,,,,96100,,,IE-WH,Castlepollard,town,53.68,-7.30,,,,,3,ie-station-sites,2026-12-29
+ie-rmzpp,241E,E3,,96100,,,IE-MO,Kiltimagh,town,53.85,-9.00,,,,,2,ie-wikipedia-stations,2026-12-29
 ie-w4rav,,,,96200,,,IE-WX,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-yv85a,,,,96200,,,IE-WW,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-qc5mj,,,,96200,,,IE-LS,Portlaoise,,,,,,,,3,ie-station-sites,2026-12-28
+ie-yv85a,,,,96200,,,IE-WW,Bray Head,tx,53.19,-6.08,,,,,3,ie-frequency-pages,2026-12-29
+ie-sj2eq,,,,96200,,,IE-CO,Clonakilty,town,51.62,-8.87,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-sj2eq,,,,96200,,,IE-CO,Macroom,town,51.91,-8.97,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-qc5mj,,,,96200,,,IE-LS,Portlaoise,town,53.03,-7.30,,,,,3,ie-station-sites,2026-12-29
 ie-g1gze,,,,96200,,,IE-CW,South Carlow,,,,,,,,3,ie-station-sites,2026-12-28
-ie-4xw91,,,,96300,,,IE-MN,Monaghan,,,,,,,,3,ie-station-sites,2026-12-28
-ie-ehz28,,,,96400,,,IE-CE,,,,,,,,,3,ie-station-sites,2026-12-28
+ie-sech1,2418,E3,,96200,,,IE-KY,,,,,,,,,3,ie-station-sites,2026-12-29
+ie-4xw91,,,,96300,,,IE-MN,Monaghan,town,54.25,-6.97,,,,,3,ie-station-sites,2026-12-29
 ie-w4rav,,,,96400,,,IE-WX,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-wqjxn,,,,96400,,,IE-D,Lucan,,,,,,,,3,ie-station-sites,2026-12-28
+ie-sj2eq,,,,96400,,,IE-CO,Bantry,town,51.68,-9.45,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-wqjxn,,,,96400,,,IE-D,Lucan,town,53.36,-6.45,,,,,3,ie-station-sites,2026-12-29
+ie-ehz28,,,,96400,,,IE-CE,Maghera,tx,52.97,-8.72,5,,,,3,ie-station-sites,2026-12-29
+ie-sj2eq,2084,E3,,96400,,,IE-CO,Cork,town,51.90,-8.47,,,,,1,ie-wikipedia-stations,2026-12-29
 ie-94j3b,,,,96500,,,,"Athboy, Dundalk, Carlingford",,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-qc5mj,,,,96500,,,IE-WH,Mullingar,,,,,,,,3,ie-station-sites,2026-12-28
+ie-qc5mj,,,,96500,,,IE-WH,Mullingar,town,53.52,-7.34,,,,,3,ie-station-sites,2026-12-29
 ie-ehz28,,,,96600,,,IE-CE,,,,,,,,,3,ie-station-sites,2026-12-28
-ie-sech1,,,,96600,,,IE-KY,,,,,,,,,3,ie-station-sites,2026-12-28
 ie-g1gze,,,,96600,,,IE-KK,"Johnstown, Urlingford",,,,,,,,3,ie-station-sites,2026-12-28
+ie-sech1,2418,E3,,96600,,,IE-KY,,,,,,,,,3,ie-station-sites,2026-12-29
+ie-yebw4,2203,E3,,96700,,,IE-D,Three Rock,tx,53.24,-6.24,10,,,,3,ie-comreg-rte,2026-12-29
 ie-d2caq,,,,96800,,,IE-G,County Galway,,,,,,,,3,ie-station-sites,2026-12-28
-ie-g1gze,,,,96900,,,IE-CW,Carlow,,,,,,,,3,ie-station-sites,2026-12-28
-ie-sech1,,,,97000,,,IE-KY,,,,,,,,,3,ie-station-sites,2026-12-28
-ie-ax93k,,,,97100,,,IE-TA,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-sech1,,,,97200,,,IE-KY,,,,,,,,,3,ie-station-sites,2026-12-28
-ie-d2caq,,,,97200,,,IE-G,Gort,,,,,,,,3,ie-station-sites,2026-12-28
+ie-sj2eq,,,,96800,,,IE-CO,Kinsale,town,51.71,-8.53,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-sj2eq,,,,96800,,,IE-CO,Youghal,town,51.95,-7.85,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-g1gze,,,,96900,,,IE-CW,Carlow,town,52.84,-6.93,,,,,3,ie-station-sites,2026-12-29
+ie-8tbk4,2202,E3,,97000,,,IE-LH,Clermont Carn,tx,54.08,-6.32,39.8,,,,3,ie-comreg-rte,2026-12-29
+ie-sech1,2418,E3,Kerry,97000,,,IE-KY,Mullaghanish,tx,51.98,-9.14,20,,,,3,ie-station-sites,2026-12-29
+ie-ax93k,,,,97100,,,IE-TA,Clonmel,town,52.35,-7.70,,,,,2,ie-wikipedia-stations,2026-12-29
+ie-rmzpp,241E,E3,,97100,,,IE-MO,Achill,town,53.93,-9.91,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-d2caq,,,,97200,,,IE-G,Gort,town,53.07,-8.82,,,,,3,ie-station-sites,2026-12-29
 ie-4yw84,,,,97200,,,IE-LM,South Leitrim,,,,,,,,3,ie-station-sites,2026-12-28
+ie-255pj,2207,E3,,97200,,,IE-CO,Youghal,town,51.95,-7.85,,,,,3,ie-frequency-pages,2026-12-29
+ie-sech1,2418,E3,,97200,,,IE-KY,Knockmoyle,tx,52.21,-9.71,0.3,,,,3,ie-station-sites,2026-12-29
 ie-5t8b9,,,,97300,,,IE-KE,South Kildare,,,,,,,,3,ie-station-sites,2026-12-28
 ie-de32t,2205,E3,,97300,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
 ie-5aq6m,,,,97400,,,IE-D,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
 ie-d2caq,,,,97400,,,IE-G,"South Connemara, East Galway",,,,,,,,3,ie-station-sites,2026-12-28
-ie-m994h,,,,97500,,,IE-WD,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-4xw91,,,,97500,,,IE-MN,Carrickmacross,,,,,,,,3,ie-station-sites,2026-12-28
-ie-sech1,,,,97600,,,IE-KY,,,,,,,,,3,ie-station-sites,2026-12-28
+ie-255pj,2207,E3,,97400,,,IE-CO,Carrigaline,town,51.81,-8.40,,,,,3,ie-frequency-pages,2026-12-29
+ie-4xw91,,,,97500,,,IE-MN,Carrickmacross,town,53.97,-6.72,,,,,3,ie-station-sites,2026-12-29
+ie-m994h,,,,97500,,,IE-WD,Waterford,town,52.26,-7.11,,,,,2,ie-wikipedia-stations,2026-12-29
 ie-5t8b9,,,,97600,,,IE-KE,North Kildare,,,,,,,,3,ie-station-sites,2026-12-28
-ie-6s1eq,,,,97700,,,IE-LH,Dundalk,,,,,,,,3,ie-station-sites,2026-12-28
-ie-5aq6m,,,,98100,,,IE-D,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-gyx3x,,,,98300,,,IE-CO,Cork,,,,,,,,3,ie-station-sites,2026-12-28
-ie-003hc,,,,99500,,,IE-WW,Bray,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-003hc,,,,99800,,,IE-LD,Longford,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-yv85a,,,,99900,,,IE-WW,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-00z48,,,,99900,,,IE-LK,Limerick,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-de32t,2205,E3,,100000,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-svk6m,,,,100100,,,IE-CO,Bere Island,,,,,,,,1,ie-cnam-temporary,2026-12-28
+ie-sech1,2418,E3,,97600,,,IE-KY,,,,,,,,,3,ie-station-sites,2026-12-29
+ie-6s1eq,,,,97700,,,IE-LH,Dundalk,town,54.00,-6.42,,,,,3,ie-station-sites,2026-12-29
+ie-yebw4,2203,E3,,97800,,,IE-CO,Crosshaven,tx,51.79,-8.30,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,97800,,,IE-SO,Truskmore,tx,54.37,-8.37,126,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,97900,,,IE-CO,Castletownbere,tx,51.64,-10.00,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,97900,,,IE-TA,Clonmel,tx,52.34,-7.69,1,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,97900,,,IE-DL,Moville,tx,55.22,-7.02,1,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,97900,,,IE-WD,Waterford City,tx,52.26,-7.13,0.1,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98000,,,IE-G,Casla,tx,53.29,-9.56,2,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98000,,,IE-KY,Knockmoyle,tx,52.21,-9.71,1,,,,3,ie-comreg-rte,2026-12-29
+ie-5aq6m,2016,E3,,98100,,,IE-D,Three Rock,tx,53.24,-6.24,5,,,,1,ie-wikipedia-stations,2026-12-29
+ie-yebw4,2203,E3,,98100,,,IE-WD,Dungarvan,tx,52.07,-7.73,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98200,,,IE-CO,Mitchelstown,tx,52.31,-8.31,0.1,,,,3,ie-comreg-rte,2026-12-29
+ie-gyx3x,,,,98300,,,IE-CO,Cork,town,51.90,-8.47,,,,,3,ie-station-sites,2026-12-29
+ie-yebw4,2203,E3,,98300,,,IE-CO,Bantry,tx,51.67,-9.44,1,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98300,,,IE-KY,Mám Clasach,tx,52.14,-10.43,0.0501,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98400,,,IE-CE,Maghera,tx,52.97,-8.72,158,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98400,,,IE-DL,Magheraroarty,tx,55.14,-8.18,0.151,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98500,,,IE-DL,Malin,tx,55.33,-7.29,2,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98500,,,IE-MN,Monaghan (Lugad),tx,54.19,-7.03,2.51,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98600,,,IE-CO,Kinsale,tx,51.70,-8.50,0.01,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98600,,,IE-KK,Suir Valley,tx,52.37,-7.27,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98700,,,IE-KY,Cnoc an Óir,tx,52.52,-9.61,2,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,RTElyric,98700,,,IE-WW,Kippure,tx,53.18,-6.33,50.1,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98800,,,IE-KY,Ballydavid,tx,52.20,-10.37,0.0602,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98800,,,IE-DL,Holywell Hill,tx,55.00,-7.40,6.03,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98800,,,IE-CO,Spur Hill,tx,51.86,-8.52,5.01,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98900,,,IE-WH,Athlone,tx,53.42,-7.88,0.251,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,98900,,,IE-MO,Castlebar,tx,53.93,-9.37,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99000,,,IE-CO,Fermoy,tx,52.15,-8.28,0.0501,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99000,,,IE-CE,Woodcock Hill,tx,52.72,-8.69,2.51,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99100,,,IE-KY,Cahirciveen,tx,51.87,-10.33,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99100,,,IE-G,Clifden,tx,53.51,-9.94,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99100,,,IE-WW,Greystones,tx,53.15,-6.10,1,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99200,,,IE-CW,Mount Leinster,tx,52.62,-6.78,200,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99200,,,IE-DL,Árainn Mhór,tx,54.98,-8.51,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99300,,,IE-DL,Ballybofey,tx,54.79,-7.75,0.501,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99300,,,IE-CO,Collins Barracks,tx,51.90,-8.47,0.0501,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99300,,,IE-CE,Lehinch,tx,52.99,-9.37,0.1,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99400,,,IE-LD,Cairn Hill,tx,53.81,-7.72,19.9,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99400,,,IE-DL,Fanad,tx,55.23,-7.66,3.98,,,,3,ie-comreg-rte,2026-12-29
+ie-003hc,,,,99500,,,IE-WW,Bray,town,53.20,-6.10,,,,,1,ie-cnam-temporary,2026-12-29
+ie-yebw4,2203,E3,,99500,,,IE-MO,Achill,tx,53.96,-10.03,3.02,,,,3,ie-comreg-rte,2026-12-29
+ie-yebw4,2203,E3,,99600,,,IE-KY,Mullaghanish,tx,51.98,-9.14,158,,,,3,ie-comreg-rte,2026-12-29
+ie-003hc,,,,99800,,,IE-LD,Longford,town,53.73,-7.80,,,,,1,ie-cnam-temporary,2026-12-29
+ie-yv85a,,,,99900,,,IE-WW,Blessington,town,53.17,-6.53,,,,,3,ie-frequency-pages,2026-12-29
+ie-00z48,,,,99900,,,IE-LK,Limerick,town,52.66,-8.62,,,,,3,ie-frequency-pages,2026-12-29
+ie-de32t,2205,E3,,100000,,,IE-SO,Truskmore,tx,54.37,-8.37,125,,,,2,ie-radiodns-names,2026-12-29
+ie-svk6m,,,,100100,,,IE-CO,Bere Island,town,51.64,-9.90,,,,,1,ie-cnam-temporary,2026-12-29
 ie-de32t,2205,E3,,100100,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-de32t,2205,E3,,100200,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-z93d6,,,,100300,,,IE-D,Three Rock,,,,,,,,3,ie-station-sites,2026-12-28
+ie-de32t,2205,E3,,100200,,,IE-KY,Knockmoyle,tx,52.21,-9.71,1,,,,2,ie-radiodns-names,2026-12-29
+ie-z93d6,,,,100300,,,IE-D,Three Rock,tx,53.24,-6.24,12.5,,,,3,ie-station-sites,2026-12-29
 ie-de32t,2205,E3,,100300,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-fdpn5,,,,100500,,,IE-CO,Cork City,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-z93d6,,,,100500,,,IE-KE,Saggart Hill,,,,,,,,3,ie-station-sites,2026-12-28
-ie-de32t,2205,E3,,100600,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
+ie-fdpn5,,,,100500,,,IE-CO,Cork City,town,51.90,-8.47,,,,,1,ie-cnam-temporary,2026-12-29
+ie-z93d6,,,,100500,,,IE-KE,Saggart Hill,town,53.28,-6.44,,,,,3,ie-station-sites,2026-12-29
+ie-de32t,2205,E3,,100600,,,IE-CE,Maghera,tx,52.97,-8.72,160,,,,2,ie-radiodns-names,2026-12-29
 ie-de32t,2205,E3,,100700,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
 ie-hsct1,,,,100800,,,IE-DL,"Ardara, Glenties",,,,,,,,1,ie-cnam-temporary,2026-12-28
 ie-de32t,2205,E3,,100800,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-de32t,2205,E3,,100900,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-de32t,2205,E3,,101000,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
+ie-de32t,2205,E3,,100900,,,IE-WW,Kippure,tx,53.18,-6.33,50,,,,2,ie-radiodns-names,2026-12-29
+ie-de32t,2205,E3,,101000,,,IE-DL,Holywell Hill,tx,55.00,-7.40,6,,,,2,ie-radiodns-names,2026-12-29
+ie-de32t,2205,E3,,101000,,,IE-CO,Spur Hill,tx,51.86,-8.52,5,,,,2,ie-wikipedia-masts,2026-12-29
 ie-de32t,2205,E3,,101100,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
 ie-de32t,2205,E3,,101200,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-qs26h,,,,101300,,,IE-G,Galway,,,,,,,,1,ie-wikipedia-stations,2026-12-28
+ie-qs26h,,,,101300,,,IE-G,Galway,town,53.27,-9.05,,,,,1,ie-wikipedia-stations,2026-12-29
 ie-de32t,2205,E3,,101300,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-de32t,2205,E3,,101400,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
+ie-de32t,2205,E3,,101400,,,IE-CW,Mount Leinster,tx,52.62,-6.78,200,,,,2,ie-radiodns-names,2026-12-29
 ie-de32t,2205,E3,,101500,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-de32t,2205,E3,,101600,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
+ie-de32t,2205,E3,,101600,,,IE-LD,Cairn Hill,tx,53.81,-7.72,20,,,,2,ie-radiodns-names,2026-12-29
 ie-de32t,2205,E3,,101700,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-de32t,2205,E3,,101800,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
+ie-de32t,2205,E3,,101800,,,IE-KY,Mullaghanish,tx,51.98,-9.14,160,,,,2,ie-radiodns-names,2026-12-29
+ie-de32t,2205,E3,,101800,,,IE-D,Three Rock,tx,53.24,-6.24,0.5,,,,2,ie-wikipedia-masts,2026-12-29
+ie-b99mz,,,,102000,,,IE-CW,Mount Leinster,tx,52.62,-6.78,4,,,,1,ie-wikipedia-masts,2026-12-29
 ie-4pfe2,,,,102100,,,IE-DL,"Castlefin, Lifford",,,,,,,,3,ie-station-sites,2026-12-28
-ie-y8n15,,,,102200,,,IE-D,Dublin,,,,,,,,1,ie-wikipedia-stations,2026-12-28
+ie-xh50b,,,,102100,,,IE-CE,Maghera,tx,52.97,-8.72,5,,,,1,ie-wikipedia-masts,2026-12-29
+ie-b99mz,,,,102200,,,IE-WD,Dungarvan,town,52.09,-7.63,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-y8n15,,,,102200,,,IE-D,Three Rock,tx,53.24,-6.24,2,,,,1,ie-wikipedia-stations,2026-12-29
+ie-e6kr0,,,,102300,,,IE-CE,Ennistymon,town,52.94,-9.29,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-b99mz,,,,102400,,,IE-TA,Clonmel,town,52.35,-7.70,,,,,1,ie-wikipedia-stations,2026-12-29
 ie-qc5mj,,,,102400,,,IE-LS,South Laois,,,,,,,,3,ie-station-sites,2026-12-28
-ie-p81vw,,,,102500,,,,Truskmore,,,,,,,,1,ie-wikipedia-stations,2026-12-28
+ie-e6kr0,,,,102500,,,IE-KY,Knockmoyle,tx,52.21,-9.71,2.5,,,,1,ie-wikipedia-masts,2026-12-29
+ie-p81vw,,,,102500,,,IE-SO,Truskmore,tx,54.37,-8.37,,,,,2,ie-wikipedia-masts,2026-12-29
+ie-2brdz,,,,102600,,,IE-CO,Cork,town,51.90,-8.47,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-b99mz,,,,102600,,,IE-WX,Gorey,town,52.67,-6.29,,,,,1,ie-wikipedia-stations,2026-12-29
 ie-qc5mj,,,,102600,,,IE-LS,"Stradbally, Borris-in-Ossory",,,,,,,,3,ie-station-sites,2026-12-28
 ie-4pfe2,,,,102600,,,IE-DL,West Donegal,,,,,,,,3,ie-station-sites,2026-12-28
-ie-yv85a,,,,102900,,,IE-WW,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-cjqm4,,,,102900,,,IE-MO,Castlebar,,,,,,,,3,ie-station-sites,2026-12-28
-ie-gmsda,,,,102900,,,IE-G,Loughrea,,,,,,,,3,ie-station-sites,2026-12-28
-ie-p81vw,,,,103000,,,IE-DL,Glencolumbkille,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-5dq1x,,,,103200,,,IE-D,Dublin,,,,,,,,3,ie-station-sites,2026-12-28
-ie-ax93k,,,,103300,,,IE-TA,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
+ie-2brdz,,,,102700,,,IE-CO,Bantry,town,51.68,-9.45,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-e6kr0,,,,102700,,,IE-CE,Ben Dash,tx,52.79,-9.17,10,,,,1,ie-wikipedia-stations,2026-12-29
+ie-z0n5d,2204,E3,,102700,,,IE-LH,Clermont Carn,tx,54.08,-6.32,39.8,,,,3,ie-comreg-rte,2026-12-29
+ie-b99mz,,,,102800,,,IE-WD,Carrickpherish,town,52.26,-7.11,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-yv85a,,,,102900,,,IE-WW,Baltinglass,town,52.94,-6.71,,,,,3,ie-frequency-pages,2026-12-29
+ie-cjqm4,,,,102900,,,IE-MO,Castlebar,town,53.85,-9.30,,,,,3,ie-station-sites,2026-12-29
+ie-e6kr0,,,,102900,,,IE-KY,Kilkeveragh,tx,51.87,-10.33,3,,,,1,ie-wikipedia-stations,2026-12-29
+ie-gmsda,,,,102900,,,IE-G,Loughrea,town,53.20,-8.57,,,,,3,ie-station-sites,2026-12-29
+ie-2brdz,,,,102900,,,IE-CO,Mitchelstown,town,52.27,-8.27,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-e6kr0,,,,102900,,,IE-KY,Tullig,town,52.06,-9.51,0.1,,,,1,ie-wikipedia-stations,2026-12-29
+ie-yv85a,,,,102900,,,IE-WW,Wicklow,town,52.98,-6.05,,,,,3,ie-frequency-pages,2026-12-29
+ie-p81vw,,,,103000,,,IE-DL,Glencolumbkille,town,54.71,-8.73,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-2brdz,,,,103000,,,IE-CO,Kinsale,town,51.71,-8.53,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-2brdz,,,,103000,,,IE-CO,Youghal,town,51.95,-7.85,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-e6kr0,23E1,E3,SPIN SW,103000,,,IE-CE,Woodcock Hill,tx,52.72,-8.69,0.5,,,,1,ie-wikipedia-stations,2026-12-29
+ie-xh50b,,,,103100,,,IE-LD,Cairn Hill,tx,53.81,-7.72,5,,,,1,ie-wikipedia-masts,2026-12-29
+ie-b99mz,,,,103100,,,IE-TA,Carrick-on-Suir,town,52.35,-7.41,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-b99mz,,,,103100,,,IE-WX,Forth Mountain,tx,52.32,-6.56,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-5dq1x,,,,103200,,,IE-D,Three Rock,tx,53.24,-6.24,1,,,,3,ie-station-sites,2026-12-29
+ie-2brdz,,,,103300,,,IE-CO,Fermoy,town,52.14,-8.28,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-ax93k,,,,103300,,,IE-TA,Laghtseefin,tx,52.62,-8.08,,,,,2,ie-wikipedia-stations,2026-12-29
 ie-4pfe2,,,,103300,,,IE-DL,North Donegal,,,,,,,,3,ie-station-sites,2026-12-28
 ie-vfzcs,2206,E3,,103300,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
 ie-qc5mj,,,,103500,,,,,,,,,,,,3,ie-station-sites,2026-12-28
-ie-vxksr,,,,103800,,,IE-D,Dublin,,,,,,,,1,ie-wikipedia-stations,2026-12-28
+ie-2brdz,,,,103500,,,IE-CO,Carrigaline,town,51.81,-8.40,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-vxksr,,,,103800,,,IE-D,Three Rock,tx,53.24,-6.24,5,,,,2,ie-wikipedia-masts,2026-12-29
 ie-003hc,,,,103800,,,,"Wexford, Waterford, Kilkenny, Tipperary",,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-ax93k,,,,103900,,,IE-TA,,,,,,,,,1,ie-wikipedia-stations,2026-12-28
+ie-2brdz,,,,103900,,,IE-CO,Clonakilty,town,51.62,-8.87,,,,,1,ie-wikipedia-stations,2026-12-29
+ie-ax93k,,,,103900,,,IE-TA,Kilduff,tx,52.84,-7.91,,,,,2,ie-wikipedia-stations,2026-12-29
+ie-2brdz,,,,103900,,,IE-CO,Macroom,town,51.91,-8.97,,,,,1,ie-wikipedia-stations,2026-12-29
 ie-4yw84,,,,104100,,,,"Longford, Roscommon",,,,,,,,3,ie-station-sites,2026-12-28
-ie-003hc,,,,104200,,,IE-LH,Louth,,,,,,,,1,ie-cnam-temporary,2026-12-28
+ie-ddw1c,,,,104200,,,IE-CO,Carrigaline,town,51.81,-8.40,0.1,,,,1,ie-wikipedia-stations,2026-12-29
+ie-003hc,,,,104200,,,IE-LH,Louth,town,53.95,-6.54,,,,,1,ie-cnam-temporary,2026-12-29
+ie-255pj,2207,E3,,104200,,,IE-LK,Limerick,town,52.66,-8.62,,,,,3,ie-frequency-pages,2026-12-29
 ie-003hc,,,,104300,,,IE-KK,Kilkenny City,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-tk78f,,,,104300,,,IE-KY,Tralee,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-yv85a,,,,104400,,,IE-WW,Arklow,,,,,,,,1,ie-wikipedia-stations,2026-12-28
-ie-n5xrq,,,,104400,,,IE-D,Dublin,,,,,,,,1,ie-wikipedia-stations,2026-12-28
+ie-tk78f,,,,104300,,,IE-KY,Tralee,town,52.27,-9.70,,,,,1,ie-cnam-temporary,2026-12-29
+ie-yv85a,,,,104400,,,IE-WW,Arklow,town,52.79,-6.15,,,,,3,ie-frequency-pages,2026-12-29
+ie-n5xrq,,,,104400,,,IE-D,Three Rock,tx,53.24,-6.24,5,,,,1,ie-wikipedia-stations,2026-12-29
+ie-xh50b,,,,104400,,,IE-SO,Truskmore,tx,54.37,-8.37,,,,,1,ie-wikipedia-masts,2026-12-29
 ie-4pfe2,,,,104500,,,IE-DL,Inishowen,,,,,,,,3,ie-station-sites,2026-12-28
+ie-ddw1c,,,,104500,,,IE-CO,Nowen Hill,tx,51.72,-9.24,8.5,,,,1,ie-wikipedia-stations,2026-12-29
 ie-4yw84,,,,104600,,,IE-RN,West Roscommon,,,,,,,,3,ie-station-sites,2026-12-28
+ie-255pj,2207,E3,,104600,,,IE-CE,Maghera,tx,52.97,-8.72,,,,,3,ie-frequency-pages,2026-12-29
 ie-4pfe2,,,,104700,,,IE-DL,"Inishowen, South Donegal",,,,,,,,3,ie-station-sites,2026-12-28
 ie-t7trw,,,,104800,,,IE-TA,,,,,,,,,3,ie-station-sites,2026-12-28
-ie-p81vw,,,,105000,,,IE-DL,Barnesmore,,,,,,,,1,ie-wikipedia-stations,2026-12-28
+ie-255pj,2207,E3,,104900,,,IE-G,Galway,town,53.27,-9.05,,,,,3,ie-frequency-pages,2026-12-29
+ie-p81vw,,,,105000,,,IE-DL,Barnesmore,town,54.69,-7.99,,,,,2,ie-wikipedia-stations,2026-12-29
 ie-003hc,,,,105000,,,IE-KY,Kerry,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-003hc,,,,105200,,,IE-D,Dublin,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-c6sg8,,,,105200,,,IE-D,Dublin,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-hrxyh,,,,105200,,,IE-D,Dublin,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-003hc,,,,105200,,,IE-LK,Limerick City,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-003hc,,,,105500,,,IE-CE,Clare,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-c6sg8,,,,105500,,,IE-LK,Limerick,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-hrxyh,,,,105500,,,IE-LK,Limerick,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-de32t,2205,E3,,105500,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
+ie-ddw1c,,,,105100,,,IE-CO,Youghal,town,51.95,-7.85,0.1,,,,1,ie-wikipedia-stations,2026-12-29
+ie-003hc,,,,105200,,,IE-D,Dublin,town,53.33,-6.25,,,,,1,ie-cnam-temporary,2026-12-29
+ie-c6sg8,,,,105200,,,IE-D,Dublin,town,53.33,-6.25,,,,,1,ie-cnam-temporary,2026-12-29
+ie-hrxyh,,,,105200,,,IE-D,Dublin,town,53.33,-6.25,,,,,1,ie-cnam-temporary,2026-12-29
+ie-ddw1c,,,,105200,,,IE-CO,Kinsale,town,51.71,-8.53,0.2,,,,1,ie-wikipedia-stations,2026-12-29
+ie-003hc,,,,105200,,,IE-LK,Limerick City,town,52.66,-8.62,,,,,1,ie-cnam-temporary,2026-12-29
+ie-ddw1c,,,,105400,,,IE-CO,Bantry,town,51.68,-9.45,0.2,,,,1,ie-wikipedia-stations,2026-12-29
+ie-ddw1c,,,,105400,,,IE-CO,Fermoy,town,52.14,-8.28,0.2,,,,1,ie-wikipedia-stations,2026-12-29
+ie-003hc,,,,105500,,,IE-CE,Clare,town,52.82,-8.97,,,,,1,ie-cnam-temporary,2026-12-29
+ie-c6sg8,,,,105500,,,IE-LK,Limerick,town,52.66,-8.62,,,,,1,ie-cnam-temporary,2026-12-29
+ie-hrxyh,,,,105500,,,IE-LK,Limerick,town,52.66,-8.62,,,,,1,ie-cnam-temporary,2026-12-29
+ie-de32t,2205,E3,,105500,,,IE-LH,Clermont Carn,tx,54.08,-6.32,80,,,,2,ie-radiodns-names,2026-12-29
+ie-ddw1c,,,,105700,,,IE-CO,Corran Mountain,,,,2.5,,,,1,ie-wikipedia-stations,2026-12-29
 ie-vfzcs,2206,E3,,105800,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-003hc,,,,105900,,,IE-WD,Waterford,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-vfzcs,2206,E3,,106000,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
+ie-003hc,,,,105900,,,IE-WD,Waterford,town,52.26,-7.11,,,,,1,ie-cnam-temporary,2026-12-29
+ie-vfzcs,2206,E3,,106000,,,IE-D,Three Rock,tx,53.24,-6.24,10,,,,2,ie-radiodns-names,2026-12-29
 ie-e5feq,,,,106100,,,IE-G,,,,,,,,,3,ie-station-sites,2026-12-28
-ie-003hc,,,,106200,,,IE-DL,Donegal,,,,,,,,1,ie-cnam-temporary,2026-12-28
-ie-w1qh5,,,,106400,,,IE-D,Dublin,,,,,,,,3,ie-station-sites,2026-12-28
+ie-ddw1c,,,,106100,,,IE-CO,Hollyhill,town,51.90,-8.47,2,,,,1,ie-wikipedia-stations,2026-12-29
+ie-003hc,,,,106200,,,IE-DL,Donegal,town,54.65,-8.11,,,,,1,ie-cnam-temporary,2026-12-29
+ie-w1qh5,,,,106400,,,IE-D,Three Rock,tx,53.24,-6.24,0.5,,,,3,ie-station-sites,2026-12-29
 ie-vfzcs,2206,E3,,106400,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-003hc,,,,106500,,,IE-MO,Mayo,,,,,,,,1,ie-cnam-temporary,2026-12-28
+ie-003hc,,,,106500,,,IE-MO,Mayo,town,53.76,-9.12,,,,,1,ie-cnam-temporary,2026-12-29
 ie-003hc,,,,106600,,,IE-WW,Wicklow Town,,,,,,,,1,ie-cnam-temporary,2026-12-28
 ie-t7trw,,,,106700,,,IE-TA,,,,,,,,,3,ie-station-sites,2026-12-28
-ie-933qg,,,,106800,,,IE-D,Dublin,,,,,,,,3,ie-station-sites,2026-12-28
+ie-933qg,,,,106800,,,IE-D,Three Rock,tx,53.24,-6.24,0.5,,,,3,ie-station-sites,2026-12-29
 ie-vfzcs,2206,E3,,106800,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-vfzcs,2206,E3,,106900,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
+ie-vfzcs,2206,E3,,106900,,,IE-LD,Cairn Hill,tx,53.81,-7.72,5,,,,2,ie-radiodns-names,2026-12-29
 ie-vfzcs,2206,E3,,107000,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-vfzcs,2206,E3,,107200,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-vfzcs,2206,E3,,107400,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-vfzcs,2206,E3,,107600,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
+ie-vfzcs,2206,E3,,107200,,,IE-KY,Knockmoyle,tx,52.21,-9.71,3,,,,2,ie-radiodns-names,2026-12-29
+ie-vfzcs,2206,E3,,107200,,,IE-CW,Mount Leinster,tx,52.62,-6.78,20,,,,2,ie-wikipedia-masts,2026-12-29
+ie-vfzcs,2206,E3,,107400,,,IE-KY,Mullaghanish,tx,51.98,-9.14,20,,,,2,ie-radiodns-names,2026-12-29
+ie-vfzcs,2206,E3,,107400,,,IE-SO,Truskmore,tx,54.37,-8.37,,,,,2,ie-wikipedia-masts,2026-12-29
+ie-vfzcs,2206,E3,,107600,,,IE-CE,Maghera,tx,52.97,-8.72,20,,,,2,ie-radiodns-names,2026-12-29
 ie-vfzcs,2206,E3,,107800,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
-ie-vfzcs,2206,E3,,107900,,,,,,,,,,,,2,ie-radiodns-names,2026-12-28
+ie-vfzcs,2206,E3,,107900,,,IE-LH,Clermont Carn,tx,54.08,-6.32,4,,,,2,ie-radiodns-names,2026-12-29

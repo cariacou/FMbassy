@@ -6,10 +6,10 @@ fm_high_khz: 108000
 fm_step_khz: 50
 am_step_khz: 9
 fm_level: national
-fm_as_of: 2026-12-28
-fm_basis: Teracom's tables of all Sveriges Radio transmitters with the PI codes of its RadioDNS file; RIX FM from its owner's RadioDNS file; Mix Megapol by code only
+fm_as_of: 2026-12-29
+fm_basis: Teracom's tables of all Sveriges Radio transmitters with the PI codes of its RadioDNS file, and of all commercial transmitters on its masts (RIX FM, NRJ, STAR FM, part of Mix Megapol, Rockklassiker and Aftonbladet Radio); RIX FM's codes from its owner's RadioDNS file
 am_level: none
 dab_level: national
 dab_as_of: 2026-12-28
 dab_basis: RadioDNS files of Sveriges Radio and Viaplay; Bauer's Mix Megapol and NRJ from name records
-notes: Regional commercial radio got new licences on 2026-08-01; its frequencies and the DAB ensembles of the new licences are not published in an open list. Local community radio is missing.
+notes: Commercial radio got new licences on 1 August 2026. Mix Megapol, Rockklassiker and Aftonbladet Radio also send from masts that are not Teracom's: those are in no open list (Mix Megapol's larger towns from Wikipedia, confidence 1). RIX FM's rows with a code have no place and those with a place no code where one frequency has several codes. Local community radio is missing.

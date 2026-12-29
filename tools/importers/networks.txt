@@ -1,0 +1,582 @@
+# networks.py reads this: station | parent | name | source | page
+# gb: the parent is the brand in the name Ofcom gives the service, before the area. Spin-offs (Heart 80s, Smooth Country) are programmes of their own.
+gb-014yt | gb-tvs1a | Greatest Hits Radio West Yorkshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-052mp | gb-gker2 | Hits Radio Plymouth | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-0fbt8 | gb-tvs1a | Greatest Hits Radio London | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-1381h | gb-gker2 | Hits Radio Kent | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-1ajse | gb-g3kbm | Nation South | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-1nf0x | gb-tvs1a | Greatest Hits Radio North East Scotland | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-2ffy1 | gb-tvs1a | Greatest Hits Radio Salisbury | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-2gerj | gb-tvs1a | Greatest Hits Radio Norfolk | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-2vv54 | gb-gker2 | Hits Radio Cambridgeshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-31ye6 | gb-tvs1a | Greatest Hits Radio Wiltshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-3ycp7 | gb-mkr6h | Smooth Berkshire & Hampshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-47xq1 | gb-jn08a | Heart Wales | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-4jvcz | gb-tvs1a | Greatest Hits Radio Sussex | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-4mdhx | gb-gker2 | Hits Radio West Yorkshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-4myxa | gb-jn08a | Heart Herts | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-4sj1x | gb-tvs1a | Greatest Hits Radio Dumfries and Galloway | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-519e8 | gb-mkr6h | Smooth Cornwall | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-56htg | gb-mkr6h | Smooth South Wales | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-5f2k9 | gb-gker2 | Hits Radio Lancashire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-5v1wk | gb-mkr6h | Smooth Three Counties | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-6acxg | gb-tvs1a | Greatest Hits Radio Liverpool | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-6cyc4 | gb-tvs1a | Greatest Hits Radio South Yorkshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-6t1mb | gb-wkraf | KISS London | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-7c3px | gb-tvs1a | Greatest Hits Radio Staffordshire & Cheshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-7dejz | gb-tvs1a | Greatest Hits Radio North Scotland | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-7hj2z | gb-jn08a | Heart Hampshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-7mtkn | gb-tvs1a | Greatest Hits Radio Suffolk | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-7w536 | gb-gker2 | Hits Radio Staffordshire & Cheshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-80q6n | gb-tvs1a | Greatest Hits Radio Bristol | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-8qdb0 | gb-tvs1a | Greatest Hits Radio Plymouth | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-90jwb | gb-tvs1a | Greatest Hits Radio South Wales | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-9m049 | gb-gker2 | Hits Radio Bucks, Beds & Herts | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-9mdte | gb-gker2 | Hits Radio Black Country & Shropshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-9x8y8 | gb-gker2 | Hits Radio Northern Ireland | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-9xsav | gb-gker2 | Hits Radio Staffordshire and Cheshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-a0bk3 | gb-tvs1a | Greatest Hits Radio Manchester & The North West | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-a6tdd | gb-tvs1a | Greatest Hits Radio Gloucestershire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-a82fs | gb-jn08a | Heart Derby | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-afrs3 | gb-tvs1a | Greatest Hits Radio Peterborough | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-amdzs | gb-mkr6h | Smooth Wiltshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-ams7q | gb-tvs1a | Greatest Hits Radio Berkshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-ashzy | gb-tvs1a | Greatest Hits Radio Devon | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-avtx3 | gb-6rje9 | Capital UK | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-b5386 | gb-tvs1a | Greatest Hits Radio Oxfordshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-bd7qb | gb-gker2 | Hits Radio Cornwall | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-bdk54 | gb-tvs1a | Greatest Hits Radio Bucks, Beds & Herts | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-by8t4 | gb-tvs1a | Greatest Hits Radio Black Country & Shropshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-c2ew6 | gb-tvs1a | Greatest Hits Radio Cambridgeshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-c8q6y | gb-tvs1a | Greatest Hits Radio Lincolnshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-cfhfe | gb-jn08a | Heart UK | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-cka9t | gb-tvs1a | Greatest Hits Radio Oxfordshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-cr3cj | gb-mkr6h | Smooth UK | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-ctb6m | gb-gker2 | Hits Radio East Midlands | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-d14q7 | gb-mkr6h | Smooth Sussex | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-d2j0t | gb-tvs1a | Greatest Hits Radio Ayrshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-d62c0 | gb-tvs1a | Greatest Hits Radio Derbyshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-d70z3 | gb-g3kbm | Nation London | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-d8j5r | gb-tvs1a | Greatest Hits Radio Swindon | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-d9y9d | gb-gker2 | Hits Radio Cumbria | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-dk68k | gb-jn08a | Heart Nottingham | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-ds7gz | gb-gker2 | Hits Radio Suffolk | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-exvq7 | gb-mkr6h | Smooth North Wales | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-f1abt | gb-mkr6h | Smooth Dorset | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-fzrm1 | gb-tvs1a | Greatest Hits Radio Somerset | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-gdsr7 | gb-g3kbm | Nation Sussex | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-gfchh | gb-tvs1a | Greatest Hits Radio Lincolnshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-gqmfn | gb-tvs1a | Greatest Hits Radio Glasgow | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-hg7a8 | gb-tvs1a | Greatest Hits Radio Lancashire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-hw9p4 | gb-gker2 | Hits Radio Surrey | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-hwzz9 | gb-tvs1a | Greatest Hits Radio Scottish Borders & North Northumberland | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-j4ekz | gb-tvs1a | Greatest Hits Radio Cornwall | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-j4yk8 | gb-gker2 | Hits Radio North Scotland | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-jgwmh | gb-g3kbm | Nation Radio NE | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-jqmhb | gb-tvs1a | Greatest Hits Radio East Midlands | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-k02kp | gb-gker2 | Hits Radio North East | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-k646s | gb-mkr6h | Smooth Bristol | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-kkn0e | gb-tvs1a | Greatest Hits Radio Tayside | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-m5bt8 | gb-tvs1a | Greatest Hits Radio Dorset | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-m9kxs | gb-gker2 | Hits Radio Essex | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-mzcrw | gb-gker2 | Hits Radio Sussex | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-n1y66 | gb-tvs1a | Greatest Hits Radio Leeds | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-n7srr | gb-tvs1a | Greatest Hits Radio South Coast | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-n7vn9 | gb-gker2 | Hits Radio Swindon | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-nc1v8 | gb-mkr6h | Smooth Norfolk | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-nd94e | gb-jn08a | Heart East Midlands | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-nt0fz | gb-tvs1a | Greatest Hits Radio Cumbria | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-p0xb8 | gb-gker2 | Hits Radio Tayside | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-p1bdd | gb-gker2 | Hits Radio Lincolnshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-p59r1 | gb-mkr6h | Smooth Kent | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-p8asx | gb-tvs1a | Greatest Hits Radio Kent | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-pd96h | gb-g3kbm | Nation Suffolk | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-peafn | gb-tvs1a | Greatest Hits Radio Edinburgh | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-pekbh | gb-6rje9 | Capital Liverpool | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-pjrfr | gb-jn08a | Heart North Wales | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-q3arw | gb-gker2 | Hits Radio Herefordshire & Worcestershire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-q5ahn | gb-g3kbm | Nation Devon | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-qa4ch | gb-gker2 | Hits Radio Northamptonshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-qcgev | gb-gker2 | Hits Radio Edinburgh | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-qgkhf | gb-gker2 | Hits Radio North Yorkshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-r1fhq | gb-gker2 | Hits Radio North East Scotland | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-r3qcw | gb-tvs1a | Greatest Hits Radio Essex | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-r8pn2 | gb-tvs1a | Greatest Hits Radio Surrey | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-rcjmy | gb-tvs1a | Greatest Hits Radio East Midlands | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-rse9t | gb-gker2 | Hits Radio West | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-rxrcs | gb-gker2 | Hits Radio Ayrshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-s7vt7 | gb-gker2 | Hits Radio Oxfordshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-s8hbp | gb-gker2 | Hits Radio Tyne and Wear | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-s8yz3 | gb-gker2 | Hits Radio North Wales | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-sbwq4 | gb-tvs1a | Greatest Hits Radio Northern Ireland | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-shq9r | gb-tvs1a | Greatest Hits Radio Northamptonshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-sqjzn | gb-gker2 | Hits Radio Gloucestershire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-svxks | gb-gker2 | Hits Radio South Coast | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-t646b | gb-gker2 | Hits Radio Devon | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-tcf5t | gb-tvs1a | Greatest Hits Radio North East | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-tpqc8 | gb-tvs1a | Greatest Hits Radio Herefordshire & Worcestershire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-tr0n0 | gb-gker2 | Hits Radio Glasgow | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-tx1vr | gb-tvs1a | Greatest Hits Radio Coventry & Warwickshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-vf698 | gb-gker2 | Hits Radio Peterborough | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-vjmgt | gb-tvs1a | Greatest Hits Radio Birmingham | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-vrjqn | gb-g3kbm | Nation Cornwall | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-w0arh | gb-gker2 | Hits Radio Berkshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-w58zw | gb-tvs1a | Greatest Hits Radio North Yorkshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-we767 | gb-mkr6h | Smooth Essex | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-wj1er | gb-gker2 | Hits Radio South Wales | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-wpfn2 | gb-vw4qc | Magic Radio London | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-wtjga | gb-mkr6h | Smooth South West | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-x6nza | gb-g3kbm | Nation Somerset | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-xska2 | gb-mkr6h | Smooth Hampshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-xyst4 | gb-tvs1a | Greatest Hits Radio East Yorkshire | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-ydq1g | gb-mkr6h | Smooth Suffolk | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-z3jz0 | gb-tvs1a | Greatest Hits Radio West Norfolk | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+gb-zhe98 | gb-tvs1a | Greatest Hits Radio North Wales | gb-ofcom-tx | https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters
+
+# ca: the parent is the programme CBC's own frequency list gives for the station's town and frequency.
+network | ca-95pn5 | CBC Radio One | en | ca-cbc-frequencies
+network | ca-pv5ge | CBC Music | en | ca-cbc-frequencies
+network | ca-1qmt5 | Ici Radio-Canada Première | fr | ca-cbc-frequencies
+network | ca-xxm0d | Ici Musique | fr | ca-cbc-frequencies
+# Left out: CBDM, CBTC-FM, CBWH-FM, CBWR-FM, which that list lacks.
+ca-07db0 | ca-95pn5 | CBQE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-0880a | ca-pv5ge | CBI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-0eftf | ca-95pn5 | CBUE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-0fxa5 | ca-95pn5 | CFWH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-0hegh | ca-95pn5 | CBDI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-0j7z0 | ca-95pn5 | CBAM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-0jhad | ca-95pn5 | CBWN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-0nesf | ca-95pn5 | CBLB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-0ptbw | ca-95pn5 | CBIH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-0vt6w | ca-95pn5 | CBQU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-0xwdw | ca-95pn5 | CBNH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-11mvr | ca-1qmt5 | CBF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-12f24 | ca-95pn5 | CBYY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-14w11 | ca-1qmt5 | CBJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-16jm0 | ca-95pn5 | CBWV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-19kds | ca-95pn5 | CBWA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-1e95v | ca-1qmt5 | CBKF | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-1mq2c | ca-95pn5 | CBXH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-1mw12 | ca-95pn5 | CBVM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-1n0gw | ca-95pn5 | CBYI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-1r8r2 | ca-95pn5 | CBVE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-1smzp | ca-95pn5 | CBUN | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-1tte7 | ca-95pn5 | CBCT-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-1tyy2 | ca-pv5ge | CBBK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-1vv83 | ca-95pn5 | CBMS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-1y0zk | ca-95pn5 | CBHM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-1z5pj | ca-95pn5 | CBOC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-220h0 | ca-1qmt5 | CKSB | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2365h | ca-95pn5 | CBDN | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-25vfw | ca-pv5ge | CBM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-25w29 | ca-95pn5 | CBMQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2772e | ca-95pn5 | CBCS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2bxc0 | ca-1qmt5 | CHFA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2cqzx | ca-95pn5 | CBYX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2d3aa | ca-95pn5 | CBVA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2ef4w | ca-95pn5 | CBUG | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2gp7a | ca-95pn5 | CBTL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2h2fa | ca-95pn5 | CBZF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2khxg | ca-95pn5 | CBTZ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2mv06 | ca-95pn5 | CBXY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2p1xt | ca-95pn5 | CBNQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2peyr | ca-95pn5 | CBKU | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2rej2 | ca-95pn5 | CBQT-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2tadn | ca-95pn5 | CBTI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-2zper | ca-pv5ge | CBE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-31t2j | ca-95pn5 | CBHI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-36zqb | ca-95pn5 | CBHA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-39vqb | ca-95pn5 | CBUO-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-3atve | ca-95pn5 | CBG | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-3j8gx | ca-95pn5 | CBUL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-3k5db | ca-95pn5 | CBQS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-3k5fj | ca-95pn5 | CBTM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-3rwy9 | ca-95pn5 | CBVF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-3s17b | ca-95pn5 | CBKJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-3tetp | ca-95pn5 | CBWC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-3tv4s | ca-1qmt5 | CBFV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-3wa1q | ca-95pn5 | CBKY | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-43bmq | ca-95pn5 | CBMN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-450rh | ca-95pn5 | CBXL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-46zk9 | ca-95pn5 | CBYW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4c6an | ca-95pn5 | CBMX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4crgs | ca-95pn5 | CBII-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4d67t | ca-95pn5 | CBLA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4da4x | ca-95pn5 | CBMF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4e9re | ca-xxm0d | CBAX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4f5ym | ca-95pn5 | CBYO-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4jfcb | ca-95pn5 | CBTK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4k00s | ca-95pn5 | CBYG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4m8dm | ca-95pn5 | CBYP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4mm55 | ca-xxm0d | CBRX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4mq5s | ca-95pn5 | CFGB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4p3wz | ca-95pn5 | CBHB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4q616 | ca-pv5ge | CBBS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4t16g | ca-pv5ge | CBDN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4wtb1 | ca-pv5ge | CBBC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-4xk5t | ca-95pn5 | CBNM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-50z2g | ca-95pn5 | CBDU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-5360n | ca-95pn5 | CBQD-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-576tc | ca-95pn5 | CBXM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-57jvx | ca-95pn5 | CBRA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-57kxs | ca-95pn5 | CBWY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-58y04 | ca-95pn5 | CBTP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-59s5j | ca-95pn5 | CBWJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-59x4e | ca-1qmt5 | CBGA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-5c5vm | ca-95pn5 | CBMI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-5d03w | ca-95pn5 | CBES | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-5drj4 | ca-95pn5 | CBUK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-5dxtk | ca-95pn5 | CBKC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-5g642 | ca-95pn5 | CBVN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-5r2t6 | ca-95pn5 | CBYR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-5v30j | ca-95pn5 | CBWE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-5v4ap | ca-95pn5 | CBKO-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-5vk4b | ca-95pn5 | CBNZ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-5vzzk | ca-95pn5 | CBNS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-5zm8f | ca-95pn5 | CBAH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-66wzd | ca-95pn5 | CBXA | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-69wv3 | ca-95pn5 | CBTA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-6cq7x | ca-95pn5 | CBXZ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-6dr91 | ca-95pn5 | CBQQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-6fh4z | ca-pv5ge | CBKS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-6fp83 | ca-95pn5 | CBLW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-6g6x3 | ca-1qmt5 | CBFA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-6h91x | ca-95pn5 | CBKN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-6j2b3 | ca-95pn5 | CBUS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-6kr0y | ca-95pn5 | CBTJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-6n48e | ca-95pn5 | CBQV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-6r3mc | ca-1qmt5 | CBSI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-6rfz3 | ca-95pn5 | CBMK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-71xgx | ca-95pn5 | CBNC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-72fav | ca-95pn5 | CBOB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-72x00 | ca-95pn5 | CBCO-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-7d4s7 | ca-95pn5 | CBMH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-7s86f | ca-1qmt5 | CBON-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-7v2yf | ca-95pn5 | CBUW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-7x052 | ca-95pn5 | CBNX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-7yhmh | ca-95pn5 | CBWQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-8335k | ca-95pn5 | CBMU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-854qn | ca-pv5ge | CBWS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-86abx | ca-95pn5 | CBTB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-87hgq | ca-95pn5 | CBME-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-87rsg | ca-95pn5 | CBMZ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-883nx | ca-95pn5 | CBQG | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-8bdqa | ca-95pn5 | CBYV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-8f3gk | ca-95pn5 | CBVB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-8pgrt | ca-95pn5 | CBTH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-8scb9 | ca-95pn5 | CBI | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-8tp7d | ca-95pn5 | CBLR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-8yezs | ca-95pn5 | CBHN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-90s9g | ca-95pn5 | CBWB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-91mks | ca-95pn5 | CBMC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-94j8f | ca-95pn5 | CBIC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-95af8 | ca-95pn5 | CBXI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-961cm | ca-95pn5 | CBYT-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-9624r | ca-95pn5 | CBDT-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-9964r | ca-1qmt5 | CBFM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-9amxc | ca-95pn5 | CBW | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-9frnq | ca-95pn5 | CBLJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-9k1e6 | ca-95pn5 | CBKW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-9p7w7 | ca-95pn5 | CBTE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-9r8f7 | ca-95pn5 | CBVP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-9ww9q | ca-95pn5 | CBCM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-9xxwm | ca-95pn5 | CBKV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-a0zvz | ca-95pn5 | CBVG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-a4c9e | ca-95pn5 | CBXD-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-a6k4m | ca-95pn5 | CBQX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ac065 | ca-95pn5 | CBTS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-acn34 | ca-95pn5 | CBYC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-adaf3 | ca-1qmt5 | CBRF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-aqc8c | ca-95pn5 | CBTW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-aqmhk | ca-95pn5 | CBMR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ar7fe | ca-1qmt5 | CBFZ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-asvb9 | ca-1qmt5 | CBUF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-aveeb | ca-95pn5 | CBR | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-awzwj | ca-1qmt5 | CBFH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-azqez | ca-95pn5 | CBRC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-b18vj | ca-95pn5 | CBQI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-b25w4 | ca-95pn5 | CBDG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-b3rkp | ca-95pn5 | CFYK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-bdh3j | ca-95pn5 | CBMJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-bg0kk | ca-95pn5 | CBQR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-bk2e9 | ca-95pn5 | CFFB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-bmw8t | ca-95pn5 | CBZW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-bnkst | ca-95pn5 | CBYK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-bq0ym | ca-95pn5 | CBKH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-bqyeq | ca-1qmt5 | CHLM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-bvnxs | ca-95pn5 | CBIL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-bx97d | ca-95pn5 | CBWP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-bz4dm | ca-95pn5 | CBIA | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-c0mjx | ca-xxm0d | CBBX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-c1tcm | ca-95pn5 | CBQJ | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-c2c2p | ca-95pn5 | CBXA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-c6wb9 | ca-95pn5 | CBTX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-c8jgt | ca-95pn5 | CBEG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-cjws5 | ca-95pn5 | CBLE | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-cne5h | ca-95pn5 | CBNF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-cqjmm | ca-pv5ge | CBOQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-cqvsz | ca-95pn5 | CBLU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-cr68e | ca-95pn5 | CBXN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-cs255 | ca-95pn5 | CBUQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-cse0t | ca-95pn5 | CBYL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ct51h | ca-95pn5 | CBNN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-cwbwj | ca-95pn5 | CBUR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-d5gnt | ca-95pn5 | CBRO-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-d7167 | ca-95pn5 | CBUH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-d7a73 | ca-95pn5 | CBKO | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-d8v2a | ca-95pn5 | CBKP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-dcdzn | ca-95pn5 | CBCC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-dd7tq | ca-95pn5 | CBDS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-de6dd | ca-95pn5 | CBDJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-dg3dx | ca-xxm0d | CBUX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-dh59v | ca-95pn5 | CBRS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-dhxh2 | ca-95pn5 | CBQB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-dna1w | ca-95pn5 | CHAK | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-dzjv7 | ca-95pn5 | CBIB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-e2dem | ca-95pn5 | CBTG | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-e2g75 | ca-1qmt5 | CJBC | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-e4s8n | ca-pv5ge | CBNY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-e4xf1 | ca-95pn5 | CBDK | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-e57eq | ca-95pn5 | CBRH | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-e9enj | ca-1qmt5 | CBOF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-eaem2 | ca-95pn5 | CBO-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-eag1x | ca-95pn5 | CBIN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ed2ep | ca-95pn5 | CBSE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-er6wm | ca-95pn5 | CBJE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-exbq9 | ca-95pn5 | CBWG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-f0m8c | ca-95pn5 | CBTY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-f19xa | ca-95pn5 | CBXC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-f1jt9 | ca-95pn5 | CBUZ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-f2d8a | ca-95pn5 | CBRV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-f4066 | ca-xxm0d | CKSB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-f6ytf | ca-95pn5 | CBCV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-f8q9w | ca-95pn5 | CBVW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-faspp | ca-95pn5 | CBUC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-fbzpm | ca-1qmt5 | CBFW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-fcscb | ca-95pn5 | CBKM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-femcb | ca-95pn5 | CBCD-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-femsv | ca-1qmt5 | CBV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ffkk8 | ca-95pn5 | CBRN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-fgz8w | ca-95pn5 | CBMT-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-fm2fy | ca-xxm0d | CBOX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-fpx01 | ca-95pn5 | CBUI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-fqat5 | ca-95pn5 | CBSM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-fqjqz | ca-95pn5 | CBNV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ft1ed | ca-95pn5 | CBQY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ftzte | ca-95pn5 | CBAA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-fwmrx | ca-95pn5 | CBHF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-fx6v1 | ca-95pn5 | CBUJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-fy902 | ca-pv5ge | CBBP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-fydm1 | ca-95pn5 | CBIQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-fyep8 | ca-pv5ge | CBQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-g0n30 | ca-95pn5 | CBXO-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-g1ynb | ca-95pn5 | CBUB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ga7at | ca-95pn5 | CBOM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gbrjt | ca-95pn5 | CBRU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gc51v | ca-95pn5 | CBUU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-geg99 | ca-pv5ge | CBK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gfrz2 | ca-95pn5 | CBYE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ghr9w | ca-95pn5 | CHFC | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gkyxr | ca-95pn5 | CBZB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gmfdq | ca-95pn5 | CBKJ | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gnrtv | ca-1qmt5 | CBFG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gnyc8 | ca-95pn5 | CBNA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gvjn9 | ca-95pn5 | CBRJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gvm42 | ca-95pn5 | CBWK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gwxg6 | ca-95pn5 | CBTN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gy9a9 | ca-95pn5 | CBUP | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gzwss | ca-95pn5 | CBYU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-gzzhk | ca-95pn5 | CBCE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-h0yjy | ca-95pn5 | CBUY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-h5tkc | ca-pv5ge | CBH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-h6ma7 | ca-95pn5 | CBEE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-h7tfk | ca-95pn5 | CBLF | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-h9rt4 | ca-95pn5 | CBLM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-hbtxt | ca-95pn5 | CBXJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-hdn97 | ca-95pn5 | CBYZ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-he144 | ca-95pn5 | CBYN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-hgqrv | ca-95pn5 | CBRG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-hjmc4 | ca-95pn5 | CBY | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-hqexh | ca-95pn5 | CBXR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-hr1an | ca-95pn5 | CBMP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-htkf1 | ca-95pn5 | CBWI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-hvgs6 | ca-95pn5 | CBMY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-hzshw | ca-95pn5 | CBWZ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-j0an8 | ca-95pn5 | CBYS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-j1txw | ca-95pn5 | CBXF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-j29zp | ca-95pn5 | CBAN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-j3v7h | ca-pv5ge | CBL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-j6n86 | ca-95pn5 | CBGF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-j9nd4 | ca-95pn5 | CBKI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-jag1s | ca-95pn5 | CBDQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-jj51k | ca-95pn5 | CBK | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-jrkk6 | ca-95pn5 | CBKL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-js0a8 | ca-95pn5 | CBCK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-jt9g2 | ca-95pn5 | CBCG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-jtxx8 | ca-95pn5 | CBHY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-jw3sc | ca-95pn5 | CBRL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-k13kf | ca-95pn5 | CBEB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-k1x28 | ca-95pn5 | CBYQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-k3463 | ca-95pn5 | CBKD-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-k9aww | ca-95pn5 | CBXK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-k9sza | ca-95pn5 | CBQP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-kaege | ca-95pn5 | CBDW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-kffdd | ca-95pn5 | CBRK | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-kktgy | ca-95pn5 | CBKN | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-kmsj8 | ca-95pn5 | CBIJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-kwj47 | ca-95pn5 | CBMG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-kyhm0 | ca-95pn5 | CBX | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-m0yrr | ca-95pn5 | CBTF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-m1d84 | ca-pv5ge | CBU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-m292j | ca-95pn5 | CBKB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-m3dng | ca-95pn5 | CBKG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-m7qzc | ca-95pn5 | CBU | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-magdg | ca-95pn5 | CBUD-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-mbe60 | ca-95pn5 | CBKM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-mbm7b | ca-1qmt5 | CBEF | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-mbv2w | ca-95pn5 | CBNO-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-mdtk5 | ca-95pn5 | CBWM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-mdzbc | ca-95pn5 | CBYF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-mezgv | ca-95pn5 | CBMV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-mgqp7 | ca-xxm0d | CJBC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-mprds | ca-pv5ge | CBX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-mrcfk | ca-95pn5 | CBD-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-mrymf | ca-95pn5 | CBN | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-mvbwp | ca-1qmt5 | CBAF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-mxjaz | ca-xxm0d | CBFX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-my4h5 | ca-95pn5 | CBRY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-n0bjj | ca-95pn5 | CBXG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-n0sx4 | ca-95pn5 | CBNL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-n3xfc | ca-95pn5 | CBRQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-n6eqn | ca-95pn5 | CBTV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-n9e1q | ca-95pn5 | CBDL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-naw9w | ca-95pn5 | CBCI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-nc1fj | ca-95pn5 | CBDY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ncxvz | ca-pv5ge | CBN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-nh4xd | ca-95pn5 | CBHL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-nm9fr | ca-1qmt5 | CBON | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-nnhs3 | ca-95pn5 | CBMA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-nqc3b | ca-95pn5 | CBND-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-nyb6a | ca-95pn5 | CBTU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-nykqp | ca-95pn5 | CBUA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-nzsy8 | ca-95pn5 | CBLY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-p0pf6 | ca-95pn5 | CBKQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-p14t7 | ca-95pn5 | CBCN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-p3kgd | ca-95pn5 | CBNR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pgr42 | ca-pv5ge | CBZ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-phqkt | ca-95pn5 | CBNE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pjspq | ca-pv5ge | CBCH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pk17c | ca-95pn5 | CBEZ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pkfby | ca-1qmt5 | CJBR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pkk50 | ca-95pn5 | CBVS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pncvx | ca-95pn5 | CBIK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ppt1n | ca-95pn5 | CBXV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pqaaa | ca-95pn5 | CBVC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pr0bf | ca-95pn5 | CBQZ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pr2d3 | ca-95pn5 | CBT-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pyhx9 | ca-95pn5 | CBDB | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pz1tz | ca-95pn5 | CBIG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pzgjx | ca-95pn5 | CBOI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-pzxp7 | ca-95pn5 | CBYM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-q1n9g | ca-95pn5 | CBHC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-q1vn2 | ca-95pn5 | CBLN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-q2zen | ca-95pn5 | CBLO | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-q3r15 | ca-95pn5 | CBWU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-q58ck | ca-95pn5 | CBRE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-q91m5 | ca-95pn5 | CBWD-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-qad7g | ca-95pn5 | CBWW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-qfyy0 | ca-pv5ge | CBBL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-qfz6x | ca-95pn5 | CBXW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-qn882 | ca-95pn5 | CBAU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-qtsqv | ca-95pn5 | CBAP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-qxjvr | ca-95pn5 | CBTT-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-qzy06 | ca-95pn5 | CBDC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-r05tf | ca-95pn5 | CBXP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-r07j8 | ca-95pn5 | CBNP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-r1qwr | ca-95pn5 | CBRD-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-rakne | ca-95pn5 | CBQN-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-rap4d | ca-95pn5 | CBKA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-rascc | ca-95pn5 | CBTQ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-rf1am | ca-95pn5 | CBGC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-rm1yt | ca-95pn5 | CBQL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-rsjm1 | ca-95pn5 | CBNI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-rtxy0 | ca-95pn5 | CBTO-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ryqb5 | ca-95pn5 | CBTD-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-rzqbh | ca-95pn5 | CBDE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-s0s3c | ca-95pn5 | CBEY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-s20de | ca-95pn5 | CBOK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-s2fns | ca-95pn5 | CBXE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-s7wgt | ca-95pn5 | CBAC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-s8g47 | ca-95pn5 | CBQK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-sashs | ca-95pn5 | CBTR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-sby17 | ca-pv5ge | CBR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-sfa8c | ca-xxm0d | CBCX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-sgzcb | ca-95pn5 | CBDH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-snmk2 | ca-95pn5 | CBNU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-snphs | ca-95pn5 | CBYD-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-sq4e1 | ca-95pn5 | CBWL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-srfqa | ca-1qmt5 | CBFY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-sts1f | ca-95pn5 | CBIS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-swgdf | ca-xxm0d | CBJX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-swtj6 | ca-95pn5 | CBCU-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-sz4x1 | ca-95pn5 | CBCA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-t02nm | ca-95pn5 | CBZA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-t47t3 | ca-95pn5 | CBMM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-t47v4 | ca-95pn5 | CBGY | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-t4aza | ca-95pn5 | CBMW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-t4k0h | ca-pv5ge | CBW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-tdp4z | ca-95pn5 | CBUM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-tebxy | ca-95pn5 | CBLS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-trjgw | ca-95pn5 | CBRP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-tt06x | ca-95pn5 | CBAZ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ttjyn | ca-xxm0d | CBVX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ttqr0 | ca-95pn5 | CBAK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-txmez | ca-95pn5 | CBMB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-v19px | ca-95pn5 | CBNG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-v3pz6 | ca-xxm0d | CBAL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-v4anw | ca-95pn5 | CFPR | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-v65gt | ca-95pn5 | CBQF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-v7378 | ca-95pn5 | CBCL-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-v9zqe | ca-95pn5 | CBXS-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-va3e9 | ca-pv5ge | CBA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-vabvz | ca-95pn5 | CBXB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-vec89 | ca-95pn5 | CBEC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-vk4be | ca-95pn5 | CBRI-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-vr8pm | ca-95pn5 | CBYW | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-vt7kh | ca-95pn5 | CBOD-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-w1gt2 | ca-95pn5 | CBCP-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-w1qgv | ca-95pn5 | CBKR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-w61y5 | ca-95pn5 | CBCF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-wrk6j | ca-95pn5 | CBDF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-wsnbv | ca-95pn5 | CBEA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-wwh9v | ca-95pn5 | CBNJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-x2van | ca-95pn5 | CBEW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-x3ftq | ca-95pn5 | CBYB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-x5n4p | ca-95pn5 | CBVR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-x6a6k | ca-95pn5 | CBQO-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-x6m60 | ca-95pn5 | CBCB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-xacg3 | ca-95pn5 | CBRM-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-xem7z | ca-95pn5 | CBZC-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-xh06b | ca-95pn5 | CBYJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-xpb5w | ca-95pn5 | CBCY-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-xs4sv | ca-95pn5 | CBRR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-xsmjd | ca-95pn5 | CBKK-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-y19n6 | ca-1qmt5 | CBKF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-y6p9a | ca-95pn5 | CBRZ | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-y70pf | ca-95pn5 | CBCR-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ybcw7 | ca-95pn5 | CBYA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-yj7f5 | ca-95pn5 | CBYH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-yjfeh | ca-95pn5 | CBLG-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ymg8v | ca-95pn5 | CBWF-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-ympt6 | ca-95pn5 | CBWO-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-yvr3q | ca-95pn5 | CBIO-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-yxa2z | ca-95pn5 | CBCJ-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-yy49h | ca-95pn5 | CBKE-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-yz666 | ca-95pn5 | CBKZ | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-z237v | ca-95pn5 | CBWX-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-z23ya | ca-95pn5 | CBRB-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-z27p7 | ca-95pn5 | CBCW-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-z5jt0 | ca-95pn5 | CBUV-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-z8zay | ca-95pn5 | CBQA-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-zag0e | ca-95pn5 | CBZD-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency
+ca-zhp6t | ca-95pn5 | CBQH-FM | ca-cbc-frequencies | https://www.cbc.ca/radio/frequency

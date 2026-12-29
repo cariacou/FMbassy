@@ -1,13 +1,13 @@
 station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
-us-3m936,,,,88100,WSJL,88660,US-AL,Bessemer,tx,33.48,-87.40,16.5,,,,3,us-fcc-lms,2026-12-28
+us-3m936,,,,88100,WSJL,88660,US-AL,Bessemer,tx,33.40,-87.02,6,,,,3,us-fcc-lms,2026-12-28
 us-fzx9x,,,,88100,WAYH,61509,US-AL,Harvest,tx,34.82,-86.74,3.5,,,,3,us-fcc-lms,2026-12-28
 us-xanc4,,,,88300,WJUV,177361,US-AL,Cullman,tx,34.21,-86.75,0.088,,,,3,us-fcc-lms,2026-12-28
-us-22pm8,,,,88300,WJCK,28334,US-AL,Piedmont,tx,33.84,-85.73,3.1,,,,3,us-fcc-lms,2026-12-28
+us-22pm8,,,,88300,WJCK,28334,US-AL,Piedmont,tx,33.84,-85.73,2.7,,,,3,us-fcc-lms,2026-12-28
 us-chjgk,,,,88300,WAPR,6125,US-AL,Selma,tx,32.14,-86.75,53,,,,3,us-fcc-lms,2026-12-28
 us-r2wwe,,,,88500,WLJR,6804,US-AL,Birmingham,tx,33.40,-86.66,0.37,,,,3,us-fcc-lms,2026-12-28
-us-kb5hc,,,,88500,WJBE-FM,172997,US-AL,Five Points,tx,33.97,-87.22,1.6,,,,3,us-fcc-lms,2026-12-28
+us-kb5hc,,,,88500,WJBE-FM,172997,US-AL,Five Points,tx,33.96,-87.21,0.5,,,,3,us-fcc-lms,2026-12-28
 us-fac80,,,,88500,WJIA,36283,US-AL,Guntersville,tx,34.43,-86.31,2.2,,,,3,us-fcc-lms,2026-12-28
-us-6v8p4,,,,88500,WBHY-FM,24452,US-AL,Mobile,tx,30.68,-87.84,17,,,,3,us-fcc-lms,2026-12-28
+us-6v8p4,,,,88500,WBHY-FM,24452,US-AL,Mobile,tx,30.68,-87.84,100,,,,3,us-fcc-lms,2026-12-28
 us-tdzrn,,,,88500,WKUA,171636,US-AL,Moundville,tx,33.07,-87.70,5.5,,,,3,us-fcc-lms,2026-12-28
 us-qbc21,,,,88500,W203DJ,93976,US-AL,Rainbow Mountain Hts,tx,34.74,-86.73,0.01,,,,3,us-fcc-lms,2026-12-28
 us-argdy,,,,88700,WRWA,68185,US-AL,Dothan,tx,31.21,-85.61,50,,,,3,us-fcc-lms,2026-12-28
@@ -42,11 +42,11 @@ us-6v0qb,,,,90100,WERH,768230,US-AL,Hamilton,tx,34.11,-88.02,6.5,,,,3,us-fcc-lms
 us-4bw6c,,,,90100,WJOU,49943,US-AL,Huntsville,tx,34.76,-86.66,33,,,,3,us-fcc-lms,2026-12-28
 us-m0twf,,,,90100,WLGO,767542,US-AL,Sawyerville,tx,32.71,-87.71,30,,,,3,us-fcc-lms,2026-12-28
 us-f520d,,,,90300,WBHM,4240,US-AL,Birmingham,tx,33.49,-86.80,32,,,,3,us-fcc-lms,2026-12-28
-us-te9jc,,,,90300,WDYF,43640,US-AL,Dothan,tx,31.32,-85.60,9.6,,,,3,us-fcc-lms,2026-12-28
+us-te9jc,,,,90300,WDYF,43640,US-AL,Dothan,tx,31.32,-85.60,28,,,,3,us-fcc-lms,2026-12-28
 us-ykdm3,,,,90300,W212CR,92631,US-AL,Fort Payne,tx,34.40,-85.75,0.01,,,,3,us-fcc-lms,2026-12-28
 us-zpxfy,,,,90300,W212AP,20833,US-AL,"Notasulga, Etc.",tx,32.62,-85.50,0.013,,,,3,us-fcc-lms,2026-12-28
 us-g4tqn,,,,90500,WQJL,765751,US-AL,Elkmont,tx,34.87,-87.17,17.5,,,,3,us-fcc-lms,2026-12-28
-us-cej8f,,,,90500,WZEV,173733,US-AL,Lineville,tx,33.33,-85.73,0.1,,,,3,us-fcc-lms,2026-12-28
+us-cej8f,,,,90500,WZEV,173733,US-AL,Lineville,tx,33.30,-85.69,0.1,,,,3,us-fcc-lms,2026-12-28
 us-67705,,,,90700,WGRW,79043,US-AL,Anniston,tx,33.78,-85.94,3,,,,3,us-fcc-lms,2026-12-28
 us-hkk1a,,,,90700,WJJL,763860,US-AL,Carbon Hill,tx,34.00,-87.42,10.5,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,90700,W214BN,93156,US-AL,Malbis,tx,30.66,-87.84,0.013,,,,3,us-fcc-lms,2026-12-28
@@ -83,7 +83,7 @@ us-re67z,,,,91900,W220DS,121804,US-AL,Montgomery,tx,32.34,-86.29,0.01,,,,3,us-fc
 us-pp6ak,,,,91900,WJIF,50392,US-AL,Opp,tx,31.26,-86.22,0.38,,,,3,us-fcc-lms,2026-12-28
 us-b8bjz,,,,92100,W221DH,150841,US-AL,Brewton,tx,31.11,-87.03,0.027,,,,3,us-fcc-lms,2026-12-28
 us-21mr5,,,,92100,WJJN,30280,US-AL,Columbia,tx,31.22,-85.27,7.6,,,,3,us-fcc-lms,2026-12-28
-us-11wkg,,,,92100,WKUL,31933,US-AL,Cullman,tx,34.18,-86.84,6,,,,3,us-fcc-lms,2026-12-28
+us-11wkg,,,,92100,WKUL,31933,US-AL,Cullman,tx,34.19,-86.73,6,,,,3,us-fcc-lms,2026-12-28
 us-ps4fc,,,,92100,WZEW,74287,US-AL,Fairhope,tx,30.52,-88.11,20.5,,,,3,us-fcc-lms,2026-12-28
 us-fb8fh,,,,92100,W221DB,138815,US-AL,Tuscaloosa,tx,33.21,-87.49,0.25,,,,3,us-fcc-lms,2026-12-28
 us-8v84j,,,,92300,W222AK,53466,US-AL,Huntsville,tx,34.79,-86.63,0.008,,,,3,us-fcc-lms,2026-12-28
@@ -94,10 +94,10 @@ us-0mkxc,,,,92500,WYDE-FM,77749,US-AL,Cordova,tx,33.65,-87.16,2.2,,,,3,us-fcc-lm
 us-55h1r,,,,92500,W223AX,143804,US-AL,Foley,tx,30.44,-87.68,0.25,,,,3,us-fcc-lms,2026-12-28
 us-zy8bz,,,,92500,WRYC,191570,US-AL,Frisco City,tx,31.43,-87.40,0.3,,,,3,us-fcc-lms,2026-12-28
 us-6ynva,,,,92500,W223BX,143811,US-AL,Saraland,tx,30.73,-88.15,0.25,,,,3,us-fcc-lms,2026-12-28
-us-vcrt8,,,,92500,WVNN-FM,25385,US-AL,Trinity,tx,34.61,-87.09,3.1,,,,3,us-fcc-lms,2026-12-28
+us-vcrt8,,,,92500,WVNN-FM,25385,US-AL,Trinity,tx,34.71,-87.08,3.1,,,,3,us-fcc-lms,2026-12-28
 us-j1ncm,,,,92500,W223BZ,141779,US-AL,Tuscaloosa,tx,33.22,-87.52,0.25,,,,3,us-fcc-lms,2026-12-28
 us-3ggf1,,,,92700,WAFN-FM,57439,US-AL,Arab,tx,34.34,-86.44,1.15,,,,3,us-fcc-lms,2026-12-28
-us-67yax,,,,92700,WKZJ,36307,US-AL,Eufaula,tx,31.91,-85.16,39,,,,3,us-fcc-lms,2026-12-28
+us-67yax,,,,92700,WKZJ,36307,US-AL,Eufaula,tx,32.13,-85.07,39,,,,3,us-fcc-lms,2026-12-28
 us-09tv3,,,,92700,WIAR-LP,788128,US-AL,Fort Payne,tx,34.44,-85.72,0.1,,,,3,us-fcc-lms,2026-12-28
 us-x1xk5,,,,92700,WSHF,25851,US-AL,Haleyville,tx,34.23,-87.63,3.9,,,,3,us-fcc-lms,2026-12-28
 us-91mmn,,,,92700,W224CR,143050,US-AL,Montgomery,tx,32.41,-86.29,0.074,,,,3,us-fcc-lms,2026-12-28
@@ -105,7 +105,7 @@ us-2m7x0,,,,92700,WTDR-FM,29722,US-AL,Talladega,tx,33.49,-85.99,2.6,,,,3,us-fcc-
 us-z014b,,,,92700,W224CK,156965,US-AL,Vestavia Hills,tx,33.44,-86.88,0.225,,,,3,us-fcc-lms,2026-12-28
 us-fzx9x,,,,92900,W225AB,55480,US-AL,Florence,tx,34.80,-87.68,0.08,,,,3,us-fcc-lms,2026-12-28
 us-1khpt,,,,92900,W225AH,142692,US-AL,Huntsville,tx,34.79,-86.63,0.075,,,,3,us-fcc-lms,2026-12-28
-us-rfkz8,,,,92900,WBLX-FM,2540,US-AL,Mobile,tx,30.60,-87.88,4.7,,,,3,us-fcc-lms,2026-12-28
+us-rfkz8,,,,92900,WBLX-FM,2540,US-AL,Mobile,tx,30.61,-87.65,100,,,,3,us-fcc-lms,2026-12-28
 us-1bk06,,,,92900,WTUG-FM,54796,US-AL,Northport,tx,33.05,-87.55,100,,,,3,us-fcc-lms,2026-12-28
 us-cpjcp,,,,93100,WACV,189524,US-AL,Coosada,tx,32.48,-86.41,3.1,,,,3,us-fcc-lms,2026-12-28
 us-xs55r,,,,93100,WGMZ,2465,US-AL,Glencoe,tx,33.95,-85.86,1.65,,,,3,us-fcc-lms,2026-12-28
@@ -121,48 +121,48 @@ us-wb5mf,,,,93500,W228EK,200565,US-AL,Anniston,tx,33.67,-85.81,0.25,,,,3,us-fcc-
 us-174bt,,,,93500,WGYJ-LP,195779,US-AL,Atmore,tx,31.02,-87.48,0.1,,,,3,us-fcc-lms,2026-12-28
 us-ea3p8,,,,93500,W228DD,157020,US-AL,Boaz,tx,34.20,-86.15,0.25,,,,3,us-fcc-lms,2026-12-28
 us-psqfm,,,,93500,WLBJ,7903,US-AL,Butler,tx,32.16,-88.49,32,,,,3,us-fcc-lms,2026-12-28
-us-vhyda,,,,93700,WAAO-FM,13502,US-AL,Andalusia,tx,31.31,-86.42,23,,,,3,us-fcc-lms,2026-12-28
+us-vhyda,,,,93700,WAAO-FM,13502,US-AL,Andalusia,tx,31.34,-86.47,23,,,,3,us-fcc-lms,2026-12-28
 us-pbgk0,,,,93700,WDJC-FM,34819,US-AL,Birmingham,tx,33.44,-86.88,100,,,,3,us-fcc-lms,2026-12-28
 us-gepb6,,,,93700,W229BL,39511,US-AL,Huntsville,tx,34.74,-86.53,0.078,,,,3,us-fcc-lms,2026-12-28
 us-t2e5g,,,,93900,W230CY,201469,US-AL,Dothan,tx,31.25,-85.39,0.1,,,,3,us-fcc-lms,2026-12-28
 us-09kta,,,,93900,W230AV,141301,US-AL,Gadsden,tx,34.04,-86.00,0.01,,,,3,us-fcc-lms,2026-12-28
-us-fndqv,,,,93900,WYTK,14052,US-AL,Rogersville,tx,34.93,-87.30,2.25,,,,3,us-fcc-lms,2026-12-28
+us-fndqv,,,,93900,WYTK,14052,US-AL,Rogersville,tx,34.86,-87.40,2.25,,,,3,us-fcc-lms,2026-12-28
 us-12beg,,,,93900,WQSI,9782,US-AL,Union Springs,tx,32.32,-85.67,12.5,,,,3,us-fcc-lms,2026-12-28
 us-dmbrc,,,,94100,W231AP,143073,US-AL,Alexander City,tx,32.94,-85.95,0.08,,,,3,us-fcc-lms,2026-12-28
-us-e6gh9,,,,94100,W231DE,150964,US-AL,Birmingham,tx,33.28,-86.83,0.099,,,,3,us-fcc-lms,2026-12-28
+us-e6gh9,,,,94100,W231DE,150964,US-AL,Birmingham,tx,33.42,-86.85,0.065,,,,3,us-fcc-lms,2026-12-28
 us-n6ves,,,,94100,WZBQ,70264,US-AL,Carrollton,tx,33.22,-88.10,100,,,,3,us-fcc-lms,2026-12-28
 us-6ct5a,,,,94100,WHRP,22264,US-AL,Gurley,tx,34.68,-86.52,0.71,,,,3,us-fcc-lms,2026-12-28
 us-bdypc,,,,94100,W231DF,139817,US-AL,Montgomery,tx,32.37,-86.26,0.25,,,,3,us-fcc-lms,2026-12-28
 us-77pgq,,,,94100,W231CW,150917,US-AL,Pell City,tx,33.61,-86.42,0.25,,,,3,us-fcc-lms,2026-12-28
 us-dmbrc,,,,94100,W231BN,143078,US-AL,Sylacauga,tx,33.14,-86.26,0.013,,,,3,us-fcc-lms,2026-12-28
-us-zr27t,,,,94300,WIZB,23615,US-AL,Abbeville,tx,31.24,-85.42,0.5,,,,3,us-fcc-lms,2026-12-28
+us-zr27t,,,,94300,WIZB,23615,US-AL,Abbeville,tx,31.44,-85.29,19.5,,,,3,us-fcc-lms,2026-12-28
 us-fzska,,,,94300,W232BS,138345,US-AL,Anniston,tx,33.84,-85.73,0.25,,,,3,us-fcc-lms,2026-12-28
 us-b2dts,,,,94300,W232DL,201545,US-AL,Decatur,tx,34.61,-87.05,0.25,,,,3,us-fcc-lms,2026-12-28
 us-9yyhb,,,,94300,WQZX,26479,US-AL,Greenville,tx,31.91,-86.61,3.9,,,,3,us-fcc-lms,2026-12-28
 us-h4333,,,,94300,W232AN,66024,US-AL,Marion,tx,32.64,-87.30,0.25,,,,3,us-fcc-lms,2026-12-28
-us-dkzgt,,,,94300,WGZZ,15283,US-AL,Waverly,tx,32.70,-85.50,2.6,,,,3,us-fcc-lms,2026-12-28
+us-dkzgt,,,,94300,WGZZ,15283,US-AL,Waverly,tx,32.74,-85.50,4.2,,,,3,us-fcc-lms,2026-12-28
 us-gp9dd,,,,94500,WJOX-FM,16901,US-AL,Birmingham,tx,33.46,-86.85,100,,,,3,us-fcc-lms,2026-12-28
 us-1swjq,,,,94500,WNRA-LP,194014,US-AL,Hawk Pride,tx,34.70,-87.75,0.1,,,,3,us-fcc-lms,2026-12-28
-us-9aqtc,,,,94500,WHOD,8605,US-AL,Jackson,tx,31.51,-88.04,30,,,,3,us-fcc-lms,2026-12-28
+us-9aqtc,,,,94500,WHOD,8605,US-AL,Jackson,tx,31.48,-87.79,30,,,,3,us-fcc-lms,2026-12-28
 us-s4rwa,,,,94500,W233CX,202625,US-AL,Mobile,tx,30.71,-88.06,0.25,,,,3,us-fcc-lms,2026-12-28
 us-rx2s2,,,,94500,WUMO-LP,196044,US-AL,Montgomery,tx,32.35,-86.31,0.1,,,,3,us-fcc-lms,2026-12-28
 us-bazjx,,,,94500,W233BR,150832,US-AL,Moores Mill,tx,34.76,-86.64,0.25,,,,3,us-fcc-lms,2026-12-28
 us-wk9z6,,,,94700,W234BQ,141671,US-AL,Auburn,tx,33.19,-85.40,0.155,,,,3,us-fcc-lms,2026-12-28
 us-r4dge,,,,94700,WTBF-FM,68181,US-AL,Brundidge,tx,31.68,-85.94,16.5,,,,3,us-fcc-lms,2026-12-28
-us-9jcpq,,,,94700,W234DN,200685,US-AL,Decatur,tx,34.57,-86.91,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9jcpq,,,,94700,W234DN,200685,US-AL,Decatur,tx,34.61,-86.99,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6vefg,,,,94700,W234DI,202511,US-AL,Douglas,tx,34.16,-86.39,0.25,,,,3,us-fcc-lms,2026-12-28
 us-bmsw2,,,,94700,W234DM,200963,US-AL,Selma,tx,32.47,-87.05,0.25,,,,3,us-fcc-lms,2026-12-28
-us-xvhbn,,,,94700,W234DL,201563,US-AL,Tallassee,tx,32.56,-85.92,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xvhbn,,,,94700,W234DL,201563,US-AL,Tallassee,tx,32.35,-86.07,0.25,,,,3,us-fcc-lms,2026-12-28
 us-32aka,,,,94900,W235BS,158047,US-AL,Birmingham,tx,33.44,-86.88,0.099,,,,3,us-fcc-lms,2026-12-28
-us-xc782,,,,94900,WKSJ-FM,53145,US-AL,Mobile,tx,30.61,-87.64,60,,,,3,us-fcc-lms,2026-12-28
+us-xc782,17ED,A0,,94900,WKSJ-FM,53145,US-AL,Mobile,tx,30.61,-87.65,100,,,,3,us-fcc-lms,2026-12-29
 us-2z2mz,,,,95100,W236CQ,140360,US-AL,Anniston,tx,33.62,-85.87,0.23,,,,3,us-fcc-lms,2026-12-28
 us-15ywq,,,,95100,WSYP-LP,193924,US-AL,Birmingham,tx,33.65,-86.68,0.055,,,,3,us-fcc-lms,2026-12-28
 us-tx6s6,,,,95100,W236DX,201413,US-AL,Centreville,tx,33.16,-86.88,0.04,,,,3,us-fcc-lms,2026-12-28
-us-ry7f5,,,,95100,WRTT-FM,71462,US-AL,Huntsville,tx,34.72,-86.60,13.5,,,,3,us-fcc-lms,2026-12-28
-us-a6wxf,,,,95100,WXFX,17479,US-AL,Prattville,tx,32.46,-86.40,5.4,,,,3,us-fcc-lms,2026-12-28
+us-ry7f5,,,,95100,WRTT-FM,71462,US-AL,Huntsville,tx,34.80,-86.64,13.5,,,,3,us-fcc-lms,2026-12-28
+us-a6wxf,,,,95100,WXFX,17479,US-AL,Prattville,tx,32.40,-86.20,5.4,,,,3,us-fcc-lms,2026-12-28
 us-gbk7r,,,,95300,WHMA-FM,52320,US-AL,Alexandria,tx,33.63,-85.89,0.4,,,,3,us-fcc-lms,2026-12-28
 us-fz9ph,,,,95300,W237EK,141481,US-AL,Birmingham,tx,33.44,-86.88,0.25,,,,3,us-fcc-lms,2026-12-28
-us-h1wn8,,,,95300,WFFN,54797,US-AL,Coaling,tx,33.10,-87.57,17.5,,,,3,us-fcc-lms,2026-12-28
+us-h1wn8,,,,95300,WFFN,54797,US-AL,Coaling,tx,33.05,-87.55,17.5,,,,3,us-fcc-lms,2026-12-28
 us-6vefg,,,,95300,W237DH,150993,US-AL,Oneonta,tx,33.95,-86.48,0.085,,,,3,us-fcc-lms,2026-12-28
 us-d0645,,,,95300,WMJB,52040,US-AL,Valley,tx,32.74,-85.15,25,,,,3,us-fcc-lms,2026-12-28
 us-wpdzm,,,,95500,W238CS,149788,US-AL,Clanton,tx,32.81,-86.69,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -170,43 +170,43 @@ us-naerr,,,,95500,WRJM-LP,194074,US-AL,Cullman,tx,34.20,-86.83,0.015,,,,3,us-fcc
 us-68eq7,,,,95500,WTVY-FM,73639,US-AL,Dothan,tx,31.30,-85.58,100,,,,3,us-fcc-lms,2026-12-28
 us-fnsrr,,,,95500,WFMH-FM,24578,US-AL,Hackleburg,tx,34.28,-87.83,6,,,,3,us-fcc-lms,2026-12-28
 us-3g84a,,,,95500,W238CE,146162,US-AL,Montgomery,tx,32.37,-86.26,0.185,,,,3,us-fcc-lms,2026-12-28
-us-gys6m,,,,95500,WJDB-FM,25381,US-AL,Thomasville,tx,31.77,-87.76,9.6,,,,3,us-fcc-lms,2026-12-28
+us-gys6m,,,,95500,WJDB-FM,25381,US-AL,Thomasville,tx,31.74,-87.76,9.6,,,,3,us-fcc-lms,2026-12-28
 us-r7y9w,,,,95500,W238AD,53467,US-AL,Trinity,tx,34.71,-87.08,0.013,,,,3,us-fcc-lms,2026-12-28
-us-ax6bd,,,,95700,WKXN,73194,US-AL,Fort Deposit,tx,31.85,-86.65,2.1,,,,3,us-fcc-lms,2026-12-28
 us-atbdf,,,,95700,WBHJ,730,US-AL,Midfield,tx,33.46,-86.85,12,,,,3,us-fcc-lms,2026-12-28
 us-ke23s,,,,95700,W239CW,202627,US-AL,Mobile,tx,30.69,-87.80,0.25,,,,3,us-fcc-lms,2026-12-28
 us-r2r8y,,,,95700,WPMR-LP,134788,US-AL,Russellville,tx,34.50,-87.75,0.013,,,,3,us-fcc-lms,2026-12-28
-us-94hr5,,,,95900,WTWX-FM,25674,US-AL,Guntersville,tx,34.38,-86.22,10.5,,,,3,us-fcc-lms,2026-12-28
+us-ax6bd,1173,A0,,95700,WKXN,73194,US-AL,Fort Deposit,tx,31.95,-86.70,2.1,,,,3,us-fcc-lms,2026-12-29
+us-94hr5,,,,95900,WTWX-FM,25674,US-AL,Guntersville,tx,34.34,-86.28,10.5,,,,3,us-fcc-lms,2026-12-28
 us-9yy6n,,,,95900,WOXI-LP,196745,US-AL,Oxford,tx,33.62,-85.87,0.001,,,,3,us-fcc-lms,2026-12-28
-us-jbfqj,,,,95900,WTGZ,48682,US-AL,Tuskegee,tx,32.38,-85.66,4.3,,,,3,us-fcc-lms,2026-12-28
+us-jbfqj,,,,95900,WTGZ,48682,US-AL,Tuskegee,tx,32.47,-85.57,4.3,,,,3,us-fcc-lms,2026-12-28
 us-fw74t,,,,96100,W241AI,156276,US-AL,Birmingham,tx,33.48,-86.81,0.099,,,,3,us-fcc-lms,2026-12-28
 us-w7esm,,,,96100,W241CB,151015,US-AL,Dothan,tx,31.24,-85.42,0.099,,,,3,us-fcc-lms,2026-12-28
-us-qbwgn,,,,96100,WXFL,4770,US-AL,Florence,tx,34.86,-87.40,20.5,,,,3,us-fcc-lms,2026-12-28
-us-2q106,,,,96100,WRKH,53142,US-AL,Mobile,tx,30.69,-87.83,77,,,,3,us-fcc-lms,2026-12-28
+us-qbwgn,,,,96100,WXFL,4770,US-AL,Florence,tx,34.90,-87.40,20.5,,,,3,us-fcc-lms,2026-12-28
 us-bx6pg,,,,96100,WQKS-FM,43628,US-AL,Montgomery,tx,32.37,-86.26,0.9,,,,3,us-fcc-lms,2026-12-28
 us-21tjd,,,,96100,W241BT,147818,US-AL,Tuscaloosa,tx,33.21,-87.49,0.22,,,,3,us-fcc-lms,2026-12-28
+us-2q106,1297,A0,,96100,WRKH,53142,US-AL,Mobile,tx,30.69,-87.83,77,,,,3,us-fcc-lms,2026-12-29
 us-zmy7k,,,,96300,W242CP,150688,US-AL,Alexander City,tx,32.95,-85.99,0.25,,,,3,us-fcc-lms,2026-12-28
-us-9a7qn,,,,96300,W242AX,146140,US-AL,Auburn,tx,32.56,-85.37,0.013,,,,3,us-fcc-lms,2026-12-28
+us-9a7qn,,,,96300,W242AX,146140,US-AL,Auburn,tx,32.60,-85.50,0.013,,,,3,us-fcc-lms,2026-12-28
 us-3s2g3,,,,96300,W242CO,139974,US-AL,Guntersville,tx,34.34,-86.28,0.25,,,,3,us-fcc-lms,2026-12-28
 us-1h70d,,,,96300,WJXI-LP,197110,US-AL,Jacksonville,tx,33.84,-85.73,0.002,,,,3,us-fcc-lms,2026-12-28
 us-7zzbv,,,,96300,WRNK-LP,133833,US-AL,Lanett,tx,32.87,-85.19,0.1,,,,3,us-fcc-lms,2026-12-28
 us-gmhj6,,,,96300,WLYB,189541,US-AL,Livingston,tx,32.63,-88.20,3.4,,,,3,us-fcc-lms,2026-12-28
 us-cyt7v,,,,96300,W242BW,150072,US-AL,Selma,tx,32.47,-87.05,0.25,,,,3,us-fcc-lms,2026-12-28
 us-621ba,,,,96300,W242DA,201052,US-AL,Troy,tx,31.83,-85.93,0.25,,,,3,us-fcc-lms,2026-12-28
-us-r2ez2,,,,96500,WMJJ,2111,US-AL,Birmingham,tx,33.44,-86.88,32,,,,3,us-fcc-lms,2026-12-28
 us-1eg7a,,,,96500,W243EP,72701,US-AL,Madison,tx,34.73,-86.73,0.25,,,,3,us-fcc-lms,2026-12-28
 us-wvx8v,,,,96500,W243CY,146665,US-AL,Mobile,tx,30.73,-88.15,0.25,,,,3,us-fcc-lms,2026-12-28
 us-zaeks,,,,96500,W243CS,150999,US-AL,Montgomery,tx,32.37,-86.26,0.25,,,,3,us-fcc-lms,2026-12-28
+us-r2ez2,154B,A0,,96500,WMJJ,2111,US-AL,Birmingham,tx,33.44,-86.88,100,,,,3,us-fcc-lms,2026-12-29
 us-6btck,,,,96700,W244EF,202188,US-AL,Florence,tx,34.68,-87.72,0.099,,,,3,us-fcc-lms,2026-12-28
-us-y20d0,,,,96700,WMXA,22877,US-AL,Opelika,tx,32.64,-85.35,3.5,,,,3,us-fcc-lms,2026-12-28
-us-bj2q2,,,,96700,WKXK,76747,US-AL,Pine Hill,tx,31.87,-87.63,41,,,,3,us-fcc-lms,2026-12-28
+us-y20d0,,,,96700,WMXA,22877,US-AL,Opelika,tx,32.57,-85.37,3.5,,,,3,us-fcc-lms,2026-12-28
+us-bj2q2,,,,96700,WKXK,76747,US-AL,Pine Hill,tx,32.07,-87.59,41,,,,3,us-fcc-lms,2026-12-28
 us-t88e3,,,,96900,WVBC-LP,194293,US-AL,Bessemer,tx,33.39,-86.94,0.012,,,,3,us-fcc-lms,2026-12-28
 us-akvc3,,,,96900,W245CS,25032,US-AL,Birmingham,tx,33.52,-86.79,0.099,,,,3,us-fcc-lms,2026-12-28
 us-7a1qy,,,,96900,WLXY-LP,197515,US-AL,Chelsea,tx,33.39,-86.66,0.003,,,,3,us-fcc-lms,2026-12-28
-us-3e6yg,,,,96900,WDJR,25575,US-AL,Hartford,tx,31.30,-85.58,1.5,,,,3,us-fcc-lms,2026-12-28
+us-3e6yg,,,,96900,WDJR,25575,US-AL,Hartford,tx,30.92,-85.74,100,,,,3,us-fcc-lms,2026-12-28
 us-xwy06,,,,96900,WRSA-FM,47907,US-AL,Holly Pond,tx,34.49,-86.63,100,,,,3,us-fcc-lms,2026-12-28
 us-dmbrc,,,,96900,W245AU,150897,US-AL,Thorsby,tx,32.92,-86.70,0.019,,,,3,us-fcc-lms,2026-12-28
-us-56f6e,,,,96900,W245BR,72709,US-AL,Tuscaloosa,tx,33.21,-87.49,0.25,,,,3,us-fcc-lms,2026-12-28
+us-56f6e,,,,96900,W245BR,72709,US-AL,Tuscaloosa,tx,33.16,-87.52,0.205,,,,3,us-fcc-lms,2026-12-28
 us-fzska,,,,97100,W246DB,139976,US-AL,Anniston,tx,33.68,-85.82,0.25,,,,3,us-fcc-lms,2026-12-28
 us-axzxd,,,,97100,W246DJ,200928,US-AL,Fayette,tx,33.69,-87.82,0.25,,,,3,us-fcc-lms,2026-12-28
 us-r4p2m,,,,97100,WWMG,8662,US-AL,Millbrook,tx,32.34,-86.29,5.4,,,,3,us-fcc-lms,2026-12-28
@@ -217,10 +217,10 @@ us-35c14,,,,97300,WKVV,71417,US-AL,Gardendale,tx,33.48,-86.81,6.4,,,,3,us-fcc-lm
 us-b2dts,,,,97300,W247AT,157017,US-AL,Huntsville,tx,34.74,-86.53,0.25,,,,3,us-fcc-lms,2026-12-28
 us-5em3y,,,,97500,W248CE,141190,US-AL,Gadsden,tx,34.04,-86.00,0.25,,,,3,us-fcc-lms,2026-12-28
 us-jscrp,,,,97500,WKGA,64557,US-AL,Goodwater,tx,33.03,-85.99,5.1,,,,3,us-fcc-lms,2026-12-28
-us-m9wxb,,,,97500,WABD,70657,US-AL,Mobile,tx,30.60,-87.88,4.7,,,,3,us-fcc-lms,2026-12-28
+us-m9wxb,,,,97500,WABD,70657,US-AL,Mobile,tx,30.69,-87.83,100,,,,3,us-fcc-lms,2026-12-28
 us-5tch8,,,,97500,WVRV,170945,US-AL,Pine Level,tx,31.98,-85.97,6,,,,3,us-fcc-lms,2026-12-28
 us-5pbm4,,,,97500,W248BO,150864,US-AL,Tuscaloosa,tx,33.16,-87.52,0.052,,,,3,us-fcc-lms,2026-12-28
-us-3f8h2,,,,97700,WKKR,22875,US-AL,Auburn,tx,32.62,-85.50,3.1,,,,3,us-fcc-lms,2026-12-28
+us-3f8h2,,,,97700,WKKR,22875,US-AL,Auburn,tx,32.57,-85.37,3.1,,,,3,us-fcc-lms,2026-12-28
 us-twmw0,,,,97700,WRYD,61231,US-AL,Jemison,tx,32.98,-86.85,13,,,,3,us-fcc-lms,2026-12-28
 us-dp68q,,,,97700,WZZN,5885,US-AL,Union Grove,tx,34.44,-86.53,0.95,,,,3,us-fcc-lms,2026-12-28
 us-d46hv,,,,97700,WKXM-FM,435,US-AL,Winfield,tx,34.03,-87.80,3.9,,,,3,us-fcc-lms,2026-12-28
@@ -232,10 +232,10 @@ us-f06ck,,,,97900,WVOK-FM,73609,US-AL,Ohatchee,tx,33.62,-85.87,2.2,,,,3,us-fcc-l
 us-rnbbj,,,,97900,W250CD,86940,US-AL,Red Bay,tx,34.45,-88.15,0.25,,,,3,us-fcc-lms,2026-12-28
 us-1fneg,,,,97900,WJWZ,70356,US-AL,Wetumpka,tx,32.45,-86.21,3.7,,,,3,us-fcc-lms,2026-12-28
 us-c2jrc,,,,98100,W251AC,72707,US-AL,Capshaw,tx,34.80,-86.64,0.18,,,,3,us-fcc-lms,2026-12-28
-us-z7q9g,,,,98100,WTXT,68418,US-AL,Fayette,tx,33.32,-87.77,100,,,,3,us-fcc-lms,2026-12-28
 us-pny5t,,,,98100,W251BV,147806,US-AL,Gadsden,tx,34.03,-86.01,0.01,,,,3,us-fcc-lms,2026-12-28
 us-232zc,,,,98100,W251DE,201294,US-AL,Ozark,tx,31.30,-85.58,0.25,,,,3,us-fcc-lms,2026-12-28
-us-y0nx0,,,,98300,WLVM,68843,US-AL,Chickasaw,tx,30.58,-88.37,40,,,,3,us-fcc-lms,2026-12-28
+us-z7q9g,193D,A0,,98100,WTXT,68418,US-AL,Fayette,tx,33.32,-87.77,100,,,,3,us-fcc-lms,2026-12-29
+us-y0nx0,,,,98300,WLVM,68843,US-AL,Chickasaw,tx,30.58,-88.27,40,,,,3,us-fcc-lms,2026-12-28
 us-kqjy7,,,,98300,W252EK,150863,US-AL,Cullman,tx,34.19,-86.73,0.25,,,,3,us-fcc-lms,2026-12-28
 us-xzzj0,,,,98300,WLXA,53875,US-AL,Florence,tx,34.76,-87.68,25,,,,3,us-fcc-lms,2026-12-28
 us-f7a1y,,,,98300,WBFA,43093,US-AL,Fort Mitchell,tx,32.36,-85.05,6,,,,3,us-fcc-lms,2026-12-28
@@ -244,24 +244,24 @@ us-k2j4m,,,,98300,WKEA-FM,33781,US-AL,Scottsboro,tx,34.53,-85.92,11,,,,3,us-fcc-
 us-hjfa7,,,,98300,WSGN,704,US-AL,Stewartville,tx,33.07,-86.17,9,,,,3,us-fcc-lms,2026-12-28
 us-qs888,,,,98300,W252BE,141124,US-AL,Tarrant,tx,33.48,-86.81,0.25,,,,3,us-fcc-lms,2026-12-28
 us-a975b,,,,98500,WZDK-LP,193477,US-AL,Decatur,tx,34.58,-86.98,0.1,,,,3,us-fcc-lms,2026-12-28
-us-68vpm,,,,98500,WINL,54538,US-AL,Linden,tx,32.17,-87.67,100,,,,3,us-fcc-lms,2026-12-28
+us-68vpm,,,,98500,WINL,54538,US-AL,Linden,tx,32.12,-87.73,100,,,,3,us-fcc-lms,2026-12-28
 us-j804x,,,,98500,WKEM-LP,195515,US-AL,Montgomery,tx,32.36,-86.32,0.045,,,,3,us-fcc-lms,2026-12-28
 us-hwgh0,,,,98500,W253CZ,201572,US-AL,Tallasssee,tx,32.60,-85.85,0.25,,,,3,us-fcc-lms,2026-12-28
 us-fz1sw,,,,98700,WESZ-LP,132859,US-AL,Abbeville,tx,31.57,-85.24,0.096,,,,3,us-fcc-lms,2026-12-28
-us-g7fnv,,,,98700,W254AY,138347,US-AL,Auburn,tx,32.67,-85.55,0.25,,,,3,us-fcc-lms,2026-12-28
+us-g7fnv,,,,98700,W254AY,138347,US-AL,Auburn,tx,32.58,-85.49,0.25,,,,3,us-fcc-lms,2026-12-28
 us-qktwe,,,,98700,W254AA,72698,US-AL,Colbert Heights,tx,34.65,-87.69,0.01,,,,3,us-fcc-lms,2026-12-28
 us-p22w1,,,,98700,WVEQ-LP,785330,US-AL,Lanett,tx,32.87,-85.19,0.1,,,,3,us-fcc-lms,2026-12-28
-us-gnhm9,,,,98700,WBHK,65227,US-AL,Warrior,tx,33.53,-86.82,39,,,,3,us-fcc-lms,2026-12-28
-us-57rqy,,,,98900,WBAM-FM,16379,US-AL,Montgomery,tx,32.02,-86.20,0.29,,,,3,us-fcc-lms,2026-12-28
+us-gnhm9,,,,98700,WBHK,65227,US-AL,Warrior,tx,33.48,-86.81,39,,,,3,us-fcc-lms,2026-12-28
+us-57rqy,,,,98900,WBAM-FM,16379,US-AL,Montgomery,tx,31.97,-86.19,100,,,,3,us-fcc-lms,2026-12-28
 us-k9nm2,,,,99100,WKCG-LP,195954,US-AL,Dothan,tx,31.23,-85.40,0.1,,,,3,us-fcc-lms,2026-12-28
 us-2sdev,,,,99100,W256CD,153894,US-AL,Fultondale,tx,33.48,-86.81,0.13,,,,3,us-fcc-lms,2026-12-28
 us-9x8zh,,,,99100,WLXQ,86803,US-AL,Greensboro,tx,32.88,-87.61,11,,,,3,us-fcc-lms,2026-12-28
 us-175yd,,,,99100,WAHR,70501,US-AL,Huntsville,tx,34.80,-86.64,100,,,,3,us-fcc-lms,2026-12-28
 us-x80r2,,,,99100,W256BH,139979,US-AL,Oxford,tx,33.68,-85.82,0.058,,,,3,us-fcc-lms,2026-12-28
 us-ajcp0,,,,99300,W257CT,142703,US-AL,Gadsden,tx,33.97,-86.00,0.25,,,,3,us-fcc-lms,2026-12-28
-us-vyj4g,,,,99300,WMFC,43534,US-AL,Monroeville,tx,31.51,-87.30,15,,,,3,us-fcc-lms,2026-12-28
+us-vyj4g,,,,99300,WMFC,43534,US-AL,Monroeville,tx,31.51,-87.30,30,,,,3,us-fcc-lms,2026-12-28
 us-w7agq,,,,99300,W257DS,149182,US-AL,Montgomery,tx,32.37,-86.26,0.25,,,,3,us-fcc-lms,2026-12-28
-us-tn9fz,,,,99500,WZRR,16899,US-AL,Birmingham,tx,33.44,-86.88,100,,,,3,us-fcc-lms,2026-12-28
+us-tn9fz,,,,99500,WZRR,16899,US-AL,Birmingham,tx,33.46,-86.85,100,,,,3,us-fcc-lms,2026-12-28
 us-fzx9x,,,,99500,W258AE,58436,US-AL,Florence,tx,34.76,-87.68,0.01,,,,3,us-fcc-lms,2026-12-28
 us-etf59,,,,99500,W258AU,141160,US-AL,Huntsville,tx,34.74,-86.53,0.12,,,,3,us-fcc-lms,2026-12-28
 us-24d95,,,,99500,W258AY,150854,US-AL,Mobile,tx,30.74,-88.12,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -269,26 +269,26 @@ us-q3yfj,,,,99700,WOOF-FM,73674,US-AL,Dothan,tx,31.25,-85.29,100,,,,3,us-fcc-lms
 us-z5ds8,,,,99700,W259BS,141115,US-AL,Montgomery,tx,32.34,-86.29,0.01,,,,3,us-fcc-lms,2026-12-28
 us-5wfqr,,,,99900,WZAL-LP,192988,US-AL,Alabaster,tx,33.24,-86.81,0.023,,,,3,us-fcc-lms,2026-12-28
 us-5yxjq,,,,99900,WRJL-FM,57436,US-AL,Eva,tx,34.31,-86.73,25,,,,3,us-fcc-lms,2026-12-28
-us-ydp6x,,,,99900,WMXC,8696,US-AL,Mobile,tx,30.69,-87.83,100,,,,3,us-fcc-lms,2026-12-28
-us-1jkg8,,,,99900,WQNR,68310,US-AL,Tallassee,tx,32.44,-85.80,2.85,,,,3,us-fcc-lms,2026-12-28
+us-1jkg8,,,,99900,WQNR,68310,US-AL,Tallassee,tx,32.44,-85.79,2.85,,,,3,us-fcc-lms,2026-12-28
+us-ydp6x,16B0,A0,,99900,WMXC,8696,US-AL,Mobile,tx,30.69,-87.83,100,,,,3,us-fcc-lms,2026-12-29
 us-yt5zk,,,,100100,WIJL,184996,US-AL,Anniston,tx,33.68,-85.82,5.4,,,,3,us-fcc-lms,2026-12-28
 us-n0mzj,,,,100100,W261BX,150818,US-AL,Birmingham,tx,33.48,-86.81,0.035,,,,3,us-fcc-lms,2026-12-28
 us-9wmj3,,,,100100,W261AT,146721,US-AL,Dothan,tx,31.25,-85.29,0.25,,,,3,us-fcc-lms,2026-12-28
 us-p49ak,,,,100100,WLAY-FM,14928,US-AL,Littleville,tx,34.68,-87.72,1.2,,,,3,us-fcc-lms,2026-12-28
 us-p1xxn,,,,100100,WGSY,66668,US-AL,Phenix City,tx,32.51,-85.01,6,,,,3,us-fcc-lms,2026-12-28
-us-55h75,,,,100100,WDXX,27455,US-AL,Selma,tx,32.43,-87.01,50,,,,3,us-fcc-lms,2026-12-28
+us-55h75,,,,100100,WDXX,27455,US-AL,Selma,tx,32.38,-86.94,50,,,,3,us-fcc-lms,2026-12-28
 us-pfvcv,,,,100100,W261BT,150872,US-AL,Tuscaloosa,tx,33.16,-87.52,0.25,,,,3,us-fcc-lms,2026-12-28
 us-rgdwh,,,,100300,WSMX-FM,825,US-AL,Goshen,tx,31.81,-86.02,6,,,,3,us-fcc-lms,2026-12-28
-us-e73ec,,,,100300,WQRV,19456,US-AL,Meridianville,tx,34.79,-86.63,8.5,,,,3,us-fcc-lms,2026-12-28
 us-k3bm0,,,,100300,W262BL,150837,US-AL,Mobile,tx,30.73,-88.15,0.25,,,,3,us-fcc-lms,2026-12-28
 us-y2mj1,,,,100300,W262DI,201058,US-AL,Sylacauga,tx,33.13,-86.29,0.25,,,,3,us-fcc-lms,2026-12-28
 us-ntdzg,,,,100300,WAUE,198812,US-AL,Waverly,tx,32.67,-85.55,0.32,,,,3,us-fcc-lms,2026-12-28
+us-e73ec,18B7,A0,,100300,WQRV,19456,US-AL,Meridianville,tx,34.79,-86.63,8.5,,,,3,us-fcc-lms,2026-12-29
 us-ej8v4,,,,100500,W263BW,146728,US-AL,Centre,tx,34.19,-85.80,0.25,,,,3,us-fcc-lms,2026-12-28
 us-7zhcx,,,,100500,WJQX,70914,US-AL,Helena,tx,33.10,-87.25,69,,,,3,us-fcc-lms,2026-12-28
 us-0dyyr,,,,100500,W263BX,85917,US-AL,Montgomery,tx,32.37,-86.26,0.08,,,,3,us-fcc-lms,2026-12-28
 us-jnycw,,,,100500,WDAB,60591,US-AL,Slocomb,tx,31.19,-85.41,10,,,,3,us-fcc-lms,2026-12-28
 us-c3z3j,,,,100700,WCKF,165962,US-AL,Ashland,tx,33.32,-85.86,1.7,,,,3,us-fcc-lms,2026-12-28
-us-5pz5z,,,,100700,WXKI-LP,784759,US-AL,Battleground,tx,34.31,-87.07,0.01,,,,3,us-fcc-lms,2026-12-28
+us-5pz5z,,,,100700,WXKI-LP,784759,US-AL,Battleground,tx,34.30,-87.02,0.008,,,,3,us-fcc-lms,2026-12-28
 us-nzyfx,,,,100700,W264AI,76191,US-AL,Maysville,tx,34.74,-86.53,0.01,,,,3,us-fcc-lms,2026-12-28
 us-sstwr,,,,100700,W264BN,150931,US-AL,Russellville,tx,34.51,-87.71,0.25,,,,3,us-fcc-lms,2026-12-28
 us-z9hc9,,,,100700,WUBZ-LP,196662,US-AL,Tuskegee,tx,32.42,-85.69,0.027,,,,3,us-fcc-lms,2026-12-28
@@ -301,11 +301,11 @@ us-8ta0s,,,,100900,W265BO,151004,US-AL,York,tx,32.33,-88.69,0.25,,,,3,us-fcc-lms
 us-tpde4,,,,101100,WXJC-FM,70452,US-AL,Cullman,tx,34.08,-86.90,100,,,,3,us-fcc-lms,2026-12-28
 us-f899w,,,,101100,WVVL,19141,US-AL,Elba,tx,31.41,-85.96,1.4,,,,3,us-fcc-lms,2026-12-28
 us-7z3zr,,,,101100,W266CM,150912,US-AL,Mobile,tx,30.73,-88.15,0.25,,,,3,us-fcc-lms,2026-12-28
-us-z76fa,,,,101100,WPPG,40901,US-AL,Repton,tx,31.41,-87.24,3.1,,,,3,us-fcc-lms,2026-12-28
+us-z76fa,,,,101100,WPPG,40901,US-AL,Repton,tx,31.45,-87.28,3.1,,,,3,us-fcc-lms,2026-12-28
 us-xvhbn,,,,101100,W266DZ,141195,US-AL,Tallassee,tx,32.56,-85.92,0.25,,,,3,us-fcc-lms,2026-12-28
 us-ypdf0,,,,101300,WAGF-FM,30279,US-AL,Dothan,tx,31.22,-85.27,2.1,,,,3,us-fcc-lms,2026-12-28
 us-6n4h6,,,,101300,W267CG,144380,US-AL,Hazel Green,tx,34.95,-86.64,0.25,,,,3,us-fcc-lms,2026-12-28
-us-4fam7,,,,101300,WAGH,60656,US-AL,Smiths,tx,32.47,-84.97,5.9,,,,3,us-fcc-lms,2026-12-28
+us-4fam7,,,,101300,WAGH,60656,US-AL,Smiths,tx,32.43,-85.14,18,,,,3,us-fcc-lms,2026-12-28
 us-4w83d,,,,101300,W267CZ,200473,US-AL,Tuscaloosa,tx,33.21,-87.49,0.099,,,,3,us-fcc-lms,2026-12-28
 us-fvjc9,,,,101500,WQEM,41641,US-AL,Columbiana,tx,33.23,-86.72,1.8,,,,3,us-fcc-lms,2026-12-28
 us-0yh3j,,,,101500,W268BM,150814,US-AL,Jasper,tx,33.84,-87.31,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -313,33 +313,33 @@ us-5tch8,,,,101500,W268BH,150894,US-AL,Montgomery,tx,32.37,-86.26,0.013,,,,3,us-
 us-s1612,,,,101500,W268BQ,148352,US-AL,Selma,tx,32.47,-87.05,0.25,,,,3,us-fcc-lms,2026-12-28
 us-09kta,,,,101700,W269AX,5195,US-AL,Anniston,tx,33.68,-85.82,0.01,,,,3,us-fcc-lms,2026-12-28
 us-qhze6,,,,101700,WDND-LP,778352,US-AL,Huntsville,tx,34.73,-86.65,0.1,,,,3,us-fcc-lms,2026-12-28
-us-n6r0z,,,,101700,WQRR,67577,US-AL,Reform,tx,33.18,-87.99,22.5,,,,3,us-fcc-lms,2026-12-28
-us-hc4ya,,,,101700,WMXN-FM,33780,US-AL,Stevenson,tx,34.83,-85.76,2.3,,,,3,us-fcc-lms,2026-12-28
+us-n6r0z,,,,101700,WQRR,67577,US-AL,Reform,tx,33.23,-87.85,22.5,,,,3,us-fcc-lms,2026-12-28
+us-hc4ya,,,,101700,WMXN-FM,33780,US-AL,Stevenson,tx,34.68,-85.80,2.3,,,,3,us-fcc-lms,2026-12-28
 us-k5d60,,,,101900,W270DQ,202582,US-AL,Gadsden,tx,34.03,-86.01,0.25,,,,3,us-fcc-lms,2026-12-28
 us-fxtb7,,,,101900,WQJJ-LP,135721,US-AL,Jasper,tx,33.85,-87.29,0.1,,,,3,us-fcc-lms,2026-12-28
 us-2t5zr,,,,101900,WHHY-FM,66910,US-AL,Montgomery,tx,32.40,-86.20,100,,,,3,us-fcc-lms,2026-12-28
 us-b9na3,,,,102100,W271BN,148321,US-AL,Birmingham,tx,33.48,-86.81,0.085,,,,3,us-fcc-lms,2026-12-28
-us-dzzde,,,,102100,WQUA,39293,US-AL,Citronelle,tx,31.10,-88.37,15,,,,3,us-fcc-lms,2026-12-28
-us-dqz7v,,,,102100,WDRM,44024,US-AL,Decatur,tx,34.82,-86.74,100,,,,3,us-fcc-lms,2026-12-28
+us-dzzde,,,,102100,WQUA,39293,US-AL,Citronelle,tx,31.08,-88.40,15,,,,3,us-fcc-lms,2026-12-28
 us-fqhzm,,,,102100,W271DN,202537,US-AL,Dothan,tx,31.22,-85.37,0.099,,,,3,us-fcc-lms,2026-12-28
 us-ps8fe,,,,102100,W271CE,145285,US-AL,Oxford,tx,33.62,-85.87,0.01,,,,3,us-fcc-lms,2026-12-28
 us-kyjgs,,,,102100,W271CF,151095,US-AL,Phenix City,tx,32.51,-85.01,0.21,,,,3,us-fcc-lms,2026-12-28
 us-tgbm4,,,,102100,W271AM,148570,US-AL,Tuscaloosa,tx,33.21,-87.49,0.099,,,,3,us-fcc-lms,2026-12-28
+us-dqz7v,1E5A,A0,,102100,WDRM,44024,US-AL,Decatur,tx,34.79,-86.63,100,,,,3,us-fcc-lms,2026-12-29
 us-gz3nj,,,,102300,WYVC,17481,US-AL,Camden,tx,31.95,-87.26,6,,,,3,us-fcc-lms,2026-12-28
 us-j9by0,,,,102300,W272CE,72700,US-AL,Killen,tx,34.86,-87.56,0.019,,,,3,us-fcc-lms,2026-12-28
 us-ra4j6,,,,102300,W272CO,90253,US-AL,Montgomery,tx,32.34,-86.29,0.25,,,,3,us-fcc-lms,2026-12-28
-us-vnsbh,,,,102300,WAMI-FM,66211,US-AL,Opp,tx,31.32,-86.26,3.4,,,,3,us-fcc-lms,2026-12-28
-us-xb5tb,,,,102300,WELR-FM,18135,US-AL,Roanoke,tx,33.00,-85.43,8.9,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,102500,W273AJ,138669,US-AL,Athens,tx,34.78,-86.93,0.027,,,,3,us-fcc-lms,2026-12-28
+us-vnsbh,,,,102300,WAMI-FM,66211,US-AL,Opp,tx,31.31,-86.26,3.4,,,,3,us-fcc-lms,2026-12-28
+us-xb5tb,,,,102300,WELR-FM,18135,US-AL,Roanoke,tx,33.04,-85.34,8.9,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,102500,W273AJ,138669,US-AL,Athens,tx,34.81,-86.94,0.019,,,,3,us-fcc-lms,2026-12-28
 us-xcdfj,,,,102500,WLDQ,6891,US-AL,Dothan,tx,31.19,-85.41,10,,,,3,us-fcc-lms,2026-12-28
 us-mjpkb,,,,102500,W273CX,140561,US-AL,Huntsville,tx,34.79,-86.63,0.099,,,,3,us-fcc-lms,2026-12-28
-us-0yh3j,,,,102500,WDXB,2114,US-AL,Pelham,tx,33.44,-86.88,90,,,,3,us-fcc-lms,2026-12-28
+us-0yh3j,1EEB,A0,,102500,WDXB,2114,US-AL,Pelham,tx,33.44,-86.88,90,,,,3,us-fcc-lms,2026-12-29
 us-dmwkv,,,,102700,WCKS,63409,US-AL,Fruithurst,tx,33.65,-85.29,1,,,,3,us-fcc-lms,2026-12-28
 us-dhj26,,,,102700,W274BG,81373,US-AL,Montgomery,tx,32.34,-86.33,0.038,,,,3,us-fcc-lms,2026-12-28
 us-m2e2z,,,,102700,WWFA,171029,US-AL,St. Florian,tx,34.76,-87.50,10,,,,3,us-fcc-lms,2026-12-28
-us-qbk28,,,,102900,WKXX,957,US-AL,Attalla,tx,34.02,-86.09,1.1,,,,3,us-fcc-lms,2026-12-28
+us-qbk28,,,,102900,WKXX,957,US-AL,Attalla,tx,33.97,-86.21,1.1,,,,3,us-fcc-lms,2026-12-28
 us-r7y9w,,,,102900,W275AA,17349,US-AL,Huntsville,tx,34.74,-86.53,0.01,,,,3,us-fcc-lms,2026-12-28
-us-jbp7k,,,,102900,WFMA,37721,US-AL,Marion,tx,32.88,-87.61,0.53,,,,3,us-fcc-lms,2026-12-28
+us-jbp7k,,,,102900,WFMA,37721,US-AL,Marion,tx,32.83,-87.43,24,,,,3,us-fcc-lms,2026-12-28
 us-ky0cn,,,,103100,W276BQ,141539,US-AL,Birmingham,tx,33.44,-86.88,0.25,,,,3,us-fcc-lms,2026-12-28
 us-fqkvw,,,,103100,WADA-LP,786505,US-AL,Dothan,tx,31.22,-85.40,0.1,,,,3,us-fcc-lms,2026-12-28
 us-8v84j,,,,103100,WEUP-FM,36740,US-AL,Moulton,tx,34.45,-87.11,11.5,,,,3,us-fcc-lms,2026-12-28
@@ -351,72 +351,72 @@ us-yrks8,,,,103300,W277CS,150865,US-AL,Spanish Fort,tx,30.68,-87.84,0.25,,,,3,us
 us-005ns,,,,103300,WTUS-LP,134739,US-AL,Tuscaloosa,tx,33.16,-87.52,0.047,,,,3,us-fcc-lms,2026-12-28
 us-s20jz,,,,103500,WCOC-LP,195166,US-AL,Jacksonville,tx,33.82,-85.76,0.1,,,,3,us-fcc-lms,2026-12-28
 us-yrks8,,,,103500,W278AP,150862,US-AL,Mobile,tx,30.73,-88.15,0.195,,,,3,us-fcc-lms,2026-12-28
-us-y3ax7,,,,103500,WHVK,170944,US-AL,New Hope,tx,34.64,-86.29,0.9,,,,3,us-fcc-lms,2026-12-28
-us-223p4,,,,103700,WQEN,22997,US-AL,Trussville,tx,33.44,-86.88,25,,,,3,us-fcc-lms,2026-12-28
+us-y3ax7,,,,103500,WHVK,170944,US-AL,New Hope,tx,34.64,-86.51,0.9,,,,3,us-fcc-lms,2026-12-28
+us-223p4,1F5D,A0,,103700,WQEN,22997,US-AL,Trussville,tx,33.44,-86.88,100,,,,3,us-fcc-lms,2026-12-29
 us-r8jsv,,,,103900,W280DA,76174,US-AL,Florence,tx,34.76,-87.68,0.055,,,,3,us-fcc-lms,2026-12-28
 us-4cvxd,,,,103900,WFTP-LP,193761,US-AL,Fort Payne,tx,34.46,-85.72,0.096,,,,3,us-fcc-lms,2026-12-28
 us-7jktd,,,,103900,WDBT,63945,US-AL,Fort Rucker,tx,31.30,-85.58,25,,,,3,us-fcc-lms,2026-12-28
 us-yq489,,,,103900,W280ER,139971,US-AL,Gadsden,tx,33.97,-86.00,0.25,,,,3,us-fcc-lms,2026-12-28
 us-5mmf2,,,,103900,W280BA,65219,US-AL,Madison,tx,34.82,-86.74,0.099,,,,3,us-fcc-lms,2026-12-28
 us-twdwn,,,,103900,W280EI,150858,US-AL,Montgomery,tx,32.37,-86.26,0.25,,,,3,us-fcc-lms,2026-12-28
-us-z2tbc,,,,103900,W283CM,151327,US-AL,Scottsboro,tx,34.71,-85.88,0.25,,,,3,us-fcc-lms,2026-12-28
+us-z2tbc,,,,103900,W283CM,151327,US-AL,Scottsboro,tx,34.61,-85.68,0.1,,,,3,us-fcc-lms,2026-12-28
 us-e6gh9,,,,104100,W281AB,20921,US-AL,Mountain Brook,tx,33.48,-86.81,0.25,,,,3,us-fcc-lms,2026-12-28
-us-m9z1n,,,,104100,WDLT-FM,8680,US-AL,Saraland,tx,30.60,-87.88,4.7,,,,3,us-fcc-lms,2026-12-28
+us-m9z1n,,,,104100,WDLT-FM,8680,US-AL,Saraland,tx,30.61,-87.64,100,,,,3,us-fcc-lms,2026-12-28
 us-495y4,,,,104100,W281CE,201517,US-AL,Tuscaloosa,tx,33.21,-87.49,0.08,,,,3,us-fcc-lms,2026-12-28
-us-pzxfb,,,,104300,WZYP,3083,US-AL,Athens,tx,34.82,-86.74,30,,,,3,us-fcc-lms,2026-12-28
+us-pzxfb,,,,104300,WZYP,3083,US-AL,Athens,tx,34.82,-86.74,100,,,,3,us-fcc-lms,2026-12-28
 us-whpd2,,,,104300,WWPG,31145,US-AL,Eutaw,tx,32.92,-87.82,3.5,,,,3,us-fcc-lms,2026-12-28
 us-z9pvc,,,,104300,WHLW,6655,US-AL,Luverne,tx,31.97,-86.16,13.5,,,,3,us-fcc-lms,2026-12-28
 us-9wc76,,,,104500,W283DQ,152415,US-AL,Auburn,tx,32.67,-85.55,0.25,,,,3,us-fcc-lms,2026-12-28
-us-yfx2k,,,,104500,KGDH-LP,196075,US-AL,Mobile,tx,30.67,-88.13,35,,,,3,us-fcc-lms,2026-12-28
+us-yfx2k,,,,104500,KGDH-LP,196075,US-AL,Mobile,tx,30.71,-88.11,0.05,,,,3,us-fcc-lms,2026-12-28
 us-hjxxd,,,,104700,WZZK-FM,48724,US-AL,Birmingham,tx,33.48,-86.81,100,,,,3,us-fcc-lms,2026-12-28
 us-rqhyf,,,,104700,W286DV,140342,US-AL,Florence,tx,34.93,-87.53,0.25,,,,3,us-fcc-lms,2026-12-28
 us-24rry,,,,104900,W285AJ,33504,US-AL,Montgomery,tx,32.37,-86.26,0.099,,,,3,us-fcc-lms,2026-12-28
 us-k0rza,,,,104900,WOAB,51095,US-AL,Ozark,tx,31.46,-85.68,6,,,,3,us-fcc-lms,2026-12-28
-us-5hr9w,,,,104900,W285EN,24898,US-AL,Priceville,tx,34.54,-86.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5hr9w,,,,104900,W285EN,24898,US-AL,Priceville,tx,34.54,-86.90,0.25,,,,3,us-fcc-lms,2026-12-28
 us-8ta0s,,,,104900,WYLS,24820,US-AL,York,tx,32.28,-88.26,50,,,,3,us-fcc-lms,2026-12-28
 us-kwtm5,,,,105100,WQSB,58945,US-AL,Albertville,tx,34.16,-86.05,2.55,,,,3,us-fcc-lms,2026-12-28
 us-xy7ze,,,,105100,W286BK,150239,US-AL,Birmingham,tx,33.48,-86.81,0.099,,,,3,us-fcc-lms,2026-12-28
 us-we6j3,,,,105100,W284DS,202187,US-AL,Florence,tx,34.68,-87.72,0.08,,,,3,us-fcc-lms,2026-12-28
 us-ybtx0,,,,105100,WALJ,189495,US-AL,Northport,tx,33.21,-87.72,2.6,,,,3,us-fcc-lms,2026-12-28
 us-2p1ea,,,,105100,WRFS,190442,US-AL,Rockford,tx,32.89,-86.21,6,,,,3,us-fcc-lms,2026-12-28
-us-4gz2b,,,,105300,WECB,10666,US-AL,Headland,tx,31.27,-85.30,10,,,,3,us-fcc-lms,2026-12-28
+us-4gz2b,,,,105300,WECB,10666,US-AL,Headland,tx,31.19,-85.41,10,,,,3,us-fcc-lms,2026-12-28
 us-3fan1,,,,105300,W287DH,200684,US-AL,Huntsville,tx,34.74,-86.53,0.25,,,,3,us-fcc-lms,2026-12-28
 us-1e5a5,,,,105300,WBFZ,81739,US-AL,Selma,tx,32.27,-87.26,50,,,,3,us-fcc-lms,2026-12-28
 us-4sdjb,,,,105500,WNSP,21227,US-AL,Bay Minette,tx,30.83,-87.86,5.3,,,,3,us-fcc-lms,2026-12-28
-us-cr8p0,,,,105500,WERC-FM,62278,US-AL,Hoover,tx,33.48,-86.81,29.5,,,,3,us-fcc-lms,2026-12-28
 us-1ecgf,,,,105500,WVNA-FM,60610,US-AL,Muscle Shoals,tx,34.68,-87.72,1.9,,,,3,us-fcc-lms,2026-12-28
-us-h9th0,,,,105700,WTNI,48737,US-AL,Addison,tx,34.31,-87.07,4.6,,,,3,us-fcc-lms,2026-12-28
+us-cr8p0,16F4,A0,,105500,WERC-FM,62278,US-AL,Hoover,tx,33.48,-86.81,29.5,,,,3,us-fcc-lms,2026-12-29
+us-h9th0,,,,105700,WTNI,48737,US-AL,Addison,tx,34.31,-87.07,4.5,,,,3,us-fcc-lms,2026-12-28
 us-w6620,,,,105700,WCSN-FM,52820,US-AL,Orange Beach,tx,30.30,-87.56,5,,,,3,us-fcc-lms,2026-12-28
 us-xzh85,,,,105700,W289BV,150194,US-AL,Scottsboro,tx,34.59,-85.99,0.25,,,,3,us-fcc-lms,2026-12-28
-us-q0ftb,,,,105700,WZHT,8649,US-AL,Troy,tx,31.92,-86.03,100,,,,3,us-fcc-lms,2026-12-28
-us-0zedf,,,,105900,WBZR-FM,51140,US-AL,Atmore,tx,30.92,-87.45,5.5,,,,3,us-fcc-lms,2026-12-28
+us-q0ftb,1775,A0,,105700,WZHT,8649,US-AL,Troy,tx,31.97,-86.16,100,,,,3,us-fcc-lms,2026-12-29
+us-0zedf,,,,105900,WBZR-FM,51140,US-AL,Atmore,tx,31.04,-87.49,5.5,,,,3,us-fcc-lms,2026-12-28
 us-fvpjt,,,,105900,WRTR,48645,US-AL,Brookwood,tx,33.21,-87.49,25,,,,3,us-fcc-lms,2026-12-28
 us-4qfay,,,,105900,W290DG,200713,US-AL,Dothan,tx,31.19,-85.41,0.25,,,,3,us-fcc-lms,2026-12-28
 us-vwj73,,,,105900,W290CZ,60609,US-AL,Florence,tx,34.77,-87.67,0.25,,,,3,us-fcc-lms,2026-12-28
-us-n3405,,,,105900,WKLS,10701,US-AL,Southside,tx,33.89,-85.97,0.63,,,,3,us-fcc-lms,2026-12-28
-us-bkvgh,,,,106100,WSTH-FM,60763,US-AL,Alexander City,tx,32.76,-85.47,1.5,,,,3,us-fcc-lms,2026-12-28
+us-n3405,,,,105900,WKLS,10701,US-AL,Southside,tx,33.92,-86.08,0.63,,,,3,us-fcc-lms,2026-12-28
+us-bkvgh,,,,106100,WSTH-FM,60763,US-AL,Alexander City,tx,32.76,-85.47,86,,,,3,us-fcc-lms,2026-12-28
 us-sb5c9,,,,106100,W291DC,150939,US-AL,Birmingham,tx,33.49,-86.80,0.25,,,,3,us-fcc-lms,2026-12-28
-us-jkht0,,,,106100,WBMH,8607,US-AL,Grove Hill,tx,31.81,-87.64,12,,,,3,us-fcc-lms,2026-12-28
-us-j5kxz,,,,106100,WTAK-FM,25383,US-AL,Hartselle,tx,34.46,-86.64,5.4,,,,3,us-fcc-lms,2026-12-28
+us-jkht0,,,,106100,WBMH,8607,US-AL,Grove Hill,tx,31.73,-87.92,12,,,,3,us-fcc-lms,2026-12-28
 us-cg9ny,,,,106100,W291BT,140355,US-AL,Jasper,tx,33.85,-87.31,0.038,,,,3,us-fcc-lms,2026-12-28
 us-psgam,,,,106100,W291CY,138271,US-AL,Mobile,tx,30.75,-88.09,0.25,,,,3,us-fcc-lms,2026-12-28
 us-nx7gk,,,,106100,W291CG,141676,US-AL,Odenville,tx,33.62,-86.40,0.01,,,,3,us-fcc-lms,2026-12-28
+us-j5kxz,16DE,A0,,106100,WTAK-FM,25383,US-AL,Hartselle,tx,34.46,-86.64,5.4,,,,3,us-fcc-lms,2026-12-29
 us-55p9s,,,,106300,WLUG-LP,193683,US-AL,Anniston,tx,33.68,-85.89,0.029,,,,3,us-fcc-lms,2026-12-28
 us-jyyy3,,,,106300,WKNU,19430,US-AL,Brewton,tx,31.11,-87.02,3.8,,,,3,us-fcc-lms,2026-12-28
 us-a9nw7,,,,106300,WKYD,762462,US-AL,Maplesville,tx,32.73,-86.84,1.5,,,,3,us-fcc-lms,2026-12-28
-us-1tb4c,,,,106300,WBTG-FM,60608,US-AL,Sheffield,tx,34.92,-87.89,6,,,,3,us-fcc-lms,2026-12-28
+us-1tb4c,,,,106300,WBTG-FM,60608,US-AL,Sheffield,tx,34.69,-87.80,6,,,,3,us-fcc-lms,2026-12-28
 us-5sczd,,,,106300,W292HL,201248,US-AL,Troy,tx,31.81,-86.00,0.25,,,,3,us-fcc-lms,2026-12-28
 us-4w83d,,,,106300,W292DU,157477,US-AL,Tuscaloosa,tx,33.21,-87.49,0.25,,,,3,us-fcc-lms,2026-12-28
 us-atbdf,,,,106300,W292EI,141132,US-AL,Warrior,tx,33.78,-86.60,0.25,,,,3,us-fcc-lms,2026-12-28
-us-b15vs,,,,106500,WAVH,3636,US-AL,Daphne,tx,30.77,-88.06,50,,,,3,us-fcc-lms,2026-12-28
-us-0wvbd,,,,106500,WZNJ,61424,US-AL,Demopolis,tx,32.34,-87.65,25,,,,3,us-fcc-lms,2026-12-28
+us-b15vs,,,,106500,WAVH,3636,US-AL,Daphne,tx,30.73,-88.15,50,,,,3,us-fcc-lms,2026-12-28
+us-0wvbd,,,,106500,WZNJ,61424,US-AL,Demopolis,tx,32.50,-87.82,25,,,,3,us-fcc-lms,2026-12-28
 us-8c42c,,,,106500,W293CM,156380,US-AL,Graysville,tx,33.44,-86.88,0.065,,,,3,us-fcc-lms,2026-12-28
 us-cds46,,,,106500,WPHH,62206,US-AL,Hope Hull,tx,32.34,-86.29,3.4,,,,3,us-fcc-lms,2026-12-28
 us-h5y3y,,,,106500,W293AH,25384,US-AL,Huntsville,tx,34.74,-86.53,0.25,,,,3,us-fcc-lms,2026-12-28
 us-033nq,,,,106500,W293CQ,141538,US-AL,Sylacauga,tx,33.13,-86.29,0.25,,,,3,us-fcc-lms,2026-12-28
-us-4r2vb,,,,106500,WJEC,36451,US-AL,Vernon,tx,33.76,-88.11,6,,,,3,us-fcc-lms,2026-12-28
-us-khn71,,,,106700,W294AR,141199,US-AL,Auburn,tx,32.67,-85.55,0.25,,,,3,us-fcc-lms,2026-12-28
-us-qyfsw,,,,106700,WKMX,73179,US-AL,Enterprise,tx,31.41,-85.96,100,,,,3,us-fcc-lms,2026-12-28
+us-4r2vb,,,,106500,WJEC,36451,US-AL,Vernon,tx,33.85,-88.03,6,,,,3,us-fcc-lms,2026-12-28
+us-khn71,,,,106700,W294AR,141199,US-AL,Auburn,tx,32.57,-85.37,0.165,,,,3,us-fcc-lms,2026-12-28
+us-qyfsw,,,,106700,WKMX,73179,US-AL,Enterprise,tx,31.30,-85.58,100,,,,3,us-fcc-lms,2026-12-28
 us-zewy1,,,,106700,WDZK-LP,784995,US-AL,Priceville,tx,34.51,-86.85,0.01,,,,3,us-fcc-lms,2026-12-28
 us-7eq59,,,,106900,WJHF-LP,194233,US-AL,Florence,tx,34.82,-87.67,0.1,,,,3,us-fcc-lms,2026-12-28
 us-e93wy,,,,106900,WBPT,5355,US-AL,Homewood,tx,33.48,-86.81,100,,,,3,us-fcc-lms,2026-12-28
@@ -433,12 +433,12 @@ us-495y4,,,,107300,W297BJ,140382,US-AL,Tuscaloosa,tx,33.21,-87.49,0.25,,,,3,us-f
 us-wq285,,,,107500,W298BG,146074,US-AL,Albertville,tx,34.16,-86.05,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6fad9,,,,107500,W298BZ,140190,US-AL,Huntsville,tx,34.80,-86.64,0.25,,,,3,us-fcc-lms,2026-12-28
 us-3zb28,,,,107500,W298BC,150877,US-AL,Montgomery,tx,32.37,-86.26,0.25,,,,3,us-fcc-lms,2026-12-28
-us-30t73,,,,107500,WVFG,30281,US-AL,Uniontown,tx,32.41,-87.54,6,,,,3,us-fcc-lms,2026-12-28
-us-3bph3,,,,107700,WUHT,6401,US-AL,Birmingham,tx,33.46,-86.85,35,,,,3,us-fcc-lms,2026-12-28
+us-30t73,,,,107500,WVFG,30281,US-AL,Uniontown,tx,32.38,-87.52,6,,,,3,us-fcc-lms,2026-12-28
+us-3bph3,,,,107700,WUHT,6401,US-AL,Birmingham,tx,33.48,-86.81,43,,,,3,us-fcc-lms,2026-12-28
 us-mk18g,,,,107700,W299BX,141166,US-AL,Dothan,tx,31.19,-85.41,0.088,,,,3,us-fcc-lms,2026-12-28
 us-mk18g,,,,107700,WFXX,30886,US-AL,Georgiana,tx,31.45,-86.62,42,,,,3,us-fcc-lms,2026-12-28
 us-0cd7k,,,,107700,WAOJ,82197,US-AL,Lisman,tx,32.09,-88.23,6,,,,3,us-fcc-lms,2026-12-28
-us-3hny7,,,,107900,WAJF-LP,193478,US-AL,Decatur,tx,34.51,-86.87,0.011,,,,3,us-fcc-lms,2026-12-28
+us-3hny7,,,,107900,WAJF-LP,193478,US-AL,Decatur,tx,34.51,-86.85,0.01,,,,3,us-fcc-lms,2026-12-28
 us-6bph1,,,,107900,W300EK,146208,US-AL,Florence,tx,34.69,-87.80,0.25,,,,3,us-fcc-lms,2026-12-28
 us-9rn9s,,,,107900,WVMB-LP,784803,US-AL,Madison,tx,34.73,-86.73,0.003,,,,3,us-fcc-lms,2026-12-28
 us-qg00d,,,,107900,WMRK-FM,59383,US-AL,Shorter,tx,32.35,-86.05,25,,,,3,us-fcc-lms,2026-12-28

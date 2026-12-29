@@ -2,13 +2,13 @@ station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_k
 us-rjhbk,,,,88100,W201CF,91284,US-MI,Baldwin,tx,43.90,-85.76,0.055,,,,3,us-fcc-lms,2026-12-28
 us-7jex6,,,,88100,WBFH,5872,US-MI,Bloomfield Hills,tx,42.58,-83.29,0.36,,,,3,us-fcc-lms,2026-12-28
 us-f05n7,,,,88100,WBLW,91339,US-MI,Gaylord,tx,45.17,-84.75,5,,,,3,us-fcc-lms,2026-12-28
-us-13gaf,,,,88100,WHYT,84187,US-MI,Goodland Township,tx,43.18,-83.07,6,,,,3,us-fcc-lms,2026-12-28
+us-13gaf,,,,88100,WHYT,84187,US-MI,Goodland Township,tx,43.18,-83.07,0.4,,,,3,us-fcc-lms,2026-12-28
 us-my0sc,,,,88100,WSFP,121959,US-MI,Harrisville,tx,44.70,-83.52,18,,,,3,us-fcc-lms,2026-12-28
 us-ybw84,,,,88100,WHPR-FM,54428,US-MI,Highland Park,tx,42.41,-83.09,0.012,,,,3,us-fcc-lms,2026-12-28
 us-gwvsh,,,,88100,WLGH,78460,US-MI,Leroy Township,tx,42.71,-84.36,6.7,,,,3,us-fcc-lms,2026-12-28
 us-jb7df,,,,88100,WSMF,89277,US-MI,Monroe,tx,41.92,-83.38,1.2,,,,3,us-fcc-lms,2026-12-28
 us-vvcv4,,,,88100,WSDP,52840,US-MI,Plymouth,tx,42.35,-83.50,0.3,,,,3,us-fcc-lms,2026-12-28
-us-vt0dw,,,,88100,WDRG,767946,US-MI,Wells,tx,45.80,-87.17,0.6,,,,3,us-fcc-lms,2026-12-28
+us-vt0dw,,,,88100,WDRG,767946,US-MI,Wells,tx,45.80,-87.17,3.5,,,,3,us-fcc-lms,2026-12-28
 us-swwv0,,,,88100,WYCE,24773,US-MI,Wyoming,tx,42.91,-85.68,10,,,,3,us-fcc-lms,2026-12-28
 us-bta4y,,,,88300,WCBN-FM,66316,US-MI,Ann Arbor,tx,42.30,-83.70,1.4,,,,3,us-fcc-lms,2026-12-28
 us-7qssa,,,,88300,WXOU,49941,US-MI,Auburn Hills,tx,42.71,-83.23,0.11,,,,3,us-fcc-lms,2026-12-28
@@ -24,7 +24,7 @@ us-2bms5,,,,88300,WEJC,64021,US-MI,White Star,tx,43.70,-84.01,55,,,,3,us-fcc-lms
 us-mx3eq,,,,88500,WGVU-FM,4174,US-MI,Allendale,tx,43.06,-85.96,4,,,,3,us-fcc-lms,2026-12-28
 us-kbhad,,,,88500,WGNC-FM,173002,US-MI,Constantine,tx,41.90,-85.56,15,,,,3,us-fcc-lms,2026-12-28
 us-my228,,,,88500,WMPC-FM,766930,US-MI,Davison,tx,42.99,-83.46,1,,,,3,us-fcc-lms,2026-12-28
-us-9cp98,,,,88500,WJOM,121794,US-MI,Eagle,tx,42.81,-84.79,25,,,,3,us-fcc-lms,2026-12-28
+us-9cp98,,,,88500,WJOM,121794,US-MI,Eagle,tx,42.81,-84.79,4.3,,,,3,us-fcc-lms,2026-12-28
 us-ajzfj,,,,88500,WCTP,90608,US-MI,Gagetown,tx,43.76,-83.10,6,,,,3,us-fcc-lms,2026-12-28
 us-d1wte,,,,88500,WIAB,89513,US-MI,Mackinaw City,tx,45.50,-85.03,50,,,,3,us-fcc-lms,2026-12-28
 us-hqpy2,,,,88500,WHWM,767787,US-MI,Rockland,tx,46.70,-89.23,0.9,,,,3,us-fcc-lms,2026-12-28
@@ -45,15 +45,15 @@ us-27zf0,,,,88900,WDTR,92635,US-MI,Imlay City,tx,42.87,-83.15,3.2,,,,3,us-fcc-lm
 us-m43h5,,,,88900,WHSI,766878,US-MI,Litchfield,tx,41.89,-84.66,1,,,,3,us-fcc-lms,2026-12-28
 us-mma38,,,,88900,WCRR,173328,US-MI,Manistique,tx,45.97,-86.49,24.5,,,,3,us-fcc-lms,2026-12-28
 us-eyfex,,,,88900,WHEY,176481,US-MI,North Muskegon,tx,43.28,-86.34,1,,,,3,us-fcc-lms,2026-12-28
-us-8zg1d,,,,89100,WLKB,5064,US-MI,Bay City,tx,43.62,-83.83,50,,,,3,us-fcc-lms,2026-12-28
+us-8zg1d,,,,89100,WLKB,5064,US-MI,Bay City,tx,43.56,-83.98,50,,,,3,us-fcc-lms,2026-12-28
 us-vgkpc,,,,89100,WLWP,767138,US-MI,Bridgman,tx,41.99,-86.53,2,,,,3,us-fcc-lms,2026-12-28
 us-c4qj0,,,,89100,WUPC,763675,US-MI,Iron Mountain,tx,45.82,-88.04,14,,,,3,us-fcc-lms,2026-12-28
 us-kqszw,,,,89100,WIDR,71873,US-MI,Kalamazoo,tx,42.28,-85.62,0.1,,,,3,us-fcc-lms,2026-12-28
 us-7g9ve,,,,89100,WOCR,6114,US-MI,Olivet,tx,42.44,-84.92,0.5,,,,3,us-fcc-lms,2026-12-28
 us-bnn6x,,,,89100,WDRZ,767953,US-MI,Shelby,tx,43.68,-86.24,0.45,,,,3,us-fcc-lms,2026-12-28
-us-q2gpm,,,,89100,WPHS,70892,US-MI,Warren,tx,42.52,-83.01,2,,,,3,us-fcc-lms,2026-12-28
+us-q2gpm,,,,89100,WPHS,70892,US-MI,Warren,tx,42.52,-83.01,0.1,,,,3,us-fcc-lms,2026-12-28
 us-849jq,,,,89100,WEMU,18311,US-MI,Ypsilanti,tx,42.26,-83.63,15.5,,,,3,us-fcc-lms,2026-12-28
-us-r9sa9,,,,89300,WTLI,84479,US-MI,Bear Creek Township,tx,45.17,-84.75,5,,,,3,us-fcc-lms,2026-12-28
+us-r9sa9,,,,89300,WTLI,84479,US-MI,Bear Creek Township,tx,45.17,-84.75,50,,,,3,us-fcc-lms,2026-12-28
 us-w29zt,,,,89300,WHFR,26945,US-MI,Dearborn,tx,42.32,-83.24,0.27,,,,3,us-fcc-lms,2026-12-28
 us-we3hn,,,,89300,WSMB,175249,US-MI,Harbor Beach,tx,43.69,-82.99,12,,,,3,us-fcc-lms,2026-12-28
 us-y9d6n,,,,89300,WHWT,766454,US-MI,Ironwood,tx,46.48,-90.15,0.5,,,,3,us-fcc-lms,2026-12-28
@@ -61,7 +61,7 @@ us-x8aae,,,,89300,WSHN,173326,US-MI,Munising,tx,46.60,-87.62,100,,,,3,us-fcc-lms
 us-a065h,,,,89300,WBLD,71544,US-MI,Orchard Lake,tx,42.57,-83.36,0.044,,,,3,us-fcc-lms,2026-12-28
 us-bx67p,,,,89300,WJKN-FM,91139,US-MI,Spring Arbor,tx,42.15,-84.55,2.5,,,,3,us-fcc-lms,2026-12-28
 us-wngkn,,,,89300,WGNB,18425,US-MI,Zeeland,tx,42.84,-85.99,15,,,,3,us-fcc-lms,2026-12-28
-us-z7dm1,,,,89500,WAHS,3373,US-MI,Auburn Hills,tx,42.63,-83.23,0.1,,,,3,us-fcc-lms,2026-12-28
+us-z7dm1,,,,89500,WAHS,3373,US-MI,Auburn Hills,tx,42.63,-83.23,2.4,,,,3,us-fcc-lms,2026-12-28
 us-dzhms,,,,89500,WDTP,176302,US-MI,Huron Township,tx,42.16,-83.21,0.7,,,,3,us-fcc-lms,2026-12-28
 us-64hx6,,,,89500,WDRK,767938,US-MI,Laurium,tx,47.25,-88.43,1,,,,3,us-fcc-lms,2026-12-28
 us-b5h14,,,,89500,WCMU-FM,9918,US-MI,Mount Pleasant,tx,43.58,-84.77,100,,,,3,us-fcc-lms,2026-12-28
@@ -87,7 +87,7 @@ us-x6pdk,,,,90100,WYBA,121240,US-MI,Coldwater,tx,42.14,-85.21,32,,,,3,us-fcc-lms
 us-cn5j7,,,,90100,WHBP,172716,US-MI,Harbor Springs,tx,45.50,-85.03,1.2,,,,3,us-fcc-lms,2026-12-28
 us-5scb4,,,,90100,WNMU-FM,49572,US-MI,Marquette,tx,46.35,-87.85,100,,,,3,us-fcc-lms,2026-12-28
 us-2fv37,,,,90300,W212CL,78882,US-MI,Benton Harbor,tx,42.10,-86.44,0.17,,,,3,us-fcc-lms,2026-12-28
-us-sm771,,,,90300,WGTM,767356,US-MI,Manistique,tx,45.97,-86.25,1,,,,3,us-fcc-lms,2026-12-28
+us-sm771,,,,90300,WGTM,767356,US-MI,Manistique,tx,45.97,-86.25,0.15,,,,3,us-fcc-lms,2026-12-28
 us-079rh,,,,90300,KDTI,91354,US-MI,Rochester Hills,tx,42.68,-83.12,0.037,,,,3,us-fcc-lms,2026-12-28
 us-0seqg,,,,90300,WBLV,5902,US-MI,Twin Lake,tx,43.55,-86.04,100,,,,3,us-fcc-lms,2026-12-28
 us-szynn,,,,90500,WKAR-FM,41683,US-MI,East Lansing,tx,42.70,-84.41,87,,,,3,us-fcc-lms,2026-12-28
@@ -104,18 +104,18 @@ us-by7g3,,,,90900,WRCJ-FM,6056,US-MI,Detroit,tx,42.45,-83.17,22.5,,,,3,us-fcc-lm
 us-rhhvr,,,,90900,WUPJ,176202,US-MI,Escanaba,tx,45.88,-87.49,100,,,,3,us-fcc-lms,2026-12-28
 us-c1bkn,,,,90900,WTRK,89044,US-MI,Freeland,tx,43.56,-83.98,0.43,,,,3,us-fcc-lms,2026-12-28
 us-ydcak,,,,90900,W215CH,148794,US-MI,Grand Ledge,tx,42.73,-84.55,0.019,,,,3,us-fcc-lms,2026-12-28
-us-d137y,,,,90900,WMSD,88118,US-MI,Rose Township,tx,44.47,-84.14,14,,,,3,us-fcc-lms,2026-12-28
+us-d137y,,,,90900,WMSD,88118,US-MI,Rose Township,tx,44.43,-84.01,5,,,,3,us-fcc-lms,2026-12-28
 us-h1bcc,,,,90900,WCFG,91422,US-MI,Springfield,tx,42.36,-85.34,0.7,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,91100,W216BX,92626,US-MI,Benton Harbor,tx,42.11,-86.44,0.08,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91100,W216BX,92626,US-MI,Benton Harbor,tx,42.09,-86.44,0.038,,,,3,us-fcc-lms,2026-12-28
 us-0bjxy,,,,91100,WOLW,49537,US-MI,Cadillac,tx,44.28,-85.71,50,,,,3,us-fcc-lms,2026-12-28
 us-bww2s,,,,91100,WFUM,66306,US-MI,Flint,tx,42.90,-83.46,17.5,,,,3,us-fcc-lms,2026-12-28
-us-p1whg,,,,91100,WGGL-FM,42913,US-MI,Houghton,tx,47.04,-88.70,1.95,,,,3,us-fcc-lms,2026-12-28
+us-p1whg,,,,91100,WGGL-FM,42913,US-MI,Houghton,tx,47.04,-88.70,100,,,,3,us-fcc-lms,2026-12-28
 us-ae3na,,,,91100,W216BF,24693,US-MI,Manistique,tx,46.11,-86.24,0.013,,,,3,us-fcc-lms,2026-12-28
 us-ssj62,,,,91100,WPCJ,52750,US-MI,Pittsford,tx,41.88,-84.47,0.27,,,,3,us-fcc-lms,2026-12-28
 us-k6p5q,,,,91300,WCHW-FM,59351,US-MI,Bay City,tx,43.59,-83.87,0.11,,,,3,us-fcc-lms,2026-12-28
 us-gmn4x,,,,91300,WGJU,90268,US-MI,East Tawas,tx,44.27,-83.66,20,,,,3,us-fcc-lms,2026-12-28
 us-02c5x,,,,91300,WJOG,121776,US-MI,Good Hart,tx,45.51,-85.04,6,,,,3,us-fcc-lms,2026-12-28
-us-3g5z6,,,,91300,WCSG,13935,US-MI,Grand Rapids,tx,42.98,-85.60,7.4,,,,3,us-fcc-lms,2026-12-28
+us-3g5z6,,,,91300,WCSG,13935,US-MI,Grand Rapids,tx,42.80,-85.65,37,,,,3,us-fcc-lms,2026-12-28
 us-xj3dc,,,,91300,W217CG,144208,US-MI,Ironwood,tx,46.46,-90.17,0.07,,,,3,us-fcc-lms,2026-12-28
 us-3t45k,,,,91300,WOES,50794,US-MI,Ovid-Elsie,tx,43.05,-84.39,0.55,,,,3,us-fcc-lms,2026-12-28
 us-40v7f,,,,91300,WRSX,62110,US-MI,Port Huron,tx,42.98,-82.43,0.12,,,,3,us-fcc-lms,2026-12-28
@@ -124,7 +124,7 @@ us-ycvqs,,,,91500,WVCM,90973,US-MI,Iron Mountain,tx,45.82,-88.04,0.5,,,,3,us-fcc
 us-re67z,,,,91500,W218CY,149168,US-MI,Manistee,tx,44.21,-86.30,0.019,,,,3,us-fcc-lms,2026-12-28
 us-wx9a2,,,,91500,WUPX,49571,US-MI,Marquette,tx,46.51,-87.49,1.7,,,,3,us-fcc-lms,2026-12-28
 us-4djp8,,,,91500,WMHW-FM,9910,US-MI,Mount Pleasant,tx,43.58,-84.77,9.1,,,,3,us-fcc-lms,2026-12-28
-us-zb0nt,,,,91500,WOAS,50373,US-MI,Ontonagon,tx,46.87,-89.30,0.004,,,,3,us-fcc-lms,2026-12-28
+us-zb0nt,,,,91500,WOAS,50373,US-MI,Ontonagon,tx,46.87,-89.30,0.009,,,,3,us-fcc-lms,2026-12-28
 us-ch4hn,,,,91500,WJOH,121795,US-MI,Raco,tx,46.39,-84.46,5.5,,,,3,us-fcc-lms,2026-12-28
 us-vm4vw,,,,91500,WTRX,93344,US-MI,Speaker Township,tx,43.20,-82.80,0.1,,,,3,us-fcc-lms,2026-12-28
 us-bm3sn,,,,91500,WICA,89497,US-MI,Traverse City,tx,44.76,-85.68,4,,,,3,us-fcc-lms,2026-12-28
@@ -148,33 +148,33 @@ us-7c653,,,,92100,WFOV-LP,194912,US-MI,Flint,tx,43.06,-83.72,0.1,,,,3,us-fcc-lms
 us-aty18,,,,92100,W221CA,143504,US-MI,Gaylord,tx,45.02,-84.64,0.013,,,,3,us-fcc-lms,2026-12-28
 us-thxhx,,,,92100,WGHN-FM,72105,US-MI,Grand Haven,tx,43.07,-86.14,6,,,,3,us-fcc-lms,2026-12-28
 us-szs5c,,,,92100,WCSR-FM,71298,US-MI,Hillsdale,tx,41.93,-84.64,6,,,,3,us-fcc-lms,2026-12-28
-us-ha1w5,,,,92100,WTWS,15563,US-MI,Houghton Lake,tx,44.28,-84.67,0.92,,,,3,us-fcc-lms,2026-12-28
-us-98kz8,,,,92100,WQTX,72121,US-MI,St. Johns,tx,42.89,-84.57,4,,,,3,us-fcc-lms,2026-12-28
+us-ha1w5,,,,92100,WTWS,15563,US-MI,Houghton Lake,tx,44.29,-84.74,0.92,,,,3,us-fcc-lms,2026-12-28
+us-98kz8,,,,92100,WQTX,72121,US-MI,St. Johns,tx,42.89,-84.58,4,,,,3,us-fcc-lms,2026-12-28
 us-bx67p,,,,92300,W222BB,77819,US-MI,Battle Creek,tx,42.31,-85.20,0.08,,,,3,us-fcc-lms,2026-12-28
 us-vjmwt,,,,92300,W222CU,201492,US-MI,Charlotte,tx,42.55,-84.81,0.25,,,,3,us-fcc-lms,2026-12-28
-us-yw9x3,,,,92300,WMXD,59596,US-MI,Detroit,tx,42.35,-83.06,41,,,,3,us-fcc-lms,2026-12-28
 us-e60nd,,,,92300,WRVU-LP,195132,US-MI,Grand Rapids,tx,42.85,-85.61,0.1,,,,3,us-fcc-lms,2026-12-28
 us-99529,,,,92300,W221EH,202479,US-MI,Ironwood,tx,46.42,-90.25,0.25,,,,3,us-fcc-lms,2026-12-28
 us-en9bj,,,,92300,WJPD,24449,US-MI,Ishpeming,tx,46.51,-87.48,100,,,,3,us-fcc-lms,2026-12-28
 us-dbef2,,,,92300,W222CQ,200895,US-MI,Saginaw,tx,43.42,-83.92,0.25,,,,3,us-fcc-lms,2026-12-28
 us-9pcc2,,,,92300,W222CP,200676,US-MI,Shepherd,tx,43.59,-84.82,0.25,,,,3,us-fcc-lms,2026-12-28
+us-yw9x3,16B1,A0,,92300,WMXD,59596,US-MI,Detroit,tx,42.33,-83.04,45,,,,3,us-fcc-lms,2026-12-29
 us-j6f54,,,,92500,WJSZ,51080,US-MI,Ashley,tx,43.18,-84.45,4,,,,3,us-fcc-lms,2026-12-28
 us-a8cdc,,,,92500,WFDX,49573,US-MI,Atlanta,tx,45.02,-84.41,60,,,,3,us-fcc-lms,2026-12-28
 us-y2ycr,,,,92500,WBGV,23435,US-MI,Marlette,tx,43.29,-82.97,3,,,,3,us-fcc-lms,2026-12-28
 us-dwmx8,,,,92500,WZUU,42034,US-MI,Mattawan,tx,42.26,-85.68,4.7,,,,3,us-fcc-lms,2026-12-28
-us-g6t0s,,,,92500,WWSN,89477,US-MI,Newaygo,tx,43.37,-85.86,2.25,,,,3,us-fcc-lms,2026-12-28
+us-g6t0s,,,,92500,WWSN,89477,US-MI,Newaygo,tx,43.31,-85.91,2.25,,,,3,us-fcc-lms,2026-12-28
 us-419jz,,,,92700,W224ED,202480,US-MI,Ann Arbor,tx,42.29,-84.03,0.25,,,,3,us-fcc-lms,2026-12-28
 us-t94yb,,,,92700,W224AW,81125,US-MI,Bergland,tx,46.68,-89.58,0.01,,,,3,us-fcc-lms,2026-12-28
 us-ae3na,,,,92700,W224AV,78612,US-MI,Covington,tx,46.53,-88.54,0.01,,,,3,us-fcc-lms,2026-12-28
 us-z18hg,,,,92700,W224CC,148015,US-MI,Detroit,tx,42.45,-83.17,0.099,,,,3,us-fcc-lms,2026-12-28
-us-7kasd,,,,92700,WDZZ-FM,13665,US-MI,Flint,tx,43.02,-83.69,3,,,,3,us-fcc-lms,2026-12-28
+us-7kasd,,,,92700,WDZZ-FM,13665,US-MI,Flint,tx,43.04,-83.69,3,,,,3,us-fcc-lms,2026-12-28
 us-qrq50,,,,92700,W224AO,42928,US-MI,Houghton,tx,47.12,-88.55,0.25,,,,3,us-fcc-lms,2026-12-28
 us-w9gyd,,,,92700,W224BZ,152369,US-MI,Ionia,tx,43.00,-85.09,0.25,,,,3,us-fcc-lms,2026-12-28
 us-5w1xn,,,,92700,W224CA,145382,US-MI,Ludington,tx,43.92,-86.44,0.16,,,,3,us-fcc-lms,2026-12-28
 us-bd9fb,,,,92700,WRPP,88444,US-MI,Manistique,tx,45.97,-86.49,51,,,,3,us-fcc-lms,2026-12-28
 us-7hd9g,,,,92700,WYVN,13676,US-MI,Saugatuck,tx,42.69,-86.17,3.3,,,,3,us-fcc-lms,2026-12-28
 us-hn7qr,,,,92900,WGPG-LP,194433,US-MI,Battle Creek,tx,42.33,-85.21,0.1,,,,3,us-fcc-lms,2026-12-28
-us-t3xf6,,,,92900,WJZQ,5207,US-MI,Cadillac,tx,44.59,-85.20,8,,,,3,us-fcc-lms,2026-12-28
+us-t3xf6,,,,92900,WJZQ,5207,US-MI,Cadillac,tx,44.59,-85.20,100,,,,3,us-fcc-lms,2026-12-28
 us-4s8cj,,,,92900,W225BL,152350,US-MI,Grand Haven,tx,42.95,-85.70,0.25,,,,3,us-fcc-lms,2026-12-28
 us-c5tjj,,,,92900,WLMI,24645,US-MI,Grand Ledge,tx,42.73,-84.55,5.4,,,,3,us-fcc-lms,2026-12-28
 us-hqq4e,,,,93100,WUFL,70040,US-MI,Detroit,tx,42.47,-83.20,26.5,,,,3,us-fcc-lms,2026-12-28
@@ -187,7 +187,7 @@ us-ecp2a,,,,93300,W227BY,144069,US-MI,Jackson,tx,42.22,-84.43,0.196,,,,3,us-fcc-
 us-z5mmf,,,,93300,W227DO,200896,US-MI,Lansing,tx,42.69,-84.56,0.125,,,,3,us-fcc-lms,2026-12-28
 us-phe3t,,,,93300,W227CJ,148033,US-MI,Marquette,tx,46.54,-87.39,0.25,,,,3,us-fcc-lms,2026-12-28
 us-41tr8,,,,93300,WKQZ,72924,US-MI,Midland,tx,43.85,-84.09,39,,,,3,us-fcc-lms,2026-12-28
-us-t0ay6,,,,93500,WBCM,71210,US-MI,Boyne City,tx,45.18,-85.10,14,,,,3,us-fcc-lms,2026-12-28
+us-t0ay6,,,,93500,WBCM,71210,US-MI,Boyne City,tx,45.32,-84.88,14,,,,3,us-fcc-lms,2026-12-28
 us-0x97b,,,,93500,WGLN-LP,127139,US-MI,Cedar Lake,tx,43.40,-84.98,0.064,,,,3,us-fcc-lms,2026-12-28
 us-gxj7g,,,,93500,W228CJ,148674,US-MI,Detroit,tx,42.45,-83.17,0.099,,,,3,us-fcc-lms,2026-12-28
 us-y4kz6,,,,93500,W228DQ,200519,US-MI,Escanaba,tx,45.80,-87.17,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -195,64 +195,65 @@ us-0vxzm,,,,93500,WKMJ-FM,13867,US-MI,Hancock,tx,47.10,-88.57,13.5,,,,3,us-fcc-l
 us-ymakv,,,,93500,WHMI-FM,65917,US-MI,Howell,tx,42.66,-83.94,5.2,,,,3,us-fcc-lms,2026-12-28
 us-jeqpa,,,,93500,WRHZ-LP,193976,US-MI,Three Oaks,tx,41.88,-86.60,0.046,,,,3,us-fcc-lms,2026-12-28
 us-cqae4,,,,93700,WRCL,78673,US-MI,Frankenmuth,tx,43.31,-83.55,3.5,,,,3,us-fcc-lms,2026-12-28
-us-zx81r,,,,93700,WBCT,73606,US-MI,Grand Rapids,tx,42.63,-85.54,70,,,,3,us-fcc-lms,2026-12-28
 us-mar29,,,,93700,WKAD,87890,US-MI,Harrietta,tx,44.28,-85.59,4.3,,,,3,us-fcc-lms,2026-12-28
+us-zx81r,1793,A0,,93700,WBCT,73606,US-MI,Grand Rapids,tx,42.63,-85.54,320,,,,3,us-fcc-lms,2026-12-29
 us-ys82r,,,,93900,WAVC,67218,US-MI,Mio,tx,44.73,-84.36,30,,,,3,us-fcc-lms,2026-12-28
 us-tvkkr,,,,93900,WNBY-FM,20379,US-MI,Newberry,tx,46.45,-85.10,50,,,,3,us-fcc-lms,2026-12-28
 us-gcm5y,,,,94100,WWKR,7994,US-MI,Hart,tx,43.68,-86.24,5,,,,3,us-fcc-lms,2026-12-28
 us-9h943,,,,94100,W231CV,148503,US-MI,Holly,tx,42.69,-83.30,0.21,,,,3,us-fcc-lms,2026-12-28
 us-48mn5,,,,94100,WWDK,55658,US-MI,Jackson,tx,42.39,-84.67,40,,,,3,us-fcc-lms,2026-12-28
-us-4ykq3,,,,94100,WUPK,64025,US-MI,Marquette,tx,46.55,-87.39,4.4,,,,3,us-fcc-lms,2026-12-28
+us-4ykq3,,,,94100,WUPK,64025,US-MI,Marquette,tx,46.51,-87.48,4.4,,,,3,us-fcc-lms,2026-12-28
 us-nz0f7,,,,94100,WHST,762368,US-MI,Pigeon,tx,43.89,-83.12,15,,,,3,us-fcc-lms,2026-12-28
 us-9h943,,,,94300,W232CA,152374,US-MI,Detroit,tx,42.45,-83.17,0.099,,,,3,us-fcc-lms,2026-12-28
 us-39183,,,,94300,WKUF-LP,125734,US-MI,Flint,tx,43.01,-83.71,0.1,,,,3,us-fcc-lms,2026-12-28
 us-dyzdr,,,,94300,WCMV-FM,49575,US-MI,Leland,tx,44.77,-85.68,20.5,,,,3,us-fcc-lms,2026-12-28
 us-2y5z9,,,,94300,WERW,43550,US-MI,Monroe,tx,41.92,-83.44,0.078,,,,3,us-fcc-lms,2026-12-28
-us-yt949,,,,94300,WZNL,74549,US-MI,Norway,tx,45.77,-87.92,2.55,,,,3,us-fcc-lms,2026-12-28
+us-yt949,,,,94300,WZNL,74549,US-MI,Norway,tx,45.82,-88.04,2.55,,,,3,us-fcc-lms,2026-12-28
 us-xn8ex,,,,94500,W233CT,203228,US-MI,Escanaba,tx,45.75,-87.05,0.25,,,,3,us-fcc-lms,2026-12-28
-us-zttyy,,,,94500,WCEN-FM,60787,US-MI,Hemlock,tx,43.73,-84.60,40,,,,3,us-fcc-lms,2026-12-28
+us-zttyy,,,,94500,WCEN-FM,60787,US-MI,Hemlock,tx,43.73,-84.60,100,,,,3,us-fcc-lms,2026-12-28
 us-k9kk2,,,,94500,WKLQ,41678,US-MI,Holland,tx,42.86,-85.96,50,,,,3,us-fcc-lms,2026-12-28
 us-ajdac,,,,94500,WSBX,53290,US-MI,Mackinaw City,tx,45.67,-84.63,50,,,,3,us-fcc-lms,2026-12-28
 us-tprde,,,,94700,WCSX,25084,US-MI,Birmingham,tx,42.45,-83.16,13.5,,,,3,us-fcc-lms,2026-12-28
-us-9cc4p,,,,94700,WCVM,41670,US-MI,Bronson,tx,41.78,-85.28,4,,,,3,us-fcc-lms,2026-12-28
+us-9cc4p,,,,94700,WCVM,41670,US-MI,Bronson,tx,41.74,-85.24,4,,,,3,us-fcc-lms,2026-12-28
 us-12tkk,,,,94700,W234BU,93371,US-MI,Traverse City,tx,44.76,-85.68,0.25,,,,3,us-fcc-lms,2026-12-28
 us-zc0rd,,,,94900,WSJM-FM,74006,US-MI,Benton Harbor,tx,42.07,-86.37,2.2,,,,3,us-fcc-lms,2026-12-28
-us-ahycg,,,,94900,WUPZ,164243,US-MI,Chocolay Township,tx,46.66,-87.52,100,,,,3,us-fcc-lms,2026-12-28
+us-ahycg,,,,94900,WUPZ,164243,US-MI,Chocolay Township,tx,46.51,-87.48,100,,,,3,us-fcc-lms,2026-12-28
 us-mwts3,,,,94900,WMMQ,24641,US-MI,East Lansing,tx,42.65,-84.56,50,,,,3,us-fcc-lms,2026-12-28
 us-na2sg,,,,94900,W235CM,145404,US-MI,Grand Haven,tx,43.04,-86.23,0.25,,,,3,us-fcc-lms,2026-12-28
 us-s6f95,,,,94900,W235BN,147568,US-MI,Grand Rapids,tx,42.95,-85.70,0.25,,,,3,us-fcc-lms,2026-12-28
-us-gceb3,,,,94900,WKJZ,9120,US-MI,Hillman,tx,45.06,-83.90,50,,,,3,us-fcc-lms,2026-12-28
-us-tagw1,,,,94900,WKZC,10811,US-MI,Scottville,tx,44.08,-86.42,17,,,,3,us-fcc-lms,2026-12-28
+us-gceb3,,,,94900,WKJZ,9120,US-MI,Hillman,tx,45.02,-83.92,50,,,,3,us-fcc-lms,2026-12-28
+us-tagw1,,,,94900,WKZC,10811,US-MI,Scottville,tx,44.06,-86.42,17,,,,3,us-fcc-lms,2026-12-28
 us-k4r4v,,,,95100,W236DZ,153153,US-MI,Big Rapids,tx,43.66,-85.48,0.25,,,,3,us-fcc-lms,2026-12-28
-us-mey8n,,,,95100,WFBE,21730,US-MI,Flint,tx,43.02,-83.68,34,,,,3,us-fcc-lms,2026-12-28
+us-mey8n,,,,95100,WFBE,21730,US-MI,Flint,tx,42.97,-83.65,34,,,,3,us-fcc-lms,2026-12-28
 us-s6x41,,,,95100,WHMU-LP,782300,US-MI,Holland,tx,42.79,-86.11,0.1,,,,3,us-fcc-lms,2026-12-28
 us-drvhc,,,,95100,WUPN,170940,US-MI,Paradise,tx,46.47,-84.72,25,,,,3,us-fcc-lms,2026-12-28
 us-drvhc,,,,95100,WUPN-FM1,190275,US-MI,Sault Ste Marie,tx,46.48,-84.35,0.25,,,,3,us-fcc-lms,2026-12-28
-us-ce09j,,,,95100,W236BU,148170,US-MI,Traverse City,tx,44.78,-85.68,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ce09j,,,,95100,W236BU,148170,US-MI,Traverse City,tx,44.78,-85.68,0.25,,,2026-12-28,3,us-fcc-lms,2026-12-28
+us-gx8g4,,,,95100,W236BU,148170,US-MI,Traverse City,tx,44.78,-85.68,0.25,,,,3,us-fcc-lms,2026-12-28
 us-t01a9,,,,95300,WQTE,22649,US-MI,Adrian,tx,41.80,-84.09,3,,,,3,us-fcc-lms,2026-12-28
-us-434vs,,,,95300,WBCK,37461,US-MI,Battle Creek,tx,42.29,-85.17,3,,,,3,us-fcc-lms,2026-12-28
-us-ajf4k,,,,95300,WCFX,39546,US-MI,Clare,tx,43.74,-84.80,6,,,,3,us-fcc-lms,2026-12-28
+us-434vs,,,,95300,WBCK,37461,US-MI,Battle Creek,tx,42.29,-85.16,3,,,,3,us-fcc-lms,2026-12-28
+us-ajf4k,,,,95300,WCFX,39546,US-MI,Clare,tx,43.74,-84.81,6,,,,3,us-fcc-lms,2026-12-28
 us-p1rgk,,,,95300,W237CZ,147577,US-MI,Grand Rapids,tx,42.92,-85.69,0.12,,,,3,us-fcc-lms,2026-12-28
 us-33rwv,,,,95300,W237AW,71610,US-MI,Iron River,tx,46.10,-88.65,0.055,,,,3,us-fcc-lms,2026-12-28
 us-eeg40,,,,95300,W237BY,148800,US-MI,Mason,tx,42.73,-84.55,0.25,,,,3,us-fcc-lms,2026-12-28
-us-sz3qx,,,,95300,WTRC-FM,48911,US-MI,Niles,tx,41.82,-86.28,5.5,,,,3,us-fcc-lms,2026-12-28
+us-sz3qx,,,,95300,WTRC-FM,48911,US-MI,Niles,tx,41.74,-86.25,5.5,,,,3,us-fcc-lms,2026-12-28
 us-1dmck,,,,95300,W237EQ,201669,US-MI,Sandusky,tx,43.39,-82.83,0.25,,,,3,us-fcc-lms,2026-12-28
-us-313xz,,,,95300,WWSS,170939,US-MI,Tuscarora Township,tx,45.41,-84.49,17,,,,3,us-fcc-lms,2026-12-28
+us-313xz,,,,95300,WWSS,170939,US-MI,Tuscarora Township,tx,45.35,-84.59,17,,,,3,us-fcc-lms,2026-12-28
 us-pa72v,,,,95300,WGVS-FM,33696,US-MI,Whitehall,tx,43.35,-86.33,2,,,,3,us-fcc-lms,2026-12-28
 us-fzkcq,,,,95500,W238CD,156715,US-MI,Coldwater,tx,41.91,-85.01,0.25,,,,3,us-fcc-lms,2026-12-28
-us-2pqg7,,,,95500,WKQI,6592,US-MI,Detroit,tx,42.47,-83.20,33,,,,3,us-fcc-lms,2026-12-28
-us-nbs2h,,,,95500,WGFE,15631,US-MI,Glen Arbor,tx,44.89,-86.00,21,,,,3,us-fcc-lms,2026-12-28
+us-nbs2h,,,,95500,WGFE,15631,US-MI,Glen Arbor,tx,44.82,-86.00,21,,,,3,us-fcc-lms,2026-12-28
 us-w2p9c,,,,95500,W238AL,145136,US-MI,Portage,tx,42.24,-85.58,0.13,,,,3,us-fcc-lms,2026-12-28
+us-2pqg7,17B8,A0,,95500,WKQI,6592,US-MI,Detroit,tx,42.47,-83.20,100,,,,3,us-fcc-lms,2026-12-29
 us-q8wrb,,,,95700,WQAR-LP,194334,US-MI,Addison,tx,41.99,-84.34,0.1,,,,3,us-fcc-lms,2026-12-28
-us-ztekx,,,,95700,WLHT-FM,37457,US-MI,Grand Rapids,tx,43.03,-85.70,18,,,,3,us-fcc-lms,2026-12-28
+us-ztekx,,,,95700,WLHT-FM,37457,US-MI,Grand Rapids,tx,43.03,-85.70,40,,,,3,us-fcc-lms,2026-12-28
 us-ae3na,,,,95700,WHWL,24688,US-MI,Marquette,tx,46.50,-87.42,100,,,,3,us-fcc-lms,2026-12-28
 us-mbqnb,,,,95700,WCMB-FM,9914,US-MI,Oscoda,tx,44.67,-83.52,25,,,,3,us-fcc-lms,2026-12-28
-us-rf4rt,,,,95900,WLJW-FM,190434,US-MI,Fife Lake,tx,44.62,-85.32,19,,,,3,us-fcc-lms,2026-12-28
+us-rf4rt,,,,95900,WLJW-FM,190434,US-MI,Fife Lake,tx,44.59,-85.20,19,,,,3,us-fcc-lms,2026-12-28
 us-z6b6v,,,,95900,W240DG,146888,US-MI,Jackson,tx,42.19,-84.43,0.25,,,,3,us-fcc-lms,2026-12-28
-us-7wr7b,,,,95900,WLKM-FM,70461,US-MI,Three Rivers,tx,41.93,-85.64,3.6,,,,3,us-fcc-lms,2026-12-28
+us-7wr7b,,,,95900,WLKM-FM,70461,US-MI,Three Rivers,tx,41.90,-85.56,3.6,,,,3,us-fcc-lms,2026-12-28
 us-0k4rb,,,,95900,W240CG,148765,US-MI,Webberville,tx,42.68,-84.50,0.13,,,,3,us-fcc-lms,2026-12-28
 us-qsn6f,,,,96100,WHNN,37458,US-MI,Bay City,tx,43.55,-83.69,100,,,,3,us-fcc-lms,2026-12-28
-us-xydc3,,,,96100,WMAX-FM,27471,US-MI,Holland,tx,42.82,-85.87,50,,,,3,us-fcc-lms,2026-12-28
+us-xydc3,146F,A0,,96100,WMAX-FM,27471,US-MI,Holland,tx,42.82,-85.87,50,,,,3,us-fcc-lms,2026-12-29
 us-1gcdc,,,,96300,WDVD,8631,US-MI,Detroit,tx,42.45,-83.16,20,,,,3,us-fcc-lms,2026-12-28
 us-3qmmx,,,,96300,WHBS,762384,US-MI,Houghton,tx,47.04,-88.70,37,,,,3,us-fcc-lms,2026-12-28
 us-qxxy8,,,,96300,WKLA-FM,191495,US-MI,Ludington,tx,43.92,-86.44,3.4,,,,3,us-fcc-lms,2026-12-28
@@ -264,11 +265,11 @@ us-k4r4v,,,,96500,W243EN,202949,US-MI,Big Rapids,tx,43.68,-85.58,0.25,,,,3,us-fc
 us-jp17z,,,,96500,WQHH,41819,US-MI,Dewitt,tx,42.85,-84.67,6,,,,3,us-fcc-lms,2026-12-28
 us-5scb4,,,,96500,W243CQ,4262,US-MI,Escanaba,tx,45.75,-87.05,0.031,,,,3,us-fcc-lms,2026-12-28
 us-1nck7,,,,96500,W243EA,200650,US-MI,Gladwin,tx,43.95,-84.55,0.25,,,,3,us-fcc-lms,2026-12-28
-us-2bfzx,,,,96500,WTOU,67775,US-MI,Portage,tx,42.19,-85.59,6,,,,3,us-fcc-lms,2026-12-28
+us-2bfzx,,,,96500,WTOU,67775,US-MI,Portage,tx,42.22,-85.61,6,,,,3,us-fcc-lms,2026-12-28
 us-mqn2a,,,,96500,W243BD,146885,US-MI,Zeeland,tx,42.82,-85.96,0.25,,,,3,us-fcc-lms,2026-12-28
 us-13y7n,,,,96700,WUFN,20630,US-MI,Albion,tx,42.27,-84.65,3.2,,,,3,us-fcc-lms,2026-12-28
 us-hbm5e,,,,96700,W244BS,144639,US-MI,Alma,tx,43.41,-84.66,0.25,,,,3,us-fcc-lms,2026-12-28
-us-xsaqy,,,,96700,WLXV,39539,US-MI,Cadillac,tx,44.34,-85.59,7.2,,,,3,us-fcc-lms,2026-12-28
+us-xsaqy,,,,96700,WLXV,39539,US-MI,Cadillac,tx,44.38,-85.56,7.2,,,,3,us-fcc-lms,2026-12-28
 us-1q7kv,,,,96700,WNUC-LP,196589,US-MI,Detroit,tx,42.37,-83.08,0.058,,,,3,us-fcc-lms,2026-12-28
 us-rw8a5,,,,96700,W244DL,141114,US-MI,Detroit,tx,42.38,-83.24,0.099,,,,3,us-fcc-lms,2026-12-28
 us-rnj08,,,,96700,W244EO,152865,US-MI,Dowagiac,tx,41.95,-86.02,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -276,13 +277,13 @@ us-tg2ph,,,,96700,W244EN,157076,US-MI,Lapeer,tx,42.90,-83.46,0.25,,,,3,us-fcc-lm
 us-vmpa2,,,,96700,WUPG-FM1,190745,US-MI,Marquette,tx,46.55,-87.44,0.1,,,,3,us-fcc-lms,2026-12-28
 us-wpypv,,,,96700,WMJT,164160,US-MI,Mcmillan,tx,46.31,-85.56,20.5,,,,3,us-fcc-lms,2026-12-28
 us-vmpa2,,,,96700,WUPG,164246,US-MI,Republic,tx,46.51,-87.97,50,,,,3,us-fcc-lms,2026-12-28
-us-zgyy8,,,,96700,WRGZ,49304,US-MI,Rogers City,tx,45.42,-83.82,42,,,,3,us-fcc-lms,2026-12-28
+us-zgyy8,,,,96700,WRGZ,49304,US-MI,Rogers City,tx,45.35,-83.78,42,,,,3,us-fcc-lms,2026-12-28
 us-n6hha,,,,96900,WLAV-FM,41680,US-MI,Grand Rapids,tx,42.96,-85.90,43,,,,3,us-fcc-lms,2026-12-28
-us-3hxjz,,,,96900,WBTI,25989,US-MI,Lexington,tx,43.30,-82.54,3,,,,3,us-fcc-lms,2026-12-28
+us-3hxjz,,,,96900,WBTI,25989,US-MI,Lexington,tx,43.21,-82.54,3,,,,3,us-fcc-lms,2026-12-28
 us-gmed8,,,,96900,WSJB-LP,194835,US-MI,St. Joseph,tx,42.10,-86.43,0.1,,,,3,us-fcc-lms,2026-12-28
-us-x1zat,,,,96900,WWCM,646,US-MI,Standish,tx,43.98,-83.96,3,,,,3,us-fcc-lms,2026-12-28
+us-x1zat,,,,96900,WWCM,646,US-MI,Standish,tx,44.04,-84.01,3,,,,3,us-fcc-lms,2026-12-28
 us-bx67p,,,,97100,W246AU,145548,US-MI,Coldwater,tx,41.94,-85.02,0.17,,,,3,us-fcc-lms,2026-12-28
-us-p5637,,,,97100,WXYT-FM,9618,US-MI,Detroit,tx,42.48,-83.21,28,,,,3,us-fcc-lms,2026-12-28
+us-p5637,,,,97100,WXYT-FM,9618,US-MI,Detroit,tx,42.48,-83.21,15,,,,3,us-fcc-lms,2026-12-28
 us-tvy16,,,,97100,WGLQ,47120,US-MI,Escanaba,tx,46.13,-86.95,100,,,,3,us-fcc-lms,2026-12-28
 us-r9sa9,,,,97100,W246CW,158283,US-MI,Long Lake Township,tx,44.76,-85.68,0.01,,,,3,us-fcc-lms,2026-12-28
 us-zwcss,,,,97100,W246BW,154378,US-MI,Three Rivers,tx,41.93,-85.64,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -291,29 +292,29 @@ us-13gaf,,,,97300,W247CU,157054,US-MI,Fort Gratiot Twp.,tx,43.07,-82.48,0.15,,,,
 us-2vr0f,,,,97300,WJWC-LP,197675,US-MI,Grand Rapids,tx,42.98,-85.67,0.049,,,,3,us-fcc-lms,2026-12-28
 us-9zsdk,,,,97300,WXHR-LP,194356,US-MI,Hillman,tx,45.06,-83.90,0.1,,,,3,us-fcc-lms,2026-12-28
 us-e11wv,,,,97300,W247AM,79382,US-MI,Kalamazoo,tx,42.26,-85.68,0.013,,,,3,us-fcc-lms,2026-12-28
-us-9v7xx,,,,97300,WDEE-FM,63424,US-MI,Reed City,tx,43.86,-85.51,2.85,,,,3,us-fcc-lms,2026-12-28
+us-9v7xx,,,,97300,WDEE-FM,63424,US-MI,Reed City,tx,43.78,-85.62,2.85,,,,3,us-fcc-lms,2026-12-28
 us-00sgb,,,,97500,WRRA-FM,17734,US-MI,Bridgman,tx,41.99,-86.53,3.8,,,,3,us-fcc-lms,2026-12-28
 us-bv5jy,,,,97500,W248BU,139261,US-MI,Ishpeming,tx,46.60,-87.62,0.25,,,,3,us-fcc-lms,2026-12-28
-us-ja20v,,,,97500,WKLT,49591,US-MI,Kalkaska,tx,44.77,-85.69,1.7,,,,3,us-fcc-lms,2026-12-28
-us-hachx,,,,97500,WJIM-FM,17386,US-MI,Lansing,tx,42.74,-84.51,45,,,,3,us-fcc-lms,2026-12-28
-us-9j8mb,,,,97500,WJLQ-LP,788103,US-MI,Muskegon,tx,43.19,-86.27,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ja20v,,,,97500,WKLT,49591,US-MI,Kalkaska,tx,44.79,-85.24,32,,,,3,us-fcc-lms,2026-12-28
+us-hachx,,,,97500,WJIM-FM,17386,US-MI,Lansing,tx,42.68,-84.50,45,,,,3,us-fcc-lms,2026-12-28
+us-9j8mb,,,,97500,WJLQ-LP,788103,US-MI,Muskegon,tx,43.23,-86.23,0.085,,,,3,us-fcc-lms,2026-12-28
 us-xv8vq,,,,97700,W249BT,140168,US-MI,Adrian,tx,41.90,-84.08,0.08,,,,3,us-fcc-lms,2026-12-28
 us-em1tq,,,,97700,WMRX-FM,39674,US-MI,Beaverton,tx,43.89,-84.53,4.1,,,,3,us-fcc-lms,2026-12-28
 us-ye350,,,,97700,WCHY,189567,US-MI,Cheboygan,tx,45.65,-84.34,3.4,,,,3,us-fcc-lms,2026-12-28
-us-tnb94,,,,97700,WOLV,65673,US-MI,Houghton,tx,47.04,-88.70,22,,,,3,us-fcc-lms,2026-12-28
-us-8tskx,,,,97700,WMLQ,39787,US-MI,Manistee,tx,44.24,-86.32,2.5,,,,3,us-fcc-lms,2026-12-28
+us-tnb94,,,,97700,WOLV,65673,US-MI,Houghton,tx,47.13,-88.56,6.5,,,,3,us-fcc-lms,2026-12-28
+us-8tskx,,,,97700,WMLQ,39787,US-MI,Manistee,tx,44.21,-86.30,2.5,,,,3,us-fcc-lms,2026-12-28
 us-erjjr,,,,97700,W249DR,201549,US-MI,Munising,tx,46.41,-86.68,0.25,,,,3,us-fcc-lms,2026-12-28
 us-rhe3a,,,,97700,WTGV-FM,59027,US-MI,Sandusky,tx,43.39,-82.83,3,,,,3,us-fcc-lms,2026-12-28
-us-nbvva,,,,97900,WJLB,59592,US-MI,Detroit,tx,42.41,-83.11,18,,,,3,us-fcc-lms,2026-12-28
-us-e0zjm,,,,97900,WGRD-FM,55650,US-MI,Grand Rapids,tx,42.80,-85.65,1.7,,,,3,us-fcc-lms,2026-12-28
+us-e0zjm,,,,97900,WGRD-FM,55650,US-MI,Grand Rapids,tx,42.80,-85.65,13,,,,3,us-fcc-lms,2026-12-28
 us-fkv2c,,,,97900,WXTF-LP,193532,US-MI,Harrisville,tx,44.66,-83.29,0.1,,,,3,us-fcc-lms,2026-12-28
 us-4rd81,,,,97900,W250CQ,200556,US-MI,Iron River,tx,46.10,-88.54,0.25,,,,3,us-fcc-lms,2026-12-28
 us-p91xp,,,,97900,WIHC,8125,US-MI,Newberry,tx,46.45,-85.10,50,,,,3,us-fcc-lms,2026-12-28
 us-5scb4,,,,97900,W250BO,77599,US-MI,Stephenson,tx,45.42,-87.58,0.027,,,,3,us-fcc-lms,2026-12-28
+us-nbvva,1D8B,A0,,97900,WJLB,59592,US-MI,Detroit,tx,42.41,-83.11,50,,,,3,us-fcc-lms,2026-12-29
 us-6301a,,,,98100,W251AD,71179,US-MI,Alpena,tx,45.06,-83.45,0.049,,,,3,us-fcc-lms,2026-12-28
-us-ce09j,,,,98100,WGFN,10750,US-MI,Glen Arbor,tx,45.01,-86.09,21,,,,3,us-fcc-lms,2026-12-28
+us-ce09j,,,,98100,WGFN,10750,US-MI,Glen Arbor,tx,44.82,-86.00,21,,,,3,us-fcc-lms,2026-12-28
 us-nn200,,,,98100,W251CW,201502,US-MI,Indian River,tx,45.35,-84.59,0.24,,,,3,us-fcc-lms,2026-12-28
-us-xd10d,,,,98100,WEUL,24690,US-MI,Kingsford,tx,45.83,-88.08,1,,,,3,us-fcc-lms,2026-12-28
+us-xd10d,,,,98100,WEUL,24690,US-MI,Kingsford,tx,45.83,-88.09,1,,,,3,us-fcc-lms,2026-12-28
 us-py6qx,,,,98100,W251AE,24692,US-MI,Rockland,tx,46.70,-89.23,0.01,,,,3,us-fcc-lms,2026-12-28
 us-2vk7k,,,,98100,WKCQ,65927,US-MI,Saginaw,tx,43.42,-83.92,50,,,,3,us-fcc-lms,2026-12-28
 us-bx67p,,,,98300,W252BA,145515,US-MI,Chelsea,tx,42.33,-83.96,0.17,,,,3,us-fcc-lms,2026-12-28
@@ -322,21 +323,21 @@ us-ztz1a,,,,98300,W252DG,151670,US-MI,Grand Rapids,tx,42.96,-85.90,0.25,,,,3,us-
 us-9b53a,,,,98300,WCXT,14012,US-MI,Hartford,tx,42.25,-86.34,3.7,,,,3,us-fcc-lms,2026-12-28
 us-ne4pf,,,,98300,W252CP,148467,US-MI,Holly,tx,42.68,-83.55,0.013,,,,3,us-fcc-lms,2026-12-28
 us-bx67p,,,,98300,W252CN,145605,US-MI,Lansing,tx,42.71,-84.61,0.17,,,,3,us-fcc-lms,2026-12-28
-us-4a5dg,,,,98300,WMIM,37119,US-MI,Luna Pier,tx,41.85,-83.45,3.4,,,,3,us-fcc-lms,2026-12-28
-us-pskmt,,,,98300,WLCS,5396,US-MI,North Muskegon,tx,43.28,-86.25,1.6,,,,3,us-fcc-lms,2026-12-28
+us-4a5dg,,,,98300,WMIM,37119,US-MI,Luna Pier,tx,41.67,-83.45,3.4,,,,3,us-fcc-lms,2026-12-28
+us-pskmt,,,,98300,WLCS,5396,US-MI,North Muskegon,tx,43.31,-86.15,1.6,,,,3,us-fcc-lms,2026-12-28
 us-pyycc,,,,98300,WRUP,41825,US-MI,Palmer,tx,46.60,-87.62,2.6,,,,3,us-fcc-lms,2026-12-28
 us-qgm6a,,,,98300,WCMZ-FM,9911,US-MI,Sault Ste. Marie,tx,46.49,-84.23,25,,,,3,us-fcc-lms,2026-12-28
 us-6k49s,,,,98500,WNWN,67764,US-MI,Coldwater,tx,42.06,-85.00,50,,,,3,us-fcc-lms,2026-12-28
 us-esy7a,,,,98500,WUPS,49694,US-MI,Harrison,tx,44.29,-84.74,100,,,,3,us-fcc-lms,2026-12-28
 us-0hv70,,,,98500,W253CG,200521,US-MI,Manistique,tx,45.96,-86.28,0.25,,,,3,us-fcc-lms,2026-12-28
-us-066ns,,,,98700,WDZH,25448,US-MI,Detroit,tx,42.40,-83.15,8.8,,,,3,us-fcc-lms,2026-12-28
-us-3phav,,,,98700,WFGR,25837,US-MI,Grand Rapids,tx,43.03,-85.69,2.75,,,,3,us-fcc-lms,2026-12-28
+us-066ns,,,,98700,WDZH,25448,US-MI,Detroit,tx,42.40,-83.15,50,,,,3,us-fcc-lms,2026-12-28
+us-3phav,,,,98700,WFGR,25837,US-MI,Grand Rapids,tx,43.03,-85.70,2.75,,,,3,us-fcc-lms,2026-12-28
 us-64yjy,,,,98700,WGLI,81328,US-MI,Hancock,tx,47.10,-88.57,52,,,,3,us-fcc-lms,2026-12-28
 us-33rae,,,,98700,WLDN,189561,US-MI,Ludington,tx,43.92,-86.44,5.5,,,,3,us-fcc-lms,2026-12-28
 us-73y2z,,,,98700,W254DY,142649,US-MI,Powers,tx,45.65,-87.52,0.099,,,,3,us-fcc-lms,2026-12-28
 us-hj36s,,,,98900,WWRW,762506,US-MI,Big Rapids Township,tx,43.68,-85.58,3.5,,,,3,us-fcc-lms,2026-12-28
 us-yyp6f,,,,98900,W255DF,200744,US-MI,Otsego,tx,42.46,-85.73,0.25,,,,3,us-fcc-lms,2026-12-28
-us-9kq13,,,,98900,WAWM,49590,US-MI,Petoskey,tx,45.50,-85.03,3.61,,,,3,us-fcc-lms,2026-12-28
+us-9kq13,,,,98900,WAWM,49590,US-MI,Petoskey,tx,45.48,-84.95,100,,,,3,us-fcc-lms,2026-12-28
 us-gsmy5,,,,98900,WNFH,53297,US-MI,Vassar,tx,43.30,-83.51,3,,,,3,us-fcc-lms,2026-12-28
 us-mqn2a,,,,98900,W255DI,202792,US-MI,Zeeland,tx,42.73,-86.10,0.21,,,,3,us-fcc-lms,2026-12-28
 us-pjp1f,,,,99100,W256EA,157285,US-MI,Birmingham,tx,42.65,-83.08,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -345,96 +346,97 @@ us-rw44n,,,,99100,WFMK,37460,US-MI,East Lansing,tx,42.68,-84.50,28,,,,3,us-fcc-l
 us-bd9fb,,,,99100,W256EE,20619,US-MI,Escanaba,tx,45.93,-87.27,0.25,,,,3,us-fcc-lms,2026-12-28
 us-03tn0,,,,99100,WIKB-FM,49683,US-MI,Iron River,tx,46.10,-88.54,60,,,,3,us-fcc-lms,2026-12-28
 us-751wp,,,,99100,W291DP,144593,US-MI,Menominee,tx,45.07,-87.67,0.25,,,,3,us-fcc-lms,2026-12-28
-us-6pf1m,,,,99300,WATZ-FM,71108,US-MI,Alpena,tx,44.86,-83.54,2,,,,3,us-fcc-lms,2026-12-28
+us-6pf1m,,,,99300,WATZ-FM,71108,US-MI,Alpena,tx,44.86,-83.54,17,,,,3,us-fcc-lms,2026-12-28
 us-54pad,,,,99300,W257EO,202379,US-MI,Bridgeport,tx,43.34,-83.90,0.25,,,,3,us-fcc-lms,2026-12-28
 us-vzjne,,,,99300,W257CZ,145147,US-MI,Houghton,tx,47.13,-88.56,0.25,,,,3,us-fcc-lms,2026-12-28
 us-fmd4c,,,,99300,WBET-FM,22125,US-MI,Sturgis,tx,41.77,-85.42,4.4,,,,3,us-fcc-lms,2026-12-28
-us-jvtsa,,,,99300,WJQK,4364,US-MI,Zeeland,tx,42.79,-86.02,4.7,,,,3,us-fcc-lms,2026-12-28
+us-jvtsa,,,,99300,WJQK,4364,US-MI,Zeeland,tx,42.82,-85.96,4.7,,,,3,us-fcc-lms,2026-12-28
 us-12jtk,,,,99500,WFPM-LP,125881,US-MI,Battle Creek,tx,42.31,-85.17,0.1,,,,3,us-fcc-lms,2026-12-28
-us-3najr,,,,99500,WYCD,1089,US-MI,Detroit,tx,42.47,-83.20,17.5,,,,3,us-fcc-lms,2026-12-28
+us-3najr,,,,99500,WYCD,1089,US-MI,Detroit,tx,42.45,-83.16,17.5,,,,3,us-fcc-lms,2026-12-28
 us-0kd1z,,,,99500,W258DE,200569,US-MI,Hillsdale,tx,41.93,-84.64,0.25,,,,3,us-fcc-lms,2026-12-28
 us-bx67p,,,,99500,W258AH,77007,US-MI,Kalamazoo,tx,42.26,-85.68,0.013,,,,3,us-fcc-lms,2026-12-28
 us-s6f95,,,,99500,W258DF,200570,US-MI,Lowell,tx,43.02,-85.34,0.25,,,,3,us-fcc-lms,2026-12-28
-us-jh9qr,,,,99500,WNGE,78159,US-MI,Negaunee,tx,46.51,-87.48,50,,,,3,us-fcc-lms,2026-12-28
+us-jh9qr,,,,99500,WNGE,78159,US-MI,Negaunee,tx,46.51,-87.48,3.6,,,,3,us-fcc-lms,2026-12-28
 us-7m4g4,,,,99500,WYSS,977,US-MI,Sault Ste. Marie,tx,46.40,-84.40,100,,,,3,us-fcc-lms,2026-12-28
 us-td3x3,,,,99700,W259CR,152312,US-MI,Athens,tx,41.62,-85.35,0.25,,,,3,us-fcc-lms,2026-12-28
 us-0dm2f,,,,99700,W259CO,145377,US-MI,Holland,tx,42.79,-86.11,0.25,,,,3,us-fcc-lms,2026-12-28
 us-88ya5,,,,99700,WIMI,57226,US-MI,Ironwood,tx,46.42,-90.25,100,,,,3,us-fcc-lms,2026-12-28
-us-ksgjm,,,,99700,WUGN,20639,US-MI,Midland,tx,43.52,-84.55,19.5,,,,3,us-fcc-lms,2026-12-28
+us-ksgjm,,,,99700,WUGN,20639,US-MI,Midland,tx,43.52,-84.55,100,,,,3,us-fcc-lms,2026-12-28
 us-ae3na,,,,99700,W259AD,77188,US-MI,Newberry,tx,46.31,-85.56,0.027,,,,3,us-fcc-lms,2026-12-28
 us-nvh3e,,,,99700,W259AH,88079,US-MI,Petoskey,tx,45.50,-85.03,0.25,,,,3,us-fcc-lms,2026-12-28
 us-79hbx,,,,99900,W260BH,143031,US-MI,Albion,tx,42.26,-84.78,0.25,,,,3,us-fcc-lms,2026-12-28
-us-n9kpw,,,,99900,WYTZ-FM,72175,US-MI,Benton Harbor,tx,42.05,-86.46,50,,,,3,us-fcc-lms,2026-12-28
+us-n9kpw,,,,99900,WYTZ-FM,72175,US-MI,Benton Harbor,tx,41.96,-86.35,50,,,,3,us-fcc-lms,2026-12-28
 us-s2zgs,,,,99900,WHCH,762369,US-MI,Custer,tx,43.97,-86.28,3,,,,3,us-fcc-lms,2026-12-28
 us-53pq4,,,,99900,W260CB,93456,US-MI,Detroit,tx,42.45,-83.16,0.25,,,,3,us-fcc-lms,2026-12-28
 us-ae3na,,,,99900,W260AC,24691,US-MI,Houghton,tx,47.10,-88.57,0.01,,,,3,us-fcc-lms,2026-12-28
-us-28wsb,,,,99900,W260AG,20617,US-MI,Ishpeming,tx,46.31,-87.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-28wsb,,,,99900,W260AG,20617,US-MI,Ishpeming,tx,46.31,-87.31,0.25,,,2026-12-28,3,us-fcc-lms,2026-12-28
+us-g0b0g,,,,99900,W260AG,20617,US-MI,Ishpeming,tx,46.31,-87.31,0.25,,,,3,us-fcc-lms,2026-12-28
 us-p7skh,,,,99900,W260BX,140610,US-MI,Lansing,tx,42.72,-84.55,0.19,,,,3,us-fcc-lms,2026-12-28
 us-p1rgk,,,,99900,W260CQ,158538,US-MI,Plainfield Township,tx,42.99,-85.62,0.22,,,,3,us-fcc-lms,2026-12-28
-us-9nwcs,,,,99900,WHAK-FM,29289,US-MI,Rogers City,tx,45.42,-83.82,50,,,,3,us-fcc-lms,2026-12-28
+us-9nwcs,,,,99900,WHAK-FM,29289,US-MI,Rogers City,tx,45.40,-83.92,50,,,,3,us-fcc-lms,2026-12-28
 us-ae3na,,,,100100,W261CI,24689,US-MI,Escanaba,tx,45.75,-87.05,0.05,,,,3,us-fcc-lms,2026-12-28
 us-aeqgt,,,,100100,W261BH,139042,US-MI,Flint,tx,43.04,-83.69,0.019,,,,3,us-fcc-lms,2026-12-28
 us-7zr9x,,,,100100,WUWU-LP,778340,US-MI,Frankfort,tx,44.65,-86.21,0.006,,,,3,us-fcc-lms,2026-12-28
 us-w3tgn,,,,100100,WBCH-FM,3989,US-MI,Hastings,tx,42.63,-85.28,3,,,,3,us-fcc-lms,2026-12-28
-us-t25hw,,,,100100,WVIB,73994,US-MI,Holton,tx,43.47,-85.94,2.9,,,,3,us-fcc-lms,2026-12-28
+us-t25hw,,,,100100,WVIB,73994,US-MI,Holton,tx,43.31,-86.15,2.9,,,,3,us-fcc-lms,2026-12-28
 us-7yz2p,,,,100100,W261DM,200515,US-MI,Menominee,tx,45.11,-87.61,0.25,,,,3,us-fcc-lms,2026-12-28
-us-25723,,,,100300,WNIC,6594,US-MI,Dearborn,tx,42.39,-83.15,50,,,,3,us-fcc-lms,2026-12-28
 us-y3yrp,,,,100300,W262BD,148783,US-MI,Dimondale,tx,42.73,-84.55,0.099,,,,3,us-fcc-lms,2026-12-28
-us-dz17n,,,,100300,WQON,23086,US-MI,Grayling,tx,44.72,-84.39,60,,,,3,us-fcc-lms,2026-12-28
+us-dz17n,,,,100300,WQON,23086,US-MI,Grayling,tx,44.57,-84.69,60,,,,3,us-fcc-lms,2026-12-28
 us-ft06s,,,,100300,WUPT,164244,US-MI,Gwinn,tx,46.51,-87.48,100,,,,3,us-fcc-lms,2026-12-28
 us-w9gyd,,,,100300,W262DN,202467,US-MI,Ionia,tx,42.94,-85.33,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6ebjy,,,,100300,W262AF,78387,US-MI,Parchment,tx,42.29,-85.58,0.038,,,,3,us-fcc-lms,2026-12-28
-us-5ypqp,,,,100500,WSGW-FM,41842,US-MI,Carrollton,tx,43.52,-83.92,3,,,,3,us-fcc-lms,2026-12-28
+us-25723,17CE,A0,,100300,WNIC,6594,US-MI,Dearborn,tx,42.39,-83.15,32,,,,3,us-fcc-lms,2026-12-29
+us-5ypqp,,,,100500,WSGW-FM,41842,US-MI,Carrollton,tx,43.56,-83.98,3,,,,3,us-fcc-lms,2026-12-28
 us-hmkym,,,,100500,WEEH-LP,126128,US-MI,Hart,tx,43.67,-86.42,0.06,,,,3,us-fcc-lms,2026-12-28
 us-v5v18,,,,100500,WTRV,72529,US-MI,Walker,tx,43.02,-85.74,3,,,,3,us-fcc-lms,2026-12-28
-us-xvrg8,,,,100700,W264DQ,202577,US-MI,Cadillac,tx,44.23,-85.41,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xvrg8,,,,100700,W264DQ,202577,US-MI,Cadillac,tx,44.25,-85.31,0.25,,,,3,us-fcc-lms,2026-12-28
 us-b2vmm,,,,100700,WOBE,15015,US-MI,Crystal Falls,tx,45.82,-88.04,30,,,,3,us-fcc-lms,2026-12-28
 us-yc81n,,,,100700,WFCB-LP,194907,US-MI,Ferndale,tx,42.46,-83.14,0.1,,,,3,us-fcc-lms,2026-12-28
 us-26ys3,,,,100700,WITL-FM,46706,US-MI,Lansing,tx,42.68,-84.50,7.6,,,,3,us-fcc-lms,2026-12-28
-us-hbpc3,,,,100700,WWTH,61813,US-MI,Oscoda,tx,44.50,-83.34,20.5,,,,3,us-fcc-lms,2026-12-28
+us-hbpc3,,,,100700,WWTH,61813,US-MI,Oscoda,tx,44.58,-83.38,20.5,,,,3,us-fcc-lms,2026-12-28
 us-nn200,,,,100700,W264CF,148065,US-MI,St. Ignace,tx,45.67,-84.63,0.25,,,,3,us-fcc-lms,2026-12-28
 us-h0zyj,,,,100900,WQXC-FM,22128,US-MI,Allegan,tx,42.51,-85.76,3,,,,3,us-fcc-lms,2026-12-28
-us-kwf8s,,,,100900,WWBR,70505,US-MI,Big Rapids,tx,43.67,-85.48,6,,,,3,us-fcc-lms,2026-12-28
+us-kwf8s,,,,100900,WWBR,70505,US-MI,Big Rapids,tx,43.66,-85.48,6,,,,3,us-fcc-lms,2026-12-28
 us-bty82,,,,100900,WQHN,28886,US-MI,East Jordan,tx,45.18,-85.10,11.5,,,,3,us-fcc-lms,2026-12-28
 us-21yfh,,,,100900,W265AI,72221,US-MI,Ironwood,tx,46.46,-90.13,0.01,,,,3,us-fcc-lms,2026-12-28
 us-za289,,,,100900,WLUN,52616,US-MI,Pinconning,tx,43.85,-84.09,2.6,,,,3,us-fcc-lms,2026-12-28
 us-xcgd3,,,,100900,WFFR-LP,196190,US-MI,Roosevelt Park,tx,43.19,-86.27,0.1,,,,3,us-fcc-lms,2026-12-28
 us-gj05n,,,,101100,W266CG,142070,US-MI,Battle Creek,tx,42.30,-85.19,0.23,,,,3,us-fcc-lms,2026-12-28
-us-148wp,,,,101100,WRIF,11278,US-MI,Detroit,tx,42.47,-83.25,11,,,,3,us-fcc-lms,2026-12-28
+us-148wp,,,,101100,WRIF,11278,US-MI,Detroit,tx,42.47,-83.25,27,,,,3,us-fcc-lms,2026-12-28
 us-kg8pz,,,,101100,W266BU,94015,US-MI,Mount Pleasant,tx,43.58,-84.77,0.12,,,,3,us-fcc-lms,2026-12-28
 us-3dne0,,,,101100,WUPY,58318,US-MI,Ontonagon,tx,46.75,-89.18,100,,,,3,us-fcc-lms,2026-12-28
-us-ak1ga,,,,101100,WGRY-FM,23085,US-MI,Roscommon,tx,44.50,-84.59,3.4,,,,3,us-fcc-lms,2026-12-28
+us-ak1ga,,,,101100,WGRY-FM,23085,US-MI,Roscommon,tx,44.57,-84.69,3.4,,,,3,us-fcc-lms,2026-12-28
 us-7q8p3,,,,101100,W266CS,147731,US-MI,Traverse City,tx,44.76,-85.68,0.25,,,,3,us-fcc-lms,2026-12-28
-us-w9nsb,,,,101300,WBFX,51727,US-MI,Grand Rapids,tx,43.04,-85.36,50,,,,3,us-fcc-lms,2026-12-28
 us-wkwn6,,,,101300,WSUE,20422,US-MI,Sault Ste. Marie,tx,46.44,-84.38,100,,,,3,us-fcc-lms,2026-12-28
+us-w9nsb,17E5,A0,,101300,WBFX,51727,US-MI,Grand Rapids,tx,43.04,-85.36,50,,,,3,us-fcc-lms,2026-12-29
 us-y06vz,,,,101500,W268CN,156770,US-MI,Detroit,tx,42.45,-83.17,0.099,,,,3,us-fcc-lms,2026-12-28
 us-ng3w5,,,,101500,WMJZ-FM,11756,US-MI,Gaylord,tx,45.02,-84.41,50,,,,3,us-fcc-lms,2026-12-28
 us-t4njd,,,,101500,WJNR-FM,72151,US-MI,Iron Mountain,tx,45.82,-88.04,52,,,,3,us-fcc-lms,2026-12-28
 us-dr1tx,,,,101500,W268CA,147722,US-MI,Jackson,tx,42.24,-84.36,0.25,,,,3,us-fcc-lms,2026-12-28
-us-aajje,,,,101500,WMTE-FM,4109,US-MI,Manistee,tx,44.25,-86.32,6,,,,3,us-fcc-lms,2026-12-28
-us-kmxc8,,,,101500,WWBN,20448,US-MI,Tuscola,tx,43.27,-83.76,1.8,,,,3,us-fcc-lms,2026-12-28
+us-aajje,,,,101500,WMTE-FM,4109,US-MI,Manistee,tx,44.21,-86.30,6,,,,3,us-fcc-lms,2026-12-28
+us-kmxc8,,,,101500,WWBN,20448,US-MI,Tuscola,tx,43.20,-83.56,1.8,,,,3,us-fcc-lms,2026-12-28
 us-hbm5e,,,,101700,WPRJ,12527,US-MI,Coleman,tx,43.81,-84.46,4.6,,,,3,us-fcc-lms,2026-12-28
 us-bx67p,,,,101700,W269CS,145671,US-MI,Galesburg,tx,42.26,-85.43,0.08,,,,3,us-fcc-lms,2026-12-28
 us-63yny,,,,101700,WRFH-LP,195820,US-MI,Hillsdale,tx,41.93,-84.63,0.028,,,,3,us-fcc-lms,2026-12-28
-us-ae350,,,,101700,WHZZ,39538,US-MI,Lansing,tx,42.68,-84.50,4.1,,,,3,us-fcc-lms,2026-12-28
-us-7v3ep,,,,101700,WMRR,24640,US-MI,Muskegon Heights,tx,43.28,-86.33,12,,,,3,us-fcc-lms,2026-12-28
-us-m6nwd,,,,101900,WDET-FM,71189,US-MI,Detroit,tx,42.36,-83.07,48,,,,3,us-fcc-lms,2026-12-28
+us-ae350,,,,101700,WHZZ,39538,US-MI,Lansing,tx,42.69,-84.56,4.1,,,,3,us-fcc-lms,2026-12-28
+us-7v3ep,1623,A0,,101700,WMRR,24640,US-MI,Muskegon Heights,tx,43.28,-86.33,12,,,,3,us-fcc-lms,2026-12-29
+us-m6nwd,,,,101900,WDET-FM,71189,US-MI,Detroit,tx,42.35,-83.06,48,,,,3,us-fcc-lms,2026-12-28
 us-w46y5,,,,101900,W270DN,202466,US-MI,Greenville,tx,43.16,-85.26,0.25,,,,3,us-fcc-lms,2026-12-28
 us-ejb45,,,,101900,W270CJ,143034,US-MI,Jackson,tx,42.24,-84.36,0.25,,,,3,us-fcc-lms,2026-12-28
-us-8gy1n,,,,101900,WKQS-FM,78161,US-MI,Negaunee,tx,46.59,-87.55,13,,,,3,us-fcc-lms,2026-12-28
+us-8gy1n,,,,101900,WKQS-FM,78161,US-MI,Negaunee,tx,46.60,-87.62,13,,,,3,us-fcc-lms,2026-12-28
 us-dh8ad,,,,101900,WLDR-FM,24974,US-MI,Traverse City,tx,44.77,-85.70,100,,,,3,us-fcc-lms,2026-12-28
 us-zv6kj,,,,102100,WLEW-FM,67046,US-MI,Bad Axe,tx,43.89,-83.12,50,,,,3,us-fcc-lms,2026-12-28
-us-93tmc,,,,102100,WFAH-LP,196822,US-MI,Flint,tx,43.06,-83.75,0.061,,,,3,us-fcc-lms,2026-12-28
+us-93tmc,,,,102100,WFAH-LP,196822,US-MI,Flint,tx,43.08,-83.72,0.06,,,,3,us-fcc-lms,2026-12-28
 us-h1db5,,,,102100,WCPP-LP,193280,US-MI,Ironwood,tx,46.60,-90.09,0.012,,,,3,us-fcc-lms,2026-12-28
 us-qzq42,,,,102100,WMUK,71874,US-MI,Kalamazoo,tx,42.42,-85.53,49,,,,3,us-fcc-lms,2026-12-28
 us-ae3na,,,,102100,W271AG,84015,US-MI,Mackinaw City,tx,45.77,-84.75,0.019,,,,3,us-fcc-lms,2026-12-28
 us-gk1be,,,,102100,WVFC-LP,191689,US-MI,Stephenson,tx,45.41,-87.61,0.1,,,,3,us-fcc-lms,2026-12-28
-us-81d6h,,,,102300,WYBR,71629,US-MI,Big Rapids,tx,43.72,-85.61,10.5,,,,3,us-fcc-lms,2026-12-28
+us-81d6h,,,,102300,WYBR,71629,US-MI,Big Rapids,tx,43.68,-85.58,10.5,,,,3,us-fcc-lms,2026-12-28
 us-4m6h4,,,,102300,W272EM,156707,US-MI,East Lansing,tx,42.70,-84.41,0.25,,,,3,us-fcc-lms,2026-12-28
 us-p5xx3,,,,102300,W272CR,143510,US-MI,Petoskey,tx,45.18,-85.10,0.25,,,,3,us-fcc-lms,2026-12-28
 us-tcsj0,,,,102300,W272DG,157119,US-MI,Pittsfield Township,tx,42.30,-83.64,0.18,,,,3,us-fcc-lms,2026-12-28
 us-8pdzq,,,,102300,WGRT,53033,US-MI,Port Huron,tx,43.07,-82.48,3,,,,3,us-fcc-lms,2026-12-28
-us-4jkan,,,,102300,WTHN,91115,US-MI,Sault Ste. Marie,tx,46.49,-84.35,6.1,,,,3,us-fcc-lms,2026-12-28
+us-4jkan,,,,102300,WTHN,91115,US-MI,Sault Ste. Marie,tx,46.49,-84.23,6.1,,,,3,us-fcc-lms,2026-12-28
 us-5gef7,,,,102500,WIOG,22675,US-MI,Bay City,tx,43.47,-83.84,86,,,,3,us-fcc-lms,2026-12-28
 us-6ebjy,,,,102500,W273BM,145269,US-MI,Benton Harbor,tx,42.08,-86.47,0.25,,,,3,us-fcc-lms,2026-12-28
 us-qxckm,,,,102500,W273CR,158424,US-MI,East Bay Township,tx,44.76,-85.68,0.01,,,,3,us-fcc-lms,2026-12-28
@@ -447,51 +449,51 @@ us-ys82r,,,,102700,W274BN,150680,US-MI,Alpena,tx,45.03,-83.48,0.25,,,,3,us-fcc-l
 us-gme5k,,,,102700,W274AQ,157034,US-MI,Battle Creek,tx,42.29,-85.18,0.25,,,,3,us-fcc-lms,2026-12-28
 us-486fx,,,,102700,WDKL,54915,US-MI,Mount Clemens,tx,42.47,-83.20,36,,,,3,us-fcc-lms,2026-12-28
 us-yv87g,,,,102700,WMOM,76507,US-MI,Pentwater,tx,43.86,-86.31,2.65,,,,3,us-fcc-lms,2026-12-28
-us-p48kq,,,,102900,WWWW-FM,41080,US-MI,Ann Arbor,tx,42.27,-83.73,15,,,,3,us-fcc-lms,2026-12-28
+us-p48kq,,,,102900,WWWW-FM,41080,US-MI,Ann Arbor,tx,42.25,-83.85,50,,,,3,us-fcc-lms,2026-12-28
 us-z64bf,,,,102900,WYHA,22918,US-MI,Grand Rapids,tx,42.95,-85.70,50,,,,3,us-fcc-lms,2026-12-28
-us-dak3m,,,,102900,WHKB,27690,US-MI,Houghton,tx,47.04,-88.70,22,,,,3,us-fcc-lms,2026-12-28
+us-dak3m,,,,102900,WHKB,27690,US-MI,Houghton,tx,47.13,-88.56,6,,,,3,us-fcc-lms,2026-12-28
 us-ebefn,,,,102900,WMKC,42141,US-MI,Indian River,tx,45.50,-85.03,100,,,,3,us-fcc-lms,2026-12-28
 us-4aj0n,,,,102900,WQBH-LP,195764,US-MI,St. Joseph,tx,42.09,-86.46,0.061,,,,3,us-fcc-lms,2026-12-28
-us-vqqr4,,,,103100,WGDN-FM,2484,US-MI,Gladwin,tx,43.95,-84.51,11.5,,,,3,us-fcc-lms,2026-12-28
+us-vqqr4,,,,103100,WGDN-FM,2484,US-MI,Gladwin,tx,43.95,-84.55,11.5,,,,3,us-fcc-lms,2026-12-28
 us-w4xjb,,,,103100,WQUS,14224,US-MI,Lapeer,tx,43.08,-83.19,2.6,,,,3,us-fcc-lms,2026-12-28
 us-9h943,,,,103100,W276DB,142079,US-MI,Rochester Hills,tx,42.65,-83.08,0.25,,,,3,us-fcc-lms,2026-12-28
 us-0bbe1,,,,103100,W276CZ,140015,US-MI,Saginaw,tx,43.03,-84.18,0.25,,,,3,us-fcc-lms,2026-12-28
 us-z2gws,,,,103300,WKFR-FM,14658,US-MI,Battle Creek,tx,42.36,-85.34,50,,,,3,us-fcc-lms,2026-12-28
-us-g0b0g,,,,103300,WFXD,70392,US-MI,Marquette,tx,46.51,-87.48,1,,,,3,us-fcc-lms,2026-12-28
+us-g0b0g,,,,103300,WFXD,70392,US-MI,Marquette,tx,46.60,-87.62,100,,,,3,us-fcc-lms,2026-12-28
 us-p5xx3,,,,103300,W277DY,202117,US-MI,Petoskey,tx,45.33,-84.88,0.25,,,,3,us-fcc-lms,2026-12-28
 us-rm31v,,,,103300,W277AG,81117,US-MI,Sault Ste. Marie,tx,46.49,-84.33,0.026,,,,3,us-fcc-lms,2026-12-28
-us-ypywt,,,,103300,WQLB,51746,US-MI,Tawas City,tx,44.39,-83.48,15,,,,3,us-fcc-lms,2026-12-28
+us-ypywt,,,,103300,WQLB,51746,US-MI,Tawas City,tx,44.41,-83.62,15,,,,3,us-fcc-lms,2026-12-28
 us-n51sy,,,,103500,WMUZ-FM,73298,US-MI,Detroit,tx,42.38,-83.24,50,,,,3,us-fcc-lms,2026-12-28
 us-jsw0e,,,,103500,WAWL-LP,196109,US-MI,Grand Haven,tx,43.07,-86.22,0.1,,,,3,us-fcc-lms,2026-12-28
 us-8e4dm,,,,103500,W278BX,144582,US-MI,Saginaw,tx,43.48,-83.95,0.03,,,,3,us-fcc-lms,2026-12-28
-us-e35q2,,,,103500,WTCM-FM,70525,US-MI,Traverse City,tx,44.77,-85.69,2,,,,3,us-fcc-lms,2026-12-28
+us-e35q2,,,,103500,WTCM-FM,70525,US-MI,Traverse City,tx,44.46,-85.70,100,,,,3,us-fcc-lms,2026-12-28
 us-73gt4,,,,103700,W279CC,145373,US-MI,Alpena,tx,45.06,-83.43,0.25,,,,3,us-fcc-lms,2026-12-28
 us-dys8x,,,,103700,WSNH-LP,191673,US-MI,Grand Rapids,tx,42.98,-85.67,0.064,,,,3,us-fcc-lms,2026-12-28
 us-j0824,,,,103700,WCZE,30944,US-MI,Harbor Beach,tx,43.69,-82.99,43,,,,3,us-fcc-lms,2026-12-28
 us-0v37m,,,,103700,WSJH,184971,US-MI,Hubbardston,tx,43.13,-84.83,2,,,,3,us-fcc-lms,2026-12-28
 us-12jtk,,,,103700,W279BP,143033,US-MI,Jackson,tx,42.29,-84.40,0.25,,,,3,us-fcc-lms,2026-12-28
-us-t3qvf,,,,103700,WHYB,11609,US-MI,Menominee,tx,45.11,-87.78,13,,,,3,us-fcc-lms,2026-12-28
+us-t3qvf,,,,103700,WHYB,11609,US-MI,Menominee,tx,45.07,-87.67,13,,,,3,us-fcc-lms,2026-12-28
 us-dynkp,,,,103700,WUVS-LP,125796,US-MI,Muskegon,tx,43.22,-86.24,0.1,,,,3,us-fcc-lms,2026-12-28
 us-r96gm,,,,103700,WCSY-FM,57954,US-MI,South Haven,tx,42.30,-86.25,3,,,,3,us-fcc-lms,2026-12-28
 us-0g600,,,,103900,WLEN,37019,US-MI,Adrian,tx,41.90,-83.99,3,,,,3,us-fcc-lms,2026-12-28
 us-nzp7x,,,,103900,WBZX,191528,US-MI,Big Rapids,tx,43.66,-85.33,6,,,,3,us-fcc-lms,2026-12-28
-us-xn8ex,,,,103900,W280GB,144567,US-MI,Escanaba,tx,45.93,-87.27,0.25,,,,3,us-fcc-lms,2026-12-28
+us-xn8ex,,,,103900,W280GB,144567,US-MI,Escanaba,tx,45.80,-87.14,0.25,,,,3,us-fcc-lms,2026-12-28
 us-22jrk,,,,103900,WCMW-FM,9923,US-MI,Harbor Springs,tx,45.50,-85.03,12,,,,3,us-fcc-lms,2026-12-28
 us-ae3na,,,,103900,W280DD,81372,US-MI,Ironwood,tx,46.48,-90.15,0.01,,,,3,us-fcc-lms,2026-12-28
 us-4g2ng,,,,103900,WLCV-LP,196488,US-MI,Ludington,tx,43.95,-86.45,0.058,,,,3,us-fcc-lms,2026-12-28
 us-t9wdc,,,,103900,WNOA-LP,192253,US-MI,Marquette,tx,46.54,-87.40,0.1,,,,3,us-fcc-lms,2026-12-28
-us-hqwae,,,,103900,WRSR,41681,US-MI,Owosso,tx,43.03,-84.18,2.85,,,,3,us-fcc-lms,2026-12-28
+us-hqwae,,,,103900,WRSR,41681,US-MI,Owosso,tx,43.00,-83.99,2.85,,,,3,us-fcc-lms,2026-12-28
 us-qq9sc,,,,103900,W280EL,156357,US-MI,Yates,tx,42.45,-83.17,0.088,,,,3,us-fcc-lms,2026-12-28
-us-t7avj,,,,104100,WVGR,66309,US-MI,Grand Rapids,tx,42.69,-85.51,96,,,,3,us-fcc-lms,2026-12-28
+us-t7avj,,,,104100,WVGR,66309,US-MI,Grand Rapids,tx,42.65,-85.53,96,,,,3,us-fcc-lms,2026-12-28
 us-9ek71,,,,104100,WSAG,87624,US-MI,Linwood,tx,43.73,-83.95,4.6,,,,3,us-fcc-lms,2026-12-28
 us-nnccz,,,,104100,W281CG,202545,US-MI,Traverse City,tx,44.76,-85.68,0.25,,,,3,us-fcc-lms,2026-12-28
 us-rp380,,,,104300,WVCN,81363,US-MI,Baraga,tx,46.66,-88.39,100,,,,3,us-fcc-lms,2026-12-28
-us-9qf6e,,,,104300,WOMC,28623,US-MI,Detroit,tx,42.47,-83.12,70,,,,3,us-fcc-lms,2026-12-28
-us-c8scx,,,,104300,WCZY-FM,9920,US-MI,Mount Pleasant,tx,43.60,-84.77,3,,,,3,us-fcc-lms,2026-12-28
+us-9qf6e,,,,104300,WOMC,28623,US-MI,Detroit,tx,42.47,-83.11,190,,,,3,us-fcc-lms,2026-12-28
+us-c8scx,,,,104300,WCZY-FM,9920,US-MI,Mount Pleasant,tx,43.59,-84.82,3,,,,3,us-fcc-lms,2026-12-28
 us-xx2nv,,,,104300,WRDS-LP,126011,US-MI,Roscommon,tx,44.49,-84.60,0.1,,,,3,us-fcc-lms,2026-12-28
-us-ej6mm,,,,104500,WSNX-FM,24644,US-MI,Muskegon,tx,43.20,-86.03,32,,,,3,us-fcc-lms,2026-12-28
 us-2q7m5,,,,104500,WILZ,58578,US-MI,Saginaw,tx,43.39,-83.92,2.9,,,,3,us-fcc-lms,2026-12-28
 us-wbrgp,,,,104500,WZTC,65931,US-MI,Traverse City,tx,44.78,-85.68,1.75,,,,3,us-fcc-lms,2026-12-28
+us-ej6mm,1599,A0,,104500,WSNX-FM,24644,US-MI,Muskegon,tx,43.20,-86.03,32,,,,3,us-fcc-lms,2026-12-29
 us-9h943,,,,104700,W284BQ,143173,US-MI,Detroit,tx,42.60,-82.91,0.25,,,,3,us-fcc-lms,2026-12-28
 us-7rk9r,,,,104700,WYKX,35116,US-MI,Escanaba,tx,45.93,-87.27,100,,,,3,us-fcc-lms,2026-12-28
 us-vjmwt,,,,104700,W284AH,77818,US-MI,Lansing,tx,42.72,-84.52,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -500,20 +502,20 @@ us-zvs79,,,,104700,W284DF,200459,US-MI,Petoskey,tx,45.33,-84.88,0.25,,,,3,us-fcc
 us-ddzmx,,,,104700,WKJC,9123,US-MI,Tawas City,tx,44.41,-83.62,50,,,,3,us-fcc-lms,2026-12-28
 us-ed16e,,,,104900,WQBX,60788,US-MI,Alma,tx,43.37,-84.61,6,,,,3,us-fcc-lms,2026-12-28
 us-1aw1q,,,,104900,W285FO,144400,US-MI,Grand Rapids,tx,42.95,-85.70,0.25,,,,3,us-fcc-lms,2026-12-28
-us-qxckm,,,,104900,WAIR,92345,US-MI,Lake City,tx,44.33,-85.21,2.8,,,,3,us-fcc-lms,2026-12-28
+us-qxckm,,,,104900,WAIR,92345,US-MI,Lake City,tx,44.25,-85.31,2.8,,,,3,us-fcc-lms,2026-12-28
 us-ms4rp,,,,104900,WBXX,37463,US-MI,Marshall,tx,42.31,-84.93,6,,,,3,us-fcc-lms,2026-12-28
-us-73gt4,,,,105100,WGFM,56073,US-MI,Cheboygan,tx,45.17,-84.75,44,,,,3,us-fcc-lms,2026-12-28
-us-gmv2q,,,,105100,WMGC-FM,40407,US-MI,Detroit,tx,42.47,-83.20,50,,,,3,us-fcc-lms,2026-12-28
+us-73gt4,,,,105100,WGFM,56073,US-MI,Cheboygan,tx,45.17,-84.75,43,,,,3,us-fcc-lms,2026-12-28
+us-gmv2q,,,,105100,WMGC-FM,40407,US-MI,Detroit,tx,42.45,-83.16,50,,,,3,us-fcc-lms,2026-12-28
 us-yyp6f,,,,105100,W286AU,150326,US-MI,Kalamazoo,tx,42.31,-85.61,0.25,,,,3,us-fcc-lms,2026-12-28
 us-yhayy,,,,105100,W286BC,139246,US-MI,Marquette,tx,46.60,-87.62,0.25,,,,3,us-fcc-lms,2026-12-28
 us-ajzfj,,,,105100,W286CI,143161,US-MI,Saginaw,tx,43.40,-83.97,0.25,,,,3,us-fcc-lms,2026-12-28
-us-e14s8,,,,105300,WVBH-LP,126875,US-MI,Benton Harbor,tx,42.10,-86.46,0.1,,,,3,us-fcc-lms,2026-12-28
+us-e14s8,,,,105300,WVBH-LP,126875,US-MI,Benton Harbor,tx,42.11,-86.44,0.1,,,,3,us-fcc-lms,2026-12-28
 us-gnphq,,,,105300,WKHM-FM,9247,US-MI,Brooklyn,tx,42.15,-84.40,2.2,,,,3,us-fcc-lms,2026-12-28
 us-nsh9g,,,,105300,WHTS,71090,US-MI,Coopersville,tx,43.31,-85.91,20,,,,3,us-fcc-lms,2026-12-28
 us-4eayz,,,,105300,WVEX-LP,787836,US-MI,Midland,tx,43.61,-84.23,0.1,,,,3,us-fcc-lms,2026-12-28
 us-73y2z,,,,105300,W287CJ,140960,US-MI,Norway,tx,45.79,-87.92,0.25,,,,3,us-fcc-lms,2026-12-28
 us-7re2b,,,,105500,WSFT-LP,126911,US-MI,Berrien Springs,tx,41.92,-86.28,0.057,,,,3,us-fcc-lms,2026-12-28
-us-snn8j,,,,105500,WWCK-FM,39678,US-MI,Flint,tx,43.02,-83.68,25,,,,3,us-fcc-lms,2026-12-28
+us-snn8j,,,,105500,WWCK-FM,39678,US-MI,Flint,tx,43.01,-83.65,25,,,,3,us-fcc-lms,2026-12-28
 us-et2t6,,,,105500,WGKL,86354,US-MI,Gladstone,tx,45.80,-87.17,10,,,,3,us-fcc-lms,2026-12-28
 us-4nynz,,,,105500,WSRJ,82684,US-MI,Honor,tx,44.66,-85.81,17,,,,3,us-fcc-lms,2026-12-28
 us-z5qfb,,,,105500,WMKD,59529,US-MI,Pickford,tx,46.40,-84.40,100,,,,3,us-fcc-lms,2026-12-28
@@ -522,10 +524,10 @@ us-wt3yy,,,,105500,W288DW,202442,US-MI,Southfield,tx,42.48,-83.31,0.099,,,,3,us-
 us-yy95g,,,,105500,W288BT,150472,US-MI,St. Clair,tx,42.98,-82.46,0.049,,,,3,us-fcc-lms,2026-12-28
 us-vb9vn,,,,105500,WBMI,29288,US-MI,West Branch,tx,44.30,-84.27,6,,,,3,us-fcc-lms,2026-12-28
 us-pa6ea,,,,105700,WZTK,190373,US-MI,Alpena,tx,45.07,-83.48,4.5,,,,3,us-fcc-lms,2026-12-28
-us-pd6zp,,,,105700,WSRW-FM,73605,US-MI,Grand Rapids,tx,42.69,-85.51,99,,,,3,us-fcc-lms,2026-12-28
-us-5rgxs,,,,105700,WCUP,36092,US-MI,L'Anse,tx,46.78,-88.54,100,,,,3,us-fcc-lms,2026-12-28
-us-wz2hv,,,,105900,WKHQ-FM,214,US-MI,Charlevoix,tx,45.18,-85.09,100,,,,3,us-fcc-lms,2026-12-28
-us-ccd7p,,,,105900,WDMK,4597,US-MI,Detroit,tx,42.45,-83.16,12,,,,3,us-fcc-lms,2026-12-28
+us-5rgxs,,,,105700,WCUP,36092,US-MI,L'Anse,tx,47.10,-88.57,100,,,,3,us-fcc-lms,2026-12-28
+us-pd6zp,1F86,A0,,105700,WSRW-FM,73605,US-MI,Grand Rapids,tx,42.65,-85.53,265,,,,3,us-fcc-lms,2026-12-29
+us-wz2hv,,,,105900,WKHQ-FM,214,US-MI,Charlevoix,tx,45.18,-85.10,100,,,,3,us-fcc-lms,2026-12-28
+us-ccd7p,,,,105900,WDMK,4597,US-MI,Detroit,tx,42.47,-83.20,20,,,,3,us-fcc-lms,2026-12-28
 us-r0whf,,,,105900,W290CO,144821,US-MI,Iron Mountain,tx,45.81,-88.05,0.013,,,,3,us-fcc-lms,2026-12-28
 us-ys0mz,,,,105900,W290DM,202445,US-MI,Midland,tx,43.63,-84.17,0.15,,,,3,us-fcc-lms,2026-12-28
 us-tf99c,,,,106100,W291DE,200460,US-MI,Cadillac,tx,44.23,-85.40,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -535,47 +537,47 @@ us-2yjh0,,,,106100,W291CJ,20620,US-MI,Marquette,tx,46.60,-87.62,0.25,,,,3,us-fcc
 us-1aqjj,,,,106100,WUGM-LP,126334,US-MI,Muskegon,tx,43.22,-86.24,0.1,,,,3,us-fcc-lms,2026-12-28
 us-nbag3,,,,106100,W291DK,200387,US-MI,St. Joseph,tx,42.07,-86.37,0.25,,,,3,us-fcc-lms,2026-12-28
 us-pp2pd,,,,106100,WTZM,29285,US-MI,Tawas City,tx,44.27,-83.66,25,,,,3,us-fcc-lms,2026-12-28
-us-e6b55,,,,106300,WGLM-FM,35422,US-MI,Lakeview,tx,43.44,-85.28,3,,,,3,us-fcc-lms,2026-12-28
+us-e6b55,,,,106300,WGLM-FM,35422,US-MI,Lakeview,tx,43.41,-85.27,3,,,,3,us-fcc-lms,2026-12-28
 us-b5re1,,,,106300,W292DA,139040,US-MI,Linden,tx,42.83,-83.78,0.055,,,,3,us-fcc-lms,2026-12-28
 us-5w1xn,,,,106300,W292FE,200474,US-MI,Ludington,tx,43.92,-86.44,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6301a,,,,106300,WWMK,189540,US-MI,Onaway,tx,45.65,-84.34,38,,,,3,us-fcc-lms,2026-12-28
 us-4jnqb,,,,106300,WGER,20384,US-MI,Saginaw,tx,43.48,-83.95,4.4,,,,3,us-fcc-lms,2026-12-28
-us-dwqs1,,,,106300,WGMV,51159,US-MI,Stephenson,tx,45.41,-87.61,50,,,,3,us-fcc-lms,2026-12-28
+us-dwqs1,,,,106300,WGMV,51159,US-MI,Stephenson,tx,45.64,-87.38,50,,,,3,us-fcc-lms,2026-12-28
 us-2dpve,,,,106300,WJML,10809,US-MI,Thompsonville,tx,44.64,-85.76,2.2,,,,3,us-fcc-lms,2026-12-28
 us-d4v9e,,,,106300,W292DK,148756,US-MI,Westland,tx,42.45,-83.17,0.099,,,,3,us-fcc-lms,2026-12-28
 us-6t8jv,,,,106500,W293CA,139039,US-MI,Flint,tx,43.02,-83.65,0.25,,,,3,us-fcc-lms,2026-12-28
 us-3dxzs,,,,106500,WKKM-LP,193246,US-MI,Harrison,tx,44.02,-84.80,0.083,,,,3,us-fcc-lms,2026-12-28
-us-b8t8n,,,,106500,WVFM,20453,US-MI,Kalamazoo,tx,42.48,-85.49,33,,,,3,us-fcc-lms,2026-12-28
-us-x1xnj,,,,106700,WLLZ,59952,US-MI,Detroit,tx,42.35,-83.06,39,,,,3,us-fcc-lms,2026-12-28
-us-jtead,,,,106700,WSRT,1159,US-MI,Gaylord,tx,45.18,-85.10,100,,,,3,us-fcc-lms,2026-12-28
+us-b8t8n,,,,106500,WVFM,20453,US-MI,Kalamazoo,tx,42.48,-85.48,33,,,,3,us-fcc-lms,2026-12-28
+us-jtead,,,,106700,WSRT,1159,US-MI,Gaylord,tx,45.05,-84.85,100,,,,3,us-fcc-lms,2026-12-28
 us-fm1ft,,,,106700,WHTO,78163,US-MI,Iron Mountain,tx,45.82,-88.04,3.1,,,,3,us-fcc-lms,2026-12-28
 us-yn1cv,,,,106700,WRHC-LP,126310,US-MI,Three Oaks,tx,41.80,-86.61,0.053,,,,3,us-fcc-lms,2026-12-28
+us-x1xnj,12EB,A0,,106700,WLLZ,59952,US-MI,Detroit,tx,42.35,-83.06,39,,,,3,us-fcc-lms,2026-12-29
 us-kpp65,,,,106900,W295BP,148775,US-MI,Haslett,tx,42.75,-84.45,0.12,,,,3,us-fcc-lms,2026-12-28
 us-7rm3e,,,,106900,WUPM,5236,US-MI,Ironwood,tx,46.47,-90.01,100,,,,3,us-fcc-lms,2026-12-28
 us-yzgsy,,,,106900,W295CL,145085,US-MI,Kalamazoo,tx,42.30,-85.64,0.2,,,,3,us-fcc-lms,2026-12-28
 us-rr4fm,,,,106900,W295CT,201347,US-MI,Lapeer,tx,43.08,-83.31,0.25,,,,3,us-fcc-lms,2026-12-28
 us-phe3t,,,,106900,W295CX,200442,US-MI,Marquette,tx,46.51,-87.48,0.25,,,,3,us-fcc-lms,2026-12-28
 us-braaf,,,,106900,WOOD-FM,25086,US-MI,Muskegon,tx,43.23,-86.08,50,,,,3,us-fcc-lms,2026-12-28
-us-r7wdy,,,,106900,WSAE,61994,US-MI,Spring Arbor,tx,42.21,-84.55,3.9,,,,3,us-fcc-lms,2026-12-28
+us-r7wdy,,,,106900,WSAE,61994,US-MI,Spring Arbor,tx,42.15,-84.55,3.9,,,,3,us-fcc-lms,2026-12-28
 us-zwcss,,,,106900,W295DA,201024,US-MI,Sturgis,tx,41.81,-85.40,0.25,,,,3,us-fcc-lms,2026-12-28
 us-1qmgt,,,,106900,W295CU,201118,US-MI,Tawas City,tx,44.34,-83.62,0.25,,,,3,us-fcc-lms,2026-12-28
-us-1dv3e,,,,107100,WQKL,47117,US-MI,Ann Arbor,tx,42.24,-83.77,3,,,,3,us-fcc-lms,2026-12-28
+us-1dv3e,,,,107100,WQKL,47117,US-MI,Ann Arbor,tx,42.28,-83.74,3,,,,3,us-fcc-lms,2026-12-28
 us-y9jvf,,,,107100,WCKC,22183,US-MI,Cadillac,tx,44.17,-85.34,2.75,,,,3,us-fcc-lms,2026-12-28
 us-894xx,,,,107100,W296CG,148656,US-MI,Detroit,tx,42.51,-82.96,0.25,,,,3,us-fcc-lms,2026-12-28
 us-p4ypp,,,,107100,W296DY,200021,US-MI,Detroit,tx,42.47,-83.12,0.099,,,,3,us-fcc-lms,2026-12-28
 us-eh9qx,,,,107100,W296EJ,144605,US-MI,Petoskey,tx,45.33,-84.88,0.099,,,,3,us-fcc-lms,2026-12-28
 us-9fdct,,,,107100,WSAQ,73074,US-MI,Port Huron,tx,42.98,-82.46,6,,,,3,us-fcc-lms,2026-12-28
 us-7y7pd,,,,107100,WTLZ,74093,US-MI,Saginaw,tx,43.35,-83.92,5,,,,3,us-fcc-lms,2026-12-28
-us-714n0,,,,107100,WIRX,74005,US-MI,St. Joseph,tx,42.07,-86.37,0.857,,,,3,us-fcc-lms,2026-12-28
+us-714n0,,,,107100,WIRX,74005,US-MI,St. Joseph,tx,42.07,-86.37,1.2,,,,3,us-fcc-lms,2026-12-28
 us-p3vcd,,,,107300,W297CG,200852,US-MI,Flint,tx,43.01,-83.65,0.25,,,,3,us-fcc-lms,2026-12-28
 us-attx4,,,,107300,WTNR,24639,US-MI,Greenville,tx,43.02,-85.35,50,,,,3,us-fcc-lms,2026-12-28
-us-emcvg,,,,107300,W297CD,201578,US-MI,Hancock,tx,47.10,-88.57,0.25,,,,3,us-fcc-lms,2026-12-28
-us-b52rr,,,,107300,WUPF,164245,US-MI,Powers,tx,45.64,-87.38,50,,,,3,us-fcc-lms,2026-12-28
+us-emcvg,,,,107300,W297CD,201578,US-MI,Hancock,tx,47.10,-88.59,0.25,,,,3,us-fcc-lms,2026-12-28
+us-b52rr,,,,107300,WUPF,164245,US-MI,Powers,tx,45.71,-87.35,50,,,,3,us-fcc-lms,2026-12-28
 us-bfy1n,,,,107300,WAWB-LP,126398,US-MI,West Branch,tx,44.28,-84.21,0.1,,,,3,us-fcc-lms,2026-12-28
-us-p9c1x,,,,107500,WGPR,70512,US-MI,Detroit,tx,42.36,-83.07,10.4,,,,3,us-fcc-lms,2026-12-28
+us-p9c1x,,,,107500,WGPR,70512,US-MI,Detroit,tx,42.36,-83.07,50,,,,3,us-fcc-lms,2026-12-28
 us-v3kb4,,,,107500,W298BW,20613,US-MI,Iron Mountain,tx,45.82,-88.04,0.01,,,,3,us-fcc-lms,2026-12-28
 us-d8h6h,,,,107500,W298CQ,201047,US-MI,Niles,tx,41.82,-86.28,0.08,,,,3,us-fcc-lms,2026-12-28
-us-jdwh5,,,,107500,WCCW-FM,20423,US-MI,Traverse City,tx,44.77,-85.69,2,,,,3,us-fcc-lms,2026-12-28
+us-jdwh5,,,,107500,WCCW-FM,20423,US-MI,Traverse City,tx,44.77,-85.69,50,,,,3,us-fcc-lms,2026-12-28
 us-c10fj,,,,107700,WHSB,15509,US-MI,Alpena,tx,45.06,-83.72,100,,,,3,us-fcc-lms,2026-12-28
 us-0nhrw,,,,107700,W299BE,144408,US-MI,Big Rapids,tx,43.66,-85.48,0.25,,,,3,us-fcc-lms,2026-12-28
 us-qsr72,,,,107700,WMQT,64503,US-MI,Ishpeming,tx,46.50,-87.65,100,,,,3,us-fcc-lms,2026-12-28
@@ -589,6 +591,6 @@ us-rwra4,,,,107900,W300DI,143885,US-MI,Dearborn,tx,42.39,-83.15,0.085,,,,3,us-fc
 us-bx67p,,,,107900,W300CO,145494,US-MI,Dexter,tx,42.25,-83.85,0.1,,,,3,us-fcc-lms,2026-12-28
 us-2spnt,,,,107900,WCRZ,20446,US-MI,Flint,tx,42.98,-83.58,50,,,,3,us-fcc-lms,2026-12-28
 us-wwmrr,,,,107900,WCDY,183306,US-MI,Mcbain,tx,44.17,-85.34,3.1,,,,3,us-fcc-lms,2026-12-28
-us-cwf0v,,,,107900,WMUS,70635,US-MI,Muskegon,tx,43.29,-86.22,15,,,,3,us-fcc-lms,2026-12-28
+us-cwf0v,,,,107900,WMUS,70635,US-MI,Muskegon,tx,43.28,-86.33,15,,,,3,us-fcc-lms,2026-12-28
 us-h4sb8,,,,107900,WNBI-LP,194898,US-MI,New Buffalo,tx,41.79,-86.73,0.1,,,,3,us-fcc-lms,2026-12-28
 us-8y01b,,,,107900,WMLZ-LP,124218,US-MI,Temperance,tx,41.77,-83.59,0.1,,,,3,us-fcc-lms,2026-12-28

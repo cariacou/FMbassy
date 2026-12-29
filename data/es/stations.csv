@@ -1,152 +1,1180 @@
 id,kind,name,lang,name_latin,network,regional,website,wikidata,since,until,replaced_by,genre,languages,owner,area,conf,src,seen
+es-006km,station,Emisora municipal de Salas Infantes,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-00g6a,station,Emissora municipal de La Seu d'Urgell,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-01s93,station,COPE,es,,,,,,,,,,,,,3,es-cope-emisoras,2026-12-28
 es-02p5p,station,Onda Madrid,es,,,,,,,,,,,,,3,es-mtdfp-fm-autonomicas,2026-12-28
+es-03q53,station,Emisora municipal de Montoro,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-03zvc,station,Emisora municipal de Villadiego,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-04y5y,station,Emisora municipal de Trebujena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-06ac4,station,Emisora municipal de Arenas S Juan,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-06vdf,station,Emisora municipal de Burgo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-06wek,station,Emissora municipal de S Pere Riudebitlles,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-06z1d,station,Girona FM,ca,,,,http://www.gironafm.cat,,,,,,,,,3,es-station-sites,2026-12-28
+es-07bp4,station,Emisora municipal de Navalvillar Pela,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-07kcd,station,Emissora municipal de Bellpuig,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-07sk2,station,Emisora municipal de Fuensalida,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-09tza,station,Emisora municipal de Caniles,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0aa41,station,Emissora municipal de Pollensa,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0ava4,station,Emisora municipal de Terrinches,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0c7tv,station,Emisora municipal de Archena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0e6ex,station,Emisora municipal de Coria del Río,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0eeer,station,Emisora municipal de Belvis Jara,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0fera,station,Emisora municipal de Tarazona,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0hwew,station,Emisora municipal de Campoo Enmedio,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0j9zm,station,Emisora municipal de Azuqueca de Henares,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0jzts,station,Emissora municipal de Molins de Rei,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0mb0b,station,Emisora municipal de Jun,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0nhz7,station,Emisora municipal de Utebo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0ns8p,station,Emisora municipal de Moya,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0pbj4,station,Emisora municipal de Lepe,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-0pd8n,station,Radio Aguilar,es,,,,https://radioaguilar.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-0qq86,station,Emisora municipal de Garralda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0qwhm,station,Emisora municipal de Balazote,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0s4ep,station,Emissora municipal de Badalona,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0waae,station,Emisora municipal de Bujalance,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0x7dv,station,Emisora municipal de Almedinilla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0xe2r,station,Emisora municipal de Canals,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0yhng,station,Emisora municipal de Calaceite,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-0z1h1,station,Emissora municipal de Masquefa,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-11r9g,station,Emisora municipal de Velilla de San Antonio,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-12qje,station,Emisora municipal de Casarabonela,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-13g0s,station,Emissora municipal de Montblanc,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-13kjm,station,Emisora municipal de Molina de Segura,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-169bx,station,Emissora municipal de Vila Sacra,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-17s0y,station,Emissora municipal de Vielha Mijaran,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-19zxq,station,Emisora municipal de Alange,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1as1f,station,Emisora municipal de Santiago del Teide,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1c4xc,station,Emissora municipal de Pallejà,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1c5hk,station,Emisora municipal de Adrada,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1fpw6,station,Emissora municipal de Pineda de Mar,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1fqym,station,Emissora municipal de Planes Hostoles,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1g5hr,station,Emisora municipal de Ojacastro,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1hbq0,station,Emisora municipal de Torrox,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1jn1z,station,Emissora municipal de Quart,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-1p7kn,station,Radio Fene,es,,,,https://www.radiofusion.gal/emisora/radio-fene,,,,,,,,,3,es-station-sites,2026-12-28
+es-1r8vq,station,Emisora municipal de Tres Cantos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1rc8n,station,Emisora municipal de Baena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1sc9y,station,Emissora municipal de Riells Viabrea,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1ts6c,station,Emissora municipal de Salt,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1v6hh,station,Emisora municipal de Calatayud,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-1vh6m,station,Alcúdia Ràdio,es,,,,https://www.alcudiaradio.com,,,,,,,,,3,es-station-sites,2026-12-28
+es-1wkgf,station,Emissora municipal de S Salvador Guardiola,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1x3d1,station,Emisora municipal de Uleila Campo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-1xmb8,station,Emisora municipal de Torremocha Jarama,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-215sq,station,Radio Marca Elche,es,,,,,,,,,,es,,,2,es-radio-browser,2026-12-29
+es-21nd0,station,Emisora municipal de S Bartolome Tirajana,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-23056,station,Emisora municipal de Gineta,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-23ptd,station,Emisora municipal de Sta Cruz Zarza,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-25bbm,station,Ràdio Cassà,ca,,,,http://www.radiocassa.cat,,,,,,,,,3,es-station-sites,2026-12-28
+es-25h5m,station,Emisora municipal de Pinto,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-26npn,station,Emissora municipal de Súria,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-26tr6,station,Pedro Muñoz FM,es,,,,https://www.pedromunozfm.com/live/,,,,,,,,,3,es-station-sites,2026-12-28
-es-2akpj,station,Onda Cero,es,,,,,,,,,,,,,2,es-radiodns-names,2026-12-28
+es-28k25,station,Emisora municipal de Cuevas del Almanzora,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-28zk4,station,Emisora municipal de Tapia Casariego,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-2akpj,station,Onda Cero,es,,,,,,,,,,,,,3,es-ondacero-frecuencias,2026-12-29
+es-2av8e,station,Emisora municipal de Ciudad Real,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-2drsh,station,Emisora municipal de Monterrubio Serena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-2dty1,station,Emissora municipal de Vilafranca Bonany,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-2f184,station,Emisora municipal de Beas de Segura,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-2f7d2,station,Emisora municipal de Gibraleón,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-2g29k,station,Emisora municipal de La Carolina,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-2hbgv,station,Radio Moscatel,es,,,,,,,,,,es,,,2,es-radio-browser,2026-12-29
+es-2hsr2,station,Emissora municipal de Igualada,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-2mka7,station,Emisora municipal de Puebla Guzman,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-2pggf,station,Emissora municipal de Santanyí,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-2q055,station,Emisora municipal de Carral,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-2q2cd,station,Emissora municipal de Solsona,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-2qe6k,station,Radio Galega,gl,,,,,,,,,,,,,2,es-radiodns-names,2026-12-28
+es-2rs6v,station,Emisora municipal de Palos de la Frontera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-2tafb,station,Radio Euskadi,es,,,,,,,,,,,,,2,es-radiodns-names,2026-12-28
+es-2vagx,station,Emisora municipal de Villanueva del Río y Minas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-2w8gn,station,Emisora municipal de Navalcarnero,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-2z2h8,station,Radio Sierra de Aracena,es,,,,https://radiosierradearacena.es/,,,,,,,,,3,es-station-sites,2026-12-28
+es-2zc8h,station,Emissora municipal de l'Escala,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-301h2,station,Emisora municipal de A Estrada,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-30dbz,station,Radio Cehel,es,,,,https://www.albunol.es/municipio/radio-cehel/,,,,,,,,,3,es-station-sites,2026-12-28
+es-31dyp,station,Emisora municipal de Graus,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-31jxn,station,Emisora municipal de Garafia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-31s8t,station,Emisora municipal de Getxo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-32482,station,Emisora municipal de Alfaz Pi,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-33m65,station,Emisora municipal de Albal,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-35sat,station,Emisora municipal de Benalua Guadix,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3621f,station,Emisora municipal de Monóvar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-378mm,station,Emisora municipal de Utrillas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-37a4r,station,Emisora municipal de Fontellas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-39bfa,station,Emisora municipal de Mairena del Alcor,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-39nya,station,Emisora municipal de Camas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3arya,station,Emisora municipal de O Carballiño,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3bmf1,station,Emisora municipal de San Juan de Aznalfarache,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3byem,station,Emisora municipal de Marmolejo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3g1kp,station,Radio Intereconomía,es,,,,,,,,,finance,es,,,2,es-wikipedia-en-madrid,2026-12-29
+es-3g49y,station,Emisora municipal de Jarandilla Vera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3ghfa,station,Emissora municipal de Castelló d'Empúries,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3nd59,station,Emisora municipal de Ayamonte,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3p83m,station,Emisora municipal de Vícar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3qfte,station,Emissora municipal de Sant Pol de Mar,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3qm7j,station,Emisora municipal de Mijas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3tagz,station,Emisora municipal de Beasain,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3trfh,station,Emisora municipal de Aldea Rey,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3wqxs,station,Emisora municipal de Los Alcázares,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3x0vn,station,Emissora municipal de Puigpunyent,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-3xefx,station,Emisora municipal de Etxarri Aranatz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-406jw,station,Emisora municipal de Medina Sidonia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-419tt,station,Emisora municipal de Lebrija,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-424q8,station,Emisora municipal de Mogán,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-43ahj,station,Emisora municipal de Galapagar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-44dmr,station,Emissora municipal de Espluga Francoli,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-451xr,station,Emisora municipal de Gerena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-47qfa,station,Emisora municipal de Telde,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4b4ft,station,Emissora municipal de Olerdola,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4c6nk,station,Emisora municipal de Boalo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4f29s,station,Emisora municipal de Petrer,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4gtj0,station,Emisora municipal de Illora,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4gvjb,station,Emisora municipal de Villanueva Algaidas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4jc53,station,Emisora municipal de Pizarra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-4jgn9,station,Radio Las Palmas,es,,,,https://www.radiolaspalmas.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-4k5hc,station,Emisora municipal de Nerva,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-4mca3,station,Radio Alhendín,es,,,,https://radioalhendin.es/,,,,,,,,,3,es-station-sites,2026-12-28
+es-4mdgp,station,Emissora municipal de Fogars Selva,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4n3yr,station,Emisora municipal de Cabanillas del Campo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4nvva,station,Emisora municipal de Bustarviejo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4p8g7,station,Emisora municipal de Montejicar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4ppqr,station,Emissora municipal de Pla Sta Maria,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4py0b,station,Emissora municipal de S Joan Abadesses,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-4qnew,station,Ràdio Cubelles,ca,,,,https://www.radiocubelles.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-4smrz,station,Emissora municipal de Sarria Ter,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4txd8,station,Emisora municipal de Totana,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-4whq3,station,Emisora municipal de Uncastillo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-4wwtg,station,Euskadi Irratia,eu,,,,,,,,,,,,,2,es-radiodns-names,2026-12-28
+es-4yj33,station,Emisora municipal de Guadix,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-50c1z,station,Emisora municipal de Laguna de Duero,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-50g2q,station,Emissora municipal de Pals,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-518ss,station,Emisora municipal de Lora del Río,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-51phf,station,Emisora municipal de Granadilla de Abona,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-52sbn,station,Emissora municipal de Lleida,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-54189,station,Emissora municipal de Menarguens,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-55n6d,station,Emissora municipal de Sant Andreu de Llavaneres,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-56jyf,station,Emisora municipal de Las Torres de Cotillas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-56kcc,station,Emisora municipal de Villafranca Cordoba,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-57j3e,station,Emissora municipal de Olesa de Montserrat,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5907j,station,Emissora municipal de Balsareny,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5b8tq,station,Emissora municipal de Sant Joan de Vilatorrada,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-5ckgr,station,Cadena 100,es,,,,,,,,,,,,,3,es-cadena100-emisoras,2026-12-28
+es-5e9kx,station,Emisora municipal de La Puebla del Río,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5ed59,station,Emisora municipal de Guillena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5ed7g,station,Emisora municipal de Albatera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5f6dy,station,Emisora municipal de Huéscar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5g8q2,station,Emissora municipal de Algaida,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5grgc,station,Emissora municipal de Valls,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5hsj2,station,Emisora municipal de Escacena Campo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5kzbe,station,Emisora municipal de Ares,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5m00d,station,Emisora municipal de Priego de Córdoba,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5n0dy,station,Emissora municipal de Vacarisses,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5pw8h,station,Emisora municipal de Valle Gran Rey,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5q4jc,station,Emissora municipal de Roda Ter,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5r0jf,station,Emisora municipal de Ugijar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5rhmp,station,Emisora municipal de Barcarrota,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5ryyn,station,Emisora municipal de Bosque,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5skfm,station,Emissora municipal de Ponts,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5syw0,station,Emissora municipal de S Vicenì Castellet,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5tnw2,station,Emisora municipal de Laspuña,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5x0f4,station,Emisora municipal de Cabeza del Buey,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5xk05,station,Emissora municipal de Campdevanol,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5zmyc,station,Emisora municipal de Badajoz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-5zr7c,station,Emissora municipal de S Vicenì Montalt,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-61bfz,station,Ràdio Montgrí,ca,,,,http://www.torroella-estartit.cat/ca/radio-montgri.html,,,,,,,,,3,es-station-sites,2026-12-28
+es-61d3b,station,Emisora municipal de San Pedro del Pinatar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-61rwx,station,Emisora municipal de Villaviciosa Cordoba,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-63e2m,station,Emisora municipal de Villanueva del Pardillo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-65ch4,station,Ràdio Vilablareix,ca,,,,https://www.radiovilablareix.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-6687a,station,Emisora municipal de Alcorisa,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-66ycy,station,Ràdio Vilamajor,ca,,,,http://www.radiovilamajor.cat/,,,,,,,,,3,es-station-sites,2026-12-28
 es-673dn,station,Calafell Ràdio,ca,,,,https://calafell.tv/,,,,,,,,,3,es-station-sites,2026-12-28
+es-67w1k,station,Emissora municipal de Petra,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-68r2a,station,Emisora municipal de Montefrío,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-695my,station,Emisora municipal de Puçol,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-69k0v,station,Emisora municipal de Abla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-6as8p,station,Radio Nacional,es,,,,,,,,,,,,,3,es-rne-frecuencias,2026-12-28
+es-6bs7a,station,Emissora municipal de Caldes de Montbui,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6c945,station,Emissora municipal de S Marti Sarroca,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6csk3,station,Emisora municipal de Illescas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6d3ks,station,Emisora municipal de Crevillente,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6dmcq,station,Emisora municipal de Fernán-Núñez,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6f0kb,station,Emisora municipal de Andújar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6fcem,station,Emisora municipal de Alcalá la Real,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6gnkm,station,Emissora municipal de Barberà del Vallès,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6hhnj,station,Emisora municipal de Alhaurín de la Torre,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6j2y0,station,Emissora municipal de Caldes Estrac,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6rhcm,station,Emisora municipal de Mondragon,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6rqbw,station,Emisora municipal de Albolote,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6sk58,station,Emissora municipal de Calvià,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6tn90,station,Emisora municipal de La Bañeza,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6ts7m,station,Emissora municipal de Pinos,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6vqjm,station,Emissora municipal de Riudoms,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6wzzd,station,Emissora municipal de Muro,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6xf02,station,Emisora municipal de Campillo Altobuey,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-6zgdp,station,Emisora municipal de Fuente Obejuna,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-722sw,station,Emisora municipal de Ribadavia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-72sd7,station,Emisora municipal de Hervas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-743qp,station,Emissora municipal de Torrefarrera,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-74g3q,station,Emisora municipal de Torrejoncillo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-74gdp,station,Emisora municipal de Fuenmayor,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-75wqx,station,Emissora municipal de Albesa,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-75ymw,station,Emisora municipal de El Cuervo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-77mc2,station,Emisora municipal de Benaocaz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-78qpc,station,Emisora municipal de Orbaizeta,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-798m6,station,Radio Puebla,es,,,,https://radiopuebla.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-7a7ga,station,Emisora municipal de San Javier,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7cmw4,station,Emissora municipal de Sant Pere de Ribes,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7df5e,station,Emisora municipal de Meruelo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7f55b,station,Emisora municipal de Guía de Isora,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-7f8kq,station,RadioIlla Formentera,es,,,,https://www.radioillaformentera.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-7gkm8,station,Emisora municipal de Culleredo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-7hzj9,station,Ràdio Maricel,ca,,,,https://www.radiomaricel.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-7jeeb,station,Emisora municipal de Arzúa,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7mh5f,station,Emisora municipal de Cúllar-Vega,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7pj7z,station,Emisora municipal de Villanueva del Arzobispo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-7r9ve,station,Alzira Ràdio,es,,,,https://alziraradio.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-7rg0b,station,Emissora municipal de Bellvei,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7s9gx,station,Emisora municipal de Miguelturra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7vs4j,station,Emissora municipal de Montesquiu,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-7w0gs,station,Segura Irratia,es,,,,https://segurairratia.eus/,,,,,,,,,3,es-station-sites,2026-12-28
 es-7wgqw,station,Beautiful FM,es,,,,https://www.beautifulfm.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-7xqtm,station,Emisora municipal de Villalba Alcor,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7y6bh,station,Emisora municipal de Alija Infantado,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7ym1c,station,Emissora municipal de El Masnou,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7ysg4,station,Emisora municipal de Algarinejo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7z7mq,station,Emissora municipal de El Prat de Llobregat,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7zckz,station,Emisora municipal de La Roda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-7zp6x,station,Emisora municipal de Ajofrin,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-80scn,station,Emisora municipal de Villabona,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8338p,station,Emisora municipal de Gallur,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-83jc7,station,Emissora municipal de Deltebre,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-84a3p,station,Emissora municipal de Campos,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-87b28,station,Emisora municipal de Pielagos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-87e5c,station,Emisora municipal de Guadalix de la Sierra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-87krc,station,Radio Arnedo,es,,,,https://www.radioarnedo.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-87paz,station,Emisora municipal de Otura,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-88dzw,station,Emisora municipal de Broto,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-88k0f,station,Emisora municipal de Arico,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-89d70,station,Emisora municipal de Lena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-8a7r0,station,Ràdio Vilafant,ca,,,,https://www.radiovilafant.net/,,,,,,,,,3,es-station-sites,2026-12-28
+es-8abec,station,Emisora municipal de Tarifa,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-8af1t,station,Ràdio Sant Gregori,ca,,,,https://www.santgregori.cat/ca/equipaments/radio-sant-gregori/,,,,,,,,,3,es-station-sites,2026-12-28
+es-8am95,station,Emisora municipal de Villanueva Duque,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8c5kv,station,Emisora municipal de Manises,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8ca9s,station,Emisora municipal de Betanzos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-8d1kp,station,Ràdio Gavà,ca,,,,https://www.radiogava.cat/,,,,,,,,,3,es-station-sites,2026-12-28
 es-8dmbp,station,Ràdio Olot,ca,,,,https://radiolot.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-8e25h,station,Vaughan Radio,es,,,,,,,,,education,es,,,2,es-wikipedia-en-madrid,2026-12-29
+es-8e4j1,station,Emisora municipal de Casar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8ebmv,station,Emisora municipal de Doña Mencía,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8esbz,station,Emisora municipal de Sta Pola,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-8fqrz,network,LOS40,es,,,,,,,,,,,,,2,es-radiodns-names,2026-12-28
+es-8g8w3,station,Emisora municipal de Villalbilla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-8hjrs,station,Ripollet Ràdio,ca,,,,https://ripolletradio.cat/en-directe/,,,,,,,,,3,es-station-sites,2026-12-28
 es-8jsj7,station,Ràdio Begur,ca,,,,https://begur.cat/,,,,,,,,,3,es-station-sites,2026-12-28
 es-8m27x,station,Ràdio Argentona,ca,,,,http://www.argentona.cat/la_radio,,,,,,,,,3,es-station-sites,2026-12-28
+es-8mggk,station,Emisora municipal de Alora,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8mheq,station,Emisora municipal de Lugo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8nq0n,station,Emisora municipal de Tacoronte,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8nqqc,station,Emisora municipal de Arroyo Ojanco,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8nqw4,station,Emisora municipal de Miera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8pckk,station,Emisora municipal de Humilladero,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8pqky,station,Emisora municipal de Malagón,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8rw5s,station,Emisora municipal de Moral de Calatrava,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8s2a3,station,Emisora municipal de Barbate,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8t1cy,station,Emissora municipal de Subirats,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8tdpk,station,Emissora municipal de Sta Susanna,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8v72j,station,Emisora municipal de Macael,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8v7ad,station,Emisora municipal de Salteras,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8vph2,station,Emissora municipal de Llucmajor,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8x433,station,Emisora municipal de Granja Costera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8xne5,station,Emissora municipal de Cardona,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-8zmb8,station,Emisora municipal de Garrucha,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-915x9,station,Emisora municipal de Villanueva de la Cañada,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-92axv,station,Emisora municipal de Jimena de la Frontera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-92e6z,station,Emissora municipal de Esplugues de Llobregat,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-93f00,station,Emisora municipal de Tavernes de la Valldigna,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-93k4t,station,Emisora municipal de Garachico,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-96vmw,station,Emisora municipal de Montalban Cordoba,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-97dx3,station,Emisora municipal de Gea Albarracin,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-980zt,station,Emissora municipal de Alpicat,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-986gp,station,Emisora municipal de San Clemente,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-989qj,station,Emissora municipal de S Iscle Vallalta,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-99jyf,station,Emisora municipal de Brea Tajo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-99tr9,station,ArcoFM,es,,,,https://arcofm.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-99wcp,station,Emisora municipal de Nueva-Carteya,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9a3ga,station,Emisora municipal de Maceda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9adsr,station,Emisora municipal de San Sebastián de la Gomera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9c7ae,station,Emissora municipal de Arenys de Munt,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9cqyj,station,Emisora municipal de Tomelloso,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-9ggnk,station,Radio Teletaxi,es,,,,,,,,,,,,,3,es-radioteletaxi-frecuencias,2026-12-28
+es-9gpc8,station,Emissora municipal de Breda,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9gtpd,station,Emisora municipal de Valleseco,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9h8pz,station,Emisora municipal de Valdeverdeja,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-9hktt,station,Tarragona Ràdio,ca,,,,https://www.tarragonaradio.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-9ksea,station,Emissora municipal de Artesa Segre,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9mwzt,station,Emisora municipal de La Palma del Condado,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9pfsk,station,Emissora municipal de Alfarras,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9ss5k,station,Emisora municipal de Cabezamesada,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9svad,station,Emisora municipal de Fresnedillas Oliva,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9tvq6,station,Emissora municipal de Vandellos Hospitalet,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9w1s0,station,Emissora municipal de Ullastrell,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9wvbw,station,Emisora municipal de Mislata,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-9y05r,station,Emisora municipal de Aldaia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-9y9ay,station,Radio Azuaga,es,,,,https://www.ayuntamientodeazuaga.es/radioazuaga/en-directo/,,,,,,,,,3,es-station-sites,2026-12-28
+es-9y9r6,station,Emisora municipal de Algete,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-a1qqw,station,Emisora municipal de Elda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-a1sa7,station,Emisora municipal de Fiscal,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-a3yex,station,Emisora municipal de Sanlúcar de Barrameda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-a4dnn,station,Talk Radio Europe,es,,,,https://www.talkradioeurope.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-a4jhf,station,Emisora municipal de Puerto Real,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-a5fra,station,Onda Vasca,es,,,,https://www.ondavasca.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-a6gp6,station,Emisora municipal de Punta Umbría,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-a6y4v,station,Catalunya Ràdio,ca,,,,,,,,,,,,,3,es-gencat-catradio-centres,2026-12-28
+es-a6zq4,station,Emisora municipal de S Vicente Alcantara,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-a70em,station,Emisora municipal de Pedrajas S Esteban,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-a73gg,station,Emisora municipal de Monforte de Lemos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-a7tvq,station,Canarias Radio,es,,,,,,,,,,,,,3,es-mtdfp-fm-autonomicas,2026-12-28
+es-a8ew7,station,Emisora municipal de Cuarte Huerva,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ab2fq,station,Emisora municipal de Artajona,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-acwb0,station,Emisora municipal de San Roque,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-adshg,station,Emisora municipal de Valdepeñas Jaen,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ae3ba,station,Emisora municipal de Motril,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-af0nz,station,Emisora municipal de Corral Calatrava,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-afv5w,station,Emissora municipal de Sta Perpetua Mogoda,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-agshe,station,Emisora municipal de Sta Comba,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-ahdq8,station,Radio Torredonjimeno,es,,,,https://radiotorredonjimeno.blogspot.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-ahrrn,station,Emisora municipal de Sevilla La Nueva,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ajbqp,station,Emissora municipal de S Joan Fonts,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-ajt2f,station,Dénia FM,es,,,,https://marinaalta.es/,,,,,,,,,3,es-station-sites,2026-12-28
+es-ap2f8,station,Emissora municipal de Roquetes,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-aq16b,station,Emissora municipal de Piera,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-aqyh8,station,Emisora municipal de Abaurregaina,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-arrqb,station,Emissora municipal de Mora Nova,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-arwy4,station,Emisora municipal de Burguete,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-at6nt,station,Emisora municipal de Zurgena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-at9a7,station,Emisora municipal de Estepona,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-av0h2,station,Emissora municipal de S Julia Llor Bonmati,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-av1fw,station,Emisora municipal de Rotova,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-av94v,station,Emisora municipal de Mota del Cuervo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-aw1wd,station,Emisora municipal de Castuera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ax3bf,station,Emisora municipal de Villanubla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-az8bw,station,RadioVoz,es,,,,https://www.radiovoz.com/,,,,,,,,,3,es-radiovoz-emisoras,2026-12-28
-es-b6c69,station,Melodía FM,es,,,,,,,,,,,,,2,es-radiodns-names,2026-12-28
-es-bj2pa,station,Europa FM,es,,,,,,,,,,,,,2,es-radiodns-names,2026-12-28
+es-b0paj,station,Emisora municipal de Ames,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-b1bfw,station,Emisora municipal de La Solana,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-b2s0c,station,Emissora municipal de Alguaire,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-b46s2,station,Emisora municipal de Granada,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-b4d8b,station,Emisora municipal de Montilla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-b4dcs,station,Emisora municipal de Zalla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-b5mq7,station,Emisora municipal de Santovenia Pisuerga,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-b6c69,station,Melodía FM,es,,,,,,,,,,,,,3,es-melodiafm-frecuencias,2026-12-29
+es-b887h,station,Emissora municipal de Taradell,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-b98bv,station,Emisora municipal de Zalamea Serena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ban5s,station,Emisora municipal de Vitigudino,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bbpvf,station,Emisora municipal de Cabezón de la Sal,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bbxem,station,Emisora municipal de Minaya,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bda33,station,Emisora municipal de Vallehermoso,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bdc6v,station,Emisora municipal de Piedrahita,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bdmtr,station,Emisora municipal de Rociana Condado,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-be1w4,station,Emisora municipal de Mancha Real,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bfgez,station,Emissora municipal de Alcover,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bhrmp,station,Emisora municipal de Santoña,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bj2pa,station,Europa FM,es,,,,,,,,,,,,,3,es-europafm-frecuencias,2026-12-29
 es-bja8k,station,Mataró Ràdio,ca,,,,https://www.tvmataro.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-bjf8z,station,Emisora municipal de Torrelaguna,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bm6be,station,Emissora municipal de Sant Carles de la Ràpita,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bp9yk,station,Emisora municipal de Manzanares el Real,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bpphq,station,Emisora municipal de Cocentaina,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bpppt,station,Emisora municipal de Badolatosa,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-brnrf,station,Ràdio Premià de Mar,ca,,,,https://premiamedia.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-bs9d4,station,Emisora municipal de Villanueva de Córdoba,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-btshm,station,Emisora municipal de Hermandad Campoo Sus,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bvcyd,station,Emissora municipal de Alcoletge,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bvta1,station,Emissora municipal de Capellades,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-bw5gt,station,Top Cantabria FM,es,,,,https://www.topcantabriafm.com/,,,,,,,,,3,es-station-sites,2026-12-28
 es-bwgy1,station,Radio Nervión,es,,,,https://www.radionervion.com/,,,,,,,,,3,es-radionervion-emisoras,2026-12-28
+es-byesn,station,Emisora municipal de Olula del Río,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-byth1,station,Emissora municipal de Capdepera,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-bz1qd,station,Emissora municipal de Castelltersol,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-c030g,station,Emisora municipal de Villarreal Huerva,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-c1qfb,station,Emisora municipal de Monesterio,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-c2067,station,Emissora municipal de Sant Adrià de Besòs,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-c21vj,station,Radio Vila-real,es,,,,http://www.radiovila-real.es/,,,,,,,,,3,es-station-sites,2026-12-28
+es-c2kxc,station,Emisora municipal de Sanlúcar la Mayor,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-c38n9,station,Emisora municipal de Villoria,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-c3dd7,station,La Sénia Ràdio,ca,,,,http://www.laseniaradio.cat,,,,,,,,,3,es-station-sites,2026-12-28
+es-c3ea8,station,Emissora municipal de Vilassar Dalt,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-c3mf6,station,Emisora municipal de Bullas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-c4s8e,station,Emisora municipal de Noia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-c5e2b,station,Emisora municipal de Gójar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-c63yp,station,Emisora municipal de Minglanilla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-c6nac,station,Emisora municipal de Diego Carpio,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-c7awv,station,Emisora municipal de Villafranca de los Barros,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-c7dxn,station,Emisora municipal de Fuenlabrada,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-c8eck,station,Emisora municipal de Mairena del Aljarafe,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cb285,station,Emisora municipal de Moguer,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-cd8dj,station,MegaStarFM,es,,,,,,,,,,,,,3,es-megastar-emisoras,2026-12-28
+es-cdk9z,station,Emisora municipal de La Algaba,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cdrzb,station,Emissora municipal de Alaro,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ce2kr,station,Emissora municipal de Avinyo,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ce2q1,station,Emissora municipal de Hostalric,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cgr2n,station,Emisora municipal de Campo Real,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cgx4k,station,Emissora municipal de Ametlla Mar,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cgxvv,station,Emisora municipal de Garaioa,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cjebk,station,Emisora municipal de La Muela,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cjgr6,station,Emisora municipal de Montijo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cm0zg,station,Emisora municipal de Corcubion,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cm3hj,station,Emisora municipal de Hellín,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cmm8j,station,Emisora municipal de Loja,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-cn451,station,Radio Cartaya,es,,,,https://www.radiocartaya.es/,,,,,,,,,3,es-station-sites,2026-12-28
+es-cpn47,station,Emisora municipal de Los Barrios,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cqnhc,station,Emissora municipal de Cervelló,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-csp8h,station,Canal Sur Radio,es,,,,,,,,,,,,,3,es-canalsur-frecuencias,2026-12-28
+es-ct0yn,station,Emisora municipal de Alhaurín el Grande,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ctnjq,station,Emisora municipal de La Pobla de Vallbona,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ctx2j,station,Emisora municipal de Vejer de la Frontera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cvnyj,station,Emisora municipal de Zubia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-cvqqp,station,Emissora municipal de Barcelona,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-cvzkn,station,Ràdio Palau,ca,,,,http://www.radiopalau.cat,,,,,,,,,3,es-station-sites,2026-12-28
 es-cwvem,network,Radio 5,es,,,,,,,,,,,,,3,es-rne-frecuencias,2026-12-28
+es-cy1xq,station,Emisora municipal de Valencina de la Concepción,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-cz1hw,station,Radio Villalba,es,,,,https://radiovillalbasomostodos.blogspot.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-czbyh,station,Emissora municipal de Esparreguera,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-czd4s,station,Emisora municipal de Carbonero Mayor,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-d1wc5,station,Emisora municipal de Trujillo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-d3bnw,station,Emissora municipal de Torregrossa,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-d3vgq,station,Emisora municipal de Vilagarcía de Arousa,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-d4ycg,station,Emisora municipal de Hornachos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-d6356,station,Emisora municipal de Agüimes,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-d791y,station,Emisora municipal de Val Dubra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-d7yxj,station,Emisora municipal de Laredo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-d9c05,station,Radio Redondela,es,,,,https://www.radioredondela.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-da2n3,station,Emisora municipal de Mos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-db0x0,station,Emisora municipal de Mira,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-dcry1,station,Emisora municipal de Horcajo Montes,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-dd7fe,station,Emisora municipal de Colindres,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ddehg,station,Emisora municipal de Ondara,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-dhwvq,station,Emisora municipal de Canena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-dj4e7,station,Emisora municipal de Ledesma,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-dkqxp,station,Emisora municipal de Espiel,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-dmep7,station,Emisora municipal de Munera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-dn08c,station,Ràdio la Selva,ca,,,,https://www.radiolaselva.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-dv41q,station,Emisora municipal de Torreperogil,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-dv79z,station,Emissora municipal de Toses,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-dwywv,station,Emisora municipal de Villamartín,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-dx2aq,station,Emissora municipal de Constantí,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-dy7c2,station,Emisora municipal de Villanueva Azoague,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-dyyae,station,Ràdio Estel,ca,,,,https://www.radioestel.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-e0x95,station,Emisora municipal de Bienservida,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-e214e,station,Emissora municipal de Castell,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-e250a,station,Emisora municipal de Benalmádena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-e2jv3,station,Emisora municipal de Cox,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-e2w64,station,Emisora municipal de Oviedo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-e35s1,station,Emisora municipal de Montellano,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-e3ged,station,Emissora municipal de Canet de Mar,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-e5bgp,station,Emisora municipal de Tordesillas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-e74k6,station,Emissora municipal de Salines,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-e763y,station,Emisora municipal de El Viso del Alcor,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-e8k7t,station,Emisora municipal de Benigànim,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-e93bh,station,Emisora municipal de Serranillos Valle,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-e972r,station,Emisora municipal de San Adrián,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-eb9kj,station,Emisora municipal de Pechina,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ec7m0,station,Emisora municipal de Robledo Chavela,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ecn75,station,Emisora municipal de Navas Concepcion,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ecz60,station,Emisora municipal de Huelma,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-eeepa,station,Emisora municipal de Merindad Valdivielso,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ef4j8,station,Emissora municipal de Llinars Valles,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-eg5m2,station,Emisora municipal de Adamuz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-eh93e,station,Emissora municipal de Moià,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ehv4d,station,Emisora municipal de Ronquillo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ejhtv,station,Emisora municipal de Puertollano,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ejm7p,station,Emisora municipal de Los Palacios y Villafranca,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ekwhw,station,Emissora municipal de Almenar,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-emahs,station,EITB Musika,es,,,,,,,,,,,,,2,es-radiodns-names,2026-12-28
+es-emm6t,station,Emisora municipal de Teo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-emp1v,station,Emisora municipal de Manilva,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-eps3q,station,Emisora municipal de Nogais,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-eq356,station,Emissora municipal de Pobla,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-etmm3,station,Emisora municipal de Iznalloz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-evpr7,station,Emisora municipal de Seseña,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-evyjp,station,Emisora municipal de Sta Fe,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ewdqx,station,Emisora municipal de Quintanar de la Orden,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ewdx3,station,Emisora municipal de Teguise,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-exnt7,station,Emisora municipal de Mora,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ey4m6,station,Emisora municipal de Albacete,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ey4y2,station,Emisora municipal de Arroyo de la Luz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ey9tt,station,Emisora municipal de Poio,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ezcg0,station,Emisora municipal de Armilla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-f010d,station,Emisora municipal de Minas Riotinto,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-f104m,station,Emisora municipal de Campillos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-f1y81,station,Emisora municipal de Sobrado,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-f29zh,station,Emisora municipal de Torredelcampo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-f2bqe,station,Emissora municipal de Pont Suert,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-f2h97,station,Castilla-La Mancha Media Radio,es,,,,,,,,,,,,,3,es-mtdfp-fm-autonomicas,2026-12-28
+es-f3b67,station,Emissora municipal de Pont Vilomara,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-f3c5e,station,Emisora municipal de Moclinejo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-f4p8r,station,Emisora municipal de Iruela,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-f4qzy,station,Emisora municipal de Sauzal,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-f9n03,station,Emisora municipal de Fisterra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-f9na4,station,Emisora municipal de Zarzalejo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-f9ntv,station,Emisora municipal de Callosa de Segura,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-faxsg,station,Emisora municipal de Quismondo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-fbda1,station,Ràdio Sant Fost,ca,,,,http://www.radiosantfost.cat,,,,,,,,,3,es-station-sites,2026-12-28
+es-fbppg,station,Emissora municipal de Garriguella,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fc1d4,station,Emisora municipal de Prado del Rey,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fd3ch,station,Radio Marca,es,,,,,,,,,sport,es,,,2,es-wikipedia-en-madrid,2026-12-29
+es-ff36s,station,Emisora municipal de Porto Son,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fffmy,station,Emisora municipal de Algarrobo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-ffhw1,station,Das Inselradio Mallorca,es,,,,https://www.inselradio.com/home,,,,,,,,,3,es-station-sites,2026-12-28
 es-fg9b4,station,Ràdio Santpedor,ca,,,,https://santpedor.net/radio/,,,,,,,,,3,es-station-sites,2026-12-28
+es-fg9gv,station,Emisora municipal de Aldea Real,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fj9nn,station,Emisora municipal de Cangas del Narcea,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fjf6d,station,Emisora municipal de Pinoso,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fkyda,station,Emisora municipal de Fraga,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fm8ft,station,Emisora municipal de Coín,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fmx2t,station,Emisora municipal de Benahavis,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fqasv,station,Emissora municipal de Sta Cristina Aro,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fqk9b,station,Onda Castalla,es,,,,,,,,,,es,,,2,es-radio-browser,2026-12-29
+es-fregr,station,Emisora municipal de Ronda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fs34p,station,Emisora municipal de Llosa Ranes,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fskz2,station,Emisora municipal de Purchena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fsx87,station,Emisora municipal de Oliva de la Frontera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fv28c,station,Emissora municipal de Cabanes,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fvrhs,station,Emisora municipal de Alaquàs,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fw55w,station,Emisora municipal de Arona,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fxb0a,station,Emissora municipal de Tremp,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fxej3,station,Emisora municipal de Guijuelo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fxt96,station,Emissora municipal de Termens,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-fzwty,station,Emisora municipal de Chillaron Cuenca,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-g0gs5,station,Emisora municipal de Periana,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-g0wqm,station,Emissora municipal de Sallent,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-g1pbn,station,Emisora municipal de Pobra Caramiñal,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-g206e,station,Emisora municipal de Vélez-Málaga,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-g268s,station,Emisora municipal de San Juan de la Rambla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-g2ne2,station,Emissora municipal de Corbera de Llobregat,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-g4cfh,station,Radio Ilíberis,es,,,,https://www.radioiliberis.com.es/,,,,,,,,,3,es-station-sites,2026-12-28
+es-g4cjw,station,Emissora municipal de la Garriga,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-g5n5t,station,Emissora municipal de Borges Blanques,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-g6asq,station,Emisora municipal de Alcoba Montes,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-g6rjd,station,Emissora municipal de Alp,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-g9q13,station,Radio Salobreña,es,,,,https://www.radiosalobrena.com/endirecto/,,,,,,,,,3,es-station-sites,2026-12-28
+es-g9zhs,station,Emissora municipal de S Cebria Vallalta,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gbep1,station,Emisora municipal de Siruela,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gce3d,station,Emisora municipal de Chinchón,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gdtsm,station,Emisora municipal de Ossa Montiel,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gesc1,station,Emissora municipal de Tordera,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gf5j5,station,Emisora municipal de Ojen,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gf9sv,station,Emisora municipal de Las Cabezas de San Juan,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ggd2z,station,Emisora municipal de Miajadas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gh4r7,station,Ushuaia Radio,es,,,,,,,,,,es,,,2,es-radio-browser,2026-12-29
+es-gh7zw,station,Emissora municipal de Malgrat de Mar,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-gh8rb,station,RAC105,ca,,,,,,,,,,,,,3,es-rac105-frequencies,2026-12-28
+es-gjved,station,Emisora municipal de Carmona,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gn3dq,station,Emissora municipal de Matadepera,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gqagh,station,Emissora municipal de Berga,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gqjzq,station,Emisora municipal de Abrucena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gr839,station,Emisora municipal de Novelda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-grp21,station,Emisora municipal de Godella,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gs1nh,station,Emissora municipal de Arenys de Mar,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gsqde,station,Emissora municipal de Calella,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gsrsj,station,Emissora municipal de Hostalets Pierola,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gswsg,station,Emisora municipal de Alfacar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gtbj4,station,Emissora municipal de Rubí,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gtmdx,station,Emissora municipal de Martorell,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gv11q,station,Emisora municipal de Peñamellera Baja,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gwxec,station,Emisora municipal de Torrijos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gxk3h,station,Emisora municipal de Aldeacentenera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gxph2,station,Emisora municipal de Berlanga,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-gypbm,station,Emisora municipal de El Ejido,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-h00sr,station,Emisora municipal de Lubrin,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-h0cvj,station,Emissora municipal de Bunyola,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-h14ef,station,Vilassar Ràdio,ca,,,,https://www.vilassarradio.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-h1bzn,station,Emisora municipal de Mequinenza,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-h4akz,station,Emisora municipal de S Vicente Barquera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-h6edh,station,Emissora municipal de Fornells Selva,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-h6sdd,station,Emisora municipal de Riopar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-h7dmr,station,Emissora municipal de Juneda,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-h7fhj,station,Emisora municipal de Fabero,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-h7spg,station,Emisora municipal de Durango,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-h819k,station,Ràdio Vallromanes,ca,,,,https://www.radiovallromanes.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-h81rc,station,Emisora municipal de Fuente-Álamo de Murcia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-h8wxp,station,Emisora municipal de Cambados,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-h9gz4,station,Emisora municipal de Berriozar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-haa7v,station,Emisora municipal de Comares,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hatx1,station,Emisora municipal de Almendralejo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hdpp2,station,Emisora municipal de Cerceda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hew27,station,Emisora municipal de Manchones,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hexmz,station,Emisora municipal de Montejo Sierra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hf71q,station,Emisora municipal de Fuentes de Andalucía,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hfhwm,station,Emissora municipal de Sta Maria Olo,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hgds4,station,Emisora municipal de Benicarló,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hgdwz,station,Emisora municipal de Agulo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hgvdx,station,Emisora municipal de Porzuna,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-hh930,station,Radiolé,es,,,,,,,,,,,,,3,es-radiole-emisoras,2026-12-28
+es-hhh1h,station,Emisora municipal de Agaete,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hhr35,station,Emisora municipal de Martos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hk8ge,station,Emisora municipal de Cehegín,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hka4p,station,Emisora municipal de Caravaca Cruz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hkt20,station,Emisora municipal de Casares,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hktyg,station,Emisora municipal de Calzada Oropesa,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hm4dc,station,Emisora municipal de Becerrea,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hmcjx,station,Emisora municipal de Olivenza,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-hmxc2,station,LOS40 Classic,es,,,,,,,,,,,,,2,es-radiodns-names,2026-12-28
+es-hmzww,station,Emisora municipal de Quintana de la Serena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hn4cz,station,Emisora municipal de Sta Lucia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hnpgb,station,Emisora municipal de Pamplona,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hntpj,station,Emisora municipal de Argamasilla de Alba,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hpdpw,station,Emissora municipal de Banyeres Penedes,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hpt3v,station,Emissora municipal de Castellvell Camp,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hpyd5,station,Emissora municipal de Palafrugell,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-hr2k2,station,À Punt FM,es,,,,,,,,,,,,,3,es-mtdfp-fm-autonomicas,2026-12-28
+es-hrng0,station,Emisora municipal de La Carlota,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-hs4kk,network,Cadena Dial,es,,,,,,,,,,,,,3,es-cadenadial-emisoras,2026-12-28
+es-hv1jn,station,Emisora municipal de Daimiel,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hv9rg,station,Emisora municipal de Torrent,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hwqr6,station,Emisora municipal de Arenas Rey,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hx4ba,station,Emisora municipal de Villanueva Fresno,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hzpvw,station,Emisora municipal de Alcaraz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hzv56,station,Emisora municipal de La Guancha,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-hzwhq,station,Emisora municipal de Montearagon,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-j11wq,station,Emissora municipal de Blanes,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-j24mm,station,Ràdio Abrera,ca,,,,http://www.radioabrera.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-j269m,station,Emisora municipal de Villaconejos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-j29h6,station,Emisora municipal de La Matanza de Acentejo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-j2tqv,station,Emisora municipal de Alosno,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-j2x3w,station,Emisora municipal de Guarda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-j3p19,station,Emissora municipal de Port Selva,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-j45ch,station,Emisora municipal de La Rambla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-j5vss,station,Emisora municipal de Casas Ibañez,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-j8ajt,station,Nova Ràdio,ca,,,,,,,,,,ca,,,3,es-radiodnsnovaradiolloretorg-radiodns,2026-12-29
+es-j8w80,station,Emisora municipal de Plan,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-j94b7,station,Emisora municipal de Cañete,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ja1p1,station,Emisora municipal de Marcilla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jbgc4,station,Emisora municipal de Espejo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jc75t,station,Emisora municipal de Olvera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jd5xd,station,Emisora municipal de Tejeda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jdfnb,station,Emisora municipal de Medina Torres,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-je5g5,station,Emisora municipal de Lama,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jgt86,station,Emissora municipal de Corbins,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jh6jf,station,Emisora municipal de Aldea S Nicolas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jhk2y,station,Emisora municipal de Quintanar del Rey,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jjdm8,station,Emisora municipal de Cabra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jk625,station,Emissora municipal de Sta Coloma Gramenet,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jk8vk,station,Emissora municipal de Almacelles,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jms2t,station,Emisora municipal de Fuente Palmera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jq7w1,station,Emisora municipal de Mojonera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jqd0v,station,Emisora municipal de Belalcazar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jqj09,station,Emisora municipal de Benamocarra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jrcfb,station,Emisora municipal de Castilleja de la Cuesta,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-js8sy,station,Emisora municipal de Cervo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jswhv,station,Emissora municipal de Caldes Malavella,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jteee,station,Emisora municipal de Elche Sierra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-jtews,station,Emisora municipal de Viso Marques,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-jw2c3,station,Bas Ràdio,ca,,,,http://www.basradio.50webs.com,,,,,,,,,3,es-station-sites,2026-12-28
+es-k1573,station,Emisora municipal de Torre-Pacheco,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-k1n2d,station,Emisora municipal de Daroca,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-k2efj,station,Emisora municipal de Chipiona,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-k2r6t,station,Emissora municipal de S Jaume Enveja,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-k3qvf,station,Emisora municipal de Borja,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-k5ztn,station,Emisora municipal de Yunquera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-k6d18,station,Emisora municipal de Benamaurel,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-k6e9a,station,Emisora municipal de Allariz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-k88wc,station,Emisora municipal de Laviana,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-k94n9,station,Emisora municipal de Villacañas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-k9dg2,station,Emisora municipal de Rosario,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-kaf2p,station,Emissora municipal de Sant Quirze del Vallès,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-kexe9,station,Emisora municipal de Tegueste,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-kh1pm,station,Emissora municipal de S Feliu Codines,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-khyyk,station,Ràdio Sabadell,ca,,,,https://radiosabadell.fm/,,,,,,,,,3,es-station-sites,2026-12-28
+es-kjkq0,station,Emisora municipal de Ubrique,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-kk0wq,station,Emisora municipal de Beas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-kmeb4,station,Emissora municipal de Navàs,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-kq6qk,station,Emisora municipal de Orbara,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-kr7wd,station,Emisora municipal de Cariñena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-krxt7,station,Emisora municipal de Los Corrales de Buelna,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ks8hk,station,Emisora municipal de Villanueva de la Serena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-ksbbx,station,IB3 Ràdio,ca,,,,,,,,,,,,,3,es-mtdfp-fm-autonomicas,2026-12-28
+es-kthcb,station,Emissora municipal de Cadaques,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ktk3x,station,Emisora municipal de Arucas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ktt7m,station,Emissora municipal de Torelló,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-kvcv1,station,Ràdio Puig-reig,ca,,,,https://www.radiopuig-reig.net/,,,,,,,,,3,es-station-sites,2026-12-28
+es-kvj3s,station,Emisora municipal de Puebla Alfinden,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-kvy02,station,RAC1,ca,,,,,,,,,,,,,3,es-rac1-frequencies,2026-12-28
+es-kxg2j,station,Emisora municipal de Chauchina,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-kxzec,station,Emisora municipal de Pozoblanco,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-kz72z,station,Emisora municipal de Numancia Sagra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m06kj,station,Emissora municipal de Artés,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m1sjw,station,Emisora municipal de Churriana de la Vega,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m275m,station,Emisora municipal de Fuentenava Jabaga,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m2mm1,station,Emisora municipal de Pontes Gcia Rdguez,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m4mzt,station,Emisora municipal de Olivares,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m564g,station,Emisora municipal de Alcantarilla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m60vf,station,Emissora municipal de Cerdanyola del Vallès,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m65gk,station,Emisora municipal de Lacalahorra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m6yyg,station,Emisora municipal de Epila,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m7k9c,station,Emisora municipal de Antas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m7sfy,station,Emisora municipal de Barlovento,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m86wn,station,Emisora municipal de Pinos Puente,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m8y1p,station,Emisora municipal de Cadalso Vidrios,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-m9nd3,station,Emisora municipal de Tobarra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ma6hc,station,Emisora municipal de Jerez de la Frontera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-maps0,station,Emisora municipal de Cullar Baza,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-meb2q,station,Emisora municipal de Valdemoro,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-meqkk,station,Emisora municipal de Vedra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mfhk5,station,Emisora municipal de Aribe,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mfywj,station,Emisora municipal de Zafarraya,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mg2kf,station,Emissora municipal de Cunit,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mgcm0,station,Emisora municipal de Caldas de Reis,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mgqre,station,Emisora municipal de Isla Cristina,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mhw71,station,Emisora municipal de Isla Mayor,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mmdxh,station,Emisora municipal de Villaviciosa de Odón,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mmf4j,station,Emissora municipal de Aiguamurcia,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-msgy0,station,Emisora municipal de Cazalegas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-msxgg,station,Emisora municipal de Ponferrada,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mt0ks,station,Emisora municipal de Talayuela,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mw2f2,station,Emisora municipal de Puerto Lumbreras,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mwazy,station,Emisora municipal de Almagro,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mx5tc,station,Emisora municipal de Iniesta,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-mxnkr,station,Emisora municipal de Navas Rey,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-myp09,station,Emisora municipal de Paracuellos de Jarama,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-n0777,station,Emissora municipal de Pardines,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-n0bjc,station,Emisora municipal de Ordes,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-n0hv4,station,Emisora municipal de Montehermoso,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-n0kbd,station,Emisora municipal de Pravia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-n1zwt,station,Onda Regional de Murcia,es,,,,,,,,,,,,,3,es-mtdfp-fm-autonomicas,2026-12-28
+es-n3mmm,station,Emisora municipal de Huercal-Overa,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-n3zc3,station,Emissora municipal de El Vendrell,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-n4ya1,station,Emisora municipal de Moralzarzal,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-n63fc,station,Emisora municipal de Camarena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-n6pax,station,Emisora municipal de Milles Polvorosa,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-n7jfr,station,Ràdio Sant Andreu,ca,,,,https://www.radiosantandreu.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-n84fe,station,Emisora municipal de Colunga,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-natm0,station,Radio Aspe,es,,,,https://radioaspe.es/,,,,,,,,,3,es-station-sites,2026-12-28
+es-nbqq6,station,Emisora municipal de Rivas-Vaciamadrid,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-nbsa0,station,Inolvidable FM,es,,,,,,,,,,es,,,2,es-radio-browser,2026-12-29
 es-nccsn,station,Kiss FM,es,,,,,,,,,,,,,3,es-kissfm-emisoras,2026-12-28
+es-nd8vw,station,Emisora municipal de Merindad Montija,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-ne88p,station,Radio Abarán,es,,,,https://radioabaran.com/,,,,,,,,,3,es-station-sites,2026-12-28
 es-ng0h4,station,Mallorca Sunshine Radio,es,,,,https://www.mallorcasunshineradio.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-nj8z3,station,Emisora municipal de Gines,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-njxfr,station,Emisora municipal de Fuente Cantos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-nk12f,station,Ràdio Granollers,ca,,,,https://www.radiogranollers.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-nmr1n,station,Emissora municipal de Sta Margarida Montbu,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-nnj16,station,Ràdio Balaguer,ca,,,,https://radiobalaguer.cat,,,,,,,,,3,es-station-sites,2026-12-28
+es-nnv80,station,Emisora municipal de Paradas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-ns6rk,station,Radio 3,es,,,,,,,,,,,,,3,es-rne-frecuencias,2026-12-28
+es-nsej9,station,Emisora municipal de Honrubia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-nsje3,station,Emisora municipal de Jerez de los Caballeros,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ntjt5,station,Emisora municipal de Suances,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ntr39,station,Emisora municipal de Estremera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-nvw6r,station,Emisora municipal de Villa del Río,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-nvye0,station,Emisora municipal de Cañete Real,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-nycsh,station,U Ràdio,ca,,,,https://uradio.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-nyn0e,station,Emisora municipal de Puerto del Rosario,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-nyst6,station,Emisora municipal de Segura Sierra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-p0qz1,station,Emisora municipal de Somontin,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-p1ddq,station,Emisora municipal de Puebla Infantes,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-p4at8,station,Emisora municipal de Huétor-Tájar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-p4sze,station,Emisora municipal de Benalup,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-p6bcm,station,Emisora municipal de Zahinos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-p6vrh,station,Emisora municipal de Oñati,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-p7na9,station,Emisora municipal de Escucha,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-p91a5,station,Emissora municipal de Marratxí,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pa5g5,station,Emisora municipal de Laxe,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-paj1x,station,esRadio Soria,es,,,,,,,,,,es,,,2,es-radio-browser,2026-12-29
+es-pb3np,station,Emisora municipal de Cuenca,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pbp12,station,Emissora municipal de Sant Just Desvern,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pcq8n,station,Emisora municipal de Alginet,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pcvn0,station,Emisora municipal de Sedaví,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pd5my,station,Emisora municipal de Silleda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pdqcn,station,Emisora municipal de Peligros,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pf8j6,station,Emisora municipal de Cañada Rosal,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pfpnx,station,Emisora municipal de Grado,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pfw09,station,Emisora municipal de Puebla Don Fadrique,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pg5k9,station,Emisora municipal de Berja,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-pgzgb,station,Ràdio Tortosa,ca,,,,https://radiotortosa.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-ph9m2,station,Emisora municipal de Torres de la Alameda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-phmmd,station,Emisora municipal de Paterna de Rivera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pje20,station,Emissora municipal de Mont-roig del Camp,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pjm88,station,Emisora municipal de Gorliz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pk1sc,station,Emisora municipal de Guardia Jaen,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pm52g,station,Emisora municipal de Almonte,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-pmtmz,station,Radio Gorbea,es,,,,https://www.radiogorbea.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-pn0cs,station,Emisora municipal de Abaurrepea,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ppe3s,station,Emisora municipal de Quiroga,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pqjsj,station,Emisora municipal de Erro,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pr07t,station,Emisora municipal de Puebla Brollon,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pr2gv,station,Emissora municipal de Montornès del Vallès,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ptaxt,station,Emissora municipal de Alcanar,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-pthnk,station,Ràdio Palafolls,ca,,,,https://radiopalafolls.cat/,,,,,,,,,3,es-station-sites,2026-12-28
 es-pvrh7,station,Catalunya Informació,ca,,,,,,,,,,,,,3,es-gencat-catradio-centres,2026-12-28
+es-pyan4,station,Emisora municipal de Bolaños de Calatrava,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-pygqn,station,Emisora municipal de Zafra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-q048p,station,Emisora municipal de Mejorada del Campo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-q10rq,station,Emissora municipal de S Hilari Sacalm,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-q1p46,station,Emisora municipal de Mayorga,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-q1tv3,station,Ràdio l'Om,es,,,,https://radiolom.es/,,,,,,,,,3,es-station-sites,2026-12-28
+es-q22ax,station,Emisora municipal de Calamonte,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-q2qpg,station,Emisora municipal de Jayena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-q4e7h,station,Emisora municipal de Cieza,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-q5hqr,station,Emisora municipal de Moaña,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-q8kr2,station,Emisora municipal de Binéfar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-q8tgn,station,Ràdio Mollet,ca,,,,http://www.radiomollet.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-q93g6,station,Emisora municipal de Bargas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-q98as,station,Radio Tomares,es,,,,https://www.radio.tomares.es/,,,,,,,,,3,es-station-sites,2026-12-28
+es-qacq3,station,Ona Mar,es,,,,,,,,,,es,,,2,es-radio-browser,2026-12-29
+es-qafcw,station,Emisora municipal de Fuengirola,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qak09,station,Emisora municipal de Nigrán,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qb880,station,Emisora municipal de Ezcaray,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qbh3t,station,Emissora municipal de Vilafranca del Penedès,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qd6f1,station,Emisora municipal de Labuerda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qdepz,station,Emisora municipal de Benlloch,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qehgj,station,Emisora municipal de Rossell,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qej1x,station,Emisora municipal de Reinosa,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qfwrt,station,Emisora municipal de Tinajo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qh95z,station,Emissora municipal de Morell,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-qjr2v,station,Radio Galega Música,gl,,,,,,,,,,,,,2,es-radiodns-names,2026-12-28
+es-qmv78,station,Emisora municipal de Turrillas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qnqjd,station,Emisora municipal de Villacarrillo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qpbpy,station,Emisora municipal de Fuente del Maestre,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qpxk0,station,Emisora municipal de Camprovin,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qqbj2,station,Emisora municipal de Oleiros,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qrb0w,station,Emisora municipal de Ribera Fresno,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qrph6,station,Emisora municipal de Carpio,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qs935,station,Emisora municipal de Málaga,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qv3gq,station,Emisora municipal de Valsequillo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qw5z9,station,Emissora municipal de Parets del Vallès,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qw8dk,station,Emisora municipal de Alcalá de Guadaira,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qwd6b,station,Emisora municipal de Palas Rei,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qwsnj,station,Emissora municipal de Linyola,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-qwtb7,station,Ràdio La Llagosta,ca,,,,http://www.radiolallagosta.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-qxb0f,station,Emisora municipal de Castejon Puente,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-qygw9,station,Emisora municipal de Fines,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-r08xy,station,Emisora municipal de Parla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-r0wy2,station,Digital Hits FM,ca,,,,http://www.digitalhits.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-r25w5,station,Emissora municipal de Sant Boi de Llobregat,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-r3dwb,station,Emissora municipal de Besalu,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-r3qym,station,Ràdio 4,ca,,,,,,,,,,,,,2,es-radiodns-names,2026-12-28
+es-r4gbd,station,Emisora municipal de San Juan del Puerto,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-r52y6,station,Beautiful FM,es,,,,,,,,,,es,,,2,es-radio-browser,2026-12-29
+es-r53sb,station,Emissora municipal de Premià de Dalt,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-r5a7v,station,Emisora municipal de Trucios,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-r5z8z,station,Emisora municipal de Calasparra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-r63bw,station,Emisora municipal de Sada,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-r6p9f,station,Ràdio Sant Sadurní,ca,,,,https://santsadurni.cat/radio,,,,,,,,,3,es-station-sites,2026-12-28
 es-ra1xn,station,Radio Arlanzón,es,,,,https://burgosnoticias.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-rcb7r,station,Emisora municipal de Elorrio,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-rcfka,station,RPA,es,,,,,,,,,,,,,3,es-mtdfp-fm-autonomicas,2026-12-28
+es-rcpkp,station,Emisora municipal de Sonseca,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-renry,station,Emisora municipal de Cazalla Sierra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-revc7,station,Emisora municipal de Utiel,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rf2bm,station,Emisora municipal de Sta Brigida,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rfrhq,station,Emissora municipal de Sta Maria Cami,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rgdn2,station,Emissora municipal de Porreres,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rh36y,station,Emisora municipal de Arcas Villar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rhfec,station,Emisora municipal de Monforte del Cid,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rhtx9,station,Emisora municipal de Corvera Toranzo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rhyb6,station,Emisora municipal de Aljaraque,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rj94m,station,Emisora municipal de S Martin Valdeigles,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-rjmr6,station,Ràdio Castellar,ca,,,,http://www.castellarvalles.cat/37473/equipament,,,,,,,,,3,es-station-sites,2026-12-28
+es-rjsc8,station,Emissora municipal de Bruc,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-rjtzg,station,Radio Clásica,es,,,,,,,,,,,,,3,es-rne-frecuencias,2026-12-28
+es-rk3c5,station,Emisora municipal de Jumilla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rk53k,station,Emisora municipal de Camponaraya,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rke0x,station,Emisora municipal de Rascafria,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rm8hj,station,Emissora municipal de Camprodon,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rng9g,station,Emissora municipal de Fatarella,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rnnwv,station,Emissora municipal de Tiana,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rnxg9,station,Emissora municipal de Cornellà de Llobregat,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rp4y1,station,Emisora municipal de Chinchilla Mt Aragon,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rqgqq,station,Emisora municipal de Istan,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rqqwq,station,Emisora municipal de Foz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rtszd,station,Emisora municipal de Adeje,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rv5kv,station,Emisora municipal de Baños Molgas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rvfr1,station,Emisora municipal de Dúrcal,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rvz6f,station,Emisora municipal de Villanueva Castillej,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-rwxpn,station,Emissora municipal de Sta M Palautordera,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ry7ya,station,Emisora municipal de Ataun,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ryxwj,station,Emisora municipal de Alcañiz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s06wx,station,Emisora municipal de Arcos de la Frontera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s15yb,station,Emisora municipal de Alburquerque,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s1dqm,station,Emisora municipal de Pobla Llarga,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s4kpf,station,Emisora municipal de Pedro Abad,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s4pyh,station,Emissora municipal de Puigcerdà,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s5ceh,station,Emisora municipal de Aznalcóllar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s65gt,station,Emisora municipal de Camargo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s7hya,station,Emisora municipal de Fabara,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-s7mb1,station,Canal Extremadura,es,,,,,,,,,,,,,3,es-mtdfp-fm-autonomicas,2026-12-28
+es-s8826,station,Emissora municipal de Sta Coloma Queralt,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s8a14,station,Emissora municipal de Hostalets Balenya,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s8a65,station,Emissora municipal de Papiol,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s8qg7,station,Emisora municipal de Vera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s9ajx,station,Emisora municipal de Pego,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-s9rfk,station,Emisora municipal de Güejar Sierra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-s9sjz,station,Canal Terrassa Ràdio,ca,,,,https://canalterrassa.cat/radio/,,,,,,,,,3,es-station-sites,2026-12-28
+es-sam0t,station,Emisora municipal de Valadouro,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-seekg,station,Emissora municipal de Aldea,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-sep0a,station,Emisora municipal de Pajares Adaja,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-serp1,station,LOS40 Dance,es,,,,,,,,,top-40,es,,,2,es-wikipedia-en-madrid,2026-12-29
+es-sezpv,station,Emisora municipal de Soto del Real,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-sf23e,station,Emisora municipal de Arnedo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-sfh62,station,Emisora municipal de Bollullos Condado,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-sgrkz,station,Emisora municipal de San Miguel De Abona,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-shdxc,station,Radio Balear,es,,,,,,,,,,es,,,2,es-radio-browser,2026-12-29
+es-sj5k3,station,Emisora municipal de Cadiz,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-sjcpj,station,Emisora municipal de Almolda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-sk9h8,station,Emisora municipal de Puerto Serrano,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-smrqw,station,Emisora municipal de Castro del Río,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-smxp4,station,Emisora municipal de El Coronil,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-sq3ff,station,Ràdio La Vall,ca,,,,http://www.radiolavall.com,,,,,,,,,3,es-station-sites,2026-12-28
+es-sqfe5,station,Emisora municipal de Espinosa Monteros,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-srh94,station,Emisora municipal de Huete,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-srx78,station,Emisora municipal de Pulianas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ss4gf,station,Emisora municipal de Majadahonda,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ssa02,station,Emisora municipal de Ibi,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ssdyj,station,Emissora municipal de Arboc,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-stx94,station,Emisora municipal de Alhama de Granada,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-svvcj,station,Emisora municipal de Aria,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-svxgs,station,Emisora municipal de Liendo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-svze8,station,Emisora municipal de Cártama,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-synxg,station,Emisora municipal de Arafo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-sys6b,station,Emissora municipal de Tossa de Mar,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-szndn,station,Emisora municipal de San Miguel de Salinas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-t0w70,station,Emisora municipal de Leganés,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-t1p3j,station,Radio María,es,,,,,,,,,,,,,3,es-castillayleon-fm,2026-12-28
+es-t1t7x,station,Emisora municipal de Cajar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-t2322,station,Emisora municipal de Pueblanueva,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-t3tpw,station,Emisora municipal de S Mateo Gallego,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-t4f31,station,Emisora municipal de Béjar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-t4wdp,station,Emisora municipal de Xunqueira Ambia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-t5qwj,station,Hit FM,es,,,,,,,,,,,,,3,es-hitfm-emisoras,2026-12-28
+es-t7bwz,station,Emisora municipal de Venta de Baños,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-t85vt,station,Emisora municipal de Níjar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-t9s05,station,Emisora municipal de Viveros,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-t9yd1,station,Emisora municipal de Guareña,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-tcqx1,station,Altafulla Ràdio,ca,,,,http://www.altafullaradio.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-tcrwx,station,Emissora municipal de Sant Celoni,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tg34e,station,SER+,es,,,,,,,,,talk,es,,,2,es-wikipedia-en-madrid,2026-12-29
+es-tgcf8,station,Emisora municipal de Arroyo S Servan,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tj76h,station,Emissora municipal de Manlleu,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tjj6z,station,Emisora municipal de Teror,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tkj2t,station,Emisora municipal de Socuéllamos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tmqxe,station,Emisora municipal de Miraflores de la Sierra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tnwk6,station,Emisora municipal de Ballobar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tpjp0,station,Emissora municipal de Felanitx,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tptnv,station,Emissora municipal de Agramunt,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tq242,station,Emisora municipal de Nuevo Baztán,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tr4a8,station,Emisora municipal de Vega de San Mateo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tr8k1,station,Emisora municipal de Ceuti,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-trevd,station,Emisora municipal de Bailén,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-trk49,station,Emissora municipal de Vilanova del Camí,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-trq7p,station,Emisora municipal de Alcudia Monteagud,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-try4k,station,Emisora municipal de Grado,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tt0jr,station,Emisora municipal de Gerindote,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ttkmr,station,Emisora municipal de Altea,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tv883,station,Emisora municipal de S Martin Rey Aurelio,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tveyp,station,Emissora municipal de Viladecavalls,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tvq0d,station,Emissora municipal de Montuiri,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tw444,station,Emisora municipal de Consuegra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-txjdq,station,Emisora municipal de Valle,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ty0r7,station,Emisora municipal de Las Rozas de Madrid,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ty7rn,station,Emisora municipal de Lanjaron,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-ty8c7,station,Aragón Radio,es,,,,,,,,,,,,,3,es-mtdfp-fm-autonomicas,2026-12-28
+es-tymdg,station,Emisora municipal de Santiponce,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tz5e7,station,Emisora municipal de Jaraíz de la Vera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-tzvs4,station,Emisora municipal de Benizalon,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-v1etg,station,Emisora municipal de Iznajar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-v1z0d,station,Emisora municipal de S Pedro,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-v21n7,station,Emisora municipal de Sta Cruz Comercio,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-v3ebq,station,Emisora municipal de Guadasuar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-v496z,station,Emisora municipal de Adra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-v4dar,station,Emisora municipal de Arteixo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-v5cd3,station,Emisora municipal de Tías,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-v5qge,station,Emisora municipal de Laujar Andarax,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-v61j0,station,Emisora municipal de Albanchez Magina,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-v70y5,station,Emisora municipal de Cañaveral,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-v8a8t,station,Emisora municipal de Turre,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-v8b6s,station,Emisora municipal de Las Gabias,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vb0cb,station,Emisora municipal de Rute,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vb12m,station,Emisora municipal de Valga,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vb524,station,Emisora municipal de Archidona,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-vc8pz,station,Catalunya Música,ca,,,,,,,,,,,,,3,es-gencat-catradio-centres,2026-12-28
+es-vd0cx,station,Emissora municipal de Vilanova i la Geltrú,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ved48,station,Emisora municipal de Orellana Vieja,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-vegy1,station,Ràdio Voltregà,ca,,,,https://www.radiovoltrega.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-versw,station,Emissora municipal de Torredembarra,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vf23e,station,Emisora municipal de Arbo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vhftq,station,Emisora municipal de Buñol,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vk4q3,station,Emisora municipal de Riba Roja Turia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vk7zh,station,Emisora municipal de Albox,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vkydy,station,Emisora municipal de Bonillo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-vmp12,station,Ràdio Sant Feliu,ca,,,,https://www.radiosantfeliu.cat/,,,,,,,,,3,es-station-sites,2026-12-28
 es-vn48k,station,Radio Ciudad,es,,,,https://www.radiociudadroquetas.es/es/radio-ciudad,,,,,,,,,3,es-station-sites,2026-12-28
+es-vnb49,station,Emissora municipal de Sta Coloma Farners,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vpp3d,station,Emissora municipal de Amposta,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vpymr,station,Emissora municipal de Artà,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vqj37,station,Emisora municipal de Melilla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vqmcq,station,Emisora municipal de Villafranca Cid,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-vsavq,station,Radio Televisión Ceuta,es,,,,https://www.rtvce.es/,,,,,,,,,3,es-station-sites,2026-12-28
+es-vsck8,station,Emisora municipal de Gozon,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vsfha,station,Emisora municipal de Jaén,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vt6j7,station,Emisora municipal de Torre Esteban Hambra,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-vv56g,station,iCat,ca,,,,,,,,,,,,,3,es-gencat-catradio-centres,2026-12-28
+es-vv7y6,station,Emisora municipal de Maracena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vwdcm,station,Emissora municipal de Sant Cugat del Vallès,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vwtpj,station,Emisora municipal de Hermigua,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-vx7th,station,Emisora municipal de Guardia,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-w15mh,station,Emisora municipal de San Lorenzo de El Escorial,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-w16gy,station,Emisora municipal de Cebolla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-w1wgb,station,Emissora municipal de Gelida,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-w2r0r,station,Emisora municipal de Llanos Caudillo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-w2z42,station,Emisora municipal de Ponteareas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-w420t,station,Emisora municipal de S Vicente Raspeig,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-w509c,station,Emisora municipal de Bornos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-w659s,station,Emisora municipal de Alguazas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-w89t4,station,Emissora municipal de Vilamalla,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-w8vd5,station,Emissora municipal de Bellver Cerdanya,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-w9745,station,Emisora municipal de Valverde Virgen,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-waq9m,station,Ràdio Flix,ca,,,,https://radioflix.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-wbwrt,station,Emissora municipal de Sta Barbara,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wd9x4,station,Emisora municipal de Cacin,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-weg1c,station,Emissora municipal de Vallfogona Balaguer,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-wen4x,station,Nova Ràdio Lloret,ca,,,,https://www.novaradiolloret.org/,,,,,,,,,3,es-station-sites,2026-12-28
 es-wfcma,station,Radio Gáldar,es,,,,https://www.galdar.es/radio/,,,,,,,,,3,es-station-sites,2026-12-28
+es-wg4m4,station,Emissora municipal de Batea,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wgac3,station,Emissora municipal de Tivissa,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wggt7,station,Emisora municipal de Padul,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-whqzn,station,Emissora municipal de Roda Bara,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wjtdm,station,Emisora municipal de Santos Humosa,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wkjm4,station,Emisora municipal de Cantillana,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wkzjp,station,Emissora municipal de Tàrrega,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wmw2z,station,Emisora municipal de Chiclana de la Frontera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wrnfx,station,Emissora municipal de L'Ametlla del Vallès,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wsfdv,station,Emissora municipal de Castell-Platja d'Aro,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wv563,station,Emisora municipal de Alcalá del Río,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wv74m,station,Emisora municipal de Reocín,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wvtr7,station,Emisora municipal de S Bartolome Torre,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-ww79w,station,Radio Luz Dalías,es,,,,https://www.radioluzdalias.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-wxfvb,station,Emisora municipal de Boadilla del Monte,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-wzxgt,station,Emisora municipal de Conil de la Frontera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-x04mm,station,Emisora municipal de Almargen,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-x0a69,station,Emisora municipal de Banyeres Mariola,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-x1935,station,Emisora municipal de Castellar Frontera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-x19mb,station,Emisora municipal de Ingenio,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-x1deb,station,Emissora municipal de Arbeca,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-x1w44,station,Emisora municipal de Saucelle,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-x1zyb,station,Emissora municipal de Mollerussa,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-x2rtv,network,Cadena SER,es,,,,,,,,,,,,,2,es-radiodns-names,2026-12-28
+es-x5brm,station,Emisora municipal de Cañiza,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-x5d5q,station,Emisora municipal de Tijarafe,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-x618t,station,Emisora municipal de Bembibre,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-x6rx6,station,Emisora municipal de Barajas Melo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-x7sdw,station,Radio Grazalema,es,,,,https://www.radiograzalema.es/,,,,,,,,,3,es-station-sites,2026-12-28
+es-x9gd6,station,Emisora municipal de Calañas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xadtm,station,Emisora municipal de La Puebla de Almoradiel,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xcd93,station,Emissora municipal de Arbucies,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xd7b2,station,Emisora municipal de Los Realejos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xdb2d,station,Emisora municipal de Luque,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xeggj,station,Emisora municipal de Roa,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xehcm,station,Emisora municipal de Alagón,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-xej1b,station,Ràdio Palamós,ca,,,,https://www.palamoscomunicacio.cat,,,,,,,,,3,es-station-sites,2026-12-28
+es-xfm79,station,Emisora municipal de Castilblanco Arroyos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-xg5zk,station,Ràdio Cabrera,ca,,,,http://www.audiovisualcabrera.net,,,,,,,,,3,es-station-sites,2026-12-28
+es-xhkz6,station,Emisora municipal de Borge,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xhq6n,station,Emisora municipal de Used,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xhr0p,station,Emisora municipal de Almuñécar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-xhvmd,station,Canal Fiesta Radio,es,,,,,,,,,,,,,3,es-canalsur-frecuencias,2026-12-28
 es-xhx2t,station,Ràdio Cambrils,ca,,,,https://www.radiocambrils.cat,,,,,,,,,3,es-station-sites,2026-12-28
+es-xjn18,station,Emisora municipal de Borox,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xjxcv,station,Emisora municipal de Calzadilla Barros,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xkjhf,station,Emisora municipal de Marchena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xkr6t,station,Emisora municipal de Villarrobledo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xnt6f,station,Emisora municipal de Segurilla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-xppwk,station,Capital Radio,es,,,,,,,,,,,,,3,es-capitalradio-escucharnos,2026-12-28
+es-xpvmh,station,Emissora municipal de Les,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xq98p,station,Emisora municipal de Negreira,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xqb04,station,Emisora municipal de Cortegana,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xs7ww,station,Emisora municipal de Calera Chozas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xs9k5,station,Emissora municipal de Castelldefels,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-xtme1,station,Ràdio Falset,ca,,,,http://www.radiofalset.cat,,,,,,,,,3,es-station-sites,2026-12-28
+es-xtx4m,station,Emisora municipal de Torrelodones,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xw4ph,station,Emisora municipal de Melide,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xwywj,station,Emisora municipal de Almassera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xxbgj,station,esRadio,es,,,,,,,,,talk,es,,,2,es-wikipedia-en-madrid,2026-12-29
+es-xxf01,station,Emisora municipal de Corella,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xz6x9,station,Emisora municipal de Alcudia Crespins,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-xzsw0,station,Emisora municipal de Tijola,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-y0jhk,station,Emissora municipal de Banyoles,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-y0n5h,station,Emisora municipal de Órgiva,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-y1nf7,station,Emisora municipal de Lekunberri,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-y2ds7,station,Emisora municipal de Guadarrama,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-y2hvd,station,Emisora municipal de Montealegre Castillo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-y4baz,station,Emisora municipal de Pulpí,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-y4eya,station,Emisora municipal de Marines,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-y4tvj,station,Emisora municipal de Basaburua Mayor,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-y5304,station,Emissora municipal de Sta Eugenia,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-y7qfb,station,Emisora municipal de Cabrerizos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-y87r6,station,Emisora municipal de Serrada,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-y9pa7,station,Emisora municipal de Villarrubia de los Ojos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-yb9wh,station,Emisora municipal de San Fernando,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-ycaf9,station,Rock FM,es,,,,,,,,,,,,,3,es-rockfm-emisoras,2026-12-28
 es-ycfs6,station,Ahora Radio,es,,,,https://www.ahoraradiogelves.es/,,,,,,,,,3,es-station-sites,2026-12-28
+es-yck7k,station,Emisora municipal de Alhama Almeria,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ycnm7,station,Emisora municipal de Fuente Vaqueros,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ydknm,station,Emisora municipal de Posadas,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ydkz5,station,Emissora municipal de Maìanet Selva,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ydnww,station,Emisora municipal de Alcalá del Valle,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ye87j,station,Emisora municipal de Manzanares,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-yer14,station,Emissora municipal de S Vicenì Horts,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-yf8t1,station,Emisora municipal de La Rinconada,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-yfcyg,station,Emisora municipal de Tui,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-yg8mz,station,Emisora municipal de Navalucillos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ygxs7,station,Emisora municipal de Autol,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-yhdnt,station,Emisora municipal de Calp,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-yhx1r,station,Domenys Ràdio,ca,,,,http://www.santjaumedelsdomenys.cat/domenys-radio.aspx,,,,,,,,,3,es-station-sites,2026-12-28
+es-yjqwg,station,Emisora municipal de Narón,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-yjve5,station,Ràdio Sant Fruitós,ca,,,,https://radiosantfruitos.cat/,,,,,,,,,3,es-station-sites,2026-12-28
+es-yk6nj,station,Emisora municipal de Lucainena Torres,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-yntet,station,Emisora municipal de Toro,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-yqpgz,station,Llagostera Ràdio,ca,,,,http://www.llagosteraradio.cat,,,,,,,,,3,es-station-sites,2026-12-28
+es-yr796,station,Emisora municipal de Candelaria,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ysf3e,station,Emissora municipal de la Bisbal d'Empordà,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ysgqd,station,Emisora municipal de Braojos,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-yw6f8,station,Emisora municipal de Mérida,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-yy37f,station,Emisora municipal de L'Eliana,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-yy49f,station,Emisora municipal de Herrera,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-yz2nm,station,Emisora municipal de Espinar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-z00vs,station,Emisora municipal de Huércal de Almería,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-z31pz,station,999 Valencia Radio,es,,,,https://la999.es/,,,,,,,,,3,es-station-sites,2026-12-28
 es-z3swk,station,Radio Andalucía Información,es,,,,,,,,,,,,,3,es-canalsur-frecuencias,2026-12-28
+es-z3yr5,station,Emissora municipal de Torrelles Foix,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-z539j,station,Emisora municipal de Peñarroya-Pueblonuevo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-z74s8,station,Ràdio Rosselló,ca,,,,https://www.rossello.cat/guia/guia/serveis/radio-rossello,,,,,,,,,3,es-station-sites,2026-12-28
 es-z8t2c,station,Radio Popular de Bilbao,es,,,,,,,,,,,,,3,es-radiopopular-frecuencias,2026-12-28
+es-z8vs4,station,Emissora municipal de Inca,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-z9kp7,station,Emisora municipal de Hiriberri Villanueva,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-z9kzg,station,Emisora municipal de Niebla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-z9y7e,station,Emisora municipal de Lalín,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-za7sq,station,Radio Marbella,es,,,,https://rtvmarbella.tv/radio-en-directo/,,,,,,,,,3,es-station-sites,2026-12-28
+es-zakp2,station,Emisora municipal de La Puebla de Cazalla,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-zasx9,station,Emisora municipal de Ogíjares,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-zbpr5,station,Emisora municipal de Villanueva Torre,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-zd0r6,station,Onda Bierzo,es,,,,https://ondabierzo.com/,,,,,,,,,3,es-station-sites,2026-12-28
+es-zdzc2,station,Emissora municipal de L'Hospitalet de Llobregat,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-ze670,station,Emissora municipal de Celra,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-zear5,station,OR Música,es,,,,,,,,,,,,,3,es-orm-frecuencias,2026-12-28
+es-zgnvd,station,Emisora municipal de La Almunia de Doña Godina,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-zgwhn,station,Radio Puerto,es,,,,https://www.radiopuerto.fm/,,,,,,,,,3,es-station-sites,2026-12-28
+es-zkkjv,station,Emisora municipal de Aranjuez,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-znjem,station,Emisora municipal de Aceuchal,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-zpdvp,station,Emisora municipal de Valverde Jucar,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-zqvgj,station,Emisora municipal de Purullena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-zr4mj,station,Emisora municipal de El Álamo,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-zr6qq,station,Emissora municipal de Masdenverge,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-zr9n3,station,Emisora municipal de Benquerencia Serena,es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-zsb8a,station,Emissora municipal de Palma Mallorca,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-zscqa,station,Emissora municipal de Llança,ca,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
+es-zspj1,station,"Emisora municipal de Robledo, el",es,,,,,,,,,,es,,,3,es-mtdfp-fm-licencias,2026-12-29
 es-zt3ee,station,Ràdio Gandesa,ca,,,,http://www.gandesa.cat/radio-gandesa/,,,,,,,,,3,es-station-sites,2026-12-28

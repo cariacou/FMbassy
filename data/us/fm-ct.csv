@@ -21,7 +21,7 @@ us-p3cga,,,,90100,WECS,18298,US-CT,Willimantic,tx,41.68,-72.22,0.43,,,,3,us-fcc-
 us-66d5a,,,,90300,WWPT,72035,US-CT,Westport,tx,41.17,-73.33,0.33,,,,3,us-fcc-lms,2026-12-28
 us-39rrt,,,,90500,WNPR,13627,US-CT,Meriden,tx,41.56,-72.84,18.5,,,,3,us-fcc-lms,2026-12-28
 us-fpbq3,,,,90900,WKGG,767765,US-CT,Bolton,tx,41.80,-72.44,0.24,,,,3,us-fcc-lms,2026-12-28
-us-4n1rc,,,,90900,WCNI,13621,US-CT,New London,tx,41.38,-72.11,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4n1rc,,,,90900,WCNI,13621,US-CT,New London,tx,41.38,-72.11,2,,,,3,us-fcc-lms,2026-12-28
 us-c4p9k,,,,91100,WSHU-FM,58515,US-CT,Fairfield,tx,41.28,-73.19,20,,,,3,us-fcc-lms,2026-12-28
 us-t1x18,,,,91300,WWUH,68986,US-CT,West Hartford,tx,41.77,-72.81,0.44,,,,3,us-fcc-lms,2026-12-28
 us-q0t4f,,,,91500,WGRS,43527,US-CT,Guilford,tx,41.29,-72.66,2.8,,,,3,us-fcc-lms,2026-12-28
@@ -35,7 +35,7 @@ us-579ja,,,,91900,WSLX,62148,US-CT,New Canaan,tx,41.19,-73.50,0.019,,,,3,us-fcc-
 us-7kkfj,,,,91900,WHDD-FM,173310,US-CT,Sharon,tx,41.89,-73.45,0.65,,,,3,us-fcc-lms,2026-12-28
 us-q0t4f,,,,91900,W220CH,90480,US-CT,West Hartford,tx,41.80,-72.80,0.01,,,,3,us-fcc-lms,2026-12-28
 us-7b9yd,,,,92100,W221CQ,15397,US-CT,"Naugatuck, Etc.",tx,41.50,-73.04,0.125,,,,3,us-fcc-lms,2026-12-28
-us-53rkc,,,,92500,WWYZ,74205,US-CT,Waterbury,tx,41.56,-72.84,17,,,,3,us-fcc-lms,2026-12-28
+us-53rkc,1149,A0,,92500,WWYZ,74205,US-CT,Waterbury,tx,41.56,-72.84,17,,,,3,us-fcc-lms,2026-12-29
 us-kgs6g,,,,92900,WDUP-LP,194354,US-CT,New London,tx,41.35,-72.10,0.1,,,,3,us-fcc-lms,2026-12-28
 us-jgq08,,,,93100,W226AG,58602,US-CT,Hamden,tx,41.43,-72.95,0.01,,,,3,us-fcc-lms,2026-12-28
 us-7tmry,,,,93300,WFAR,15393,US-CT,Danbury,tx,41.40,-73.42,0.015,,,,3,us-fcc-lms,2026-12-28
@@ -44,60 +44,60 @@ us-v4s5c,,,,93500,W276DY,200235,US-CT,Stamford,tx,41.05,-73.53,0.15,,,,3,us-fcc-
 us-bt6b2,,,,93700,WZMX,1900,US-CT,Hartford,tx,41.56,-72.84,17,,,,3,us-fcc-lms,2026-12-28
 us-za6pv,,,,94100,W231DJ,156264,US-CT,Danbury,tx,41.37,-73.45,0.099,,,,3,us-fcc-lms,2026-12-28
 us-0xht5,,,,94100,W231CZ,139521,US-CT,Hartford,tx,41.80,-72.80,0.032,,,,3,us-fcc-lms,2026-12-28
-us-xxntp,,,,94300,WYBC-FM,74322,US-CT,New Haven,tx,41.35,-72.97,1.5,,,,3,us-fcc-lms,2026-12-28
+us-xxntp,,,,94300,WYBC-FM,74322,US-CT,New Haven,tx,41.35,-72.97,3,,,,3,us-fcc-lms,2026-12-28
 us-q0pby,,,,94500,WERB,4826,US-CT,Berlin,tx,41.62,-72.75,0.024,,,,3,us-fcc-lms,2026-12-28
 us-93s0h,,,,94500,W233CF,156274,US-CT,Danbury,tx,41.37,-73.45,0.099,,,,3,us-fcc-lms,2026-12-28
 us-ys09z,,,,94500,W233DB,202751,US-CT,Norwich,tx,41.55,-72.08,0.035,,,,3,us-fcc-lms,2026-12-28
 us-jej6x,,,,94700,WMAS-FM,36543,US-CT,Enfield,tx,42.11,-72.61,50,,,,3,us-fcc-lms,2026-12-28
 us-vbavj,,,,94700,W234DS,83375,US-CT,Old Saybrook,tx,41.31,-72.40,0.038,,,,3,us-fcc-lms,2026-12-28
 us-b6yjg,,,,95100,WRKI,15391,US-CT,Brookfield,tx,41.49,-73.43,29.5,,,,3,us-fcc-lms,2026-12-28
-us-h7dfk,,,,95300,W237EO,140073,US-CT,Bloomfield,tx,41.80,-72.80,0.25,,,,3,us-fcc-lms,2026-12-28
+us-h7dfk,,,,95300,W237EO,140073,US-CT,Bloomfield,tx,41.80,-72.80,0.036,,,,3,us-fcc-lms,2026-12-28
 us-4x1e6,,,,95300,W237EL,140714,US-CT,Willimantic,tx,41.68,-72.22,0.005,,,,3,us-fcc-lms,2026-12-28
-us-60nq3,,,,95700,WKSS,53384,US-CT,Hartford-Meriden,tx,41.56,-72.84,3.2,,,,3,us-fcc-lms,2026-12-28
+us-60nq3,17F6,A0,,95700,WKSS,53384,US-CT,Hartford-Meriden,tx,41.56,-72.84,16.5,,,,3,us-fcc-lms,2026-12-29
 us-fqqsb,,,,95900,WICC-FM,14379,US-CT,Southport,tx,41.12,-73.43,3,,,,3,us-fcc-lms,2026-12-28
 us-80d37,,,,96100,W241CA,143515,US-CT,Danbury,tx,41.40,-73.42,0.25,,,,3,us-fcc-lms,2026-12-28
 us-rc8wp,,,,96100,W241CG,140557,US-CT,Southington,tx,41.56,-72.84,0.25,,,,3,us-fcc-lms,2026-12-28
-us-pgm41,,,,96500,WTIC-FM,66465,US-CT,Hartford,tx,41.77,-72.81,5.5,,,,3,us-fcc-lms,2026-12-28
+us-pgm41,,,,96500,WTIC-FM,66465,US-CT,Hartford,tx,41.77,-72.81,20,,,,3,us-fcc-lms,2026-12-28
 us-mws90,,,,96900,WPRF-LP,193314,US-CT,New Britain,tx,41.67,-72.77,0.1,,,,3,us-fcc-lms,2026-12-28
 us-dwvqx,,,,96900,W245DK,202570,US-CT,New Haven,tx,41.42,-72.95,0.215,,,,3,us-fcc-lms,2026-12-28
 us-tr00x,,,,97100,W246CC,82412,US-CT,Bolton,tx,41.80,-72.44,0.1,,,,3,us-fcc-lms,2026-12-28
 us-ntvj8,,,,97100,W246DN,200386,US-CT,Putnam,tx,41.90,-71.90,0.25,,,,3,us-fcc-lms,2026-12-28
-us-b022e,,,,97300,WZBG,37906,US-CT,Litchfield,tx,41.76,-73.05,4,,,,3,us-fcc-lms,2026-12-28
+us-b022e,,,,97300,WZBG,37906,US-CT,Litchfield,tx,41.80,-73.16,3,,,,3,us-fcc-lms,2026-12-28
 us-gpxa4,,,,97300,W247DE,202185,US-CT,Old Saybrook,tx,41.33,-72.39,0.25,,,,3,us-fcc-lms,2026-12-28
 us-hmsbm,,,,97500,W248CZ,201696,US-CT,Kent,tx,41.71,-73.53,0.25,,,,3,us-fcc-lms,2026-12-28
 us-yw1sc,,,,97500,W248CR,139032,US-CT,Windsor,tx,41.85,-72.68,0.25,,,,3,us-fcc-lms,2026-12-28
-us-e6dd2,,,,97700,WCTY,72346,US-CT,Norwich,tx,41.47,-72.10,3,,,,3,us-fcc-lms,2026-12-28
+us-e6dd2,,,,97700,WCTY,72346,US-CT,Norwich,tx,41.47,-72.10,1.9,,,,3,us-fcc-lms,2026-12-28
 us-39rrt,,,,97700,W249CW,147304,US-CT,Torrington,tx,41.84,-73.16,0.01,,,,3,us-fcc-lms,2026-12-28
 us-rj6cn,,,,97700,W249DY,203226,US-CT,Waterbury,tx,41.56,-72.84,0.25,,,,3,us-fcc-lms,2026-12-28
 us-dygar,,,,97900,W250CH,147329,US-CT,New Milford,tx,41.49,-73.43,0.25,,,,3,us-fcc-lms,2026-12-28
-us-zxewj,,,,97900,WUCS,46965,US-CT,Windsor Locks,tx,41.77,-72.68,3.4,,,,3,us-fcc-lms,2026-12-28
+us-zxewj,19BE,A0,,97900,WUCS,46965,US-CT,Windsor Locks,tx,41.77,-72.68,3.4,,,,3,us-fcc-lms,2026-12-29
 us-afhbg,,,,98100,WQAQ,54311,US-CT,Hamden,tx,41.42,-72.91,0.018,,,,3,us-fcc-lms,2026-12-28
-us-rqfxz,,,,98100,WKZE-FM,67776,US-CT,Salisbury,tx,41.98,-73.42,1.8,,,,3,us-fcc-lms,2026-12-28
+us-rqfxz,,,,98100,WKZE-FM,67776,US-CT,Salisbury,tx,41.92,-73.57,1.8,,,,3,us-fcc-lms,2026-12-28
 us-2001c,,,,98300,WDAQ,4822,US-CT,Danbury,tx,41.37,-73.45,1.3,,,,3,us-fcc-lms,2026-12-28
-us-n4jv5,,,,98300,W252AS,43528,US-CT,New Haven,tx,41.30,-72.98,0.038,,,,3,us-fcc-lms,2026-12-28
+us-n4jv5,,,,98300,W252AS,43528,US-CT,New Haven,tx,41.30,-72.97,0.019,,,,3,us-fcc-lms,2026-12-28
 us-67cbw,,,,98300,WILI-FM,66179,US-CT,Willimantic,tx,41.68,-72.22,1.05,,,,3,us-fcc-lms,2026-12-28
 us-4zntf,,,,98500,W253BQ,139930,US-CT,Meriden,tx,41.56,-72.84,0.25,,,,3,us-fcc-lms,2026-12-28
 us-0bhxj,,,,98700,WNLC,25406,US-CT,East Lyme,tx,41.39,-72.07,5.5,,,,3,us-fcc-lms,2026-12-28
-us-0y27m,,,,99100,WPLR,46968,US-CT,New Haven,tx,41.42,-72.95,16,,,,3,us-fcc-lms,2026-12-28
+us-0y27m,,,,99100,WPLR,46968,US-CT,New Haven,tx,41.42,-72.95,15,,,,3,us-fcc-lms,2026-12-28
 us-xme0j,,,,99500,W258AL,139348,US-CT,Clinton,tx,41.57,-73.02,0.2,,,,3,us-fcc-lms,2026-12-28
 us-jzd1b,,,,99500,W258BI,156163,US-CT,New London,tx,41.48,-72.10,0.25,,,,3,us-fcc-lms,2026-12-28
 us-39rrt,,,,99500,W258AC,13611,US-CT,Storrs,tx,41.81,-72.26,0.01,,,,3,us-fcc-lms,2026-12-28
-us-jm6d3,,,,99900,WEZN-FM,48721,US-CT,Bridgeport,tx,41.28,-73.19,20.5,,,,3,us-fcc-lms,2026-12-28
+us-jm6d3,,,,99900,WEZN-FM,48721,US-CT,Bridgeport,tx,41.28,-73.19,27.5,,,,3,us-fcc-lms,2026-12-28
 us-w4zfq,,,,100100,W261BU,92957,US-CT,Talcottville,tx,41.76,-72.70,0.099,,,,3,us-fcc-lms,2026-12-28
-us-v07c4,,,,100500,WRCH,1910,US-CT,New Britain,tx,41.70,-72.83,18.5,,,,3,us-fcc-lms,2026-12-28
+us-v07c4,,,,100500,WRCH,1910,US-CT,New Britain,tx,41.70,-72.83,7.5,,,,3,us-fcc-lms,2026-12-28
 us-qyr7g,,,,100900,W265EB,140333,US-CT,Hartford,tx,41.77,-72.68,0.22,,,,3,us-fcc-lms,2026-12-28
 us-j3zzw,,,,100900,W265DB,139897,US-CT,Milbrook,tx,41.35,-72.97,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6csws,,,,100900,WKNL,48547,US-CT,New London,tx,41.44,-72.14,6,,,,3,us-fcc-lms,2026-12-28
-us-s7cfs,,,,101300,WKCI-FM,11930,US-CT,Hamden,tx,41.42,-72.95,9,,,,3,us-fcc-lms,2026-12-28
+us-s7cfs,1F4C,A0,,101300,WKCI-FM,11930,US-CT,Hamden,tx,41.43,-72.95,12,,,,3,us-fcc-lms,2026-12-29
 us-ne8dk,,,,101700,W269ED,155793,US-CT,Montville,tx,41.65,-72.13,0.25,,,,3,us-fcc-lms,2026-12-28
 us-00cww,,,,101700,W269DE,143539,US-CT,New Britain,tx,41.72,-72.81,0.25,,,,3,us-fcc-lms,2026-12-28
 us-tarsk,,,,101900,W270DL,139339,US-CT,Milford,tx,41.35,-72.97,0.25,,,,3,us-fcc-lms,2026-12-28
 us-q0t4f,,,,101900,W270DZ,79107,US-CT,New London,tx,41.35,-72.11,0.055,,,,3,us-fcc-lms,2026-12-28
-us-39rrt,,,,102100,W273EB,156144,US-CT,Bridgeport,tx,41.28,-73.19,0.25,,,,3,us-fcc-lms,2026-12-28
+us-39rrt,,,,102100,W273EB,156144,US-CT,Bridgeport,tx,41.24,-73.45,0.25,,,,3,us-fcc-lms,2026-12-28
 us-nmygq,,,,102300,W272DO,138034,US-CT,New Haven,tx,41.35,-72.97,0.25,,,,3,us-fcc-lms,2026-12-28
 us-tr8tm,,,,102300,WMOS,60251,US-CT,Stonington,tx,41.41,-71.84,3,,,,3,us-fcc-lms,2026-12-28
 us-129wj,,,,102500,W273DS,202641,US-CT,Meriden,tx,41.70,-72.83,0.25,,,,3,us-fcc-lms,2026-12-28
-us-an4n2,,,,102900,WDRC-FM,7718,US-CT,Hartford,tx,41.56,-72.84,2.3,,,,3,us-fcc-lms,2026-12-28
+us-an4n2,,,,102900,WDRC-FM,7718,US-CT,Hartford,tx,41.56,-72.84,19.54,,,,3,us-fcc-lms,2026-12-28
 us-1dhn1,,,,103100,W276BV,158099,US-CT,Greenwich,tx,41.05,-73.67,0.002,,,,3,us-fcc-lms,2026-12-28
 us-tdy99,,,,103300,W277DP,200726,US-CT,Bridgeport,tx,41.17,-73.22,0.25,,,,3,us-fcc-lms,2026-12-28
 us-xp5a1,,,,103300,W277DT,202640,US-CT,Hartford,tx,41.77,-72.68,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -122,10 +122,10 @@ us-tzk4r,,,,105500,WDBY-FM1,128387,US-CT,Brookfield,tx,41.41,-73.45,1.2,,,,3,us-
 us-t4bpr,,,,105500,WQGN-FM,10455,US-CT,Groton,tx,41.38,-72.07,3,,,,3,us-fcc-lms,2026-12-28
 us-bwxkt,,,,105500,W288DV,201538,US-CT,New Haven,tx,41.35,-72.97,0.125,,,,3,us-fcc-lms,2026-12-28
 us-tdy99,,,,105500,W288DL,24109,US-CT,Stamford,tx,41.12,-73.43,0.01,,,,3,us-fcc-lms,2026-12-28
-us-wccfc,,,,105900,WHCN,72144,US-CT,Hartford,tx,41.56,-72.84,3.1,,,,3,us-fcc-lms,2026-12-28
+us-wccfc,1765,A0,,105900,WHCN,72144,US-CT,Hartford,tx,41.56,-72.84,16,,,,3,us-fcc-lms,2026-12-29
 us-yae0f,,,,106300,W292FI,200742,US-CT,Waterbury,tx,41.52,-73.02,0.25,,,,3,us-fcc-lms,2026-12-28
 us-16fqh,,,,106500,W293AU,143438,US-CT,Derby,tx,41.39,-73.05,0.25,,,,3,us-fcc-lms,2026-12-28
-us-eg89q,,,,106500,WBMW,55404,US-CT,Pawcatuck,tx,41.26,-72.03,12.5,,,,3,us-fcc-lms,2026-12-28
+us-eg89q,,,,106500,WBMW,55404,US-CT,Pawcatuck,tx,41.43,-72.00,12.5,,,,3,us-fcc-lms,2026-12-28
 us-bbb13,,,,106900,WCCC,25072,US-CT,Hartford,tx,41.80,-72.80,23,,,,3,us-fcc-lms,2026-12-28
 us-0rcxe,,,,107100,W296AO,62174,US-CT,New Haven,tx,41.30,-72.93,0.003,,,,3,us-fcc-lms,2026-12-28
 us-yb6dx,,,,107300,W297CP,202762,US-CT,Bridgeport,tx,41.16,-73.16,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -136,4 +136,4 @@ us-hj092,,,,107500,WNHA-LP,194592,US-CT,New Haven,tx,41.32,-72.82,0.018,,,,3,us-
 us-rc3ba,,,,107700,WACC-LP,127007,US-CT,Enfield,tx,41.97,-72.58,0.1,,,,3,us-fcc-lms,2026-12-28
 us-fq0ak,,,,107700,WFCS,9867,US-CT,New Britain,tx,41.69,-72.76,0.036,,,,3,us-fcc-lms,2026-12-28
 us-edm9s,,,,107700,WWRX,58731,US-CT,North Stonington,tx,41.46,-71.93,1.05,,,,3,us-fcc-lms,2026-12-28
-us-6ahvj,,,,107900,WEBE,71389,US-CT,Westport,tx,41.28,-73.19,14.5,,,,3,us-fcc-lms,2026-12-28
+us-6ahvj,,,,107900,WEBE,71389,US-CT,Westport,tx,41.28,-73.19,20.5,,,,3,us-fcc-lms,2026-12-28

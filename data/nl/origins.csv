@@ -1,37 +1,882 @@
 table,station,key,field,src,url,conf,seen
+dab,nl-cgb9w,8349 E3 807C,label,onair-channels,,1,2026-12-29
+dab,nl-cgb9w,8349 E3 812B,label,onair-channels,,1,2026-12-29
 facts,nl-017ph,2,website,own-websites,https://www.bnr.nl/,2,2026-12-28
 facts,nl-0yar1,3,website,own-websites,https://zfmzoetermeer.nl/,3,2026-12-28
 facts,nl-13nna,2,website,own-websites,https://www.skyradio.nl/,2,2026-12-28
+facts,nl-1avxh,3,website,own-websites,https://npo.nl/,3,2026-12-29
+facts,nl-1hb17,3,website,own-websites,https://www.skyradio.nl/,3,2026-12-28
 facts,nl-31m8d,3,website,own-websites,https://omroepzilt.nl/,3,2026-12-28
 facts,nl-3d8xy,3,website,own-websites,https://www.nhnieuws.nl/media/radio,3,2026-12-28
 facts,nl-3fjgw,3,website,own-websites,https://www.rn7.nl/,3,2026-12-28
-facts,nl-4d2k3,2,website,own-websites,https://www.veronica.nl/,2,2026-12-28
+facts,nl-4d2k3,3,website,own-websites,https://www.radioveronica.nl/,3,2026-12-28
 facts,nl-4pf1m,2,website,own-websites,https://www.100p.nl/,2,2026-12-28
 facts,nl-4yxfz,2,website,own-websites,https://www.sublime.nl/,2,2026-12-28
 facts,nl-5ppxm,3,website,own-websites,https://www.regio8.nl/,3,2026-12-28
+facts,nl-5zdnf,3,website,own-websites,https://www.538.nl/,3,2026-12-28
+facts,nl-6rmm0,3,website,own-websites,https://www.538.nl/,3,2026-12-28
 facts,nl-6w3vn,3,website,own-websites,https://studio040.nl/,3,2026-12-28
+facts,nl-74qhj,3,website,own-websites,https://www.radio10.nl/,3,2026-12-28
 facts,nl-7j8zs,2,website,own-websites,https://www.nporadio5.nl/,2,2026-12-28
 facts,nl-7pb9y,2,website,own-websites,https://www.nporadio2.nl/,2,2026-12-28
 facts,nl-84a6b,3,website,own-websites,https://omroepvenlo.nl/radio,3,2026-12-28
+facts,nl-9yeqw,3,website,own-websites,https://npo.nl/campus,3,2026-12-29
 facts,nl-akyzq,2,website,own-websites,https://www.nporadio1.nl/,2,2026-12-28
+facts,nl-aq31q,3,website,own-websites,https://www.radioveronica.nl/,3,2026-12-28
 facts,nl-esg64,2,website,own-websites,https://radiocontinu.nl/,2,2026-12-28
 facts,nl-f07qc,2,website,own-websites,https://kink.nl/,2,2026-12-28
 facts,nl-f6yqj,3,website,own-websites,https://www.omroeplvc.nl/,3,2026-12-28
 facts,nl-f8ajf,3,website,own-websites,https://www.omropfryslan.nl/fy/radio,3,2026-12-28
 facts,nl-ffgaa,2,website,own-websites,https://radionl.fm/,2,2026-12-28
 facts,nl-j58za,3,website,own-websites,https://www.simone.nl/,3,2026-12-28
+facts,nl-kcnqq,3,website,own-websites,https://www.nporadio5.nl/sterrennl,3,2026-12-29
+facts,nl-mjk4v,3,website,own-websites,https://www.radioveronica.nl/,3,2026-12-28
 facts,nl-msp7d,2,website,own-websites,https://www.npo3fm.nl/,2,2026-12-28
 facts,nl-mw3xz,3,website,own-websites,https://1achterhoek.nl/,3,2026-12-28
 facts,nl-r68ke,2,website,own-websites,https://freezfm.nl/,2,2026-12-28
 facts,nl-rh2x0,2,website,own-websites,https://www.twentefm.nl/,2,2026-12-28
 facts,nl-rrwv3,3,website,own-websites,https://www.538.nl/,3,2026-12-28
+facts,nl-sgfvg,3,website,own-websites,https://www.npoblend.nl/soul-jazz,3,2026-12-29
 facts,nl-ted0w,3,website,own-websites,https://haarlem105.nl/,3,2026-12-28
 facts,nl-tqjn7,2,website,own-websites,https://www.npoblend.nl/,2,2026-12-28
 facts,nl-v9mv3,3,website,own-websites,https://www.gld.nl/radio,3,2026-12-28
 facts,nl-w2cb2,3,website,own-websites,https://www.l1.nl/radio,3,2026-12-28
 facts,nl-w635x,3,website,own-websites,https://www.radio10.nl/,3,2026-12-28
+facts,nl-wsrs5,3,website,own-websites,https://www.bnr.nl/businessbeats,3,2026-12-29
 facts,nl-xckhc,2,website,own-websites,https://www.npoklassiek.nl/,2,2026-12-28
 facts,nl-yahs2,2,website,own-websites,https://www.slam.nl/,2,2026-12-28
+fm,nl-017ph,"100100 51.81,5.80 Nijmegen 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"100100 51.81,5.80 Nijmegen 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"100100 51.81,5.80 Nijmegen 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"100100 51.81,5.80 Nijmegen 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"100100 52.01,5.05 IJsselstein 83D1",pi,nl-businessnieuwsholdingbv-radiodns,,3,2026-12-28
+fm,nl-017ph,"100200 52.16,6.43 Lochem 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"100200 52.16,6.43 Lochem 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"100200 52.16,6.43 Lochem 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"100200 52.16,6.43 Lochem 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"101800 52.34,4.89 Amsterdam 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"101800 52.34,4.89 Amsterdam 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"101800 52.34,4.89 Amsterdam 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"101800 52.34,4.89 Amsterdam 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"88600 51.44,5.60 Geldrop-Mierlo 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"88600 51.44,5.60 Geldrop-Mierlo 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"88600 51.44,5.60 Geldrop-Mierlo 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"88600 51.44,5.60 Geldrop-Mierlo 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"89600 52.90,6.40 Midden-Drenthe 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"89600 52.90,6.40 Midden-Drenthe 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"89600 52.90,6.40 Midden-Drenthe 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"89600 52.90,6.40 Midden-Drenthe 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91200 51.67,5.30 Vught 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91200 51.67,5.30 Vught 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91200 51.67,5.30 Vught 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91200 51.67,5.30 Vught 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91300 51.56,5.08 Tilburg 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91300 51.56,5.08 Tilburg 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91300 51.56,5.08 Tilburg 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91300 51.56,5.08 Tilburg 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91300 51.88,4.45 Rotterdam 83D1",pi,nl-businessnieuwsholdingbv-radiodns,,3,2026-12-28
+fm,nl-017ph,"91500 50.83,5.93 Gulpen-Wittem 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91500 50.83,5.93 Gulpen-Wittem 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91500 50.83,5.93 Gulpen-Wittem 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91500 50.83,5.93 Gulpen-Wittem 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"91500 51.34,3.65 Terneuzen 83D1",pi,nl-businessnieuwsholdingbv-radiodns,,3,2026-12-28
+fm,nl-017ph,"91500 51.79,4.64 Dordrecht 83D1",pi,nl-businessnieuwsholdingbv-radiodns,,3,2026-12-28
+fm,nl-017ph,"95300 52.53,6.14 Zwolle 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"95300 52.53,6.14 Zwolle 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"95300 52.53,6.14 Zwolle 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"95300 52.53,6.14 Zwolle 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"95400 51.61,5.08 Tilburg 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"95400 51.61,5.08 Tilburg 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"95400 51.61,5.08 Tilburg 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"95400 51.61,5.08 Tilburg 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"95400 52.79,6.94 Emmen 83D1",pi,nl-businessnieuwsholdingbv-radiodns,,3,2026-12-28
+fm,nl-017ph,"95500 52.91,5.70 De Fryske Marren 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"95500 52.91,5.70 De Fryske Marren 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"95500 52.91,5.70 De Fryske Marren 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"95500 52.91,5.70 De Fryske Marren 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"99800 52.14,4.65 Alphen aan den Rijn 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"99800 52.14,4.65 Alphen aan den Rijn 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"99800 52.14,4.65 Alphen aan den Rijn 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"99800 52.14,4.65 Alphen aan den Rijn 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"99800 52.24,5.16 Hilversum 83D1",pi,nl-businessnieuwsholdingbv-radiodns,,3,2026-12-28
+fm,nl-017ph,"99900 51.99,5.88 Arnhem 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"99900 51.99,5.88 Arnhem 83D1",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"99900 51.99,5.88 Arnhem 83D1",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"99900 51.99,5.88 Arnhem 83D1",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-017ph,"99900 52.08,4.34 Den Haag 83D1",pi,nl-businessnieuwsholdingbv-radiodns,,3,2026-12-28
+fm,nl-017ph,"99900 52.17,5.90 Apeldoorn 83D1",pi,nl-businessnieuwsholdingbv-radiodns,,3,2026-12-28
+fm,nl-017ph,"99900 52.50,4.80 Wormerland 83D1",pi,nl-businessnieuwsholdingbv-radiodns,,3,2026-12-28
+fm,nl-017ph,"99900 52.60,6.46 Hardenberg 83D1",pi,nl-businessnieuwsholdingbv-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100300 51.18,5.98 Roermond 83C8",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-0wre2,"100300 51.18,5.98 Roermond 83C8",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-0wre2,"100300 51.18,5.98 Roermond 83C8",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-0wre2,"100300 51.18,5.98 Roermond 83C8",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-0wre2,"100300 52.50,4.80 Wormerland 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100400 51.22,3.86 Terneuzen 83C8",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100400 51.22,3.86 Terneuzen 83C8",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100400 51.22,3.86 Terneuzen 83C8",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100400 51.22,3.86 Terneuzen 83C8",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100400 51.52,4.46 Roosendaal 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100400 51.78,5.55 Oss 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100400 51.88,4.45 Rotterdam 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100400 51.98,6.25 Bronckhorst 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100400 52.34,4.89 Amsterdam 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100400 52.90,6.40 Midden-Drenthe 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100500 51.81,5.80 Nijmegen 83C8",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100500 51.81,5.80 Nijmegen 83C8",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100500 51.81,5.80 Nijmegen 83C8",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100500 51.81,5.80 Nijmegen 83C8",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100500 52.91,5.06 Hollands Kroon 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100700 51.45,3.56 Vlissingen 83C8",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100700 51.45,3.56 Vlissingen 83C8",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100700 51.45,3.56 Vlissingen 83C8",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100700 51.45,3.56 Vlissingen 83C8",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100700 51.51,3.88 Goes 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100700 51.99,6.57 Oost Gelre 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100700 52.01,5.05 IJsselstein 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100700 52.29,6.78 Hengelo (O) 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"100900 52.24,5.16 Hilversum 83C8",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100900 52.24,5.16 Hilversum 83C8",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100900 52.24,5.16 Hilversum 83C8",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100900 52.24,5.16 Hilversum 83C8",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"100900 52.62,4.77 Alkmaar 83C8",pi,nl-qmusic-radiodns,,3,2026-12-28
+fm,nl-0wre2,"101000 51.67,5.30 Vught 83C8",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"101000 51.67,5.30 Vught 83C8",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"101000 51.67,5.30 Vught 83C8",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-0wre2,"101000 51.67,5.30 Vught 83C8",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-13nna,"101000 52.51,6.09 Zwolle 83C6",lat,geonames,,2,2026-12-29
+fm,nl-13nna,"101000 52.51,6.09 Zwolle 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101000 52.51,6.09 Zwolle 83C6",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-13nna,"101100 51.84,5.82 Nijmegen 83C6",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101100 51.84,5.82 Nijmegen 83C6",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101100 51.84,5.82 Nijmegen 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101100 51.84,5.82 Nijmegen 83C6",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101100 51.84,5.82 Nijmegen 83C6",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101200 51.26,5.71 Weert 83C6",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101200 51.26,5.71 Weert 83C6",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101200 51.26,5.71 Weert 83C6",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101200 51.26,5.71 Weert 83C6",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101200 51.34,3.65 Terneuzen 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101200 52.17,5.90 Apeldoorn 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101200 52.17,5.90 Apeldoorn 83C6",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-13nna,"101200 52.22,6.86 Enschede 83C6",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-13nna,"101200 52.22,6.86 Enschede 83C6",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-13nna,"101200 52.22,6.86 Enschede 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101200 52.22,6.86 Enschede 83C6",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-13nna,"101200 52.24,5.16 Hilversum 83C6",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-13nna,"101200 52.24,5.16 Hilversum 83C6",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-13nna,"101200 52.24,5.16 Hilversum 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101200 52.24,5.16 Hilversum 83C6",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-13nna,"101300 51.52,4.46 Roosendaal 83C6",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101300 51.52,4.46 Roosendaal 83C6",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101300 51.52,4.46 Roosendaal 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101300 51.52,4.46 Roosendaal 83C6",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101300 51.52,4.46 Roosendaal 83C6",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101400 52.16,6.43 Lochem 83C6",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101400 52.16,6.43 Lochem 83C6",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101400 52.16,6.43 Lochem 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101400 52.16,6.43 Lochem 83C6",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101400 52.16,6.43 Lochem 83C6",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101400 52.24,6.17 Deventer 83C6",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-13nna,"101400 52.24,6.17 Deventer 83C6",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-13nna,"101400 52.24,6.17 Deventer 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101400 52.24,6.17 Deventer 83C6",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-13nna,"101400 52.62,4.77 Alkmaar 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101500 51.67,5.30 Vught 83C6",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101500 51.67,5.30 Vught 83C6",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101500 51.67,5.30 Vught 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101500 51.67,5.30 Vught 83C6",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101500 51.67,5.30 Vught 83C6",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-13nna,"101500 51.88,4.45 Rotterdam 83C6",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-13nna,"101500 51.88,4.45 Rotterdam 83C6",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-13nna,"101500 51.88,4.45 Rotterdam 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101500 51.88,4.45 Rotterdam 83C6",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-13nna,"101500 51.99,5.88 Arnhem 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101500 52.01,5.05 IJsselstein 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101600 51.19,5.99 Roermond 83C6",lat,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101600 51.19,5.99 Roermond 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101700 51.59,4.78 Breda 83C6",lat,geonames,,2,2026-12-29
+fm,nl-13nna,"101700 51.59,4.78 Breda 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-13nna,"101900 51.34,3.83 Terneuzen 83C6",lat,geonames,,2,2026-12-29
+fm,nl-13nna,"101900 51.34,3.83 Terneuzen 83C6",pi,nl-talpanetworkradio-radiodns,http://talpa_network_radio.radiodns.metadata.radio/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,nl-13nna,"101900 51.56,5.09 Tilburg 83C6",lat,geonames,,2,2026-12-29
+fm,nl-13nna,"101900 51.56,5.09 Tilburg 83C6",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-21dca,"87700 52.53,5.44 Lelystad 8806",pi,world-fm-receivers,,2,2026-12-29
+fm,nl-3d8xy,"93900 52.91,5.06 Hollands Kroon",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-3d8xy,"93900 52.91,5.06 Hollands Kroon",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-3d8xy,"93900 52.91,5.06 Hollands Kroon",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-3d8xy,"93900 52.91,5.06 Hollands Kroon",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-3vdkc,"87900 51.51,3.88 Goes",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-3vdkc,"87900 51.51,3.88 Goes",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-3vdkc,"87900 51.51,3.88 Goes",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-3vdkc,"87900 51.51,3.88 Goes",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-42pfr,"89300 51.88,4.45 Rotterdam",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-42pfr,"89300 51.88,4.45 Rotterdam",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-42pfr,"89300 51.88,4.45 Rotterdam",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-42pfr,"89300 51.88,4.45 Rotterdam",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"88400 51.52,4.46 Roosendaal 83E1",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"88400 51.52,4.46 Roosendaal 83E1",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"88400 51.52,4.46 Roosendaal 83E1",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-4d2k3,"88400 51.52,4.46 Roosendaal 83E1",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"88400 51.52,4.46 Roosendaal 83E1",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"88800 51.45,3.56 Vlissingen 83E1",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"88800 51.45,3.56 Vlissingen 83E1",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"88800 51.45,3.56 Vlissingen 83E1",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"88800 51.45,3.56 Vlissingen 83E1",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"90100 52.34,4.97 Diemen 83E1",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"90100 52.34,4.97 Diemen 83E1",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"90100 52.34,4.97 Diemen 83E1",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"90100 52.34,4.97 Diemen 83E1",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"90100 52.49,6.14 Zwolle 83E1",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4d2k3,"90100 52.91,5.06 Hollands Kroon 83E1",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4d2k3,"91100 51.56,5.69 Gemert-Bakel 83E1",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"91100 51.56,5.69 Gemert-Bakel 83E1",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"91100 51.56,5.69 Gemert-Bakel 83E1",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"91100 51.56,5.69 Gemert-Bakel 83E1",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"91100 52.24,5.16 Hilversum 83E1",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4d2k3,"91100 52.24,5.16 Hilversum 83E1",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-4d2k3,"93600 51.45,5.53 Eindhoven 83E1",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"93600 51.45,5.53 Eindhoven 83E1",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"93600 51.45,5.53 Eindhoven 83E1",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"93600 51.45,5.53 Eindhoven 83E1",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"93600 51.94,5.96 Lingewaard 83E1",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4d2k3,"93600 52.09,5.11 Utrecht 83E1",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4d2k3,"93600 52.34,4.89 Amsterdam 83E1",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4d2k3,"93600 52.49,6.14 Zwolle 83E1",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4d2k3,"93700 52.29,6.78 Hengelo (O) 83E1",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"93700 52.29,6.78 Hengelo (O) 83E1",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"93700 52.29,6.78 Hengelo (O) 83E1",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"93700 52.29,6.78 Hengelo (O) 83E1",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"93700 53.14,6.76 Midden-Groningen 83E1",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4d2k3,"95200 52.14,4.65 Alphen aan den Rijn 83E1",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"95200 52.14,4.65 Alphen aan den Rijn 83E1",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"95200 52.14,4.65 Alphen aan den Rijn 83E1",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"95200 52.14,4.65 Alphen aan den Rijn 83E1",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"97500 52.14,5.36 Amersfoort 83E1",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"97500 52.14,5.36 Amersfoort 83E1",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"97500 52.14,5.36 Amersfoort 83E1",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"97500 52.14,5.36 Amersfoort 83E1",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"97500 52.71,5.75 Noordoostpolder 83E1",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4d2k3,"99200 51.45,3.56 Vlissingen 83E1",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"99200 51.45,3.56 Vlissingen 83E1",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"99200 51.45,3.56 Vlissingen 83E1",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"99200 51.45,3.56 Vlissingen 83E1",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"99400 51.44,5.60 Geldrop-Mierlo 83E1",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"99400 51.44,5.60 Geldrop-Mierlo 83E1",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"99400 51.44,5.60 Geldrop-Mierlo 83E1",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"99400 51.44,5.60 Geldrop-Mierlo 83E1",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4d2k3,"99400 51.58,4.80 Breda 83E1",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4pf1m,"104400 52.24,5.16 Hilversum 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"104400 52.24,5.16 Hilversum 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"104400 52.24,5.16 Hilversum 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"104400 52.24,5.16 Hilversum 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"104600 51.88,4.45 Rotterdam 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"104600 51.88,4.45 Rotterdam 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"104600 51.88,4.45 Rotterdam 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"104600 51.88,4.45 Rotterdam 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"87800 51.43,4.93 Baarle-Nassau 83D3",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4pf1m,"87800 51.43,4.93 Baarle-Nassau 83D3",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4pf1m,"87800 51.43,4.93 Baarle-Nassau 83D3",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4pf1m,"87800 51.43,4.93 Baarle-Nassau 83D3",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4pf1m,"87800 51.99,5.88 Arnhem 83D3",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4pf1m,"88200 52.17,5.90 Apeldoorn 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"88200 52.17,5.90 Apeldoorn 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"88200 52.17,5.90 Apeldoorn 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"88200 52.17,5.90 Apeldoorn 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"88300 52.91,5.06 Hollands Kroon 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"88300 52.91,5.06 Hollands Kroon 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"88300 52.91,5.06 Hollands Kroon 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"88300 52.91,5.06 Hollands Kroon 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"89000 52.08,4.34 Den Haag 83D3",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4pf1m,"89000 52.08,4.34 Den Haag 83D3",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4pf1m,"89000 52.08,4.34 Den Haag 83D3",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4pf1m,"89000 52.08,4.34 Den Haag 83D3",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4pf1m,"89000 52.16,6.43 Lochem 83D3",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4pf1m,"89500 52.09,5.11 Utrecht 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"89500 52.09,5.11 Utrecht 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"89500 52.09,5.11 Utrecht 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"89500 52.09,5.11 Utrecht 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"89500 52.62,4.77 Alkmaar 83D3",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4pf1m,"89600 52.34,4.89 Amsterdam 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"89600 52.34,4.89 Amsterdam 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"89600 52.34,4.89 Amsterdam 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"89600 52.34,4.89 Amsterdam 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"90000 51.45,3.56 Vlissingen 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"90000 51.45,3.56 Vlissingen 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"90000 51.45,3.56 Vlissingen 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"90000 51.45,3.56 Vlissingen 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"90000 51.61,5.08 Tilburg 83D3",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4pf1m,"90200 51.52,4.46 Roosendaal 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"90200 51.52,4.46 Roosendaal 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"90200 51.52,4.46 Roosendaal 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"90200 51.52,4.46 Roosendaal 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"90500 51.51,3.88 Goes 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"90500 51.51,3.88 Goes 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"90500 51.51,3.88 Goes 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"90500 51.51,3.88 Goes 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"91900 51.36,6.19 Venlo 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"91900 51.36,6.19 Venlo 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"91900 51.36,6.19 Venlo 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"91900 51.36,6.19 Venlo 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"92000 52.45,4.64 Velsen 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"92000 52.45,4.64 Velsen 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"92000 52.45,4.64 Velsen 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"92000 52.45,4.64 Velsen 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"92100 50.88,5.85 Valkenburg aan de Geul 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"92100 50.88,5.85 Valkenburg aan de Geul 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"92100 50.88,5.85 Valkenburg aan de Geul 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"92100 50.88,5.85 Valkenburg aan de Geul 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"93800 52.39,4.67 Haarlem 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"93800 52.39,4.67 Haarlem 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"93800 52.39,4.67 Haarlem 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"93800 52.39,4.67 Haarlem 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"94200 52.90,6.40 Midden-Drenthe 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"94200 52.90,6.40 Midden-Drenthe 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"94200 52.90,6.40 Midden-Drenthe 83D3",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-4pf1m,"94200 52.90,6.40 Midden-Drenthe 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"94200 52.90,6.40 Midden-Drenthe 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"94900 51.44,5.60 Geldrop-Mierlo 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"94900 51.44,5.60 Geldrop-Mierlo 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"94900 51.44,5.60 Geldrop-Mierlo 83D3",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-4pf1m,"94900 51.44,5.60 Geldrop-Mierlo 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"94900 51.44,5.60 Geldrop-Mierlo 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"95000 51.81,5.80 Nijmegen 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"95000 51.81,5.80 Nijmegen 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"95000 51.81,5.80 Nijmegen 83D3",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-4pf1m,"95000 51.81,5.80 Nijmegen 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"95000 51.81,5.80 Nijmegen 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"95000 52.14,5.36 Amersfoort 83D3",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4pf1m,"97600 50.84,5.66 Maastricht 83D3",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4pf1m,"97600 50.84,5.66 Maastricht 83D3",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4pf1m,"97600 50.84,5.66 Maastricht 83D3",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4pf1m,"97600 50.84,5.66 Maastricht 83D3",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-4pf1m,"97600 51.88,4.45 Rotterdam 83D3",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4pf1m,"97600 52.49,6.14 Zwolle 83D3",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4pf1m,"99100 52.22,6.86 Enschede 83D3",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"99100 52.22,6.86 Enschede 83D3",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"99100 52.22,6.86 Enschede 83D3",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"99100 52.22,6.86 Enschede 83D3",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-4pf1m,"99100 52.91,5.70 De Fryske Marren 83D3",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-4pf1m,"99100 53.14,6.76 Midden-Groningen 83D3",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-7pb9y,"104600 52.24,6.44 Hof van Twente 8202",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"104600 52.24,6.44 Hof van Twente 8202",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"104600 52.24,6.44 Hof van Twente 8202",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"104600 52.24,6.44 Hof van Twente 8202",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"107100 52.08,4.88 Woerden 8202",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"107100 52.08,4.88 Woerden 8202",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"107100 52.08,4.88 Woerden 8202",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"107100 52.08,4.88 Woerden 8202",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"107100 52.29,6.86 Dinkelland 8202",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-7pb9y,"88000 52.18,4.48 Oegstgeest 8202",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"88000 52.18,4.48 Oegstgeest 8202",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"88000 52.18,4.48 Oegstgeest 8202",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"88000 52.18,4.48 Oegstgeest 8202",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"88000 52.90,6.40 Midden-Drenthe 8202",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-7pb9y,"88200 51.18,5.98 Roermond 8202",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"88200 51.18,5.98 Roermond 8202",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"88200 51.18,5.98 Roermond 8202",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"88200 51.18,5.98 Roermond 8202",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92300 51.44,5.60 Geldrop-Mierlo 8202",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92300 51.44,5.60 Geldrop-Mierlo 8202",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92300 51.44,5.60 Geldrop-Mierlo 8202",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92300 51.44,5.60 Geldrop-Mierlo 8202",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92300 52.34,4.89 Amsterdam 8202",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-7pb9y,"92600 52.01,5.05 IJsselstein 8202",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92600 52.01,5.05 IJsselstein 8202",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92600 52.01,5.05 IJsselstein 8202",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92600 52.01,5.05 IJsselstein 8202",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92900 51.34,5.54 Heeze-Leende 8202",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92900 51.34,5.54 Heeze-Leende 8202",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92900 51.34,5.54 Heeze-Leende 8202",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92900 51.34,5.54 Heeze-Leende 8202",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"92900 51.54,6.17 Bergen (L) 8202",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-7pb9y,"92900 51.88,4.45 Rotterdam 8202",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-7pb9y,"92900 51.99,5.88 Arnhem 8202",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-7pb9y,"92900 52.91,5.06 Hollands Kroon 8202",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-7pb9y,"94400 51.51,3.88 Goes 8202",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"94400 51.51,3.88 Goes 8202",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"94400 51.51,3.88 Goes 8202",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"94400 51.51,3.88 Goes 8202",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"94400 52.24,6.17 Deventer 8202",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-7pb9y,"97200 50.83,5.93 Gulpen-Wittem 8202",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"97200 50.83,5.93 Gulpen-Wittem 8202",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"97200 50.83,5.93 Gulpen-Wittem 8202",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"97200 50.83,5.93 Gulpen-Wittem 8202",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"97200 51.37,5.25 Bladel 8202",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-7pb9y,"97800 51.22,3.86 Terneuzen 8202",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"97800 51.22,3.86 Terneuzen 8202",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"97800 51.22,3.86 Terneuzen 8202",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-7pb9y,"97800 51.22,3.86 Terneuzen 8202",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-828d4,"90800 52.90,6.40 Midden-Drenthe 8413",pi,world-fm-receivers,,2,2026-12-29
+fm,nl-828d4,"90800 52.90,6.40 Midden-Drenthe 8413",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-akyzq,"104300 53.08,5.79 Leeuwarden 8201",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"104300 53.08,5.79 Leeuwarden 8201",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"104300 53.08,5.79 Leeuwarden 8201",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"104300 53.08,5.79 Leeuwarden 8201",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"104400 51.51,3.88 Goes 8201",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"104400 51.51,3.88 Goes 8201",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"104400 51.51,3.88 Goes 8201",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"104400 51.51,3.88 Goes 8201",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"104800 51.18,5.98 Roermond 8201",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"104800 51.18,5.98 Roermond 8201",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"104800 51.18,5.98 Roermond 8201",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"104800 51.18,5.98 Roermond 8201",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"104800 52.67,6.44 De Wolden 8201",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-akyzq,"105300 50.88,5.85 Valkenburg aan de Geul 8201",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"105300 50.88,5.85 Valkenburg aan de Geul 8201",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"105300 50.88,5.85 Valkenburg aan de Geul 8201",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"105300 50.88,5.85 Valkenburg aan de Geul 8201",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"105300 53.27,5.75 Leeuwarden 8201",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-akyzq,"105500 51.78,4.39 Hoeksche Waard 8201",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"105500 51.78,4.39 Hoeksche Waard 8201",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"105500 51.78,4.39 Hoeksche Waard 8201",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"105500 51.78,4.39 Hoeksche Waard 8201",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"91800 52.90,6.40 Midden-Drenthe 8201",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"91800 52.90,6.40 Midden-Drenthe 8201",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"91800 52.90,6.40 Midden-Drenthe 8201",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"91800 52.90,6.40 Midden-Drenthe 8201",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98400 52.24,6.44 Hof van Twente 8201",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98400 52.24,6.44 Hof van Twente 8201",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98400 52.24,6.44 Hof van Twente 8201",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98400 52.24,6.44 Hof van Twente 8201",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98600 51.88,4.45 Rotterdam 8201",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98600 51.88,4.45 Rotterdam 8201",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98600 51.88,4.45 Rotterdam 8201",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98600 51.88,4.45 Rotterdam 8201",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98600 51.99,5.88 Arnhem 8201",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-akyzq,"98600 52.64,5.10 Hoorn 8201",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-akyzq,"98900 52.01,5.05 IJsselstein 8201",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98900 52.01,5.05 IJsselstein 8201",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98900 52.01,5.05 IJsselstein 8201",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98900 52.01,5.05 IJsselstein 8201",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-akyzq,"98900 52.72,6.47 Hoogeveen 8201",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-b82gd,"88900 51.67,5.30 Vught",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-b82gd,"88900 51.67,5.30 Vught",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-b82gd,"88900 51.67,5.30 Vught",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-b82gd,"88900 51.67,5.30 Vught",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-b82gd,"95500 51.44,5.60 Geldrop-Mierlo",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-b82gd,"95500 51.44,5.60 Geldrop-Mierlo",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-b82gd,"95500 51.44,5.60 Geldrop-Mierlo",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-b82gd,"95500 51.44,5.60 Geldrop-Mierlo",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-b82gd,"97400 51.67,5.30 Vught",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-b82gd,"97400 51.67,5.30 Vught",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-b82gd,"97400 51.67,5.30 Vught",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-b82gd,"97400 51.67,5.30 Vught",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-d2qvh,"89800 52.53,5.44 Lelystad",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-d2qvh,"89800 52.53,5.44 Lelystad",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-d2qvh,"89800 52.53,5.44 Lelystad",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-d2qvh,"89800 52.53,5.44 Lelystad",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"103600 53.32,6.86 Eemsdelta",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-dkr2n,"103600 53.32,6.86 Eemsdelta",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-dkr2n,"103600 53.32,6.86 Eemsdelta",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-dkr2n,"103600 53.32,6.86 Eemsdelta",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-dkr2n,"89800 53.14,7.04 Oldambt",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-dkr2n,"89800 53.14,7.04 Oldambt",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-dkr2n,"89800 53.14,7.04 Oldambt",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-dkr2n,"89800 53.14,7.04 Oldambt",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-dkr2n,"92400 53.14,6.76 Midden-Groningen",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-dkr2n,"92400 53.14,6.76 Midden-Groningen",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-dkr2n,"92400 53.14,6.76 Midden-Groningen",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-dkr2n,"92400 53.14,6.76 Midden-Groningen",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-dkr2n,"92600 52.88,7.06 Westerwolde",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"92600 52.88,7.06 Westerwolde",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"92600 52.88,7.06 Westerwolde",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"92600 52.88,7.06 Westerwolde",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"95400 52.08,6.46 Berkelland",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"95400 52.08,6.46 Berkelland",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"95400 52.08,6.46 Berkelland",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"95400 52.08,6.46 Berkelland",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"98000 52.91,5.70 De Fryske Marren",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"98000 52.91,5.70 De Fryske Marren",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"98000 52.91,5.70 De Fryske Marren",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"98000 52.91,5.70 De Fryske Marren",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"98200 52.90,6.40 Midden-Drenthe",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"98200 52.90,6.40 Midden-Drenthe",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"98200 52.90,6.40 Midden-Drenthe",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-dkr2n,"98200 52.90,6.40 Midden-Drenthe",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-f8ajf,"92200 53.08,5.79 Leeuwarden",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-f8ajf,"92200 53.08,5.79 Leeuwarden",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-f8ajf,"92200 53.08,5.79 Leeuwarden",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-f8ajf,"92200 53.08,5.79 Leeuwarden",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-ffgaa,"104200 52.62,4.77 Alkmaar 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"104200 52.90,6.40 Midden-Drenthe 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"104400 53.20,6.62 Groningen 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"89200 52.49,6.14 Zwolle 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"89900 52.74,6.96 Emmen 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"93300 52.22,6.90 Enschede 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"93500 52.24,6.44 Hof van Twente 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"93500 52.79,6.94 Emmen 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"94100 52.91,5.70 De Fryske Marren 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"94300 53.02,5.67 Sudwest-Fryslan 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"94500 52.93,4.77 Den Helder 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"94900 52.34,4.89 Amsterdam 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"95700 52.70,6.18 Meppel 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"96000 53.11,6.13 Smallingerland 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"96300 53.32,5.98 Noardeast-Fryslan 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"96600 53.19,5.86 Leeuwarden 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"96700 52.99,6.94 Stadskanaal 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"96900 52.99,6.29 Ooststellingwerf 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"96900 52.99,6.29 Ooststellingwerf 8421",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-ffgaa,"96900 53.15,7.03 Oldambt 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"97000 52.72,6.47 Hoogeveen 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"97000 52.72,6.47 Hoogeveen 8421",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-ffgaa,"97100 53.00,6.53 Assen 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"97300 52.95,5.92 Heerenveen 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"98000 52.25,6.76 Hengelo (O) 8421",pi,nl-wikipedia-de,,2,2026-12-28
+fm,nl-ffgaa,"98100 50.83,5.93 Gulpen-Wittem 8421",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-ffgaa,"98100 50.83,5.93 Gulpen-Wittem 8421",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-ffgaa,"98100 50.83,5.93 Gulpen-Wittem 8421",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-ffgaa,"98100 50.83,5.93 Gulpen-Wittem 8421",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-j58za,"101700 51.58,4.80 Breda 83BE",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-j58za,"101700 51.58,4.80 Breda 83BE",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-j58za,"101700 51.58,4.80 Breda 83BE",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-j58za,"101700 51.58,4.80 Breda 83BE",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-j58za,"101700 52.79,6.94 Emmen 83BE",pi,nl-radiodns-names,,2,2026-12-28
+fm,nl-j58za,"87600 52.22,6.90 Enschede 83BE",pi,nl-radiodns-names,,2,2026-12-28
+fm,nl-j58za,"89900 52.24,6.17 Deventer 83BE",pi,nl-radiodns-names,,2,2026-12-28
+fm,nl-j58za,"90000 52.03,5.65 Ede 83BE",pi,nl-radiodns-names,,2,2026-12-28
+fm,nl-j58za,"91300 52.99,6.94 Stadskanaal 83BE",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-j58za,"91300 52.99,6.94 Stadskanaal 83BE",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-j58za,"91300 52.99,6.94 Stadskanaal 83BE",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-j58za,"91300 52.99,6.94 Stadskanaal 83BE",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-j58za,"91300 53.14,6.76 Midden-Groningen 83BE",pi,nl-radiodns-names,,2,2026-12-28
+fm,nl-j58za,"93000 52.69,6.18 Meppel 83BE",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-j58za,"93000 52.69,6.18 Meppel 83BE",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-j58za,"93000 52.69,6.18 Meppel 83BE",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-j58za,"93000 52.69,6.18 Meppel 83BE",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-j58za,"93000 53.14,7.04 Oldambt 83BE",pi,nl-radiodns-names,,2,2026-12-28
+fm,nl-j58za,"93000 53.20,6.62 Groningen 83BE",pi,nl-radiodns-names,,2,2026-12-28
+fm,nl-j58za,"94300 51.97,6.72 Winterswijk 83BE",pi,nl-radiodns-names,,2,2026-12-28
+fm,nl-j58za,"97200 52.49,6.14 Zwolle 83BE",pi,nl-radiodns-names,,2,2026-12-28
+fm,nl-jzceg,"105100 51.42,4.32 Woensdrecht 84BE",pi,world-fm-receivers,,2,2026-12-29
+fm,nl-jzceg,"105100 51.42,4.32 Woensdrecht 84BE",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-msp7d,"103900 50.88,5.85 Valkenburg aan de Geul 8203",erp_kw,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"103900 50.88,5.85 Valkenburg aan de Geul 8203",lat,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"103900 50.88,5.85 Valkenburg aan de Geul 8203",region,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"103900 50.88,5.85 Valkenburg aan de Geul 8203",site,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"88600 52.90,6.40 Midden-Drenthe 8203",erp_kw,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"88600 52.90,6.40 Midden-Drenthe 8203",lat,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"88600 52.90,6.40 Midden-Drenthe 8203",region,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"88600 52.90,6.40 Midden-Drenthe 8203",site,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"89900 53.36,5.21 Terschelling 8203",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-msp7d,"89900 53.36,5.21 Terschelling 8203",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-msp7d,"89900 53.36,5.21 Terschelling 8203",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-msp7d,"89900 53.36,5.21 Terschelling 8203",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-msp7d,"90900 51.18,5.98 Roermond 8203",erp_kw,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"90900 51.18,5.98 Roermond 8203",lat,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"90900 51.18,5.98 Roermond 8203",region,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"90900 51.18,5.98 Roermond 8203",site,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"96200 52.24,6.44 Hof van Twente 8203",erp_kw,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"96200 52.24,6.44 Hof van Twente 8203",lat,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"96200 52.24,6.44 Hof van Twente 8203",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-msp7d,"96200 52.24,6.44 Hof van Twente 8203",region,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"96200 52.24,6.44 Hof van Twente 8203",site,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"96500 51.33,3.50 Sluis 8203",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-msp7d,"96500 51.33,3.50 Sluis 8203",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-msp7d,"96500 51.33,3.50 Sluis 8203",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-msp7d,"96500 51.33,3.50 Sluis 8203",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-msp7d,"96500 51.99,5.88 Arnhem 8203",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-msp7d,"96500 52.14,4.65 Alphen aan den Rijn 8203",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-msp7d,"96500 52.34,4.89 Amsterdam 8203",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-msp7d,"96500 52.64,5.10 Hoorn 8203",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-msp7d,"96800 52.01,5.05 IJsselstein 8203",erp_kw,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"96800 52.01,5.05 IJsselstein 8203",lat,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"96800 52.01,5.05 IJsselstein 8203",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-msp7d,"96800 52.01,5.05 IJsselstein 8203",region,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"96800 52.01,5.05 IJsselstein 8203",site,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"97100 51.88,4.45 Rotterdam 8203",erp_kw,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"97100 51.88,4.45 Rotterdam 8203",lat,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"97100 51.88,4.45 Rotterdam 8203",region,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"97100 51.88,4.45 Rotterdam 8203",site,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"97100 52.91,5.06 Hollands Kroon 8203",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-msp7d,"99800 51.51,3.88 Goes 8203",erp_kw,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"99800 51.51,3.88 Goes 8203",lat,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"99800 51.51,3.88 Goes 8203",region,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-msp7d,"99800 51.51,3.88 Goes 8203",site,nl-wikipedia-nl,,3,2026-12-29
+fm,nl-n7j8t,"93100 52.01,5.05 IJsselstein",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-n7j8t,"93100 52.01,5.05 IJsselstein",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-n7j8t,"93100 52.01,5.05 IJsselstein",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-n7j8t,"93100 52.01,5.05 IJsselstein",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-ph19r,"89400 52.29,6.78 Hengelo (O) 8414",pi,nl-radiodns-names,,2,2026-12-29
+fm,nl-ph19r,"95600 52.24,6.44 Hof van Twente 8414",pi,nl-radiodns-names,,2,2026-12-29
+fm,nl-ph19r,"97900 52.24,6.17 Deventer 8414",pi,nl-radiodns-names,,2,2026-12-29
+fm,nl-ph19r,"99400 52.53,6.14 Zwolle 8414",pi,world-fm-receivers,,2,2026-12-29
+fm,nl-rrwv3,"102100 51.39,6.22 Venlo 83C7",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102100 51.39,6.22 Venlo 83C7",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102100 51.39,6.22 Venlo 83C7",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102100 51.39,6.22 Venlo 83C7",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102100 51.58,4.80 Breda 83C7",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102100 51.58,4.80 Breda 83C7",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102100 51.58,4.80 Breda 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102100 51.58,4.80 Breda 83C7",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102100 51.98,6.25 Bronckhorst 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102100 52.24,5.16 Hilversum 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102200 52.90,6.40 Midden-Drenthe 83C7",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102200 52.90,6.40 Midden-Drenthe 83C7",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102200 52.90,6.40 Midden-Drenthe 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102200 52.90,6.40 Midden-Drenthe 83C7",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102200 52.90,6.40 Midden-Drenthe 83C7",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102300 51.18,5.98 Roermond 83C7",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102300 51.18,5.98 Roermond 83C7",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102300 51.18,5.98 Roermond 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102300 51.18,5.98 Roermond 83C7",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102300 51.18,5.98 Roermond 83C7",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102300 51.53,5.70 Gemert-Bakel 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102300 51.88,4.45 Rotterdam 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102300 52.16,6.43 Lochem 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102300 52.49,6.14 Zwolle 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102300 52.49,6.14 Zwolle 83C7",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-rrwv3,"102300 52.53,5.44 Lelystad 83C7",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102300 52.53,5.44 Lelystad 83C7",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102300 52.53,5.44 Lelystad 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102300 52.53,5.44 Lelystad 83C7",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102300 52.62,4.77 Alkmaar 83C7",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102300 52.62,4.77 Alkmaar 83C7",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102300 52.62,4.77 Alkmaar 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102300 52.62,4.77 Alkmaar 83C7",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102400 51.22,3.86 Terneuzen 83C7",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102400 51.22,3.86 Terneuzen 83C7",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102400 51.22,3.86 Terneuzen 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102400 51.22,3.86 Terneuzen 83C7",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102400 51.22,3.86 Terneuzen 83C7",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102400 51.52,4.46 Roosendaal 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102400 51.99,5.88 Arnhem 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102400 52.08,4.34 Den Haag 83C7",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102400 52.08,4.34 Den Haag 83C7",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102400 52.08,4.34 Den Haag 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102400 52.08,4.34 Den Haag 83C7",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102400 52.34,4.89 Amsterdam 83C7",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102400 52.34,4.89 Amsterdam 83C7",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102400 52.34,4.89 Amsterdam 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102400 52.34,4.89 Amsterdam 83C7",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102400 52.60,6.46 Hardenberg 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102500 51.56,5.08 Tilburg 83C7",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102500 51.56,5.08 Tilburg 83C7",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102500 51.56,5.08 Tilburg 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102500 51.56,5.08 Tilburg 83C7",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102500 51.56,5.08 Tilburg 83C7",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102500 52.09,5.11 Utrecht 83C7",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102500 52.09,5.11 Utrecht 83C7",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102500 52.09,5.11 Utrecht 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102500 52.09,5.11 Utrecht 83C7",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102500 52.91,5.70 De Fryske Marren 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102600 51.81,5.80 Nijmegen 83C7",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102600 51.81,5.80 Nijmegen 83C7",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102600 51.81,5.80 Nijmegen 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102600 51.81,5.80 Nijmegen 83C7",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102600 51.81,5.80 Nijmegen 83C7",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102600 52.29,6.78 Hengelo (O) 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102700 51.88,4.45 Rotterdam 83C7",erp_kw,nl-talpanetworkradio-radiodns,,3,2026-12-29
+fm,nl-rrwv3,"102700 51.88,4.45 Rotterdam 83C7",lat,nl-talpanetworkradio-radiodns,,3,2026-12-29
+fm,nl-rrwv3,"102700 51.88,4.45 Rotterdam 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-29
+fm,nl-rrwv3,"102700 51.88,4.45 Rotterdam 83C7",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-rrwv3,"102700 51.88,4.45 Rotterdam 83C7",region,nl-talpanetworkradio-radiodns,,3,2026-12-29
+fm,nl-rrwv3,"102700 51.88,4.45 Rotterdam 83C7",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-rrwv3,"102700 52.24,6.44 Hof van Twente 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102700 52.79,6.94 Emmen 83C7",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102700 52.79,6.94 Emmen 83C7",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-rrwv3,"102700 52.79,6.94 Emmen 83C7",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-rrwv3,"102700 52.79,6.94 Emmen 83C7",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-t28vm,"93400 51.88,4.45 Rotterdam",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-t28vm,"93400 51.88,4.45 Rotterdam",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-t28vm,"93400 51.88,4.45 Rotterdam",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-t28vm,"93400 51.88,4.45 Rotterdam",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-v9mv3,"103500 52.17,5.90 Apeldoorn",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-v9mv3,"103500 52.17,5.90 Apeldoorn",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-v9mv3,"103500 52.17,5.90 Apeldoorn",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-v9mv3,"103500 52.17,5.90 Apeldoorn",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-v9mv3,"90400 52.08,6.46 Berkelland",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-v9mv3,"90400 52.08,6.46 Berkelland",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-v9mv3,"90400 52.08,6.46 Berkelland",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-v9mv3,"90400 52.08,6.46 Berkelland",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-v9mv3,"99600 51.80,5.27 Zaltbommel",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-v9mv3,"99600 51.80,5.27 Zaltbommel",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-v9mv3,"99600 51.80,5.27 Zaltbommel",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-v9mv3,"99600 51.80,5.27 Zaltbommel",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-vq52y,"106700 52.15,6.41 Lochem 8011",pi,world-fm-receivers,,2,2026-12-29
+fm,nl-w635x,"102800 52.49,6.14 Zwolle 83D2",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"102800 52.49,6.14 Zwolle 83D2",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"102800 52.49,6.14 Zwolle 83D2",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"102800 52.49,6.14 Zwolle 83D2",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103000 52.24,5.16 Hilversum 83D2",erp_kw,nl-talpanetworkradio-radiodns,,3,2026-12-29
+fm,nl-w635x,"103000 52.24,5.16 Hilversum 83D2",lat,nl-talpanetworkradio-radiodns,,3,2026-12-29
+fm,nl-w635x,"103000 52.24,5.16 Hilversum 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-29
+fm,nl-w635x,"103000 52.24,5.16 Hilversum 83D2",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-w635x,"103000 52.24,5.16 Hilversum 83D2",region,nl-talpanetworkradio-radiodns,,3,2026-12-29
+fm,nl-w635x,"103000 52.24,5.16 Hilversum 83D2",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103000 52.51,6.09 Zwolle 83D2",pi,nl-talpanetworkradio-radiodns,http://talpa_network_radio.radiodns.metadata.radio/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,nl-w635x,"103000 53.19,5.80 Leeuwarden 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"103100 51.81,5.59 Oss 83D2",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103100 51.81,5.59 Oss 83D2",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103100 51.81,5.59 Oss 83D2",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103100 51.81,5.59 Oss 83D2",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103100 52.24,6.44 Hof van Twente 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"103100 52.32,6.97 Losser 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"103200 50.84,5.66 Maastricht 83D2",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103200 50.84,5.66 Maastricht 83D2",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103200 50.84,5.66 Maastricht 83D2",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103200 50.84,5.66 Maastricht 83D2",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103200 51.88,4.45 Rotterdam 83D2",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-w635x,"103200 51.88,4.45 Rotterdam 83D2",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-w635x,"103200 51.88,4.45 Rotterdam 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"103200 51.88,4.45 Rotterdam 83D2",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-w635x,"103200 52.64,5.10 Hoorn 83D2",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-w635x,"103200 52.64,5.10 Hoorn 83D2",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-w635x,"103200 52.64,5.10 Hoorn 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"103200 52.64,5.10 Hoorn 83D2",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-w635x,"103200 52.90,6.40 Midden-Drenthe 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"103300 51.30,3.83 Terneuzen 83D2",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103300 51.30,3.83 Terneuzen 83D2",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103300 51.30,3.83 Terneuzen 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"103300 51.30,3.83 Terneuzen 83D2",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103300 51.30,3.83 Terneuzen 83D2",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"103300 52.71,5.75 Emmeloord 83D2",lat,geonames,,2,2026-12-29
+fm,nl-w635x,"103300 52.71,5.75 Emmeloord 83D2",pi,nl-talpanetworkradio-radiodns,http://talpa_network_radio.radiodns.metadata.radio/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,nl-w635x,"103400 53.16,6.76 Hoogezand 83D2",lat,geonames,,2,2026-12-29
+fm,nl-w635x,"103400 53.16,6.76 Hoogezand 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"103500 51.53,4.47 Roosendaal 83D2",lat,geonames,,2,2026-12-29
+fm,nl-w635x,"103500 51.53,4.47 Roosendaal 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"89100 52.96,4.76 Den Helder 83D2",lat,geonames,,2,2026-12-29
+fm,nl-w635x,"89100 52.96,4.76 Den Helder 83D2",pi,nl-talpanetworkradio-radiodns,http://talpa_network_radio.radiodns.metadata.radio/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,nl-w635x,89100 Wieringermeer 83D2,pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"91600 52.34,4.89 Amsterdam 83D2",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"91600 52.34,4.89 Amsterdam 83D2",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"91600 52.34,4.89 Amsterdam 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"91600 52.34,4.89 Amsterdam 83D2",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"91600 52.34,4.89 Amsterdam 83D2",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"94000 52.79,6.94 Emmen 83D2",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"94000 52.79,6.94 Emmen 83D2",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"94000 52.79,6.94 Emmen 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"94000 52.79,6.94 Emmen 83D2",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"94000 52.79,6.94 Emmen 83D2",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"96300 51.61,5.08 Tilburg 83D2",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"96300 51.61,5.08 Tilburg 83D2",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"96300 51.61,5.08 Tilburg 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"96300 51.61,5.08 Tilburg 83D2",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"96300 51.61,5.08 Tilburg 83D2",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"96300 52.62,4.77 Alkmaar 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"96600 51.51,3.88 Goes 83D2",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"96600 51.51,3.88 Goes 83D2",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"96600 51.51,3.88 Goes 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"96600 51.51,3.88 Goes 83D2",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"96600 51.51,3.88 Goes 83D2",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"97100 51.44,3.57 Vlissingen 83D2",lat,geonames,,2,2026-12-29
+fm,nl-w635x,"97100 51.44,3.57 Vlissingen 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"97700 50.88,6.03 Landgraaf 83D2",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"97700 50.88,6.03 Landgraaf 83D2",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"97700 50.88,6.03 Landgraaf 83D2",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"97700 50.88,6.03 Landgraaf 83D2",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-w635x,"97700 51.44,5.60 Geldrop-Mierlo 83D2",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-w635x,"97700 51.44,5.60 Geldrop-Mierlo 83D2",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-w635x,"97700 51.44,5.60 Geldrop-Mierlo 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"97700 51.44,5.60 Geldrop-Mierlo 83D2",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-w635x,"97700 51.99,5.88 Arnhem 83D2",erp_kw,nl-rdi-antennes,,2,2026-12-29
+fm,nl-w635x,"97700 51.99,5.88 Arnhem 83D2",lat,nl-rdi-antennes,,2,2026-12-29
+fm,nl-w635x,"97700 51.99,5.88 Arnhem 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-w635x,"97700 51.99,5.88 Arnhem 83D2",region,nl-rdi-antennes,,2,2026-12-29
+fm,nl-w635x,"97800 51.97,4.95 Lopik 83D2",lat,geonames,,2,2026-12-29
+fm,nl-w635x,"97800 51.97,4.95 Lopik 83D2",pi,nl-talpanetworkradio-radiodns,,3,2026-12-28
+fm,nl-x3ycc,"93300 51.61,5.08 Tilburg",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-x3ycc,"93300 51.61,5.08 Tilburg",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-x3ycc,"93300 51.61,5.08 Tilburg",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-x3ycc,"93300 51.61,5.08 Tilburg",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-x3ycc,"95300 51.75,5.85 Land van Cuijk 83E9",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-x3ycc,"95300 51.75,5.85 Land van Cuijk 83E9",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-x3ycc,"95300 51.75,5.85 Land van Cuijk 83E9",pi,world-fm-receivers,,2,2026-12-29
+fm,nl-x3ycc,"95300 51.75,5.85 Land van Cuijk 83E9",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-x3ycc,"95300 51.75,5.85 Land van Cuijk 83E9",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"101600 52.91,5.06 Hollands Kroon 8204",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"101600 52.91,5.06 Hollands Kroon 8204",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"101600 52.91,5.06 Hollands Kroon 8204",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"101600 52.91,5.06 Hollands Kroon 8204",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"87600 51.52,4.46 Roosendaal 8204",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"87600 51.52,4.46 Roosendaal 8204",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"87600 51.52,4.46 Roosendaal 8204",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"87600 51.52,4.46 Roosendaal 8204",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"91400 52.24,6.44 Hof van Twente 8204",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"91400 52.24,6.44 Hof van Twente 8204",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"91400 52.24,6.44 Hof van Twente 8204",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"91400 52.24,6.44 Hof van Twente 8204",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"92100 51.99,5.88 Arnhem 8204",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"92100 51.99,5.88 Arnhem 8204",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"92100 51.99,5.88 Arnhem 8204",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"92100 51.99,5.88 Arnhem 8204",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94300 50.86,5.78 Valkenburg aan de Geul 8204",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94300 50.86,5.78 Valkenburg aan de Geul 8204",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94300 50.86,5.78 Valkenburg aan de Geul 8204",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94300 50.86,5.78 Valkenburg aan de Geul 8204",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94300 52.01,5.05 IJsselstein 8204",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-xckhc,"94500 51.18,5.98 Roermond 8204",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94500 51.18,5.98 Roermond 8204",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94500 51.18,5.98 Roermond 8204",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94500 51.18,5.98 Roermond 8204",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94500 52.34,4.89 Amsterdam 8204",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-xckhc,"94700 51.88,4.45 Rotterdam 8204",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94700 51.88,4.45 Rotterdam 8204",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94700 51.88,4.45 Rotterdam 8204",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94700 51.88,4.45 Rotterdam 8204",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94700 51.97,5.69 Wageningen 8204",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-xckhc,"94800 51.58,4.80 Breda 8204",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94800 51.58,4.80 Breda 8204",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94800 51.58,4.80 Breda 8204",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94800 51.58,4.80 Breda 8204",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"94800 52.90,6.40 Midden-Drenthe 8204",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-xckhc,"95000 51.51,3.88 Goes 8204",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"95000 51.51,3.88 Goes 8204",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"95000 51.51,3.88 Goes 8204",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"95000 51.51,3.88 Goes 8204",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"98700 50.88,5.85 Valkenburg aan de Geul 8204",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"98700 50.88,5.85 Valkenburg aan de Geul 8204",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"98700 50.88,5.85 Valkenburg aan de Geul 8204",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"98700 50.88,5.85 Valkenburg aan de Geul 8204",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-xckhc,"98700 52.90,6.40 Midden-Drenthe 8204",pi,nl-npo-radiodns,,3,2026-12-28
+fm,nl-yahs2,"103400 52.09,5.11 Utrecht 82A5",erp_kw,nl-rdi-kavels,,3,2026-12-29
+fm,nl-yahs2,"103400 52.09,5.11 Utrecht 82A5",lat,nl-rdi-kavels,,3,2026-12-29
+fm,nl-yahs2,"103400 52.09,5.11 Utrecht 82A5",region,nl-rdi-kavels,,3,2026-12-29
+fm,nl-yahs2,"103400 52.09,5.11 Utrecht 82A5",site,nl-rdi-kavels,,3,2026-12-29
+fm,nl-yahs2,"104200 51.88,4.45 Rotterdam 82A5",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-yahs2,"95400 52.14,5.36 Amersfoort 82A5",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95400 52.14,5.36 Amersfoort 82A5",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95400 52.14,5.36 Amersfoort 82A5",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95400 52.14,5.36 Amersfoort 82A5",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95400 52.62,4.77 Alkmaar 82A5",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-yahs2,"95600 51.99,5.10 Vijfheerenlanden 82A5",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95600 51.99,5.10 Vijfheerenlanden 82A5",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95600 51.99,5.10 Vijfheerenlanden 82A5",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95600 51.99,5.10 Vijfheerenlanden 82A5",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95600 52.08,4.34 Den Haag 82A5",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-yahs2,"95700 51.99,6.52 Oost Gelre 82A5",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95700 51.99,6.52 Oost Gelre 82A5",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95700 51.99,6.52 Oost Gelre 82A5",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95700 51.99,6.52 Oost Gelre 82A5",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95700 52.34,4.89 Amsterdam 82A5",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-yahs2,"95900 51.52,4.46 Roosendaal 82A5",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95900 51.52,4.46 Roosendaal 82A5",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95900 51.52,4.46 Roosendaal 82A5",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95900 51.52,4.46 Roosendaal 82A5",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-yahs2,"95900 52.01,4.71 Gouda 82A5",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-yahs2,"95900 52.14,4.65 Alphen aan den Rijn 82A5",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-yahs2,"95900 52.24,5.16 Hilversum 82A5",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-yahs2,"95900 52.38,5.22 Almere 82A5",pi,nl-radiocorp-radiodns,,3,2026-12-28
+fm,nl-z0q4e,"87600 51.44,5.60 Geldrop-Mierlo",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"87600 51.44,5.60 Geldrop-Mierlo",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"87600 51.44,5.60 Geldrop-Mierlo",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"87600 51.44,5.60 Geldrop-Mierlo",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"91000 51.52,4.46 Roosendaal 831C",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"91000 51.52,4.46 Roosendaal 831C",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"91000 51.52,4.46 Roosendaal 831C",pi,nl-radiodns-names,,2,2026-12-29
+fm,nl-z0q4e,"91000 51.52,4.46 Roosendaal 831C",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"91000 51.52,4.46 Roosendaal 831C",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"91900 51.61,5.08 Tilburg 831C",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"91900 51.61,5.08 Tilburg 831C",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"91900 51.61,5.08 Tilburg 831C",pi,nl-radiodns-names,,2,2026-12-29
+fm,nl-z0q4e,"91900 51.61,5.08 Tilburg 831C",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"91900 51.61,5.08 Tilburg 831C",site,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"95800 51.81,5.59 Oss 831C",erp_kw,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"95800 51.81,5.59 Oss 831C",lat,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"95800 51.81,5.59 Oss 831C",pi,world-fm-receivers,,2,2026-12-29
+fm,nl-z0q4e,"95800 51.81,5.59 Oss 831C",region,nl-rdi-antennes,,3,2026-12-29
+fm,nl-z0q4e,"95800 51.81,5.59 Oss 831C",site,nl-rdi-antennes,,3,2026-12-29
 stations,nl-b82gd,,website,nl-station-sites,,3,2026-12-28
 stations,nl-tancj,,website,nl-station-sites,,3,2026-12-28
 stations,nl-x3ycc,,website,nl-station-sites,,3,2026-12-28

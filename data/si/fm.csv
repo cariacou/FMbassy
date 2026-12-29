@@ -26,12 +26,12 @@ si-3f5qg,9459,E4,,,,,,,,,,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-mwbv9,,,,87600,,,,Goričko,,,,,,,,3,si-rtvslo-fm,2026-12-28
 si-w2g44,,,,87600,,,,Mozirje,town,46.34,14.96,,,,,3,si-rtvslo-fm,2026-12-28
 si-rn6az,,,,87600,,,,Novo mesto,town,45.80,15.17,,,,,3,si-frequency-pages,2026-12-28
-si-w2g44,,,,87700,,,,Jezersko 1,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-w2g44,,,,87700,,,,Jezersko 1,town,46.39,14.51,,,,,3,si-rtvslo-fm,2026-12-29
 si-x2mhw,,,,87700,,,,Ožbalt 2,town,46.59,15.40,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,87800,,,,Cerkno 2,town,46.13,13.98,,,,,3,si-rtvslo-fm,2026-12-28
 si-3c4hq,,,,87800,,,,Kranj,town,46.24,14.36,,,,,3,si-frequency-pages,2026-12-28
 si-x1j47,,,,87800,,,,Kuk,town,46.20,13.94,,,,,3,si-rtvslo-fm,2026-12-28
-si-w2g44,,,,88000,,,,Krim,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-w2g44,,,,88000,,,,Krim,tx,45.93,14.47,,,,,3,si-rtvslo-fm,2026-12-29
 si-w2g44,,,,88000,,,,Strmec,town,46.40,14.77,,,,,3,si-rtvslo-fm,2026-12-28
 si-w2g44,9201,E4,PRVI,88000,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-ep6e5,,,,88100,,,,Kozina,town,45.61,13.94,,,,,3,si-rtvslo-fm,2026-12-28
@@ -77,13 +77,13 @@ si-rn6az,,,,89500,,,,Črnomelj,town,45.57,15.19,,,,,3,si-frequency-pages,2026-12
 si-w2g44,,,,89600,,,,Kozje,town,46.07,15.56,,,,,3,si-rtvslo-fm,2026-12-28
 si-rn6az,,,,89700,,,,Litija,town,46.06,14.82,,,,,3,si-frequency-pages,2026-12-28
 si-fcchp,,,,89800,,,,Jesenice,town,46.43,14.06,,,,,3,si-frequency-pages,2026-12-28
-si-w2g44,,,,89800,,,,Kanin,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-w2g44,,,,89800,,,,Kanin,town,46.34,13.55,,,,,3,si-rtvslo-fm,2026-12-29
 si-rn6az,,,,89800,,,,Ribnica,town,45.74,14.73,,,,,3,si-frequency-pages,2026-12-28
 si-4sa5w,,,,89800,,,,Škofja Loka,town,46.17,14.31,,,,,3,si-frequency-pages,2026-12-28
 si-w2g44,,,,90000,,,,Blejska Dobrava,town,46.40,14.10,,,,,3,si-rtvslo-fm,2026-12-28
 si-w2g44,,,,90000,,,,Grahovo,town,45.77,14.42,,,,,3,si-rtvslo-fm,2026-12-28
 si-w2g44,,,,90000,,,,Idrija 2 Gradišče,town,46.00,14.03,,,,,3,si-rtvslo-fm,2026-12-28
-si-x1j47,,,,90000,,,,Koper-RTV,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-x1j47,,,,90000,,,,Koper-RTV,town,45.55,13.73,,,,,3,si-rtvslo-fm,2026-12-29
 si-w2g44,,,,90000,,,,Plešivec,town,46.41,15.11,,,,,3,si-rtvslo-fm,2026-12-28
 si-w2g44,,,,90000,,,,Tržič-Kovor,town,46.35,14.28,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,9202,E4,VAL 202,90000,,,,received at Koper,town,45.55,13.73,,,,,2,ne-dab-fm-monitor,2026-12-25
@@ -94,7 +94,7 @@ si-rn6az,,,,90100,,,,Vrtojba,town,45.91,13.63,,,,,3,si-frequency-pages,2026-12-2
 si-rn6az,,,,90100,,,,Šempeter pri Gorici,town,45.93,13.64,,,,,3,si-frequency-pages,2026-12-28
 si-11jrv,941F,E4,HIT,90200,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-rn6az,,,,90300,,,,Sežana,town,45.71,13.87,,,,,3,si-frequency-pages,2026-12-28
-si-x2mhw,,,,90400,,,,Boč,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-x2mhw,,,,90400,,,,Boč,tx,46.28,15.60,,,,,3,si-rtvslo-fm,2026-12-29
 si-rn6az,,,,90500,,,,Koper,town,45.55,13.73,,,,,3,si-frequency-pages,2026-12-28
 si-rn6az,,,,90600,,,,Grosuplje,town,45.96,14.66,,,,,3,si-frequency-pages,2026-12-28
 si-rn6az,,,,90600,,,,Nova Gorica,town,45.96,13.65,,,,,3,si-frequency-pages,2026-12-28
@@ -105,7 +105,7 @@ si-w2g44,,,,90800,,,,Idrija 1,town,46.00,14.03,,,,,3,si-rtvslo-fm,2026-12-28
 si-w2g44,,,,90800,,,,Izola,town,45.54,13.66,,,,,3,si-rtvslo-fm,2026-12-28
 si-w2g44,,,,90800,,,,Kuk,town,46.20,13.94,,,,,3,si-rtvslo-fm,2026-12-28
 si-w2g44,,,,90900,,,,Osilnica,town,45.53,14.70,,,,,3,si-rtvslo-fm,2026-12-28
-si-w2g44,,,,90900,,,,Trdinov vrh,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-w2g44,,,,90900,,,,Trdinov vrh,tx,45.76,15.32,,,,,3,si-rtvslo-fm,2026-12-29
 si-w2g44,,,,90900,,,,Zahomce,town,46.22,14.96,,,,,3,si-rtvslo-fm,2026-12-28
 si-w2g44,9201,E4,PRVI,90900,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-fcchp,,,,91000,,,,Tinjan,town,45.56,13.84,,,,,3,si-frequency-pages,2026-12-28
@@ -117,17 +117,17 @@ si-fcchp,,,,91200,,,,Planina - Ajdovščina,town,45.89,13.91,,,,,3,si-frequency-
 si-rn6az,,,,91200,,,,Podbrdo,town,46.21,13.96,,,,,3,si-frequency-pages,2026-12-28
 si-fcchp,,,,91200,,,,Tolmin,town,46.18,13.73,,,,,3,si-frequency-pages,2026-12-28
 si-w2g44,,,,91500,,,,Hotedršica,town,45.93,14.14,,,,,3,si-rtvslo-fm,2026-12-28
-si-w2g44,,,,91500,,,,Mežakla,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-w2g44,,,,91500,,,,Mežakla,town,46.43,14.00,,,,,3,si-rtvslo-fm,2026-12-29
 si-w2g44,,,,91500,,,,Podljubelj 3,town,46.41,14.28,,,,,3,si-rtvslo-fm,2026-12-28
 si-wpgwq,,,,91500,,,,Rob,town,45.85,14.57,,,,,3,si-rtvslo-fm,2026-12-28
-si-x1j47,,,,91600,,,,Kanin,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-x1j47,,,,91600,,,,Kanin,town,46.34,13.55,,,,,3,si-rtvslo-fm,2026-12-29
 si-fhd0z,,,,91700,,,,Koper,town,45.55,13.73,,,,,3,si-frequency-pages,2026-12-28
 si-w2g44,,,,91800,,,,Krvavec,town,46.04,13.71,,,,,3,si-rtvslo-fm,2026-12-28
 si-fcchp,,,,91800,,,,Murska Sobota,town,46.66,16.17,,,,,3,si-frequency-pages,2026-12-28
 si-w2g44,9201,E4,PRVI,91800,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
-si-w2g44,,,,92000,,,,Beli Križ,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-w2g44,,,,92000,,,,Beli Križ,town,45.51,13.59,,,,,3,si-rtvslo-fm,2026-12-29
 si-eqrz0,,,,92100,,,,Jesenice,town,46.43,14.06,,,,,3,si-frequency-pages,2026-12-28
-si-w2g44,,,,92200,,,,Koper-RTV,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-w2g44,,,,92200,,,,Koper-RTV,town,45.55,13.73,,,,,3,si-rtvslo-fm,2026-12-29
 si-x1j47,,,,92200,,,,Trenta 1,town,46.38,13.75,,,,,3,si-rtvslo-fm,2026-12-28
 si-w2g44,9201,E4,PRVI,92200,,,,received at Koper,town,45.55,13.73,,,,,2,ne-dab-fm-monitor,2026-12-25
 si-ep6e5,,,,92300,,,,Ajdovščina,town,45.89,13.91,,,,,3,si-rtvslo-fm,2026-12-28
@@ -141,11 +141,11 @@ si-x1j47,,,,92400,,,,Šmarata,town,45.69,14.46,,,,,3,si-rtvslo-fm,2026-12-28
 si-wpgwq,,,,92500,,,,Bovec,town,46.34,13.55,,,,,3,si-rtvslo-fm,2026-12-28
 si-vh901,,,,92600,,,,Koper,town,45.55,13.73,,,,,3,si-frequency-pages,2026-12-28
 si-x1j47,,,,92600,,,,Kočevje,town,45.64,14.86,,,,,3,si-rtvslo-fm,2026-12-28
-si-fcchp,,,,92600,,,,Vogel - Bohinj,,,,,,,,3,si-frequency-pages,2026-12-28
+si-fcchp,,,,92600,,,,Vogel - Bohinj,tx,46.24,13.81,,,,,3,si-frequency-pages,2026-12-29
 si-3f5qg,9459,E4,RA 1 80,92600,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-23
 si-w2g44,,,,92700,,,,Bizeljsko,town,46.01,15.69,,,,,3,si-rtvslo-fm,2026-12-28
 si-mwbv9,,,,92700,,,,Lendava - Dolnji Lakoš,town,46.55,16.43,,,,,3,si-rtvslo-fm,2026-12-28
-si-w2g44,,,,92700,,,,Trstelj,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-w2g44,,,,92700,,,,Trstelj,tx,45.86,13.70,,,,,3,si-rtvslo-fm,2026-12-29
 si-w2g44,,,,92900,,,,Nanos,town,45.82,14.02,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,93100,,,,Luče 1,town,46.35,14.75,,,,,3,si-rtvslo-fm,2026-12-28
 si-x2mhw,,,,93100,,,,Pohorje,town,46.32,15.99,,,,,3,si-rtvslo-fm,2026-12-28
@@ -157,27 +157,28 @@ si-wpgwq,,,,93400,,,,Krško,town,45.96,15.49,,,,,3,si-rtvslo-fm,2026-12-28
 si-rn6az,9357,E4,RADIO 1,93400,,,,received at Koper,town,45.55,13.73,,,,,2,ne-dab-fm-monitor,2026-12-25
 si-x1j47,,,,93500,,,,Anhovo,town,46.06,13.62,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,93500,,,,Grahovo,town,45.77,14.42,,,,,3,si-rtvslo-fm,2026-12-28
-si-x1j47,,,,93500,,,,Krim,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-x1j47,,,,93500,,,,Krim,tx,45.93,14.47,,,,,3,si-rtvslo-fm,2026-12-29
 si-rn6az,,,,93500,,,,Ribnica na Pohorju,town,46.53,15.27,,,,,3,si-frequency-pages,2026-12-28
 si-x1j47,9202,E4,VAL 202,93500,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-rn6az,,,,93700,,,,Okolica Kočevja,,,,,,,,3,si-frequency-pages,2026-12-28
-si-w2g44,,,,93700,,,,Vogel,,,,,,,,3,si-rtvslo-fm,2026-12-28
-si-rfd8j,,,,93800,,,,Kanin,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-w2g44,,,,93700,,,,Vogel,tx,46.24,13.81,,,,,3,si-rtvslo-fm,2026-12-29
+si-rfd8j,,,,93800,,,,Kanin,town,46.34,13.55,,,,,3,si-rtvslo-fm,2026-12-29
 si-eqrz0,,,,93800,,,,Ljubljana,town,46.05,14.51,,,,,3,si-frequency-pages,2026-12-28
 si-x2mhw,,,,93800,,,,Trbonje,town,46.60,15.11,,,,,3,si-rtvslo-fm,2026-12-28
 si-rn6az,,,,93900,,,,Ajdovščina,town,45.89,13.91,,,,,3,si-frequency-pages,2026-12-28
 si-x1j47,,,,94000,,,,Stari trg,town,46.50,15.07,,,,,3,si-rtvslo-fm,2026-12-28
-si-x1j47,,,,94100,,,,Beli Križ,,,,,,,,3,si-rtvslo-fm,2026-12-28
-si-w2g44,,,,94100,,,,Kum,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-x1j47,,,,94100,,,,Beli Križ,town,45.51,13.59,,,,,3,si-rtvslo-fm,2026-12-29
+si-w2g44,,,,94100,,,,Kum,tx,46.10,15.08,,,,,3,si-rtvslo-fm,2026-12-29
 si-w2g44,9201,E4,PRVI,94100,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-x1j47,,,,94300,,,,Loški Potok,town,45.70,14.58,,,,,3,si-rtvslo-fm,2026-12-28
-si-x1j47,,,,94300,,,,Trstelj,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-x1j47,,,,94300,,,,Trstelj,tx,45.86,13.70,,,,,3,si-rtvslo-fm,2026-12-29
 si-rn6az,,,,94400,,,,Bled,town,46.37,14.12,,,,,3,si-frequency-pages,2026-12-28
 si-wpgwq,,,,94400,,,,Ilirska Bistrica,town,45.57,14.25,,,,,3,si-rtvslo-fm,2026-12-28
 si-rn6az,,,,94400,,,,Jesenice,town,46.43,14.06,,,,,3,si-frequency-pages,2026-12-28
 si-rn6az,,,,94400,,,,Radovljica,town,46.34,14.18,,,,,3,si-frequency-pages,2026-12-28
 si-am8pt,,,,94600,,,,Murska Sobota,town,46.66,16.17,,,,,3,si-frequency-pages,2026-12-28
 si-wpgwq,,,,94600,,,,Tinjan,town,45.56,13.84,,,,,3,si-rtvslo-fm,2026-12-28
+si-0xwb2,,,,94600,,,,Trdinov vrh,tx,45.76,15.32,,,,,3,si-frequency-pages,2026-12-29
 si-wpgwq,933A,E4,RADIO SI,94600,,,,received at Koper,town,45.55,13.73,,,,,2,ne-dab-fm-monitor,2026-12-25
 si-rfd8j,,,,94700,,,,Idrija 2 Gradišče,town,46.00,14.03,,,,,3,si-rtvslo-fm,2026-12-28
 si-w2g44,,,,94700,,,,Kranjska Gora,town,46.46,13.78,,,,,3,si-rtvslo-fm,2026-12-28
@@ -191,11 +192,11 @@ si-rn6az,,,,94900,,,,Kozina,town,45.61,13.94,,,,,3,si-frequency-pages,2026-12-28
 si-w2g44,,,,94900,,,,Kozina,town,45.61,13.94,,,,,3,si-rtvslo-fm,2026-12-28
 si-p0yzd,,,,94900,,,,Ljubljana,town,46.05,14.51,,,,,3,si-frequency-pages,2026-12-28
 si-p0yzd,9449,E4,VESELJAK,94900,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
-si-fcchp,,,,95100,,,,Beli Križ,,,,,,,,3,si-frequency-pages,2026-12-28
+si-fcchp,,,,95100,,,,Beli Križ,town,45.51,13.59,,,,,3,si-frequency-pages,2026-12-29
 si-eqrz0,,,,95100,,,,Tržič,town,46.36,14.31,,,,,3,si-frequency-pages,2026-12-28
 si-x1j47,,,,95200,,,,Žužemberk,town,45.83,14.93,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,95300,,,,Nanos,town,45.82,14.02,,,,,3,si-rtvslo-fm,2026-12-28
-si-x1j47,,,,95300,,,,PC Jesenice,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-x1j47,,,,95300,,,,PC Jesenice,town,46.43,14.06,,,,,3,si-rtvslo-fm,2026-12-29
 si-x1j47,9202,E4,VAL 202,95300,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-p0yzd,,,,95500,,,,Celje,town,46.23,15.26,,,,,3,si-frequency-pages,2026-12-28
 si-p0yzd,,,,95500,,,,Novo mesto,town,45.80,15.17,,,,,3,si-frequency-pages,2026-12-28
@@ -206,7 +207,7 @@ si-x1j47,,,,95700,,,,Lokve,town,45.60,15.17,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,95700,,,,Podbrdo,town,46.21,13.96,,,,,3,si-rtvslo-fm,2026-12-28
 si-fcchp,,,,95700,,,,Ravne - Koroška,town,46.41,15.06,,,,,3,si-frequency-pages,2026-12-28
 si-w2g44,,,,95700,,,,Trenta 2,town,46.38,13.75,,,,,3,si-rtvslo-fm,2026-12-28
-si-wpgwq,,,,95700,,,,Vogel,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-wpgwq,,,,95700,,,,Vogel,tx,46.24,13.81,,,,,3,si-rtvslo-fm,2026-12-29
 si-w2g44,,,,95800,,,,Kočevje,town,45.64,14.86,,,,,3,si-rtvslo-fm,2026-12-28
 si-rn6az,,,,95800,,,,Logatec,town,45.92,14.23,,,,,3,si-frequency-pages,2026-12-28
 si-p0yzd,,,,95900,,,,Brežice,town,45.91,15.59,,,,,3,si-frequency-pages,2026-12-28
@@ -214,18 +215,18 @@ si-fcchp,,,,95900,,,,Nova Gorica,town,45.96,13.65,,,,,3,si-frequency-pages,2026-
 si-fcchp,,,,95900,,,,Črnomelj,town,45.57,15.19,,,,,3,si-frequency-pages,2026-12-28
 si-w2g44,,,,96000,,,,Fara,town,45.76,14.50,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,96000,,,,Strmec,town,46.40,14.77,,,,,3,si-rtvslo-fm,2026-12-28
-si-rfd8j,,,,96100,,,,Beli Križ,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-rfd8j,,,,96100,,,,Beli Križ,town,45.51,13.59,,,,,3,si-rtvslo-fm,2026-12-29
 si-x1j47,,,,96200,,,,Bizeljsko,town,46.01,15.69,,,,,3,si-rtvslo-fm,2026-12-28
 si-rfd8j,,,,96200,,,,Mozirje,town,46.34,14.96,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,96300,,,,Ajdovščina,town,45.89,13.91,,,,,3,si-rtvslo-fm,2026-12-28
-si-x1j47,,,,96300,,,,Jezersko 1,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-x1j47,,,,96300,,,,Jezersko 1,town,46.39,14.51,,,,,3,si-rtvslo-fm,2026-12-29
 si-x1j47,,,,96300,,,,Kozina,town,45.61,13.94,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,96300,,,,Košana,,,,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,96300,,,,Ortnek,town,45.78,14.68,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,96300,,,,Osilnica,town,45.53,14.70,,,,,3,si-rtvslo-fm,2026-12-28
 si-4sa5w,,,,96300,,,,Škofja Loka,town,46.17,14.31,,,,,3,si-frequency-pages,2026-12-28
 si-rfd8j,,,,96400,,,,Kuk,town,46.20,13.94,,,,,3,si-rtvslo-fm,2026-12-28
-si-rfd8j,,,,96500,,,,Krim,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-rfd8j,,,,96500,,,,Krim,tx,45.93,14.47,,,,,3,si-rtvslo-fm,2026-12-29
 si-fcchp,,,,96500,,,,Radlje ob Dravi,town,46.62,15.22,,,,,3,si-frequency-pages,2026-12-28
 si-rfd8j,,,,96500,,,,Črnomelj,town,45.57,15.19,,,,,3,si-rtvslo-fm,2026-12-28
 si-rfd8j,9203,E4,ARS,96500,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
@@ -233,7 +234,7 @@ si-ep6e5,,,,96600,,,,Izola,town,45.54,13.66,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,96700,,,,Kranjska Gora,town,46.46,13.78,,,,,3,si-rtvslo-fm,2026-12-28
 si-p0yzd,,,,96700,,,,Sevnica,town,46.01,15.32,,,,,3,si-frequency-pages,2026-12-28
 si-x1j47,,,,96700,,,,Soča,town,46.33,13.69,,,,,3,si-rtvslo-fm,2026-12-28
-si-wpgwq,,,,96700,,,,Trstelj,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-wpgwq,,,,96700,,,,Trstelj,tx,45.86,13.70,,,,,3,si-rtvslo-fm,2026-12-29
 si-x1j47,,,,96900,,,,Pohorje,town,46.32,15.99,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,96900,,,,Tržič 2,town,46.36,14.31,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,96900,,,,Zahomce,town,46.22,14.96,,,,,3,si-rtvslo-fm,2026-12-28
@@ -242,12 +243,12 @@ si-rn6az,,,,97300,,,,Koper,town,45.55,13.73,,,,,3,si-frequency-pages,2026-12-28
 si-x1j47,,,,97300,,,,Slovenska vas,town,45.96,15.09,,,,,3,si-rtvslo-fm,2026-12-28
 si-rn6az,,,,97400,,,,Slovenske Konjice,town,46.34,15.42,,,,,3,si-frequency-pages,2026-12-28
 si-x1j47,,,,97600,,,,Breginj,town,46.26,13.43,,,,,3,si-rtvslo-fm,2026-12-28
-si-x1j47,,,,97600,,,,Ljubljana-Center,,,,,,,,3,si-rtvslo-fm,2026-12-28
-si-x1j47,,,,97600,,,,Trdinov vrh,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-x1j47,,,,97600,,,,Ljubljana-Center,town,46.05,14.51,,,,,3,si-rtvslo-fm,2026-12-29
+si-x1j47,,,,97600,,,,Trdinov vrh,tx,45.76,15.32,,,,,3,si-rtvslo-fm,2026-12-29
 si-x1j47,,,,97600,,,,Trenta 2,town,46.38,13.75,,,,,3,si-rtvslo-fm,2026-12-28
-si-x1j47,,,,97600,,,,Vogel,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-x1j47,,,,97600,,,,Vogel,tx,46.24,13.81,,,,,3,si-rtvslo-fm,2026-12-29
 si-x1j47,9202,E4,VAL 202,97600,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
-si-ra5b7,,,,97700,,,,Beli Križ,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-ra5b7,,,,97700,,,,Beli Križ,town,45.51,13.59,,,,,3,si-rtvslo-fm,2026-12-29
 si-3c4hq,,,,97700,,,,Celje,town,46.23,15.26,,,,,3,si-frequency-pages,2026-12-28
 si-2ewhd,,,,97800,,,,,,,,,,,,3,si-frequency-pages,2026-12-28
 si-fcchp,,,,98000,,,,Idrija,town,46.00,14.03,,,,,3,si-frequency-pages,2026-12-28
@@ -282,7 +283,7 @@ si-08b7x,9415,E4,CITY,99500,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab
 si-x1j47,,,,99700,,,,Hotedršica,town,45.93,14.14,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,99800,,,,Podgrad,town,45.52,14.15,,,,,3,si-rtvslo-fm,2026-12-28
 si-x1j47,,,,99800,,,,Vreme,town,45.65,14.05,,,,,3,si-rtvslo-fm,2026-12-28
-si-x1j47,,,,99900,,,,Kum,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-x1j47,,,,99900,,,,Kum,tx,46.10,15.08,,,,,3,si-rtvslo-fm,2026-12-29
 si-x1j47,9202,E4,VAL 202,99900,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-w2g44,,,,100100,,,,Peč,town,45.97,14.70,,,,,3,si-rtvslo-fm,2026-12-28
 si-rn6az,,,,100100,,,,Piran,town,45.53,13.57,,,,,3,si-frequency-pages,2026-12-28
@@ -295,11 +296,11 @@ si-wpgwq,,,,100400,,,,Blejska Dobrava,town,46.40,14.10,,,,,3,si-rtvslo-fm,2026-1
 si-rn6az,,,,100400,,,,Cerknica,town,45.80,14.36,,,,,3,si-frequency-pages,2026-12-28
 si-ep6e5,,,,100600,,,,Kuk,town,46.20,13.94,,,,,3,si-rtvslo-fm,2026-12-28
 si-wpgwq,,,,100600,,,,Laško 2,town,46.15,15.24,,,,,3,si-rtvslo-fm,2026-12-28
-si-rfd8j,,,,100600,,,,Trdinov vrh,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-rfd8j,,,,100600,,,,Trdinov vrh,tx,45.76,15.32,,,,,3,si-rtvslo-fm,2026-12-29
 si-rfd8j,9203,E4,ARS,100600,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-w2g44,,,,100700,,,,Tržič 2,town,46.36,14.31,,,,,3,si-rtvslo-fm,2026-12-28
 si-rn6az,,,,100800,,,,Izola,town,45.54,13.66,,,,,3,si-frequency-pages,2026-12-28
-si-wpgwq,,,,100800,,,,Ljubljana-Šance,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-wpgwq,,,,100800,,,,Ljubljana-Šance,town,46.05,14.51,,,,,3,si-rtvslo-fm,2026-12-29
 si-wpgwq,,,,100800,,,,Trbovlje 3 Klek,town,46.15,15.05,,,,,3,si-rtvslo-fm,2026-12-28
 si-wpgwq,933A,E4,RADIO SI,100800,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-2ewhd,,,,101000,,,,,,,,,,,,3,si-frequency-pages,2026-12-28
@@ -316,14 +317,14 @@ si-3c4hq,9438,E4,BEST LJ,101600,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne
 si-rn6az,,,,101700,,,,Sežana,town,45.71,13.87,,,,,3,si-frequency-pages,2026-12-28
 si-rn6az,,,,101700,,,,Tomaj,town,45.76,13.85,,,,,3,si-frequency-pages,2026-12-28
 si-rn6az,,,,101800,,,,Postojna,town,45.77,14.22,,,,,3,si-frequency-pages,2026-12-28
-si-wpgwq,,,,102000,,,,Beli Križ,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-wpgwq,,,,102000,,,,Beli Križ,town,45.51,13.59,,,,,3,si-rtvslo-fm,2026-12-29
 si-rfd8j,,,,102000,,,,Krvavec,town,46.04,13.71,,,,,3,si-rtvslo-fm,2026-12-28
 si-rfd8j,9203,E4,ARS,102000,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
-si-ep6e5,,,,102100,,,,Kanin,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-ep6e5,,,,102100,,,,Kanin,town,46.34,13.55,,,,,3,si-rtvslo-fm,2026-12-29
 si-rn6az,,,,102100,,,,Lendava,town,46.56,16.45,,,,,3,si-frequency-pages,2026-12-28
 si-rn6az,,,,102100,,,,Ljutomer,town,46.52,16.20,,,,,3,si-frequency-pages,2026-12-28
 si-rn6az,,,,102100,,,,Murska Sobota,town,46.66,16.17,,,,,3,si-frequency-pages,2026-12-28
-si-rfd8j,,,,102200,,,,Trstelj,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-rfd8j,,,,102200,,,,Trstelj,tx,45.86,13.70,,,,,3,si-rtvslo-fm,2026-12-29
 si-fcchp,,,,102300,,,,Kranjska Gora,town,46.46,13.78,,,,,3,si-frequency-pages,2026-12-28
 si-w2g44,,,,102300,,,,Žužemberk,town,45.83,14.93,,,,,3,si-rtvslo-fm,2026-12-28
 si-fcchp,,,,102400,,,,Ilirska Bistrica,town,45.57,14.25,,,,,3,si-frequency-pages,2026-12-28
@@ -346,23 +347,23 @@ si-am8pt,,,,103300,,,,Murska Sobota,town,46.66,16.17,,,,,3,si-frequency-pages,20
 si-ra5b7,,,,103600,,,,Tinjan,town,45.56,13.84,,,,,3,si-rtvslo-fm,2026-12-28
 si-ra5b7,9411,E4,CAPODIST,103600,,,,received at Koper,town,45.55,13.73,,,,,2,ne-dab-fm-monitor,2026-12-25
 si-gk010,932E,E4,PRIM.VAL,103700,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
-si-rfd8j,,,,103900,,,,Kum,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-rfd8j,,,,103900,,,,Kum,tx,46.10,15.08,,,,,3,si-rtvslo-fm,2026-12-29
 si-wpgwq,,,,103900,,,,Ožbalt 2,town,46.59,15.40,,,,,3,si-rtvslo-fm,2026-12-28
 si-rfd8j,9203,E4,ARS,103900,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-x1j47,,,,104000,,,,Peč,town,45.97,14.70,,,,,3,si-rtvslo-fm,2026-12-28
 si-2ewhd,,,,104100,,,,,,,,,,,,3,si-frequency-pages,2026-12-28
 si-ep6e5,,,,104100,,,,Golo Brdo,town,46.11,14.42,,,,,3,si-rtvslo-fm,2026-12-28
-si-ep6e5,,,,104100,,,,Koper-RTV,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-ep6e5,,,,104100,,,,Koper-RTV,town,45.55,13.73,,,,,3,si-rtvslo-fm,2026-12-29
 si-ep6e5,,,,104100,,,,Lokve,town,45.60,15.17,,,,,3,si-rtvslo-fm,2026-12-28
 si-wpgwq,,,,104100,,,,Paka,town,46.40,15.28,,,,,3,si-rtvslo-fm,2026-12-28
 si-2cfrb,9316,E4,ROCK,104100,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-ep6e5,9421,E4,RADIO KP,104100,,,,received at Koper,town,45.55,13.73,,,,,2,ne-dab-fm-monitor,2026-12-25
 si-fcchp,,,,104200,,,,Ribnica,town,45.74,14.73,,,,,3,si-frequency-pages,2026-12-28
-si-ep6e5,,,,104300,,,,Beli Križ,,,,,,,,3,si-rtvslo-fm,2026-12-28
+si-ep6e5,,,,104300,,,,Beli Križ,town,45.51,13.59,,,,,3,si-rtvslo-fm,2026-12-29
 si-fcchp,,,,104500,,,,ARO Krvavec,,,,,,,,3,si-frequency-pages,2026-12-28
 si-fcchp,,,,104500,,,,Bovec,town,46.34,13.55,,,,,3,si-frequency-pages,2026-12-28
 si-fcchp,,,,104500,,,,Maribor,town,46.56,15.65,,,,,3,si-frequency-pages,2026-12-28
-si-fcchp,,,,104500,,,,Trstelj,,,,,,,,3,si-frequency-pages,2026-12-28
+si-fcchp,,,,104500,,,,Trstelj,tx,45.86,13.70,,,,,3,si-frequency-pages,2026-12-29
 si-fcchp,932F,E4,OGNJISCE,104500,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-fcchp,,,,104800,,,,Ljubljana - Šance,town,46.05,14.51,,,,,3,si-frequency-pages,2026-12-28
 si-vh901,,,,104800,,,,Maribor,town,46.56,15.65,,,,,3,si-frequency-pages,2026-12-28
@@ -380,7 +381,7 @@ si-am8pt,,,,105700,,,,Murska Sobota,town,46.66,16.17,,,,,3,si-frequency-pages,20
 si-rfd8j,,,,105700,,,,Nanos,town,45.82,14.02,,,,,3,si-rtvslo-fm,2026-12-28
 si-fcchp,,,,105900,,,,Kobarid,town,46.25,13.58,,,,,3,si-frequency-pages,2026-12-28
 si-fcchp,,,,105900,,,,Koper,town,45.55,13.73,,,,,3,si-frequency-pages,2026-12-28
-si-fcchp,,,,105900,,,,Kum,,,,,,,,3,si-frequency-pages,2026-12-28
+si-fcchp,,,,105900,,,,Kum,tx,46.10,15.08,,,,,3,si-frequency-pages,2026-12-29
 si-fcchp,932F,E4,OGNJISCE,105900,,,,received at Koper,town,45.55,13.73,,,,,2,ne-dab-fm-monitor,2026-12-25
 si-fcchp,932F,E4,OGNJISCE,105900,,,,received at Vrhnika,town,45.96,14.29,,,,,2,ne-dab-fm-monitor,2026-12-28
 si-fcchp,,,,106000,,,,Gornja Radgona,town,46.67,15.99,,,,,3,si-frequency-pages,2026-12-28
@@ -401,7 +402,7 @@ si-rn6az,,,,107100,,,,Nova Gorica,town,45.96,13.65,,,,,3,si-frequency-pages,2026
 si-wpgwq,,,,107100,,,,Trbonje,town,46.60,15.11,,,,,3,si-rtvslo-fm,2026-12-28
 si-rn6az,,,,107100,,,,Vrtojba,town,45.91,13.63,,,,,3,si-frequency-pages,2026-12-28
 si-rn6az,,,,107100,,,,Šempeter pri Gorici,town,45.93,13.64,,,,,3,si-frequency-pages,2026-12-28
-si-fcchp,,,,107300,,,,Boč,,,,,,,,3,si-frequency-pages,2026-12-28
+si-fcchp,,,,107300,,,,Boč,tx,46.28,15.60,,,,,3,si-frequency-pages,2026-12-29
 si-fcchp,,,,107300,,,,Krško,town,45.96,15.49,,,,,3,si-frequency-pages,2026-12-28
 si-ep6e5,,,,107600,,,,Tinjan,town,45.56,13.84,,,,,3,si-rtvslo-fm,2026-12-28
 si-wpgwq,,,,107600,,,,Žužemberk,town,45.83,14.93,,,,,3,si-rtvslo-fm,2026-12-28

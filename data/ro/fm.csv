@@ -1,4 +1,5 @@
 station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+ro-s3y0m,EE00,E1,,,,,,,,,,,,,,2,world-fm-receivers,2026-12-29
 ro-jhnr2,,,,87600,,,,Craiova,town,44.32,23.80,,,,,3,ro-cna-radio,2026-12-28
 ro-w8hzw,,,,87600,,,,Hârlău,town,47.43,26.90,,,,,3,ro-cna-radio,2026-12-28
 ro-hec89,,,,87600,,,,Miercurea Ciuc,town,46.35,25.80,,,,,3,ro-cna-radio,2026-12-28
@@ -38,10 +39,10 @@ ro-b0z6n,,,,88100,,,,Alba Iulia,town,46.07,23.58,,,,,3,ro-cna-radio,2026-12-28
 ro-jhnr2,,,,88100,,,,Alexandria,town,43.98,25.33,,,,,3,ro-cna-radio,2026-12-28
 ro-k0vv2,,,,88100,,,,Mediaș,town,46.17,24.35,,,,,3,ro-cna-radio,2026-12-28
 ro-2gnqh,,,,88100,,,,Miercurea Ciuc,town,46.35,25.80,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,88100,,,,Parâng - Petroșani,town,45.42,23.37,,,,,3,ro-cna-srr,2026-12-28
 ro-w8hzw,,,,88100,,,,Piatra Neamț,town,46.92,26.33,,,,,3,ro-cna-radio,2026-12-28
 ro-ft7wk,,,,88100,,,,Târgoviște,town,44.93,25.46,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,88100,,,,Zalău,town,47.20,23.05,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,EE00,E1,,88100,,,,Parâng - Petroșani,town,45.42,23.37,,,,,3,ro-cna-srr,2026-12-29
+ro-s3y0m,EE00,E1,,88100,,,,Zalău,town,47.20,23.05,,,,,3,ro-cna-srr,2026-12-29
 ro-v0bdf,,,,88200,,,,Bistrița,town,47.13,24.50,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,88200,,,,Botoșani,town,47.75,26.67,,,,,3,ro-cna-radio,2026-12-28
 ro-p1q6r,,,,88200,,,,Făgăraș,town,45.85,24.97,,,,,3,ro-cna-radio,2026-12-28
@@ -130,13 +131,13 @@ ro-g5j8b,,,,89400,,,,Giurgiu,town,43.89,25.96,,,,,3,ro-cna-radio,2026-12-28
 ro-s3y0m,,,,89400,,,,Negrești-Oaș,town,47.87,23.43,,,,,3,ro-cna-srr,2026-12-28
 ro-0b5cv,,,,89400,,,,Sibiu,town,45.80,24.15,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,89400,,,,Târgu Ocna,town,46.28,26.61,,,,,3,ro-cna-radio,2026-12-28
-ro-axxes,,,,89500,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-28
 ro-w95tc,,,,89500,,,,Cerbu - Novaci,town,45.18,23.67,,,,,3,ro-cna-srr,2026-12-28
 ro-s3y0m,,,,89500,,,,Călărași,town,44.21,27.31,,,,,3,ro-cna-srr,2026-12-28
 ro-5d6fy,,,,89500,,,,Sighișoara,town,46.22,24.79,,,,,3,ro-cna-radio,2026-12-28
 ro-sjejf,,,,89500,,,,Săcele,town,45.62,25.71,,,,,3,ro-cna-radio,2026-12-28
 ro-3nexm,,,,89500,,,,Toplița,town,46.92,25.35,,,,,3,ro-cna-radio,2026-12-28
 ro-zqdgv,,,,89500,,,,Tulcea,town,45.18,28.81,,,,,3,ro-cna-radio,2026-12-28
+ro-axxes,E019,E1,,89500,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-29
 ro-k7tht,,,,89600,,,,Alba Iulia,town,46.07,23.58,,,,,3,ro-cna-radio,2026-12-28
 ro-7ebfn,,,,89600,,,,Bacău,town,46.57,26.91,,,,,3,ro-cna-radio,2026-12-28
 ro-rxvhf,,,,89600,,,,Oradea,town,47.05,21.92,,,,,3,ro-cna-radio,2026-12-28
@@ -153,10 +154,10 @@ ro-v0bdf,,,,89800,,,,Cluj-Napoca,town,46.77,23.60,,,,,3,ro-cna-radio,2026-12-28
 ro-vnz3n,,,,89800,,,,Cluj-Napoca,town,46.77,23.60,,,,,3,ro-cna-radio,2026-12-28
 ro-w8hzw,,,,89800,,,,Cluj-Napoca,town,46.77,23.60,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,89800,,,,Câmpulung,town,45.27,25.05,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,89800,,,,Făget,town,45.85,22.18,,,,,3,ro-cna-srr,2026-12-28
 ro-eeh45,,,,89800,,,,Hațeg,town,45.62,22.95,,,,,3,ro-cna-radio,2026-12-28
 ro-hspzr,,,,89800,,,,Piatra Neamț,town,46.92,26.33,,,,,3,ro-cna-radio,2026-12-28
-ro-k7mg0,,,,89800,,,,Târgoviște,town,44.93,25.46,,,,,3,ro-cna-radio,2026-12-28
+ro-k7mg0,E089,E1,,89800,,,,Târgoviște,town,44.93,25.46,,,,,3,ro-cna-radio,2026-12-29
+ro-s3y0m,EE00,E1,,89800,,,,Făget,town,45.85,22.18,,,,,3,ro-cna-srr,2026-12-29
 ro-b0z6n,,,,89900,,,,Brașov,town,45.65,25.61,,,,,3,ro-cna-radio,2026-12-28
 ro-b0z6n,,,,89900,,,,Medgidia,town,44.25,28.28,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,89900,,,,Onești,town,46.25,26.75,,,,,3,ro-cna-radio,2026-12-28
@@ -212,12 +213,12 @@ ro-8tse8,,,,90600,,,,Topolog,town,44.88,28.37,,,,,3,ro-cna-radio,2026-12-28
 ro-s3y0m,,,,90700,,,,Pitești,town,44.85,24.87,,,,,3,ro-cna-srr,2026-12-28
 ro-t7khr,,,,90700,,,,Turnu Măgurele,town,43.75,24.87,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,90700,,,,Târgu Mureș,town,46.54,24.56,,,,,3,ro-cna-radio,2026-12-28
-ro-vnz3n,,,,90800,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-28
 ro-n56w2,,,,90800,,,,Eforie,town,44.04,28.65,,,,,3,ro-cna-srr,2026-12-28
 ro-d5b5m,,,,90800,,,,Rarău,,,,,,,,3,ro-cna-srr,2026-12-28
 ro-cqr9e,,,,90800,,,,Timișoara,town,45.75,21.23,,,,,3,ro-cna-radio,2026-12-28
 ro-w8hzw,,,,90800,,,,Târgu Bujor,town,45.87,27.90,,,,,3,ro-cna-radio,2026-12-28
 ro-51x3z,,,,90800,,,,Zalău,town,47.20,23.05,,,,,3,ro-cna-radio,2026-12-28
+ro-vnz3n,E210,E1,MAGIC FM,90800,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-29
 ro-4kaqh,,,,90900,,,,Curtea de Argeș,town,45.13,24.67,,,,,3,ro-cna-radio,2026-12-28
 ro-x3jh0,,,,90900,,,,Făgăraș,town,45.85,24.97,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,90900,,,,Mahmudia,town,45.08,29.08,,,,,3,ro-cna-radio,2026-12-28
@@ -241,7 +242,6 @@ ro-w8hzw,,,,91100,,,,Iași,town,47.17,27.60,,,,,3,ro-cna-radio,2026-12-28
 ro-s3y0m,,,,91100,,,,Oltenița,town,44.08,26.63,,,,,3,ro-cna-srr,2026-12-28
 ro-d9x59,,,,91100,,,,Onești,town,46.25,26.75,,,,,3,ro-cna-radio,2026-12-28
 ro-kee0j,,,,91100,,,,Sibiu,town,45.80,24.15,,,,,3,ro-cna-radio,2026-12-28
-ro-4kaqh,,,,91200,,,,Alba Iulia,town,46.07,23.58,,,,,3,ro-cna-radio,2026-12-28
 ro-w8hzw,,,,91200,,,,Alexandria,town,43.98,25.33,,,,,3,ro-cna-radio,2026-12-28
 ro-w95tc,,,,91200,,,,Bechet - Dăbuleni,town,43.80,24.08,,,,,3,ro-cna-srr,2026-12-28
 ro-vnz3n,,,,91200,,,,Brașov,town,45.65,25.61,,,,,3,ro-cna-radio,2026-12-28
@@ -254,6 +254,7 @@ ro-w8hzw,,,,91200,,,,Pitești,town,44.85,24.87,,,,,3,ro-cna-radio,2026-12-28
 ro-vnz3n,,,,91200,,,,Târgu Jiu,town,45.05,23.28,,,,,3,ro-cna-radio,2026-12-28
 ro-v0bdf,,,,91200,,,,Vaslui,town,46.63,27.73,,,,,3,ro-cna-radio,2026-12-28
 ro-s3y0m,,,,91200,,,,Văratec,,,,,,,,3,ro-cna-srr,2026-12-28
+ro-4kaqh,E0D8,E1,,91200,,,,Alba Iulia,town,46.07,23.58,,,,,3,ro-cna-radio,2026-12-29
 ro-w8hzw,,,,91300,,,,Buzău,town,45.15,26.83,,,,,3,ro-cna-radio,2026-12-28
 ro-zqdgv,,,,91300,,,,Giurgiu,town,43.89,25.96,,,,,3,ro-cna-radio,2026-12-28
 ro-t7khr,,,,91300,,,,Timișoara,town,45.75,21.23,,,,,3,ro-cna-radio,2026-12-28
@@ -283,11 +284,11 @@ ro-w8hzw,,,,91800,,,,Sibiu,town,45.80,24.15,,,,,3,ro-cna-radio,2026-12-28
 ro-pn5vy,,,,91800,,,,Târgu Jiu,town,45.05,23.28,,,,,3,ro-cna-radio,2026-12-28
 ro-rpqxx,,,,91800,,,,Urziceni,town,44.72,26.63,,,,,3,ro-cna-radio,2026-12-28
 ro-zqdgv,,,,91900,,,,Alba Iulia,town,46.07,23.58,,,,,3,ro-cna-radio,2026-12-28
-ro-fwm1x,,,,91900,,,,Brașov,town,45.65,25.61,,,,,3,ro-cna-radio,2026-12-28
 ro-w8hzw,,,,91900,,,,Iași,town,47.17,27.60,,,,,3,ro-cna-radio,2026-12-28
 ro-w8hzw,,,,91900,,,,Lugoj,town,45.69,21.90,,,,,3,ro-cna-radio,2026-12-28
 ro-web7a,,,,91900,,,,Moldova Nouă - Pojejena,town,44.77,21.58,,,,,3,ro-cna-srr,2026-12-28
 ro-8tse8,,,,91900,,,,Titu,town,44.65,25.53,,,,,3,ro-cna-radio,2026-12-28
+ro-fwm1x,E0D6,E1,IMPULS,91900,,,,Brașov,town,45.65,25.61,,,,,3,ro-cna-radio,2026-12-29
 ro-w8hzw,,,,92000,,,,Bistrița,town,47.13,24.50,,,,,3,ro-cna-radio,2026-12-28
 ro-fwm1x,,,,92000,,,,Craiova,town,44.32,23.80,,,,,3,ro-cna-radio,2026-12-28
 ro-t7khr,,,,92000,,,,Galați,town,45.44,28.05,,,,,3,ro-cna-radio,2026-12-28
@@ -326,13 +327,13 @@ ro-anpwt,,,,92600,,,,Bistrița,town,47.13,24.50,,,,,3,ro-cna-radio,2026-12-28
 ro-dz7tb,,,,92600,,,,Deva,town,45.88,22.90,,,,,3,ro-cna-radio,2026-12-28
 ro-gsc71,,,,92600,,,,Oradea,town,47.05,21.92,,,,,3,ro-cna-radio,2026-12-28
 ro-vnz3n,,,,92700,,,,Arad,town,46.18,21.32,,,,,3,ro-cna-radio,2026-12-28
-ro-kmt7r,,,,92700,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-28
 ro-4kaqh,,,,92700,,,,Craiova,town,44.32,23.80,,,,,3,ro-cna-radio,2026-12-28
 ro-zdr1t,,,,92700,,,,Iași,town,47.17,27.60,,,,,3,ro-cna-radio,2026-12-28
 ro-w95tc,,,,92700,,,,Mangalia,town,43.82,28.58,,,,,3,ro-cna-srr,2026-12-28
 ro-hspzr,,,,92700,,,,Onești,town,46.25,26.75,,,,,3,ro-cna-radio,2026-12-28
 ro-zdr1t,,,,92700,,,,Reșița,town,45.30,21.89,,,,,3,ro-cna-radio,2026-12-28
 ro-cqr9e,,,,92700,,,,Târgu Mureș,town,46.54,24.56,,,,,3,ro-cna-radio,2026-12-28
+ro-kmt7r,E7A3,E1,Urban FM,92700,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-29
 ro-n87ht,,,,92800,,,,Baia Mare,town,47.66,23.57,,,,,3,ro-cna-radio,2026-12-28
 ro-web7a,,,,92800,,,,Berzasca,town,44.65,21.95,,,,,3,ro-cna-srr,2026-12-28
 ro-gjn50,,,,92800,,,,Cluj-Napoca,town,46.77,23.60,,,,,3,ro-cna-radio,2026-12-28
@@ -354,7 +355,7 @@ ro-b0z6n,,,,93100,,,,Hunedoara,town,45.75,22.90,,,,,3,ro-cna-radio,2026-12-28
 ro-zdr1t,,,,93100,,,,Zalău,town,47.20,23.05,,,,,3,ro-cna-radio,2026-12-28
 ro-cqr9e,,,,93200,,,,Cluj-Napoca,town,46.77,23.60,,,,,3,ro-cna-radio,2026-12-28
 ro-ytxz4,,,,93200,,,,Negrești,town,46.83,27.43,,,,,3,ro-cna-radio,2026-12-28
-ro-g5j8b,,,,93200,,,,Oradea,town,47.05,21.92,,,,,3,ro-cna-radio,2026-12-28
+ro-g5j8b,E299,E1,EUROPAFM,93200,,,,Oradea,town,47.05,21.92,,,,,3,ro-cna-radio,2026-12-29
 ro-zdr1t,,,,93300,,,,Bicaz,town,46.92,26.07,,,,,3,ro-cna-radio,2026-12-28
 ro-wckcr,,,,93300,,,,Brașov,town,45.65,25.61,,,,,3,ro-cna-srr,2026-12-28
 ro-w8hzw,,,,93300,,,,Ciulnița,town,44.53,27.35,,,,,3,ro-cna-radio,2026-12-28
@@ -450,13 +451,13 @@ ro-4fhx7,,,,94700,,,,Constanța,town,44.18,28.63,,,,,3,ro-cna-radio,2026-12-28
 ro-9z55g,,,,94700,,,,Piatra Neamț,town,46.92,26.33,,,,,3,ro-cna-radio,2026-12-28
 ro-sy37y,,,,94700,,,,Reghin,town,46.77,24.70,,,,,3,ro-cna-radio,2026-12-28
 ro-yp3jg,,,,94700,,,,Târgoviște,town,44.93,25.46,,,,,3,ro-cna-radio,2026-12-28
-ro-4kaqh,,,,94800,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-28
 ro-pvjz4,,,,94800,,,,Costești,town,44.67,24.88,,,,,3,ro-cna-radio,2026-12-28
 ro-zqdgv,,,,94800,,,,Craiova,town,44.32,23.80,,,,,3,ro-cna-radio,2026-12-28
 ro-5ez98,,,,94800,,,,Dej,town,47.15,23.87,,,,,3,ro-cna-radio,2026-12-28
 ro-8tse8,,,,94800,,,,Galați,town,45.44,28.05,,,,,3,ro-cna-radio,2026-12-28
 ro-zdr1t,,,,94800,,,,Putna,town,47.87,25.62,,,,,3,ro-cna-radio,2026-12-28
 ro-cqr9e,,,,94800,,,,Reșița,town,45.30,21.89,,,,,3,ro-cna-radio,2026-12-28
+ro-4kaqh,E0D8,E1,,94800,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-29
 ro-3br08,,,,94900,,,,Borsec,town,46.95,25.57,,,,,3,ro-cna-srr,2026-12-28
 ro-tgzdw,,,,94900,,,,Iași,town,47.17,27.60,,,,,3,ro-cna-radio,2026-12-28
 ro-vnz3n,,,,94900,,,,Satu Mare,town,47.80,22.86,,,,,3,ro-cna-radio,2026-12-28
@@ -478,8 +479,8 @@ ro-zcbq8,,,,95200,,,,Carei,town,47.68,22.47,,,,,3,ro-cna-radio,2026-12-28
 ro-zdr1t,,,,95200,,,,Făget,town,45.85,22.18,,,,,3,ro-cna-radio,2026-12-28
 ro-4kaqh,,,,95200,,,,Vaslui,town,46.63,27.73,,,,,3,ro-cna-radio,2026-12-28
 ro-fwm1x,,,,95300,,,,Focșani,town,45.70,27.18,,,,,3,ro-cna-radio,2026-12-28
-ro-zdr1t,,,,95300,,,,Ploiești,town,44.95,26.02,,,,,3,ro-cna-radio,2026-12-28
 ro-8tse8,,,,95300,,,,Suceava,town,47.63,26.25,,,,,3,ro-cna-radio,2026-12-28
+ro-zdr1t,E24D,E1,,95300,,,,Ploiești,town,44.95,26.02,,,,,3,ro-cna-radio,2026-12-29
 ro-7ebfn,,,,95400,,,,Baia Mare,town,47.66,23.57,,,,,3,ro-cna-radio,2026-12-28
 ro-gsc71,,,,95400,,,,Beiuș,town,46.67,22.35,,,,,3,ro-cna-radio,2026-12-28
 ro-322f8,,,,95400,,,,Iași,town,47.17,27.60,,,,,3,ro-cna-srr,2026-12-28
@@ -523,14 +524,14 @@ ro-jknqk,,,,96100,,,,Sibiu,town,45.80,24.15,,,,,3,ro-cna-radio,2026-12-28
 ro-5x1dr,,,,96100,,,,Timișoara,town,45.75,21.23,,,,,3,ro-cna-radio,2026-12-28
 ro-d9x59,,,,96100,,,,Zimnicea,town,43.66,25.36,,,,,3,ro-cna-radio,2026-12-28
 ro-738wn,,,,96200,,,,Blaj,town,46.18,23.92,,,,,3,ro-cna-radio,2026-12-28
-ro-t7khr,,,,96200,,,,Constanța,town,44.18,28.63,,,,,3,ro-cna-radio,2026-12-28
 ro-fwm1x,,,,96200,,,,Câmpeni,town,46.37,23.05,,,,,3,ro-cna-radio,2026-12-28
 ro-w1fds,,,,96200,,,,Dej,town,47.15,23.87,,,,,3,ro-cna-radio,2026-12-28
 ro-hgfr2,,,,96200,,,,Novaci,town,45.18,23.67,,,,,3,ro-cna-radio,2026-12-28
+ro-t7khr,E059,E1,,96200,,,,Constanța,town,44.18,28.63,,,,,3,ro-cna-radio,2026-12-29
 ro-jhnr2,,,,96300,,,,Deva,town,45.88,22.90,,,,,3,ro-cna-radio,2026-12-28
 ro-d5b5m,,,,96300,,,,Iași - Pietrăria,town,47.08,27.64,,,,,3,ro-cna-srr,2026-12-28
 ro-ej5d1,,,,96300,,,,Reghin,town,46.77,24.70,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,96300,,,,Slobozia,town,44.56,27.36,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,EE00,E1,,96300,,,,Slobozia,town,44.56,27.36,,,,,3,ro-cna-srr,2026-12-29
 ro-mhfhv,,,,96400,,,,Brașov,town,45.65,25.61,,,,,3,ro-cna-radio,2026-12-28
 ro-zdr1t,,,,96400,,,,Nucet,town,46.49,22.56,,,,,3,ro-cna-radio,2026-12-28
 ro-jknqk,,,,96400,,,,Râmnicu Vâlcea,town,45.10,24.37,,,,,3,ro-cna-radio,2026-12-28
@@ -619,8 +620,8 @@ ro-5x1dr,,,,98200,,,,Câmpia Turzii,town,46.55,23.88,,,,,3,ro-cna-radio,2026-12-
 ro-zqdgv,,,,98200,,,,Năvodari,town,44.32,28.60,,,,,3,ro-cna-radio,2026-12-28
 ro-vnz3n,,,,98200,,,,Oradea,town,47.05,21.92,,,,,3,ro-cna-radio,2026-12-28
 ro-t7khr,,,,98200,,,,Vatra Dornei,town,47.35,25.37,,,,,3,ro-cna-radio,2026-12-28
-ro-0w22r,,,,98300,,,,București - Herăstrău,town,44.48,26.09,,,,,3,ro-cna-srr,2026-12-28
 ro-43d77,,,,98300,,,,Sibiu,town,45.80,24.15,,,,,3,ro-cna-radio,2026-12-28
+ro-0w22r,EE03,E1,BFM 98.3,98300,,,,București - Herăstrău,town,44.48,26.09,,,,,3,ro-cna-srr,2026-12-29
 ro-w95tc,,,,98400,,,,Toplița - Borsec,town,46.95,25.57,,,,,3,ro-cna-srr,2026-12-28
 ro-8tse8,,,,98500,,,,Baia Mare,town,47.66,23.57,,,,,3,ro-cna-radio,2026-12-28
 ro-zdr1t,,,,98500,,,,Calafat,town,43.99,22.93,,,,,3,ro-cna-radio,2026-12-28
@@ -662,7 +663,7 @@ ro-zqdgv,,,,99300,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-28
 ro-vnz3n,,,,99300,,,,Focșani,town,45.70,27.18,,,,,3,ro-cna-radio,2026-12-28
 ro-5x1dr,,,,99400,,,,Blaj,town,46.18,23.92,,,,,3,ro-cna-radio,2026-12-28
 ro-rpqxx,,,,99400,,,,Oltenița,town,44.08,26.63,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,99400,,,,Tulcea,town,45.18,28.81,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,EE00,E1,,99400,,,,Tulcea,town,45.18,28.81,,,,,3,ro-cna-srr,2026-12-29
 ro-g5j8b,,,,99500,,,,Călărași,town,44.21,27.31,,,,,3,ro-cna-radio,2026-12-28
 ro-t7khr,,,,99600,,,,Ploiești,town,44.95,26.02,,,,,3,ro-cna-radio,2026-12-28
 ro-s3y0m,,,,99600,,,,Suceava,town,47.63,26.25,,,,,3,ro-cna-srr,2026-12-28
@@ -702,7 +703,7 @@ ro-h49n9,,,,100500,,,,Alba Iulia,town,46.07,23.58,,,,,3,ro-cna-radio,2026-12-28
 ro-jknqk,,,,100500,,,,Drobeta-Turnu Severin,town,44.63,22.65,,,,,3,ro-cna-radio,2026-12-28
 ro-b0z6n,,,,100500,,,,Focșani,town,45.70,27.18,,,,,3,ro-cna-radio,2026-12-28
 ro-8tse8,,,,100500,,,,Găești,town,44.72,25.32,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,100500,,,,Mahmudia - Delta,town,45.08,29.08,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,EE00,E1,,100500,,,,Mahmudia - Delta,town,45.08,29.08,,,,,3,ro-cna-srr,2026-12-29
 ro-zqdgv,,,,100600,,,,Bacău,town,46.57,26.91,,,,,3,ro-cna-radio,2026-12-28
 ro-dnrnv,,,,100600,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-28
 ro-v0bdf,,,,100600,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-28
@@ -723,7 +724,7 @@ ro-s3y0m,,,,100800,,,,Săveni - Botoșani,town,47.75,26.67,,,,,3,ro-cna-srr,2026
 ro-w95tc,,,,100800,,,,Văratec,,,,,,,,3,ro-cna-srr,2026-12-28
 ro-g5j8b,,,,100900,,,,Făget,town,45.85,22.18,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,100900,,,,Slobozia,town,44.56,27.36,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,100900,,,,Sulina,town,45.16,29.65,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,EE00,E1,,100900,,,,Sulina,town,45.16,29.65,,,,,3,ro-cna-srr,2026-12-29
 ro-w95tc,,,,101000,,,,Cluj - Feleac,town,46.72,23.62,,,,,3,ro-cna-srr,2026-12-28
 ro-w95tc,,,,101000,,,,Măgura Odobești - Focșani,town,45.70,27.18,,,,,3,ro-cna-srr,2026-12-28
 ro-8tse8,,,,101000,,,,Putna,town,47.87,25.62,,,,,3,ro-cna-radio,2026-12-28
@@ -742,12 +743,12 @@ ro-w95tc,,,,101300,,,,București - Herăstrău,town,44.48,26.09,,,,,3,ro-cna-srr
 ro-w95tc,,,,101300,,,,Heniu,,,,,,,,3,ro-cna-srr,2026-12-28
 ro-7ycx8,,,,101400,,,,Borșa,town,47.66,24.66,,,,,3,ro-cna-radio,2026-12-28
 ro-w95tc,,,,101400,,,,Comănești,town,46.42,26.44,,,,,3,ro-cna-srr,2026-12-28
-ro-s3y0m,,,,101400,,,,Medgidia,town,44.25,28.28,,,,,3,ro-cna-srr,2026-12-28
-ro-s3y0m,,,,101400,,,,Satu Mare,town,47.80,22.86,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,EE00,E1,,101400,,,,Medgidia,town,44.25,28.28,,,,,3,ro-cna-srr,2026-12-29
+ro-s3y0m,EE00,E1,,101400,,,,Satu Mare,town,47.80,22.86,,,,,3,ro-cna-srr,2026-12-29
 ro-w8hzw,,,,101500,,,,Brașov,town,45.65,25.61,,,,,3,ro-cna-radio,2026-12-28
-ro-fwm1x,,,,101500,,,,Cluj-Napoca,town,46.77,23.60,,,,,3,ro-cna-radio,2026-12-28
 ro-9sxyn,,,,101500,,,,Petroșani - Parâng,town,45.38,23.47,,,,,3,ro-cna-srr,2026-12-28
 ro-f0dv1,,,,101500,,,,Petroșani - Parâng,town,45.38,23.47,,,,,3,ro-cna-srr,2026-12-28
+ro-fwm1x,E0D6,E1,IMPULS,101500,,,,Cluj-Napoca,town,46.77,23.60,,,,,3,ro-cna-radio,2026-12-29
 ro-b0z6n,,,,101600,,,,Deva,town,45.88,22.90,,,,,3,ro-cna-radio,2026-12-28
 ro-cqr9e,,,,101600,,,,Iași,town,47.17,27.60,,,,,3,ro-cna-radio,2026-12-28
 ro-vnz3n,,,,101600,,,,Râmnicu Vâlcea,town,45.10,24.37,,,,,3,ro-cna-radio,2026-12-28
@@ -762,9 +763,9 @@ ro-8q50k,,,,101700,,,,Ploiești,town,44.95,26.02,,,,,3,ro-cna-radio,2026-12-28
 ro-1ybt8,,,,101700,,,,Sighet,town,47.93,23.89,,,,,3,ro-cna-srr,2026-12-28
 ro-w95tc,,,,101800,,,,Bacău,town,46.57,26.91,,,,,3,ro-cna-srr,2026-12-28
 ro-vnz3n,,,,101800,,,,Călărași,town,44.21,27.31,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,101800,,,,Gura Teghii - Furtunești,town,45.46,26.40,,,,,3,ro-cna-srr,2026-12-28
 ro-s3y0m,,,,101800,,,,Sibiu - Oncești,town,45.80,24.15,,,,,3,ro-cna-srr,2026-12-28
 ro-8tse8,,,,101800,,,,Tulcea,town,45.18,28.81,,,,,3,ro-cna-radio,2026-12-28
+ro-s3y0m,EE00,E1,,101800,,,,Gura Teghii - Furtunești,town,45.46,26.40,,,,,3,ro-cna-srr,2026-12-29
 ro-2mkcd,,,,101900,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-28
 ro-gsc71,,,,101900,,,,Poiana Brașov,town,45.60,25.55,,,,,3,ro-cna-radio,2026-12-28
 ro-t78hd,,,,102000,,,,Arad,town,46.18,21.32,,,,,3,ro-cna-radio,2026-12-28
@@ -773,33 +774,33 @@ ro-mhfhv,,,,102000,,,,Focșani,town,45.70,27.18,,,,,3,ro-cna-radio,2026-12-28
 ro-w95tc,,,,102000,,,,Mahmudia - Delta,town,45.08,29.08,,,,,3,ro-cna-srr,2026-12-28
 ro-sgkhc,,,,102000,,,,Sovata,town,46.58,25.07,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,102000,,,,Ștei,town,46.53,22.45,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,102200,,,,Bucegi - Coștila,,,,,,,,3,ro-cna-srr,2026-12-28
 ro-k22fg,,,,102200,,,,Cluj-Napoca,town,46.77,23.60,,,,,3,ro-cna-radio,2026-12-28
 ro-6kzts,,,,102200,,,,Oradea,town,47.05,21.92,,,,,3,ro-cna-radio,2026-12-28
 ro-zdr1t,,,,102200,,,,Pașcani,town,47.25,26.72,,,,,3,ro-cna-radio,2026-12-28
 ro-w8hzw,,,,102200,,,,Suceava,town,47.63,26.25,,,,,3,ro-cna-radio,2026-12-28
 ro-5x1dr,,,,102200,,,,Târgu Jiu,town,45.05,23.28,,,,,3,ro-cna-radio,2026-12-28
+ro-s3y0m,EE00,E1,,102200,,,,Bucegi - Coștila,,,,,,,,3,ro-cna-srr,2026-12-29
 ro-5ez98,,,,102300,,,,Alba Iulia,town,46.07,23.58,,,,,3,ro-cna-radio,2026-12-28
 ro-fwm1x,,,,102300,,,,Piatra Neamț,town,46.92,26.33,,,,,3,ro-cna-radio,2026-12-28
 ro-t7khr,,,,102300,,,,Toplița,town,46.92,25.35,,,,,3,ro-cna-radio,2026-12-28
 ro-jhnr2,,,,102400,,,,Ineu,town,46.43,21.84,,,,,3,ro-cna-radio,2026-12-28
 ro-w95tc,,,,102400,,,,Vaslui,town,46.63,27.73,,,,,3,ro-cna-srr,2026-12-28
-ro-s3y0m,,,,102500,,,,Baia Mare - Mogoșa,town,47.66,23.57,,,,,3,ro-cna-srr,2026-12-28
-ro-s3y0m,,,,102500,,,,Brașov,town,45.65,25.61,,,,,3,ro-cna-srr,2026-12-28
 ro-w95tc,,,,102500,,,,Cozia,town,45.32,24.34,,,,,3,ro-cna-srr,2026-12-28
-ro-s3y0m,,,,102500,,,,Măgura Odobești - Focșani,town,45.70,27.18,,,,,3,ro-cna-srr,2026-12-28
-ro-s3y0m,,,,102500,,,,Semenic,town,45.18,22.06,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,EE00,E1,,102500,,,,Baia Mare - Mogoșa,town,47.66,23.57,,,,,3,ro-cna-srr,2026-12-29
+ro-s3y0m,EE00,E1,RRACTUAL,102500,,,,Brașov,town,45.65,25.61,,,,,3,ro-cna-srr,2026-12-29
+ro-s3y0m,EE00,E1,,102500,,,,Măgura Odobești - Focșani,town,45.70,27.18,,,,,3,ro-cna-srr,2026-12-29
+ro-s3y0m,EE00,E1,,102500,,,,Semenic,town,45.18,22.06,,,,,3,ro-cna-srr,2026-12-29
 ro-cqr9e,,,,102600,,,,Deva,town,45.88,22.90,,,,,3,ro-cna-radio,2026-12-28
 ro-w95tc,,,,102600,,,,Giurgiu,town,43.89,25.96,,,,,3,ro-cna-srr,2026-12-28
 ro-zdr1t,,,,102600,,,,Slobozia,town,44.56,27.36,,,,,3,ro-cna-radio,2026-12-28
 ro-d9x59,,,,102700,,,,Buzău,town,45.15,26.83,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,102700,,,,Constanța,town,44.18,28.63,,,,,3,ro-cna-srr,2026-12-28
 ro-g5j8b,,,,102700,,,,Câmpulung Moldovenesc,town,47.53,25.57,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,102700,,,,Mangalia,town,43.82,28.58,,,,,3,ro-cna-srr,2026-12-28
 ro-w8hzw,,,,102700,,,,Pașcani,town,47.25,26.72,,,,,3,ro-cna-radio,2026-12-28
 ro-jhnr2,,,,102700,,,,Suceava,town,47.63,26.25,,,,,3,ro-cna-radio,2026-12-28
 ro-jhnr2,,,,102700,,,,Târgu Jiu,town,45.05,23.28,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,102700,,,,Zalău,town,47.20,23.05,,,,,3,ro-cna-radio,2026-12-28
+ro-s3y0m,EE00,E1,,102700,,,,Constanța,town,44.18,28.63,,,,,3,ro-cna-srr,2026-12-29
+ro-s3y0m,EE00,E1,,102700,,,,Mangalia,town,43.82,28.58,,,,,3,ro-cna-srr,2026-12-29
 ro-b0z6n,,,,102800,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-28
 ro-w95tc,,,,102800,,,,Bârlad,town,46.23,27.67,,,,,3,ro-cna-srr,2026-12-28
 ro-9sxyn,,,,102900,,,,Arad,town,46.18,21.32,,,,,3,ro-cna-srr,2026-12-28
@@ -875,7 +876,7 @@ ro-w95tc,,,,104500,,,,Slobozia,town,44.56,27.36,,,,,3,ro-cna-srr,2026-12-28
 ro-w8hzw,,,,104500,,,,Tulcea,town,45.18,28.81,,,,,3,ro-cna-radio,2026-12-28
 ro-zqdgv,,,,104500,,,,Târgoviște,town,44.93,25.46,,,,,3,ro-cna-radio,2026-12-28
 ro-jhnr2,,,,104500,,,,Zimnicea,town,43.66,25.36,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,104600,,,,Giurgiu,town,43.89,25.96,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,EE00,E1,,104600,,,,Giurgiu,town,43.89,25.96,,,,,3,ro-cna-srr,2026-12-29
 ro-s3y0m,,,,104700,,,,Comănești,town,46.42,26.44,,,,,3,ro-cna-srr,2026-12-28
 ro-w8hzw,,,,104700,,,,Gheorgheni,town,46.72,25.60,,,,,3,ro-cna-radio,2026-12-28
 ro-9dh5p,,,,104700,,,,Râmnicu Sărat,town,45.38,27.05,,,,,3,ro-cna-radio,2026-12-28
@@ -890,18 +891,18 @@ ro-w95tc,,,,105000,,,,Brașov,town,45.65,25.61,,,,,3,ro-cna-srr,2026-12-28
 ro-jsfec,,,,105000,,,,Cerbu - Novaci,town,45.18,23.67,,,,,3,ro-cna-srr,2026-12-28
 ro-9z55g,,,,105000,,,,Iași,town,47.17,27.60,,,,,3,ro-cna-radio,2026-12-28
 ro-w95tc,,,,105000,,,,Măgura Boiu,,,,,,,,3,ro-cna-srr,2026-12-28
-ro-s3y0m,,,,105000,,,,Topolog,town,44.88,28.37,,,,,3,ro-cna-srr,2026-12-28
 ro-w95tc,,,,105000,,,,Zalău,town,47.20,23.05,,,,,3,ro-cna-srr,2026-12-28
-ro-s3y0m,,,,105100,,,,Moldova Nouă,town,44.74,21.67,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,EE00,E1,,105000,,,,Topolog,town,44.88,28.37,,,,,3,ro-cna-srr,2026-12-29
 ro-g5j8b,,,,105100,,,,Piatra Neamț,town,46.92,26.33,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,105100,,,,Turnu Măgurele,town,43.75,24.87,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,EE00,E1,,105100,,,,Moldova Nouă,town,44.74,21.67,,,,,3,ro-cna-srr,2026-12-29
+ro-s3y0m,EE00,E1,,105100,,,,Turnu Măgurele,town,43.75,24.87,,,,,3,ro-cna-srr,2026-12-29
 ro-pvjz4,,,,105200,,,,Blaj,town,46.18,23.92,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,105200,,,,Băneasa - Dobrogea Sud,town,44.07,27.70,,,,,3,ro-cna-radio,2026-12-28
 ro-vv18j,,,,105200,,,,Putna,town,47.87,25.62,,,,,3,ro-cna-radio,2026-12-28
 ro-t7khr,,,,105300,,,,Arad,town,46.18,21.32,,,,,3,ro-cna-radio,2026-12-28
 ro-t7khr,,,,105300,,,,Baia Mare,town,47.66,23.57,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,105300,,,,București - Herăstrău,town,44.48,26.09,,,,,3,ro-cna-srr,2026-12-28
 ro-8tse8,,,,105300,,,,Hârlău,town,47.43,26.90,,,,,3,ro-cna-radio,2026-12-28
+ro-s3y0m,EE00,E1,R ACTUAL,105300,,,,București - Herăstrău,town,44.48,26.09,,,,,3,ro-cna-srr,2026-12-29
 ro-cqr9e,,,,105400,,,,Bacău,town,46.57,26.91,,,,,3,ro-cna-radio,2026-12-28
 ro-cqr9e,,,,105400,,,,Sibiu,town,45.80,24.15,,,,,3,ro-cna-radio,2026-12-28
 ro-v0bdf,,,,105400,,,,Sighișoara,town,46.22,24.79,,,,,3,ro-cna-radio,2026-12-28
@@ -910,10 +911,10 @@ ro-4kaqh,,,,105500,,,,Brașov,town,45.65,25.61,,,,,3,ro-cna-radio,2026-12-28
 ro-4kaqh,,,,105500,,,,Brăila,town,45.27,27.97,,,,,3,ro-cna-radio,2026-12-28
 ro-t7khr,,,,105500,,,,Craiova,town,44.32,23.80,,,,,3,ro-cna-radio,2026-12-28
 ro-nmcgm,,,,105500,,,,Călărași,town,44.21,27.31,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,105500,,,,Eforie,town,44.04,28.65,,,,,3,ro-cna-srr,2026-12-28
 ro-rxvhf,,,,105500,,,,Marghita,town,47.35,22.33,,,,,3,ro-cna-radio,2026-12-28
 ro-8tse8,,,,105500,,,,Negrești,town,46.83,27.43,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,105500,,,,Suceava,town,47.63,26.25,,,,,3,ro-cna-radio,2026-12-28
+ro-s3y0m,EE00,E1,,105500,,,,Eforie,town,44.04,28.65,,,,,3,ro-cna-srr,2026-12-29
 ro-vnz3n,,,,105600,,,,Buzău,town,45.15,26.83,,,,,3,ro-cna-radio,2026-12-28
 ro-web7a,,,,105600,,,,Reșița - Semenic,town,45.18,22.06,,,,,3,ro-cna-srr,2026-12-28
 ro-rpqxx,,,,105600,,,,Slobozia,town,44.56,27.36,,,,,3,ro-cna-radio,2026-12-28
@@ -942,26 +943,26 @@ ro-zb2e9,,,,106100,,,,Tecuci,town,45.85,27.43,,,,,3,ro-cna-radio,2026-12-28
 ro-s3y0m,,,,106100,,,,Vaslui,town,46.63,27.73,,,,,3,ro-cna-srr,2026-12-28
 ro-az6py,,,,106200,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-28
 ro-b0z6n,,,,106200,,,,Buzău,town,45.15,26.83,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,106200,,,,Dragoș Vodă,town,44.43,27.15,,,,,3,ro-cna-srr,2026-12-28
 ro-g5j8b,,,,106200,,,,Sibiu,town,45.80,24.15,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,106200,,,,Sighet,town,47.93,23.89,,,,,3,ro-cna-srr,2026-12-28
 ro-n56w2,,,,106200,,,,Sulina,town,45.16,29.65,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,EE00,E1,,106200,,,,Dragoș Vodă,town,44.43,27.15,,,,,3,ro-cna-srr,2026-12-29
+ro-s3y0m,EE00,E1,,106200,,,,Sighet,town,47.93,23.89,,,,,3,ro-cna-srr,2026-12-29
 ro-9z55g,,,,106300,,,,Botoșani,town,47.75,26.67,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,106300,,,,Comănești,town,46.42,26.44,,,,,3,ro-cna-radio,2026-12-28
 ro-5ez98,,,,106400,,,,Brașov,town,45.65,25.61,,,,,3,ro-cna-radio,2026-12-28
 ro-ej5d1,,,,106400,,,,Satu Mare,town,47.80,22.86,,,,,3,ro-cna-radio,2026-12-28
 ro-fwm1x,,,,106400,,,,Târgu Mureș,town,46.54,24.56,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,106400,,,,Urseni - Timișoara,town,45.75,21.23,,,,,3,ro-cna-srr,2026-12-28
-ro-s3y0m,,,,106400,,,,Văcăreni,town,45.33,28.18,,,,,3,ro-cna-srr,2026-12-28
+ro-s3y0m,EE00,E1,,106400,,,,Urseni - Timișoara,town,45.75,21.23,,,,,3,ro-cna-srr,2026-12-29
+ro-s3y0m,EE00,E1,,106400,,,,Văcăreni,town,45.33,28.18,,,,,3,ro-cna-srr,2026-12-29
 ro-g5j8b,,,,106500,,,,Iași,town,47.17,27.60,,,,,3,ro-cna-radio,2026-12-28
-ro-s3y0m,,,,106600,,,,Băneasa - Dobrogea Sud,town,44.07,27.70,,,,,3,ro-cna-srr,2026-12-28
 ro-g5j8b,,,,106600,,,,Cluj-Napoca,town,46.77,23.60,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,106600,,,,Drăgănești-Olt,town,44.17,24.53,,,,,3,ro-cna-radio,2026-12-28
 ro-hspzr,,,,106600,,,,Focșani,town,45.70,27.18,,,,,3,ro-cna-radio,2026-12-28
 ro-386gx,,,,106600,,,,Moldova Nouă,town,44.74,21.67,,,,,3,ro-cna-radio,2026-12-28
-ro-g5j8b,,,,106700,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-28
+ro-s3y0m,EE00,E1,,106600,,,,Băneasa - Dobrogea Sud,town,44.07,27.70,,,,,3,ro-cna-srr,2026-12-29
 ro-zdr1t,,,,106700,,,,Târgu Neamț,town,47.20,26.37,,,,,3,ro-cna-radio,2026-12-28
 ro-zdr1t,,,,106700,,,,Vaslui,town,46.63,27.73,,,,,3,ro-cna-radio,2026-12-28
+ro-g5j8b,E299,E1,,106700,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-29
 ro-w95tc,,,,106800,,,,Arad - Șiria,town,46.27,21.63,,,,,3,ro-cna-srr,2026-12-28
 ro-3br08,,,,106800,,,,Harghita - Gheorgheni,town,46.72,25.60,,,,,3,ro-cna-srr,2026-12-28
 ro-zqdgv,,,,106900,,,,Alexandria,town,43.98,25.33,,,,,3,ro-cna-radio,2026-12-28
@@ -985,11 +986,11 @@ ro-0b5cv,,,,107200,,,,Făgăraș,town,45.85,24.97,,,,,3,ro-cna-radio,2026-12-28
 ro-6vsbf,,,,107200,,,,Piatra Neamț,town,46.92,26.33,,,,,3,ro-cna-radio,2026-12-28
 ro-5x1dr,,,,107200,,,,Pitești,town,44.85,24.87,,,,,3,ro-cna-radio,2026-12-28
 ro-8tse8,,,,107200,,,,Vaslui,town,46.63,27.73,,,,,3,ro-cna-radio,2026-12-28
-ro-xka30,,,,107300,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-28
 ro-zqdgv,,,,107300,,,,Cluj-Napoca,town,46.77,23.60,,,,,3,ro-cna-radio,2026-12-28
 ro-jknqk,,,,107300,,,,Orșova,town,44.72,22.40,,,,,3,ro-cna-radio,2026-12-28
 ro-w8hzw,,,,107300,,,,Sighișoara,town,46.22,24.79,,,,,3,ro-cna-radio,2026-12-28
 ro-g5j8b,,,,107300,,,,Zimnicea,town,43.66,25.36,,,,,3,ro-cna-radio,2026-12-28
+ro-xka30,E0DF,E1,EURONEWS,107300,,,,București,town,44.43,26.11,,,,,3,ro-cna-radio,2026-12-29
 ro-5x1dr,,,,107400,,,,Baia Mare,town,47.66,23.57,,,,,3,ro-cna-radio,2026-12-28
 ro-9z55g,,,,107400,,,,Hârlău,town,47.43,26.90,,,,,3,ro-cna-radio,2026-12-28
 ro-t7khr,,,,107400,,,,Negrești-Oaș,town,47.87,23.43,,,,,3,ro-cna-radio,2026-12-28

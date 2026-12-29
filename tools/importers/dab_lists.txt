@@ -1,0 +1,259 @@
+# country|source|confidence|service id|ensemble ids|our name|label as received|language|short label. Read by dab_lists.py.
+# Czechia: the table names Hitrádio City twice, FM Plus and others are the stations of the same name on FM. "DAB Test HQ" is a test and left out.
+cz|cz-ctu-dab|3|2F1A||Český rozhlas Radio Praha|CRo-RADIO PRAHA|cs
+cz|cz-ctu-dab|3|2F1B||ČRo Pohoda|CRo-POHODA|cs
+cz|cz-ctu-dab|3|2F23||ČRo Radio Wave|CRo-WAVE|cs
+cz|cz-ctu-dab|3|2F25||ČRo Rádio Junior|CRo-JUNIOR|cs
+cz|cz-ctu-dab|3|2F26||ČRo D-dur|CRo-DDUR|cs
+cz|cz-ctu-dab|3|2F27||ČRo Jazz|CRo-JAZZ|cs
+cz|cz-ctu-dab|3|2F2A||Hitrádio Vysočina|HITRADIO VYSOCIN|cs
+cz|cz-ctu-dab|3|2F2C||ČRo Radiožurnál Sport|CRo-RZ SPORT|cs
+cz|cz-ctu-dab|3|2F31||Radio Beat|Radio Beat|cs
+cz|cz-ctu-dab|3|2F32||Hitrádio City||cs
+cz|cz-ctu-dab|3|2F50||Hitrádio Faktor||cs
+cz|cz-ctu-dab|3|2F60||Hitrádio FM Plus|HITRADIO FMPLUS|cs
+cz|cz-ctu-dab|3|2F76||ZUN rádio|ZUN radio|cs
+cz|cz-ctu-dab|3|2F77||MUSICONLY||cs
+cz|cz-ctu-dab|3|2F80||Hitrádio Černá Hora|HITRADIO CERNA H|cs
+cz|cz-ctu-dab|3|2F9F||Hitrádio Orion|HITRADIO ORION|cs
+cz|cz-ctu-dab|3|2FB0||SeeJay Radio|SeeJay Radio|cs
+cz|cz-ctu-dab|3|2FB2||Rádio Dechovka||cs
+cz|cz-ctu-dab|3|2FB4||Český Impuls|Cesky Impuls|cs
+cz|cz-ctu-dab|3|2FB5||DAB Plus Top 40|DAB plus TOP40|cs
+cz|cz-ctu-dab|3|2FB7||PIGY rádio||cs
+cz|cz-ctu-dab|3|2FB8||Hlas Prahy||cs
+cz|cz-ctu-dab|3|2FB9||Radio 7|Radio 7|cs
+cz|cz-ctu-dab|3|2FBA||Rádio Sázava||cs
+cz|cz-ctu-dab|3|2FBB||Americana Radio||cs
+cz|cz-ctu-dab|3|2FBC||WorldRadio|WorldRadio|cs
+cz|cz-ctu-dab|3|2FBD||GOLD Impuls|GOLD Impuls|cs
+cz|cz-ctu-dab|3|2FC2||Hitrádio City||cs
+cz|cz-ctu-dab|3|2FD0||Rádio Energic|ENERGIC|cs
+cz|cz-ctu-dab|3|2FD1||Black Hornet Radio||cs
+cz|cz-ctu-dab|3|2FD3||Rádio Blaník|BLANIK DAB|cs
+cz|cz-ctu-dab|3|2FD4||Rock Radio|ROCK RADIO|cs
+cz|cz-ctu-dab|3|2FD5||Fajn Radio|Fajn Radio|cs
+cz|cz-ctu-dab|3|2FD6||Hitrádio 90|HITRADIO 90|cs
+cz|cz-ctu-dab|3|2FD7||Český Blaník|Cesky Blanik|cs
+cz|cz-ctu-dab|3|2FD8||Oldies rádio|Oldies radio|cs
+cz|cz-ctu-dab|3|2FD9||HELAX|HELAX|cs
+cz|cz-ctu-dab|3|2FDA||Rock Radio Stage|RockRadio Stage|cs
+cz|cz-ctu-dab|3|2FDB||Astra Radio|ASTRA Radio|cs
+cz|cz-ctu-dab|3|2FDC||Slow Down Radio|Slow Down Radio|cs
+cz|cz-ctu-dab|3|2FDD||Šlágr Rádio|Šlágr Rádio|cs
+cz|cz-ctu-dab|3|2FDE||EDU Rádio|EDU Radio|cs
+cz|cz-ctu-dab|3|2FDF||Ráádio Presstón|Raadio Presston|cs
+cz|cz-ctu-dab|3|2FE0||Radio Ukrajina|UKRAJINSKE-RADIO|uk
+cz|cz-ctu-dab|3|2FEE||Hitrádio North Music||cs
+cz|cz-ctu-dab|3|2FFF||Hitrádio Contact||cs
+# Programmes on FM and on DAB+: by the decree 155/2005 Sb. the PI code is the service id of terrestrial digital radio, and CTU's table above has only those with another one.
+# Taken: programmes heard on DAB+ whose FM transmitters all have one and the same code. Confidence 2.
+cz|cz-pi-is-sid|2|232F||Český rozhlas Radiožurnál|CRo-RADIOZURNAL|cs
+cz|cz-pi-is-sid|2|232E||Český rozhlas Dvojka|CRo-DVOJKA|cs
+cz|cz-pi-is-sid|2|232D||Český rozhlas Vltava|CRo-VLTAVA|cs
+cz|cz-pi-is-sid|2|2424||Český rozhlas Plus|CRo-PLUS|cs
+cz|cz-pi-is-sid|2|243F||Český rozhlas Střední Čechy|CRo-STRED. CECHY|cs
+cz|cz-pi-is-sid|2|250D||Český rozhlas České Budějovice|CRo-C.BUDEJOVICE|cs
+cz|cz-pi-is-sid|2|2608||Český rozhlas Plzeň|CRo-PLZEN|cs
+cz|cz-pi-is-sid|2|2706||Český rozhlas Liberec|CRo-LIBEREC|cs
+cz|cz-pi-is-sid|2|280C||Český rozhlas Pardubice|CRo-PARDUBICE|cs
+cz|cz-pi-is-sid|2|290D||Český rozhlas Ostrava|CRo-OSTRAVA|cs
+cz|cz-pi-is-sid|2|2A0F||Český rozhlas Brno|CRo-BRNO|cs
+cz|cz-pi-is-sid|2|2B07||Český rozhlas Olomouc|CRo-OLOMOUC|cs
+cz|cz-pi-is-sid|2|2D09||Český rozhlas Vysočina|CRo-VYSOCINA|cs
+cz|cz-pi-is-sid|2|2709||Český rozhlas Sever|CRo-SEVER|cs
+cz|cz-pi-is-sid|2|2E0B||Český rozhlas Karlovy Vary|CRo-KARLOVY VARY|cs
+cz|cz-pi-is-sid|2|2203||Rádio Impuls|Radio Impuls|cs
+cz|cz-pi-is-sid|2|2430||Radio Bonton|RADIO BONTON|cs
+cz|cz-pi-is-sid|2|2996||Rádio Čas|>>CAS<<|cs
+cz|cz-pi-is-sid|2|2497||Radio Čas Rock|CAS ROCK|cs
+cz|cz-pi-is-sid|2|210E||Radio Prostor|Radio PROSTOR|cs
+cz|cz-pi-is-sid|2|2AA1||Radio Proglas|Radio PROGLAS|cs
+cz|cz-pi-is-sid|2|24C7||Fresh radio|!!!FRESH radio|cs
+cz|cz-pi-is-sid|2|2434||Radio Relax|Radio Relax|cs
+cz|cz-pi-is-sid|2|2442||Radio Color|COLOR MusicRadio|cs
+cz|cz-pi-is-sid|2|244A||Classic Praha|Classic Praha|cs
+# The ensembles each programme is on, and labels as sent: the Czech Wikipedia's articles on the multiplexes. Confidence 2 where CTU has the same id for the same programme (its table, or
+# its list of FM codes), else 1. No ensemble where the article restricts a programme to a region or CTU has another block for the ensemble. The decree's rule fails for Radio Spin (2343 on FM).
+cz|cz-wikipedia-dab|2|232F|2005 2006|Český rozhlas Radiožurnál|CRo-RADIOZURNAL|cs|R-ZURNAL
+cz|cz-wikipedia-dab|2|232E|2005 2006|Český rozhlas Dvojka|CRo-DVOJKA|cs|R-DVOJKA
+cz|cz-wikipedia-dab|2|232D|2005 2006|Český rozhlas Vltava|CRo-VLTAVA|cs|R-VLTAVA
+cz|cz-wikipedia-dab|2|2424|2005 2006|Český rozhlas Plus|CRo-PLUS|cs|R-PLUS
+cz|cz-wikipedia-dab|2|2F23|2005 2006|ČRo Radio Wave|CRo-WAVE|cs|R-WAVE
+cz|cz-wikipedia-dab|2|2F26|2005 2006|ČRo D-dur|CRo-DDUR|cs|R-DDUR
+cz|cz-wikipedia-dab|2|2F27|2005 2006|ČRo Jazz|CRo-JAZZ|cs|R-JAZZ
+cz|cz-wikipedia-dab|2|2F25|2005 2006|ČRo Rádio Junior|CRo-JUNIOR|cs|R-JUNIOR
+cz|cz-wikipedia-dab|2|2F1B|2005 2006|ČRo Pohoda|CRo-POHODA|cs|R-POHODA
+cz|cz-wikipedia-dab|2|2F1A|2005 2006|Český rozhlas Radio Praha|CRo-RADIO PRAHA|cs|R-PRAHA
+cz|cz-wikipedia-dab|2|2F2C|2005 2006|ČRo Radiožurnál Sport|CRo-RZ SPORT|cs|R-SPORT
+cz|cz-wikipedia-dab|2|2A0F|2006|Český rozhlas Brno|CRo-BRNO|cs|R-BRNO
+cz|cz-wikipedia-dab|2|250D|2005|Český rozhlas České Budějovice|CRo-C.BUDEJOVICE|cs|R-CB
+cz|cz-wikipedia-dab|2|2706|2005|Český rozhlas Liberec|CRo-LIBEREC|cs|R-LBC
+cz|cz-wikipedia-dab|2|2B07|2006|Český rozhlas Olomouc|CRo-OLOMOUC|cs|R-OL
+cz|cz-wikipedia-dab|2|290D|2006|Český rozhlas Ostrava|CRo-OSTRAVA|cs|R-OVA
+cz|cz-wikipedia-dab|2|280C|2005|Český rozhlas Pardubice|CRo-PARDUBICE|cs|R-PCE
+cz|cz-wikipedia-dab|2|2608|2005|Český rozhlas Plzeň|CRo-PLZEN|cs|R-PLZEN
+cz|cz-wikipedia-dab|2|243F|2005|Český rozhlas Střední Čechy|CRo-STRED. CECHY|cs|R-STC
+cz|cz-wikipedia-dab|2|2D09|2006|Český rozhlas Vysočina|CRo-VYSOCINA|cs|R-VYSOC
+cz|cz-wikipedia-dab|2|2E02|2006|Český rozhlas Zlín|CRo-ZLIN|cs|R-ZLIN
+cz|cz-wikipedia-dab|2|2FE0|2005 2006|Radio Ukrajina|UKRAJINSKE-RADIO|cs|UKR-R
+cz|cz-wikipedia-dab|1|2F37|2014 2024 2034 2044 2054 2064 2074 2084|Country Radio|Country Radio|cs|Country
+cz|cz-wikipedia-dab|2|2FB4|2014 2024 2034 2044 2054 2064 2074 2084|Český Impuls|Cesky Impuls|cs|CeskyImp
+cz|cz-wikipedia-dab|2|2204|2014 2024 2034 2044 2054 2064 2074 2084|Evropa 2|EVROPA 2|cs|EVROPA 2
+cz|cz-wikipedia-dab|2|2FD5|2014 2024 2034 2044 2054 2064 2074 2084|Fajn Radio|Fajn Radio|cs|Fajn
+cz|cz-wikipedia-dab|2|2205|2014 2024 2034 2044 2054 2064 2074 2084|Frekvence 1|FREKVENCE 1|cs|F1
+cz|cz-wikipedia-dab|2|2FBD|2014 2024 2034 2044 2054 2064 2074 2084|GOLD Impuls|GOLD Impuls|cs|GOLDImp
+cz|cz-wikipedia-dab|2|2FD8|2014 2024 2034 2044 2054 2064 2074 2084|Oldies rádio|Oldies radio|cs|Oldies
+cz|cz-wikipedia-dab|2|2339|2014 2024 2034 2044 2054 2064 2074 2084|Radio 1|Radio 1|cs|Radio 1
+cz|cz-wikipedia-dab|2|2F31|2014 2024 2034 2044 2054 2064 2074 2084|Radio Beat|Radio Beat|cs|Beat
+cz|cz-wikipedia-dab|2|2430|2014 2024 2034 2044 2054 2064 2074 2084|Radio Bonton|RADIO BONTON|cs|BONTON
+cz|cz-wikipedia-dab|2|2FD9|2014 2024 2034 2044 2054 2064 2074 2084|HELAX|HELAX|cs|HELAX
+cz|cz-wikipedia-dab|2|2203|2014 2024 2034 2044 2054 2064 2074 2084|Rádio Impuls|Radio Impuls|cs|Impuls
+cz|cz-wikipedia-dab|1|2FA0|2014 2024 2034 2044 2054 2064 2074 2084|KISS|Radio Kiss|cs|Kiss
+cz|cz-wikipedia-dab|1|2F43|2014 2024 2034 2044 2054 2064 2074 2084|Radio Spin|Radio Spin|cs|Spin
+cz|cz-wikipedia-dab|2|2FDA|2014 2024 2034 2044 2054 2064 2074 2084|Rock Radio Stage|RockRadio Stage|cs|Stage
+cz|cz-wikipedia-dab|1|2445|2014 2024 2034 2044 2054 2064 2074 2084|Rock Zone|RockZone|cs|RockZone
+cz|cz-wikipedia-dab|1|2F11|2014 2024 2034 2044 2054 2064 2074 2084|Signál Rádio|Signal Radio|cs|Signal
+cz|cz-wikipedia-dab|2|2FD7|2003 2013 2023 2033 2043 2053 2063 2073 2083|Český Blaník|Cesky Blanik|cs|CeskyBla
+cz|cz-wikipedia-dab|2|2E0B|2013|Český rozhlas Karlovy Vary|CRo-KARLOVY VARY|cs|R-KVARY
+cz|cz-wikipedia-dab|2|2709|2013|Český rozhlas Sever|CRo-SEVER|cs|R-SEVER
+cz|cz-wikipedia-dab|2|2FB5|2003 2013 2023 2033 2043 2053 2063 2073 2083|DAB Plus Top 40|DAB plus TOP40|cs|TOP40
+cz|cz-wikipedia-dab|2|2FD6|2003 2013 2023 2033 2043 2053 2063 2073 2083|Hitrádio 90|HITRADIO 90|cs|HIT 90
+cz|cz-wikipedia-dab|2|2F60|2013|Hitrádio FM Plus|HITRADIO FMPLUS|cs|HIT FMPL
+cz|cz-wikipedia-dab|2|2FEE||Hitrádio North Music|HITRADIO NORTH M|cs|HIT NORT
+cz|cz-wikipedia-dab|2|2FD3|2003 2013 2023 2033 2043 2053 2063 2073 2083|Rádio Blaník|BLANIK DAB|cs|BLANIK D
+cz|cz-wikipedia-dab|2|2AA1|2003 2013 2023 2033 2043 2053 2063 2073 2083 2101 2111|Radio Proglas|Radio PROGLAS|cs|PROGLAS
+cz|cz-wikipedia-dab|2|210E|2003 2013 2023 2033 2043 2053 2063 2073 2083|Radio Prostor|Radio PROSTOR|cs|PROSTOR
+cz|cz-wikipedia-dab|2|2FB9|2003 2013 2023 2033 2043 2053 2063 2073 2083 2101 2111|Radio 7|Radio 7|cs|Radio 7
+cz|cz-wikipedia-dab|2|2996|2003 2013 2023 2033 2043 2053 2063 2073 2083 2108 210A 2118 211A 212A 2138 2148|Rádio Čas|>>CAS<<|cs|>>CAS<<
+cz|cz-wikipedia-dab|2|2FD4|2003 2013 2023 2033 2043 2053 2063 2073 2083|Rock Radio|ROCK RADIO|cs|ROCK
+cz|cz-wikipedia-dab|2|2FDE||EDU Rádio|EDU Radio|cs|EDURadio
+cz|cz-wikipedia-dab|2|2F32||Hitrádio City|HITRADIO CITY|cs|HIT CITY
+cz|cz-wikipedia-dab|2|2FFF||Hitrádio Contact|HITRADIO CONTACT|cs|HIT CON
+cz|cz-wikipedia-dab|2|2F80|2043|Hitrádio Černá Hora|HITRADIO CERNA H|cs|HIT CH
+cz|cz-wikipedia-dab|2|2F2A|2053|Hitrádio Vysočina|HITRADIO VYSOCIN|cs|HIT VYSO
+cz|cz-wikipedia-dab|2|2F50||Hitrádio Faktor|HITRADIO FAKTOR|cs|HIT FAK
+cz|cz-wikipedia-dab|2|2FC2||Hitrádio City|HITRADIO CITY|cs|HIT C
+cz|cz-wikipedia-dab|2|2F9F|2083|Hitrádio Orion|HITRADIO ORION|cs|HIT ORI
+cz|cz-wikipedia-dab|2|244A|211B|Classic Praha|Classic Praha|cs|Classic
+cz|cz-wikipedia-dab|2|2442|211B|Radio Color|COLOR MusicRadio|cs|COLOR
+cz|cz-wikipedia-dab|2|203B|211B|Expres FM|Expres FM|cs|ExpresFM
+cz|cz-wikipedia-dab|2|24F8|211B|Hey Radio|HEY RADIO|cs|HEYRADIO
+cz|cz-wikipedia-dab|2|2434|211B|Radio Relax|Radio Relax|cs|Relax
+cz|cz-wikipedia-dab|2|2FDF|211B|Ráádio Presstón|Raadio Presston|cs|Presston
+cz|cz-wikipedia-dab|2|2FDC|211B|Slow Down Radio|Slow Down Radijo|cs|SlowDown
+cz|cz-wikipedia-dab|2|2F76|2108 2118 211B 2138 2148|ZUN rádio|ZUN radio|cs|ZUN
+cz|cz-wikipedia-dab|2|2401|2114|Dance Radio|DANCE RADIO|cs|DANCE
+cz|cz-wikipedia-dab|2|2FB7|2114|PIGY rádio|PIGY RADIO|cs|PIGY
+cz|cz-wikipedia-dab|2|24B2|2114|Rádio Dechovka|Radio Dechovka|cs|Dechovka
+cz|cz-wikipedia-dab|2|2FBB||Americana Radio|Americana Radio|cs|American
+cz|cz-wikipedia-dab|2|2FDB|2108 2118 2138 2148|Astra Radio|Astra Radio|cs|Astra
+cz|cz-wikipedia-dab|2|2FD1||Black Hornet Radio|Black Hornet|cs|BHornet
+cz|cz-wikipedia-dab|2|2F77||MUSICONLY|MUSICONLY|cs|MUSICONL
+cz|cz-wikipedia-dab|1|2FE3||Radio Fantasy Praha|*FANTASY*|cs|FANTASY
+cz|cz-wikipedia-dab|2|2FBA||Rádio Sázava|'Rádio SÁZAVA|cs|SÁZAVA
+cz|cz-wikipedia-dab|2|280A|2111|Český rozhlas Hradec Králové|CRo-H.KRALOVE|cs|R-HK
+cz|cz-wikipedia-dab|2|2FD0|2108 2118 2138 2148|Rádio Energic|ENERGIC|cs|ENERGIC
+cz|cz-wikipedia-dab|2|24C7|2108 2118 2138 2148|Fresh radio|!!!FRESH radio|cs|!!!FRESH
+cz|cz-wikipedia-dab|2|2497|2108 2118 2138 2148|Radio Čas Rock|CAS ROCK|cs|CAS ROCK
+cz|cz-wikipedia-dab|2|2FDD|2108 2118 2138 2148|Šlágr Rádio|Šlágr Rádio|cs|Šlágr
+# Australia: ids only Wikipedia has, for stations we have; 2 where the broadcasters' file has the same id for this programme, but for a second one too.
+au|au-wikipedia-dab|2|3009|3000|triple j||en
+au|au-wikipedia-dab|2|107D|F051|Oldskool 90s Hits||en
+au|au-wikipedia-dab|2|11A5|1004|Oldskool 90s Hits||en
+au|au-wikipedia-dab|1|3004|3000|ABC Kids listen||en
+au|au-wikipedia-dab|1|1076|F051|Oldskool 80s Hits||en
+au|au-wikipedia-dab|1|108B|F051|Coles Radio||en
+au|au-wikipedia-dab|1|10AA|F051|Three D Radio||en
+au|au-wikipedia-dab|1|10A6|F051|Radio Adelaide||en
+au|au-wikipedia-dab|1|10A9|F051|1079 Life||en
+au|au-wikipedia-dab|1|1272|1006|Vision Christian Radio||en
+au|au-wikipedia-dab|1|12E1|1007|Switch 1197||en
+au|au-wikipedia-dab|1|12E3|1007|4ZZZ||en
+au|au-wikipedia-dab|1|1391|1380|Hit 100.9||en
+au|au-wikipedia-dab|1|13B3|1380|Hobart FM||en
+au|au-wikipedia-dab|1|120C|1004|Fine Music Sydney||en
+au|au-wikipedia-dab|1|120D|1004|Koori Radio||en
+au|au-wikipedia-dab|1|11BE|1005|Coles Radio||en
+au|au-wikipedia-dab|1|1223|1005|FBi Radio||en
+au|au-wikipedia-dab|1|1224|1005|Hope 103.2||en
+# France, national multiplexes M1 (F043) and M2 (F044). TDF names the programmes and says that a receiver goes from DAB+ to FM because the FM code is the service id. The codes are those of the
+# Journal officiel (fr-jorf-csa-arcom). Checked on the national codes a broadcaster's own file has for both (F21B, F21C, F21D, F222, F223): the same five times out of five; for regional codes it
+# fails four times in fifteen, so only programmes with one national code are here. Scans of October to December 2026 still show them on the multiplex. Confidence 2.
+ensemble|fr|fr-tdf-dab|F044|Métropolitain 2||France
+fr|fr-tdf-dab|2|F211|F043|RTL|RTL|fr
+fr|fr-tdf-dab|2|F214|F043|Skyrock|SKYROCK|fr
+fr|fr-tdf-dab|2|F221|F043|Radio Classique|RADIO CLASSIQUE|fr
+fr|fr-tdf-dab|2|F225|F043|M Radio|M RADIO|fr
+fr|fr-tdf-dab|2|F226|F043|Rire et Chansons|RIRE ET CHANSONS|fr
+fr|fr-tdf-dab|2|F215|F043|RTL2|RTL2|fr
+fr|fr-tdf-dab|2|F217|F043|Fun Radio|FUN RADIO|fr
+fr|fr-tdf-dab|2|F220|F043|NRJ|NRJ|fr
+fr|fr-tdf-dab|2|F224|F043|Chérie FM|CHERIE FM|fr
+fr|fr-tdf-dab|2|F218|F043|Nostalgie|NOSTALGIE|fr
+fr|fr-tdf-dab|2|F201|F044|France Inter|FRANCE INTER|fr
+fr|fr-tdf-dab|2|F202|F044|France Culture|FRANCE CULTURE|fr
+fr|fr-tdf-dab|2|F203|F044|France Musique|FRANCE MUSIQUE|fr
+fr|fr-tdf-dab|2|F204|F044|FIP|FIP|fr
+fr|fr-tdf-dab|2|F206|F044|franceinfo|FRANCE INFO|fr
+fr|fr-tdf-dab|2|F212|F044|RFM|RFM DAB+|fr
+fr|fr-tdf-dab|2|F213|F044|Europe 1|EUROPE 1 DAB+|fr
+fr|fr-tdf-dab|2|F216|F044|RMC|RMC|fr
+# Italy, DAB Italia's own list. The test service 5288 is left out.
+it|it-dabitalia-factsheet|3|51CC|5009|Radio Maria|Radio Maria|it
+it|it-dabitalia-factsheet|3|5210|5009|Radio Radicale|Radio Radicale|it
+it|it-dabitalia-factsheet|3|5214|5009|Radio Deejay|Deejay|it
+it|it-dabitalia-factsheet|3|5215|5009|R101|R101|it
+it|it-dabitalia-factsheet|3|5219|5009|Radio Capital|Capital|it
+it|it-dabitalia-factsheet|3|5233|5009|m2o|M DUE O|it
+it|it-dabitalia-factsheet|3|5245|5009|Radio 24|Radio 24|it
+it|it-dabitalia-factsheet|3|5264|5009|RDS 100% Grandi Successi|* RDS *|it
+it|it-dabitalia-factsheet|3|5286|5009|Radio 105 DAB|105 DAB|it
+it|it-dabitalia-factsheet|3|52CC|5009|RMALB.IA|RMALB.IA|it
+it|it-dabitalia-factsheet|3|5281|5009|RDS Relax|* RDS * Relax|it
+it|it-dabitalia-factsheet|3|5285|5009|Capital Funky|Capital Funky|it
+it|it-dabitalia-factsheet|3|5287|5009|m2o Dance|M DUE O DANCE|it
+it|it-dabitalia-factsheet|3|5282|5009|Radio 24 +1|Radio 24 +1|it
+it|it-dabitalia-factsheet|3|5283|5009|Deejay 30 Songs|Deejay 30 Songs|it
+it|it-dabitalia-factsheet|3|5284|5009|Radio Radicale News|RR News|it
+it|it-dabitalia-factsheet|3|5228|5009|Radio TV Serie A||it
+it|it-dabitalia-factsheet|3|5227|5009|ACI Radio|ACI Radio|it
+# Poland: only Wikipedia has them.
+pl|pl-wikipedia-dab|1|3211||Polskie Radio Program 1|PR Jedynka|pl
+pl|pl-wikipedia-dab|1|3222||Polskie Radio Program 2|PR Dwójka|pl
+pl|pl-wikipedia-dab|1|3233||Polskie Radio Program 3|PR Trójka|pl
+pl|pl-wikipedia-dab|1|32A6||Polskie Radio 24|Polskie Radio 24|pl
+pl|pl-wikipedia-dab|1|3223||Polskie Radio Czwórka|PR Czwórka|pl
+pl|pl-wikipedia-dab|1|32A3||Polskie Radio Chopin|Chopin|pl
+pl|pl-wikipedia-dab|1|32A4||Polskie Radio Dzieciom|PR Dzieciom|pl
+pl|pl-wikipedia-dab|1|32A1||Polskie Radio Kierowców|Radio Kierowców|pl
+pl|pl-wikipedia-dab|1|332A||Radio Poland|Radio Poland|en
+pl|pl-wikipedia-dab|1|32A2||Polskie Radio dla Ukrainy|PR dla UKRAINY|uk
+# Switzerland: the ensembles by id; ensembles.csv has the multiplexes of the regulator beside them, by licence.
+ensemble|ch|ch-worlddab-factsheet|4001|SRG D01|12C|Deutschschweiz
+ensemble|ch|ch-worlddab-factsheet|4041|SRG F01|12A|Suisse romande
+ensemble|ch|ch-worlddab-factsheet|4081|SRG I01|12A|Svizzera italiana
+ensemble|ch|ch-worlddab-factsheet|40C1|SRG R01|12D|Rumantsch
+ensemble|ch|ch-worlddab-factsheet|4200|SMC DCH 02|7D|Deutschschweiz
+ensemble|ch|ch-worlddab-factsheet|4201|SMC DCH 03-N|7A|Nordschweiz
+ensemble|ch|ch-worlddab-factsheet|4202|SMC DCH 03-O|9B|Ostschweiz
+ensemble|ch|ch-worlddab-factsheet|4203|SMC DCH 03-BEFR|8B|Bern, Freiburg
+ensemble|ch|ch-worlddab-factsheet|4204|SMC DCH 03-VS|11C|Oberwallis
+ensemble|ch|ch-worlddab-factsheet|4284|SMC ICH 03|8C|Ticino
+ensemble|ch|ch-worlddab-factsheet|4441|DIG F03 - GE|10D|Genève
+ensemble|ch|ch-worlddab-factsheet|4442|DIG F03 - LS|8C|Lausanne
+ensemble|ch|ch-worlddab-factsheet|4443|DIG F03 - BVS|10D|Bas-Valais
+ensemble|ch|ch-worlddab-factsheet|4404|DIG D04 - HVS|9D|Oberwallis
+ensemble|ch|ch-worlddab-factsheet|4444|DIG F03 - NY|10A|Neuchâtel, Yverdon
+ensemble|ch|ch-worlddab-factsheet|4408|DIG D04 - BISO|10D|Biel, Solothurn
+ensemble|ch|ch-worlddab-factsheet|4409|DIG D04 - BE|10A|Bern
+ensemble|ch|ch-worlddab-factsheet|4407|DIG D04 - BO|6C|Berner Oberland
+ensemble|ch|ch-worlddab-factsheet|4402|DIG D04 - AG|5D|Olten, Aarau
+ensemble|ch|ch-worlddab-factsheet|4406|DIG D04 - ZS|5D|Luzern, Zug, Stans
+ensemble|ch|ch-worlddab-factsheet|440A|DIG D04 - CS|8B|Sarganserland
+ensemble|ch|ch-worlddab-factsheet|4401|DIG D04 - ZH|9D|Zürich
+ensemble|ch|ch-worlddab-factsheet|440B|DIG D04 - SG|9D|St. Gallen
+ensemble|ch|ch-worlddab-factsheet|4403|DIG D04 - WS|5D|Winterthur, Schaffhausen
+ensemble|ch|ch-worlddab-factsheet|4405|DIG D04 - BS|10A|Basel
+ensemble|ch|ch-worlddab-factsheet|4281|DIG I02 - SOPRA|10C|Sopraceneri
+ensemble|ch|ch-worlddab-factsheet|4282|DIG I02 - SOTTO|10C|Sottoceneri

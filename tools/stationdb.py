@@ -103,13 +103,21 @@ def fm_share(cc):
     have = sum(1 for r in rows if r["freq_khz"]) if c["fm_total_unit"] == "transmitters" else len({r["station"] for r in rows})
     total = int(c["fm_total"])
     # Rounded down: 100 only when nothing is missing.
-    return {"percent": have * 1000 // total / 10, "have": have, "total": total, "unit": c["fm_total_unit"], "year": int(c["fm_total_year"]),
+    return {"percent": have * 1000 // total / 10, "have": have, "total": total, "unit": c["fm_total_unit"], "whole": whole_total(c), "year": int(c["fm_total_year"]),
             "kind": c["fm_total_kind"], "source": c["fm_total_source"]} if have else None
 
 
-def level_of(percent, word):
-    """The word for a percentage of a published total. Below half nobody can tell from the number: `national` where the national networks are in, else `some`."""
-    return "complete" if percent >= 95 else "most" if percent >= 80 else "major" if percent >= 50 else "national" if word == "national" else "some"
+def whole_total(c):
+    """Does the total of country.yaml count every transmitter? One of stations says nothing of relays, an estimate mostly counts what we have."""
+    return c["fm_total_unit"] == "transmitters" and c["fm_total_kind"] == "official"
+
+
+def level_of(percent, word, whole=True):
+    """The word for a percentage of a published total. Below half nobody can tell from the number: `national` where the national networks are in, else `some`. `complete`
+    lets a lookup trust that nothing is missing: only against an official total of transmitters ([whole]), else at most `most`."""
+    if percent >= 95 and whole:
+        return "complete"
+    return "most" if percent >= 80 else "major" if percent >= 50 else "national" if word == "national" else "some"
 
 
 def sort_key(row, columns):
@@ -145,6 +153,16 @@ def other_names(cc, root=None):
 
 
 CALL_SIGN = re.compile(r"[KWCXV][A-Z0-9]{2,6}(-(FM|AM|LP|HD[0-9]|FM[0-9]+))*")
+
+
+def told(cc, kind, root=None):
+    """-> a function: a row of [kind] -> what origins.csv says of it, {field: [(src, conf, seen, url)]}. For a program that gives a row an `origin` of its own and changes only
+    some cells: {**told(row), field: ...}, asked before the row changes, for a code or place is part of its key."""
+    out = {}
+    for o in read(cc, "origins", root):
+        if o["table"] == kind:
+            out.setdefault((o["station"], o["key"]), {}).setdefault(o["field"], []).append((o["src"], o["conf"], o["seen"], o["url"]))
+    return lambda r: {k: list(v) for k, v in out.get((r["id"] if kind == "stations" else r["station"], origin_key(kind, r)), {}).items()}
 
 
 def _origins(cc, kind, was, rows, root):
@@ -244,7 +262,7 @@ def write_country(cc, values, root=None):
             out[system + "_level"] = "some" if any(not r["until"] for r in read(cc, system, root)) else "none"
     share = fm_share(cc) if not root and out.get("fm_total") else None
     if share:           # the number decides, not the importer; for `national` see what the file said before
-        out["fm_level"] = level_of(share["percent"], was.get("fm_level") if out.get("fm_level") != "national" else "national")
+        out["fm_level"] = level_of(share["percent"], was.get("fm_level") if out.get("fm_level") != "national" else "national", share["whole"])
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.writelines(f"{k}: {out[k]}\n" for k in schema("country")["properties"] if out.get(k))
 
@@ -371,6 +389,18 @@ def outside(region, lat, lon):
     if not box:
         return 0
     return max(box[0] - float(lat), float(lat) - box[2], box[1] - float(lon), float(lon) - box[3], 0)
+
+
+def closed(url):
+    """The host, or a domain above it, may be linked to but is no source: data/_tables/closed_hosts.csv (login, robots.txt, terms) and no_program.csv."""
+    host = re.sub(r"^https?://|[/:?#].*$", "", (url or "").lower())
+    parts = host.split(".")
+    return any(".".join(parts[k:]) in _closed() for k in range(len(parts) - 1))
+
+
+@functools.lru_cache(None)
+def _closed():
+    return {r["host"] for name in ("closed_hosts", "no_program") for r in table(name)}
 
 
 def blocked():
@@ -514,6 +544,17 @@ def without_person(owner):
     return "".join(parts[i] if n == 0 else parts[i - 1] + parts[i] for n, i in enumerate(keep)).strip(" ,/-") if keep else ""
 
 
+SLOGAN = re.compile(r"""(your|our)\ (?!classical)[^\d]*(\b(voice|choice|station|source|sound|alternative|music|home|variety|friend)$|\ (for|on|in|to)\ |\#1) |
+                        (playing|where|listen\ to|everything|bringing|serving|sharing)\ | more\ music, | your\ \#1\ |
+                        today['’]?s\ (best|hottest|biggest)\b[^\d]*$ | (the\ best\ (in|music|of|mix)|america['’]s\ (best|greatest))\b[^\d]*$ | 24/7\ | positive,?\ (and\ |&\ )?encouraging\b |
+                        [\w. ]+['’]s\ [^\d]*\b(leader|station|choice|source|alternative|home\ (for|of)\ .*)$""", re.I | re.X)
+
+
+def slogan(name):
+    """Is it what a station says of itself, no name: "Your Trusted Voice", "Sydney's premier news and talk radio station"?"""
+    return bool(SLOGAN.match(name.strip()))
+
+
 def tells(place):
     """Does this place alone name one transmitter? A bare frequency does not."""
     return place[0] != "place" or bool(place[2] or place[4])
@@ -526,7 +567,7 @@ def plain_name(text):
 
 def find_ids(cc, stations, bearers):
     """caller's key -> the id the station had, or a new one. [stations]: key -> row (name), [bearers]: kind -> rows whose `station` is a key.
-    The regulator's number says most, then a name only one station has, then a name several have with the same transmitters or frequencies, then the same transmitters, then the name alone.
+    The regulator's number says most (when a station's transmitters part, the one with its name keeps the id), then a name only one station has, then a name several have with the same transmitters or frequencies, then the same transmitters, then the name alone.
     Same transmitters but another call sign and another name: the frequency was given to somebody else, a new station."""
     every = read(cc, "stations")
     old = {s["id"]: s for s in every if not s["replaced_by"]}
@@ -539,12 +580,13 @@ def find_ids(cc, stations, bearers):
     signs = {}, {}  # call signs by id, and by key
     votes = {True: {}, False: {}}  # by the regulator's number or not: key -> id -> how many transmitters
     for kind, rows in bearers.items():
-        where = {}
+        where, gone = {}, {}
         for r in read(cc, kind):
             on[0].setdefault(r["station"], set()).update(told(kind, r))
             signs[0].setdefault(r["station"], set()).update({r.get("callsign")} - {None, ""})
             if r["station"] in old and tells(place_of(r)):
-                where.setdefault(place_of(r), set()).add(r["station"])
+                (gone if r.get("until") else where).setdefault(place_of(r), set()).add(r["station"])
+        where = {**gone, **where}  # whose it was counts only where nobody has it now
         for r in rows:
             on[1].setdefault(r["station"], set()).update(told(kind, r))
             signs[1].setdefault(r["station"], set()).update({r.get("callsign")} - {None, ""})
@@ -566,7 +608,7 @@ def find_ids(cc, stations, bearers):
         for i in same:
             shared = len(on[0].get(i, set()) & on[1].get(key, set()))
             pairs.append((1 if len(same) == 1 and names[n] == 1 else 2 if shared else 4, -votes[False].get(key, {}).get(i, 0) - shared / 1000, str(key), i, key))
-        pairs += [(0 if sure else 3, -count, str(key), i, key) for sure in votes for i, count in votes[sure].get(key, {}).items()
+        pairs += [(0 if sure else 3, -count - (i in same) * 1000, str(key), i, key) for sure in votes for i, count in votes[sure].get(key, {}).items()
                   if sure or not (signs[0].get(i) and signs[1].get(key)) or signs[0][i] & signs[1][key]]
     ids, used = {}, set()
     for _, _, _, i, key in sorted(pairs, key=lambda p: p[:4]):
@@ -582,15 +624,45 @@ def find_ids(cc, stations, bearers):
 BEARERS = ("fm", "am", "dab", "hd", "drm")
 
 
+def _keep_told(cc, kind, rows, old, own):
+    """Lays over an importer's fresh [rows] what other sources told of the same transmitters: a place, a code, a PS, that origins.csv has a line for. The same is a row of
+    the station with its frequency and site; where two of [old] fit, or the importer says something itself, nothing is kept. A row that has an `origin` gets the line too."""
+    told = {}
+    for o in read(cc, "origins"):
+        if o["table"] == kind and o["src"] not in own:
+            told.setdefault((o["station"], o["key"]), {}).setdefault(o["field"], []).append((o["src"], o["conf"], o["seen"], o["url"]))
+
+    def same(r):
+        return r["station"], r.get("freq_khz") or "", plain_name(r.get("site") or "")
+
+    def groups_of(some):
+        out = {}
+        for r in some:
+            out.setdefault(same(r), []).append(r)
+        return out
+    earlier = groups_of(r for r in old if not r["until"])
+    for key, fresh in groups_of(rows).items():
+        was = earlier.get(key, ())
+        if len(fresh) != 1 or len(was) != 1 or was[0]["src"] not in own:
+            continue
+        r, was = fresh[0], was[0]
+        for field, lines in told.get((was["station"], origin_key(kind, was)), {}).items():
+            if was.get(field) and not r.get(field):
+                r.update({k: was.get(k, "") for k in (field, *(k for k, with_ in GOES_WITH.items() if with_ == field))})
+                if "origin" in r:
+                    r["origin"] = {**(r["origin"] or {}), field: lines}
+
+
 def save(cc, new, own, today, part=None, keep_cells=False, forget=False):
     """The one way an importer writes a country. [new]: kind -> its rows, stations with their ids; [own]: the ids of all sources that are
     this importer's. -> {kind: (rows written by it, rows closed)}
     - A row of a source that is not [own] stays as it is, a person's correction above all; a new row for the same transmitter gives way.
     - What the importer no longer lists is closed (`until`), never dropped: transmitters, and a station with its last one.
-      [forget]: transmitters it should never have listed go instead.
+      [forget]: transmitters it should never have listed go instead. A station whose transmitters (by the regulator's number) are all another's now is replaced by it.
     - A blocked source (data/_tables/blocked.csv) is refused; its earlier rows go, and the id of a station only it had is retired.
     - A changed name stays in names.csv as a former one. A station row's `aka` (names separated by " | ") goes there too, as call signs or other
-      spellings. [keep_cells]: cells the importer leaves empty keep what was there."""
+      spellings. [keep_cells]: cells the importer leaves empty keep what was there.
+    - A cell of a transmitter that another source filled (origins.csv) stays when the importer leaves it empty: see _keep_told."""
     removed, own = set(blocked()), set(own)
     refuse_blocked(r["src"] for rows in new.values() for r in rows if r.get("src"))
     old_stations = {s["id"]: s for s in read(cc, "stations")}
@@ -612,11 +684,16 @@ def save(cc, new, own, today, part=None, keep_cells=False, forget=False):
         if is_person(row.get("owner")):
             row["owner"] = ""
         out[i] = row
-    report, alive, had = {}, set(), set()
+    report, alive, had, had_number, number_at = {}, set(), set(), {}, {}
     for kind in BEARERS:
         old = [r for r in read(cc, kind) if r["src"] not in removed and r["station"] in out]
         had |= {r["station"] for r in old if not r["until"]}
+        if kind == "hd" and kind not in new:  # na_hd.py writes them, from the same sources as the importers of the country
+            alive |= {r["station"] for r in old if not r["until"]}
+            continue
         others = [r for r in old if r["src"] not in own]
+        new[kind] = [dict(r) for r in new.get(kind, ())]
+        _keep_told(cc, kind, new[kind], old, own)
         taken = {place_of(r) for r in others if tells(place_of(r))} | {(r["station"],) + place_of(r) for r in others}
         mine = [r for r in new.get(kind, ()) if r["src"] not in removed and not {place_of(r), (r["station"],) + place_of(r)} & taken]
         now = {(r["station"],) + place_of(r) for r in mine}
@@ -638,6 +715,12 @@ def save(cc, new, own, today, part=None, keep_cells=False, forget=False):
             closed = [r for r in closed if r["until"] != today]
         rows = others + mine + closed
         alive |= {r["station"] for r in rows if not r.get("until")}
+        for r in mine:
+            if r.get("facility"):
+                number_at[kind, r["facility"]] = r["station"]
+        for r in closed:
+            if r.get("facility") and r["until"] == today:
+                had_number.setdefault(r["station"], set()).add((kind, r["facility"]))
         report[kind] = (len(mine), fresh)
         if rows or old:
             write(cc, kind, rows, part)
@@ -647,6 +730,9 @@ def save(cc, new, own, today, part=None, keep_cells=False, forget=False):
         if s["src"] in own and i in had and i not in alive and i not in parents and not s.get("until") and not s.get("replaced_by"):
             s["until"] = today
             fresh += 1
+            heirs = {number_at.get(n) for n in had_number.get(i, ())}
+            if len(heirs) == 1 and None not in heirs:  # all it had is one other station's now
+                s["replaced_by"] = heirs.pop()
     report["stations"] = (len(listed), fresh)
     write_ids(cc, (), gone_source - listed)  # another source may still have the station
     write(cc, "stations", list(out.values()), part)

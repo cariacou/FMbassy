@@ -1,629 +1,629 @@
 station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
-pt-1gxk2,,,,87600,,,PT-09,Fornos de Algodres,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-1gxk2,,,,87600,,,PT-09,Fornos de Algodres,town,40.63,-7.54,,,,,3,pt-erc-operadores,2026-12-28
 pt-p9zxb,,,,87600,,,,Macela,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-rcfyg,,,CARDALFM,87600,,,PT-10,Pombal,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,87600,,,,Ponta Ruiva,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-wrjw6,,,RDS,87600,,,PT-15,Seixal,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-n02h9,,,AFIFENSE,87600,,,PT-16,Viana do Castelo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8zdyn,,,,87700,,,PT-04,Macedo de Cavaleiros,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,87700,,,,Mendro,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-dm4z9,,,RADIO VO,87700,,,PT-05,Penamacor,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-rcfyg,,,CARDALFM,87600,,,PT-10,Pombal,town,39.92,-8.63,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,87600,,,,Ponta Ruiva,town,39.50,-31.16,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-wrjw6,,,RDS,87600,,,PT-15,Seixal,town,38.64,-9.10,,,,,3,pt-erc-operadores,2026-12-28
+pt-n02h9,,,AFIFENSE,87600,,,PT-16,Viana do Castelo,town,41.69,-8.83,,,,,3,pt-erc-operadores,2026-12-28
+pt-8zdyn,,,,87700,,,PT-04,Macedo de Cavaleiros,town,41.54,-6.96,,,,,3,pt-erc-operadores,2026-12-28
+pt-dm4z9,,,RADIO VO,87700,,,PT-05,Penamacor,town,40.17,-7.17,,,,,3,pt-erc-operadores,2026-12-28
 pt-k3zt0,,,,87700,,,,Pico da Barrosa,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-eer23,,,MONTMURO,87800,,,PT-18,Cinfães,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,87900,,,,Lousã,,,,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-p9zxb,8201,E4,ANTENA 1,87700,,,,Mendro,tx,38.27,-7.72,,,,,3,pt-antena1-frequencias,2026-12-29
+pt-eer23,,,MONTMURO,87800,,,PT-18,Cinfães,town,41.07,-8.09,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,87900,,,,Lousã,tx,40.06,-8.22,,,,,3,pt-antena1-frequencias,2026-12-28
 pt-p9zxb,,,,87900,,,,S. Domingos,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-3x3mj,,,,88000,,,,Braga,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-3x3mj,,,,88000,,,,Minhéu,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-3x3mj,,,,88000,,,,Moledo,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-k3zt0,,,,88000,,,,Nordeste,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-3x3mj,,,,88000,,,,Paredes de Coura,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-9ssc1,,,,88000,,,PT-11,Sintra,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ybse3,,,BENEDITA,88100,,,PT-10,Alcobaça,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,88100,,,,Faro,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-p15tc,,,OBSRVDOR,88100,,,PT-01,São João da Madeira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-yr4be,,,ULTRAFM,88200,,,PT-11,Vila Franca de Xira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,88200,,,,Viseu,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-3x3mj,,,,88300,,,,Coimbra,,,,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-3x3mj,,,,88000,,,,Braga,town,41.55,-8.42,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-3x3mj,,,,88000,,,,Minhéu,tx,41.55,-7.69,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-3x3mj,,,,88000,,,,Moledo,town,41.85,-8.86,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-k3zt0,,,,88000,,,,Nordeste,town,37.83,-25.15,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-3x3mj,,,,88000,,,,Paredes de Coura,town,41.91,-8.56,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-9ssc1,,,,88000,,,PT-11,Sintra,town,38.48,-9.39,,,,,3,pt-erc-operadores,2026-12-28
+pt-ybse3,,,BENEDITA,88100,,,PT-10,Alcobaça,town,39.55,-8.98,,,,,3,pt-erc-operadores,2026-12-28
+pt-p15tc,,,OBSRVDOR,88100,,,PT-01,São João da Madeira,town,40.90,-8.49,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,8203,E4,,88100,,,,Faro,town,37.02,-7.93,,,,,3,pt-radiocomercial-frequencias,2026-12-29
+pt-yr4be,,,ULTRAFM,88200,,,PT-11,Vila Franca de Xira,town,38.96,-8.99,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,88200,,,,Viseu,town,40.66,-7.91,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-3x3mj,,,,88300,,,,Coimbra,town,40.21,-8.42,,,,,3,pt-antena2-frequencias,2026-12-28
 pt-p9zxb,,,,88300,,,,Muro,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-8cxz6,,,,88400,,,PT-14,Golegã,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,88400,,,,Guarda,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-3x3mj,,,,88400,,,,Pico do Areeiro,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-p9zxb,,,,88400,,,,Serra de Ossa,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-qn2p4,,,ARGANIL,88500,,,PT-06,Arganil,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-mz9wx,,,ATLANTDA,88500,,,PT-20,Ponta Delgada,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8shdv,,,RJS,88600,,,PT-15,Setúbal,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-sey3b,,,LINEAR,88600,,,PT-13,Vila do Conde,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,88700,,,,Montejunto,,,,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-8cxz6,,,,88400,,,PT-14,Golegã,town,39.40,-8.49,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,88400,,,,Guarda,town,40.54,-7.27,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-3x3mj,,,,88400,,,,Pico do Areeiro,tx,32.72,-16.93,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-p9zxb,,,,88400,,,,Serra de Ossa,tx,38.72,-7.60,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-qn2p4,,,ARGANIL,88500,,,PT-06,Arganil,town,40.22,-8.05,,,,,3,pt-erc-operadores,2026-12-28
+pt-mz9wx,84CB,E4,ATLANTDA,88500,,,PT-20,Ponta Delgada,town,37.74,-25.67,,,,,3,pt-erc-operadores,2026-12-29
+pt-8shdv,,,RJS,88600,,,PT-15,Setúbal,town,38.52,-8.89,,,,,3,pt-erc-operadores,2026-12-28
+pt-sey3b,,,LINEAR,88600,,,PT-13,Vila do Conde,town,41.35,-8.75,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,88700,,,,Montejunto,tx,39.17,-9.05,,,,,3,pt-antena2-frequencias,2026-12-28
 pt-p9zxb,,,,88700,,,,Pico do Geraldo,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-nx3sg,,,,88700,,,,Viseu,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-jan59,,,88.8FM,88800,,,PT-30,Funchal,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-gxzfq,,,,88800,,,PT-01,Vagos,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,88900,,,,Alcoutim,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-3x3mj,,,,88900,,,,Banática,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-p9zxb,,,,88900,,,,Cabeço Gordo,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-p9zxb,,,,88900,,,,Monchique,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-nx3sg,,,,88900,,,,Vila Real,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-y56p5,,,R.LIMITE,89000,,,PT-18,Castro Daire,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,89000,,,,Leiria,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-s6sts,,,RADIOMFM,89000,,,PT-13,Póvoa de Varzim,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-hxhgg,,,LEZIRIA,89100,,,PT-11,Vila Franca de Xira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-dn92x,,,RBA,89200,,,PT-04,Bragança,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,89200,,,,Serra do Cume,,,,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-nx3sg,,,,88700,,,,Viseu,town,40.66,-7.91,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-jan59,,,88.8FM,88800,,,PT-30,Funchal,town,32.67,-16.93,,,,,3,pt-erc-operadores,2026-12-28
+pt-gxzfq,,,,88800,,,PT-01,Vagos,town,40.56,-8.68,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,88900,,,,Alcoutim,town,37.47,-7.47,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-3x3mj,,,,88900,,,,Banática,town,38.67,-9.20,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-p9zxb,,,,88900,,,,Cabeço Gordo,tx,38.57,-28.72,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-p9zxb,,,,88900,,,,Monchique,town,37.32,-8.56,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-nx3sg,,,,88900,,,,Vila Real,town,41.30,-7.74,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-y56p5,,,R.LIMITE,89000,,,PT-18,Castro Daire,town,40.90,-7.93,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,89000,,,,Leiria,town,39.74,-8.81,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-s6sts,,,RADIOMFM,89000,,,PT-13,Póvoa de Varzim,town,41.38,-8.76,,,,,3,pt-erc-operadores,2026-12-28
+pt-hxhgg,,,LEZIRIA,89100,,,PT-11,Vila Franca de Xira,town,38.96,-8.99,,,,,3,pt-erc-operadores,2026-12-28
+pt-dn92x,,,RBA,89200,,,PT-04,Bragança,town,41.81,-6.76,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,89200,,,,Serra do Cume,tx,38.70,-27.12,,,,,3,pt-antena2-frequencias,2026-12-28
 pt-wfqvc,,,R.S.V.,89200,,,PT-30,São Vicente,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,89300,,,,Caniço,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-3x3mj,,,,89300,,,,Lousã,,,,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-k3zt0,,,,89300,,,,Caniço,town,32.65,-16.84,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-3x3mj,,,,89300,,,,Lousã,tx,40.06,-8.22,,,,,3,pt-antena2-frequencias,2026-12-28
 pt-3x3mj,,,,89300,,,,S. Domingos,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-nx3sg,,,,89300,,,,Viana do Castelo,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-dxxfk,,,TSF,89500,,,PT-11,Lisboa,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-f8st0,,,,89500,,,PT-13,Matosinhos,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,89500,,,,Pico das Éguas,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-8vskq,,,,89600,,,,Faro,,,,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-nx3sg,,,,89300,,,,Viana do Castelo,town,41.69,-8.83,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-dxxfk,,,TSF,89500,,,PT-11,Lisboa,town,38.73,-9.15,,,,,3,pt-erc-operadores,2026-12-28
+pt-f8st0,,,,89500,,,PT-13,Matosinhos,town,41.18,-8.69,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,89500,,,,Pico das Éguas,tx,37.83,-25.75,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-8vskq,,,,89600,,,,Faro,town,37.02,-7.93,,,,,3,pt-rfm-frequencias,2026-12-28
 pt-ynr80,,,R._LIVRE,89600,,,PT-09,Gouveia,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-kjqk8,,,,89600,,,PT-30,Machico,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,89600,,,,Valença,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-8vskq,,,,89700,,,,Braga,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-w0v8g,,,AZFM,89700,,,PT-01,Oliveira de Azeméis,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,89700,,,,Porto,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,89700,,,,Évora,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-k3zt0,,,,89800,,,,Funchal (Monte),,,,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-kjqk8,,,,89600,,,PT-30,Machico,town,32.72,-16.77,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,89600,,,,Valença,town,42.03,-8.65,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-8vskq,,,,89700,,,,Braga,town,41.55,-8.42,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-w0v8g,,,AZFM,89700,,,PT-01,Oliveira de Azeméis,town,40.84,-8.48,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,89700,,,,Porto,town,41.15,-8.61,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,89700,,,,Évora,town,38.57,-7.90,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-k3zt0,,,,89800,,,,Funchal (Monte),town,32.67,-16.90,,,,,3,pt-antena3-frequencias,2026-12-28
 pt-k3zt0,,,,89800,,,,Santa Clara,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-p9zxb,,,,89900,,,,Castelo Branco,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-8vskq,,,,89900,,,,Lisboa,,,,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-p9zxb,,,,89900,,,,Castelo Branco,town,39.82,-7.49,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-8vskq,,,,89900,,,,Lisboa,town,38.73,-9.15,,,,,3,pt-rfm-frequencias,2026-12-28
 pt-3x3mj,,,,89900,,,,Pico Bartolomeu,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-8vskq,,,,89900,,,,Setúbal,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-cshav,,,ALIVE FM,89900,,,PT-18,Sátão,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,90000,,,,Beja,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-9ssc1,,,,90000,,,PT-06,Coimbra,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-dn92x,,,M80PORTO,90000,,,PT-13,Porto,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-rt8pb,,,,90000,,,PT-02,Vidigueira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-51gws,,,SALSIANA,90100,,,PT-17,Alijó,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-0m5my,,,ALVOR FM,90100,,,PT-08,Portimão,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-sz6mf,,,Vozdaria,90200,,,PT-01,Estarreja,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-dc2f1,,,R80,90200,,,PT-20,Nordeste,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,90200,,,,Ponta do Pargo,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-p9zxb,,,,90300,,,,Miranda do Douro,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-t4vnd,,,ANT.SUL,90400,,,PT-02,Almodôvar,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,90400,,,,Braga,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-4bpdh,,,CM RADIO,90400,,,PT-11,Lisboa,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,90400,,,,Porto,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,90400,,,,Viana do Castelo,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-zqrd4,,,RRTAVORA,90500,,,PT-18,Moimenta da Beira,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,89900,,,,Setúbal,town,38.52,-8.89,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-cshav,,,ALIVE FM,89900,,,PT-18,Sátão,town,40.74,-7.73,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,90000,,,,Beja,town,38.01,-7.86,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-9ssc1,,,,90000,,,PT-06,Coimbra,town,40.21,-8.42,,,,,3,pt-erc-operadores,2026-12-28
+pt-dn92x,,,M80PORTO,90000,,,PT-13,Porto,town,41.15,-8.61,,,,,3,pt-erc-operadores,2026-12-28
+pt-rt8pb,,,,90000,,,PT-02,Vidigueira,town,38.21,-7.80,,,,,3,pt-erc-operadores,2026-12-28
+pt-51gws,,,SALSIANA,90100,,,PT-17,Alijó,town,41.28,-7.47,,,,,3,pt-erc-operadores,2026-12-28
+pt-0m5my,,,ALVOR FM,90100,,,PT-08,Portimão,town,37.14,-8.54,,,,,3,pt-erc-operadores,2026-12-28
+pt-sz6mf,,,Vozdaria,90200,,,PT-01,Estarreja,town,40.76,-8.57,,,,,3,pt-erc-operadores,2026-12-28
+pt-dc2f1,,,R80,90200,,,PT-20,Nordeste,town,37.83,-25.15,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,90200,,,,Ponta do Pargo,town,32.81,-17.25,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-p9zxb,,,,90300,,,,Miranda do Douro,town,41.50,-6.27,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-t4vnd,,,ANT.SUL,90400,,,PT-02,Almodôvar,town,37.51,-8.06,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,90400,,,,Braga,town,41.55,-8.42,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-4bpdh,,,CM RADIO,90400,,,PT-11,Lisboa,town,38.73,-9.15,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,90400,,,,Porto,town,41.15,-8.61,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,90400,,,,Viana do Castelo,town,41.69,-8.83,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-zqrd4,,,RRTAVORA,90500,,,PT-18,Moimenta da Beira,town,40.98,-7.62,,,,,3,pt-erc-operadores,2026-12-28
 pt-p9zxb,,,,90500,,,,St.ª Bárbara,,,,,,,,3,pt-antena1-frequencias,2026-12-28
 pt-p9zxb,,,,90500,,,,Sta. Bárbara,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-ddfnq,,,,90500,,,PT-14,Tomar,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8w9hw,,,GUADIANA,90500,,,PT-08,Vila Real de Santo António,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-9ssc1,,,,90600,,,PT-13,Gondomar,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,90600,,,,Grândola,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-g2kay,,,CAMPANAR,90600,,,PT-07,Vila Viçosa,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,90800,,,,Aveiro,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-nx3sg,,,,90800,,,,Coimbra,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-ddfnq,,,,90500,,,PT-14,Tomar,town,39.60,-8.41,,,,,3,pt-erc-operadores,2026-12-28
+pt-8w9hw,,,GUADIANA,90500,,,PT-08,Vila Real de Santo António,town,37.20,-7.42,,,,,3,pt-erc-operadores,2026-12-28
+pt-9ssc1,,,,90600,,,PT-13,Gondomar,town,41.14,-8.53,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,90600,,,,Grândola,town,38.18,-8.57,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-g2kay,,,CAMPANAR,90600,,,PT-07,Vila Viçosa,town,38.78,-7.42,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,90800,,,,Aveiro,town,40.65,-8.65,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-nx3sg,,,,90800,,,,Coimbra,town,40.21,-8.42,,,,,3,pt-radiocomercial-frequencias,2026-12-28
 pt-k3zt0,,,,90800,,,,Encumeada,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-nx3sg,,,,90800,,,,Leiria,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-k3zt0,,,,90800,,,,Pico do Facho,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-d7tpy,,,GEICE FM,90800,,,PT-16,Viana do Castelo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,90800,,,,Viseu,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-rzzrt,,,ALTITUDE,90900,,,PT-09,Guarda,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-0njmg,,,POPULAR,90900,,,PT-15,Montijo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,90900,,,,Mértola,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-3x3mj,,,,91000,,,,Achadas da Cruz,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-493v0,,,AMALIA,91000,,,PT-13,Matosinhos,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-atex3,,,CANAL FM,91000,,,PT-20,Povoação,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-y294s,,,91 FM,91000,,,PT-10,Óbidos,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,91100,,,,Bornes,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-3x3mj,,,,91100,,,,Mendro,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-e3qy4,,,RCS,91200,,,PT-11,Sintra,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ancvc,,,OBSRVDOR,91200,,,PT-18,Tondela,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,91300,,,,Braga,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-k3zt0,,,,91300,,,,Gaula,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-5fzmv,,,,91300,,,PT-15,Grândola,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-vdvem,,,ANTENA 9,91300,,,PT-20,Horta,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-aedn7,,,CONDSTVL,91300,,,PT-05,Sertã,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ewwr5,,,IRIS FM,91400,,,PT-14,Benavente,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-hvech,,,,91400,,,PT-18,Tabuaço,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,91500,,,,Alcoutim,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-1bspe,,,RADELVAS,91500,,,PT-12,Elvas,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,91500,,,,Monchique,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-t3rb9,,,REGIONAL,91500,,,PT-04,Vimioso,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ysnvj,,,CIDADEFM,91600,,,PT-11,Lisboa,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,91600,,,,Manteigas,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-a6nek,,,R.PRAIA,91600,,,PT-30,Porto Santo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-hzqqn,,,ALTO AVE,91600,,,PT-03,Vieira do Minho,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,91700,,,,Aveiro,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,91700,,,,Castelo Branco,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,91700,,,,Coimbra,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,91700,,,,Guarda,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,91700,,,,Leiria,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,91700,,,,Portalegre,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,91700,,,,Santarém,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-45zkw,,,Contrast,91700,,,PT-16,Valença,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,91700,,,,Viseu,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-3x3mj,,,,91800,,,,Nordestinho,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-60zbw,,,RCP,91800,,,PT-13,Penafiel,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-260be,,,RECORD A,91800,,,PT-08,Silves,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-9sgb8,,,BARCELOS,91900,,,PT-03,Barcelos,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,91900,,,,Bragança,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-3x3mj,,,,91900,,,,Morro Alto,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-nx3sg,,,,92000,,,,Beja,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-8e274,,,RCBRANCO,92000,,,PT-05,Castelo Branco,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-h4gx9,,,PEFFM,92000,,,PT-30,Funchal,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,90800,,,,Leiria,town,39.74,-8.81,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-k3zt0,,,,90800,,,,Pico do Facho,tx,32.72,-16.75,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-d7tpy,,,GEICE FM,90800,,,PT-16,Viana do Castelo,town,41.69,-8.83,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,90800,,,,Viseu,town,40.66,-7.91,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-rzzrt,,,ALTITUDE,90900,,,PT-09,Guarda,town,40.54,-7.27,,,,,3,pt-erc-operadores,2026-12-28
+pt-0njmg,,,POPULAR,90900,,,PT-15,Montijo,town,38.71,-8.97,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,90900,,,,Mértola,town,37.64,-7.66,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-3x3mj,,,,91000,,,,Achadas da Cruz,town,32.83,-17.22,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-493v0,,,AMALIA,91000,,,PT-13,Matosinhos,town,41.18,-8.69,,,,,3,pt-erc-operadores,2026-12-28
+pt-y294s,,,91 FM,91000,,,PT-10,Óbidos,town,39.36,-9.16,,,,,3,pt-erc-operadores,2026-12-28
+pt-atex3,847F,E4,CANAL FM,91000,,,PT-20,Povoação,town,37.75,-25.25,,,,,3,pt-erc-operadores,2026-12-29
+pt-3x3mj,,,,91100,,,,Bornes,tx,41.43,-7.01,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-3x3mj,,,,91100,,,,Mendro,tx,38.27,-7.72,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-e3qy4,,,RCS,91200,,,PT-11,Sintra,town,38.48,-9.39,,,,,3,pt-erc-operadores,2026-12-28
+pt-ancvc,,,OBSRVDOR,91200,,,PT-18,Tondela,town,40.52,-8.08,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,91300,,,,Braga,town,41.55,-8.42,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-k3zt0,,,,91300,,,,Gaula,town,32.67,-16.82,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-5fzmv,,,,91300,,,PT-15,Grândola,town,38.18,-8.57,,,,,3,pt-erc-operadores,2026-12-28
+pt-vdvem,,,ANTENA 9,91300,,,PT-20,Horta,town,38.54,-28.63,,,,,3,pt-erc-operadores,2026-12-28
+pt-aedn7,,,CONDSTVL,91300,,,PT-05,Sertã,town,39.80,-8.10,,,,,3,pt-erc-operadores,2026-12-28
+pt-ewwr5,,,IRIS FM,91400,,,PT-14,Benavente,town,38.98,-8.81,,,,,3,pt-erc-operadores,2026-12-28
+pt-hvech,,,,91400,,,PT-18,Tabuaço,town,41.12,-7.57,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,91500,,,,Alcoutim,town,37.47,-7.47,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-1bspe,,,RADELVAS,91500,,,PT-12,Elvas,town,38.88,-7.16,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,91500,,,,Monchique,town,37.32,-8.56,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-t3rb9,,,REGIONAL,91500,,,PT-04,Vimioso,town,41.58,-6.53,,,,,3,pt-erc-operadores,2026-12-28
+pt-ysnvj,,,CIDADEFM,91600,,,PT-11,Lisboa,town,38.73,-9.15,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,91600,,,,Manteigas,town,40.40,-7.54,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-a6nek,,,R.PRAIA,91600,,,PT-30,Porto Santo,town,33.06,-16.33,,,,,3,pt-erc-operadores,2026-12-28
+pt-hzqqn,,,ALTO AVE,91600,,,PT-03,Vieira do Minho,town,41.63,-8.14,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,91700,,,,Aveiro,town,40.65,-8.65,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,91700,,,,Castelo Branco,town,39.82,-7.49,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,91700,,,,Coimbra,town,40.21,-8.42,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,91700,,,,Guarda,town,40.54,-7.27,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,91700,,,,Leiria,town,39.74,-8.81,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,91700,,,,Portalegre,town,39.29,-7.43,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,91700,,,,Santarém,town,39.23,-8.69,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-45zkw,,,Contrast,91700,,,PT-16,Valença,town,42.03,-8.65,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,91700,,,,Viseu,town,40.66,-7.91,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-3x3mj,,,,91800,,,,Nordestinho,town,37.85,-25.20,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-60zbw,,,RCP,91800,,,PT-13,Penafiel,town,41.21,-8.28,,,,,3,pt-erc-operadores,2026-12-28
+pt-260be,,,RECORD A,91800,,,PT-08,Silves,town,37.19,-8.44,,,,,3,pt-erc-operadores,2026-12-28
+pt-9sgb8,,,BARCELOS,91900,,,PT-03,Barcelos,town,41.53,-8.62,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,91900,,,,Bragança,town,41.81,-6.76,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-3x3mj,,,,91900,,,,Morro Alto,tx,39.46,-31.22,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-nx3sg,,,,92000,,,,Beja,town,38.01,-7.86,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-8e274,,,RCBRANCO,92000,,,PT-05,Castelo Branco,town,39.82,-7.49,,,,,3,pt-erc-operadores,2026-12-28
+pt-h4gx9,,,PEFFM,92000,,,PT-30,Funchal,town,32.67,-16.93,,,,,3,pt-erc-operadores,2026-12-28
 pt-p9zxb,,,,92000,,,,Maçapez,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-sgh8n,,,SINTONIA,92000,,,PT-01,Santa Maria da Feira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,92000,,,,Évora,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-sgh8n,,,SINTONIA,92000,,,PT-01,Santa Maria da Feira,town,40.93,-8.54,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,92000,,,,Évora,town,38.57,-7.90,,,,,3,pt-radiocomercial-frequencias,2026-12-28
 pt-4wpwm,8099,E4,,92000,,,,,,,,,,,,1,pt-wikidata,2026-12-28
-pt-493v0,8407,E4,AMALIA,92000,,,PT-11,Loures,,,,,,,,1,pt-erc-operadores,2026-12-28
+pt-493v0,8407,E4,AMALIA,92000,,,PT-11,Loures,town,38.83,-9.17,,,,,1,pt-erc-operadores,2026-12-28
 pt-r9e88,,,RR,92100,,,,,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-yc398,,,MAIORCA,92100,,,PT-06,Figueira da Foz,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ma9zd,,,,92100,,,PT-09,Trancoso,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,92200,,,,Aveiro,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-h3whj,,,RDS 92.2,92200,,,PT-11,Azambuja,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-yc398,,,MAIORCA,92100,,,PT-06,Figueira da Foz,town,40.15,-8.86,,,,,3,pt-erc-operadores,2026-12-28
+pt-ma9zd,,,,92100,,,PT-09,Trancoso,town,40.78,-7.35,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,92200,,,,Aveiro,town,40.65,-8.65,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-h3whj,,,RDS 92.2,92200,,,PT-11,Azambuja,town,39.07,-8.87,,,,,3,pt-erc-operadores,2026-12-28
 pt-p9zxb,,,,92200,,,,Cascalho Negro,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-vy9p2,,,,92200,,,PT-13,Felgueiras,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,92200,,,,Mértola,,,,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-vy9p2,,,,92200,,,PT-13,Felgueiras,town,41.37,-8.19,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,92200,,,,Mértola,town,37.64,-7.66,,,,,3,pt-antena2-frequencias,2026-12-28
 pt-3x3mj,,,,92200,,,,Rendufe,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-fj9sz,,,,92300,,,PT-10,Alvaiázere,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-9eby2,,,RARMAMAR,92300,,,PT-18,Armamar,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,92300,,,,Moledo,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-k3zt0,,,,92300,,,,Paredes de Coura,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-9ssc1,844E,E4,MEGAHITS,92400,,,PT-11,Lisboa,,,,,,,,2,pt-erc-operadores,2026-12-28
-pt-ymg66,,,RCB,92500,,,PT-05,Fundão,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,92500,,,,Monte da Virgem,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-mc00j,,,SANTANA,92500,,,PT-30,Santana,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-abar7,,,ALJUSTRL,92600,,,PT-02,Aljustrel,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-0je4q,,,RDS 92.6,92600,,,PT-01,Mealhada,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-91dj8,,,OBSRVDOR,92600,,,PT-14,Rio Maior,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-q7n8g,,,ERA-FM,92700,,,PT-13,Amarante,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-fj9sz,,,,92300,,,PT-10,Alvaiázere,town,39.82,-8.38,,,,,3,pt-erc-operadores,2026-12-28
+pt-9eby2,,,RARMAMAR,92300,,,PT-18,Armamar,town,41.11,-7.69,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,92300,,,,Moledo,town,41.85,-8.86,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-k3zt0,,,,92300,,,,Paredes de Coura,town,41.91,-8.56,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-9ssc1,844E,E4,MEGAHITS,92400,,,PT-11,Lisboa,town,38.73,-9.15,,,,,2,pt-erc-operadores,2026-12-28
+pt-ymg66,,,RCB,92500,,,PT-05,Fundão,town,40.14,-7.50,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,92500,,,,Monte da Virgem,tx,41.11,-8.59,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-mc00j,,,SANTANA,92500,,,PT-30,Santana,town,32.80,-16.88,,,,,3,pt-erc-operadores,2026-12-28
+pt-abar7,,,ALJUSTRL,92600,,,PT-02,Aljustrel,town,37.88,-8.17,,,,,3,pt-erc-operadores,2026-12-28
+pt-0je4q,,,RDS 92.6,92600,,,PT-01,Mealhada,town,40.38,-8.45,,,,,3,pt-erc-operadores,2026-12-28
+pt-91dj8,,,OBSRVDOR,92600,,,PT-14,Rio Maior,town,39.34,-8.94,,,,,3,pt-erc-operadores,2026-12-28
+pt-q7n8g,,,ERA-FM,92700,,,PT-13,Amarante,town,41.27,-8.08,,,,,3,pt-erc-operadores,2026-12-28
 pt-p9zxb,,,,92700,,,,Pico Bartolomeu,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-p9zxb,,,,92800,,,,Bornes,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-f8st0,,,SMOOTHFI,92800,,,PT-10,Figueiró dos Vinhos,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ax7js,,,OBSRVDOR,92800,,,PT-11,Loures,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-w5n9a,,,,92800,,,PT-16,Monção,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-0ewga,,,RP-MOURA,92800,,,PT-02,Moura,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,92800,,,,Bornes,tx,41.43,-7.01,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-f8st0,,,SMOOTHFI,92800,,,PT-10,Figueiró dos Vinhos,town,39.90,-8.28,,,,,3,pt-erc-operadores,2026-12-28
+pt-ax7js,,,OBSRVDOR,92800,,,PT-11,Loures,town,38.83,-9.17,,,,,3,pt-erc-operadores,2026-12-28
+pt-w5n9a,,,,92800,,,PT-16,Monção,town,42.08,-8.48,,,,,3,pt-erc-operadores,2026-12-28
+pt-0ewga,,,RP-MOURA,92800,,,PT-02,Moura,town,38.14,-7.45,,,,,3,pt-erc-operadores,2026-12-28
 pt-srssg,804F,E4,,92800,,,,,,,,,,,,1,pt-wikidata,2026-12-28
-pt-9ssc1,,,RC-MINHO,92900,,,PT-03,Braga,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,92900,,,,Cabeço Verde,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-3x3mj,,,,92900,,,,Portalegre,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-4zvbq,,,,93000,,,PT-02,Castro Verde,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-dn92x,,,M80LEIRI,93000,,,PT-10,Leiria,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-4cmen,,,RLAFOES,93000,,,PT-18,São Pedro do Sul,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-9ssc1,,,RC-MINHO,92900,,,PT-03,Braga,town,41.55,-8.42,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,92900,,,,Cabeço Verde,tx,38.58,-28.77,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-3x3mj,,,,92900,,,,Portalegre,town,39.29,-7.43,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-4zvbq,,,,93000,,,PT-02,Castro Verde,town,37.70,-8.09,,,,,3,pt-erc-operadores,2026-12-28
+pt-dn92x,,,M80LEIRI,93000,,,PT-10,Leiria,town,39.74,-8.81,,,,,3,pt-erc-operadores,2026-12-28
+pt-4cmen,,,RLAFOES,93000,,,PT-18,São Pedro do Sul,town,40.76,-8.07,,,,,3,pt-erc-operadores,2026-12-28
 pt-p9zxb,,,,93100,,,,Encumeada,,,,,,,,3,pt-antena1-frequencias,2026-12-28
 pt-dn92x,,,,93100,,,PT-04,Mogadouro,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8n3e2,,,,93100,,,PT-01,Ovar,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,93100,,,,Pico do Facho,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-3x3mj,,,,93200,,,,Elvas,,,,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-8n3e2,,,,93100,,,PT-01,Ovar,town,40.86,-8.63,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,93100,,,,Pico do Facho,tx,32.72,-16.75,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-3x3mj,,,,93200,,,,Elvas,town,38.88,-7.16,,,,,3,pt-antena2-frequencias,2026-12-28
 pt-3x3mj,,,,93200,,,,Macela,,,,,,,,3,pt-antena2-frequencias,2026-12-28
 pt-8vskq,8231,E4,RFM,93200,,,,,,,,,,,,2,pt-erc-operadores,2026-12-28
-pt-s8gdx,,,Marco FM,93300,,,PT-13,Marco de Canaveses,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-s8gdx,,,Marco FM,93300,,,PT-13,Marco de Canaveses,town,41.18,-8.15,,,,,3,pt-erc-operadores,2026-12-28
 pt-k3zt0,,,,93300,,,,Paúl da Serra,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-3x3mj,,,,93400,,,,Faro,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-3x3mj,,,,93400,,,,Marofa,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-y4kt5,,,,93400,,,PT-06,Penela,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-4ab5b,,,ALENQUER,93500,,,PT-11,Alenquer,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-6jeae,,,,93500,,,PT-17,Chaves,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,93500,,,,Lajes do Pico,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-p9zxb,,,,93500,,,,Morro Alto,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-pt3vq,,,NOV3CINC,93500,,,PT-03,Póvoa de Lanhoso,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,93600,,,,Furnas,,,,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-3x3mj,,,,93400,,,,Faro,town,37.02,-7.93,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-3x3mj,,,,93400,,,,Marofa,tx,40.86,-7.03,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-y4kt5,,,,93400,,,PT-06,Penela,town,40.03,-8.38,,,,,3,pt-erc-operadores,2026-12-28
+pt-4ab5b,,,ALENQUER,93500,,,PT-11,Alenquer,town,39.05,-9.01,,,,,3,pt-erc-operadores,2026-12-28
+pt-6jeae,,,,93500,,,PT-17,Chaves,town,41.74,-7.47,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,93500,,,,Lajes do Pico,town,38.40,-28.25,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-p9zxb,,,,93500,,,,Morro Alto,tx,39.46,-31.22,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-pt3vq,,,NOV3CINC,93500,,,PT-03,Póvoa de Lanhoso,town,41.58,-8.27,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,93600,,,,Furnas,town,37.78,-25.31,,,,,3,pt-antena1-frequencias,2026-12-28
 pt-8vskq,,,,93600,,,,Madeira,,,,,,,,3,pt-rfm-frequencias,2026-12-28
 pt-p9zxb,,,,93600,,,,Montargil,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-09gky,,,RCS,93600,,,PT-09,Seia,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-r9y2w,,,CERVEIRA,93600,,,PT-16,Vila Nova de Cerveira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-tjzb7,,,CENTRAL,93700,,,PT-11,Amadora,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-c3ckn,,,,93800,,,PT-07,Borba,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-09gky,,,RCS,93600,,,PT-09,Seia,town,40.42,-7.71,,,,,3,pt-erc-operadores,2026-12-28
+pt-r9y2w,,,CERVEIRA,93600,,,PT-16,Vila Nova de Cerveira,town,41.94,-8.74,,,,,3,pt-erc-operadores,2026-12-28
+pt-tjzb7,,,CENTRAL,93700,,,PT-11,Amadora,town,38.75,-9.23,,,,,3,pt-erc-operadores,2026-12-28
+pt-c3ckn,,,,93800,,,PT-07,Borba,town,38.81,-7.45,,,,,3,pt-erc-operadores,2026-12-28
 pt-p9zxb,,,,93800,,,,Espalamaca,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-q0pb8,,,ON FM,93800,,,PT-11,Torres Vedras,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-fcejf,,,TDS,93900,,,PT-15,Alcácer do Sal,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,93900,,,,Bragança,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-3x3mj,,,,93900,,,,Gardunha,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-48ska,,,RDS 94.0,94000,,,PT-08,Albufeira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-j0azn,,,OBSRVDOR,94000,,,PT-10,Leiria,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-tj96z,,,CID.HOJE,94000,,,PT-03,Vila Nova de Famalicão,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-2p5yp,,,RDS94.00,94100,,,PT-18,Lamego,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,94100,,,,Pico do Areeiro,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-p9zxb,,,,94100,,,,Ponta Delgada,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-eym8z,,,DIANA-EV,94100,,,PT-07,Évora,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-wcw69,,,RDS 94.2,94200,,,PT-11,Cadaval,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-jsatj,,,OURIQUE,94200,,,PT-02,Ourique,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,94200,,,,Povoação,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-fxss5,,,,94300,,,PT-13,Maia,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,94300,,,,Viseu,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-8n6c3,,,RCA-SUL,94400,,,PT-08,Alcoutim,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-dn92x,,,M80AVEIR,94400,,,PT-01,Aveiro,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,94400,,,,Monsanto,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-p9zxb,,,,94500,,,,Arrife,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-28k0g,,,,94500,,,PT-07,Estremoz,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-qfjjj,,,,94500,,,PT-06,Miranda do Corvo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-thct1,,,REGIONAL,94500,,,PT-17,Sabrosa,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-q0pb8,,,ON FM,93800,,,PT-11,Torres Vedras,town,39.09,-9.26,,,,,3,pt-erc-operadores,2026-12-28
+pt-fcejf,,,TDS,93900,,,PT-15,Alcácer do Sal,town,38.37,-8.51,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,93900,,,,Bragança,town,41.81,-6.76,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-3x3mj,,,,93900,,,,Gardunha,tx,40.08,-7.53,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-48ska,,,RDS 94.0,94000,,,PT-08,Albufeira,town,37.09,-8.25,,,,,3,pt-erc-operadores,2026-12-28
+pt-j0azn,,,OBSRVDOR,94000,,,PT-10,Leiria,town,39.74,-8.81,,,,,3,pt-erc-operadores,2026-12-28
+pt-tj96z,,,CID.HOJE,94000,,,PT-03,Vila Nova de Famalicão,town,41.41,-8.52,,,,,3,pt-erc-operadores,2026-12-28
+pt-2p5yp,,,RDS94.00,94100,,,PT-18,Lamego,town,41.10,-7.81,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,94100,,,,Pico do Areeiro,tx,32.72,-16.93,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-p9zxb,,,,94100,,,,Ponta Delgada,town,37.74,-25.67,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-eym8z,,,DIANA-EV,94100,,,PT-07,Évora,town,38.57,-7.90,,,,,3,pt-erc-operadores,2026-12-28
+pt-wcw69,,,RDS 94.2,94200,,,PT-11,Cadaval,town,39.24,-9.10,,,,,3,pt-erc-operadores,2026-12-28
+pt-jsatj,,,OURIQUE,94200,,,PT-02,Ourique,town,37.65,-8.23,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,94200,,,,Povoação,town,37.75,-25.25,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-fxss5,,,,94300,,,PT-13,Maia,town,41.24,-8.62,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,94300,,,,Viseu,town,40.66,-7.91,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-8n6c3,,,RCA-SUL,94400,,,PT-08,Alcoutim,town,37.47,-7.47,,,,,3,pt-erc-operadores,2026-12-28
+pt-dn92x,,,M80AVEIR,94400,,,PT-01,Aveiro,town,40.65,-8.65,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,94400,,,,Monsanto,tx,38.73,-9.19,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-p9zxb,,,,94500,,,,Arrife,town,38.39,-28.22,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-28k0g,,,,94500,,,PT-07,Estremoz,town,38.84,-7.59,,,,,3,pt-erc-operadores,2026-12-28
+pt-qfjjj,,,,94500,,,PT-06,Miranda do Corvo,town,40.09,-8.33,,,,,3,pt-erc-operadores,2026-12-28
+pt-thct1,,,REGIONAL,94500,,,PT-17,Sabrosa,town,41.27,-7.58,,,,,3,pt-erc-operadores,2026-12-28
 pt-3x3mj,,,,94600,,,,Muro,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-k3zt0,,,,94600,,,,Ponta do Pargo,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-96r1r,,,VCENTINA,94600,,,PT-08,Vila do Bispo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-bqm25,,,VFM,94600,,,PT-18,Vouzela,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-gsqe5,,,,94700,,,PT-14,Coruche,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,94700,,,,Guarda,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-weezw,,,GOLOFM,94800,,,PT-10,Bombarral,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,94800,,,,Cabo Girão,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-1heff,,,CM RADIO,94800,,,PT-13,Porto,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-1b1cf,,,GILÃO FM,94800,,,PT-08,Tavira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,94900,,,,Castelo Branco,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-p9zxb,,,,94900,,,,Coimbra,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-p9zxb,,,,94900,,,,Minhéu,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-8vskq,,,,95000,,,,Aveiro,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-3ejpn,,,POSITIVA,95000,,,PT-11,Oeiras,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-52j3h,,,R O L,95000,,,PT-16,Ponte de Lima,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,95000,,,,Serra de Ossa,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-8vskq,,,,95000,,,,Viseu,,,,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-k3zt0,,,,94600,,,,Ponta do Pargo,town,32.81,-17.25,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-96r1r,,,VCENTINA,94600,,,PT-08,Vila do Bispo,town,37.08,-8.91,,,,,3,pt-erc-operadores,2026-12-28
+pt-bqm25,,,VFM,94600,,,PT-18,Vouzela,town,40.72,-8.11,,,,,3,pt-erc-operadores,2026-12-28
+pt-gsqe5,,,,94700,,,PT-14,Coruche,town,38.96,-8.53,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,94700,,,,Guarda,town,40.54,-7.27,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-weezw,,,GOLOFM,94800,,,PT-10,Bombarral,town,39.27,-9.16,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,94800,,,,Cabo Girão,tx,32.66,-17.00,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-1heff,,,CM RADIO,94800,,,PT-13,Porto,town,41.15,-8.61,,,,,3,pt-erc-operadores,2026-12-28
+pt-1b1cf,,,GILÃO FM,94800,,,PT-08,Tavira,town,37.13,-7.65,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,94900,,,,Castelo Branco,town,39.82,-7.49,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-p9zxb,,,,94900,,,,Coimbra,town,40.21,-8.42,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-p9zxb,,,,94900,,,,Minhéu,tx,41.55,-7.69,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-8vskq,,,,95000,,,,Aveiro,town,40.65,-8.65,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-3ejpn,,,POSITIVA,95000,,,PT-11,Oeiras,town,38.69,-9.31,,,,,3,pt-erc-operadores,2026-12-28
+pt-52j3h,,,R O L,95000,,,PT-16,Ponte de Lima,town,41.77,-8.58,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,95000,,,,Serra de Ossa,tx,38.72,-7.60,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-8vskq,,,,95000,,,,Viseu,town,40.66,-7.91,,,,,3,pt-rfm-frequencias,2026-12-28
 pt-3x3mj,,,,95200,,,,Arestal,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-p9zxb,,,,95200,,,,Marão,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-kqyjn,,,,95200,,,PT-02,Mértola,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-2gcww,,,TROPICAL,95300,,,PT-15,Moita,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,95400,,,,Viana do Castelo,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-6g89z,,,CFM,95500,,,PT-10,Alcobaça,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,95500,,,,Pico do Areeiro,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-609x2,,,ANT.SUL,95500,,,PT-07,Viana do Alentejo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-260be,,,RECORD P,95500,,,PT-13,Vila Nova de Gaia,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-mxdcy,,,RCA,95500,,,PT-17,Vila Pouca de Aguiar,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-0qzx3,,,RCOVILHA,95600,,,PT-05,Covilhã,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,95600,,,,Morro Alto,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-dn92x,,,M80PCAST,95600,,,PT-18,Penalva do Castelo,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,95200,,,,Marão,town,41.22,-7.91,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-kqyjn,,,,95200,,,PT-02,Mértola,town,37.64,-7.66,,,,,3,pt-erc-operadores,2026-12-28
+pt-2gcww,,,TROPICAL,95300,,,PT-15,Moita,town,38.65,-8.99,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,95400,,,,Viana do Castelo,town,41.69,-8.83,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-6g89z,,,CFM,95500,,,PT-10,Alcobaça,town,39.55,-8.98,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,95500,,,,Pico do Areeiro,tx,32.72,-16.93,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-609x2,,,ANT.SUL,95500,,,PT-07,Viana do Alentejo,town,38.33,-8.00,,,,,3,pt-erc-operadores,2026-12-28
+pt-260be,,,RECORD P,95500,,,PT-13,Vila Nova de Gaia,town,41.12,-8.61,,,,,3,pt-erc-operadores,2026-12-28
+pt-mxdcy,,,RCA,95500,,,PT-17,Vila Pouca de Aguiar,town,41.50,-7.64,,,,,3,pt-erc-operadores,2026-12-28
+pt-0qzx3,,,RCOVILHA,95600,,,PT-05,Covilhã,town,40.28,-7.51,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,95600,,,,Morro Alto,tx,39.46,-31.22,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-dn92x,,,M80PCAST,95600,,,PT-18,Penalva do Castelo,town,40.68,-7.70,,,,,3,pt-erc-operadores,2026-12-28
 pt-k3zt0,,,,95700,,,,Maçapez,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-3x3mj,,,,95700,,,,Miranda do Douro,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-p9zxb,,,,95700,,,,Monsanto,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-t8akm,,,KISS FM,95800,,,PT-08,Albufeira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-rb1wh,,,FUNDACAO,95800,,,PT-03,Guimarães,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,95800,,,,Nordeste,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-4nnks,,,RCM,95900,,,PT-12,Campo Maior,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-bvg5g,,,R-SINES,95900,,,PT-15,Sines,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-9wz8r,,,MONCORVO,95900,,,PT-04,Torre de Moncorvo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,96000,,,,Janas,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-32pn7,,,RCM,96000,,,PT-10,Marinha Grande,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-11g0v,,,TDS,96000,,,PT-12,Ponte de Sor,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,96100,,,,Faro,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-nx3sg,,,,96100,,,,Guarda,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-tpvb8,,,ONDAVIVA,96100,,,PT-13,Póvoa de Varzim,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-edj0w,,,,96100,,,PT-30,Santa Cruz,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-21bf7,,,RADIOMFM,96200,,,PT-15,Barreiro,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-4wv4r,,,R.CENTRO,96200,,,PT-06,Condeixa-a-Nova,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-f8st0,,,,96200,,,,Lisboa,,,,,,,,3,pt-smooth-frequencias,2026-12-28
-pt-dgj4q,,,ALENTEJO,96200,,,PT-07,Mourão,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-29h0y,,,RADIOMFM,96300,,,PT-01,Espinho,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-argkc,,,VOZMARAO,96300,,,PT-17,Vila Real,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-xnxbe,,,,96400,,,PT-16,Arcos de Valdevez,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,96400,,,,Bragança,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-p9zxb,,,,96400,,,,Gardunha,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-dn92x,,,,96400,,,,Leiria,,,,,,,,3,pt-m80-frequencias,2026-12-28
-pt-dn92x,,,,96400,,,,Santarém,,,,,,,,3,pt-m80-frequencias,2026-12-28
-pt-9ssc1,,,AVEIRO F,96500,,,PT-01,Aveiro,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,96500,,,,Lajes do Pico,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-k3zt0,,,,96500,,,,Porto Santo,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-f8st0,,,,96600,,,PT-11,Lisboa,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-en3wq,,,MEDA FM,96600,,,PT-09,Meda,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-2jqrd,,,ANTLIVRE,96700,,,PT-14,Abrantes,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,96700,,,,Cabo Girão,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-p9zxb,,,,96700,,,,Monte da Virgem,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-p9zxb,,,,96700,,,,Pico Alto St.ª Maria,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-h0jj1,,,WWW968FM,96800,,,PT-18,Nelas,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-dn92x,,,,96800,,,PT-09,Sabugal,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,96800,,,,Setúbal,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-p9zxb,,,,96900,,,,Janas,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-k76rr,,,HORIZONT,96900,,,PT-08,Tavira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,97000,,,,Lajes das Flores,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-q39tw,,,R C LAME,97000,,,PT-18,Lamego,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,97000,,,,Pico do Jardim,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-73jrf,,,POMBAL97,97000,,,PT-10,Pombal,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-r1sme,,,ALTMINHO,97000,,,PT-16,Viana do Castelo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-dzdtw,,,VIDA FM,97100,,,PT-11,Arruda dos Vinhos,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-9ssc1,,,MEGA AL,97100,,,PT-08,Monchique,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-7zr87,,,R.NOAR,97100,,,PT-01,Oliveira de Azeméis,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-whptc,,,,97200,,,PT-13,Lousada,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,97200,,,,Marofa,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-3x3mj,,,,97200,,,,Povoação,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-8vskq,,,,97400,,,,Aveiro,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-nx3sg,,,,97400,,,,Lisboa,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-3x3mj,,,,95700,,,,Miranda do Douro,town,41.50,-6.27,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-p9zxb,,,,95700,,,,Monsanto,tx,38.73,-9.19,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-t8akm,,,KISS FM,95800,,,PT-08,Albufeira,town,37.09,-8.25,,,,,3,pt-erc-operadores,2026-12-28
+pt-rb1wh,,,FUNDACAO,95800,,,PT-03,Guimarães,town,41.44,-8.30,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,95800,,,,Nordeste,town,37.83,-25.15,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-4nnks,,,RCM,95900,,,PT-12,Campo Maior,town,39.02,-7.06,,,,,3,pt-erc-operadores,2026-12-28
+pt-9wz8r,,,MONCORVO,95900,,,PT-04,Torre de Moncorvo,town,41.17,-7.05,,,,,3,pt-erc-operadores,2026-12-28
+pt-bvg5g,80BF,E4,R-SINES,95900,,,PT-15,Sines,town,37.96,-8.87,,,,,3,pt-erc-operadores,2026-12-29
+pt-3x3mj,,,,96000,,,,Janas,town,38.83,-9.44,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-32pn7,,,RCM,96000,,,PT-10,Marinha Grande,town,39.75,-8.93,,,,,3,pt-erc-operadores,2026-12-28
+pt-11g0v,,,TDS,96000,,,PT-12,Ponte de Sor,town,39.25,-8.01,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,96100,,,,Faro,town,37.02,-7.93,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-nx3sg,,,,96100,,,,Guarda,town,40.54,-7.27,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-tpvb8,,,ONDAVIVA,96100,,,PT-13,Póvoa de Varzim,town,41.38,-8.76,,,,,3,pt-erc-operadores,2026-12-28
+pt-edj0w,,,,96100,,,PT-30,Santa Cruz,town,32.69,-16.79,,,,,3,pt-erc-operadores,2026-12-28
+pt-21bf7,,,RADIOMFM,96200,,,PT-15,Barreiro,town,38.66,-9.07,,,,,3,pt-erc-operadores,2026-12-28
+pt-4wv4r,,,R.CENTRO,96200,,,PT-06,Condeixa-a-Nova,town,40.11,-8.50,,,,,3,pt-erc-operadores,2026-12-28
+pt-f8st0,,,,96200,,,,Lisboa,town,38.73,-9.15,,,,,3,pt-smooth-frequencias,2026-12-28
+pt-dgj4q,,,ALENTEJO,96200,,,PT-07,Mourão,town,38.38,-7.34,,,,,3,pt-erc-operadores,2026-12-28
+pt-29h0y,,,RADIOMFM,96300,,,PT-01,Espinho,town,41.01,-8.64,,,,,3,pt-erc-operadores,2026-12-28
+pt-argkc,,,VOZMARAO,96300,,,PT-17,Vila Real,town,41.30,-7.74,,,,,3,pt-erc-operadores,2026-12-28
+pt-xnxbe,,,,96400,,,PT-16,Arcos de Valdevez,town,41.85,-8.42,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,96400,,,,Bragança,town,41.81,-6.76,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-p9zxb,,,,96400,,,,Gardunha,tx,40.08,-7.53,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-dn92x,,,,96400,,,,Leiria,town,39.74,-8.81,,,,,3,pt-m80-frequencias,2026-12-28
+pt-dn92x,,,,96400,,,,Santarém,town,39.23,-8.69,,,,,3,pt-m80-frequencias,2026-12-28
+pt-9ssc1,,,AVEIRO F,96500,,,PT-01,Aveiro,town,40.65,-8.65,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,96500,,,,Lajes do Pico,town,38.40,-28.25,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-k3zt0,,,,96500,,,,Porto Santo,town,33.06,-16.33,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-f8st0,,,,96600,,,PT-11,Lisboa,town,38.73,-9.15,,,,,3,pt-erc-operadores,2026-12-28
+pt-en3wq,,,MEDA FM,96600,,,PT-09,Meda,town,40.97,-7.26,,,,,3,pt-erc-operadores,2026-12-28
+pt-2jqrd,,,ANTLIVRE,96700,,,PT-14,Abrantes,town,39.47,-8.20,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,96700,,,,Cabo Girão,tx,32.66,-17.00,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-p9zxb,,,,96700,,,,Pico Alto St.ª Maria,tx,36.98,-25.09,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-p9zxb,8201,E4,ANTENA 1,96700,,,,Monte da Virgem,tx,41.11,-8.59,,,,,3,pt-antena1-frequencias,2026-12-29
+pt-h0jj1,,,WWW968FM,96800,,,PT-18,Nelas,town,40.53,-7.85,,,,,3,pt-erc-operadores,2026-12-28
+pt-dn92x,,,,96800,,,PT-09,Sabugal,town,40.35,-7.09,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,96800,,,,Setúbal,town,38.52,-8.89,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-p9zxb,,,,96900,,,,Janas,town,38.83,-9.44,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-k76rr,,,HORIZONT,96900,,,PT-08,Tavira,town,37.13,-7.65,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,97000,,,,Lajes das Flores,town,39.38,-31.18,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-q39tw,,,R C LAME,97000,,,PT-18,Lamego,town,41.10,-7.81,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,97000,,,,Pico do Jardim,tx,39.08,-28.02,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-73jrf,,,POMBAL97,97000,,,PT-10,Pombal,town,39.92,-8.63,,,,,3,pt-erc-operadores,2026-12-28
+pt-r1sme,,,ALTMINHO,97000,,,PT-16,Viana do Castelo,town,41.69,-8.83,,,,,3,pt-erc-operadores,2026-12-28
+pt-dzdtw,,,VIDA FM,97100,,,PT-11,Arruda dos Vinhos,town,38.98,-9.08,,,,,3,pt-erc-operadores,2026-12-28
+pt-9ssc1,,,MEGA AL,97100,,,PT-08,Monchique,town,37.32,-8.56,,,,,3,pt-erc-operadores,2026-12-28
+pt-7zr87,,,R.NOAR,97100,,,PT-01,Oliveira de Azeméis,town,40.84,-8.48,,,,,3,pt-erc-operadores,2026-12-28
+pt-whptc,,,,97200,,,PT-13,Lousada,town,41.28,-8.28,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,97200,,,,Marofa,tx,40.86,-7.03,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-3x3mj,,,,97200,,,,Povoação,town,37.75,-25.25,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-8vskq,,,,97400,,,,Aveiro,town,40.65,-8.65,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-nx3sg,,,,97400,,,,Lisboa,town,38.73,-9.15,,,,,3,pt-radiocomercial-frequencias,2026-12-28
 pt-3x3mj,,,,97400,,,,Monte das Cruzes,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-nx3sg,,,,97400,,,,Santarém,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-nx3sg,,,,97400,,,,Setúbal,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-dn92x,,,M80VREAL,97400,,,PT-17,Vila Real,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,97500,,,,Arrife,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-t2nfa,,,RUM,97500,,,PT-03,Braga,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-w1d8x,,,MONTELGR,97500,,,PT-17,Montalegre,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-7x8zw,,,RMaria A,97500,,,PT-07,Portel,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,97500,,,,Viseu,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-p9zxb,,,,97600,,,,Faro,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-vtq16,,,BRIGNTIA,97700,,,PT-04,Bragança,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,97700,,,,Porto,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-f8st0,,,,97700,,,PT-14,Santarém,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-5skes,,,,97800,,,PT-06,Pampilhosa da Serra,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-xhcaf,,,RADIOEST,97800,,,PT-11,Torres Vedras,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-b5q03,8013,E4,RADAR,97800,,,PT-15,Almada,,,,,,,,1,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,97400,,,,Santarém,town,39.23,-8.69,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-nx3sg,,,,97400,,,,Setúbal,town,38.52,-8.89,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-dn92x,,,M80VREAL,97400,,,PT-17,Vila Real,town,41.30,-7.74,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,97500,,,,Arrife,town,38.39,-28.22,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-t2nfa,,,RUM,97500,,,PT-03,Braga,town,41.55,-8.42,,,,,3,pt-erc-operadores,2026-12-28
+pt-w1d8x,,,MONTELGR,97500,,,PT-17,Montalegre,town,41.82,-7.79,,,,,3,pt-erc-operadores,2026-12-28
+pt-7x8zw,,,RMaria A,97500,,,PT-07,Portel,town,38.31,-7.70,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,97500,,,,Viseu,town,40.66,-7.91,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-p9zxb,,,,97600,,,,Faro,town,37.02,-7.93,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-vtq16,,,BRIGNTIA,97700,,,PT-04,Bragança,town,41.81,-6.76,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,97700,,,,Porto,town,41.15,-8.61,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-f8st0,,,,97700,,,PT-14,Santarém,town,39.23,-8.69,,,,,3,pt-erc-operadores,2026-12-28
+pt-5skes,,,,97800,,,PT-06,Pampilhosa da Serra,town,40.05,-7.95,,,,,3,pt-erc-operadores,2026-12-28
+pt-xhcaf,,,RADIOEST,97800,,,PT-11,Torres Vedras,town,39.09,-9.26,,,,,3,pt-erc-operadores,2026-12-28
+pt-b5q03,8013,E4,RADAR,97800,,,PT-15,Almada,town,38.68,-9.16,,,,,1,pt-erc-operadores,2026-12-28
 pt-p9zxb,,,,97900,,,,Pico da Barrosa,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-p9zxb,,,,97900,,,,Portalegre,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-eftze,,,SANTIAGO,98000,,,PT-03,Guimarães,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-0vcgw,,,HERTZ FM,98000,,,PT-14,Tomar,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-aqetd,,,R ESCURO,98000,,,PT-18,Vila Nova de Paiva,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,98100,,,,Cabeço Verde,,,,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-p9zxb,,,,97900,,,,Portalegre,town,39.29,-7.43,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-eftze,,,SANTIAGO,98000,,,PT-03,Guimarães,town,41.44,-8.30,,,,,3,pt-erc-operadores,2026-12-28
+pt-0vcgw,,,HERTZ FM,98000,,,PT-14,Tomar,town,39.60,-8.41,,,,,3,pt-erc-operadores,2026-12-28
+pt-aqetd,,,R ESCURO,98000,,,PT-18,Vila Nova de Paiva,town,40.85,-7.73,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,98100,,,,Cabeço Verde,tx,38.58,-28.77,,,,,3,pt-antena1-frequencias,2026-12-28
 pt-qv7n6,,,ANSIAES,98100,,,PT-04,Carrazeda de Ansiães,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-gadjn,,,MARGINAL,98100,,,PT-11,Cascais,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-wsnc5,,,SFM,98100,,,PT-01,Murtosa,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,98200,,,,Bragança,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-nx3sg,,,,98200,,,,Castelo Branco,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-nx3sg,,,,98200,,,,Porto,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-p9zxb,,,,98200,,,,Valença,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-p9zxb,,,,98300,,,,Montejunto,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-dn92x,,,M80COIMB,98400,,,PT-06,Coimbra,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-7s6wa,,,,98400,,,PT-30,Ribeira Brava,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-9bt72,,,OBSRVDOR,98400,,,PT-13,Vila do Conde,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,98500,,,,Gaula,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-nx3sg,,,,98500,,,,Lisboa,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-k3zt0,,,,98600,,,,Lajes do Pico,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-2jpgf,,,RDS 98.7,98700,,,PT-05,Idanha-a-Nova,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,98700,,,,Leiria,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-dchte,,,OBSRVDOR,98700,,,PT-15,Seixal,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-46f5h,,,RCALHETA,98800,,,PT-30,Calheta (Madeira),,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,98800,,,,Santarém,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-7n0yn,,,RJCENTRO,98900,,,PT-18,Carregal do Sal,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,98900,,,,Miranda do Douro,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-nx3sg,,,,98900,,,,Portalegre,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-hgnah,,,R.NOVA,98900,,,PT-13,Porto,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-gzvfy,,,RDS - Az,98900,,,PT-15,Setúbal,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-gadjn,,,MARGINAL,98100,,,PT-11,Cascais,town,38.70,-9.42,,,,,3,pt-erc-operadores,2026-12-28
+pt-wsnc5,,,SFM,98100,,,PT-01,Murtosa,town,40.74,-8.64,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,98200,,,,Bragança,town,41.81,-6.76,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-nx3sg,,,,98200,,,,Castelo Branco,town,39.82,-7.49,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-nx3sg,,,,98200,,,,Porto,town,41.15,-8.61,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-p9zxb,,,,98200,,,,Valença,town,42.03,-8.65,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-p9zxb,,,,98300,,,,Montejunto,tx,39.17,-9.05,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-dn92x,,,M80COIMB,98400,,,PT-06,Coimbra,town,40.21,-8.42,,,,,3,pt-erc-operadores,2026-12-28
+pt-7s6wa,,,,98400,,,PT-30,Ribeira Brava,town,32.67,-17.06,,,,,3,pt-erc-operadores,2026-12-28
+pt-9bt72,,,OBSRVDOR,98400,,,PT-13,Vila do Conde,town,41.35,-8.75,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,98500,,,,Gaula,town,32.67,-16.82,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-nx3sg,,,,98500,,,,Lisboa,town,38.73,-9.15,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-k3zt0,,,,98600,,,,Lajes do Pico,town,38.40,-28.25,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-2jpgf,,,RDS 98.7,98700,,,PT-05,Idanha-a-Nova,town,39.92,-7.24,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,98700,,,,Leiria,town,39.74,-8.81,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-dchte,,,OBSRVDOR,98700,,,PT-15,Seixal,town,38.64,-9.10,,,,,3,pt-erc-operadores,2026-12-28
+pt-46f5h,,,RCALHETA,98800,,,PT-30,Calheta (Madeira),town,32.73,-17.18,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,98800,,,,Santarém,town,39.23,-8.69,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-7n0yn,,,RJCENTRO,98900,,,PT-18,Carregal do Sal,town,40.43,-8.00,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,98900,,,,Miranda do Douro,town,41.50,-6.27,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-nx3sg,,,,98900,,,,Portalegre,town,39.29,-7.43,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-hgnah,,,R.NOVA,98900,,,PT-13,Porto,town,41.15,-8.61,,,,,3,pt-erc-operadores,2026-12-28
+pt-gzvfy,,,RDS - Az,98900,,,PT-15,Setúbal,town,38.52,-8.89,,,,,3,pt-erc-operadores,2026-12-28
 pt-3x3mj,,,,98900,,,,Sta. Bárbara,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-3x3mj,,,,99000,,,,Caniço,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-ngns3,,,RCL99.FM,99000,,,PT-11,Lourinhã,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-eajbr,,,VOZ.REG.,99000,,,PT-07,Reguengos de Monsaraz,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,99000,,,,Viana do Castelo,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-e5vy0,,,F FOZ,99100,,,PT-06,Figueira da Foz,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,99000,,,,Caniço,town,32.65,-16.84,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-ngns3,,,RCL99.FM,99000,,,PT-11,Lourinhã,town,39.24,-9.31,,,,,3,pt-erc-operadores,2026-12-28
+pt-eajbr,,,VOZ.REG.,99000,,,PT-07,Reguengos de Monsaraz,town,38.43,-7.53,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,99000,,,,Viana do Castelo,town,41.69,-8.83,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-e5vy0,,,F FOZ,99100,,,PT-06,Figueira da Foz,town,40.15,-8.86,,,,,3,pt-erc-operadores,2026-12-28
 pt-k3zt0,,,,99100,,,,Pico Bartolomeu,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-bjeze,,,ELMO FM,99100,,,PT-09,Pinhel,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,99200,,,,Braga,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-k3zt0,,,,99200,,,,Cabeço Gordo,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-p9zxb,,,,99200,,,,Grândola,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-ysnvj,,,CIDAD-RI,99300,,,PT-14,Alcanena,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-r9syg,,,,99300,,,PT-01,Águeda,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,99400,,,,Banática,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-3x3mj,,,,99400,,,,Cabo Girão,,,,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-bjeze,,,ELMO FM,99100,,,PT-09,Pinhel,town,40.77,-7.07,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,99200,,,,Braga,town,41.55,-8.42,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-k3zt0,,,,99200,,,,Cabeço Gordo,tx,38.57,-28.72,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-p9zxb,,,,99200,,,,Grândola,town,38.18,-8.57,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-r9syg,80DA,E4,,99300,,,PT-01,Águeda,town,40.58,-8.44,,,,,3,pt-erc-operadores,2026-12-29
+pt-ysnvj,844C,E4,CIDAD-RI,99300,,,PT-14,Alcanena,town,39.46,-8.67,,,,,3,pt-erc-operadores,2026-12-29
+pt-p9zxb,,,,99400,,,,Banática,town,38.67,-9.20,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-3x3mj,,,,99400,,,,Cabo Girão,tx,32.66,-17.00,,,,,3,pt-antena2-frequencias,2026-12-28
 pt-4h0e2,,,LAGOAFM,99400,,,PT-08,Lagoa (Algarve),,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-rr4qt,,,,99400,,,PT-20,Ponta Delgada,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-6asqr,,,,99400,,,PT-18,São João da Pesqueira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,99400,,,,Viseu,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,99500,,,,Bragança,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,99500,,,,Castelo Branco,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-ray8c,,,,99500,,,PT-01,Castelo de Paiva,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-rr4qt,,,,99400,,,PT-20,Ponta Delgada,town,37.74,-25.67,,,,,3,pt-erc-operadores,2026-12-28
+pt-6asqr,,,,99400,,,PT-18,São João da Pesqueira,town,41.15,-7.40,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,99400,,,,Viseu,town,40.66,-7.91,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,99500,,,,Bragança,town,41.81,-6.76,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,99500,,,,Castelo Branco,town,39.82,-7.49,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-ray8c,,,,99500,,,PT-01,Castelo de Paiva,town,41.06,-8.26,,,,,3,pt-erc-operadores,2026-12-28
 pt-3x3mj,,,,99600,,,,Montargil,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-wq5da,,,,99600,,,PT-16,Ponte da Barca,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ysnvj,,,CIDAD AG,99700,,,PT-08,Loulé,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,99700,,,,Serra do Cume,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-3x3mj,,,,99700,,,,Tróia,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-nx3sg,,,,99800,,,,Leiria,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-3x3mj,,,,99800,,,,Marão,,,,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-wq5da,,,,99600,,,PT-16,Ponte da Barca,town,41.80,-8.42,,,,,3,pt-erc-operadores,2026-12-28
+pt-ysnvj,,,CIDAD AG,99700,,,PT-08,Loulé,town,37.14,-8.02,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,99700,,,,Serra do Cume,tx,38.70,-27.12,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-3x3mj,,,,99700,,,,Tróia,town,38.49,-8.90,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-nx3sg,,,,99800,,,,Leiria,town,39.74,-8.81,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-3x3mj,,,,99800,,,,Marão,town,41.22,-7.91,,,,,3,pt-antena2-frequencias,2026-12-28
 pt-p9zxb,,,,99800,,,,Monte das Cruzes,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-nx3sg,,,,99800,,,,Santarém,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-k3zt0,,,,100000,,,,Banática,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-sdmzy,,,TSF.MAD,100000,,,PT-30,Funchal,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,99800,,,,Santarém,town,39.23,-8.69,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-k3zt0,,,,100000,,,,Banática,town,38.67,-9.20,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-sdmzy,,,TSF.MAD,100000,,,PT-30,Funchal,town,32.67,-16.93,,,,,3,pt-erc-operadores,2026-12-28
 pt-8vskq,,,,100000,,,,S. Miguel,,,,,,,,3,pt-rfm-frequencias,2026-12-28
 pt-8vskq,,,,100000,,,,St. Maria,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-engbq,,,BOTAREU,100000,,,PT-01,Águeda,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-engbq,,,BOTAREU,100000,,,PT-01,Águeda,town,40.58,-8.44,,,,,3,pt-erc-operadores,2026-12-28
 pt-pdcp4,8023,E4,,100000,,,,,,,,,,,,1,pt-wikidata,2026-12-28
-pt-k3zt0,,,,100100,,,,Mértola,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-d4qe8,,,NOVA ERA,100100,,,PT-13,Paredes,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ap1cp,,,DOM FUAS,100100,,,PT-10,Porto de Mós,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-cbx40,,,RGRANADA,100100,,,PT-07,Vendas Novas,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,100100,,,,Mértola,town,37.64,-7.66,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-d4qe8,,,NOVA ERA,100100,,,PT-13,Paredes,town,41.20,-8.33,,,,,3,pt-erc-operadores,2026-12-28
+pt-ap1cp,,,DOM FUAS,100100,,,PT-10,Porto de Mós,town,39.60,-8.82,,,,,3,pt-erc-operadores,2026-12-28
+pt-cbx40,,,RGRANADA,100100,,,PT-07,Vendas Novas,town,38.68,-8.46,,,,,3,pt-erc-operadores,2026-12-28
 pt-vksf5,,,,100200,,,PT-20,Madalena,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-q4ggq,,,,100200,,,PT-06,Oliveira do Hospital,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-mrq19,,,REGIONAL,100200,,,PT-17,Valpaços,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,100300,,,,Manteigas,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-k3zt0,,,,100300,,,,Monsanto,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-p9zxb,,,,100400,,,,Fajãzinha,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-k3zt0,,,,100400,,,,Monte da Virgem,,,,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-q4ggq,,,,100200,,,PT-06,Oliveira do Hospital,town,40.36,-7.86,,,,,3,pt-erc-operadores,2026-12-28
+pt-mrq19,,,REGIONAL,100200,,,PT-17,Valpaços,town,41.61,-7.31,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,100300,,,,Manteigas,town,40.40,-7.54,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-k3zt0,,,,100300,,,,Monsanto,tx,38.73,-9.19,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-p9zxb,,,,100400,,,,Fajãzinha,town,39.43,-31.25,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-k3zt0,,,,100400,,,,Monte da Virgem,tx,41.11,-8.59,,,,,3,pt-antena3-frequencias,2026-12-28
 pt-x3px5,,,,100500,,,PT-20,Calheta (São Jorge),,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-5p405,,,PORTLGRE,100500,,,PT-12,Portalegre,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,100500,,,,Porto Santo,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-spkv2,,,MUNDIAL,100500,,,PT-06,Vila Nova de Poiares,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-s525z,,,R.VINHAI,100500,,,PT-04,Vinhais,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-mtxjt,,,VOZBASTO,100600,,,PT-03,Cabeceiras de Basto,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,100600,,,,Guarda,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-c3251,,,NAZAREFM,100600,,,PT-10,Nazaré,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-493v0,8407,E4,AMALIA,100600,,,PT-15,Setúbal,,,,,,,,1,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,100700,,,,Faro,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-qxsty,,,SW,100800,,,PT-15,Almada,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-5x4q5,,,PROVNCIA,100800,,,PT-01,Anadia,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-re9rh,,,,100800,,,PT-05,Castelo Branco,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-bmf9g,,,SIMPORTO,100800,,,PT-13,Maia,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,100800,,,,Ponta Delgada,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-bhf7e,,,,100800,,,PT-14,Torres Novas,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,100900,,,,Beja,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,100900,,,,Évora,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-1rv1g,,,RPOPULAR,101000,,,PT-30,Câmara de Lobos,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ysnvj,,,RCLUB VC,101000,,,PT-01,Vale de Cambra,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-t30sg,,,RC ANGRA,101100,,,PT-20,Angra do Heroísmo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,101100,,,,Bragança,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,101100,,,,Castelo Branco,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-ay0q9,,,,101100,,,PT-15,Moita,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,101100,,,,Portalegre,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,101100,,,,Santarém,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,101100,,,,Vila Real,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,101100,,,,Évora,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-k3zt0,,,,101200,,,,Coimbra,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-3x3mj,,,,101300,,,,Furnas,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-k3zt0,,,,101300,,,,Gardunha,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-wtp3r,,,,101300,,,PT-07,Montemor-o-Novo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k8wem,,,NOVA ERA,101300,,,PT-13,Vila Nova de Gaia,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-eek0y,,,PAX BEJA,101400,,,PT-02,Beja,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-5p405,,,PORTLGRE,100500,,,PT-12,Portalegre,town,39.29,-7.43,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,100500,,,,Porto Santo,town,33.06,-16.33,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-spkv2,,,MUNDIAL,100500,,,PT-06,Vila Nova de Poiares,town,40.21,-8.26,,,,,3,pt-erc-operadores,2026-12-28
+pt-s525z,,,R.VINHAI,100500,,,PT-04,Vinhais,town,41.84,-7.01,,,,,3,pt-erc-operadores,2026-12-28
+pt-mtxjt,,,VOZBASTO,100600,,,PT-03,Cabeceiras de Basto,town,41.51,-7.99,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,100600,,,,Guarda,town,40.54,-7.27,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-c3251,,,NAZAREFM,100600,,,PT-10,Nazaré,town,39.60,-9.07,,,,,3,pt-erc-operadores,2026-12-28
+pt-493v0,8407,E4,AMALIA,100600,,,PT-15,Setúbal,town,38.52,-8.89,,,,,1,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,100700,,,,Faro,town,37.02,-7.93,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-qxsty,,,SW,100800,,,PT-15,Almada,town,38.68,-9.16,,,,,3,pt-erc-operadores,2026-12-28
+pt-5x4q5,,,PROVNCIA,100800,,,PT-01,Anadia,town,40.44,-8.43,,,,,3,pt-erc-operadores,2026-12-28
+pt-re9rh,,,,100800,,,PT-05,Castelo Branco,town,39.82,-7.49,,,,,3,pt-erc-operadores,2026-12-28
+pt-bmf9g,,,SIMPORTO,100800,,,PT-13,Maia,town,41.24,-8.62,,,,,3,pt-erc-operadores,2026-12-28
+pt-bhf7e,,,,100800,,,PT-14,Torres Novas,town,39.48,-8.54,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,8202,E4,,100800,,,,Ponta Delgada,town,37.74,-25.67,,,,,3,pt-antena2-frequencias,2026-12-29
+pt-8vskq,,,,100900,,,,Beja,town,38.01,-7.86,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,100900,,,,Évora,town,38.57,-7.90,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-1rv1g,,,RPOPULAR,101000,,,PT-30,Câmara de Lobos,town,32.65,-16.98,,,,,3,pt-erc-operadores,2026-12-28
+pt-ysnvj,,,RCLUB VC,101000,,,PT-01,Vale de Cambra,town,40.85,-8.39,,,,,3,pt-erc-operadores,2026-12-28
+pt-t30sg,,,RC ANGRA,101100,,,PT-20,Angra do Heroísmo,town,38.65,-27.22,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,101100,,,,Bragança,town,41.81,-6.76,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,101100,,,,Castelo Branco,town,39.82,-7.49,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-ay0q9,,,,101100,,,PT-15,Moita,town,38.65,-8.99,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,101100,,,,Portalegre,town,39.29,-7.43,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,101100,,,,Santarém,town,39.23,-8.69,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,101100,,,,Vila Real,town,41.30,-7.74,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,101100,,,,Évora,town,38.57,-7.90,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-k3zt0,,,,101200,,,,Coimbra,town,40.21,-8.42,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-3x3mj,,,,101300,,,,Furnas,town,37.78,-25.31,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-k3zt0,,,,101300,,,,Gardunha,tx,40.08,-7.53,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-wtp3r,,,,101300,,,PT-07,Montemor-o-Novo,town,38.65,-8.21,,,,,3,pt-erc-operadores,2026-12-28
+pt-k8wem,,,NOVA ERA,101300,,,PT-13,Vila Nova de Gaia,town,41.12,-8.61,,,,,3,pt-erc-operadores,2026-12-28
+pt-eek0y,,,PAX BEJA,101400,,,PT-02,Beja,town,38.01,-7.86,,,,,3,pt-erc-operadores,2026-12-28
 pt-3x3mj,,,,101400,,,,Espalamaca,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-260be,,,RECORD L,101400,,,PT-10,Leiria,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,101500,,,,Marão,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-p9zxb,,,,101600,,,,Caniço,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-k3zt0,,,,101600,,,,Elvas,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-dxxfk,,,,101600,,,PT-08,Faro,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-6c7g8,,,,101700,,,PT-06,Montemor-o-Velho,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-260be,,,RECORD L,101400,,,PT-10,Leiria,town,39.74,-8.81,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,101500,,,,Marão,town,41.22,-7.91,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-p9zxb,,,,101600,,,,Caniço,town,32.65,-16.84,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-k3zt0,,,,101600,,,,Elvas,town,38.88,-7.16,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-dxxfk,,,,101600,,,PT-08,Faro,town,37.02,-7.93,,,,,3,pt-erc-operadores,2026-12-28
+pt-6c7g8,,,,101700,,,PT-06,Montemor-o-Velho,town,40.17,-8.69,,,,,3,pt-erc-operadores,2026-12-28
 pt-3x3mj,,,,101700,,,,Pico da Barrosa,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-260be,,,RECORD S,101700,,,PT-14,Santarém,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-crheh,,,R.C.P.F.,101800,,,PT-13,Paços de Ferreira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,101800,,,,Viseu,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-k3zt0,,,,101900,,,,Alcoutim,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-fpvvn,,,ORBITAL,101900,,,PT-11,Loures,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,101900,,,,Monchique,,,,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-260be,,,RECORD S,101700,,,PT-14,Santarém,town,39.23,-8.69,,,,,3,pt-erc-operadores,2026-12-28
+pt-crheh,,,R.C.P.F.,101800,,,PT-13,Paços de Ferreira,town,41.28,-8.38,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,101800,,,,Viseu,town,40.66,-7.91,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-k3zt0,,,,101900,,,,Alcoutim,town,37.47,-7.47,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-fpvvn,,,ORBITAL,101900,,,PT-11,Loures,town,38.83,-9.17,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,101900,,,,Monchique,town,37.32,-8.56,,,,,3,pt-antena3-frequencias,2026-12-28
 pt-p9zxb,,,,101900,,,,Paúl da Serra,,,,,,,,3,pt-antena1-frequencias,2026-12-28
 pt-g1ks9,8014,E4,,101900,,,,,,,,,,,,1,pt-wikidata,2026-12-28
 pt-k3zt0,,,,102000,,,,Monte das Cruzes,,,,,,,,3,pt-antena3-frequencias,2026-12-28
 pt-k3zt0,,,,102000,,,,Muro,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-sqdph,,,,102000,,,PT-10,Peniche,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,102100,,,,Bragança,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-k3zt0,,,,102100,,,,Serra de Ossa,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-k3zt0,,,,102200,,,,Lousã,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-kynx9,,,SIM PAL,102200,,,PT-15,Palmela,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-201gt,,,,102400,,,PT-03,Barcelos,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,102400,,,,Funchal (Monte),,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-k3zt0,,,,102400,,,,Mendro,,,,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-sqdph,,,,102000,,,PT-10,Peniche,town,39.36,-9.38,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,102100,,,,Bragança,town,41.81,-6.76,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-k3zt0,,,,102100,,,,Serra de Ossa,tx,38.72,-7.60,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-k3zt0,,,,102200,,,,Lousã,tx,40.06,-8.22,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-kynx9,,,SIM PAL,102200,,,PT-15,Palmela,town,38.57,-8.90,,,,,3,pt-erc-operadores,2026-12-28
+pt-201gt,,,,102400,,,PT-03,Barcelos,town,41.53,-8.62,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,102400,,,,Funchal (Monte),town,32.67,-16.90,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-k3zt0,,,,102400,,,,Mendro,tx,38.27,-7.72,,,,,3,pt-antena3-frequencias,2026-12-28
 pt-3x3mj,,,,102400,,,,Santa Clara,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-vck30,,,R.CARIA,102500,,,PT-05,Belmonte,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-1178y,,,MARNHAIS,102500,,,PT-14,Salvaterra de Magos,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,102600,,,,Lajes das Flores,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-01cdx,,,OXIGENIO,102600,,,PT-11,Oeiras,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,102600,,,,Vila Real,,,,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-vck30,,,R.CARIA,102500,,,PT-05,Belmonte,town,40.36,-7.35,,,,,3,pt-erc-operadores,2026-12-28
+pt-1178y,,,MARNHAIS,102500,,,PT-14,Salvaterra de Magos,town,39.03,-8.79,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,102600,,,,Lajes das Flores,town,39.38,-31.18,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-01cdx,,,OXIGENIO,102600,,,PT-11,Oeiras,town,38.69,-9.31,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,102600,,,,Vila Real,town,41.30,-7.74,,,,,3,pt-rfm-frequencias,2026-12-28
 pt-12a2b,803E,E4,,102600,,,,,,,,,,,,1,pt-wikidata,2026-12-28
 pt-k3zt0,,,,102700,,,,Espalamaca,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-s1hpp,,,RUA FM,102700,,,PT-08,Faro,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-rjz5c,,,ERZ--FZZ,102700,,,PT-14,Ferreira do Zêzere,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-pdtpn,,,SW,102700,,,PT-13,Gondomar,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-6pfge,,,RADIOM24,102700,,,PT-15,Santiago do Cacém,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,102800,,,,Portalegre,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-p9zxb,,,,102800,,,,Povoação,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-ysnvj,,,,102800,,,PT-18,Viseu,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-vfnb3,,,CARTAXO,102900,,,PT-14,Cartaxo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,102900,,,,Moledo,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-p9zxb,,,,102900,,,,Paredes de Coura,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-tqp1n,,,,102900,,,PT-30,Porto Moniz,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-f8st0,,,,103000,,,PT-15,Barreiro,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,103000,,,,Braga,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-ffwtw,,,,103000,,,PT-06,Cantanhede,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,103000,,,,Guarda,,,,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-s1hpp,,,RUA FM,102700,,,PT-08,Faro,town,37.02,-7.93,,,,,3,pt-erc-operadores,2026-12-28
+pt-rjz5c,,,ERZ--FZZ,102700,,,PT-14,Ferreira do Zêzere,town,39.69,-8.29,,,,,3,pt-erc-operadores,2026-12-28
+pt-pdtpn,,,SW,102700,,,PT-13,Gondomar,town,41.14,-8.53,,,,,3,pt-erc-operadores,2026-12-28
+pt-6pfge,,,RADIOM24,102700,,,PT-15,Santiago do Cacém,town,38.02,-8.69,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,102800,,,,Portalegre,town,39.29,-7.43,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-p9zxb,,,,102800,,,,Povoação,town,37.75,-25.25,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-ysnvj,,,,102800,,,PT-18,Viseu,town,40.66,-7.91,,,,,3,pt-erc-operadores,2026-12-28
+pt-vfnb3,,,CARTAXO,102900,,,PT-14,Cartaxo,town,39.16,-8.79,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,102900,,,,Moledo,town,41.85,-8.86,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-p9zxb,,,,102900,,,,Paredes de Coura,town,41.91,-8.56,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-tqp1n,,,,102900,,,PT-30,Porto Moniz,town,32.87,-17.17,,,,,3,pt-erc-operadores,2026-12-28
+pt-f8st0,,,,103000,,,PT-15,Barreiro,town,38.66,-9.07,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,103000,,,,Braga,town,41.55,-8.42,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-ffwtw,,,,103000,,,PT-06,Cantanhede,town,40.35,-8.59,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,103000,,,,Guarda,town,40.54,-7.27,,,,,3,pt-rfm-frequencias,2026-12-28
 pt-k3zt0,,,,103000,,,,Santa Bárbara,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-j0pca,,,RADIO CA,103100,,,PT-10,Caldas da Rainha,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-tx60d,,,TOTAL FM,103100,,,PT-08,Loulé,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,103100,,,,Ribeira Brava,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-nx3sg,,,,103100,,,,Viseu,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-j7fe9,,,R-AROUCA,103200,,,PT-01,Arouca,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-zgs95,,,,103200,,,PT-05,Vila de Rei,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-wy5hg,,,ASAS FM,103200,,,PT-20,Vila do Porto,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-a4nv9,,,RTA,103200,,,PT-07,Évora,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-j0pca,,,RADIO CA,103100,,,PT-10,Caldas da Rainha,town,39.40,-9.14,,,,,3,pt-erc-operadores,2026-12-28
+pt-tx60d,,,TOTAL FM,103100,,,PT-08,Loulé,town,37.14,-8.02,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,103100,,,,Ribeira Brava,town,32.67,-17.06,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-nx3sg,,,,103100,,,,Viseu,town,40.66,-7.91,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-j7fe9,,,R-AROUCA,103200,,,PT-01,Arouca,town,40.93,-8.24,,,,,3,pt-erc-operadores,2026-12-28
+pt-zgs95,,,,103200,,,PT-05,Vila de Rei,town,39.68,-8.15,,,,,3,pt-erc-operadores,2026-12-28
+pt-wy5hg,,,ASAS FM,103200,,,PT-20,Vila do Porto,town,36.96,-25.14,,,,,3,pt-erc-operadores,2026-12-28
+pt-a4nv9,,,RTA,103200,,,PT-07,Évora,town,38.57,-7.90,,,,,3,pt-erc-operadores,2026-12-28
 pt-3x3mj,,,,103300,,,,Cascalho Negro,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-3x3mj,,,,103300,,,,Porto Santo,,,,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-3x3mj,,,,103300,,,,Porto Santo,town,33.06,-16.33,,,,,3,pt-antena2-frequencias,2026-12-28
 pt-p9zxb,,,,103400,,,,S. Mateus,,,,,,,,3,pt-antena1-frequencias,2026-12-28
 pt-r7hfr,8221,E4,,103400,,,,,,,,,,,,2,pt-radiodns-names,2026-12-28
-pt-k3zt0,,,,103600,,,,Grândola,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-3sewt,,,JORNALFM,103600,,,PT-13,Paredes,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,103700,,,,Fajãzinha,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-p9zxb,,,,103700,,,,Nordestinho,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-az0x2,,,CAN NOVA,103700,,,PT-14,Ourém,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-rtvk7,,,,103700,,,PT-30,Ponta do Sol,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,103600,,,,Grândola,town,38.18,-8.57,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-3sewt,,,JORNALFM,103600,,,PT-13,Paredes,town,41.20,-8.33,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,103700,,,,Fajãzinha,town,39.43,-31.25,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-p9zxb,,,,103700,,,,Nordestinho,town,37.85,-25.20,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-az0x2,,,CAN NOVA,103700,,,PT-14,Ourém,town,39.64,-8.59,,,,,3,pt-erc-operadores,2026-12-28
+pt-rtvk7,,,,103700,,,PT-30,Ponta do Sol,town,32.68,-17.10,,,,,3,pt-erc-operadores,2026-12-28
 pt-k3zt0,,,,103700,,,,S. Domingos,,,,,,,,3,pt-antena3-frequencias,2026-12-28
 pt-k3zt0,,,,103700,,,,São Domingos,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-p9zxb,,,,103800,,,,Elvas,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-dn92x,,,M80MINHO,103800,,,PT-03,Fafe,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,103800,,,,Janas,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-nrvnh,,,ALTÂMEGA,103900,,,PT-17,Boticas,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,103900,,,,Serra do Cume,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-6pm2c,,,SESIMBRA,103900,,,PT-15,Sesimbra,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-tjdd7,,,RCA -  R,104000,,,PT-14,Almeirim,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-yeebd,,,SINGA FM,104000,,,PT-02,Ferreira do Alentejo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,104000,,,,Guarda,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-k3zt0,,,,104000,,,,Valença,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-8vskq,,,,104100,,,,Aveiro,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,104100,,,,Braga,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,104100,,,,Porto,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-k3zt0,,,,104200,,,,Bornes,,,,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-p9zxb,,,,103800,,,,Elvas,town,38.88,-7.16,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-dn92x,,,M80MINHO,103800,,,PT-03,Fafe,town,41.45,-8.17,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,103800,,,,Janas,town,38.83,-9.44,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-nrvnh,,,ALTÂMEGA,103900,,,PT-17,Boticas,town,41.69,-7.67,,,,,3,pt-erc-operadores,2026-12-28
+pt-6pm2c,,,SESIMBRA,103900,,,PT-15,Sesimbra,town,38.44,-9.10,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,8204,E4,,103900,,,,Serra do Cume,tx,38.70,-27.12,,,,,3,pt-antena3-frequencias,2026-12-29
+pt-tjdd7,,,RCA -  R,104000,,,PT-14,Almeirim,town,39.21,-8.63,,,,,3,pt-erc-operadores,2026-12-28
+pt-yeebd,,,SINGA FM,104000,,,PT-02,Ferreira do Alentejo,town,38.06,-8.11,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,104000,,,,Guarda,town,40.54,-7.27,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-k3zt0,,,,104000,,,,Valença,town,42.03,-8.65,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-8vskq,,,,104100,,,,Aveiro,town,40.65,-8.65,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,104100,,,,Braga,town,41.55,-8.42,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,104100,,,,Porto,town,41.15,-8.61,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-k3zt0,,,,104200,,,,Bornes,tx,41.43,-7.01,,,,,3,pt-antena3-frequencias,2026-12-28
 pt-k3zt0,,,,104200,,,,Cascalho Negro,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-3x3mj,,,,104200,,,,Leiria (Maunça),,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-p9zxb,,,,104300,,,,Achadas da Cruz,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-k3zt0,,,,104300,,,,Castelo Branco,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-dn92x,,,,104300,,,,Lisboa,,,,,,,,3,pt-m80-frequencias,2026-12-28
-pt-dn92x,,,,104300,,,,Setúbal,,,,,,,,3,pt-m80-frequencias,2026-12-28
-pt-skg3d,,,UFM,104300,,,PT-17,Vila Real,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ysnvj,,,CIDADE M,104400,,,PT-03,Amares,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-a0nv5,,,HORIZONT,104400,,,PT-20,Angra do Heroísmo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-dn92x,,,,104400,,,PT-09,Manteigas,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-qbt90,,,RPSOURE,104400,,,PT-06,Soure,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-mh0dr,,,RVP-BEJA,104500,,,PT-02,Beja,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,104200,,,,Leiria (Maunça),tx,39.67,-8.75,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-p9zxb,,,,104300,,,,Achadas da Cruz,town,32.83,-17.22,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-k3zt0,,,,104300,,,,Castelo Branco,town,39.82,-7.49,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-dn92x,,,,104300,,,,Lisboa,town,38.73,-9.15,,,,,3,pt-m80-frequencias,2026-12-28
+pt-dn92x,,,,104300,,,,Setúbal,town,38.52,-8.89,,,,,3,pt-m80-frequencias,2026-12-28
+pt-skg3d,,,UFM,104300,,,PT-17,Vila Real,town,41.30,-7.74,,,,,3,pt-erc-operadores,2026-12-28
+pt-ysnvj,,,CIDADE M,104400,,,PT-03,Amares,town,41.63,-8.35,,,,,3,pt-erc-operadores,2026-12-28
+pt-dn92x,,,,104400,,,PT-09,Manteigas,town,40.40,-7.54,,,,,3,pt-erc-operadores,2026-12-28
+pt-qbt90,,,RPSOURE,104400,,,PT-06,Soure,town,40.06,-8.63,,,,,3,pt-erc-operadores,2026-12-28
+pt-a0nv5,8436,E4,HORIZONT,104400,,,PT-20,Angra do Heroísmo,town,38.65,-27.22,,,,,3,pt-erc-operadores,2026-12-29
+pt-mh0dr,,,RVP-BEJA,104500,,,PT-02,Beja,town,38.01,-7.86,,,,,3,pt-erc-operadores,2026-12-28
 pt-p9zxb,,,,104500,,,,Gravia,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-8b53h,,,,104500,,,PT-20,Santa Cruz das Flores,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,104600,,,,Funchal (Monte),,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-k3zt0,,,,104600,,,,Marofa,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-p9zxb,,,,104600,,,,Nordeste,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-4kfxy,,,HIPER FM,104600,,,PT-14,Rio Maior,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-8b53h,,,,104500,,,PT-20,Santa Cruz das Flores,town,39.46,-31.13,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,104600,,,,Funchal (Monte),town,32.67,-16.90,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-k3zt0,,,,104600,,,,Marofa,tx,40.86,-7.03,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-p9zxb,,,,104600,,,,Nordeste,town,37.83,-25.15,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-4kfxy,,,HIPER FM,104600,,,PT-14,Rio Maior,town,39.34,-8.94,,,,,3,pt-erc-operadores,2026-12-28
 pt-p9zxb,,,,104600,,,,Santa Clara,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-mmhrk,,,MONTANHA,104700,,,PT-20,Lajes do Pico,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,104700,,,,Minhéu,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-t1a95,,,,104700,,,PT-01,Santa Maria da Feira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,104800,,,,Manteigas,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-8vskq,,,,104900,,,,Beja,,,,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-mmhrk,,,MONTANHA,104700,,,PT-20,Lajes do Pico,town,38.40,-28.25,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,104700,,,,Minhéu,tx,41.55,-7.69,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-t1a95,,,,104700,,,PT-01,Santa Maria da Feira,town,40.93,-8.54,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,104800,,,,Manteigas,town,40.40,-7.54,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-8vskq,,,,104900,,,,Beja,town,38.01,-7.86,,,,,3,pt-rfm-frequencias,2026-12-28
 pt-nvzev,,,,104900,,,PT-14,Chamusca,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,104900,,,,Faro,,,,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,104900,,,,Faro,town,37.02,-7.93,,,,,3,pt-rfm-frequencias,2026-12-28
 pt-k3zt0,,,,104900,,,,Rendufe,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-k3zt0,,,,105000,,,,Achadas da Cruz,,,,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-k3zt0,,,,105000,,,,Achadas da Cruz,town,32.83,-17.22,,,,,3,pt-antena3-frequencias,2026-12-28
 pt-k3zt0,,,,105000,,,,Montargil,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-nkgt2,,,,105000,,,PT-20,Vila Franca do Campo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-g3f1f,,,FAMA,105000,,,PT-03,Vila Nova de Famalicão,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-axzjn,,,TERANOVA,105000,,,PT-01,Ílhavo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-2t543,,,T.Quente,105200,,,PT-04,Mirandela,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,105200,,,,Montejunto,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-3x3mj,,,,105200,,,,Mosteiros,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-p9zxb,,,,105400,,,,Calheta,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-pjgch,,,1054ROCK,105400,,,PT-11,Cascais,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-m82ny,,,,105400,,,PT-07,Évora,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8bkzv,,,VIDA NOV,105500,,,PT-10,Ansião,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-nkgt2,,,,105000,,,PT-20,Vila Franca do Campo,town,37.72,-25.43,,,,,3,pt-erc-operadores,2026-12-28
+pt-g3f1f,,,FAMA,105000,,,PT-03,Vila Nova de Famalicão,town,41.41,-8.52,,,,,3,pt-erc-operadores,2026-12-28
+pt-axzjn,,,TERANOVA,105000,,,PT-01,Ílhavo,town,40.60,-8.67,,,,,3,pt-erc-operadores,2026-12-28
+pt-2t543,,,T.Quente,105200,,,PT-04,Mirandela,town,41.49,-7.19,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,105200,,,,Montejunto,tx,39.17,-9.05,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-3x3mj,,,,105200,,,,Mosteiros,town,37.89,-25.82,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-p9zxb,,,,105400,,,,Calheta,town,32.73,-17.18,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-pjgch,,,1054ROCK,105400,,,PT-11,Cascais,town,38.70,-9.42,,,,,3,pt-erc-operadores,2026-12-28
+pt-m82ny,,,,105400,,,PT-07,Évora,town,38.57,-7.90,,,,,3,pt-erc-operadores,2026-12-28
+pt-8bkzv,,,VIDA NOV,105500,,,PT-10,Ansião,town,39.91,-8.44,,,,,3,pt-erc-operadores,2026-12-28
 pt-4fd5m,,,RNC,105500,,,PT-20,Ribeira Grande,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-vqw10,,,RCI,105500,,,PT-18,Viseu,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ysnvj,,,CIDADEFM,105600,,,PT-01,Aveiro,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-mq4n6,,,RRBASTO,105600,,,PT-03,Celorico de Basto,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-xpgjf,,,RCMAFRA,105600,,,PT-11,Mafra,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-p9zxb,,,,105600,,,,Ribeira Brava,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-hm8h6,,,SALSIANA,105700,,,PT-14,Entroncamento,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-3x3mj,,,,105800,,,,Cabeço Gordo,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-xzq26,,,Rádio F,105800,,,PT-09,Guarda,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-dn92x,,,M80VALNG,105800,,,PT-13,Valongo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-nx3sg,,,,105900,,,,Beja,,,,,,,,3,pt-radiocomercial-frequencias,2026-12-28
-pt-ph9ga,,,ANTMINHO,106000,,,PT-03,Braga,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ejm8z,,,rcm96-MG,106100,,,PT-20,São Roque do Pico,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-40ebg,,,CAMINHA,106200,,,PT-16,Caminha,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-ysnvj,,,CIDADE T,106200,,,PT-15,Montijo,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,106200,,,,Porto,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,106200,,,,Vila Real,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,106200,,,,Viseu,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-3x3mj,,,,106300,,,,Gaula,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-aknjy,,,IN4MEDIA,106300,,,PT-01,São João da Madeira,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-dn92x,,,,106400,,,,Beja,,,,,,,,3,pt-m80-frequencias,2026-12-28
-pt-dn92x,,,,106400,,,,Faro,,,,,,,,3,pt-m80-frequencias,2026-12-28
-pt-k3zt0,,,,106400,,,,Leiria (Maunça),,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-jv5ee,,,CAPSAO,106400,,,PT-11,Sobral de Monte Agraço,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-9ssc1,,,MEGA VIS,106400,,,PT-18,Viseu,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-dn92x,,,,106400,,,,Évora,,,,,,,,3,pt-m80-frequencias,2026-12-28
-pt-sstpx,,,,106500,,,PT-08,Portimão,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-8vskq,,,,106600,,,,Lisboa,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-qd3xx,,,_T_O_P_,106600,,,PT-20,Praia da Vitória,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-vqw10,,,RCI,105500,,,PT-18,Viseu,town,40.66,-7.91,,,,,3,pt-erc-operadores,2026-12-28
+pt-ysnvj,,,CIDADEFM,105600,,,PT-01,Aveiro,town,40.65,-8.65,,,,,3,pt-erc-operadores,2026-12-28
+pt-mq4n6,,,RRBASTO,105600,,,PT-03,Celorico de Basto,town,41.39,-8.00,,,,,3,pt-erc-operadores,2026-12-28
+pt-xpgjf,,,RCMAFRA,105600,,,PT-11,Mafra,town,38.94,-9.33,,,,,3,pt-erc-operadores,2026-12-28
+pt-p9zxb,,,,105600,,,,Ribeira Brava,town,32.67,-17.06,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-hm8h6,,,SALSIANA,105700,,,PT-14,Entroncamento,town,39.47,-8.47,,,,,3,pt-erc-operadores,2026-12-28
+pt-3x3mj,,,,105800,,,,Cabeço Gordo,tx,38.57,-28.72,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-xzq26,,,Rádio F,105800,,,PT-09,Guarda,town,40.54,-7.27,,,,,3,pt-erc-operadores,2026-12-28
+pt-dn92x,,,M80VALNG,105800,,,PT-13,Valongo,town,41.19,-8.50,,,,,3,pt-erc-operadores,2026-12-28
+pt-nx3sg,,,,105900,,,,Beja,town,38.01,-7.86,,,,,3,pt-radiocomercial-frequencias,2026-12-28
+pt-ph9ga,,,ANTMINHO,106000,,,PT-03,Braga,town,41.55,-8.42,,,,,3,pt-erc-operadores,2026-12-28
+pt-ejm8z,,,rcm96-MG,106100,,,PT-20,São Roque do Pico,town,38.52,-28.31,,,,,3,pt-erc-operadores,2026-12-28
+pt-40ebg,,,CAMINHA,106200,,,PT-16,Caminha,town,41.88,-8.84,,,,,3,pt-erc-operadores,2026-12-28
+pt-ysnvj,,,CIDADE T,106200,,,PT-15,Montijo,town,38.71,-8.97,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,106200,,,,Porto,town,41.15,-8.61,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,106200,,,,Vila Real,town,41.30,-7.74,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,106200,,,,Viseu,town,40.66,-7.91,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-3x3mj,,,,106300,,,,Gaula,town,32.67,-16.82,,,,,3,pt-antena2-frequencias,2026-12-28
+pt-aknjy,,,IN4MEDIA,106300,,,PT-01,São João da Madeira,town,40.90,-8.49,,,,,3,pt-erc-operadores,2026-12-28
+pt-dn92x,,,,106400,,,,Beja,town,38.01,-7.86,,,,,3,pt-m80-frequencias,2026-12-28
+pt-dn92x,,,,106400,,,,Faro,town,37.02,-7.93,,,,,3,pt-m80-frequencias,2026-12-28
+pt-k3zt0,,,,106400,,,,Leiria (Maunça),tx,39.67,-8.75,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-jv5ee,,,CAPSAO,106400,,,PT-11,Sobral de Monte Agraço,town,39.02,-9.15,,,,,3,pt-erc-operadores,2026-12-28
+pt-9ssc1,,,MEGA VIS,106400,,,PT-18,Viseu,town,40.66,-7.91,,,,,3,pt-erc-operadores,2026-12-28
+pt-dn92x,,,,106400,,,,Évora,town,38.57,-7.90,,,,,3,pt-m80-frequencias,2026-12-28
+pt-sstpx,,,,106500,,,PT-08,Portimão,town,37.14,-8.54,,,,,3,pt-erc-operadores,2026-12-28
+pt-8vskq,,,,106600,,,,Lisboa,town,38.73,-9.15,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-qd3xx,,,_T_O_P_,106600,,,PT-20,Praia da Vitória,town,38.73,-27.07,,,,,3,pt-erc-operadores,2026-12-28
 pt-p9zxb,,,,106700,,,,Arestal,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-dn92x,,,,106700,,,,Portalegre,,,,,,,,3,pt-m80-frequencias,2026-12-28
-pt-p9zxb,,,,106700,,,,Tróia,,,,,,,,3,pt-antena1-frequencias,2026-12-28
-pt-j7w51,,,R-CLUBE,106800,,,PT-30,Funchal,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,106800,,,,Furnas,,,,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-dn92x,,,,106700,,,,Portalegre,town,39.29,-7.43,,,,,3,pt-m80-frequencias,2026-12-28
+pt-p9zxb,,,,106700,,,,Tróia,town,38.49,-8.90,,,,,3,pt-antena1-frequencias,2026-12-28
+pt-j7w51,,,R-CLUBE,106800,,,PT-30,Funchal,town,32.67,-16.93,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,106800,,,,Furnas,town,37.78,-25.31,,,,,3,pt-antena3-frequencias,2026-12-28
 pt-3x3mj,,,,106800,,,,Gravia,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-8vskq,,,,106800,,,,Leiria,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,106800,,,,Lisboa,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-8vskq,,,,106800,,,,Santarém,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-dy0w7,,,,106900,,,PT-09,Almeida,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,107000,,,,Mosteiros,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-dn92x,,,,107100,,,,Beja,,,,,,,,3,pt-m80-frequencias,2026-12-28
-pt-dn92x,,,,107100,,,,Faro,,,,,,,,3,pt-m80-frequencias,2026-12-28
-pt-8vskq,,,,107100,,,,Portalegre,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-j36rn,,,R.LUMENA,107100,,,PT-20,Velas,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-edpqk,,,BATIDAFM,107200,,,PT-11,Amadora,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-zz1fr,,,CIDADE,107200,,,PT-13,Vila Nova de Gaia,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-cwyr6,,,FESTIVAL,107400,,,PT-13,Santo Tirso,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,107500,,,,Calheta,,,,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-8vskq,,,,106800,,,,Leiria,town,39.74,-8.81,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,106800,,,,Lisboa,town,38.73,-9.15,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-8vskq,,,,106800,,,,Santarém,town,39.23,-8.69,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-dy0w7,,,,106900,,,PT-09,Almeida,town,40.73,-6.91,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,107000,,,,Mosteiros,town,37.89,-25.82,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-dn92x,,,,107100,,,,Beja,town,38.01,-7.86,,,,,3,pt-m80-frequencias,2026-12-28
+pt-dn92x,,,,107100,,,,Faro,town,37.02,-7.93,,,,,3,pt-m80-frequencias,2026-12-28
+pt-8vskq,,,,107100,,,,Portalegre,town,39.29,-7.43,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-j36rn,,,R.LUMENA,107100,,,PT-20,Velas,town,38.68,-28.21,,,,,3,pt-erc-operadores,2026-12-28
+pt-edpqk,,,BATIDAFM,107200,,,PT-11,Amadora,town,38.75,-9.23,,,,,3,pt-erc-operadores,2026-12-28
+pt-zz1fr,,,CIDADE,107200,,,PT-13,Vila Nova de Gaia,town,41.12,-8.61,,,,,3,pt-erc-operadores,2026-12-28
+pt-cwyr6,,,FESTIVAL,107400,,,PT-13,Santo Tirso,town,41.34,-8.48,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,107500,,,,Calheta,town,32.73,-17.18,,,,,3,pt-antena3-frequencias,2026-12-28
 pt-3x3mj,,,,107500,,,,Pico do Geraldo,,,,,,,,3,pt-antena2-frequencias,2026-12-28
-pt-dn92x,,,,107500,,,,Setúbal,,,,,,,,3,pt-m80-frequencias,2026-12-28
-pt-8vskq,,,,107700,,,,Leiria,,,,,,,,3,pt-rfm-frequencias,2026-12-28
-pt-260be,,,RECORD,107700,,,PT-11,Sintra,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-gvkk4,,,R.NOAR,107800,,,PT-13,Santo Tirso,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-bdzr6,,,,107900,,,PT-14,Alpiarça,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-y4gp3,,,RUC,107900,,,PT-06,Coimbra,,,,,,,,3,pt-erc-operadores,2026-12-28
+pt-dn92x,,,,107500,,,,Setúbal,town,38.52,-8.89,,,,,3,pt-m80-frequencias,2026-12-28
+pt-8vskq,,,,107700,,,,Leiria,town,39.74,-8.81,,,,,3,pt-rfm-frequencias,2026-12-28
+pt-260be,,,RECORD,107700,,,PT-11,Sintra,town,38.48,-9.39,,,,,3,pt-erc-operadores,2026-12-28
+pt-gvkk4,,,R.NOAR,107800,,,PT-13,Santo Tirso,town,41.34,-8.48,,,,,3,pt-erc-operadores,2026-12-28
+pt-bdzr6,,,,107900,,,PT-14,Alpiarça,town,39.26,-8.58,,,,,3,pt-erc-operadores,2026-12-28
+pt-y4gp3,,,RUC,107900,,,PT-06,Coimbra,town,40.21,-8.42,,,,,3,pt-erc-operadores,2026-12-28
 pt-k3zt0,,,,107900,,,,Gravia,,,,,,,,3,pt-antena3-frequencias,2026-12-28
-pt-p7fhp,,,GRACIOSA,107900,,,PT-20,Santa Cruz da Graciosa,,,,,,,,3,pt-erc-operadores,2026-12-28
-pt-k3zt0,,,,107900,,,,Tróia,,,,,,,,3,pt-antena3-frequencias,2026-12-28
+pt-p7fhp,,,GRACIOSA,107900,,,PT-20,Santa Cruz da Graciosa,town,39.09,-28.01,,,,,3,pt-erc-operadores,2026-12-28
+pt-k3zt0,,,,107900,,,,Tróia,town,38.49,-8.90,,,,,3,pt-antena3-frequencias,2026-12-28

@@ -160,8 +160,11 @@ class Table:
                 if r.get("region"):
                     region[r["station"]] = r["region"] if r in new[k] else region.get(r["station"], r["region"])
 
+        filed = db.region_part(self.cc) if split else None  # a station of another program (HD) stays in the file it is in
+
         def part(r):
-            return (region.get(r["id"], "") if "id" in r else r.get("region") or "")[3:6].strip().lower() or "xx"
+            code = region.get(r["id"], "") if "id" in r else r.get("region") or ""
+            return code[3:6].strip().lower() or filed(r)
         report = db.save(self.cc, new, {self.src}, self.seen, part if split else None, keep_cells=True, forget=forget)
         print(f"{self.cc}: " + "; ".join(f"{k} {n} rows, {g} closed" for k, (n, g) in report.items() if n or g))
         for why, n in sorted(self.dropped.items()):

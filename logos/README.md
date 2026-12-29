@@ -11,7 +11,7 @@ no connection with, or approval by, the stations.
 | File | |
 |---|---|
 | `<cc>/<c>/<station id>.webp` | (`<c>`: the first character of the id after the country) the picture shown: square, transparent, at most 512px, never enlarged. A network's lies once, under the network |
-| `logos.csv` | where each picture was found (`origin_url` the picture, `page_url` the page it was found on, `fetched`, `basis`) and the ground it works on (`bg`, `plate`), and its real size in the canvas (`width`, `height`) |
+| `logos.csv` | where each picture was found (`origin_url` the picture, `page_url` the page it was found on, `fetched`, `basis`) and the ground it works on (`bg`, `plate`), its real size in the canvas (`width`, `height`), and `weak`: why a better picture should replace it first (a mark without the name, an anniversary version, a little cut); help is welcome |
 | `originals.csv` | which original belongs to which logo (`hash` of the two lists), its address; `exact` 0: no longer to be had, our own copy |
 | `blocked.csv` | pictures removed on request |
 

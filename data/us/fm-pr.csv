@@ -2,12 +2,12 @@ station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_k
 us-1ers9,,,,88100,WCRP,42685,US-PR,Guayama,tx,18.11,-66.05,27,,,,3,us-fcc-lms,2026-12-28
 us-h4q2f,,,,88300,WRUO,69434,US-PR,Mayaguez,tx,18.32,-67.17,2,,,,3,us-fcc-lms,2026-12-28
 us-aj50s,,,,88500,WLUZ-FM1,199754,US-PR,Guayama,tx,18.08,-66.19,0.05,,,,3,us-fcc-lms,2026-12-28
-us-aj50s,,,,88500,WLUZ,11620,US-PR,Levittown,tx,18.31,-65.79,11.5,,,,3,us-fcc-lms,2026-12-28
+us-aj50s,,,,88500,WLUZ,11620,US-PR,Levittown,tx,18.28,-65.85,11.5,,,,3,us-fcc-lms,2026-12-28
 us-1hpn8,,,,88900,WPUC-FM1,9353,US-PR,Caguas,tx,18.15,-66.08,0.25,,,,3,us-fcc-lms,2026-12-28
 us-1hpn8,,,,88900,WPUC-FM,9351,US-PR,Ponce,tx,18.17,-66.59,12,,,,3,us-fcc-lms,2026-12-28
 us-1hpn8,,,,89100,W206AF,9350,US-PR,Mayaguez,tx,18.15,-66.98,0.25,,,,3,us-fcc-lms,2026-12-28
 us-nb88p,,,,89300,WRBM-LP,785861,US-PR,Arecibo,tx,18.45,-66.64,0.061,,,,3,us-fcc-lms,2026-12-28
-us-ajxk1,,,,89300,WJVP,11619,US-PR,Culebra,tx,18.28,-65.67,0.099,,,,3,us-fcc-lms,2026-12-28
+us-ajxk1,,,,89300,WJVP,11619,US-PR,Culebra,tx,18.33,-65.31,50,,,,3,us-fcc-lms,2026-12-28
 us-x0bzq,,,,89500,W208AE,42888,US-PR,Mayaguez,tx,18.32,-67.18,0.25,,,,3,us-fcc-lms,2026-12-28
 us-hndz7,,,,89700,WRTU,69090,US-PR,San Juan,tx,18.26,-66.08,50,,,,3,us-fcc-lms,2026-12-28
 us-91b5k,,,,89900,WMLG,176335,US-PR,Guayanilla,tx,18.02,-66.77,0.5,,,,3,us-fcc-lms,2026-12-28
@@ -15,20 +15,20 @@ us-x0370,,,,89900,WUTD-FM,762641,US-PR,Utuado,tx,18.27,-66.71,0.1,,,,3,us-fcc-lm
 us-ns8e6,,,,90100,WJDZ,83299,US-PR,Pastillo,tx,18.00,-66.44,0.24,,,,3,us-fcc-lms,2026-12-28
 us-56nhn,,,,90300,WVID,10053,US-PR,Anasco,tx,18.31,-67.18,14.5,,,,3,us-fcc-lms,2026-12-28
 us-7b81q,,,,90500,WIDA-FM,10955,US-PR,Carolina,tx,18.11,-66.05,25,,,,3,us-fcc-lms,2026-12-28
-us-p8b28,,,,90900,WSXQ-LP,788014,US-PR,Aguadilla - Rincon,tx,18.47,-67.14,0.018,,,,3,us-fcc-lms,2026-12-28
+us-p8b28,,,,90900,WSXQ-LP,788014,US-PR,Aguadilla - Rincon,tx,18.48,-67.17,0.1,,,,3,us-fcc-lms,2026-12-28
 us-jswn1,,,,90900,WODB-LP,194728,US-PR,Caguas,tx,18.23,-66.04,0.1,,,,3,us-fcc-lms,2026-12-28
 us-ehgb7,,,,90900,WCXQ-LP,194659,US-PR,Isabela-Camuy,tx,18.48,-66.94,0.1,,,,3,us-fcc-lms,2026-12-28
 us-xdtpm,,,,90900,WAIP-LP,788296,US-PR,Quebradillas,tx,18.47,-66.89,0.061,,,,3,us-fcc-lms,2026-12-28
 us-pqyca,,,,90900,WUTL-LP,788720,US-PR,Utuado,tx,18.28,-66.73,0.005,,,,3,us-fcc-lms,2026-12-28
 us-msrf7,,,,91100,WQHD-LP,194408,US-PR,Aguada-Aguadilla,tx,18.35,-67.19,0.012,,,,3,us-fcc-lms,2026-12-28
-us-6my3x,,,,91300,WIPR-FM,53860,US-PR,San Juan,tx,18.26,-66.08,2,,,,3,us-fcc-lms,2026-12-28
+us-6my3x,,,,91300,WIPR-FM,53860,US-PR,San Juan,tx,18.11,-66.05,125,,,,3,us-fcc-lms,2026-12-28
 us-tgd4n,,,,91700,WIGC-LP,788365,US-PR,Caguas,tx,18.22,-66.07,0.1,,,,3,us-fcc-lms,2026-12-28
 us-hycay,,,,91700,WZCA,93424,US-PR,Quebradillas,tx,18.49,-66.94,6,,,,3,us-fcc-lms,2026-12-28
 us-s89sh,,,,91700,WNNV,71565,US-PR,San German,tx,18.07,-67.05,5,,,,3,us-fcc-lms,2026-12-28
 us-te82m,,,,92100,W287DR,202952,US-PR,Barceloneta-Manati,tx,18.42,-66.48,0.21,,,,3,us-fcc-lms,2026-12-28
 us-kfjdr,,,,92100,WZET,61579,US-PR,Hormigueros,tx,18.32,-67.18,2.95,,,,3,us-fcc-lms,2026-12-28
-us-cey0b,,,,92100,WYAS-FM2,756328,US-PR,Luquillo,tx,18.03,-65.85,0.15,,,,3,us-fcc-lms,2026-12-28
 us-gvk9r,,,,92100,WYAS,2999,US-PR,Luquillo,tx,18.33,-65.69,4.6,,,,3,us-fcc-lms,2026-12-28
+us-gvk9r,,,,92100,WYAS-FM2,756328,US-PR,Luquillo,tx,18.03,-65.85,0.15,,,,3,us-fcc-lms,2026-12-28
 us-jqc8s,,,,92100,W221EB,201352,US-PR,Ponce,tx,17.98,-66.61,0.25,,,,3,us-fcc-lms,2026-12-28
 us-m39rc,,,,92100,WVBM-LP,785129,US-PR,Vega Baja,tx,18.44,-66.43,0.1,,,,3,us-fcc-lms,2026-12-28
 us-d17zp,,,,92500,WORO,9335,US-PR,Corozal,tx,18.25,-66.33,50,,,,3,us-fcc-lms,2026-12-28
@@ -44,7 +44,7 @@ us-h0y63,,,,93300,W227CV,157296,US-PR,San Lorenzo,tx,18.11,-66.05,0.25,,,,3,us-f
 us-rbs1b,,,,93500,W228EF,203036,US-PR,Mayaguez,tx,18.17,-67.15,0.25,,,,3,us-fcc-lms,2026-12-28
 us-kv9h4,,,,93700,WZNT-FM1,171640,US-PR,Ceiba,tx,18.28,-65.67,1,,,,3,us-fcc-lms,2026-12-28
 us-5mgnt,,,,93700,WMAA-LP,193601,US-PR,Moca,tx,18.44,-67.15,0.005,,,,3,us-fcc-lms,2026-12-28
-us-kv9h4,,,,93700,WZNT,74552,US-PR,San Juan,tx,18.38,-66.12,28,,,,3,us-fcc-lms,2026-12-28
+us-kv9h4,,,,93700,WZNT,74552,US-PR,San Juan,tx,18.28,-65.85,28,,,,3,us-fcc-lms,2026-12-28
 us-aga9b,,,,94100,WNOD,53554,US-PR,Mayaguez,tx,18.15,-66.99,25,,,,3,us-fcc-lms,2026-12-28
 us-521xg,,,,94300,W232DR,202780,US-PR,Patillas,tx,18.01,-66.02,0.25,,,,3,us-fcc-lms,2026-12-28
 us-3ms82,,,,94300,W232DH,85936,US-PR,San Juan,tx,18.38,-66.07,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -55,18 +55,18 @@ us-cr9qw,,,,95100,WEGM,1890,US-PR,San German,tx,18.15,-66.98,25,,,,3,us-fcc-lms,
 us-d8amz,,,,95300,W237FF,202163,US-PR,San Juan,tx,18.27,-66.09,0.25,,,,3,us-fcc-lms,2026-12-28
 us-d5p6z,,,,95500,W238CR,140950,US-PR,Mayaguez,tx,18.31,-67.19,0.25,,,,3,us-fcc-lms,2026-12-28
 us-g4w5a,,,,95500,W238DH,203175,US-PR,Ponce,tx,17.98,-66.61,0.25,,,,3,us-fcc-lms,2026-12-28
-us-hmhyn,,,,95700,WFID,10063,US-PR,Rio Piedras,tx,18.27,-66.08,16,,,,3,us-fcc-lms,2026-12-28
+us-hmhyn,,,,95700,WFID,10063,US-PR,Rio Piedras,tx,18.26,-66.08,50,,,,3,us-fcc-lms,2026-12-28
 us-mxpqa,,,,96100,W241DE,202074,US-PR,Bayamon,tx,18.32,-66.11,0.19,,,,3,us-fcc-lms,2026-12-28
 us-hprmq,,,,96100,W241CW,203170,US-PR,Caguas,tx,18.25,-66.02,0.015,,,,3,us-fcc-lms,2026-12-28
 us-2e5g4,,,,96100,WAEL-FM,70685,US-PR,Maricao,tx,18.15,-66.99,24,,,,3,us-fcc-lms,2026-12-28
 us-srxa9,,,,96500,W243ET,202076,US-PR,Aguadilla-Mayaguez,tx,18.32,-67.18,0.25,,,,3,us-fcc-lms,2026-12-28
-us-70hze,,,,96500,WRXD,51428,US-PR,Fajardo,tx,18.28,-65.67,3,,,,3,us-fcc-lms,2026-12-28
+us-70hze,,,,96500,WRXD,51428,US-PR,Fajardo,tx,18.31,-65.79,11.5,,,,3,us-fcc-lms,2026-12-28
 us-t0yxr,,,,96900,WNRT-FM1,2696,US-PR,Caguas,tx,18.27,-66.06,0.5,,,,3,us-fcc-lms,2026-12-28
 us-t0yxr,,,,96900,WNRT,36195,US-PR,Manati,tx,18.26,-66.54,50,,,,3,us-fcc-lms,2026-12-28
 us-t0yxr,,,,96900,WNRT-FM2,198584,US-PR,Mayaguez,tx,18.32,-67.18,2.4,,,,3,us-fcc-lms,2026-12-28
 us-ht12w,,,,97300,WOYE-FM2,180882,US-PR,Fajardo,tx,18.28,-65.67,0.2,,,,3,us-fcc-lms,2026-12-28
 us-ht12w,,,,97300,WOYE,68833,US-PR,Rio Grande,tx,18.28,-65.85,0.8,,,,3,us-fcc-lms,2026-12-28
-us-z9pc2,,,,97500,WIOB,8153,US-PR,Mayaguez,tx,18.33,-67.17,50,,,,3,us-fcc-lms,2026-12-28
+us-z9pc2,,,,97500,WIOB,8153,US-PR,Mayaguez,tx,18.32,-67.17,50,,,,3,us-fcc-lms,2026-12-28
 us-z9pc2,,,,97500,WIOB-FM1,8154,US-PR,"San German, Etc.",tx,18.15,-66.99,0.92,,,,3,us-fcc-lms,2026-12-28
 us-8scg6,,,,97700,WNVM-FM1,183917,US-PR,Cayey/Aibonito,tx,18.08,-66.19,0.1,,,,3,us-fcc-lms,2026-12-28
 us-8scg6,,,,97700,WNVM,1891,US-PR,Cidra,tx,18.28,-66.11,3.1,,,,3,us-fcc-lms,2026-12-28
@@ -75,25 +75,25 @@ us-yx0sk,,,,98100,WZCL-LP,192255,US-PR,Cabo Rojo-Mayaguez,tx,18.12,-67.15,0.1,,,
 us-gdfvf,,,,98100,WXHD,77881,US-PR,Santa Isabel,tx,18.03,-66.36,6,,,,3,us-fcc-lms,2026-12-28
 us-a27m6,,,,98100,W251DA,202075,US-PR,Vega Baja,tx,18.31,-66.27,0.25,,,,3,us-fcc-lms,2026-12-28
 us-7n0cf,,,,98300,WZOL-FM3,191171,US-PR,Fajardo,tx,18.33,-65.69,0.166,,,,3,us-fcc-lms,2026-12-28
-us-7n0cf,,,,98300,WZOL,8898,US-PR,Las Piedras,tx,18.41,-66.03,0.876,,,,3,us-fcc-lms,2026-12-28
-us-cwtfd,,,,98300,WZFE-LP,194188,US-PR,Moca,tx,18.36,-67.13,0.022,,,,3,us-fcc-lms,2026-12-28
+us-7n0cf,,,,98300,WZOL,8898,US-PR,Las Piedras,tx,18.28,-65.85,0.83,,,,3,us-fcc-lms,2026-12-28
+us-cwtfd,,,,98300,WZFE-LP,194188,US-PR,Moca,tx,18.37,-67.10,0.03,,,,3,us-fcc-lms,2026-12-28
 us-a46k8,,,,98300,W252EG,203235,US-PR,Utuado,tx,18.29,-66.66,0.24,,,,3,us-fcc-lms,2026-12-28
 us-cfjqw,,,,98500,W253DB,202068,US-PR,Barranquitas,tx,18.18,-66.31,0.022,,,,3,us-fcc-lms,2026-12-28
-us-2my8v,,,,98700,WNVE,183333,US-PR,Culebra,tx,18.13,-65.44,3,,,,3,us-fcc-lms,2026-12-28
-us-72vgp,,,,98700,WUKQ-FM,54818,US-PR,Mayaguez,tx,18.15,-66.98,8.25,,,,3,us-fcc-lms,2026-12-28
-us-f6hc0,,,,99100,WPRM-FM,2875,US-PR,San Juan,tx,18.38,-66.07,4.9,,,,3,us-fcc-lms,2026-12-28
+us-2my8v,,,,98700,WNVE,183333,US-PR,Culebra,tx,18.32,-65.30,6,,,,3,us-fcc-lms,2026-12-28
+us-72vgp,,,,98700,WUKQ-FM,54818,US-PR,Mayaguez,tx,18.15,-66.98,19,,,,3,us-fcc-lms,2026-12-28
+us-f6hc0,,,,99100,WPRM-FM,2875,US-PR,San Juan,tx,18.11,-66.05,25,,,,3,us-fcc-lms,2026-12-28
 us-6cmta,,,,99500,WIDI,32141,US-PR,Quebradillas,tx,18.15,-66.98,22.4,,,,3,us-fcc-lms,2026-12-28
 us-05e50,,,,99500,W258DT,202946,US-PR,San Juan,tx,18.35,-66.11,0.25,,,,3,us-fcc-lms,2026-12-28
 us-1p5e9,,,,99900,WIOA-FM1,171638,US-PR,Ceiba,tx,18.28,-65.67,0.21,,,,3,us-fcc-lms,2026-12-28
-us-8etrd,,,,99900,W260DR,203174,US-PR,Mayaguez,tx,18.19,-67.16,0.25,,,,3,us-fcc-lms,2026-12-28
-us-1p5e9,,,,99900,WIOA,8151,US-PR,San Juan,tx,18.27,-66.09,3,,,,3,us-fcc-lms,2026-12-28
-us-zhe57,,,,100300,WIVA-FM,2876,US-PR,Aguadilla,tx,18.31,-67.19,11.5,,,,3,us-fcc-lms,2026-12-28
+us-8etrd,,,,99900,W260DR,203174,US-PR,Mayaguez,tx,18.25,-67.16,0.01,,,,3,us-fcc-lms,2026-12-28
+us-1p5e9,,,,99900,WIOA,8151,US-PR,San Juan,tx,18.27,-66.09,37,,,,3,us-fcc-lms,2026-12-28
+us-zhe57,,,,100300,WIVA-FM,2876,US-PR,Aguadilla,tx,18.15,-66.99,23,,,,3,us-fcc-lms,2026-12-28
 us-7e8db,,,,100700,WXYX,54447,US-PR,Bayamon,tx,18.29,-66.18,50,,,,3,us-fcc-lms,2026-12-28
 us-7e8db,,,,100700,WXYX-FM2,158765,US-PR,Ceiba,tx,18.28,-65.67,0.15,,,,3,us-fcc-lms,2026-12-28
 us-7e8db,,,,100700,WXYX-FM1,125282,US-PR,Juana Diaz,tx,18.08,-66.46,0.014,,,,3,us-fcc-lms,2026-12-28
 us-vm7bk,,,,100900,W265EC,202165,US-PR,Mayaguez,tx,18.15,-67.15,0.25,,,,3,us-fcc-lms,2026-12-28
-us-2e53v,,,,101100,WRIO,20591,US-PR,Ponce,tx,17.98,-66.61,25,,,,3,us-fcc-lms,2026-12-28
-us-e79q7,,,,101100,W266CF,143549,US-PR,San Juan,tx,18.28,-65.85,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2e53v,,,,101100,WRIO,20591,US-PR,Ponce,tx,18.03,-66.65,50,,,,3,us-fcc-lms,2026-12-28
+us-e79q7,,,,101100,W266CF,143549,US-PR,San Juan,tx,18.28,-66.11,0.25,,,,3,us-fcc-lms,2026-12-28
 us-3p9gv,,,,101300,W267DD,202070,US-PR,Vega Baja,tx,18.44,-66.39,0.25,,,,3,us-fcc-lms,2026-12-28
 us-z53f1,,,,101500,WQML,3250,US-PR,Ceiba,tx,18.28,-65.67,6,,,,3,us-fcc-lms,2026-12-28
 us-qrnxx,,,,101500,WELX,29219,US-PR,Isabela,tx,18.44,-67.15,50,,,,3,us-fcc-lms,2026-12-28
@@ -102,34 +102,34 @@ us-a27m6,,,,101500,W268BK,157307,US-PR,San Juan,tx,18.28,-66.11,0.25,,,,3,us-fcc
 us-310rd,,,,101900,WZAR,52946,US-PR,Ponce,tx,18.15,-66.55,14,,,,3,us-fcc-lms,2026-12-28
 us-bgt1b,,,,102300,WMIO,40052,US-PR,Cabo Rojo,tx,17.99,-67.17,3,,,,3,us-fcc-lms,2026-12-28
 us-86abb,,,,102500,WTOK-FM2,87432,US-PR,Ceiba,tx,18.28,-65.67,0.8,,,,3,us-fcc-lms,2026-12-28
-us-86abb,,,,102500,WTOK-FM,4936,US-PR,San Juan,tx,18.42,-66.14,50,,,,3,us-fcc-lms,2026-12-28
+us-86abb,,,,102500,WTOK-FM,4936,US-PR,San Juan,tx,18.28,-65.94,50,,,,3,us-fcc-lms,2026-12-28
 us-mn8ep,,,,102900,WDIN-FM1,171221,US-PR,Caguas,tx,18.22,-66.02,0.3,,,,3,us-fcc-lms,2026-12-28
-us-mn8ep,,,,102900,WDIN,27954,US-PR,Camuy,tx,18.48,-66.85,50,,,,3,us-fcc-lms,2026-12-28
-us-3gwtk,,,,102900,WDIN-FM2,178107,US-PR,Mayaguez,tx,18.18,-67.09,8,,,,3,us-fcc-lms,2026-12-28
+us-mn8ep,,,,102900,WDIN,27954,US-PR,Camuy,tx,18.29,-66.66,50,,,,3,us-fcc-lms,2026-12-28
+us-mn8ep,,,,102900,WDIN-FM2,178107,US-PR,Mayaguez,tx,18.18,-67.09,8,,,,3,us-fcc-lms,2026-12-28
 us-mn8ep,,,,102900,WDIN-FM3,190039,US-PR,Yauco,tx,18.08,-66.75,0.1,,,,3,us-fcc-lms,2026-12-28
 us-aga9b,,,,103100,W276AI,53553,US-PR,Ponce,tx,17.99,-66.63,0.1,,,,3,us-fcc-lms,2026-12-28
 us-bwagb,,,,103300,WVJP-FM,6441,US-PR,Caguas,tx,18.28,-65.85,26,,,,3,us-fcc-lms,2026-12-28
 us-qc0n1,,,,103300,WMGZ-LP,782321,US-PR,Mayaguez,tx,18.22,-67.16,0.05,,,,3,us-fcc-lms,2026-12-28
 us-saft6,,,,103300,WLYM-LP,195919,US-PR,Mayaguez- Anasco,tx,18.18,-67.17,0.1,,,,3,us-fcc-lms,2026-12-28
-us-ghd52,,,,103700,WXLX,55065,US-PR,Lajas,tx,18.00,-67.18,50,,,,3,us-fcc-lms,2026-12-28
+us-ghd52,,,,103700,WXLX,55065,US-PR,Lajas,tx,17.99,-67.19,50,,,,3,us-fcc-lms,2026-12-28
 us-3p9gv,,,,103700,W279BU,143465,US-PR,San Juan,tx,18.28,-65.85,0.25,,,,3,us-fcc-lms,2026-12-28
 us-ja2q2,,,,103900,W280FS,202164,US-PR,Guayama,tx,17.95,-66.11,0.25,,,,3,us-fcc-lms,2026-12-28
 us-qpg7w,,,,103900,W280GC,202947,US-PR,Viequez,tx,18.10,-65.47,0.215,,,,3,us-fcc-lms,2026-12-28
-us-w7bjh,,,,104100,WERR-FM1,165723,US-PR,Caguas,tx,18.23,-66.04,0.4,,,,3,us-fcc-lms,2026-12-28
+us-w7bjh,,,,104100,WERR-FM1,165723,US-PR,Caguas,tx,18.27,-66.05,0.006,,,,3,us-fcc-lms,2026-12-28
 us-w7bjh,,,,104100,WERR-FM3,183848,US-PR,Mayaguez,tx,18.32,-67.17,2.5,,,,3,us-fcc-lms,2026-12-28
 us-w7bjh,,,,104100,WERR,54750,US-PR,Vega Alta,tx,18.29,-66.66,50,,,,3,us-fcc-lms,2026-12-28
 us-w7bjh,,,,104100,WERR-FM2,183844,US-PR,Yauco,tx,18.08,-66.75,0.15,,,,3,us-fcc-lms,2026-12-28
 us-n7g77,,,,104500,W283DR,202073,US-PR,Aguadilla,tx,18.32,-67.18,0.25,,,,3,us-fcc-lms,2026-12-28
 us-hm8dw,,,,104700,WKAQ-FM2,179635,US-PR,Fajardo,tx,18.28,-65.67,0.5,,,,3,us-fcc-lms,2026-12-28
-us-hm8dw,,,,104700,WKAQ-FM1,19100,US-PR,Juana Diaz,tx,17.99,-66.62,3.54,,,,3,us-fcc-lms,2026-12-28
+us-hm8dw,,,,104700,WKAQ-FM1,19100,US-PR,Juana Diaz,tx,18.08,-66.46,0.1,,,,3,us-fcc-lms,2026-12-28
 us-hm8dw,,,,104700,WKAQ-FM,19098,US-PR,San Juan,tx,18.28,-66.11,50,,,,3,us-fcc-lms,2026-12-28
 us-ekh24,,,,105100,W286DL,202169,US-PR,Aguadilla,tx,18.32,-67.18,0.25,,,,3,us-fcc-lms,2026-12-28
 us-md74h,,,,105100,W286DH,201494,US-PR,Caguas,tx,18.28,-65.94,0.06,,,,3,us-fcc-lms,2026-12-28
-us-dmwdv,,,,105100,WIOC,8152,US-PR,Ponce,tx,18.00,-66.63,50,,,,3,us-fcc-lms,2026-12-28
-us-vbkmr,,,,105500,WFDT,3251,US-PR,Aguada,tx,18.33,-67.17,3,,,,3,us-fcc-lms,2026-12-28
+us-dmwdv,,,,105100,WIOC,8152,US-PR,Ponce,tx,17.98,-66.64,50,,,,3,us-fcc-lms,2026-12-28
+us-vbkmr,,,,105500,WFDT,3251,US-PR,Aguada,tx,18.31,-67.18,3,,,,3,us-fcc-lms,2026-12-28
 us-7vpjn,,,,105700,WJKL,3537,US-PR,San Juan,tx,18.28,-66.11,50,,,,3,us-fcc-lms,2026-12-28
 us-hqtb5,,,,106100,WRRH,55693,US-PR,Hormigueros,tx,18.15,-66.98,0.65,,,,3,us-fcc-lms,2026-12-28
-us-qt9pb,,,,106100,WVIS,69631,US-PR,Vieques,tx,18.38,-65.75,0.375,,,,3,us-fcc-lms,2026-12-28
+us-qt9pb,,,,106100,WVIS,69631,US-PR,Vieques,tx,18.33,-65.31,50,,,,3,us-fcc-lms,2026-12-28
 us-qn97f,,,,106300,W292GC,203041,US-PR,Corozal,tx,18.26,-66.42,0.237,,,,3,us-fcc-lms,2026-12-28
 us-f25n1,,,,106500,WNIK-FM,33877,US-PR,Arecibo,tx,18.37,-66.62,25,,,,3,us-fcc-lms,2026-12-28
 us-beree,,,,106500,W293DU,202123,US-PR,Fajardo,tx,18.36,-65.64,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -138,10 +138,10 @@ us-h237t,,,,106500,W293DP,202857,US-PR,Juana Diaz,tx,17.99,-66.48,0.25,,,,3,us-f
 us-eyk9j,,,,106900,WMEG-FM1,171641,US-PR,Ceiba,tx,18.28,-65.67,1,,,,3,us-fcc-lms,2026-12-28
 us-eyk9j,,,,106900,WMEG,32157,US-PR,Guayama,tx,18.11,-66.05,25,,,,3,us-fcc-lms,2026-12-28
 us-9hmqc,,,,106900,W295BU,143476,US-PR,Mayaguez,tx,18.32,-67.18,0.25,,,,3,us-fcc-lms,2026-12-28
-us-qz1px,,,,107300,WCMN-FM,8790,US-PR,Arecibo,tx,18.48,-66.69,1.45,,,,3,us-fcc-lms,2026-12-28
+us-qz1px,,,,107300,WCMN-FM,8790,US-PR,Arecibo,tx,18.25,-66.81,50,,,,3,us-fcc-lms,2026-12-28
 us-qz1px,,,,107300,WCMN-FM6,185193,US-PR,Mayaguez,tx,18.31,-67.18,8.9,,,,3,us-fcc-lms,2026-12-28
 us-qz1px,,,,107300,WCMN-FM3,164316,US-PR,Ponce,tx,17.98,-66.61,10,,,,3,us-fcc-lms,2026-12-28
-us-garnx,,,,107700,WQBS-FM,28921,US-PR,Carolina,tx,18.27,-66.09,3,,,,3,us-fcc-lms,2026-12-28
+us-garnx,,,,107700,WQBS-FM,28921,US-PR,Carolina,tx,18.27,-66.09,36,,,,3,us-fcc-lms,2026-12-28
 us-garnx,,,,107700,WQBS-FM1,136148,US-PR,Juana Diaz,tx,18.08,-66.46,2.5,,,,3,us-fcc-lms,2026-12-28
 us-9fk5v,,,,107900,WYKQ-LP,192521,US-PR,Aguadilla-Aguada,tx,18.44,-67.15,0.016,,,,3,us-fcc-lms,2026-12-28
 us-crpc1,,,,107900,W221ER,203172,US-PR,Arecibo,tx,18.48,-66.69,0.001,,,,3,us-fcc-lms,2026-12-28

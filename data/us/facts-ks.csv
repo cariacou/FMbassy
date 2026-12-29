@@ -2,7 +2,7 @@ station,website,wikidata,genre,languages,owner,conf,src,src2,seen
 us-02pee,,Q22023071,,,,3,wikidata-ids,,2026-12-28
 us-045rg,,Q6325694,varied,,Bethel College,1,en-wikipedia,,2026-12-28
 us-045rg,https://kbcu.bethelks.edu/,Q6325694,,,,3,station-websites,en-wikipedia,2026-12-28
-us-0e7mx,http://thecatholicradionetwork.com/,Q13411537,religion,,Catholic Radio Network,1,en-wikipedia,,2026-12-28
+us-0e7mx,,Q13411537,religion,,Catholic Radio Network,1,en-wikipedia,,2026-12-28
 us-0e7mx,,Q13411537,,,,3,wikidata-ids,,2026-12-28
 us-0fzr8,,Q6328457,top-40,en es,Murfin Media,1,en-wikipedia,,2026-12-28
 us-0fzr8,https://www.murfinmedia.com/kiss-103-1/,Q6328457,,,,3,station-websites,en-wikipedia,2026-12-28
@@ -24,7 +24,6 @@ us-13e0f,,Q7950581,,,Connoisseur Media,1,en-wikipedia,,2026-12-28
 us-13e0f,https://94country.com/,Q7950581,country,,,3,station-websites,en-wikipedia,2026-12-28
 us-18evq,,Q60786451,,,"Divine Mercy Radio, Inc.",1,en-wikipedia,,2026-12-28
 us-18evq,https://www.dvmercy.com/,Q60786451,religion,,,3,station-websites,en-wikipedia,2026-12-28
-us-1a8qv,https://www.jackfmkc.com/,,,,,2,own-websites,radio-browser,2026-12-28
 us-1b21a,http://www.klove.com/,Q14689698,religious-music,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
 us-1b21a,,Q14689698,,,,3,wikidata-ids,,2026-12-28
 us-1sabr,http://dosmundosradiokc.com/,Q6327567,spanish-music,,,1,en-wikipedia,,2026-12-28
@@ -60,8 +59,8 @@ us-3rb2f,,Q85772947,,,,1,en-wikipedia,,2026-12-28
 us-3rb2f,https://www.murfinmedia.com/thunder-country-99-5/,Q85772947,country,,,3,station-websites,en-wikipedia,2026-12-28
 us-4d75h,,Q85773119,,,First Republic Broadcasting Corporation,1,en-wikipedia,,2026-12-28
 us-4d75h,https://www.kr92country.com,Q85773119,country,,,3,station-websites,en-wikipedia,2026-12-28
-us-4edys,,Q6339021,sport,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-4edys,https://www.ktop1490.com/,Q6339021,,,,3,station-websites,en-wikipedia,2026-12-28
+us-4edys,http://www.ktop1490.com,Q6339021,sport,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-4edys,,Q6339021,,,,3,wikidata-ids,,2026-12-28
 us-4k1vg,,Q6342165,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
 us-4k1vg,https://x1250.com/,Q6342165,spanish-music,,,3,station-websites,en-wikipedia,2026-12-28
 us-4n2hf,http://kzqdradio.com/,Q6342585,,,,1,en-wikipedia,,2026-12-28
@@ -69,22 +68,19 @@ us-4n2hf,,Q6342585,,,,3,wikidata-ids,,2026-12-28
 us-4q1nf,,Q14689675,,,,3,wikidata-ids,,2026-12-28
 us-5f1c0,,Q6334329,oldies,,,1,en-wikipedia,,2026-12-28
 us-5f1c0,https://www.adastraradio.com/kmcp/,Q6334329,,,,3,station-websites,en-wikipedia,2026-12-28
-us-5ftk6,,Q6336350,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-5ftk6,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-5ftk6,https://www.audacy.com/989therock,Q6336350,rock,,,3,station-websites,en-wikipedia,2026-12-28
-us-5v2j3,https://www.audacy.com/thebetkc,Q6339495,sport,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-5v2j3,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
+us-5ftk6,https://www.audacy.com/989therock,Q6336350,rock,en,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-5ftk6,,Q6336350,,,,3,wikidata-ids,,2026-12-28
+us-5v2j3,https://www.audacy.com/thebetkc,Q6339495,sport,en,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
 us-5v2j3,,Q6339495,,,,3,wikidata-ids,,2026-12-28
 us-5wys8,https://www.fox991fm.com/,Q6337624,sport,,"American Media Investments, Inc.",1,en-wikipedia,,2026-12-28
 us-5wys8,,Q6337624,,,,3,wikidata-ids,,2026-12-28
-us-65ssx,,Q6328983,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-65ssx,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-65ssx,https://www.audacy.com/kfh,Q6328983,sport,,,3,station-websites,en-wikipedia,2026-12-28
+us-65ssx,https://www.audacy.com/kfh,Q6328983,sport,en,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-65ssx,,Q6328983,,,,3,wikidata-ids,,2026-12-28
 us-6a80s,,Q6333779,,,"American Media Investments, Inc.",1,en-wikipedia,,2026-12-28
 us-6a80s,https://amiradiogroup.com/105-3classicrock/,Q6333779,classic-rock,,,3,station-websites,en-wikipedia,2026-12-28
 us-6d95t,https://kansaspublicradio.org/,Q6325147,,,,3,own-websites,,2026-12-28
-us-6ksnk,,Q6333009,religious-music,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
-us-6ksnk,https://www.klove.com/,Q6333009,,,,3,station-websites,en-wikipedia,2026-12-28
+us-6ksnk,http://www.klove.com/,Q6333009,religious-music,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
+us-6ksnk,,Q6333009,,,,3,wikidata-ids,,2026-12-28
 us-6v7xt,,Q6337853,top-40,,,1,en-wikipedia,,2026-12-28
 us-6v7xt,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
 us-6v7xt,https://www.adastraradio.com/ksku/,Q6337853,,,,3,station-websites,en-wikipedia,2026-12-28
@@ -149,13 +145,12 @@ us-af0bx,http://www.kndyradio.com,Q6334250,country,,"Dierking Communications, In
 us-af0bx,,Q6334250,,,,3,wikidata-ids,,2026-12-28
 us-an7wa,,Q6342599,top-40,,"Kansas Broadcast Company, LLC",1,en-wikipedia,,2026-12-28
 us-an7wa,https://www.swksradio.net/kzrd,Q6342599,,,,3,station-websites,en-wikipedia,2026-12-28
-us-ap0kt,,Q6327825,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-ap0kt,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-ap0kt,https://www.audacy.com/power935,Q6327825,hip-hop,,,3,station-websites,en-wikipedia,2026-12-28
+us-ap0kt,https://www.audacy.com/power935,Q6327825,hip-hop,en,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-ap0kt,,Q6327825,,,,3,wikidata-ids,,2026-12-28
 us-b07ez,,Q14689647,,,SummitMedia,1,en-wikipedia,,2026-12-28
 us-b07ez,https://www.classicrock1045.fm,Q14689647,classic-rock,,,3,station-websites,en-wikipedia,2026-12-28
-us-b0a7r,,Q15995237,,,"Cumulus Media, Inc.",1,en-wikipedia,,2026-12-28
-us-b0a7r,https://www.kcmotalkradio.com/,Q15995237,talk,,,3,station-websites,en-wikipedia,2026-12-28
+us-b0a7r,http://kcmotalkradio.com,Q15995237,talk,,"Cumulus Media, Inc.",1,en-wikipedia,,2026-12-28
+us-b0a7r,,Q15995237,,,,3,wikidata-ids,,2026-12-28
 us-b2hw7,http://www.910kina.com,Q14689653,news,,"Eagle Communications, Inc.",1,en-wikipedia,,2026-12-28
 us-b2hw7,,Q14689653,,,,3,wikidata-ids,,2026-12-28
 us-b3w17,,Q16998850,,,"Ad Astra Per Aspera Broadcasting, Inc.",1,en-wikipedia,,2026-12-28
@@ -171,8 +166,8 @@ us-bn7zh,https://oakgroveradio.com/,,,,,3,station-websites,radio-browser,2026-12
 us-bq9ew,,Q6326850,,,,3,wikidata-ids,,2026-12-28
 us-bwjnd,,Q6326343,,,My Town Media,1,en-wikipedia,,2026-12-28
 us-bwjnd,http://www.westernkansasnews.com/kbuf/,Q6326343,news,,,3,station-websites,en-wikipedia,2026-12-28
-us-c14g4,,Q6336513,soft-rock,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-c14g4,https://b98fm.iheart.com/,Q6336513,,,,3,station-websites,en-wikipedia,2026-12-28
+us-c14g4,https://b98fm.iheart.com/,Q6336513,soft-rock,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-c14g4,,Q6336513,,,,3,wikidata-ids,,2026-12-28
 us-c2ac7,,Q6336890,,,"Divine Mercy Radio, Inc.",1,en-wikipedia,,2026-12-28
 us-c2ac7,https://www.dvmercy.com/,Q6336890,religion,,,3,station-websites,en-wikipedia,2026-12-28
 us-c4vzb,,Q6332061,country,,"Eagle Communications, Inc.",1,en-wikipedia,,2026-12-28
@@ -185,8 +180,8 @@ us-cnp8j,,Q6337858,top-40,,My Town Media,1,en-wikipedia,,2026-12-28
 us-cnp8j,,Q6337858,,,,3,wikidata-ids,,2026-12-28
 us-cv62t,,Q6337439,oldies,,,1,en-wikipedia,,2026-12-28
 us-cv62t,https://www.ksal.com,Q6337439,,,,3,station-websites,en-wikipedia,2026-12-28
-us-cx7c0,,Q6340601,oldies,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-cx7c0,https://www.eagle993.com/,Q6340601,,,,3,station-websites,en-wikipedia,2026-12-28
+us-cx7c0,http://www.eagle993.com,Q6340601,oldies,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-cx7c0,,Q6340601,,,,3,wikidata-ids,,2026-12-28
 us-cxzzh,,Q6334716,classic-rock,,"Ad Astra Per Aspera Broadcasting, Inc.",1,en-wikipedia,,2026-12-28
 us-cxzzh,https://www.adastraradio.com/knzs/,Q6334716,,,,3,station-websites,en-wikipedia,2026-12-28
 us-cya4a,,Q6333707,rock,,,1,en-wikipedia,,2026-12-28
@@ -196,9 +191,8 @@ us-cz2s1,,Q6336238,,,,3,wikidata-ids,,2026-12-28
 us-d1qxe,,Q6327170,,,"Wilkins Communication Network, Inc.",1,en-wikipedia,,2026-12-28
 us-d1qxe,http://www.wilkinsradio.com,,religion,,,2,en-wikipedia,radio-browser,2026-12-28
 us-d1qxe,,Q6327170,,,,3,wikidata-ids,,2026-12-28
-us-d3g7f,,Q14689672,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-d3g7f,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-d3g7f,https://www.audacy.com/knss,Q14689672,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-d3g7f,https://www.audacy.com/knss,Q14689672,news,en,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-d3g7f,,Q14689672,,,,3,wikidata-ids,,2026-12-28
 us-ddf2v,https://www.hppr.org/,,,,,2,own-websites,listed-wikidata,2026-12-28
 us-ddf2v,,Q14689706,,,,3,wikidata-ids,,2026-12-28
 us-de3w3,,Q85773206,religion,,Bott Broadcasting Company,1,en-wikipedia,,2026-12-28
@@ -217,7 +211,7 @@ us-dy7g6,,Q6331644,,,Intentional Life Media,1,en-wikipedia,,2026-12-28
 us-dy7g6,https://myflr.org/,Q6331644,religious-music,,,3,station-websites,en-wikipedia,2026-12-28
 us-e2asj,,Q6338014,religious-music,,"Florida Public Radio, Inc.",1,en-wikipedia,,2026-12-28
 us-e2asj,https://krejksns.org/,Q6338014,,,,3,station-websites,en-wikipedia,2026-12-28
-us-e8tjb,http://www.kmzafm.com,Q16893536,country,,"KNZA, Inc.",1,en-wikipedia,,2026-12-28
+us-e8tjb,,Q16893536,country,,"KNZA, Inc.",1,en-wikipedia,,2026-12-28
 us-e8tjb,,Q16893536,,,,3,wikidata-ids,,2026-12-28
 us-e8vmh,https://afr.net/,Q6325918,,,,3,own-websites,,2026-12-28
 us-eaqx4,,Q85773115,religious-music,,"SEK Media, LLC",1,en-wikipedia,,2026-12-28
@@ -259,8 +253,8 @@ us-h72sh,https://www.ncktoday.com/,Q6334188,oldies,,,1,en-wikipedia,,2026-12-28
 us-h72sh,,Q6334188,,,,3,wikidata-ids,,2026-12-28
 us-hhcrk,,Q6332039,,,"Southeast Kansas Broadcasting Company, Inc.",1,en-wikipedia,,2026-12-28
 us-hhcrk,https://mytown-media.com/stations/my-country-kkoy-1460-am-99-9fm/,Q6332039,country,,,3,station-websites,en-wikipedia,2026-12-28
-us-hm58y,,Q14704372,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-hm58y,https://www.audacy.com/kmbz,Q14704372,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-hm58y,https://www.audacy.com/kmbz,Q14704372,news,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-hm58y,,Q14704372,,,,3,wikidata-ids,,2026-12-28
 us-hpkdx,,Q85773155,,,MyTown Media,1,en-wikipedia,,2026-12-28
 us-hy877,http://hayspost.com/mix-103-home-of-the-no-repeat-workday,Q6331493,soft-rock,,"Eagle Communications, Inc.",1,en-wikipedia,,2026-12-28
 us-hy877,,Q6331493,,,,3,wikidata-ids,,2026-12-28
@@ -286,14 +280,14 @@ us-jnt9w,,Q65122463,,,"My Town Media, Inc.",1,en-wikipedia,,2026-12-28
 us-jnt9w,https://mytown-media.com/stations/my-country-98-3-kqzq-fm/,Q65122463,country,,,3,station-websites,en-wikipedia,2026-12-28
 us-jsh2n,https://www.cloud.edu/Students/clubsorganizations/kvco/index,Q6339932,college,,Cloud County Community College,1,en-wikipedia,,2026-12-28
 us-jsh2n,,Q6339932,,,,3,wikidata-ids,,2026-12-28
-us-jth4y,,Q14689709,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-jth4y,https://1021thebull.iheart.com/,Q14689709,country,,,3,station-websites,en-wikipedia,2026-12-28
+us-jth4y,https://1021thebull.iheart.com/,Q14689709,country,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-jth4y,,Q14689709,,,,3,wikidata-ids,,2026-12-28
 us-jyn4e,,Q14689662,soft-rock,,,1,en-wikipedia,,2026-12-28
 us-jyn4e,https://klkcradio.com/,Q14689662,,,,3,station-websites,en-wikipedia,2026-12-28
-us-k0kz5,,Q6328162,classic-rock,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-k0kz5,https://www.v100rocks.com/,Q6328162,,,,3,station-websites,en-wikipedia,2026-12-28
-us-k6f4k,,Q6333280,talk,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-k6f4k,https://www.kmaj1440.com/,Q6333280,,,,3,station-websites,en-wikipedia,2026-12-28
+us-k0kz5,http://v100rocks.com,Q6328162,classic-rock,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-k0kz5,,Q6328162,,,,3,wikidata-ids,,2026-12-28
+us-k6f4k,http://www.kmaj1440.com,Q6333280,talk,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-k6f4k,,Q6333280,,,,3,wikidata-ids,,2026-12-28
 us-kck8s,,Q14689644,,,,1,en-wikipedia,,2026-12-28
 us-kck8s,https://www.espnwichita.com,Q14689644,sport,,,3,station-websites,en-wikipedia,2026-12-28
 us-kga61,https://alive105kdkq.com/,,,,,3,own-websites,radio-browser,2026-12-28
@@ -311,13 +305,12 @@ us-mqche,https://kkbs.com,Q6331751,,,,3,station-websites,en-wikipedia,2026-12-28
 us-mwqjw,http://ktru.org,Q7323039,college,,Rice University,1,en-wikipedia,,2026-12-28
 us-mwqjw,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
 us-mwqjw,,Q6339117,,,,3,wikidata-ids,,2026-12-28
-us-mzcab,,Q14689664,soft-rock,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-mzcab,https://www.kmaj.com/,Q14689664,,,,3,station-websites,en-wikipedia,2026-12-28
+us-mzcab,http://www.kmaj.com/,Q14689664,soft-rock,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-mzcab,,Q14689664,,,,3,wikidata-ids,,2026-12-28
 us-mzstz,,Q6329951,talk,,"Steckline Communications, Inc.",1,en-wikipedia,,2026-12-28
 us-mzstz,http://www.stecklinecommunications.com/kgyn,Q6329951,,,,3,station-websites,en-wikipedia,2026-12-28
-us-n1q9e,,Q6328786,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-n1q9e,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-n1q9e,https://www.audacy.com/keyn,Q6328786,oldies,,,3,station-websites,en-wikipedia,2026-12-28
+us-n1q9e,https://www.audacy.com/keyn,Q6328786,oldies,en,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-n1q9e,,Q6328786,,,,3,wikidata-ids,,2026-12-28
 us-na6ss,,Q6334034,country,,Great Plains Media,1,en-wikipedia,,2026-12-28
 us-na6ss,https://www.bull929.com/,Q6334034,,,,3,station-websites,en-wikipedia,2026-12-28
 us-ngf4n,,Q6332567,country,,Murfin Media,1,en-wikipedia,,2026-12-28
@@ -335,16 +328,14 @@ us-nxybj,http://www.bottradionetwork.com/stations/kansas/salina-abilene-junction
 us-nxybj,,Q6326025,,,,3,wikidata-ids,,2026-12-28
 us-ny7hz,,Q6331351,top-40,,Eagle Communications,1,en-wikipedia,,2026-12-28
 us-ny7hz,https://powerhits975.com,Q6331351,,,,3,station-websites,en-wikipedia,2026-12-28
-us-p1mc6,,Q6326978,,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-p1mc6,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-p1mc6,https://www.949kcmo.com/,Q6326978,oldies,,,3,station-websites,en-wikipedia,2026-12-28
+us-p1mc6,https://www.949kcmo.com/,Q6326978,oldies,en,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-p1mc6,,Q6326978,,,,3,wikidata-ids,,2026-12-28
 us-p2p8g,https://www.kwbwradio.com,Q6340444,talk,,Eagle Communications,1,en-wikipedia,,2026-12-28
 us-p2p8g,,Q6340444,,,,3,wikidata-ids,,2026-12-28
-us-p5fs0,,Q6338717,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-p5fs0,https://alt1073.iheart.com/,Q6338717,rock,,,3,station-websites,en-wikipedia,2026-12-28
-us-p7zrt,,Q6328895,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-p7zrt,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-p7zrt,https://www.audacy.com/1053thebuzz,Q6328895,soft-rock,,,3,station-websites,en-wikipedia,2026-12-28
+us-p5fs0,https://alt1073.iheart.com/,Q6338717,rock,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-p5fs0,,Q6338717,,,,3,wikidata-ids,,2026-12-28
+us-p7zrt,https://www.audacy.com/1053thebuzz,Q6328895,soft-rock,en,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-p7zrt,,Q6328895,,,,3,wikidata-ids,,2026-12-28
 us-pnh6c,,Q6326362,,,,3,wikidata-ids,,2026-12-28
 us-pp3cs,,Q16998567,country,,MyTown Media,1,en-wikipedia,,2026-12-28
 us-pp3cs,,Q16998567,,,,3,wikidata-ids,,2026-12-28
@@ -366,8 +357,8 @@ us-qkw05,,Q16998801,sport,,"Emporia's Radio Stations, Inc.",1,en-wikipedia,,2026
 us-qkw05,https://kvoe.com/,Q16998801,,,,3,station-websites,en-wikipedia,2026-12-28
 us-qm114,,Q6340657,,,My Town Media,1,en-wikipedia,,2026-12-28
 us-qm114,http://www.westernkansasnews.com/kwkr/,Q6340657,rock,,,3,station-websites,en-wikipedia,2026-12-28
-us-qmvjw,,Q6328978,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-qmvjw,https://www.audacy.com/knss,Q6328978,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-qmvjw,https://www.audacy.com/knss,Q6328978,news,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-qmvjw,,Q6328978,,,,3,wikidata-ids,,2026-12-28
 us-qysb4,http://1027.kscb.net,Q6332505,country,,"Seward County Broadcasting Co., Inc.",1,en-wikipedia,,2026-12-28
 us-qysb4,,Q6332505,,,,3,wikidata-ids,,2026-12-28
 us-r3csn,,Q6331946,,,"Radio Vida Kansas, Inc.",1,en-wikipedia,,2026-12-28
@@ -426,9 +417,8 @@ us-wy3g2,https://www.khmyfm.com/,Q6330239,,,,3,station-websites,en-wikipedia,202
 us-x0w67,,Q6330045,religious-music,,"KHCA, Inc",1,en-wikipedia,,2026-12-28
 us-x0w67,https://www.angel95fm.com/,Q6330045,,,,3,station-websites,en-wikipedia,2026-12-28
 us-x4gre,https://wayfm.com/listen?market=wichita,Q136031816,religious-music,en,WayFM Network,1,en-wikipedia,,2026-12-28
-us-x6fyp,,Q14689703,top-40,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-x6fyp,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-x6fyp,https://channel963.iheart.com/,Q14689703,,,,3,station-websites,en-wikipedia,2026-12-28
+us-x6fyp,https://channel963.iheart.com/,Q14689703,top-40,en,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-x6fyp,,Q14689703,,,,3,wikidata-ids,,2026-12-28
 us-x9hea,,Q6331420,college,,The University of Kansas,1,en-wikipedia,,2026-12-28
 us-x9hea,http://kjhk.org/web/,,,,,2,en-wikipedia,radio-browser,2026-12-28
 us-x9hea,,Q6331420,,,,3,wikidata-ids,,2026-12-28

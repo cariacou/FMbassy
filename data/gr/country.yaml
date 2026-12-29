@@ -1,14 +1,21 @@
 code: GR
 name: Greece
 rds: yes
+fm_total: 1048
+fm_total_unit: transmitters
+fm_total_year: 2026
+fm_total_kind: estimate
+fm_total_source: https://www.esr.gr/wp-content/uploads/bnl.xlsx
+fm_total_note: 823 private stations in the regulator's register of 2025, 195 transmitters on ERT's page and 30 that only the stations themselves name; no published total
 fm_low_khz: 87500
 fm_high_khz: 108000
 fm_step_khz: 50
 am_step_khz: 9
-fm_level: national
-fm_as_of: 2026-12-28
-fm_basis: ERT's own frequency page and RadioDNS file; about 900 private stations from Wikipedia at confidence 1
+fm_level: most
+fm_as_of: 2026-12-29
+fm_basis: The media regulator's register of operating private stations (title, frequency, site, by prefecture), ERT's own frequency page and RadioDNS file
 am_level: none
 dab_level: national
 dab_as_of: 2026-12-28
 dab_basis: ERT's RadioDNS file
+notes: Private transmitters stand at the site of the register where GeoNames knows it, else at the seat of the prefecture (marked as a town). Stations heard on air without a place in the register are at confidence 1. PI codes are known for ERT only.

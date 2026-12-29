@@ -1,0 +1,11 @@
+id: nz-station-pages
+title: Frequencies on the stations' own sites (address in stations.csv or in tools/importers/fm_tables/nz.txt)
+publisher: The stations themselves
+url: https://brianfm.com/listen-live/
+kind: broadcaster
+licence: none-stated
+attribution: The stations
+terms: Single facts: frequency and place that the station's own page names
+redistribute: yes
+fetched: 2026-12-29
+obtained: program

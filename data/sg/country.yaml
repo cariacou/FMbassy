@@ -1,12 +1,18 @@
 code: SG
 name: Singapore
 rds: yes
+fm_total: 17
+fm_total_unit: transmitters
+fm_total_year: 2025
+fm_total_kind: estimate
+fm_total_source: https://en.wikipedia.org/wiki/List_of_radio_stations_in_Singapore
+fm_total_note: FM services of the two licensed broadcasters in November 2025, one frequency each, counted in Wikipedia's list
 fm_low_khz: 87500
 fm_high_khz: 108000
 fm_step_khz: 100
-fm_level: complete
+fm_level: most
 fm_as_of: 2025-11-01
-fm_basis: Wikipedia's list of the 17 FM services of the two licensed broadcasters, November 2025
+fm_basis: The stations' own pages and the regulator's list of 2017, both with the frequency in the station's name; Wikipedia's list of November 2025 for what is on air today
 am_level: n/a
 dab_level: n/a
 notes: One area, no regions. RDS is reported for most stations by one weak source; no source gives a PI. Mediacorp's DAB ended on 1 December 2011.

@@ -115,26 +115,32 @@ def lk():
 
 def pa():
     url = "https://asep.gob.pa/wp-content/uploads/radio_tv/estadisticas/2026/801_abril_2026.pdf"
+    free = "https://asep.gob.pa/wp-content/uploads/radio_tv/estadisticas/2025/901_mayo_2025.pdf"
     b = Build("pa", "Panama", "es", am_step=10)
-    for _, r in tables(url):
-        if len(r) < 6 or r[3] not in ("FM", "AM") or not r[4]:
+    for src, r in [("pa-asep", r) for _, r in tables(url)] + [("pa-asep-901", r) for _, r in tables(free)]:
+        if len(r) < 6 or r[3] not in ("FM", "AM"):
+            continue
+        if not re.search(r"\w", r[4].replace("_", "")):
+            r[4] = r[1] if src == "pa-asep-901" else ""        # a dash for the name: the holder's
+        if not r[4]:
             continue
         f = freqs(r[2], r[3].lower())
         if not f:
             continue
         area = r[5]
-        t = re.sub(r"(?i)provincias?\s*(de|del)?\s*|centrales", "", area)
+        t = re.sub(r"(?i)\s+EN UN RADIO DE.*|DENTRO DE( LAS?)?\s+|^ÁREAS? (SUR )?|\s+Y ÁREA.*|provincias?\s*(de|del)?\s*|centrales", "", area)
         codes = [b.region_named(x) for x in re.split(r"\s*,\s*|\s+Y\s+", t)]
         codes = " ".join(sorted({c for c in codes if c}))
         if "OESTE" in area.upper() and "PA-10" not in codes:
             codes = (codes + " PA-8").strip() if "PA-8" not in codes else codes
         name = case(r[4])
-        x = b.add("pa-asep", 3, name, r[3].lower(), f[0][1], region=" ".join(sorted(set(codes.split()))), owner=case(r[1]))
+        x = b.add(src, 3, name, r[3].lower(), f[0][1], region=" ".join(sorted(set(codes.split()))), owner=case(r[1]))
         if x and not codes and "NACIONAL" not in area.upper():
             b.count["area? " + area] += 1
     page("pa-asep", "Concesionarios del servicio de radio abierta tipo A en la banda AM y FM (servicio 801), abril 2026", "Autoridad Nacional de los Servicios Públicos, Panamá", url)
+    page("pa-asep-901", "Concesionarios del servicio de radio abierta tipo B en la banda AM y FM (servicio 901)", "Autoridad Nacional de los Servicios Públicos, Panamá", free)
     b.confirm()
-    b.save("The regulator's list of April 2026, with the provinces each frequency covers. Panamá Oeste (PA-10, since 2014) counts under Panamá, PA-8. The non-commercial service (901) is not in it.", "ASEP list of service 801, April 2026", "most", as_of="2026-04-30")
+    b.save("The regulator's list of April 2026, with the provinces each frequency covers. Panamá Oeste (PA-10, since 2014) counts under Panamá, PA-8. The non-commercial stations are from its list of September 2022.", "ASEP lists of the services 801 (April 2026) and 901 (September 2022)", "most", as_of="2026-04-30")
 
 def py():
     base = "https://www.conatel.gov.py/conatel/wp-content/uploads/"

@@ -1,9 +1,8 @@
 station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
-gb-n7hds,,,,87700,,,GB-ANS,Brechin High School (LRSL),tx,56.74,-2.67,0.00005,,,,3,gb-ofcom-tx,2026-12-23
+gb-2jw3f,,,,87700,,,GB-ANS,Brechin High School (LRSL),tx,56.74,-2.67,0.00005,,,,3,gb-ofcom-tx,2026-12-23
 gb-031m2,,,,87700,,,GB-DND,Dundee - Ninewells Hospital (LRSL),tx,56.46,-3.04,0.00005,,,,3,gb-ofcom-tx,2026-12-23
-gb-gxxek,,,,87700,,,GB-ANS,Forfar - Whitehills Health Centre (LRSL),tx,56.65,-2.87,0.00005,,,,3,gb-ofcom-tx,2026-12-23
-gb-gxxek,,,,87700,,,GB-ANS,Montrose Academy (LRSL),tx,56.71,-2.46,0.00005,,,,3,gb-ofcom-tx,2026-12-23
-gb-n7hds,,,,87700,,,GB-ANS,Montrose Academy (LRSL),tx,56.71,-2.46,0.00005,,,,3,gb-ofcom-tx,2026-12-23
+gb-2jw3f,,,,87700,,,GB-ANS,Forfar - Whitehills Health Centre (LRSL),tx,56.65,-2.87,0.00005,,,,3,gb-ofcom-tx,2026-12-23
+gb-2jw3f,,,,87700,,,GB-ANS,Montrose Academy (LRSL),tx,56.71,-2.46,0.00005,,,,3,gb-ofcom-tx,2026-12-23
 gb-pn4jh,CC50,E1,,87700,,,GB-WNH,Silverstone Circuits,tx,52.08,-1.02,0.01,,,,3,gb-ofcom-tx,2026-12-23
 gb-4srpq,CD87,E1,,87700,,,GB-HLD,Fort George Inverness (LRSL),tx,57.58,-4.07,0.0005,,,,3,gb-ofcom-tx,2026-12-23
 gb-yrry4,CE87,E1,,87700,,,GB-HLD,Cameron Barracks Inverness (LRSL),tx,57.48,-4.20,0.00005,,,,3,gb-ofcom-tx,2026-12-23
@@ -505,7 +504,7 @@ gb-wgy2d,C204,E1, BBC R4 ,92700,,,GB-STS,Sutton Coldfield,tx,52.60,-1.83,62.5,,,
 gb-wgy2d,C204,E1, BBC R4 ,92700,,,GB-NYK,Wensleydale,tx,54.31,-2.01,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,92700,,,GB-WIL,Westwood,tx,51.34,-2.26,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,92700,,,GB-CMA,Windermere,tx,54.37,-2.95,0.032,,,,3,gb-ofcom-tx,2026-12-23
-gb-y2v9c,C319,E1,BBC Ulst,92700,,,GB-NMD,Rostrevor Forest,tx,54.09,-6.18,0.02,,,,3,gb-ofcom-tx,2026-12-23
+gb-0e2s0,C319,E1,BBC Ulst,92700,,,GB-NMD,Rostrevor Forest,tx,54.09,-6.18,0.02,,,,3,gb-ofcom-tx,2026-12-23
 gb-60ev0,C415,E1,BBC Scot,92700,,,GB-ANS,Forfar,tx,56.56,-2.84,10,,,,3,gb-ofcom-tx,2026-12-23
 gb-60ev0,C415,E1,BBC Scot,92700,,,GB-EAY,Lethanhill,tx,55.36,-4.47,0.11,,,,3,gb-ofcom-tx,2026-12-23
 gb-60ev0,C415,E1,BBC Scot,92700,,,GB-AGB,Millburn Muir,tx,55.98,-4.60,0.025,,,,3,gb-ofcom-tx,2026-12-23
@@ -548,11 +547,11 @@ gb-wgy2d,C204,E1, BBC R4 ,93100,,,GB-LIN,Belmont,tx,53.34,-0.17,8.3,,,,3,gb-ofco
 gb-wgy2d,C204,E1, BBC R4 ,93100,,,GB-KEN,Creteway Down,tx,51.10,1.18,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,93100,,,GB-CLD,Luddenden,tx,53.72,-1.93,0.084,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,93100,,,GB-DEV,Okehampton,tx,50.75,-4.01,0.025,,,,3,gb-ofcom-tx,2026-12-23
-gb-y2v9c,C319,E1,BBC Ulst,93100,,,GB-NMD,Camlough,tx,54.16,-6.39,2,,,,3,gb-ofcom-tx,2026-12-23
+gb-0e2s0,C319,E1,BBC Ulst,93100,,,GB-NMD,Camlough,tx,54.16,-6.39,2,,,,3,gb-ofcom-tx,2026-12-23
 gb-60ev0,C415,E1,BBC Scot,93100,,,GB-STG,Ben Gullipen,tx,56.21,-4.26,1,,,,3,gb-ofcom-tx,2026-12-23
 gb-60ev0,C415,E1,BBC Scot,93100,,,GB-PKN,Blair Atholl,tx,56.77,-3.81,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-60ev0,C415,E1,BBC Scot,93100,,,GB-DGY,Kirkconnel,tx,55.41,-3.98,0.02,,,,3,gb-ofcom-tx,2026-12-23
-gb-y2v9c,C419,E1,BBC Fyle,93100,,,GB-DRS,Londonderry,tx,55.00,-7.37,15.6,,,,3,gb-ofcom-tx,2026-12-23
+gb-0e2s0,C419,E1,BBC Fyle,93100,,,GB-DRS,Londonderry,tx,55.00,-7.37,15.6,,,,3,gb-ofcom-tx,2026-12-23
 gb-60ev0,C515,E1,BBC Scot,93100,,,GB-DGY,Cambret Hill,tx,54.89,-4.30,0.065,,,,3,gb-ofcom-tx,2026-12-23
 gb-60ev0,C615,E1,BBC Scot,93100,,,GB-ABD,Meldrum,tx,57.39,-2.40,75,,,,3,gb-ofcom-tx,2026-12-23
 gb-43qby,C61B,E1,BBCCymru,93100,,,GB-CGN,Blaenplwyf,tx,52.36,-4.10,125,,,,3,gb-ofcom-tx,2026-12-23
@@ -600,7 +599,7 @@ gb-wgy2d,C204,E1, BBC R4 ,93500,,,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.00001,,
 gb-wgy2d,C204,E1, BBC R4 ,93500,,,GB-SOM,Egford Hill,tx,51.23,-2.34,0.06,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,93500,,,GB-POW,Llanfyllin,tx,52.75,-3.26,0.00397,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,93500,,,GB-KEN,Wrotham,tx,51.32,0.29,125,,,,3,gb-ofcom-tx,2026-12-23
-gb-y2v9c,C319,E1,BBC Ulst,93500,,,GB-MEA,Larne,tx,54.86,-5.83,0.016,,,,3,gb-ofcom-tx,2026-12-23
+gb-0e2s0,C319,E1,BBC Ulst,93500,,,GB-MEA,Larne,tx,54.86,-5.83,0.016,,,,3,gb-ofcom-tx,2026-12-23
 gb-60ev0,C415,E1,BBC Scot,93500,,,GB-NAY,West Kilbride,tx,55.70,-4.84,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-43qby,C41B,E1,BBCCymru,93500,,,GB-POW,Llandrindod Wells,tx,52.26,-3.44,1.35,,,,3,gb-ofcom-tx,2026-12-23
 gb-43qby,C71B,E1,BBCCymru,93500,,,GB-CWY,Conwy,tx,53.27,-3.83,0.05,,,,3,gb-ofcom-tx,2026-12-23
@@ -629,8 +628,8 @@ gb-wgy2d,C204,E1, BBC R4 ,93800,,,GB-DEV,Holcombe Down,tx,50.57,-3.51,0.1,,,,3,g
 gb-wgy2d,C204,E1, BBC R4 ,93800,,,GB-NSM,Hutton,tx,51.33,-2.92,0.04,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,93800,,,GB-NBL,Newton,tx,54.98,-1.95,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,93800,,,GB-IOW,Ventnor,tx,50.60,-1.20,0.025,,,,3,gb-ofcom-tx,2026-12-23
-gb-y2v9c,C319,E1,BBC Ulst,93800,,,GB-NMD,Kilkeel,tx,54.10,-6.04,0.1,,,,3,gb-ofcom-tx,2026-12-23
-gb-y2v9c,C519,E1,BBC Ulst,93800,,,GB-FMO,Brougher Mountain,tx,54.42,-7.46,5,,,,3,gb-ofcom-tx,2026-12-23
+gb-0e2s0,C319,E1,BBC Ulst,93800,,,GB-NMD,Kilkeel,tx,54.10,-6.04,0.1,,,,3,gb-ofcom-tx,2026-12-23
+gb-0e2s0,C519,E1,BBC Ulst,93800,,,GB-FMO,Brougher Mountain,tx,54.42,-7.46,5,,,,3,gb-ofcom-tx,2026-12-23
 gb-60ev0,C615,E1,BBC Scot,93800,,,GB-ABD,Durris,tx,57.00,-2.39,1.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-43qby,C61B,E1,BBCCymru,93800,,,GB-GWN,Machynlleth,tx,52.59,-3.89,0.06,,,,3,gb-ofcom-tx,2026-12-23
 gb-43qby,C71B,E1,BBCCymru,93800,,,GB-GWN,Llandecwyn,tx,52.91,-4.02,0.1,,,,3,gb-ofcom-tx,2026-12-23
@@ -705,7 +704,7 @@ gb-wgy2d,C204,E1, BBC R4 ,94500,,,GB-POW,Llandinam,tx,52.48,-3.40,0.022,,,,3,gb-
 gb-wgy2d,C204,E1, BBC R4 ,94500,,,GB-WIL,Marlborough,tx,51.42,-1.70,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,94500,,,GB-CAM,Peterborough,tx,52.51,-0.34,18.7,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,94500,,,GB-BNH,Whitehawk Hill,tx,50.82,-0.11,0.25,,,,3,gb-ofcom-tx,2026-12-23
-gb-y2v9c,C319,E1,BBC Ulst,94500,,,GB-BFS,Divis A,tx,54.61,-6.01,62.5,,,,3,gb-ofcom-tx,2026-12-23
+gb-0e2s0,C319,E1,BBC Ulst,94500,,,GB-BFS,Divis A,tx,54.61,-6.01,62.5,,,,3,gb-ofcom-tx,2026-12-23
 gb-60ev0,C615,E1,BBC Scot,94500,,,GB-ABD,Tullich,tx,57.07,-3.03,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-43qby,C61B,E1,BBCCymru,94500,,,GB-GWN,Dolgellau,tx,52.75,-3.89,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-43qby,C61B,E1,BBCCymru,94500,,,GB-CGN,Llandyfriog,tx,52.05,-4.41,0.05,,,,3,gb-ofcom-tx,2026-12-23
@@ -759,7 +758,7 @@ gb-9hyej,C988,E1,MKFM,95000,,,GB-MIK,Wolverton - Stratford Road,tx,52.06,-0.82,0
 gb-wjj1j,CA17,E1,BBC Glos,95000,,,GB-GLS,Stroud,tx,51.77,-2.24,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-2se6z,CB19,E1,BBC Tees,95000,,,GB-NYK,Bilsdale,tx,54.36,-1.15,5,,,,3,gb-ofcom-tx,2026-12-23
 gb-fd76e,CC87,E1, EDR.fm ,95000,,,GB-DEV,Sidmouth Golf Club,tx,50.68,-3.25,0.025,,,,3,gb-ofcom-tx,2026-12-23
-gb-thses,CD12,E1,BBCSussx,95000,,,GB-ESX,Newhaven,tx,50.79,0.04,0.05,,,,3,gb-ofcom-tx,2026-12-23
+gb-sk447,CD12,E1,BBCSussx,95000,,,GB-ESX,Newhaven,tx,50.79,0.04,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-ghkj8,CD89,E1,Celt95fm,95000,,,GB-GLG,Glasgow - Grafton Place,tx,55.86,-4.25,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-ar35a,CF51,E1,2FUNKY,95000,,,GB-LCE,Leicester - Granby Street,tx,52.63,-1.13,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,95100,,,GB-HLD,Ardgour,tx,56.71,-5.29,0.05,,,,3,gb-ofcom-tx,2026-12-23
@@ -767,13 +766,13 @@ gb-wgy2d,C204,E1, BBC R4 ,95100,,,GB-ELS,Clettraval,tx,57.62,-7.44,2,,,,3,gb-ofc
 gb-wgy2d,C204,E1, BBC R4 ,95100,,,GB-ELS,Eitshal,tx,58.18,-6.58,2,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,95100,,,GB-AGB,Rothesay,tx,55.88,-5.00,0.285,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,95100,,,GB-AGB,Strachur,tx,56.18,-5.07,0.01,,,,3,gb-ofcom-tx,2026-12-23
-gb-y2v9c,C319,E1,BBC Ulst,95100,,,GB-CCG,Ballycastle,tx,55.22,-6.31,0.05,,,,3,gb-ofcom-tx,2026-12-23
+gb-0e2s0,C319,E1,BBC Ulst,95100,,,GB-CCG,Ballycastle,tx,55.22,-6.31,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-hwr1p,C518,E1,BBCWales,95100,,,GB-CMN,Carmel,tx,51.82,-4.07,1.6,,,,3,gb-ofcom-tx,2026-12-23
 gb-wnfhp,C612,E1,BBC Manc,95100,,,GB-KIR,Holme Moss,tx,53.53,-1.86,3,,,,3,gb-ofcom-tx,2026-12-23
 gb-v5hhj,C719,E1,BBCNottm,95100,,,GB-NTT,Newark,tx,53.08,-0.79,0.2,,,,3,gb-ofcom-tx,2026-12-23
 gb-c0c8n,C911,E1,BBC Nrfk,95100,,,GB-NFK,Stoke Holy Cross,tx,52.57,1.33,2,,,,3,gb-ofcom-tx,2026-12-23
 gb-hwr1p,C918,E1,BBCWales,95100,,,GB-TOF,Blaenavon,tx,51.75,-3.05,0.01,,,,3,gb-ofcom-tx,2026-12-23
-gb-thses,CD12,E1,BBCSussx,95100,,,GB-WSX,Horsham,tx,51.06,-0.32,0.016,,,,3,gb-ofcom-tx,2026-12-23
+gb-sk447,CD12,E1,BBCSussx,95100,,,GB-WSX,Horsham,tx,51.06,-0.32,0.016,,,,3,gb-ofcom-tx,2026-12-23
 gb-tc85p,CD95,E1,,95100,,,GB-HRT,Mount Vernon,tx,51.62,-0.45,0.002,,,,3,gb-ofcom-tx,2026-12-23
 gb-xj4s2,C04F,E1,Gt Driff,95200,,,GB-NYK,Eddsfield Airfield,tx,54.11,-0.46,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,95200,,,GB-AGB,Campbeltown,tx,55.41,-5.62,0.2,,,,3,gb-ofcom-tx,2026-12-23
@@ -789,18 +788,18 @@ gb-wgy2d,C204,E1, BBC R4 ,95300,,,GB-SAY,Girvan,tx,55.24,-4.81,0.1,,,,3,gb-ofcom
 gb-wgy2d,C204,E1, BBC R4 ,95300,,,GB-DGY,Kirkconnel,tx,55.41,-3.98,0.02,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,95300,,,GB-ABD,Meldrum,tx,57.39,-2.40,38.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,95300,,,GB-AGB,Oban,tx,56.40,-5.49,2.5,,,,3,gb-ofcom-tx,2026-12-23
-gb-y2v9c,C319,E1,BBC Ulst,95300,,,GB-ANN,Carnmoney Hill,tx,54.68,-5.93,0.02,,,,3,gb-ofcom-tx,2026-12-23
+gb-0e2s0,C319,E1,BBC Ulst,95300,,,GB-ANN,Carnmoney Hill,tx,54.68,-5.93,0.02,,,,3,gb-ofcom-tx,2026-12-23
 gb-hwr1p,C618,E1,BBCWales,95300,,,GB-CGN,Blaenplwyf,tx,52.36,-4.10,60,,,,3,gb-ofcom-tx,2026-12-23
 gb-80t78,C887,E1,,95300,,,GB-DNC,Thorne - Bridge Street,tx,53.61,-0.96,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-v3k0s,C917,E1,BBCDerby,95300,,,GB-DBY,Stanton Moor,tx,53.17,-1.63,0.6,,,,3,gb-ofcom-tx,2026-12-23
-gb-thses,CD12,E1,BBCSussx,95300,,,GB-BNH,Whitehawk Hill,tx,50.82,-0.11,0.5,,,,3,gb-ofcom-tx,2026-12-23
+gb-sk447,CD12,E1,BBCSussx,95300,,,GB-BNH,Whitehawk Hill,tx,50.82,-0.11,0.5,,,,3,gb-ofcom-tx,2026-12-23
 gb-14nb4,CD88,E1,,95300,,,GB-LAN,Lancaster University (LRSL),tx,54.01,-2.79,0.002,,,,3,gb-ofcom-tx,2026-12-23
 gb-hst4k,CE14,E1,BBCLeeds,95300,,,GB-CLD,Luddenden,tx,53.72,-1.93,0.06593,,,,3,gb-ofcom-tx,2026-12-23
 gb-hst4k,CE14,E1,BBCLeeds,95300,,,GB-NYK,Wharfedale,tx,53.93,-1.70,0.02,,,,3,gb-ofcom-tx,2026-12-23
 gb-fkdwy,CE50,E1,,95300,,,GB-NYK,Harrogate District Hospital,tx,53.99,-1.52,0.001,,,,3,gb-ofcom-tx,2026-12-23
 gb-x4nyt,CF13,E1,BBCEssx,95300,,,GB-ESS,Benfleet,tx,51.55,0.58,1,,,,3,gb-ofcom-tx,2026-12-23
 gb-x4nyt,CF13,E1,BBC Essx,95300,,,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.00001,,,,3,gb-ofcom-tx,2026-12-23
-gb-y2v9c,C319,E1,BBC Ulst,95400,,,GB-CCG,Limavady,tx,55.11,-6.89,1.7,,,,3,gb-ofcom-tx,2026-12-23
+gb-0e2s0,C319,E1,BBC Ulst,95400,,,GB-CCG,Limavady,tx,55.11,-6.89,1.7,,,,3,gb-ofcom-tx,2026-12-23
 gb-hwr1p,C718,E1,BBCWales,95400,,,GB-WRX,Wrexham Rhos,tx,53.08,-3.05,0.7,,,,3,gb-ofcom-tx,2026-12-23
 gb-dxdf9,C71A,E1,BBCBerks,95400,,,GB-WNM,Windsor Castle,tx,51.48,-0.61,0.5,,,,3,gb-ofcom-tx,2026-12-23
 gb-a9xwg,CA14,E1,BBC Nwcl,95400,,,GB-DUR,Pontop Pike,tx,54.87,-1.77,5,,,,3,gb-ofcom-tx,2026-12-23
@@ -926,7 +925,7 @@ gb-4xjtv,C6B1,E1, Tay FM ,96400,,,GB-PKN,Perth,tx,56.38,-3.44,0.5,,,,3,gb-ofcom-
 gb-4xjtv,C6B1,E1, Tay FM ,96400,,,GB-FIF,Tay Bridge,tx,56.44,-2.93,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,C9B3,E1,GRT HITS,96400,,,GB-CMA,Caldbeck,tx,54.77,-3.09,2,,,,3,gb-ofcom-tx,2026-12-23
 gb-gker2,CAB2,E1,Hits,96400,,,GB-STS,Sutton Coldfield,tx,52.60,-1.83,5,,,,3,gb-ofcom-tx,2026-12-23
-gb-3xk5s,CC86,E1,Downtown,96400,,,GB-CCG,Limavady,tx,55.11,-6.89,1,,,,3,gb-ofcom-tx,2026-12-23
+gb-kra4t,CC86,E1,Downtown,96400,,,GB-CCG,Limavady,tx,55.11,-6.89,1,,,,3,gb-ofcom-tx,2026-12-23
 gb-8qksc,,,,96500,,,GB-AGB,Rothesay Town VHF,tx,55.84,-5.05,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-bbb85,C09F,E1,BoltonFM,96500,,,GB-BOL,Bolton - Dove Mill,tx,53.57,-2.46,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-ndnt3,C0BC,E1,Maritime,96500,,,GB-GRE,Woolwich - Shrewsbury House,tx,51.47,0.07,0.025,,,,3,gb-ofcom-tx,2026-12-23
@@ -956,17 +955,17 @@ gb-jn08a,C869,E1,Heart   ,96600,,,GB-DEV,Tavistock,tx,50.52,-4.14,0.02,,,,3,gb-o
 gb-qscwe,C9B7,E1,Original,96600,,,GB-FIF,Kirkcaldy - Ravens Craig,tx,56.12,-3.15,0.01,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,C9BB,E1,GRT HITS,96600,,,GB-DOR,Blandford - Tin Pot Lane,tx,50.87,-2.16,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-gevm7,CBB1,E1,   MFR  ,96600,,,GB-HLD,Cairn Gorm,tx,57.12,-3.65,0.175,,,,3,gb-ofcom-tx,2026-12-23
-gb-3xk5s,CC86,E1,Downtown,96600,,,GB-FMO,Brougher Mountain,tx,54.42,-7.46,5,,,,3,gb-ofcom-tx,2026-12-23
+gb-kra4t,CC86,E1,Downtown,96600,,,GB-FMO,Brougher Mountain,tx,54.42,-7.46,5,,,,3,gb-ofcom-tx,2026-12-23
 gb-1tqfx,CDB1,E1, Nevis  ,96600,,,GB-HLD,Creag a' Chŕil,tx,56.83,-5.05,0.3,,,,3,gb-ofcom-tx,2026-12-23
 gb-vqcng,C08B,E1,Link FM,96700,,,GB-SHF,Sheffield - School Road,tx,53.38,-1.50,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-dtpn8,C0B1,E1,Phoenix ,96700,,,GB-CLD,Halifax - Calderdale College,tx,53.72,-1.87,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-pexek,C35F,E1,Q Radio,96700,,,GB-BFS,Black Mountain,tx,54.59,-6.02,0.3,,,,3,gb-ofcom-tx,2026-12-23
-gb-fngac,C365,E1,Heart   ,96700,,,GB-HAM,Crabwood Farm,tx,51.06,-1.36,0.225,,,,3,gb-ofcom-tx,2026-12-23
+gb-7hj2z,C365,E1,Heart   ,96700,,,GB-HAM,Crabwood Farm,tx,51.06,-1.36,0.225,,,,3,gb-ofcom-tx,2026-12-23
 gb-pexek,C37D,E1,Q Radio,96700,,,GB-BFS,Black Mountain,tx,54.59,-6.02,0.3,,,,3,gb-ofcom-tx,2026-12-23
 gb-gker2,C481,E1,Hits,96700,,,GB-LIV,Allerton Park,tx,53.37,-2.88,4.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-gker2,C481,E1,Hits,96700,,,GB-LIV,Mersey Tunnel,tx,53.40,-2.99,0.001,,,,3,gb-ofcom-tx,2026-12-23
 gb-gker2,C4B0,E1,Hits,96700,,,GB-WOR,Kidderminster,tx,52.36,-2.28,0.05,,,,3,gb-ofcom-tx,2026-12-23
-gb-fngac,C565,E1,Heart   ,96700,,,GB-HAM,Crabwood Farm,tx,51.06,-1.36,0.225,,,,3,gb-ofcom-tx,2026-12-23
+gb-7hj2z,C565,E1,Heart   ,96700,,,GB-HAM,Crabwood Farm,tx,51.06,-1.36,0.225,,,,3,gb-ofcom-tx,2026-12-23
 gb-evkt6,C619,E1,BBC Kent,96700,,,GB-THR,Dartford Tunnel,tx,51.47,0.26,0.00001,,,,3,gb-ofcom-tx,2026-12-23
 gb-evkt6,C619,E1,BBC Kent,96700,,,GB-KEN,Wrotham,tx,51.32,0.29,4.35,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,C6B5,E1,GRT HITS,96700,,,GB-NFK,Great Massingham,tx,52.77,0.65,2,,,,3,gb-ofcom-tx,2026-12-23
@@ -1021,7 +1020,7 @@ gb-pg8yh,C5B3,E1, R Carms,97100,,,GB-CMN,Carmel,tx,51.82,-4.07,1.51,,,,3,gb-ofco
 gb-6rje9,C673,E1,CAPITAL ,97100,,,GB-WRL,Storeton,tx,53.35,-3.03,0.5,,,,3,gb-ofcom-tx,2026-12-23
 gb-jn08a,C76B,E1,Heart   ,97100,,,GB-DOR,Chedington,tx,50.84,-2.71,0.2,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,CABA,E1,GRT HITS,97100,,,GB-SRY,Haslemere,tx,51.09,-0.74,0.25,,,,3,gb-ofcom-tx,2026-12-23
-gb-3xk5s,CC86,E1,Downtown,97100,,,GB-MEA,Larne,tx,54.86,-5.83,0.04,,,,3,gb-ofcom-tx,2026-12-23
+gb-kra4t,CC86,E1,Downtown,97100,,,GB-MEA,Larne,tx,54.86,-5.83,0.04,,,,3,gb-ofcom-tx,2026-12-23
 gb-eg37z,CD84,E1,RadioLaB,97100,,,GB-LUT,Luton - Farley Hill,tx,51.88,-0.44,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-k1xcr,C091,E1, Reverb ,97200,,,GB-BNH,Brighton Race Course,tx,50.83,-0.11,0.07,,,,3,gb-ofcom-tx,2026-12-23
 gb-zpv07,C0B9,E1,Wyth FM ,97200,,,GB-MAN,Wythenshawe,tx,53.38,-2.26,0.05,,,,3,gb-ofcom-tx,2026-12-23
@@ -1069,10 +1068,10 @@ gb-gevm7,CBB1,E1,   MFR  ,97400,,,GB-HLD,Mounteagle,tx,57.59,-4.28,5,,,,3,gb-ofc
 gb-mxnpr,C056,E1,RHONDDA,97500,,,GB-RCT,Ferndale Shooting Club,tx,51.66,-3.44,0.0245,,,,3,gb-ofcom-tx,2026-12-23
 gb-m37y8,C081,E1,SOMER FM,97500,,,GB-BAS,Clandown,tx,51.31,-2.46,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-jn08a,C364,E1,Heart SX,97500,,,GB-SOS,Southend TE,tx,51.54,0.70,0.05,,,,3,gb-ofcom-tx,2026-12-23
-gb-fngac,C365,E1,Heart   ,97500,,,GB-POR,Fort Widley,tx,50.85,-1.07,0.425,,,,3,gb-ofcom-tx,2026-12-23
+gb-7hj2z,C365,E1,Heart   ,97500,,,GB-POR,Fort Widley,tx,50.85,-1.07,0.425,,,,3,gb-ofcom-tx,2026-12-23
 gb-jn08a,C368,E1,Heart   ,97500,,,GB-WSX,Horsham,tx,51.06,-0.32,0.015,,,,3,gb-ofcom-tx,2026-12-23
 gb-mkr6h,C3A0,E1,Smooth  ,97500,,,GB-DUR,Burnhope,tx,54.82,-1.71,4.5,,,,3,gb-ofcom-tx,2026-12-23
-gb-fngac,C465,E1,Heart   ,97500,,,GB-POR,Fort Widley,tx,50.85,-1.07,0.425,,,,3,gb-ofcom-tx,2026-12-23
+gb-7hj2z,C465,E1,Heart   ,97500,,,GB-POR,Fort Widley,tx,50.85,-1.07,0.425,,,,3,gb-ofcom-tx,2026-12-23
 gb-mkr6h,C4A0,E1,Smooth  ,97500,,,GB-DUR,Burnhope,tx,54.82,-1.71,4.5,,,,3,gb-ofcom-tx,2026-12-23
 gb-jn08a,C564,E1,Heart SX,97500,,,GB-SOS,Southend TE,tx,51.54,0.70,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-pg8yh,C5B3,E1, R Carms,97500,,,GB-CMN,Carmarthen,tx,51.87,-4.31,0.005,,,,3,gb-ofcom-tx,2026-12-23
@@ -1487,7 +1486,6 @@ gb-csyfs,C5A1,E1,Classic ,101700,,,GB-NLK,Black Hill,tx,55.86,-3.87,122.2,,,,3,g
 gb-csyfs,C6A1,E1,Classic ,101700,,,GB-SHF,Sheffield,tx,53.38,-1.51,0.25,,,,3,gb-ofcom-tx,2026-12-23
 gb-jn08a,C864,E1,Heart SX,101700,,,GB-ESS,Harlow - Rye Hill,tx,51.74,0.10,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-csyfs,C8A1,E1,Classic ,101700,,,GB-VGL,Wenvoe,tx,51.46,-3.28,125,,,,3,gb-ofcom-tx,2026-12-23
-gb-0tth7,,,,101800,,,GB-HLD,Shieldaig,tx,57.52,-5.64,0.06,,,,3,gb-ofcom-tx,2026-12-23
 gb-f0pex,C080,E1,VIXEN101,101800,,,GB-ERY,Market Weighton,tx,53.87,-0.63,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-csyfs,C2A1,E1,Classic ,101800,,,GB-KEN,Dover,tx,51.11,1.25,4.2,,,,3,gb-ofcom-tx,2026-12-23
 gb-csyfs,C2A1,E1,Classic ,101800,,,GB-OXF,Hemdean,tx,51.48,-0.98,0.5,,,,3,gb-ofcom-tx,2026-12-23
@@ -1504,6 +1502,7 @@ gb-tvs1a,CA99,E1,Grt Hits,101800,,,GB-DBY,Uttoxeter,tx,52.92,-1.83,0.05,,,,3,gb-
 gb-tvs1a,CA99,E1,Grt Hits,101800,,,GB-DBY,Wirksworth,tx,53.07,-1.56,0.045,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,CABA,E1,GRT HITS,101800,,,GB-HAM,Petersfield,tx,51.00,-0.94,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-s33rt,CB91,E1,WCR FM,101800,,,GB-WLV,Wolverhampton - Mander House,tx,52.59,-2.13,0.0125,,,,3,gb-ofcom-tx,2026-12-23
+gb-0tth7,CBB5,E1,,101800,,,GB-HLD,Shieldaig,tx,57.52,-5.64,0.06,,,,3,gb-ofcom-tx,2026-12-29
 gb-554bb,CD88,E1,,101800,,,GB-BKM,Stoke Mandeville Hospital,tx,51.80,-0.80,0.0015,,,,3,gb-ofcom-tx,2026-12-23
 gb-csyfs,C2A1,E1,Classic ,101900,,,GB-BFS,Divis A,tx,54.61,-6.01,125,,,,3,gb-ofcom-tx,2026-12-23
 gb-csyfs,C2A1,E1,Classic ,101900,,,GB-CAM,Peterborough,tx,52.51,-0.34,20,,,,3,gb-ofcom-tx,2026-12-23
@@ -1557,7 +1556,7 @@ gb-fz57p,C5B1,E1,Clyde 1 ,102300,,,GB-AGB,Rothesay,tx,55.88,-5.00,0.3,,,,3,gb-of
 gb-jn08a,C665,E1,Heart   ,102300,,,GB-DOR,Nine Barrow Down,tx,50.63,-1.99,1.6,,,,3,gb-ofcom-tx,2026-12-23
 gb-jn08a,C7A3,E1,Heart,102300,,,GB-CMA,Windermere,tx,54.37,-2.95,0.032,,,,3,gb-ofcom-tx,2026-12-23
 gb-hwzz9,C7B1,E1,GRT HITS,102300,,,GB-NBL,Berwick-upon-Tweed,tx,55.79,-2.03,0.01,,,,3,gb-ofcom-tx,2026-12-23
-gb-3xk5s,CC86,E1,Downtown,102300,,,GB-MEA,Portglenone,tx,54.86,-6.43,0.4,,,,3,gb-ofcom-tx,2026-12-23
+gb-kra4t,CC86,E1,Downtown,102300,,,GB-MEA,Portglenone,tx,54.86,-6.43,0.4,,,,3,gb-ofcom-tx,2026-12-23
 gb-1tqfx,CDB1,E1,Nevis FM,102300,,,GB-HLD,Cnoc Malagan,tx,57.10,-5.88,0.8,,,,3,gb-ofcom-tx,2026-12-23
 gb-b512e,C0B2,E1,RadHPool,102400,,,GB-HPL,Hartlepool,tx,54.69,-1.22,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-jn08a,C368,E1,Heart   ,102400,,,GB-ESX,Heathfield,tx,50.98,0.23,4.1,,,,3,gb-ofcom-tx,2026-12-23
@@ -1574,7 +1573,7 @@ gb-tvs1a,C6B7,E1,GRT HITS,102400,,,GB-WGN,Billinge Hill,tx,53.51,-2.72,0.05,,,,3
 gb-tvs1a,C8BB,E1,GRT HITS,102400,,,GB-SOM,Minehead North,tx,51.22,-3.48,2,,,,3,gb-ofcom-tx,2026-12-23
 gb-6rje9,C9B7,E1,CAPITAL ,102400,,,GB-DBY,Burton,tx,52.80,-1.61,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-jc9sc,CA80,E1, Energy ,102400,,,,Beary Peark,tx,54.22,-4.62,0.175,,,,3,gb-ofcom-tx,2026-12-23
-gb-3xk5s,CC86,E1,Downtown,102400,,,GB-DRS,Londonderry,tx,55.00,-7.37,5,,,,3,gb-ofcom-tx,2026-12-23
+gb-kra4t,CC86,E1,Downtown,102400,,,GB-DRS,Londonderry,tx,55.00,-7.37,5,,,,3,gb-ofcom-tx,2026-12-23
 gb-1tqfx,CDB1,E1,Nevis FM,102400,,,GB-HLD,Glenachulish,tx,56.68,-5.21,0.8,,,,3,gb-ofcom-tx,2026-12-23
 gb-efjbt,CE82,E1,Redroad,102400,,,GB-ROT,Wales Sheffield,tx,53.34,-1.28,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-z48qa,C080,E1,SOUNDART,102500,,,GB-DEV,Dartington - Higher Close,tx,50.45,-3.69,0.05,,,,3,gb-ofcom-tx,2026-12-23
@@ -1663,7 +1662,7 @@ gb-tvs1a,C58E,E1,GRT HITS,103100,,,GB-NYK,Whitby Business Park,tx,54.47,-0.60,0.
 gb-hwzz9,C7B1,E1,GRT HITS,103100,,,GB-SCB,Peebles,tx,55.66,-3.23,0.035,,,,3,gb-ofcom-tx,2026-12-23
 gb-gker2,C9B9,E1,Hits,103100,,,GB-SHR,The Wrekin,tx,52.67,-2.55,1.35,,,,3,gb-ofcom-tx,2026-12-23
 gb-87ype,CAB0,E1,CENTRAL ,103100,,,GB-STG,Earls Hill,tx,56.07,-4.06,0.25,,,,3,gb-ofcom-tx,2026-12-23
-gb-3xk5s,CC86,E1,Downtown,103100,,,GB-NMD,Camlough,tx,54.16,-6.39,0.9,,,,3,gb-ofcom-tx,2026-12-23
+gb-kra4t,CC86,E1,Downtown,103100,,,GB-NMD,Camlough,tx,54.16,-6.39,0.9,,,,3,gb-ofcom-tx,2026-12-23
 gb-nfyx3,CC91,E1,Pendle ,103100,,,GB-LAN,Brierfield,tx,53.82,-2.21,0.075,,,,3,gb-ofcom-tx,2026-12-23
 gb-sbkg7,C08F,E1,INSANITY,103200,,,GB-SRY,Egham,tx,51.43,-0.56,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-6rje9,C37A,E1,Capital,103200,,,GB-VGL,Wenvoe,tx,51.46,-3.28,1.04,,,,3,gb-ofcom-tx,2026-12-23
@@ -1679,7 +1678,6 @@ gb-jwq2y,CB91,E1,Juice,103200,,,GB-LAN,Preston - Sandown Court,tx,53.76,-2.70,0.
 gb-yz04w,CB92,E1,SUNRISE,103200,,,GB-BRD,Idle,tx,53.83,-1.75,0.25,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,CBB6,E1,GRT HITS,103200,,,GB-NFK,Aylmerton,tx,52.92,1.25,0.25,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,CBB6,E1,GRT HITS,103200,,,GB-NFK,Bunkers Hill,tx,52.91,0.83,0.25,,,,3,gb-ofcom-tx,2026-12-23
-gb-1tqfx,,,,103300,,,GB-AGB,Oban,tx,56.40,-5.49,0.25,,,,3,gb-ofcom-tx,2026-12-23
 gb-9xqrd,C054,E1,9springs,103300,,,GB-SOM,Wincanton - Racecourse,tx,51.07,-2.41,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-dkpkt,C092,E1,LGR103.3,103300,,,GB-HRY,Highgate - Cholmeley Lodge,tx,51.57,-0.14,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-jn08a,C363,E1,Heart   ,103300,,,GB-MIK,Bow Brickhill,tx,52.00,-0.67,1,,,,3,gb-ofcom-tx,2026-12-23
@@ -1689,6 +1687,7 @@ gb-fz57p,C5B1,E1,Clyde 1 ,103300,,,GB-AGB,Rosneath,tx,55.99,-4.79,0.05,,,,3,gb-o
 gb-jn08a,C763,E1,Heart   ,103300,,,GB-MIK,Bow Brickhill,tx,52.00,-0.67,1,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,C999,E1,Grt Hits,103300,,,GB-DBY,Hope Valley,tx,53.35,-1.73,0.035,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,C999,E1,Grt Hits,103300,,,GB-CHE,Whaley Bridge - Hawkhurst Farm,tx,53.33,-2.00,0.2,,,,3,gb-ofcom-tx,2026-12-23
+gb-1tqfx,CDB1,E1,,103300,,,GB-AGB,Oban,tx,56.40,-5.49,0.25,,,,3,gb-ofcom-tx,2026-12-29
 gb-tfsw8,CE81,E1,RWS103.3,103300,,,GB-SFK,Bury St Edmunds - West Suffolk Hospital,tx,52.23,0.71,0.075,,,,3,gb-ofcom-tx,2026-12-23
 gb-jn08a,C361,E1,Heart   ,103400,,,GB-WOK,Henley,tx,51.53,-0.88,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-6rje9,C373,E1,Capital ,103400,,,GB-WRX,Wrexham Rhos,tx,53.08,-3.05,0.7,,,,3,gb-ofcom-tx,2026-12-23
@@ -1701,8 +1700,8 @@ gb-hwzz9,C7B1,E1,GRT HITS,103400,,,GB-SCB,Eyemouth,tx,55.83,-2.09,0.5,,,,3,gb-of
 gb-xhf75,C91A,E1,BBCDevon,103400,,,GB-DEV,North Hessary Tor,tx,50.55,-4.01,7.5,,,,3,gb-ofcom-tx,2026-12-23
 gb-k0kbm,C987,E1,B.STOKE,103400,,,GB-SGC,Bradley Stoke,tx,51.54,-2.56,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,CAB3,E1,GRT HITS,103400,,,GB-CMA,Whitehaven,tx,54.50,-3.56,0.2,,,,3,gb-ofcom-tx,2026-12-23
-gb-3xk5s,CC86,E1,Downtown,103400,,,GB-ANN,Carnmoney Hill,tx,54.68,-5.93,0.01,,,,3,gb-ofcom-tx,2026-12-23
-gb-3xk5s,CC86,E1,Downtown,103400,,,GB-NMD,Newcastle,tx,54.20,-5.91,0.1,,,,3,gb-ofcom-tx,2026-12-23
+gb-kra4t,CC86,E1,Downtown,103400,,,GB-ANN,Carnmoney Hill,tx,54.68,-5.93,0.01,,,,3,gb-ofcom-tx,2026-12-23
+gb-kra4t,CC86,E1,Downtown,103400,,,GB-NMD,Newcastle,tx,54.20,-5.91,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-g3kbm,CD86,E1, Sun FM ,103400,,,GB-SND,Haining,tx,54.85,-1.45,0.15,,,,3,gb-ofcom-tx,2026-12-23
 gb-jsp7x,C08C,E1,Seaside,103500,,,GB-ERY,Hornsea,tx,53.90,-0.17,0.0853,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,103500,,,GB-GWN,Ffestiniog,tx,52.93,-3.92,0.1,,,,3,gb-ofcom-tx,2026-12-23
@@ -1773,7 +1772,7 @@ gb-n66az,C316,E1,BBC Gael,104000,,,GB-AGB,Rothesay,tx,55.88,-5.00,0.285,,,,3,gb-
 gb-wf4bk,C414,E1,BBC C&W,104000,,,GB-WAR,Nuneaton - Hartshill Quarry,tx,52.54,-1.50,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-vrwfp,C511,E1,BBC H&W,104000,,,GB-WOR,Malvern,tx,52.12,-2.33,1,,,,3,gb-ofcom-tx,2026-12-23
 gb-b246m,CA8A,E1,OUSEVALY,104000,,,GB-CAM,Huntingdon - King's Bush Farm,tx,52.30,-0.15,0.0792,,,,3,gb-ofcom-tx,2026-12-23
-gb-thses,CB17,E1,BBCSurry,104000,,,GB-SRY,Reigate,tx,51.25,-0.20,2,,,,3,gb-ofcom-tx,2026-12-23
+gb-sk447,CB17,E1,BBCSurry,104000,,,GB-SRY,Reigate,tx,51.25,-0.20,2,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,104100,,,GB-GWN,Deiniolen,tx,53.14,-4.13,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,104100,,,GB-AGB,Millburn Muir,tx,55.98,-4.60,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-n66az,C316,E1,BBC Gael,104100,,,GB-FIF,Craigkelly,tx,56.07,-3.23,2.5,,,,3,gb-ofcom-tx,2026-12-23
@@ -1828,7 +1827,7 @@ gb-eddf7,C717,E1,BBC 3CR,104500,,,GB-MIK,Bow Brickhill,tx,52.00,-0.67,1.1,,,,3,g
 gb-n2nyr,C796,E1,  CVFM  ,104500,,,GB-MDB,Middlesbrough,tx,54.57,-1.23,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-v3k0s,C917,E1,BBCDerby,104500,,,GB-DBY,Drum Hill,tx,52.98,-1.44,2.2,,,,3,gb-ofcom-tx,2026-12-23
 gb-gv2ns,CA13,E1,BBC Lanc,104500,,,GB-LAN,Lancaster,tx,54.09,-2.78,1.05,,,,3,gb-ofcom-tx,2026-12-23
-gb-thses,CD12,E1,BBCSussx,104500,,,GB-ESX,Heathfield,tx,50.98,0.23,5,,,,3,gb-ofcom-tx,2026-12-23
+gb-sk447,CD12,E1,BBCSussx,104500,,,GB-ESX,Heathfield,tx,50.98,0.23,5,,,,3,gb-ofcom-tx,2026-12-23
 gb-mkqk2,C052,E1,VECTISFM,104600,,,GB-IOW,Newport Golf Course,tx,50.68,-1.28,0.075,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,104600,,,GB-NMD,Camlough,tx,54.16,-6.39,2,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,104600,,,GB-SCB,Eyemouth,tx,55.83,-2.09,0.1,,,,3,gb-ofcom-tx,2026-12-23
@@ -1842,7 +1841,7 @@ gb-vrwfp,C511,E1,BBC H&W,104600,,,GB-WOR,Kidderminster,tx,52.36,-2.28,0.25,,,,3,
 gb-43qby,C51B,E1,BBCCymru,104600,,,GB-CMN,Carmel,tx,51.82,-4.07,1.6,,,,3,gb-ofcom-tx,2026-12-23
 gb-wnfhp,C612,E1,BBC Manc,104600,,,GB-OLD,Saddleworth,tx,53.54,-2.02,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-b29pc,C712,E1,BBC Suff,104600,,,GB-SFK,Great Barton,tx,52.28,0.76,1.2,,,,3,gb-ofcom-tx,2026-12-23
-gb-thses,CB17,E1,BBCSurry,104600,,,GB-SRY,Guildford,tx,51.23,-0.61,2,,,,3,gb-ofcom-tx,2026-12-23
+gb-sk447,CB17,E1,BBCSurry,104600,,,GB-SRY,Guildford,tx,51.23,-0.61,2,,,,3,gb-ofcom-tx,2026-12-23
 gb-b5ya8,C0BB,E1,Horizon,104700,,,GB-WNH,Northampton - Moulton Park,tx,52.27,-0.88,0.0695,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,104700,,,GB-RCT,Aberdare,tx,51.70,-3.40,0.021,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,104700,,,GB-POW,Brecon VHF,tx,51.96,-3.41,0.01,,,,3,gb-ofcom-tx,2026-12-23
@@ -1864,7 +1863,7 @@ gb-wgy2d,C204,E1, BBC R4 ,104800,,,GB-POW,LLanidloes,tx,52.45,-3.55,0.025,,,,3,g
 gb-wgy2d,C204,E1, BBC R4 ,104800,,,GB-GWN,Llwyn Onn,tx,52.74,-4.04,0.25,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,104800,,,GB-TOF,Pontypool,tx,51.69,-3.04,0.025,,,,3,gb-ofcom-tx,2026-12-23
 gb-wgy2d,C204,E1, BBC R4 ,104800,,,GB-NTL,Rheola,tx,51.74,-3.68,0.01,,,,3,gb-ofcom-tx,2026-12-23
-gb-thses,CD12,E1,BBCSussx,104800,,,GB-WSX,Burton Down,tx,50.91,-0.63,2,,,,3,gb-ofcom-tx,2026-12-23
+gb-sk447,CD12,E1,BBCSussx,104800,,,GB-WSX,Burton Down,tx,50.91,-0.63,2,,,,3,gb-ofcom-tx,2026-12-23
 gb-eeyaf,CE90,E1,Biggles ,104800,,,GB-CBF,Potton,tx,52.13,-0.22,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-y7b5b,CFBF,E1,Leyland,104800,,,GB-LAN,Leyland - Farington,tx,53.70,-2.69,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-0kk6a,C04E,E1,Sunshine,104900,,,GB-LBC,Belfast - Lower Braniel Road,tx,54.58,-5.85,0.025,,,,3,gb-ofcom-tx,2026-12-23
@@ -2047,7 +2046,7 @@ gb-6rje9,C37C,E1,Capital ,106500,,,GB-LAN,Preston - Bee Lane,tx,53.73,-2.69,0.1,
 gb-tvs1a,C483,E1,GRT HITS,106500,,,GB-SHR,Shelton,tx,52.72,-2.79,0.25,,,,3,gb-ofcom-tx,2026-12-23
 gb-6rje9,C57C,E1,Capital ,106500,,,GB-LAN,Preston - Bee Lane,tx,53.73,-2.69,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-bddn3,C597,E1,  BFBS  ,106500,,,GB-ANN,RAF Aldergrove,tx,54.65,-6.21,0.025,,,,3,gb-ofcom-tx,2026-12-23
-gb-12xrg,C788,E1,HITS WST,106500,,,GB-BST,East Dundry,tx,51.40,-2.61,0.5,,,,3,gb-ofcom-tx,2026-12-23
+gb-vw4qc,C788,E1,HITS WST,106500,,,GB-BST,East Dundry,tx,51.40,-2.61,0.5,,,,3,gb-ofcom-tx,2026-12-23
 gb-2fm50,C792,E1,IN2BEATS,106500,,,GB-BDF,Bedford - Murdock Road,tx,52.15,-0.48,0.05,,,,3,gb-ofcom-tx,2026-12-23
 gb-e56py,C799,E1,ArgyllFM,106500,,,GB-AGB,Campbeltown - Baraskomill,tx,55.43,-5.57,0.5,,,,3,gb-ofcom-tx,2026-12-23
 gb-s4rh7,CF88,E1,TD1     ,106500,,,GB-SCB,Galashiels - Golf Club,tx,55.62,-2.80,0.02,,,,3,gb-ofcom-tx,2026-12-23
@@ -2258,7 +2257,7 @@ gb-mkr6h,C5A0,E1,Smooth  ,107700,,,GB-RCC,Eston Nab,tx,54.56,-1.12,2.5,,,,3,gb-o
 gb-jn08a,C6AA,E1,Heart   ,107700,,,GB-CGN,Blaenplwyf,tx,52.36,-4.10,10,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,C6B4,E1,GRT HITS,107700,,,GB-WLV,Wolverhampton - Mander House,tx,52.59,-2.13,0.0849,,,,3,gb-ofcom-tx,2026-12-23
 gb-e56py,C799,E1,ArgyllFM,107700,,,GB-AGB,South Knapdale,tx,55.92,-5.46,0.5,,,,3,gb-ofcom-tx,2026-12-23
-gb-t5jnk,C8F0,E1, Soleil,107700,,,,St Helier - Bath Street,tx,49.19,-2.10,0.1,,,,3,gb-ofcom-tx,2026-12-23
+gb-gc1z3,C8F0,E1, Soleil,107700,,,,St Helier - Bath Street,tx,49.19,-2.10,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,C992,E1,GRT HITS,107700,,,GB-WIL,Blunsdon,tx,51.61,-1.79,0.1,,,,3,gb-ofcom-tx,2026-12-23
 gb-q4z15,CB84,E1,K  C  R,107700,,,GB-MRY,Tor Sliasg,tx,57.61,-2.97,0.47,,,,3,gb-ofcom-tx,2026-12-23
 gb-tvs1a,CBBB,E1,GRT HITS,107700,,,GB-NSM,Worlebury Hill,tx,51.36,-2.97,0.1,,,,3,gb-ofcom-tx,2026-12-23

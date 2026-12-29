@@ -1,9 +1,12 @@
 table,station,key,field,src,url,conf,seen
+facts,dk-09hw8,3,website,own-websites,https://www.radiokrishna.dk/,3,2026-12-29
 facts,dk-09t8x,3,website,own-websites,https://www.radioffrederiksberg.dk/,3,2026-12-28
+facts,dk-13psc,3,website,own-websites,https://www.dr.dk/lyd/p4esbjerg,3,2026-12-28
 facts,dk-1h8hs,3,website,own-websites,https://www.serviceradio.dk/,3,2026-12-28
 facts,dk-1r1fz,2,website,own-websites,https://radiobob.dk/,2,2026-12-28
 facts,dk-2vbw4,3,website,own-websites,https://radiovesterbro.dk/,3,2026-12-28
 facts,dk-2y8w9,3,website,own-websites,https://www.radiosfinx.dk/,3,2026-12-28
+facts,dk-2ygvg,1,website,own-websites,https://radiojazz.dk/,1,2026-12-29
 facts,dk-3k179,3,website,own-websites,https://radiolvn.dk/,3,2026-12-28
 facts,dk-4841v,3,website,own-websites,https://www.blra.dk/,3,2026-12-28
 facts,dk-4nwtr,2,website,own-websites,https://radioti.dk/,2,2026-12-28
@@ -18,12 +21,15 @@ facts,dk-6vf6z,3,website,own-websites,https://www.knr.dk/,3,2026-12-28
 facts,dk-84azq,3,website,own-websites,https://viborgnaerradio.dk/,3,2026-12-28
 facts,dk-ab83n,2,website,own-websites,https://www.holbaekradio.dk/,2,2026-12-28
 facts,dk-ahdfr,3,website,own-websites,https://www.dentungeradio.dk/,3,2026-12-28
+facts,dk-bp8wp,3,website,own-websites,https://www.dr.dk/lyd/p4bornholm,3,2026-12-28
 facts,dk-bs14a,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q15947360,1,2026-12-28
 facts,dk-c4s0e,3,website,own-websites,https://formiddagsradioen.dk/,3,2026-12-28
+facts,dk-d8ydw,3,website,own-websites,https://www.sdlr.dk/,3,2026-12-28
 facts,dk-drnw4,3,website,own-websites,https://radiorollo.dk/,3,2026-12-28
 facts,dk-e0c7z,3,website,own-websites,https://www.radioringkobing.dk/,3,2026-12-28
 facts,dk-ejj43,3,website,own-websites,https://radiomb.dk/,3,2026-12-28
 facts,dk-ew0fs,2,website,own-websites,https://www.radiodjursland.dk/,2,2026-12-28
+facts,dk-f55h7,3,website,own-websites,https://mixfm.dk/,3,2026-12-29
 facts,dk-fcty2,3,website,own-websites,https://radio40plus.dk/,3,2026-12-28
 facts,dk-gyntg,3,website,own-websites,https://radioshalom.dk/,3,2026-12-28
 facts,dk-hqxxg,3,website,own-websites,https://www.radiohelsingor.one,3,2026-12-28
@@ -38,7 +44,7 @@ facts,dk-kn0gh,3,website,own-websites,http://www.umlando.dk/,3,2026-12-28
 facts,dk-mr5qz,3,website,own-websites,https://www.radiohalsnaes.dk/,3,2026-12-28
 facts,dk-np0s1,2,website,own-websites,https://rayo.dk/the-voice,2,2026-12-28
 facts,dk-pz202,3,website,own-websites,https://www.weekendradio.dk/,3,2026-12-28
-facts,dk-qfka1,2,website,own-websites,https://www.radioodsherred.dk/,2,2026-12-28
+facts,dk-qfka1,3,website,own-websites,https://www.radioodsherred.dk/,3,2026-12-28
 facts,dk-qrc1e,3,website,own-websites,https://www.station2000.dk/,3,2026-12-28
 facts,dk-qymeq,3,website,own-websites,http://www.albertslundradio.dk/,3,2026-12-28
 facts,dk-rkedd,2,website,own-websites,https://www.uniradioen.dk/,2,2026-12-28
@@ -50,3 +56,420 @@ facts,dk-w062x,2,website,own-websites,https://radioamazigh.dk/,2,2026-12-28
 facts,dk-wgnna,2,website,own-websites,https://rayo.dk/myrock,2,2026-12-28
 facts,dk-x2n56,2,website,own-websites,https://nibenitten.dk/,2,2026-12-28
 facts,dk-xw7p1,3,website,own-websites,https://arkensradio.dk/,3,2026-12-28
+fm,dk-0f5r0,"107800 56.48,9.89 Over Fussing",lat,geonames,,2,2026-12-29
+fm,dk-0h6vn,"101200 56.23,9.74 Gjern 9E6F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-0h6vn,"106800 56.09,9.55 Them 9E6F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-0h6vn,"107700 56.17,9.55 Silkeborg 9E6F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-0h6vn,"89200 56.09,9.77 Ry/Låsby 9E6F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-0h6vn,"90000 56.16,9.92 Galten 9E6F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-1dke8,"106500 56.16,10.21 Aarhus C 9EA9",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-1dke8,"107900 56.30,10.48 Rønde 9EA9",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-1dke8,"92200 56.24,10.09 Søften 9EA9",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-1dke8,"94600 56.10,10.22 Skåde Bakker",lat,geonames,,3,2026-12-29
+fm,dk-31mn0,"101200 55.93,12.30 Nordsjælland 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"101200 55.93,12.30 Nordsjælland 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"103100 55.46,12.18 Køge",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"103500 55.92,11.67 Nykøbing Sjælland 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"103500 55.92,11.67 Nykøbing Sjælland 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"104100 55.67,12.40 Storkøbenhavn Vest 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"104100 55.67,12.40 Storkøbenhavn Vest 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"106200 55.40,11.35 Slagelse 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"106200 55.40,11.35 Slagelse 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"106900 55.71,12.58 Købanhavn C 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"106900 55.71,12.58 Købanhavn C 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"88700 55.23,11.76 Næstved 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"88700 55.23,11.76 Næstved 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"89200 55.64,12.08 Roskilde 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"89200 55.64,12.08 Roskilde 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"89200 55.92,11.67 Odsherred 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"89200 55.92,11.67 Odsherred 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"89400 55.93,12.30 Hillerød 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"89400 55.93,12.30 Hillerød 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"90600 55.40,10.39 Fyn 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"90600 55.40,10.39 Fyn 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"93000 54.77,11.87 Nykøbing Falster 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"93000 54.77,11.87 Nykøbing Falster 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"93000 55.44,11.79 Midtsjælland 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"93000 55.44,11.79 Midtsjælland 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"97200 55.71,12.58 Storkøbenhavn 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"97200 55.71,12.58 Storkøbenhavn 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"98300 56.16,10.21 Aarhus 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"98300 56.16,10.21 Aarhus 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-31mn0,"99100 56.46,10.04 Randers 9206",lat,geonames,,1,2026-12-29
+fm,dk-31mn0,"99100 56.46,10.04 Randers 9206",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"100300 55.49,9.47 Kolding 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"101300 55.55,8.63 Roust 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"101700 55.25,9.49 Haderslev 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"102700 55.43,9.28 Vamdrup 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"104100 55.16,8.77 Skærbæk 9CC5",lat,geonames,,3,2026-12-29
+fm,dk-82fnh,"104100 55.16,8.77 Skærbæk 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"104300 55.62,8.48 Varde 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"104600 55.06,8.96 Løgumkloster 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"104700 54.83,9.36 Padborg 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"105800 54.93,8.87 Tønder 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"106700 55.04,9.42 Aabenraa 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"107600 55.44,8.37 Fanø 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"107900 55.23,8.72 Rejsby 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"88000 55.25,9.31 Vojens 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"88300 55.51,8.92 Holsted 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"89800 55.73,9.11 Billund 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"90100 55.33,8.77 Ribe 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"90600 55.07,9.34 Rødekro 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"91900 55.48,9.14 Vejen 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"93000 55.29,9.05 Gram 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"95400 54.98,9.50 Felsted 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"96600 55.19,9.07 Toftlund 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"96900 55.76,8.93 Grindsted 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"97600 55.71,9.54 Vejle 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"97900 55.47,8.70 Bramming 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,"99100 54.94,9.26 Tinglev 9CC5",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-82fnh,99500 Rømø 9CC5,pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"102400 57.50,10.30 Vendsyssel 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"102400 57.50,10.30 Vendsyssel 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"102400 57.50,10.30 Vendsyssel 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"103400 56.39,8.67 Vestjylland 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"103400 56.39,8.67 Vestjylland 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"103400 56.39,8.67 Vestjylland 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"103500 54.83,11.14 Nakskov 9205",freq_khz,dk-wikipedia-nova,,1,2026-12-29
+fm,dk-8ttfy,"103500 54.83,11.14 Nakskov 9205",lat,geonames,,2,2026-12-29
+fm,dk-8ttfy,"103500 54.83,11.14 Nakskov 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"103600 55.87,9.86 Horsens II 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"103600 55.87,9.86 Horsens II 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"103600 55.87,9.86 Horsens II 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"103600 55.87,9.86 Horsens II 9205",site,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"103900 55.26,11.81 Sydsjælland 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"103900 55.26,11.81 Sydsjælland 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"103900 55.26,11.81 Sydsjælland 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"104600 55.09,15.13 Nexø 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"104600 55.09,15.13 Nexø 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"104600 55.09,15.13 Nexø 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"105700 55.12,14.73 Rønne 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"105700 55.12,14.73 Rønne 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"105700 55.12,14.73 Rønne 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"106000 57.00,9.82 Nordjylland 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"106000 57.00,9.82 Nordjylland 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"106000 57.00,9.82 Nordjylland 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"106200 55.07,14.92 Dueodde 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"106200 55.07,14.92 Dueodde 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"106200 55.07,14.92 Dueodde 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"106600 54.94,9.99 Sydals 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"106600 54.94,9.99 Sydals 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"106600 54.94,9.99 Sydals 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"106600 55.51,9.62 Middelfart 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"106600 55.51,9.62 Middelfart 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"106600 55.51,9.62 Middelfart 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"107000 57.56,9.98 Hirtshals 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"107000 57.56,9.98 Hirtshals 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"107000 57.56,9.98 Hirtshals 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"107200 54.77,11.87 Nykøbing Falster 9205",freq_khz,dk-wikipedia-nova,,1,2026-12-29
+fm,dk-8ttfy,"107200 54.77,11.87 Nykøbing Falster 9205",lat,geonames,,2,2026-12-29
+fm,dk-8ttfy,"107200 54.77,11.87 Nykøbing Falster 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"107400 55.25,14.80 Hammeren II 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"107400 55.25,14.80 Hammeren II 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"107400 55.25,14.80 Hammeren II 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"107400 55.25,14.80 Hammeren II 9205",site,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"107500 55.04,9.75 Nordborg 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"107500 55.04,9.75 Nordborg 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"107500 55.04,9.75 Nordborg 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"87800 55.66,8.67 Varde 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"87800 55.66,8.67 Varde 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"87800 55.66,8.67 Varde 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"87800 55.66,8.67 Varde 9205",site,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"87900 56.96,8.69 Thisted",freq_khz,dk-wikipedia-nova,,1,2026-12-29
+fm,dk-8ttfy,"87900 56.96,8.69 Thisted",lat,geonames,,2,2026-12-29
+fm,dk-8ttfy,"88600 56.10,10.22 Aarhus 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"88600 56.10,10.22 Aarhus 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"88600 56.10,10.22 Aarhus 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"88800 54.95,9.26 Tinglev Bylderup 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"88800 54.95,9.26 Tinglev Bylderup 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"88800 54.95,9.26 Tinglev Bylderup 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"88800 54.95,9.26 Tinglev Bylderup 9205",site,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"89300 55.12,9.19 Sønderjylland 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"89300 55.12,9.19 Sønderjylland 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"89300 55.12,9.19 Sønderjylland 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"91400 55.74,12.49 København 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"91400 55.74,12.49 København 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"91400 55.74,12.49 København 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"92200 55.15,14.88 Bornholm 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"92200 55.15,14.88 Bornholm 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"92200 55.15,14.88 Bornholm 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"92400 54.96,8.87 Møgeltønder 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"92400 54.96,8.87 Møgeltønder 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"92400 54.96,8.87 Møgeltønder 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"92500 56.46,10.04 Randers",freq_khz,dk-wikipedia-nova,,1,2026-12-29
+fm,dk-8ttfy,"92500 56.46,10.04 Randers",lat,geonames,,2,2026-12-29
+fm,dk-8ttfy,"93400 55.28,10.47 Fyn 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"93400 55.28,10.47 Fyn 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"93400 55.28,10.47 Fyn 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"98600 56.41,10.92 Grenaa 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"98600 56.41,10.92 Grenaa 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"98600 56.41,10.92 Grenaa 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"98900 54.92,9.73 Broager 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"98900 54.92,9.73 Broager 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"98900 54.92,9.73 Broager 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-8ttfy,"99300 55.67,9.50 Vejle 9205",erp_kw,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"99300 55.67,9.50 Vejle 9205",freq_khz,dk-digst-fm,,3,2026-12-29
+fm,dk-8ttfy,"99300 55.67,9.50 Vejle 9205",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"100000 55.73,12.49 København 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"100100 56.16,10.21 Aarhus 973F",lat,geonames,,1,2026-12-29
+fm,dk-bs14a,"100100 56.16,10.21 Aarhus 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"101200 55.40,10.39 Fyn 973F",freq_khz,dk-wikipedia-radio100,,1,2026-12-29
+fm,dk-bs14a,"101200 55.40,10.39 Fyn 973F",lat,geonames,,2,2026-12-29
+fm,dk-bs14a,"101200 55.40,10.39 Fyn 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"101400 57.05,9.92 Aalborg 973F",lat,geonames,,1,2026-12-29
+fm,dk-bs14a,"101400 57.05,9.92 Aalborg 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"103200 55.23,11.76 Næstved 973F",lat,geonames,,1,2026-12-29
+fm,dk-bs14a,"103200 55.23,11.76 Næstved 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"104300 56.14,9.16 Herning / Ikast 973F",lat,geonames,,1,2026-12-29
+fm,dk-bs14a,"104300 56.14,9.16 Herning / Ikast 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"104700 55.49,9.47 Kolding 973F",freq_khz,dk-wikipedia-radio100,,1,2026-12-29
+fm,dk-bs14a,"104700 55.49,9.47 Kolding 973F",lat,geonames,,2,2026-12-29
+fm,dk-bs14a,"104700 55.49,9.47 Kolding 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"106100 54.77,11.87 Nykøbing Falster",lat,geonames,,1,2026-12-29
+fm,dk-bs14a,"106200 55.86,9.85 Horsens 973F",lat,geonames,,1,2026-12-29
+fm,dk-bs14a,"106200 55.86,9.85 Horsens 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"106900 55.71,9.54 Vejle 973F",lat,geonames,,1,2026-12-29
+fm,dk-bs14a,"106900 55.71,9.54 Vejle 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"107100 55.07,14.92 Bornholm 973F",lat,geonames,,1,2026-12-29
+fm,dk-bs14a,"107100 55.07,14.92 Bornholm 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"107700 55.57,9.75 Fredericia / Middelfart 973F",freq_khz,dk-wikipedia-radio100,,1,2026-12-29
+fm,dk-bs14a,"107700 55.57,9.75 Fredericia / Middelfart 973F",lat,geonames,,2,2026-12-29
+fm,dk-bs14a,"107700 55.57,9.75 Fredericia / Middelfart 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"89700 55.01,11.91 Vordingborg",lat,geonames,,1,2026-12-29
+fm,dk-bs14a,"90100 57.44,10.54 Frederikshavn 973F",freq_khz,dk-wikipedia-radio100,,1,2026-12-29
+fm,dk-bs14a,"90100 57.44,10.54 Frederikshavn 973F",lat,geonames,,2,2026-12-29
+fm,dk-bs14a,"90100 57.44,10.54 Frederikshavn 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"90400 55.47,8.45 Esbjerg 973F",freq_khz,dk-wikipedia-radio100,,1,2026-12-29
+fm,dk-bs14a,"90400 55.47,8.45 Esbjerg 973F",lat,geonames,,2,2026-12-29
+fm,dk-bs14a,"90400 55.47,8.45 Esbjerg 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"91200 55.73,9.11 Billund 973F",freq_khz,dk-wikipedia-radio100,,1,2026-12-29
+fm,dk-bs14a,"91200 55.73,9.11 Billund 973F",lat,geonames,,2,2026-12-29
+fm,dk-bs14a,"91200 55.73,9.11 Billund 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"93700 55.40,11.35 Slagelse 973F",lat,geonames,,1,2026-12-29
+fm,dk-bs14a,"93700 55.40,11.35 Slagelse 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"96500 56.96,8.69 Thisted 973F",freq_khz,dk-wikipedia-radio100,,1,2026-12-29
+fm,dk-bs14a,"96500 56.96,8.69 Thisted 973F",lat,geonames,,2,2026-12-29
+fm,dk-bs14a,"96500 56.96,8.69 Thisted 973F",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-bs14a,"99900 56.46,10.05 Randers 973F",pi,world-fm-receivers,,2,2026-12-29
+fm,dk-bs14a,"99900 56.46,10.05 Randers 973F",ps,world-fm-receivers,,2,2026-12-29
+fm,dk-fb00h,"104400 56.45,9.40 Viborg 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,"104600 56.38,10.50 Ryomgaard 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,"105000 56.19,10.68 Ebeltoft 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,"105700 56.39,9.89 Langå 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,"106300 56.51,10.49 Rygaarde 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,"106700 56.65,9.98 Mariager 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,"106800 56.42,10.88 Grenaa 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,"106900 56.16,10.21 Aarhus 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,"107000 56.44,10.15 Assentoft 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,"91300 55.99,11.91 Hald 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,"95300 56.46,10.04 Randers 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,97400 Yding Skovhøj 9E11,pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,"98900 56.32,10.32 Hornslet 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-fb00h,"99700 56.71,10.12 Hadsund 9E11",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"103200 57.13,9.96 Vestbjerg 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"103800 57.05,9.92 Aalborg SV 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"104300 57.27,9.94 Brønderslev 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"104500 56.89,10.11 Kongerslev 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"104700 57.46,9.98 Hjørring 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"105400 56.70,9.20 Hvalpsund 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"105600 56.89,9.84 Støvring 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"105700 57.33,10.52 Sæby 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"106400 57.10,9.52 Brovst 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"106800 57.20,10.38 Agersted 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"107100 56.71,10.12 Hadsund 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"107500 57.44,10.54 Frederikshavn 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"107700 56.77,9.34 Farsø 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"107900 57.06,10.18 Gandrup 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"87600 57.05,9.92 Aalborg 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,88500 Nørlund 9FCF,pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"90500 56.64,9.79 Hobro - syd 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"91100 56.71,9.63 Nørager 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-kps31,"94600 56.80,9.51 Aars 9FCF",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-n5761,"102400 56.33,10.05 Hadsten",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"103600 56.30,10.48 Rønde",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"104200 56.16,10.21 Aarhus",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"104700 55.24,10.48 Ringe",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"104700 56.64,9.79 Hobro",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"106100 55.83,10.60 Tranebjerg",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"106300 56.57,9.03 Skive",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"106600 56.29,9.44 Kjellerup",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"106700 56.14,8.98 Herning",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"106900 54.94,10.71 Rudkøbing",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"107200 56.14,9.16 Ikast",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"107400 56.14,9.16 Ikast",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"87600 55.31,10.79 Nyborg",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"87600 56.45,9.40 Viborg",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"88300 55.06,10.61 Svendborg",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"88300 56.57,9.03 Skive",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"89400 56.46,10.04 Randers",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"89500 56.14,8.98 Herning",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"94500 56.17,9.55 Silkeborg",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"95200 56.42,10.88 Grenaa",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"95200 56.45,9.40 Viborg",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"95300 56.14,8.98 Herning",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"96500 56.29,9.44 Kjellerup",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"97100 56.46,10.04 Randers",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"97900 56.19,10.68 Ebeltoft",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"99200 55.10,10.24 Faaborg",lat,geonames,,3,2026-12-29
+fm,dk-n5761,"99500 56.38,9.66 Bjerringbro",lat,geonames,,3,2026-12-29
+fm,dk-np0s1,"100200 57.05,9.92 Aalborg 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"100200 57.05,9.92 Aalborg 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"100200 57.05,9.92 Aalborg 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"101800 56.46,10.04 Randers 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"101800 56.46,10.04 Randers 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"101800 56.46,10.04 Randers 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"104100 55.57,9.75 Fredericia / Middelfart 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"104100 55.57,9.75 Fredericia / Middelfart 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"104100 55.57,9.75 Fredericia / Middelfart 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"104300 55.72,11.71 Holbæk 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"104300 55.72,11.71 Holbæk 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"104300 55.72,11.71 Holbæk 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"104400 54.78,11.50 Maribo 9619",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"104400 54.78,11.50 Maribo 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"104500 55.71,9.54 Vejle 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"104500 55.71,9.54 Vejle 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"104500 55.71,9.54 Vejle 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"104900 55.40,11.35 Slagelse 9619",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"104900 55.40,11.35 Slagelse 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"104900 55.71,12.58 København C 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"104900 55.71,12.58 København C 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"104900 55.71,12.58 København C 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"105000 55.92,11.67 Nykøbing Sjælland 9619",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"105000 55.92,11.67 Nykøbing Sjælland 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"105100 55.57,10.09 Nordfyn 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"105100 55.57,10.09 Nordfyn 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"105100 55.57,10.09 Nordfyn 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"105300 54.93,8.87 Tønder 9619",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"105300 54.93,8.87 Tønder 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"105400 55.71,12.58 København Nord 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"105400 55.71,12.58 København Nord 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"105400 55.71,12.58 København Nord 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"105900 55.71,9.54 Vejle 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"105900 55.71,9.54 Vejle 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"105900 55.71,9.54 Vejle 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"106200 56.96,8.69 Thisted 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"106200 56.96,8.69 Thisted 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"106200 56.96,8.69 Thisted 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"106600 54.78,11.50 Maribo 9619",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"106600 54.78,11.50 Maribo 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"106600 55.07,14.92 Bornholm 9619",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"106600 55.07,14.92 Bornholm 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"106600 55.64,12.08 Roskilde 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"106600 55.64,12.08 Roskilde 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"106600 55.64,12.08 Roskilde 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"107300 55.93,12.30 Hillerød 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"107300 55.93,12.30 Hillerød 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"107300 55.93,12.30 Hillerød 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"107500 54.83,11.14 Nakskov 9619",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"107500 54.83,11.14 Nakskov 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"107500 55.23,11.76 Næstved 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"107500 55.23,11.76 Næstved 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"107500 55.23,11.76 Næstved 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"107600 55.40,10.39 Odense 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"107600 55.40,10.39 Odense 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"107600 55.40,10.39 Odense 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"107900 55.86,9.85 Horsens 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"107900 55.86,9.85 Horsens 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"107900 55.86,9.85 Horsens 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"88200 55.06,8.96 Sønderjylland 9619",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"88200 55.06,8.96 Sønderjylland 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"89100 56.04,12.61 Helsingør 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"89100 56.04,12.61 Helsingør 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"89100 56.04,12.61 Helsingør 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"90000 55.49,9.47 Kolding 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"90000 55.49,9.47 Kolding 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"90000 55.49,9.47 Kolding 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"90000 55.80,12.16 Ølstykke 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"90000 55.80,12.16 Ølstykke 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"90000 55.80,12.16 Ølstykke 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"90100 54.77,11.87 Nykøbing Falster 9619",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"90100 54.77,11.87 Nykøbing Falster 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"91200 55.47,8.45 Esbjerg 9619",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"91200 55.47,8.45 Esbjerg 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"91800 55.71,12.58 København Vest 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"91800 55.71,12.58 København Vest 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"91800 55.71,12.58 København Vest 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"93100 56.16,10.21 Aarhus 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"93100 56.16,10.21 Aarhus 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"93100 56.16,10.21 Aarhus 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"93600 55.46,12.18 Køge 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"93600 55.46,12.18 Køge 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"93600 55.46,12.18 Køge 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"93700 56.16,10.21 Aarhus 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"93700 56.16,10.21 Aarhus 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"93700 56.16,10.21 Aarhus 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"94300 55.07,14.92 Bornholm",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"96100 55.71,12.58 Storkøbenhavn 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"96100 55.71,12.58 Storkøbenhavn 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"96100 55.71,12.58 Storkøbenhavn 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"97800 56.17,9.55 Silkeborg 9619",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"97800 56.17,9.55 Silkeborg 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"98000 55.40,10.39 Fyn 9619",freq_khz,dk-wikipedia-thevoice,,1,2026-12-29
+fm,dk-np0s1,"98000 55.40,10.39 Fyn 9619",lat,geonames,,2,2026-12-29
+fm,dk-np0s1,"98000 55.40,10.39 Fyn 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-np0s1,"99600 57.44,10.54 Frederikshavn 9619",lat,geonames,,1,2026-12-29
+fm,dk-np0s1,"99600 57.44,10.54 Frederikshavn 9619",pi,dk-radiodns-names,,2,2026-12-29
+fm,dk-wd0df,"101300 55.57,9.75 Fredericia / Middelfart",lat,geonames,,1,2026-12-29
+fm,dk-wd0df,"101800 55.71,12.58 København C",freq_khz,dk-wikipedia-radiosoft,,1,2026-12-29
+fm,dk-wd0df,"101800 55.71,12.58 København C",lat,geonames,,2,2026-12-29
+fm,dk-wd0df,"104200 55.40,10.39 Fyn",freq_khz,dk-wikipedia-radiosoft,,1,2026-12-29
+fm,dk-wd0df,"104200 55.40,10.39 Fyn",lat,geonames,,2,2026-12-29
+fm,dk-wd0df,"104400 57.05,9.92 Aalborg",freq_khz,dk-wikipedia-radiosoft,,1,2026-12-29
+fm,dk-wd0df,"104400 57.05,9.92 Aalborg",lat,geonames,,2,2026-12-29
+fm,dk-wd0df,"104500 55.23,11.76 Næstved",freq_khz,dk-wikipedia-radiosoft,,1,2026-12-29
+fm,dk-wd0df,"104500 55.23,11.76 Næstved",lat,geonames,,2,2026-12-29
+fm,dk-wd0df,"104600 54.77,11.87 Nykøbing Falster",freq_khz,dk-wikipedia-radiosoft,,1,2026-12-29
+fm,dk-wd0df,"104600 54.77,11.87 Nykøbing Falster",lat,geonames,,2,2026-12-29
+fm,dk-wd0df,"105700 55.46,12.18 Køge",freq_khz,dk-wikipedia-radiosoft,,1,2026-12-29
+fm,dk-wd0df,"105700 55.46,12.18 Køge",lat,geonames,,2,2026-12-29
+fm,dk-wd0df,"106300 57.44,10.54 Frederikshavn",lat,geonames,,1,2026-12-29
+fm,dk-wd0df,"106400 55.92,11.67 Nordvestsjælland",lat,geonames,,1,2026-12-29
+fm,dk-wd0df,"107100 55.40,11.35 Slagelse",freq_khz,dk-wikipedia-radiosoft,,1,2026-12-29
+fm,dk-wd0df,"107100 55.40,11.35 Slagelse",lat,geonames,,2,2026-12-29
+fm,dk-wd0df,"107100 56.17,9.55 Silkeborg",lat,geonames,,1,2026-12-29
+fm,dk-wd0df,"107700 55.44,11.79 Midtsjælland",freq_khz,dk-wikipedia-radiosoft,,1,2026-12-29
+fm,dk-wd0df,"107700 55.44,11.79 Midtsjælland",lat,geonames,,2,2026-12-29
+fm,dk-wd0df,"107800 55.93,12.30 Hillerød",freq_khz,dk-wikipedia-radiosoft,,1,2026-12-29
+fm,dk-wd0df,"107800 55.93,12.30 Hillerød",lat,geonames,,2,2026-12-29
+fm,dk-wd0df,"107800 57.46,9.98 Hjørring",lat,geonames,,1,2026-12-29
+fm,dk-wd0df,"87600 56.46,10.04 Randers",lat,geonames,,1,2026-12-29
+fm,dk-wd0df,"93500 55.47,8.45 Esbjerg",lat,geonames,,1,2026-12-29
+fm,dk-wd0df,"95000 55.71,12.58 Storkøbenhavn",freq_khz,dk-wikipedia-radiosoft,,1,2026-12-29
+fm,dk-wd0df,"95000 55.71,12.58 Storkøbenhavn",lat,geonames,,2,2026-12-29
+fm,dk-wd0df,"96900 56.16,10.21 Aarhus",freq_khz,dk-wikipedia-radiosoft,,1,2026-12-29
+fm,dk-wd0df,"96900 56.16,10.21 Aarhus",lat,geonames,,2,2026-12-29
+fm,dk-wd0df,"97400 57.16,9.73 Åbybro",lat,geonames,,1,2026-12-29
+fm,dk-wd0df,"98800 55.71,9.54 Vejle",lat,geonames,,1,2026-12-29
+fm,dk-wd0df,"99000 55.01,11.91 Virdingborg",lat,geonames,,1,2026-12-29
+fm,dk-wd0df,"99100 55.64,12.08 Roskilde",freq_khz,dk-wikipedia-radiosoft,,1,2026-12-29
+fm,dk-wd0df,"99100 55.64,12.08 Roskilde",lat,geonames,,2,2026-12-29
+fm,dk-wd0df,"99100 55.68,11.09 Kalundborg",lat,geonames,,1,2026-12-29
+fm,dk-wgnna,"100100 55.40,10.39 Fyn",freq_khz,dk-wikipedia-myrock,,1,2026-12-29
+fm,dk-wgnna,"100100 55.40,10.39 Fyn",lat,geonames,,2,2026-12-29
+fm,dk-wgnna,"103600 55.71,12.58 Storkøbenhavn",lat,geonames,,1,2026-12-29
+fm,dk-wgnna,"104400 55.67,12.40 Vestegnen",freq_khz,dk-wikipedia-myrock,,1,2026-12-29
+fm,dk-wgnna,"104400 55.67,12.40 Vestegnen",lat,geonames,,2,2026-12-29
+fm,dk-wgnna,"104400 57.44,10.54 Frederikshavn",lat,geonames,,1,2026-12-29
+fm,dk-wgnna,"104600 56.98,9.64 Nibe",lat,geonames,,1,2026-12-29
+fm,dk-wgnna,"105000 55.57,9.75 Fredericia / Middelfart",lat,geonames,,1,2026-12-29
+fm,dk-wgnna,"105000 57.05,9.92 Aalborg",lat,geonames,,1,2026-12-29
+fm,dk-wgnna,"105600 55.71,12.58 København C",freq_khz,dk-wikipedia-myrock,,1,2026-12-29
+fm,dk-wgnna,"105600 55.71,12.58 København C",lat,geonames,,2,2026-12-29
+fm,dk-wgnna,"105900 55.68,12.45 Rødovre",lat,geonames,,1,2026-12-29
+fm,dk-wgnna,"106200 55.93,12.30 Hillerød",lat,geonames,,1,2026-12-29
+fm,dk-wgnna,"106400 57.72,10.58 Skagen",lat,geonames,,1,2026-12-29
+fm,dk-wgnna,"106800 55.68,11.09 Kalundborg",lat,geonames,,1,2026-12-29
+fm,dk-wgnna,"107000 55.86,9.85 Horsens",freq_khz,dk-wikipedia-myrock,,1,2026-12-29
+fm,dk-wgnna,"107000 55.86,9.85 Horsens",lat,geonames,,2,2026-12-29
+fm,dk-wgnna,"89900 55.71,9.54 Vejle",freq_khz,dk-wikipedia-myrock,,1,2026-12-29
+fm,dk-wgnna,"89900 55.71,9.54 Vejle",lat,geonames,,2,2026-12-29
+fm,dk-wgnna,"90100 55.72,11.71 Holbæk",lat,geonames,,1,2026-12-29
+fm,dk-wgnna,"90900 56.16,10.21 Aarhus",freq_khz,dk-wikipedia-myrock,,1,2026-12-29
+fm,dk-wgnna,"90900 56.16,10.21 Aarhus",lat,geonames,,2,2026-12-29
+fm,dk-wgnna,"92700 55.64,12.08 Roskilde",freq_khz,dk-wikipedia-myrock,,1,2026-12-29
+fm,dk-wgnna,"92700 55.64,12.08 Roskilde",lat,geonames,,2,2026-12-29
+fm,dk-wgnna,"95600 55.40,11.35 Slagelse",lat,geonames,,1,2026-12-29
+fm,dk-wgnna,"95600 55.46,12.18 Køge",lat,geonames,,1,2026-12-29
+fm,dk-z5psc,"106600 55.16,8.77 Skærbæk",lat,geonames,,2,2026-12-29
+fm,dk-z5psc,"107800 55.33,9.06 Brandstrup",lat,geonames,,2,2026-12-29
+fm,dk-zvdv6,"97600 56.50,10.33 Ørsted",lat,geonames,,3,2026-12-29

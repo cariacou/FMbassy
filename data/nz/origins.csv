@@ -1,8 +1,10 @@
 table,station,key,field,src,url,conf,seen
 facts,nz-192zb,3,website,own-websites,https://www.akaroaradio.co.nz/,3,2026-12-28
 facts,nz-1td6n,3,website,own-websites,https://www.sportnation.nz/,3,2026-12-28
+facts,nz-1x2my,3,website,own-websites,https://pmn.co.nz:443/,3,2026-12-29
 facts,nz-2tcag,3,website,own-websites,https://95bfm.com/,3,2026-12-28
 facts,nz-2tgz5,3,website,own-websites,https://www.thecoast.net.nz/,3,2026-12-28
+facts,nz-39fn1,3,website,own-websites,https://www.rova.nz/radio/humm-fm,3,2026-12-29
 facts,nz-3p0et,3,website,own-websites,https://www.rnz.co.nz/national,3,2026-12-28
 facts,nz-3zdvr,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q140846869,1,2026-12-28
 facts,nz-4bnp7,3,website,own-websites,https://compassfm.org.nz/,3,2026-12-28
@@ -13,13 +15,15 @@ facts,nz-7vwab,3,website,own-websites,https://www.beachfm.co.nz/,3,2026-12-28
 facts,nz-82fh6,3,website,own-websites,https://100point3fm.co.nz/,3,2026-12-28
 facts,nz-86bab,3,website,own-websites,https://www.radioferrymead.co.nz/,3,2026-12-28
 facts,nz-8n652,3,website,own-websites,https://brianfm.com/,3,2026-12-28
+facts,nz-8y9w8,3,website,own-websites,https://www.rnz.co.nz/,3,2026-12-28
 facts,nz-9znqs,3,website,own-websites,https://www.rova.nz/radio/the-sound,3,2026-12-28
 facts,nz-ac5aw,3,website,own-websites,https://www.rova.nz/radio/mai-fm,3,2026-12-28
 facts,nz-afdc4,3,website,own-websites,https://www.rova.nz/radio/more-fm,3,2026-12-28
-facts,nz-aqqb1,2,website,own-websites,http://www.rdu.org.nz/,2,2026-12-28
+facts,nz-aqqb1,3,website,own-websites,http://www.rdu.org.nz/,3,2026-12-28
 facts,nz-b48f8,3,website,own-websites,https://www.rova.nz/radio/george-fm,3,2026-12-28
 facts,nz-bnt9z,3,website,own-websites,https://www.rova.nz/radio/the-edge,3,2026-12-28
 facts,nz-cjnve,1,website,own-websites,https://plainsfm.org.nz/,1,2026-12-28
+facts,nz-e715y,3,website,own-websites,https://pmn.co.nz:443/,3,2026-12-29
 facts,nz-ene1v,3,website,own-websites,https://www.flava.co.nz/,3,2026-12-28
 facts,nz-eqbnq,3,website,own-websites,https://www.rnz.co.nz/concert,3,2026-12-28
 facts,nz-f17cz,3,website,own-websites,https://www.thehits.co.nz/,3,2026-12-28
@@ -27,6 +31,7 @@ facts,nz-feawt,3,website,own-websites,https://www.rova.nz/radio/the-rock,3,2026-
 facts,nz-jx86p,3,website,own-websites,https://www.hauraki.co.nz/,3,2026-12-28
 facts,nz-kpqgt,3,website,own-websites,https://www.zmonline.com/,3,2026-12-28
 facts,nz-p8py7,3,website,own-websites,https://accessradio.org.nz/,3,2026-12-28
+facts,nz-qxfy9,3,website,own-websites,https://www.fm906.co.nz/,3,2026-12-29
 facts,nz-skddj,3,website,own-websites,https://www.rova.nz/radio/anthemz,3,2026-12-28
 facts,nz-skrvz,3,website,own-websites,https://www.newstalkzb.co.nz/,3,2026-12-28
 facts,nz-sm8xr,3,website,own-websites,https://www.planetaudio.org.nz/,3,2026-12-28
@@ -37,3 +42,659 @@ facts,nz-xe2wp,3,website,own-websites,https://www.arrowfm.co.nz/,3,2026-12-28
 facts,nz-xnas0,3,website,own-websites,https://freshfm.co.nz/,3,2026-12-28
 facts,nz-zgp8h,3,website,own-websites,https://www.coastaccessradio.org.nz/Error.aspx?code=404,3,2026-12-28
 facts,nz-zt7rf,3,website,own-websites,https://waateanews.com/,3,2026-12-28
+fm,nz-108cr,"100000 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-108cr,"93500 -38.88,175.26 Taumarunui",lat,geonames,,3,2026-12-29
+fm,nz-10kqq,"96900 -37.96,176.99 Whakatane",lat,geonames,,3,2026-12-29
+fm,nz-192zb,"90300 -43.80,172.97 Akaroa",lat,geonames,,2,2026-12-29
+fm,nz-1jy2q,"99100 -35.38,174.07 Kawakawa",lat,geonames,,3,2026-12-29
+fm,nz-1jy2q,"99600 -35.73,174.32 Whangarei",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"104700 -45.25,169.37 Alexandra",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"106800 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"107500 -35.73,174.32 Whangarei",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"89100 -42.72,170.97 Hokitika",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"89600 -45.10,170.97 Oamaru",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"91200 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"93300 -41.75,171.60 Westport",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"93500 -40.92,175.02 Paraparaumu",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"93600 -45.03,168.66 Queenstown",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"93900 -42.47,171.20 Greymouth",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"94400 -35.26,174.12 Russell",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"96100 -37.96,176.99 Whakatane",lat,geonames,,3,2026-12-29
+fm,nz-1td6n,"97200 -39.07,174.08 Taranaki",lat,geonames,,3,2026-12-29
+fm,nz-1x2my,"102200 -36.85,174.76 Skytower",lat,geonames,,2,2026-12-29
+fm,nz-1x2my,"103700 -41.29,174.78 Kaukau",lat,geonames,,2,2026-12-29
+fm,nz-1x2my,"104100 -43.60,172.65 Sugarloaf",lat,geonames,,2,2026-12-29
+fm,nz-2d4sz,"89100 -44.4,171.25 Timaru 93E5",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-2d4sz,"90500 -43.53,172.63 Christchurch 93E5",lat,geonames,,3,2026-12-29
+fm,nz-2d4sz,"90500 -43.53,172.63 Christchurch 93E5",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-2d4sz,"90700 -42.42,173.68 Kaikoura",lat,geonames,,3,2026-12-29
+fm,nz-2d4sz,"99600 -46.40,168.35 Invercargill",lat,geonames,,3,2026-12-29
+fm,nz-2ggx8,"91500 -41.29,174.01 Picton (Mt Freeth)",lat,geonames,,2,2026-12-29
+fm,nz-2ggx8,"94100 -43.57,172.76 Sumner (Tuawera Tce)",lat,geonames,,2,2026-12-29
+fm,nz-2ggx8,"98100 -41.29,174.78 Kaukau",lat,geonames,,2,2026-12-29
+fm,nz-2ggx8,"99800 -36.85,174.76 Sky Tower",lat,geonames,,2,2026-12-29
+fm,nz-2tcag,"95000 -36.85,174.76 Auckland",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"100800 -41.27,173.28 Nelson 9220",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"100800 -41.27,173.28 Nelson 9220",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-2tgz5,"104600 -45.87,170.50 Dunedin 9220",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"104600 -45.87,170.50 Dunedin 9220",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-2tgz5,"105000 -37.78,175.28 Waikato 9620",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"105000 -37.78,175.28 Waikato 9620",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-2tgz5,"105700 -43.53,172.63 Christchurch 9220",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"105700 -43.53,172.63 Christchurch 9220",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-2tgz5,"105800 -40.36,175.61 Manawatū 9220",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"105800 -40.36,175.61 Manawatū 9220",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-2tgz5,"106000 -39.07,174.08 Taranaki 9220",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"106000 -39.07,174.08 Taranaki 9220",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-2tgz5,"106100 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"107100 -37.14,175.54 Thames",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"90100 -43.53,172.63 Christchurch 9220",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"90100 -43.53,172.63 Christchurch 9220",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-2tgz5,"92400 -46.40,168.35 Southland",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"94600 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"95700 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"95900 -40.92,175.02 Kāpiti, Horowhenua",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,96400 Northland 9420,pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-2tgz5,"96700 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"97400 -37.69,176.17 Tauranga",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"98200 -36.85,174.76 Auckland 9520",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"98200 -36.85,174.76 Auckland 9520",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-2tgz5,"98400 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-2tgz5,"99900 -39.49,176.91 Hawke's Bay",lat,geonames,,3,2026-12-29
+fm,nz-2zg41,"89800 -40.36,175.61 Palmerston North",lat,geonames,,2,2026-12-29
+fm,nz-39fn1,"104200 -36.85,174.76 Auckland 9459",lat,geonames,,3,2026-12-29
+fm,nz-39fn1,"104200 -36.85,174.76 Auckland 9459",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101000 -37.78,175.28 Hamilton 9202",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101000 -37.78,175.28 Hamilton 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101000 -38.23,175.87 Tokoroa 9202",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101000 -38.23,175.87 Tokoroa 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101000 -40.36,175.61 Palmerston North 9202",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101000 -40.36,175.61 Palmerston North 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101000 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101100 -35.11,173.26 Kaitaia",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101100 -42.47,171.20 Greymouth",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101200 -36.28,174.52 Wellsford 9202",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101200 -36.28,174.52 Wellsford 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101200 -39.07,174.08 New Plymouth 9202",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101200 -39.07,174.08 New Plymouth 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101200 -46.40,168.35 Invercargill",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101300 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101300 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101400 -36.85,174.76 Auckland 9202",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101400 -36.85,174.76 Auckland 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101400 -37.69,176.17 Tauranga 9202",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101400 -37.69,176.17 Tauranga 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101400 -45.87,170.50 Dunedin 9202",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101400 -45.87,170.50 Dunedin 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101500 -35.40,173.80 Kaikohe",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101500 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101500 -39.49,176.91 Napier",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101500 -40.92,175.02 Paraparaumu",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101500 -45.25,169.37 Alexandra",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101600 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101600 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101600 -41.27,173.28 Nelson 9202",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101600 -41.27,173.28 Nelson 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101600 -45.03,168.66 Queenstown 9202",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101600 -45.03,168.66 Queenstown 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101600 -45.42,167.72 Te Anau 9202",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101600 -45.42,167.72 Te Anau 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101700 -37.96,176.99 Whakatane",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101700 -41.22,174.92 Lower Hutt",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101700 -41.52,173.95 Blenheim 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"101700 -43.53,172.63 Christchurch 9202",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"101700 -43.53,172.63 Christchurch 9202",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3p0et,"104400 -35.73,174.32 Whangarei",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"104800 -38.70,176.03 Acacia Bay",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"106700 -44.61,170.19 Otematata",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"92000 -44.67,167.92 Milford Sound",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"93400 -44.01,170.48 Lake Tekapo",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"94000 -38.34,175.17 Te Kuiti",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"97300 -44.49,169.97 Omarama",lat,geonames,,3,2026-12-29
+fm,nz-3p0et,"98200 -40.85,172.80 Takaka",lat,geonames,,3,2026-12-29
+fm,nz-3qqwf,"90500 -37.96,176.99 Whakatane",lat,geonames,,3,2026-12-29
+fm,nz-3qqwf,"92900 -37.98,177.08 Ohope",lat,geonames,,3,2026-12-29
+fm,nz-3y7sr,"94800 -39.07,174.08 New Plymouth 9248",lat,geonames,,3,2026-12-29
+fm,nz-3y7sr,"94800 -39.07,174.08 New Plymouth 9248",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-3y7sr,"98400 -39.59,174.28 Hawera",lat,geonames,,3,2026-12-29
+fm,nz-3zdvr,"103500 -41.29,174.01 Picton (Mt Freeth)",lat,geonames,,2,2026-12-29
+fm,nz-3zdvr,"105100 -42.42,173.68 Kaikōura (Kaikōura Peninsula)",lat,geonames,,2,2026-12-29
+fm,nz-3zdvr,"91800 -44.26,170.10 Twizel (ECNZ)",lat,geonames,,2,2026-12-29
+fm,nz-42nwr,"105300 -41.29,174.78 Kaukau",lat,geonames,,2,2026-12-29
+fm,nz-53yez,"104400 -39.07,174.08 New Plymouth",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"100600 -37.69,176.17 Tauranga",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"100600 -45.87,170.50 Dunedin 9240",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"100600 -45.87,170.50 Dunedin 9240",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-56jyd,"100800 -45.10,170.97 Oamaru",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"104500 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"106200 -36.85,174.76 Auckland 9240",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"106200 -36.85,174.76 Auckland 9240",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-56jyd,"106300 -39.49,176.91 Hawke's Bay",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"107300 -37.78,175.28 Hamilton",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"91200 -45.03,168.66 Queenstown",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"94000 -46.40,168.35 Southland",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"94600 -40.36,175.61 Manawatū",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"95100 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"96000 -41.27,173.28 Nelson 9240",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"96000 -41.27,173.28 Nelson 9240",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-56jyd,"98300 -40.96,175.66 Wairarapa",lat,geonames,,3,2026-12-29
+fm,nz-56jyd,"99100 -40.92,175.02 Kāpiti",lat,geonames,,3,2026-12-29
+fm,nz-60t6z,"88300 -46.23,169.75 Balclutha",lat,geonames,,3,2026-12-29
+fm,nz-60t6z,"90400 -45.42,167.72 Te Anau 9224",lat,geonames,,3,2026-12-29
+fm,nz-60t6z,"90400 -45.42,167.72 Te Anau 9224",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-60t6z,"91300 -46.23,169.75 Balclutha",lat,geonames,,3,2026-12-29
+fm,nz-60t6z,"94800 -46.10,168.94 Gore",lat,geonames,,3,2026-12-29
+fm,nz-60t6z,"94800 -46.40,168.35 Southland",lat,geonames,,3,2026-12-29
+fm,nz-60t6z,"95200 -45.94,169.26 Tapanui",lat,geonames,,3,2026-12-29
+fm,nz-6yndy,"104200 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-6yndy,"105400 -36.85,174.76 Auckland 9222",lat,geonames,,3,2026-12-29
+fm,nz-6yndy,"105400 -36.85,174.76 Auckland 9222",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-6yndy,"107700 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-6yndy,"88300 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-6yndy,"91500 -42.47,171.20 Greymouth",lat,geonames,,3,2026-12-29
+fm,nz-6yndy,"91700 -43.53,172.63 Christchurch",lat,geonames,,3,2026-12-29
+fm,nz-6yndy,"92500 -41.75,171.60 Westport",lat,geonames,,3,2026-12-29
+fm,nz-6yndy,95600 Northland 9222,pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-6yndy,"97100 -42.47,171.20 Greymouth",lat,geonames,,3,2026-12-29
+fm,nz-6yndy,"99900 -42.12,171.87 Reefton",lat,geonames,,3,2026-12-29
+fm,nz-7vwab,"106300 -40.92,175.02 Paraparaumu",lat,geonames,,3,2026-12-29
+fm,nz-82fh6,"106200 -44.10,170.83 Fairlie",lat,geonames,,2,2026-12-29
+fm,nz-8n652,"100100 -41.28,173.77 Havelock",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"100300 -42.42,173.68 Kaikoura",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"100500 -43.53,172.63 Christchurch",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"104000 -46.40,168.35 Southland",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"104300 -41.67,174.08 Seddon",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"104500 -44.49,169.97 Omarama",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"104900 -46.23,169.75 Balclutha",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"105200 -39.07,174.08 Taranaki",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"105300 -41.80,172.33 Murchison 9DEE",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"105300 -41.80,172.33 Murchison 9DEE",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-8n652,"105300 -43.30,172.58 Rangiora 9DEE",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"105300 -43.30,172.58 Rangiora 9DEE",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-8n652,"105400 -44.26,170.10 Twizel",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"105500 -45.25,169.37 Alexandra",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"105600 -41.27,173.28 Nelson 93EE",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"105600 -41.27,173.28 Nelson 93EE",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-8n652,"105800 -45.88,170.35 Mosgiel 9DEE",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"105800 -45.88,170.35 Mosgiel 9DEE",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-8n652,"105900 -41.29,174.01 Picton",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"105900 -41.83,174.13 Ward",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"106100 -44.61,170.19 Otematata",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"106400 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"88800 -45.10,170.97 Oamaru 93EE",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"88800 -45.10,170.97 Oamaru 93EE",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-8n652,"90100 -41.75,171.60 Westport",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"90200 -39.41,175.40 Ohakune",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"91000 -40.85,172.80 Takaka 93EE",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"91000 -40.85,172.80 Takaka 93EE",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-8n652,"91200 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"91400 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"93200 -39.68,175.80 Taihape",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"93900 -44.4,171.25 Timaru 9DEE",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-8n652,"96000 -45.03,168.66 Queenstown 93EE",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"96000 -45.03,168.66 Queenstown 93EE",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-8n652,"97400 -44.10,170.83 Fairlie",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"97900 -42.47,171.20 Greymouth",lat,geonames,,3,2026-12-29
+fm,nz-8n652,"99700 -43.9,171.73 Ashburton 93EE",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-8rpck,"106700 -45.87,170.50 Dunedin",lat,geonames,,3,2026-12-29
+fm,nz-8rpck,"106700 -45.88,170.35 Mosgiel",lat,geonames,,3,2026-12-29
+fm,nz-9c4ca,"106500 -37.96,176.99 Whakatane",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"100000 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"104600 -44.10,170.83 Fairlie",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"105600 -44.73,170.47 Kurow 9245",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"105600 -44.73,170.47 Kurow 9245",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-9znqs,"105700 -37.96,176.99 Whakatane",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"90200 -45.87,170.50 Otago 9245",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"90200 -45.87,170.50 Otago 9245",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-9znqs,"91100 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"91900 -39.49,176.91 Hawke's Bay",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"92600 -37.69,176.17 Tauranga",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"92900 -36.40,174.67 Rodney 9545",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"92900 -36.40,174.67 Rodney 9545",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-9znqs,"92900 -43.53,172.63 Canterbury 9245",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"92900 -43.53,172.63 Canterbury 9245",pi,world-fm-receivers,,2,2026-12-29
+fm,nz-9znqs,"92900 -43.53,172.63 Canterbury 9245",ps,world-fm-receivers,,2,2026-12-29
+fm,nz-9znqs,"93500 -40.96,175.66 Wairarapa",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"93800 -36.85,174.76 Auckland 9245",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"93800 -36.85,174.76 Auckland 9245",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-9znqs,"93800 -37.78,175.28 Waikato 9245",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"93800 -37.78,175.28 Waikato 9245",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-9znqs,"93800 -40.36,175.61 Manawatū 9245",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"93800 -40.36,175.61 Manawatū 9245",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-9znqs,"93800 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"94300 -40.92,175.02 Kāpiti",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"94400 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"96500 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"97300 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"97600 -45.03,168.66 Queenstown",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"98000 -35.73,174.32 Whangarei",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"98000 -39.07,174.08 Taranaki",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"98000 -46.40,168.35 Southland 9245",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"98000 -46.40,168.35 Southland 9245",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-9znqs,"98400 -41.27,173.28 Nelson 9245",lat,geonames,,3,2026-12-29
+fm,nz-9znqs,"98400 -41.27,173.28 Nelson 9245",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-9znqs,"99200 -45.10,170.97 Oamaru",lat,geonames,,3,2026-12-29
+fm,nz-a46dx,"88600 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-ac5aw,"100500 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-ac5aw,"105500 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-ac5aw,"105500 -39.49,176.91 Hawke's Bay",lat,geonames,,3,2026-12-29
+fm,nz-ac5aw,"105800 -37.78,175.28 Waikato 9246",lat,geonames,,3,2026-12-29
+fm,nz-ac5aw,"105800 -37.78,175.28 Waikato 9246",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-ac5aw,"106800 -43.53,172.63 Christchurch",lat,geonames,,3,2026-12-29
+fm,nz-ac5aw,"107300 -35.73,174.32 Whangarei",lat,geonames,,3,2026-12-29
+fm,nz-ac5aw,"88600 -36.85,174.76 Auckland 9246",lat,geonames,,3,2026-12-29
+fm,nz-ac5aw,"88600 -36.85,174.76 Auckland 9246",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-ac5aw,"89300 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-ac5aw,"96000 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-ac5aw,"96600 -37.69,176.17 Tauranga",lat,geonames,,3,2026-12-29
+fm,nz-ac5aw,"97000 -40.36,175.61 Manawatū",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"100000 -39.20,173.88 Okato",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"100000 -45.10,170.97 Oamaru",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"104200 -37.40,175.93 Waihi Beach",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"104500 -43.60,172.72 Lyttelton",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"105900 -40.90,176.22 Castlepoint",lat,geonames,,2,2026-12-29
+fm,nz-afdc4,"106700 -37.53,175.71 Te Aroha",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"106900 -45.88,170.35 Mosgiel",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"107100 -45.91,169.69 Lawrence",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"107200 -38.70,176.03 Kinloch",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"88700 -39.49,176.91 Hawke's Bay",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"88900 -36.40,174.67 Rodney 9561",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"88900 -36.40,174.67 Rodney 9561",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-afdc4,"89200 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"89200 -46.40,168.35 Southland 9562",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"89200 -46.40,168.35 Southland 9562",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-afdc4,"89400 -44.26,170.10 Twizel",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"89500 -40.96,175.66 Wairarapa",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"89900 -37.20,175.87 Whangamata",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"89900 -42.42,173.68 Kaikoura",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"90100 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"90300 -36.83,175.70 Whitianga",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"90300 -40.92,175.02 Kāpiti, Horowhenua",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"90600 -37.38,175.83 Waihi",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"90900 -44.49,169.97 Omarama",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,91600 Northland 9563,pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-afdc4,"91800 -36.85,174.76 Auckland 9562",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"91800 -36.85,174.76 Auckland 9562",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-afdc4,"92000 -35.23,173.95 Kerikeri",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"92000 -40.85,172.80 Takaka 9562",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"92000 -40.85,172.80 Takaka 9562",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-afdc4,"92000 -45.03,168.66 Queenstown 9562",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"92000 -45.03,168.66 Queenstown 9562",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-afdc4,"92100 -43.53,172.63 Canterbury 9562",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"92100 -43.53,172.63 Canterbury 9562",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-afdc4,"92200 -37.78,175.28 Waikato 9562",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"92200 -37.78,175.28 Waikato 9562",pi,world-fm-receivers,,2,2026-12-29
+fm,nz-afdc4,"92200 -40.36,175.61 Manawatū",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"92800 -39.46,173.86 Opunake",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"92800 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"92800 -41.27,173.28 Nelson 9562",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"92800 -41.27,173.28 Nelson 9562",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-afdc4,92800 9562,pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-afdc4,"92900 -46.23,169.75 Balclutha",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"93100 -44.73,171.05 Waimate",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"93200 -37.37,175.67 Paeroa",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"93200 -39.07,174.08 Taranaki",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"93400 -37.69,176.17 Tauranga",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"93600 -36.12,174.57 Mangawhai",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"93600 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"93900 -37.02,175.85 Tairua",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"94000 -36.73,175.66 Matarangi",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"94100 -41.80,172.33 Murchison",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"94200 -44.01,170.48 Lake Tekapo",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"94300 -45.04,169.20 Cromwell",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"94400 -35.60,174.53 Tutukaka",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"94700 -41.29,174.01 Picton",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"94900 -43.57,172.76 Sumner 9561",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"94900 -43.57,172.76 Sumner 9561",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-afdc4,"94900 -43.9,171.73 Ashburton 9561",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-afdc4,"95000 -44.10,170.83 Fairlie",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"95200 -35.28,174.09 Paihia",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"95300 -41.22,174.92 Lower Hutt",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"95900 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"96000 -45.42,167.72 Te Anau",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"96800 -39.12,173.95 Oakura",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"97100 -45.08,169.60 Omakau",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"97200 -37.14,175.54 Thames",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"97200 -45.25,169.37 Alexandra",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"97200 -45.33,168.71 Kingston",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"97400 -45.87,170.50 Dunedin 9562",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"97400 -45.87,170.50 Dunedin 9562",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-afdc4,"97800 -36.58,174.68 Orewa",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"98100 -44.61,170.19 Otematata",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"98900 -39.04,177.42 Wairoa",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"99100 -43.80,172.97 Akaroa",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"99400 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-afdc4,"99700 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-b48f8,"106700 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-b48f8,"107100 -40.36,175.61 Palmerston North",lat,geonames,,3,2026-12-29
+fm,nz-b48f8,"107300 -37.78,175.28 Hamilton",lat,geonames,,3,2026-12-29
+fm,nz-b48f8,"107400 -37.69,176.17 Tauranga",lat,geonames,,3,2026-12-29
+fm,nz-b48f8,"95200 -41.27,173.28 Nelson 9541",lat,geonames,,3,2026-12-29
+fm,nz-b48f8,"95200 -41.27,173.28 Nelson 9541",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-b48f8,"95300 -43.53,172.63 Christchurch 9541",lat,geonames,,3,2026-12-29
+fm,nz-b48f8,"95300 -43.53,172.63 Christchurch 9541",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-b48f8,"96600 -36.85,174.76 Auckland 9541",lat,geonames,,3,2026-12-29
+fm,nz-b48f8,"96600 -36.85,174.76 Auckland 9541",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-b48f8,"96600 -45.87,170.50 Dunedin 9541",lat,geonames,,3,2026-12-29
+fm,nz-b48f8,"96600 -45.87,170.50 Dunedin 9541",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-b48f8,"96800 -45.03,168.66 Queenstown",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"104100 -37.96,176.99 Whakatane",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"88600 -37.69,176.17 Tauranga",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"88800 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"88800 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"88800 -41.27,173.28 Nelson 9244",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"88800 -41.27,173.28 Nelson 9244",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-bnt9z,"88900 -43.53,172.63 Canterbury 9244",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"88900 -43.53,172.63 Canterbury 9244",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-bnt9z,"91700 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"91800 -45.87,170.50 Otago 9244",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"91800 -45.87,170.50 Otago 9244",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-bnt9z,"93000 -40.36,175.61 Palmerston North 9244",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"93000 -40.36,175.61 Palmerston North 9244",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-bnt9z,"94000 -39.07,174.08 Taranaki",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"94200 -36.85,174.76 Auckland 9244",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"94200 -36.85,174.76 Auckland 9244",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-bnt9z,"95200 -45.03,168.66 Queenstown",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"95900 -40.96,175.66 Wairarapa",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"96000 -45.10,170.97 Oamaru",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"97200 -46.40,168.35 Southland 9244",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"97200 -46.40,168.35 Southland 9244",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-bnt9z,"97500 -40.92,175.02 Kāpiti",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"97800 -37.78,175.28 Waikato 9244",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"97800 -37.78,175.28 Waikato 9244",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-bnt9z,"98300 -39.49,176.91 Hawke's Bay",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"98600 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"99700 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-bnt9z,"99900 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-bq3x0,"104300 -35.11,173.26 Kaitaia",lat,geonames,,3,2026-12-29
+fm,nz-br3kz,"89000 -37.78,175.28 Hamilton 9033",lat,geonames,,3,2026-12-29
+fm,nz-br3kz,"89000 -37.78,175.28 Hamilton 9033",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-c49qh,"100600 -36.85,174.76 Sky Tower",lat,geonames,,2,2026-12-29
+fm,nz-c49qh,"99300 -43.60,172.65 Sugarloaf",lat,geonames,,2,2026-12-29
+fm,nz-cdyv8,"105400 -45.87,170.50 Dunedin 9032",lat,geonames,,3,2026-12-29
+fm,nz-cdyv8,"105400 -45.87,170.50 Dunedin 9032",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-cjnve,"96900 -43.53,172.63 Christchurch",lat,geonames,,3,2026-12-29
+fm,nz-cyfy9,"96100 -43.60,172.65 Sugarloaf",lat,geonames,,2,2026-12-29
+fm,nz-e6apa,"98200 -37.69,176.17 Tauranga 90F5",lat,geonames,,3,2026-12-29
+fm,nz-e6apa,"98200 -37.69,176.17 Tauranga 90F5",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-e715y,"103800 -36.85,174.76 Auckland",lat,geonames,,3,2026-12-29
+fm,nz-ene1v,"89500 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-ene1v,"93300 -43.53,172.63 Christchurch 9216",lat,geonames,,3,2026-12-29
+fm,nz-ene1v,"93300 -43.53,172.63 Christchurch 9216",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-ene1v,"93700 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-ene1v,"95800 -36.85,174.76 Auckland 9216",lat,geonames,,3,2026-12-29
+fm,nz-ene1v,"95800 -36.85,174.76 Auckland 9216",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-ene1v,"99000 -37.69,176.17 Tauranga",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"100300 -35.11,173.26 Kaitaia",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"100400 -35.73,174.32 Whangarei",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"105200 -36.28,174.52 Wellsford",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"89000 -40.36,175.61 Palmerston North",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"89700 -43.53,172.63 Christchurch 9203",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"89700 -43.53,172.63 Christchurch 9203",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-eqbnq,"90000 -46.40,168.35 Invercargill 9203",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"90000 -46.40,168.35 Invercargill 9203",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-eqbnq,"90300 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"91100 -39.49,176.91 Napier",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"91200 -41.27,173.28 Nelson",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"91400 -37.69,176.17 Tauranga 9203",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"91400 -37.69,176.17 Tauranga 9203",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-eqbnq,"91400 -37.78,175.28 Hamilton 9203",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"91400 -37.78,175.28 Hamilton 9203",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-eqbnq,"91600 -39.07,174.08 New Plymouth 9203",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"91600 -39.07,174.08 New Plymouth 9203",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-eqbnq,"92500 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"92600 -36.85,174.76 Auckland 9203",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"92600 -36.85,174.76 Auckland 9203",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-eqbnq,"92600 -45.87,170.50 Dunedin",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"95100 -43.80,172.97 Akaroa",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"95300 -37.96,176.99 Whakatane",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"95400 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"95500 -42.47,171.20 Greymouth",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"96100 -41.22,174.92 Lower Hutt",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"97300 -35.26,174.12 Russell",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"97300 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"97500 -45.25,169.37 Alexandra",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"98300 -35.40,173.80 Kaikohe",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"98300 -40.92,175.02 Paraparaumu",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"98400 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"98400 -45.03,168.66 Queenstown",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"98900 -41.75,171.60 Westport",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"99200 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"99400 -45.88,170.35 Mosgiel 9203",lat,geonames,,3,2026-12-29
+fm,nz-eqbnq,"99400 -45.88,170.35 Mosgiel 9203",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-eqbnq,"99700 -43.57,172.76 Sumner",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"106000 -37.14,175.54 Thames 9219",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"106000 -37.14,175.54 Thames 9219",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-f17cz,"106900 -36.83,175.70 Whitianga",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"89100 -41.29,174.01 Picton",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"89200 -35.73,174.32 Whangarei",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"89400 -45.87,170.50 Dunedin 9219",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"89400 -45.87,170.50 Dunedin 9219",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-f17cz,"89500 -39.49,176.91 Hawke's Bay",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"89600 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"89600 -41.27,173.28 Nelson 9219",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"89600 -41.27,173.28 Nelson 9219",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-f17cz,"90000 -39.07,174.08 Taranaki 9219",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"90000 -39.07,174.08 Taranaki 9219",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-f17cz,"90100 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"90400 -45.03,168.66 Queenstown",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"90700 -42.47,171.20 Greymouth",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"90900 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"90900 -41.75,171.60 Westport",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"91200 -39.59,174.28 South Taranaki",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"91500 -42.42,173.68 Kaikoura",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"92700 -40.92,175.02 Kāpiti, Horowhenua",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"93100 -42.72,170.97 Hokitika",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"95000 -37.69,176.17 Bay of Plenty",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"96200 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"96500 -43.57,172.76 Sumner 9219",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"96500 -43.57,172.76 Sumner 9219",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-f17cz,"96800 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"97300 -38.23,175.87 Tokoroa",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"97400 -36.85,174.76 Auckland 9219",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"97400 -36.85,174.76 Auckland 9219",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-f17cz,"97500 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"97500 -42.12,171.87 Reefton",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"97700 -43.53,172.63 Christchurch 9219",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"97700 -43.53,172.63 Christchurch 9219",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-f17cz,"97800 -40.36,175.61 Manawatū",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"98400 -45.10,170.97 Oamaru",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"98600 -37.78,175.28 Waikato 9221",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"98600 -37.78,175.28 Waikato 9221",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-f17cz,"98800 -46.40,168.35 Southland",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"99700 -39.04,177.42 Wairoa",lat,geonames,,3,2026-12-29
+fm,nz-f17cz,"99900 -45.25,169.37 Alexandra",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"100000 -45.03,168.66 Queenstown",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"100100 -36.40,174.67 Rodney 9313",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"100100 -36.40,174.67 Rodney 9313",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-feawt,"104800 -45.10,170.97 Oamaru",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"105500 -36.83,175.70 Whitianga",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"89100 -37.02,175.85 Pauanui, Tairua",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"89100 -42.42,173.68 Kaikoura",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"89800 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"90200 -36.85,174.76 Auckland 9213",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"90200 -36.85,174.76 Auckland 9213",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-feawt,"90800 -46.40,168.35 Southland",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"91900 -40.92,175.02 Kāpiti",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"92300 -41.29,174.01 Picton",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"92700 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"93000 -37.78,175.28 Waikato 9213",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"93000 -37.78,175.28 Waikato 9213",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-feawt,"93100 -37.20,175.87 Whangamata",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"93200 -37.14,175.54 Thames 9313",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"93200 -37.14,175.54 Thames 9313",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-feawt,"93400 -45.87,170.50 Dunedin 9213",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"93400 -45.87,170.50 Dunedin 9213",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-feawt,"93700 -43.53,172.63 Canterbury 9213",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"93700 -43.53,172.63 Canterbury 9213",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-feawt,"94100 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"94100 -39.04,177.42 Wairoa",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"94200 -37.69,176.17 Tauranga",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"94400 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"94400 -41.27,173.28 Nelson 9213",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"94400 -41.27,173.28 Nelson 9213",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-feawt,"95100 -39.49,176.91 Hawke's Bay",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"95100 -40.96,175.66 Wairarapa",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"95200 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"95400 -40.36,175.61 Manawatū",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"95600 -39.07,174.08 Taranaki",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"96500 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-feawt,"98000 -38.44,176.34 Reporoa",lat,geonames,,3,2026-12-29
+fm,nz-fhg4z,"95800 -44.26,170.10 Twizel",lat,geonames,,2,2026-12-29
+fm,nz-fv233,"90200 -44.10,170.83 Fairlie",lat,geonames,,2,2026-12-29
+fm,nz-hdg2c,"94900 -41.29,174.78 Kaukau",lat,geonames,,2,2026-12-29
+fm,nz-hjdge,"92200 -36.76,175.50 Coromandel",lat,geonames,,3,2026-12-29
+fm,nz-hjdge,"92400 -37.14,175.54 Thames 96F5",lat,geonames,,3,2026-12-29
+fm,nz-hjdge,"92400 -37.14,175.54 Thames 96F5",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-hjdge,"92400 -37.53,175.71 Te Aroha 96F5",lat,geonames,,3,2026-12-29
+fm,nz-hjdge,"92400 -37.53,175.71 Te Aroha 96F5",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-hjdge,"92400 -37.56,175.16 Huntly 96F5",lat,geonames,,3,2026-12-29
+fm,nz-hjdge,"92400 -37.56,175.16 Huntly 96F5",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-hjdge,"92800 -37.38,175.83 Waihi",lat,geonames,,3,2026-12-29
+fm,nz-hjdge,"99600 -37.37,175.67 Paeroa",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"105100 -42.47,171.20 Greymouth",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"105300 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"106500 -43.53,172.63 Christchurch 9217",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"106500 -43.53,172.63 Christchurch 9217",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-jx86p,"87600 -40.36,175.61 Palmerston North",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"87800 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"89300 -43.57,172.76 Sumner",lat,geonames,,2,2026-12-29
+fm,nz-jx86p,"90400 -41.27,173.28 Nelson 9217",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"90400 -41.27,173.28 Nelson 9217",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-jx86p,"90800 -39.07,174.08 Taranaki",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"91000 -37.69,176.17 Tauranga",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"92800 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"93200 -46.40,168.35 Southland",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"93300 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"95800 -45.87,170.50 Dunedin 9217",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"95800 -45.87,170.50 Dunedin 9217",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-jx86p,"96200 -37.78,175.28 Waikato 9217",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"96200 -37.78,175.28 Waikato 9217",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-jx86p,"96700 -39.49,176.91 Hawke's Bay",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"97000 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"99000 -36.85,174.76 Auckland 9217",lat,geonames,,3,2026-12-29
+fm,nz-jx86p,"99000 -36.85,174.76 Auckland 9217",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-k2eze,"97200 -38.99,175.81 Turangi",lat,geonames,,2,2026-12-29
+fm,nz-kpqgt,"100200 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"107400 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"107700 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"88000 -37.14,175.54 Thames and Paeroa",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"88600 -45.87,170.50 Dunedin 9210",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"88600 -45.87,170.50 Dunedin 9210",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-kpqgt,"88800 -45.03,168.66 Queenstown",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"89400 -37.69,176.17 Bay of Plenty",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"89800 -37.78,175.28 Waikato 9210",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"89800 -37.78,175.28 Waikato 9210",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-kpqgt,"89900 -42.47,171.20 Greymouth",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"90400 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"90600 -40.36,175.61 Manawatū",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"90900 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"90900 -43.57,172.76 Sumner",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"91000 -36.85,174.76 Auckland 9210",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"91000 -36.85,174.76 Auckland 9210",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-kpqgt,"91100 -40.92,175.02 Kāpiti",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"91300 -43.53,172.63 Christchurch 9210",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"91300 -43.53,172.63 Christchurch 9210",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-kpqgt,"91700 -41.75,171.60 Westport",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"94800 -35.73,174.32 Whangarei",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"95600 -46.40,168.35 Southland 9210",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"95600 -46.40,168.35 Southland 9210",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-kpqgt,"95900 -39.49,176.91 Hawke's Bay",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"96400 -37.38,175.83 Waihi",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"96800 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"96800 -41.27,173.28 Nelson 9210",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"96800 -41.27,173.28 Nelson 9210",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-kpqgt,"98300 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"98800 -39.07,174.08 Taranaki 9210",lat,geonames,,3,2026-12-29
+fm,nz-kpqgt,"98800 -39.07,174.08 Taranaki 9210",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-kpqgt,"99400 -37.40,175.93 Waihi Beach",lat,geonames,,3,2026-12-29
+fm,nz-n29ns,"104000 -36.17,175.35 Great Barrier Island Port Fitzroy",lat,geonames,,2,2026-12-29
+fm,nz-nettp,"99400 -36.80,175.07 Waiheke Island",lat,geonames,,2,2026-12-29
+fm,nz-nh7w6,"97100 -35.11,173.26 Kaitaia",lat,geonames,,3,2026-12-29
+fm,nz-nypky,"106900 -36.85,174.76 Auckland",lat,geonames,,3,2026-12-29
+fm,nz-p8py7,"106100 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-pb1yh,"91000 -45.87,170.50 Dunedin",lat,geonames,,3,2026-12-29
+fm,nz-pcft7,"105800 -36.95,174.47 Piha Seaview Rd",lat,geonames,,2,2026-12-29
+fm,nz-qxfy9,"90600 -36.80,175.07 Waiheke Island",lat,geonames,,2,2026-12-29
+fm,nz-r90ze,"99400 -40.36,175.61 Palmerston North",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"100100 -43.53,172.63 Christchurch 9215",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"100100 -43.53,172.63 Christchurch 9215",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-skrvz,"100200 -40.36,175.61 Manawatū 9215",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"100200 -40.36,175.61 Manawatū 9215",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-skrvz,"103500 -42.47,171.20 Greymouth",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"105200 -46.40,168.35 Southland",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"105900 -42.47,171.20 Greymouth",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"105900 -42.72,170.97 Hokitika",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"106200 -45.87,170.50 Dunedin 9215",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"106200 -45.87,170.50 Dunedin 9215",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-skrvz,"106400 -41.27,173.28 Nelson 9215",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"106400 -41.27,173.28 Nelson 9215",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-skrvz,"89300 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"89400 -36.85,174.76 Auckland 9215",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"89400 -36.85,174.76 Auckland 9215",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-skrvz,"89500 -40.92,175.02 Kāpiti",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"89600 -45.03,168.66 Queenstown",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"90200 -37.69,176.17 Tauranga",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"90300 -39.49,176.91 Hawke's Bay",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"90600 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"94300 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"95100 -45.25,169.37 Alexandra",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"95700 -41.75,171.60 Westport",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"96000 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"96400 -39.07,174.08 New Plymouth 9215",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"96400 -39.07,174.08 New Plymouth 9215",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-skrvz,"97000 -37.78,175.28 Waikato 9215",lat,geonames,,3,2026-12-29
+fm,nz-skrvz,"97000 -37.78,175.28 Waikato 9215",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-sm8xr,"104600 -36.85,174.76 Auckland",lat,geonames,,3,2026-12-29
+fm,nz-swt6j,"106700 -35.11,173.26 Kaitaia",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"100500 -43.60,172.72 Lyttelton",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"100700 -40.92,175.02 Kāpiti, Horowhenua",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"100800 -38.68,176.08 Taupo",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"104900 -36.40,174.67 Rodney 9571",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"104900 -36.40,174.67 Rodney 9571",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-t8fdc,"89700 -41.52,173.95 Blenheim 9572",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-t8fdc,"89900 -44.4,171.25 Timaru 9571",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-t8fdc,"90100 -44.61,170.19 Otematata",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"90700 -37.02,175.85 Pauanui, Tairua",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"90800 -37.14,175.54 Thames, Hauraki 9571",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"90800 -37.14,175.54 Thames, Hauraki 9571",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-t8fdc,90800 Northland 9571,pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-t8fdc,"91600 -46.40,168.35 Southland",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"91900 -38.14,176.25 Rotorua",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"92400 -39.07,174.08 Taranaki",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"93400 -36.85,174.76 Auckland 9572",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"93400 -36.85,174.76 Auckland 9572",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-t8fdc,"94100 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"94500 -43.53,172.63 Christchurch 9572",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"94500 -43.53,172.63 Christchurch 9572",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-t8fdc,"94900 -38.65,178.00 Gisborne",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"95400 -45.88,170.35 Mosgiel 9572",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"95400 -45.88,170.35 Mosgiel 9572",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-t8fdc,"95800 -37.69,176.17 Tauranga",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"96700 -36.83,175.70 Mercury Bay",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,96700 Central Otago 9572,pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-t8fdc,"96800 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"97100 -42.42,173.68 Kaikōura (Kaikōura Peninsula)",lat,geonames,,2,2026-12-29
+fm,nz-t8fdc,"97500 -39.49,176.91 Hawke's Bay",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"97600 -39.93,175.05 Whanganui",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"97600 -41.27,173.28 Nelson",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"97600 -45.10,170.97 Oamaru",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"98200 -45.87,170.50 Dunedin 9572",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"98200 -45.87,170.50 Dunedin 9572",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-t8fdc,"98500 -41.29,174.78 Wellington",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"98600 -40.36,175.61 Manawatū",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"98700 -41.29,174.01 Picton",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"98900 -44.49,169.97 Omarama",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"99200 -45.03,168.66 Queenstown",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"99400 -37.78,175.28 Waikato",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"99500 -37.20,175.87 Whangamata",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"99800 -44.26,170.10 Twizel",lat,geonames,,3,2026-12-29
+fm,nz-t8fdc,"99900 -40.96,175.66 Wairarapa",lat,geonames,,3,2026-12-29
+fm,nz-w84y7,"92200 -44.70,169.15 Wanaka",lat,geonames,,3,2026-12-29
+fm,nz-w84y7,"99100 -45.04,169.20 Cromwell",lat,geonames,,3,2026-12-29
+fm,nz-xe2wp,"92700 -40.96,175.66 Masterton",lat,geonames,,3,2026-12-29
+fm,nz-xnas0,"104800 -41.27,173.28 Nelson 90E5",lat,geonames,,3,2026-12-29
+fm,nz-xnas0,"104800 -41.27,173.28 Nelson 90E5",pi,au-nz-rds-sheet,,2,2026-12-29
+fm,nz-xnas0,"95000 -40.85,172.80 Takaka",lat,geonames,,3,2026-12-29
+fm,nz-y8wvs,"96400 -46.40,168.35 Invercargill",lat,geonames,,3,2026-12-29
+fm,nz-zgp8h,"104700 -40.92,175.02 Paraparaumu",lat,geonames,,3,2026-12-29

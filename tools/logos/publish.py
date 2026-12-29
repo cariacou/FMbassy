@@ -38,7 +38,7 @@ import store  # noqa: E402
 import wikimedia  # noqa: E402
 
 OUT = os.path.join(stations.ROOT, "logos")
-COLUMNS = "hash station variant bg plate width height origin_url page_url etag fetched checked basis licence holder author pin note".split()  # tools/schema/logos.schema.json
+COLUMNS = "hash station variant bg plate width height origin_url page_url etag fetched checked basis licence holder author pin note weak".split()  # tools/schema/logos.schema.json
 OTHERS = "hash station rank origin_url page_url fetched basis licence author".split()
 SVG_LIMIT = 20_000
 
@@ -125,8 +125,10 @@ def main():
             r["hash"] = same[r["hash"]]
             (r["origin_url"], r["page_url"]), r["etag"] = origin[r["hash"]], ""
     first = once(first, known, known)
+    weak = {(r["hash"], r["station"]): r["why"] for r in read(store.path("weak.csv"))}  # noted by a person who looked at it
     for r in first:
         r["holder"] = db.without_person(r["holder"])
+        r["weak"] = weak.get((r["hash"], r["station"]), "")
         if r["basis"] == "free" and not r.get("author"):
             r["author"] = author(r)
         r.update({k: v for k, v in looks(r["hash"]).items() if k in ("width", "height")})

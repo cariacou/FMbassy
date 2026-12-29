@@ -1,8 +1,9 @@
 table,station,key,field,src,url,conf,seen
 facts,ie-003hc,2,website,own-websites,https://christmasfm.com/,2,2026-12-28
 facts,ie-00z48,3,website,own-websites,http://www.wiredfm.ie/,3,2026-12-28
-facts,ie-255pj,2,website,own-websites,https://www.classichits.ie/,2,2026-12-28
+facts,ie-255pj,3,website,own-websites,https://www.classichits.ie/,3,2026-12-28
 facts,ie-2brdz,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q5007247,1,2026-12-28
+facts,ie-4znr1,3,website,own-websites,https://www.cry104fm.com/,3,2026-12-28
 facts,ie-5aq6m,3,website,own-websites,https://www.98fm.com/,3,2026-12-28
 facts,ie-8tbk4,2,website,own-websites,https://www.rte.ie/radio/2fm/,2,2026-12-28
 facts,ie-94j3b,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q13642500,1,2026-12-28
@@ -10,22 +11,511 @@ facts,ie-97ckm,2,website,own-websites,https://www.rte.ie/radio/radio1/,2,2026-12
 facts,ie-9kt4h,3,website,own-websites,https://nearfm.ie/,3,2026-12-28
 facts,ie-a4wb8,3,website,own-websites,https://www.lccr.ie/,3,2026-12-28
 facts,ie-ax93k,3,website,own-websites,https://tippfm.com/,3,2026-12-28
-facts,ie-b99mz,2,website,own-websites,https://www.beat102103.com/,2,2026-12-28
+facts,ie-b99mz,3,website,own-websites,https://www.beat102103.com/,3,2026-12-28
 facts,ie-ddw1c,3,website,own-websites,https://www.redfm.ie/,3,2026-12-28
 facts,ie-de32t,2,website,own-websites,https://www.todayfm.com/,2,2026-12-28
-facts,ie-e6kr0,2,website,own-websites,https://www.spinsouthwest.com/,2,2026-12-28
+facts,ie-e6kr0,3,website,own-websites,https://www.spinsouthwest.com/,3,2026-12-28
 facts,ie-fdpn5,3,website,own-websites,https://cr.ie/,3,2026-12-28
 facts,ie-kce7j,3,website,own-websites,https://www.finnvalleyfm.com/,3,2026-12-28
 facts,ie-m994h,3,website,own-websites,https://wlrfm.com/,3,2026-12-28
 facts,ie-n5xrq,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q5426609,1,2026-12-28
 facts,ie-p81vw,3,website,own-websites,https://www.oceanfm.ie/,3,2026-12-28
 facts,ie-qs26h,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q5459741,1,2026-12-28
-facts,ie-rmzpp,2,website,own-websites,https://www.midwestradio.ie/,2,2026-12-28
+facts,ie-rmzpp,3,website,own-websites,https://www.midwestradio.ie/,3,2026-12-28
 facts,ie-sj2eq,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q5170734,1,2026-12-28
 facts,ie-vfzcs,2,website,own-websites,https://www.newstalk.com/,2,2026-12-28
-facts,ie-vxksr,3,website,own-websites,https://www.spin1038.com/,3,2026-12-28
+facts,ie-vxksr,2,website,own-websites,https://www.spin1038.com/,2,2026-12-28
 facts,ie-w4rav,2,website,own-websites,https://www.southeastradio.ie/,2,2026-12-28
 facts,ie-xh50b,2,website,own-websites,https://www.iradio.ie/,2,2026-12-28
 facts,ie-yebw4,2,website,own-websites,https://www.rte.ie/radio/lyricfm/,2,2026-12-28
 facts,ie-yv85a,3,website,own-websites,https://www.eastcoast.fm/,3,2026-12-28
 facts,ie-z0n5d,2,website,own-websites,https://www.rte.ie/radio/rnag/,2,2026-12-28
+fm,ie-003hc,"104200 53.95,-6.54 Louth",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"105200 52.66,-8.62 Limerick City",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"105200 53.33,-6.25 Dublin",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"105500 52.82,-8.97 Clare",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"105900 52.26,-7.11 Waterford",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"106200 54.65,-8.11 Donegal",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"106500 53.76,-9.12 Mayo",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"87700 51.90,-8.47 Cork City",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"87700 53.03,-7.30 Portlaoise",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"87900 53.27,-9.05 Galway City",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"92800 53.99,-7.36 Cavan",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"95000 54.27,-8.47 Sligo",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"99500 53.20,-6.10 Bray",lat,geonames,,2,2026-12-29
+fm,ie-003hc,"99800 53.73,-7.80 Longford",lat,geonames,,2,2026-12-29
+fm,ie-00z48,"99900 52.66,-8.62 Limerick",lat,geonames,,3,2026-12-29
+fm,ie-255pj,"104200 52.66,-8.62 Limerick 2207",lat,geonames,,3,2026-12-29
+fm,ie-255pj,"104200 52.66,-8.62 Limerick 2207",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-255pj,"104600 52.97,-8.72 Maghera 2207",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-255pj,"104600 52.97,-8.72 Maghera 2207",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-255pj,"104600 52.97,-8.72 Maghera 2207",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-255pj,"104900 53.27,-9.05 Galway 2207",lat,geonames,,3,2026-12-29
+fm,ie-255pj,"104900 53.27,-9.05 Galway 2207",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-255pj,"94600 53.20,-6.10 Bray 2207",lat,geonames,,3,2026-12-29
+fm,ie-255pj,"94600 53.20,-6.10 Bray 2207",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-255pj,"94600 53.22,-6.67 Naas 2207",lat,geonames,,3,2026-12-29
+fm,ie-255pj,"94600 53.22,-6.67 Naas 2207",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-255pj,"94800 51.68,-9.45 Bantry 2207",lat,geonames,,3,2026-12-29
+fm,ie-255pj,"94800 51.68,-9.45 Bantry 2207",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-255pj,"94800 51.90,-8.47 Cork 2207",lat,geonames,,3,2026-12-29
+fm,ie-255pj,"94800 51.90,-8.47 Cork 2207",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-255pj,"94900 53.24,-6.24 Three Rock 2207",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-255pj,"94900 53.24,-6.24 Three Rock 2207",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-255pj,"94900 53.24,-6.24 Three Rock 2207",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-255pj,"94900 53.49,-10.02 Clifden 2207",lat,geonames,,3,2026-12-29
+fm,ie-255pj,"94900 53.49,-10.02 Clifden 2207",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-255pj,"95200 52.14,-8.28 Fermoy 2207",lat,geonames,,3,2026-12-29
+fm,ie-255pj,"95200 52.14,-8.28 Fermoy 2207",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-255pj,"97200 51.95,-7.85 Youghal 2207",lat,geonames,,3,2026-12-29
+fm,ie-255pj,"97200 51.95,-7.85 Youghal 2207",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-255pj,"97400 51.81,-8.40 Carrigaline 2207",lat,geonames,,3,2026-12-29
+fm,ie-255pj,"97400 51.81,-8.40 Carrigaline 2207",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-2brdz,"102600 51.90,-8.47 Cork",lat,geonames,,1,2026-12-29
+fm,ie-2brdz,"102700 51.68,-9.45 Bantry",lat,geonames,,1,2026-12-29
+fm,ie-2brdz,"102900 52.27,-8.27 Mitchelstown",lat,geonames,,1,2026-12-29
+fm,ie-2brdz,"103000 51.71,-8.53 Kinsale",lat,geonames,,1,2026-12-29
+fm,ie-2brdz,"103000 51.95,-7.85 Youghal",lat,geonames,,1,2026-12-29
+fm,ie-2brdz,"103300 52.14,-8.28 Fermoy",lat,geonames,,1,2026-12-29
+fm,ie-2brdz,"103500 51.81,-8.40 Carrigaline",lat,geonames,,1,2026-12-29
+fm,ie-2brdz,"103900 51.62,-8.87 Clonakilty",lat,geonames,,1,2026-12-29
+fm,ie-2brdz,"103900 51.91,-8.97 Macroom",freq_khz,ie-wikipedia-stations,,1,2026-12-29
+fm,ie-2brdz,"103900 51.91,-8.97 Macroom",lat,geonames,,1,2026-12-29
+fm,ie-2xeta,"92500 53.39,-6.38 Blanchardstown",lat,geonames,,2,2026-12-29
+fm,ie-4xw91,"94800 53.99,-7.36 Cavan",lat,geonames,,2,2026-12-29
+fm,ie-4xw91,"96300 54.25,-6.97 Monaghan",lat,geonames,,2,2026-12-29
+fm,ie-4xw91,"97500 53.97,-6.72 Carrickmacross",lat,geonames,,2,2026-12-29
+fm,ie-4yw84,"95700 53.97,-8.30 Boyle",lat,geonames,,2,2026-12-29
+fm,ie-5aq6m,"98100 53.24,-6.24 Three Rock 2016",erp_kw,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-5aq6m,"98100 53.24,-6.24 Three Rock 2016",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-5aq6m,"98100 53.24,-6.24 Three Rock 2016",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-5aq6m,"98100 53.24,-6.24 Three Rock 2016",pi,world-fm-receivers,,2,2026-12-29
+fm,ie-5aq6m,"98100 53.24,-6.24 Three Rock 2016",site,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-5dq1x,"103200 53.24,-6.24 Three Rock",erp_kw,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-5dq1x,"103200 53.24,-6.24 Three Rock",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-5dq1x,"103200 53.24,-6.24 Three Rock",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-5dq1x,"103200 53.24,-6.24 Three Rock",site,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-645g5,"94600 53.63,-8.18 Roscommon",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"87600 53.52,-7.34 Mullingar",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"87700 54.95,-7.73 Letterkenny",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"88000 52.27,-9.70 Tralee",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"89800 52.66,-8.62 Limerick",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"89900 53.33,-6.25 Dublin",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"90100 52.26,-7.11 Waterford",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"90300 52.84,-8.99 Ennis",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"90400 54.00,-6.42 Dundalk",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"90500 52.84,-6.93 Carlow",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"90600 53.42,-7.94 Athlone",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"90900 51.90,-8.47 Cork",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"91200 52.06,-9.51 Killarney",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"91700 53.27,-9.05 Galway",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"92100 53.72,-6.35 Drogheda",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"92400 53.65,-6.68 Navan",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"93100 52.65,-7.25 Kilkenny",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"93400 54.27,-8.47 Sligo",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"94500 52.33,-6.46 Wexford",lat,geonames,,2,2026-12-29
+fm,ie-6atr1,"95800 52.35,-7.70 Clonmel",lat,geonames,,2,2026-12-29
+fm,ie-6s1eq,"97700 54.00,-6.42 Dundalk",lat,geonames,,2,2026-12-29
+fm,ie-7hmp2,"88700 52.65,-7.25 Kilkenny",lat,geonames,,2,2026-12-29
+fm,ie-8tbk4,"90400 51.79,-8.30 Crosshaven 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"90400 54.37,-8.37 Truskmore 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"90500 51.64,-10.00 Castletownbere 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"90500 52.26,-7.13 Waterford City 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"90500 52.34,-7.69 Clonmel 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"90500 55.22,-7.02 Moville 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"90600 52.21,-9.71 Knockmoyle 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"90600 53.29,-9.56 Casla 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"90700 52.07,-7.73 Dungarvan 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"90700 53.24,-6.24 Three Rock 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"90800 52.31,-8.31 Mitchelstown 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"90900 51.67,-9.44 Bantry 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"90900 52.14,-10.43 Mám Clasach 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91000 52.97,-8.72 Maghera 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91000 55.14,-8.18 Magheraroarty 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91100 54.19,-7.03 Monaghan (Lugad) 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91100 55.33,-7.29 Malin 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91200 51.70,-8.50 Kinsale 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91200 52.37,-7.27 Suir Valley 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91300 52.20,-10.37 Ballydavid 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91300 53.18,-6.33 Kippure 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91400 51.86,-8.52 Spur Hill 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91400 52.52,-9.61 Cnoc an Óir 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91400 55.00,-7.40 Holywell Hill 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91500 53.42,-7.88 Athlone 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91500 53.93,-9.37 Castlebar 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91600 52.15,-8.28 Fermoy 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91600 52.72,-8.69 Woodcock Hill 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91700 51.87,-10.33 Cahirciveen 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91700 53.15,-6.10 Greystones 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91700 53.51,-9.94 Clifden 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91800 52.62,-6.78 Mount Leinster 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91800 54.98,-8.51 Árainn Mhór 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91900 52.99,-9.37 Lehinch 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"91900 54.79,-7.75 Ballybofey 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"92000 51.90,-8.47 Collins Barracks 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"92000 53.81,-7.72 Cairn Hill 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"92000 55.23,-7.66 Fanad 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"92100 53.96,-10.03 Achill 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"92200 51.98,-9.14 Mullaghanish 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-8tbk4,"97000 54.08,-6.32 Clermont Carn 2202",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-933qg,"106800 53.24,-6.24 Three Rock",erp_kw,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-933qg,"106800 53.24,-6.24 Three Rock",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-933qg,"106800 53.24,-6.24 Three Rock",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-933qg,"106800 53.24,-6.24 Three Rock",site,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-94j3b,"95500 53.28,-6.44 Saggart",lat,geonames,,1,2026-12-29
+fm,ie-94j3b,"95800 53.79,-6.51 Mount Oriel",freq_khz,ie-own-words,,1,2026-12-29
+fm,ie-94j3b,"95800 53.79,-6.51 Mount Oriel",lat,geonames,,2,2026-12-29
+fm,ie-97ckm,"87800 54.08,-6.32 Clermont Carn 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88200 51.79,-8.30 Crosshaven 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88200 54.37,-8.37 Truskmore 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88300 51.64,-10.00 Castletownbere 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88300 52.26,-7.13 Waterford City 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88300 52.34,-7.69 Clonmel 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88300 55.22,-7.02 Moville 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88400 52.21,-9.71 Knockmoyle 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88400 53.29,-9.56 Casla 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88500 52.07,-7.73 Dungarvan 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88500 53.24,-6.24 Three Rock 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88600 52.31,-8.31 Mitchelstown 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88700 51.67,-9.44 Bantry 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88700 52.14,-10.43 Mám Clasach 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88800 52.97,-8.72 Maghera 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88800 55.14,-8.18 Magheraroarty 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88900 54.19,-7.03 Monaghan (Lugad) 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"88900 55.33,-7.29 Malin 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89000 51.70,-8.50 Kinsale 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89000 52.37,-7.27 Suir Valley 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89100 52.20,-10.37 Ballydavid 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89100 53.18,-6.33 Kippure 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89200 51.86,-8.52 Spur Hill 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89200 52.52,-9.61 Cnoc an Óir 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89200 55.00,-7.40 Holywell Hill 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89300 53.42,-7.88 Athlone 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89300 53.93,-9.37 Castlebar 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89400 52.15,-8.28 Fermoy 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89400 52.72,-8.69 Woodcock Hill 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89500 51.87,-10.33 Cahirciveen 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89500 53.15,-6.10 Greystones 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89500 53.51,-9.94 Clifden 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89600 52.62,-6.78 Mount Leinster 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89600 54.98,-8.51 Árainn Mhór 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89700 51.90,-8.47 Collins Barracks 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89700 52.99,-9.37 Lehinch 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89700 54.79,-7.75 Ballybofey 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89800 53.81,-7.72 Cairn Hill 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89800 55.23,-7.66 Fanad 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"89900 53.96,-10.03 Achill 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"90000 51.98,-9.14 Mullaghanish 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-97ckm,"90200 52.84,-7.91 Kilduff 2201",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-9kt4h,"90300 53.33,-6.25 Dublin",lat,geonames,,2,2026-12-29
+fm,ie-a4wb8,"92000 52.66,-8.62 Limerick City",lat,geonames,,2,2026-12-29
+fm,ie-ax93k,"103300 52.62,-8.08 Laghtseefin",freq_khz,ie-ppn-tipperary,,1,2026-12-29
+fm,ie-ax93k,"103300 52.62,-8.08 Laghtseefin",lat,geonames,,2,2026-12-29
+fm,ie-ax93k,"103900 52.84,-7.91 Kilduff",freq_khz,ie-ppn-tipperary,,1,2026-12-29
+fm,ie-ax93k,"103900 52.84,-7.91 Kilduff",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-ax93k,"95300 52.27,-7.81 Newcastle",freq_khz,ie-ppn-tipperary,,1,2026-12-29
+fm,ie-ax93k,"95300 52.27,-7.81 Newcastle",lat,geonames,,2,2026-12-29
+fm,ie-ax93k,"95300 52.35,-7.41 Carrick-on-Suir",freq_khz,ie-ppn-tipperary,,1,2026-12-29
+fm,ie-ax93k,"95300 52.35,-7.41 Carrick-on-Suir",lat,geonames,,2,2026-12-29
+fm,ie-ax93k,"95300 52.51,-7.50 Mullinahone",freq_khz,ie-ppn-tipperary,,1,2026-12-29
+fm,ie-ax93k,"95300 52.51,-7.50 Mullinahone",lat,geonames,,2,2026-12-29
+fm,ie-ax93k,"95300 52.71,-8.41 Newport",freq_khz,ie-ppn-tipperary,,1,2026-12-29
+fm,ie-ax93k,"95300 52.71,-8.41 Newport",lat,geonames,,2,2026-12-29
+fm,ie-ax93k,"97100 52.35,-7.70 Clonmel",freq_khz,ie-ppn-tipperary,,1,2026-12-29
+fm,ie-ax93k,"97100 52.35,-7.70 Clonmel",lat,geonames,,2,2026-12-29
+fm,ie-b99mz,"102000 52.62,-6.78 Mount Leinster",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-b99mz,"102200 52.09,-7.63 Dungarvan",lat,geonames,,1,2026-12-29
+fm,ie-b99mz,"102400 52.35,-7.70 Clonmel",lat,geonames,,1,2026-12-29
+fm,ie-b99mz,"102600 52.67,-6.29 Gorey",lat,geonames,,1,2026-12-29
+fm,ie-b99mz,"102800 52.26,-7.11 Carrickpherish",lat,geonames,,1,2026-12-29
+fm,ie-b99mz,"103100 52.32,-6.56 Forth Mountain",lat,geonames,,1,2026-12-29
+fm,ie-b99mz,"103100 52.35,-7.41 Carrick-on-Suir",lat,geonames,,1,2026-12-29
+fm,ie-c6sg8,"105200 53.33,-6.25 Dublin",lat,geonames,,2,2026-12-29
+fm,ie-c6sg8,"105500 52.66,-8.62 Limerick",lat,geonames,,2,2026-12-29
+fm,ie-c6sg8,"87700 51.90,-8.47 Cork",lat,geonames,,2,2026-12-29
+fm,ie-c6sg8,"87900 53.27,-9.05 Galway",lat,geonames,,2,2026-12-29
+fm,ie-cjqm4,"102900 53.85,-9.30 Castlebar",lat,geonames,,2,2026-12-29
+fm,ie-d2caq,"97200 53.07,-8.82 Gort",lat,geonames,,2,2026-12-29
+fm,ie-ddw1c,"104200 51.81,-8.40 Carrigaline",lat,geonames,,1,2026-12-29
+fm,ie-ddw1c,"104500 51.72,-9.24 Nowen Hill",lat,geonames,,1,2026-12-29
+fm,ie-ddw1c,"105100 51.95,-7.85 Youghal",lat,geonames,,1,2026-12-29
+fm,ie-ddw1c,"105200 51.71,-8.53 Kinsale",lat,geonames,,1,2026-12-29
+fm,ie-ddw1c,"105400 51.68,-9.45 Bantry",lat,geonames,,1,2026-12-29
+fm,ie-ddw1c,"105400 52.14,-8.28 Fermoy",lat,geonames,,1,2026-12-29
+fm,ie-ddw1c,"106100 51.90,-8.47 Hollyhill",lat,geonames,,1,2026-12-29
+fm,ie-de32t,"100000 54.37,-8.37 Truskmore 2205",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"100000 54.37,-8.37 Truskmore 2205",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-de32t,"100000 54.37,-8.37 Truskmore 2205",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-de32t,"100000 54.37,-8.37 Truskmore 2205",pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-de32t,"100000 54.37,-8.37 Truskmore 2205",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"100200 52.21,-9.71 Knockmoyle 2205",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"100200 52.21,-9.71 Knockmoyle 2205",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-de32t,"100200 52.21,-9.71 Knockmoyle 2205",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-de32t,"100200 52.21,-9.71 Knockmoyle 2205",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"100600 52.97,-8.72 Maghera 2205",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"100600 52.97,-8.72 Maghera 2205",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-de32t,"100600 52.97,-8.72 Maghera 2205",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-de32t,"100600 52.97,-8.72 Maghera 2205",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"100900 53.18,-6.33 Kippure 2205",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"100900 53.18,-6.33 Kippure 2205",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-de32t,"100900 53.18,-6.33 Kippure 2205",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-de32t,"100900 53.18,-6.33 Kippure 2205",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"101000 51.86,-8.52 Spur Hill 2205",freq_khz,ie-radiodns-names,,1,2026-12-29
+fm,ie-de32t,"101000 51.86,-8.52 Spur Hill 2205",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-de32t,"101000 51.86,-8.52 Spur Hill 2205",pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-de32t,"101000 55.00,-7.40 Holywell Hill 2205",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"101000 55.00,-7.40 Holywell Hill 2205",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-de32t,"101000 55.00,-7.40 Holywell Hill 2205",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-de32t,"101000 55.00,-7.40 Holywell Hill 2205",pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-de32t,"101000 55.00,-7.40 Holywell Hill 2205",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"101400 52.62,-6.78 Mount Leinster 2205",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"101400 52.62,-6.78 Mount Leinster 2205",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-de32t,"101400 52.62,-6.78 Mount Leinster 2205",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-de32t,"101400 52.62,-6.78 Mount Leinster 2205",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"101600 53.81,-7.72 Cairn Hill 2205",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"101600 53.81,-7.72 Cairn Hill 2205",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-de32t,"101600 53.81,-7.72 Cairn Hill 2205",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-de32t,"101600 53.81,-7.72 Cairn Hill 2205",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"101800 51.98,-9.14 Mullaghanish 2205",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"101800 51.98,-9.14 Mullaghanish 2205",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-de32t,"101800 51.98,-9.14 Mullaghanish 2205",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-de32t,"101800 51.98,-9.14 Mullaghanish 2205",pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-de32t,"101800 51.98,-9.14 Mullaghanish 2205",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"101800 53.24,-6.24 Three Rock 2205",freq_khz,ie-radiodns-names,,1,2026-12-29
+fm,ie-de32t,"101800 53.24,-6.24 Three Rock 2205",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-de32t,"101800 53.24,-6.24 Three Rock 2205",pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-de32t,"105500 54.08,-6.32 Clermont Carn 2205",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-de32t,"105500 54.08,-6.32 Clermont Carn 2205",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-de32t,"105500 54.08,-6.32 Clermont Carn 2205",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-de32t,"105500 54.08,-6.32 Clermont Carn 2205",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-e6kr0,"102300 52.94,-9.29 Ennistymon",lat,geonames,,1,2026-12-29
+fm,ie-e6kr0,"102500 52.21,-9.71 Knockmoyle",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-e6kr0,"102700 52.79,-9.17 Ben Dash",lat,geonames,,1,2026-12-29
+fm,ie-e6kr0,"102900 51.87,-10.33 Kilkeveragh",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-e6kr0,"102900 52.06,-9.51 Tullig",lat,geonames,,1,2026-12-29
+fm,ie-e6kr0,"103000 52.72,-8.69 Woodcock Hill 23E1",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-e6kr0,"103000 52.72,-8.69 Woodcock Hill 23E1",pi,world-fm-receivers,,1,2026-12-29
+fm,ie-e6kr0,"103000 52.72,-8.69 Woodcock Hill 23E1",ps,world-fm-receivers,,1,2026-12-29
+fm,ie-e6kr0,"94700 52.75,-8.26 Keeper Hill",freq_khz,ie-own-words,,1,2026-12-29
+fm,ie-e6kr0,"94700 52.75,-8.26 Keeper Hill",lat,geonames,,2,2026-12-29
+fm,ie-ehz28,"96400 52.97,-8.72 Maghera",erp_kw,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-ehz28,"96400 52.97,-8.72 Maghera",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-ehz28,"96400 52.97,-8.72 Maghera",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-ehz28,"96400 52.97,-8.72 Maghera",site,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-evbgc,"96000 53.34,-6.35 Ballyfermot",lat,geonames,,2,2026-12-29
+fm,ie-fdpn5,"100500 51.90,-8.47 Cork City",lat,geonames,,2,2026-12-29
+fm,ie-g1gze,"94600 52.54,-6.95 Graiguenamanagh",lat,geonames,,2,2026-12-29
+fm,ie-g1gze,"96000 52.65,-7.25 Kilkenny",lat,geonames,,2,2026-12-29
+fm,ie-g1gze,"96900 52.84,-6.93 Carlow",lat,geonames,,2,2026-12-29
+fm,ie-gmsda,"102900 53.20,-8.57 Loughrea",lat,geonames,,2,2026-12-29
+fm,ie-gyx3x,"98300 51.90,-8.47 Cork",lat,geonames,,2,2026-12-29
+fm,ie-hrxyh,"105200 53.33,-6.25 Dublin",lat,geonames,,2,2026-12-29
+fm,ie-hrxyh,"105500 52.66,-8.62 Limerick",lat,geonames,,2,2026-12-29
+fm,ie-hrxyh,"87700 51.90,-8.47 Cork",lat,geonames,,2,2026-12-29
+fm,ie-hrxyh,"87900 53.27,-9.05 Galway",lat,geonames,,2,2026-12-29
+fm,ie-jkfv4,"95000 52.72,-8.69 Woodcock Hill",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-jkfv4,"95300 52.42,-9.15 Barnagh",lat,geonames,,1,2026-12-29
+fm,ie-jzhpx,"88400 53.42,-7.94 Athlone",lat,geonames,,2,2026-12-29
+fm,ie-m994h,"94800 52.15,-7.00 Dunmore East",lat,geonames,,1,2026-12-29
+fm,ie-m994h,"95100 52.09,-7.63 Dungarvan",freq_khz,ie-own-words,,1,2026-12-29
+fm,ie-m994h,"95100 52.09,-7.63 Dungarvan",lat,geonames,,2,2026-12-29
+fm,ie-m994h,"97500 52.26,-7.11 Waterford",freq_khz,ie-own-words,,1,2026-12-29
+fm,ie-m994h,"97500 52.26,-7.11 Waterford",lat,geonames,,2,2026-12-29
+fm,ie-n5xrq,"104400 53.24,-6.24 Three Rock",erp_kw,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-n5xrq,"104400 53.24,-6.24 Three Rock",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-n5xrq,"104400 53.24,-6.24 Three Rock",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-n5xrq,"104400 53.24,-6.24 Three Rock",site,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-ng15p,"93900 53.33,-6.25 Dublin",lat,geonames,,2,2026-12-29
+fm,ie-p81vw,"102500 54.37,-8.37 Truskmore",freq_khz,ie-own-words,,1,2026-12-29
+fm,ie-p81vw,"102500 54.37,-8.37 Truskmore",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-p81vw,"103000 54.71,-8.73 Glencolumbkille",lat,geonames,,1,2026-12-29
+fm,ie-p81vw,"105000 54.69,-7.99 Barnesmore",freq_khz,ie-own-words,,1,2026-12-29
+fm,ie-p81vw,"105000 54.69,-7.99 Barnesmore",lat,geonames,,2,2026-12-29
+fm,ie-p81vw,"94700 54.50,-8.18 Ballyshannon",lat,geonames,,1,2026-12-29
+fm,ie-qc5mj,"95400 53.42,-7.94 Athlone",lat,geonames,,2,2026-12-29
+fm,ie-qc5mj,"95700 53.27,-7.49 Tullamore",lat,geonames,,2,2026-12-29
+fm,ie-qc5mj,"96100 53.68,-7.30 Castlepollard",lat,geonames,,2,2026-12-29
+fm,ie-qc5mj,"96200 53.03,-7.30 Portlaoise",lat,geonames,,2,2026-12-29
+fm,ie-qc5mj,"96500 53.52,-7.34 Mullingar",lat,geonames,,2,2026-12-29
+fm,ie-qs26h,"101300 53.27,-9.05 Galway",lat,geonames,,2,2026-12-29
+fm,ie-rmzpp,"95400 53.80,-9.52 Westport 241E",lat,geonames,,1,2026-12-29
+fm,ie-rmzpp,"95400 53.80,-9.52 Westport 241E",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-rmzpp,"95500 54.12,-9.17 Ballina 241E",lat,geonames,,1,2026-12-29
+fm,ie-rmzpp,"95500 54.12,-9.17 Ballina 241E",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-rmzpp,"96100 53.85,-9.00 Kiltimagh 241E",freq_khz,ie-own-words,,1,2026-12-29
+fm,ie-rmzpp,"96100 53.85,-9.00 Kiltimagh 241E",lat,geonames,,2,2026-12-29
+fm,ie-rmzpp,"96100 53.85,-9.00 Kiltimagh 241E",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-rmzpp,"97100 53.93,-9.91 Achill 241E",lat,geonames,,1,2026-12-29
+fm,ie-rmzpp,"97100 53.93,-9.91 Achill 241E",pi,ie-rdnsaiirnet-radiodns,http://epg.aiir.net/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ie-sech1,96200 2418,pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-sech1,96600 2418,pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-sech1,"97000 51.98,-9.14 Mullaghanish 2418",erp_kw,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-sech1,"97000 51.98,-9.14 Mullaghanish 2418",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-sech1,"97000 51.98,-9.14 Mullaghanish 2418",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-sech1,"97000 51.98,-9.14 Mullaghanish 2418",pi,world-fm-receivers,,2,2026-12-29
+fm,ie-sech1,"97000 51.98,-9.14 Mullaghanish 2418",ps,world-fm-receivers,,2,2026-12-29
+fm,ie-sech1,"97000 51.98,-9.14 Mullaghanish 2418",site,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-sech1,"97200 52.21,-9.71 Knockmoyle 2418",erp_kw,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-sech1,"97200 52.21,-9.71 Knockmoyle 2418",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-sech1,"97200 52.21,-9.71 Knockmoyle 2418",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-sech1,"97200 52.21,-9.71 Knockmoyle 2418",pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-sech1,"97200 52.21,-9.71 Knockmoyle 2418",site,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-sech1,97600 2418,pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-sj2eq,"95600 52.27,-8.27 Mitchelstown",lat,geonames,,1,2026-12-29
+fm,ie-sj2eq,"95800 52.14,-8.28 Fermoy",lat,geonames,,1,2026-12-29
+fm,ie-sj2eq,"96000 51.81,-8.40 Carrigaline",lat,geonames,,1,2026-12-29
+fm,ie-sj2eq,"96200 51.62,-8.87 Clonakilty",lat,geonames,,1,2026-12-29
+fm,ie-sj2eq,"96200 51.91,-8.97 Macroom",lat,geonames,,1,2026-12-29
+fm,ie-sj2eq,"96400 51.68,-9.45 Bantry",lat,geonames,,1,2026-12-29
+fm,ie-sj2eq,"96400 51.90,-8.47 Cork 2084",lat,geonames,,1,2026-12-29
+fm,ie-sj2eq,"96400 51.90,-8.47 Cork 2084",pi,world-fm-receivers,,2,2026-12-29
+fm,ie-sj2eq,"96800 51.71,-8.53 Kinsale",lat,geonames,,1,2026-12-29
+fm,ie-sj2eq,"96800 51.95,-7.85 Youghal",lat,geonames,,1,2026-12-29
+fm,ie-svk6m,"100100 51.64,-9.90 Bere Island",lat,geonames,,2,2026-12-29
+fm,ie-tk78f,"104300 52.27,-9.70 Tralee",lat,geonames,,2,2026-12-29
+fm,ie-vfzcs,"106000 53.24,-6.24 Three Rock 2206",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-vfzcs,"106000 53.24,-6.24 Three Rock 2206",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-vfzcs,"106000 53.24,-6.24 Three Rock 2206",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-vfzcs,"106000 53.24,-6.24 Three Rock 2206",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-vfzcs,"106900 53.81,-7.72 Cairn Hill 2206",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-vfzcs,"106900 53.81,-7.72 Cairn Hill 2206",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-vfzcs,"106900 53.81,-7.72 Cairn Hill 2206",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-vfzcs,"106900 53.81,-7.72 Cairn Hill 2206",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-vfzcs,"107200 52.21,-9.71 Knockmoyle 2206",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-vfzcs,"107200 52.21,-9.71 Knockmoyle 2206",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-vfzcs,"107200 52.21,-9.71 Knockmoyle 2206",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-vfzcs,"107200 52.21,-9.71 Knockmoyle 2206",pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-vfzcs,"107200 52.21,-9.71 Knockmoyle 2206",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-vfzcs,"107200 52.62,-6.78 Mount Leinster 2206",freq_khz,ie-radiodns-names,,1,2026-12-29
+fm,ie-vfzcs,"107200 52.62,-6.78 Mount Leinster 2206",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-vfzcs,"107200 52.62,-6.78 Mount Leinster 2206",pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-vfzcs,"107400 51.98,-9.14 Mullaghanish 2206",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-vfzcs,"107400 51.98,-9.14 Mullaghanish 2206",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-vfzcs,"107400 51.98,-9.14 Mullaghanish 2206",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-vfzcs,"107400 51.98,-9.14 Mullaghanish 2206",pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-vfzcs,"107400 51.98,-9.14 Mullaghanish 2206",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-vfzcs,"107400 54.37,-8.37 Truskmore 2206",freq_khz,ie-radiodns-names,,1,2026-12-29
+fm,ie-vfzcs,"107400 54.37,-8.37 Truskmore 2206",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-vfzcs,"107400 54.37,-8.37 Truskmore 2206",pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-vfzcs,"107600 52.97,-8.72 Maghera 2206",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-vfzcs,"107600 52.97,-8.72 Maghera 2206",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-vfzcs,"107600 52.97,-8.72 Maghera 2206",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-vfzcs,"107600 52.97,-8.72 Maghera 2206",pi,ie-radiodns-names,,2,2026-12-29
+fm,ie-vfzcs,"107600 52.97,-8.72 Maghera 2206",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-vfzcs,"107900 54.08,-6.32 Clermont Carn 2206",erp_kw,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-vfzcs,"107900 54.08,-6.32 Clermont Carn 2206",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-vfzcs,"107900 54.08,-6.32 Clermont Carn 2206",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-vfzcs,"107900 54.08,-6.32 Clermont Carn 2206",site,ie-wikipedia-masts,,2,2026-12-29
+fm,ie-vxksr,"103800 53.24,-6.24 Three Rock",freq_khz,ie-cnam-stations,,1,2026-12-29
+fm,ie-vxksr,"103800 53.24,-6.24 Three Rock",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-w1qh5,"106400 53.24,-6.24 Three Rock",erp_kw,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-w1qh5,"106400 53.24,-6.24 Three Rock",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-w1qh5,"106400 53.24,-6.24 Three Rock",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-w1qh5,"106400 53.24,-6.24 Three Rock",site,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-w4rav,"95600 52.62,-6.78 Mount Leinster",erp_kw,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-w4rav,"95600 52.62,-6.78 Mount Leinster",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-w4rav,"95600 52.62,-6.78 Mount Leinster",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-w4rav,"95600 52.62,-6.78 Mount Leinster",site,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-wqjxn,"96400 53.36,-6.45 Lucan",lat,geonames,,2,2026-12-29
+fm,ie-xh50b,"102100 52.97,-8.72 Maghera",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-xh50b,"103100 53.81,-7.72 Cairn Hill",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-xh50b,"104400 54.37,-8.37 Truskmore",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-y8n15,"102200 53.24,-6.24 Three Rock",erp_kw,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-y8n15,"102200 53.24,-6.24 Three Rock",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-y8n15,"102200 53.24,-6.24 Three Rock",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-y8n15,"102200 53.24,-6.24 Three Rock",site,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-yebw4,"95200 54.08,-6.32 Clermont Carn 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"96700 53.24,-6.24 Three Rock 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"97800 51.79,-8.30 Crosshaven 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"97800 54.37,-8.37 Truskmore 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"97900 51.64,-10.00 Castletownbere 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"97900 52.26,-7.13 Waterford City 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"97900 52.34,-7.69 Clonmel 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"97900 55.22,-7.02 Moville 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98000 52.21,-9.71 Knockmoyle 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98000 53.29,-9.56 Casla 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98100 52.07,-7.73 Dungarvan 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98200 52.31,-8.31 Mitchelstown 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98300 51.67,-9.44 Bantry 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98300 52.14,-10.43 Mám Clasach 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98400 52.97,-8.72 Maghera 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98400 55.14,-8.18 Magheraroarty 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98500 54.19,-7.03 Monaghan (Lugad) 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98500 55.33,-7.29 Malin 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98600 51.70,-8.50 Kinsale 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98600 52.37,-7.27 Suir Valley 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98700 52.52,-9.61 Cnoc an Óir 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98700 53.18,-6.33 Kippure 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98700 53.18,-6.33 Kippure 2203",ps,world-fm-receivers,,2,2026-12-29
+fm,ie-yebw4,"98800 51.86,-8.52 Spur Hill 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98800 52.20,-10.37 Ballydavid 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98800 55.00,-7.40 Holywell Hill 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98900 53.42,-7.88 Athlone 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"98900 53.93,-9.37 Castlebar 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99000 52.15,-8.28 Fermoy 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99000 52.72,-8.69 Woodcock Hill 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99100 51.87,-10.33 Cahirciveen 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99100 53.15,-6.10 Greystones 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99100 53.51,-9.94 Clifden 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99200 52.62,-6.78 Mount Leinster 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99200 54.98,-8.51 Árainn Mhór 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99300 51.90,-8.47 Collins Barracks 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99300 52.99,-9.37 Lehinch 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99300 54.79,-7.75 Ballybofey 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99400 53.81,-7.72 Cairn Hill 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99400 55.23,-7.66 Fanad 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99500 53.96,-10.03 Achill 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yebw4,"99600 51.98,-9.14 Mullaghanish 2203",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-yv85a,"102900 52.94,-6.71 Baltinglass",lat,geonames,,3,2026-12-29
+fm,ie-yv85a,"102900 52.98,-6.05 Wicklow",lat,geonames,,3,2026-12-29
+fm,ie-yv85a,"104400 52.79,-6.15 Arklow",lat,geonames,,3,2026-12-29
+fm,ie-yv85a,"94900 52.85,-6.22 Avoca",lat,geonames,,3,2026-12-29
+fm,ie-yv85a,"96200 53.19,-6.08 Bray Head",lat,geonames,,3,2026-12-29
+fm,ie-yv85a,"99900 53.17,-6.53 Blessington",lat,geonames,,3,2026-12-29
+fm,ie-yz8jv,"93100 51.90,-8.47 Cork",lat,geonames,,2,2026-12-29
+fm,ie-z0n5d,"102700 54.08,-6.32 Clermont Carn 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"92600 51.79,-8.30 Crosshaven 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"92600 54.37,-8.37 Truskmore 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"92700 51.64,-10.00 Castletownbere 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"92700 52.26,-7.13 Waterford City 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"92700 52.34,-7.69 Clonmel 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"92700 55.22,-7.02 Moville 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"92800 52.21,-9.71 Knockmoyle 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"92800 53.29,-9.56 Casla 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"92900 52.07,-7.73 Dungarvan 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"92900 53.24,-6.24 Three Rock 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93000 52.31,-8.31 Mitchelstown 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93100 51.67,-9.44 Bantry 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93100 52.14,-10.43 Mám Clasach 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93200 52.97,-8.72 Maghera 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93200 55.14,-8.18 Magheraroarty 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93300 54.19,-7.03 Monaghan (Lugad) 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93300 55.33,-7.29 Malin 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93400 51.70,-8.50 Kinsale 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93400 52.37,-7.27 Suir Valley 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93500 52.20,-10.37 Ballydavid 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93500 53.18,-6.33 Kippure 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93600 51.86,-8.52 Spur Hill 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93600 52.52,-9.61 Cnoc an Óir 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93600 55.00,-7.40 Holywell Hill 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93700 53.42,-7.88 Athlone 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93700 53.93,-9.37 Castlebar 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93800 52.15,-8.28 Fermoy 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93800 52.72,-8.69 Woodcock Hill 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93900 51.87,-10.33 Cahirciveen 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93900 53.15,-6.10 Greystones 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"93900 53.51,-9.94 Clifden 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"94000 52.62,-6.78 Mount Leinster 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"94000 54.98,-8.51 Árainn Mhór 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"94100 51.90,-8.47 Collins Barracks 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"94100 52.99,-9.37 Lehinch 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"94100 54.79,-7.75 Ballybofey 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"94200 53.81,-7.72 Cairn Hill 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"94200 55.23,-7.66 Fanad 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"94300 53.96,-10.03 Achill 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z0n5d,"94400 51.98,-9.14 Mullaghanish 2204",freq_khz,ie-2rn-fm,,1,2026-12-29
+fm,ie-z93d6,"100300 53.24,-6.24 Three Rock",erp_kw,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-z93d6,"100300 53.24,-6.24 Three Rock",freq_khz,ie-wikipedia-masts,,1,2026-12-29
+fm,ie-z93d6,"100300 53.24,-6.24 Three Rock",lat,ie-comreg-rte,,3,2026-12-29
+fm,ie-z93d6,"100500 53.28,-6.44 Saggart Hill",lat,geonames,,2,2026-12-29
+fm,ie-z93d6,"95700 53.19,-6.08 Bray Head",lat,geonames,,2,2026-12-29

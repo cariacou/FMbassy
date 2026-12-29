@@ -86,7 +86,7 @@ def vrm(b, codes):
         if not n or not f or "INGETROKKEN" in part[:200]:
             print("be network row not read:", first[:60], f)
             continue
-        key = b.station(n, s, 3, seen)
+        key = b.station(n, s, 3, seen, key="nostalgie+" if n == "Nostalgie+" else None)  # not the Walloon Nostalgie
         row(key, {"630B"} if n == "TOPradio" else set(), f, s, seen, re.sub(r"\s*\b\d{4}\b.*", "", rest[0]).strip())
         count["rows"] += 1
     # local stations

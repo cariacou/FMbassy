@@ -20,6 +20,7 @@ or mirror of it. `replaced_by` names the sources that did, `missing` what nobody
 | BG | car-radio-logo-packs (names, PI, DAB) |
 | BI | rfi-africa-fm (names, FM) |
 | BJ | rfi-africa-fm (names, FM) |
+| CA | rogers-stations (names, FM, AM)<br>vista-stations (names, FM, AM): still missing here: the names of its stations that no other source gives |
 | CD | rfi-africa-fm (names, FM) |
 | CF | cf-radiondekeluka-org (FM)<br>rfi-africa-fm (names, FM) |
 | CG | rfi-africa-fm (names, FM) |
@@ -35,16 +36,16 @@ or mirror of it. `replaced_by` names the sources that did, `missing` what nobody
 | ES | cac-map (names, FM)<br>car-radio-logo-packs (names, PI, DAB) |
 | FR | arcom-rds (names, PI)<br>car-radio-logo-packs (names, PI, DAB)<br>fr-rds-station-db (names, PI, logos) |
 | GA | rfi-africa-fm (names, FM) |
-| GB | radioplayer (names, PI, DAB, logos) |
+| GB | ie-frequency-finder (names, FM): still missing here: most transmitters of the private stations<br>radioplayer (names, PI, DAB, logos) |
 | GM | rfi-africa-fm (names, FM) |
 | GN | rfi-africa-fm (names, FM) |
 | GQ | rfi-africa-fm (names, FM) |
 | GR | car-radio-logo-packs (names, PI, DAB) |
 | GW | rfi-africa-fm (names, FM) |
 | HR | car-radio-logo-packs (names, PI, DAB) |
-| IE | car-radio-logo-packs (names, PI, DAB) |
+| IE | car-radio-logo-packs (names, PI, DAB)<br>ie-bdxc (names, FM): still missing here: most transmitters of the private stations<br>ie-frequency-finder (names, FM): still missing here: most transmitters of the private stations |
 | IS | car-radio-logo-packs (names, PI, DAB) |
-| IT | car-radio-logo-packs (names, PI, DAB)<br>it-agcom (FM, DAB): still missing here: official sites and powers; most local stations<br>it-codicepirds (PI)<br>it-fluidstreamorg-radiodns (names, FM, DAB, PI, logos)<br>it-mitologyit-radiodns (names, FM, DAB, PI, logos): still missing here: its DAB service ids<br>it-rdfit-radiodns (names, FM, DAB, PI, logos): still missing here: its DAB service ids |
+| IT | car-radio-logo-packs (names, PI, DAB)<br>it-agcom (FM, DAB): still missing here: official sites and powers; most local stations<br>it-codicepirds (PI)<br>it-fluidstreamorg-radiodns (names, FM, DAB, PI, logos)<br>it-mitologyit-radiodns (names, FM, DAB, PI, logos): still missing here: its DAB service ids<br>it-monitor-radiotv (FM, PI): still missing here: sites of the RAI transmitters<br>it-rdfit-radiodns (names, FM, DAB, PI, logos): still missing here: its DAB service ids |
 | KM | rfi-africa-fm (names, FM) |
 | LR | rfi-africa-fm (names, FM) |
 | MC | mc-radio-monaco-com (FM) |
@@ -73,7 +74,7 @@ or mirror of it. `replaced_by` names the sources that did, `missing` what nobody
 | TG | rfi-africa-fm (names, FM) |
 | TH | th-nbtc (names, FM, AM): still missing here: call signs, sites and most stations |
 | TR | car-radio-logo-packs (names, PI, DAB) |
-| US | libpicodes (PI): still missing here: PI of translators<br>nrsc-pi (PI): still missing here: PI of translators |
+| US | audacy-stations (names, FM, AM): still missing here: the names of its stations that no other source gives<br>bicoastal-stations (names, FM, AM): still missing here: the names of its stations that no other source gives<br>connoisseur-stations (names, FM, AM): still missing here: the names of its stations that no other source gives<br>esne-stations (names, FM, AM): still missing here: the names of its stations that no other source gives<br>hope-media-stations (names): still missing here: the names of its stations that no other source gives<br>iheart-stations (names, FM, AM): still missing here: the names of its stations that no other source gives<br>libpicodes (PI): still missing here: PI of translators<br>nrsc-pi (PI): still missing here: PI of translators<br>saga-stations (names, FM, AM): still missing here: the names of its stations that no other source gives<br>seven-mountains-stations (names, FM, AM): still missing here: the names of its stations that no other source gives<br>sonlife-stations (names): still missing here: the names of its stations that no other source gives<br>townsquare-stations (names, FM, AM): still missing here: the names of its stations that no other source gives<br>univision-stations (names, FM, AM): still missing here: the names of its stations that no other source gives |
 | VC | vc-nbcsvg-com (FM) |
 | VN | vn-voh (names, FM) |
 | ZM | rfi-africa-fm (names, FM) |
@@ -100,6 +101,17 @@ Frequency on its own page. Ràdio 24 Andorra, <https://radio24andorra.com>
 - Used instead: Nothing for Andorra
 - What would change it: Consent of the station
 
+### audacy-stations
+
+Station pages. Audacy, <https://www.audacy.com>
+
+- Holds: names, FM, AM; about 230 stations; US
+- Terms: [you may not] Engage in unauthorized “spidering”, “scraping,” or harvesting Content, contact or other personal information, or Use any other unauthorized automated means to compile information (<https://audacyinc.com/terms-and-conditions>)
+- Checked: 2026-12-29
+- Used instead: The regulator's list and, where it has one, a second source
+- Still missing here: the names of its stations that no other source gives
+- What would change it: Consent of Audacy
+
 ### ba-wikipedia-list
 
 List of radio stations in Bosnia and Herzegovina. Wikipedia contributors, <https://en.wikipedia.org/wiki/List_of_radio_stations_in_Bosnia_and_Herzegovina>
@@ -109,6 +121,17 @@ List of radio stations in Bosnia and Herzegovina. Wikipedia contributors, <https
 - Checked: 2026-12-28
 - Used instead: The stations' own pages
 - What would change it: Another source for each frequency
+
+### bicoastal-stations
+
+Station list in the player. Bicoastal Media, <https://www.bicoastal.media/>
+
+- Holds: names, FM, AM; about 40 stations; US
+- Terms: ▪ Obtain or attempt to obtain any materials or information through any means not intentionally made available through this Bicoastal Media Website, including harvesting or otherwise collecting information about others such as email addresses. (<https://bicoastal.media/wp-content/uploads/sites/5/2026/08/Terms-of-Use-corrected.pdf>)
+- Checked: 2026-12-29
+- Used instead: The regulator's list and, where it has one, a second source
+- Still missing here: the names of its stations that no other source gives
+- What would change it: Consent of Bicoastal Media
 
 ### cac-map
 
@@ -152,6 +175,28 @@ RadioDNS service information of bnj.ch. bnj.ch, <https://bnj.ch/>
 - Still missing here: about 400 frequencies of Voice of China
 - What would change it: Permission of CNR
 
+### connoisseur-stations
+
+Station list. Connoisseur Media, <https://connoisseurmedia.com/brands/>
+
+- Holds: names, FM, AM; about 160 stations; US
+- Terms: Except for personal, non-commercial purposes, you may not, and you hereby agree that you will not, reproduce, download, license, publish, enter into a database, display, modify, create derivative works from, transmit, post, distribute or perform publicly by any means, method, or process now known or later developed, decompile, reverse engineer […] (<https://connoisseurmedia.com/terms-of-use/>)
+- Checked: 2026-12-29
+- Used instead: The regulator's list and, where it has one, a second source
+- Still missing here: the names of its stations that no other source gives
+- What would change it: Consent of Connoisseur Media
+
+### esne-stations
+
+Station list and pages. El Sembrador Ministries, <https://esneradio.com>
+
+- Holds: names, FM, AM; US
+- Terms: Additionally, you agree not to access, monitor or copy, or permit another person or entity to access, monitor or copy, any element of the ESNE Services using a robot, spider, scraper or other automated means or manual process without our express written permission. (<https://elsembradorministries.com/esne/privacy-policy/terms-of-use/>)
+- Checked: 2026-12-29
+- Used instead: The regulator's list and, where it has one, a second source
+- Still missing here: the names of its stations that no other source gives
+- What would change it: Consent of El Sembrador Ministries
+
 ### fmlist
 
 FMLIST and FMSCAN: worldwide transmitter lists. UKW/TV-Arbeitskreis e.V., <https://www.fmlist.org/>
@@ -161,6 +206,28 @@ FMLIST and FMSCAN: worldwide transmitter lists. UKW/TV-Arbeitskreis e.V., <https
 - Checked: 2026-12-28
 - Used instead: Regulators' lists, the broadcasters' own pages, public DNS answers. Pages that cite FMLIST are skipped too
 - What would change it: Written authorization of UKW/TV-Arbeitskreis e.V.
+
+### hope-media-stations
+
+Station lists of WayFM and KSBJ. Hope Media Group, <https://www.wayfm.com/stations>
+
+- Holds: names; US
+- Terms: You may not copy, reproduce, distribute, publish, enter into a database, display, perform, modify, create derivative works, transmit, or in any way use any HMG Materials, except as follows: a) you may make one machine readable copy and one print copy of occasional […] (<https://ksbj.org/terms-and-conditions>)
+- Checked: 2026-12-29
+- Used instead: The regulator's list and, where it has one, a second source
+- Still missing here: the names of its stations that no other source gives
+- What would change it: Consent of Hope Media Group
+
+### iheart-stations
+
+Station list and station pages. iHeartMedia, <https://www.iheartmedia.com/stations>
+
+- Holds: names, FM, AM; about 930 stations; US
+- Terms: [you may not …] (iv) to extract, scrape, harvest or collect any iHeart IP & Data for use in connection with AI Technology (<https://www.iheart.com/legal/terms/>)
+- Checked: 2026-12-29
+- Used instead: The regulator's list and, where it has one, a second source
+- Still missing here: the names of its stations that no other source gives
+- What would change it: Consent of iHeartMedia
 
 ### it-mitologyit-radiodns
 
@@ -172,6 +239,17 @@ RadioDNS service information of mitology.it. mitology.it, <https://mitology.it/>
 - Used instead: Public DNS answers and other lists (it-radiodns-names)
 - Still missing here: its DAB service ids
 - What would change it: The broadcaster allows other use
+
+### it-monitor-radiotv
+
+All RAI FM transmitters. monitor-radiotv.it, <https://www.monitor-radiotv.it/w/tutte-le-frequenze-radio-fm-rai1/>
+
+- Holds: FM, PI; IT
+- Terms: realizzato in collaborazione con FMLIST, database of worldwide FM radio
+- Checked: 2026-12-29
+- Used instead: AGCOM's register, saved by a person
+- Still missing here: sites of the RAI transmitters
+- What would change it: FMLIST's authorization
 
 ### it-rdfit-radiodns
 
@@ -287,6 +365,17 @@ Fréquences FM Afrique, August 2023. Radio France Internationale, <https://www.r
 - Used instead: Only the stations that the countries' own regulators and lists name
 - What would change it: Consent of France Médias Monde
 
+### saga-stations
+
+Station list. Saga Communications, <https://sagacommunications.com>
+
+- Holds: names, FM, AM; about 100 stations; US
+- Terms: You shall not: […] (e) reproduce or make copies of the Site, or any portion thereof (<https://sagacom.com/terms-of-use/>)
+- Checked: 2026-12-29
+- Used instead: The regulator's list and, where it has one, a second source
+- Still missing here: the names of its stations that no other source gives
+- What would change it: Consent of Saga Communications
+
 ### sc-sbc-sc
 
 Frequencies on its own page. Seychelles Broadcasting Corporation, <https://www.sbc.sc>
@@ -297,6 +386,50 @@ Frequencies on its own page. Seychelles Broadcasting Corporation, <https://www.s
 - Used instead: Nothing for the Seychelles
 - What would change it: Consent of SBC
 
+### seven-mountains-stations
+
+Station list. Seven Mountains Media, <https://7mountainsmedia.com/radio-stations/>
+
+- Holds: names, FM, AM; about 120 stations; US
+- Terms: Member agrees that they will not use any robot, spider, or other automatic device, or manual process to monitor or copy Provider web pages or the content contained therein without express prior written permission of the President of Provider. (<https://7mountainsmedia.com/terms-of-use/>)
+- Checked: 2026-12-29
+- Used instead: The regulator's list and, where it has one, a second source
+- Still missing here: the names of its stations that no other source gives
+- What would change it: Consent of Seven Mountains Media
+
+### sonlife-stations
+
+Station list. Jimmy Swaggart Ministries, <https://www.sonlifetv.com>
+
+- Holds: names; US
+- Terms: Except as expressly authorized by Jimmy Swaggart Ministries, you may not copy, distribute, sell, lease, perform, display, sublicense, modify or prepare derivative works of the Site or Site Content, in whole or in part. (<https://www.sonlifetv.com/tos>)
+- Checked: 2026-12-29
+- Used instead: The regulator's list and, where it has one, a second source
+- Still missing here: the names of its stations that no other source gives
+- What would change it: Consent of Jimmy Swaggart Ministries
+
+### townsquare-stations
+
+Station list. Townsquare Media, <https://www.townsquaremedia.com/local-media/brands>
+
+- Holds: names, FM, AM; about 320 stations; US
+- Terms: (h) Any automated use of the system, such as using scripts, is prohibited. (<https://www.townsquaremedia.com/terms>)
+- Checked: 2026-12-29
+- Used instead: The regulator's list and, where it has one, a second source
+- Still missing here: the names of its stations that no other source gives
+- What would change it: Consent of Townsquare Media
+
+### univision-stations
+
+Station pages. TelevisaUnivision, <https://www.univision.com/radio>
+
+- Holds: names, FM, AM; US
+- Terms: Copy, record, download (except as expressly permitted by any functionality of the Product that we make available to you), stream capture, scrape, reproduce, duplicate, archive, distribute, upload, publish, modify, translate, broadcast, perform, display, sell, or exhibit, transmit or retransmit the Content. (<https://www.univision.com/global/terms-of-use-en>)
+- Checked: 2026-12-29
+- Used instead: The regulator's list and, where it has one, a second source
+- Still missing here: the names of its stations that no other source gives
+- What would change it: Consent of TelevisaUnivision
+
 ### vc-nbcsvg-com
 
 Frequencies on its own page. NBC Radio St. Vincent and the Grenadines, <https://www.nbcsvg.com/faqs/>
@@ -306,6 +439,17 @@ Frequencies on its own page. NBC Radio St. Vincent and the Grenadines, <https://
 - Checked: 2026-12-28
 - Used instead: Other stations only
 - What would change it: Consent of NBC Radio
+
+### vista-stations
+
+Station list. Vista Radio, <https://vistaradio.ca/stations/>
+
+- Holds: names, FM, AM; about 67 stations; CA
+- Terms: You may not reproduce, duplicate, copy, translate, broadcast, publicly display, sell, transmit, retransmit, license, sub-license, publish or modify any of the Services or the Content without the prior written consent of the owner. (<https://vistaradio.ca/terms/>)
+- Checked: 2026-12-29
+- Used instead: The regulator's list and, where it has one, a second source
+- Still missing here: the names of its stations that no other source gives
+- What would change it: Consent of Vista Radio
 
 ### vn-voh
 
@@ -403,6 +547,28 @@ Lists of codes and file names in three collections of car radio logos. arco/PSA_
 - Used instead: The codes that RadioDNS, a regulator or a broadcaster confirms
 - What would change it: A licence and the origin of the codes
 
+### ie-bdxc
+
+Radio Stations in the Republic of Ireland. British DX Club, <https://bdxc.org.uk/ireland.pdf>
+
+- Holds: names, FM; IE
+- Terms: No licence in the document or on the club's pages; a whole list made by its members
+- Checked: 2026-12-29
+- Used instead: The regulator's licence for RTÉ, the stations' own pages, Wikipedia (ie-comreg-rte, ie-frequency-pages, ie-wikipedia-masts)
+- Still missing here: most transmitters of the private stations
+- What would change it: A licence of the club
+
+### ie-frequency-finder
+
+Irish Radio Frequency Finder. Frequency Finder, <http://frequencyfinder.org.uk/Irish_Radio.pdf>
+
+- Holds: names, FM; IE GB
+- Terms: No licence on the site; a hobby list drawn from many sources (<http://www.frequencyfinder.org.uk/>)
+- Checked: 2026-12-29
+- Used instead: The regulator's licence for RTÉ, the stations' own pages, Wikipedia (ie-comreg-rte, ie-frequency-pages, ie-wikipedia-masts)
+- Still missing here: most transmitters of the private stations
+- What would change it: A licence of its author
+
 ### libpicodes
 
 Roman-Port/LibPiCodes: PI table as program code. Roman-Port, <https://github.com/Roman-Port/LibPiCodes>
@@ -423,6 +589,16 @@ Logo collections for car radios and web receivers (AugmentedNacWave4, psa-nac-wa
 - Checked: 2026-12-28
 - Used instead: Logos from the stations' own sites
 - What would change it: A licence, which only the stations themselves can give
+
+### rogers-stations
+
+Station list. Rogers Sports & Media, <https://www.seekyoursounds.com>
+
+- Holds: names, FM, AM; about 52 stations; CA
+- Terms: The terms of use could not be read by a program (<https://www.rogers.com/terms-of-use>)
+- Checked: 2026-12-29
+- Used instead: Wikipedia with a second source
+- What would change it: A person reads the terms
 
 ## The site refuses programs or did not answer
 

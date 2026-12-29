@@ -1,6 +1,6 @@
 station,website,wikidata,genre,languages,owner,conf,src,src2,seen
-us-00p9n,,Q6331108,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-00p9n,https://961kissonline.iheart.com/,Q6331108,top-40,,,3,station-websites,en-wikipedia,2026-12-28
+us-00p9n,https://961kissonline.iheart.com/,Q6331108,top-40,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-00p9n,,Q6331108,,,,3,wikidata-ids,,2026-12-28
 us-02n66,,Q6338738,,,Nebraska Rural Radio Association,1,en-wikipedia,,2026-12-28
 us-02n66,https://ruralradio.com/ktic/,Q6338738,country,,,3,station-websites,en-wikipedia,2026-12-28
 us-06z3p,,Q16998692,country,,"CK Broadcasting, Inc.",1,en-wikipedia,,2026-12-28
@@ -97,19 +97,20 @@ us-75c8x,,Q6334259,talk,,Nebraska Rural Radio Association,1,en-wikipedia,,2026-1
 us-75c8x,https://ruralradio.com/kneb-am/,Q6334259,,,,3,station-websites,en-wikipedia,2026-12-28
 us-79rxe,https://kcro.com,Q6327275,religion,,,1,en-wikipedia,,2026-12-28
 us-79rxe,,Q6327275,,,,3,wikidata-ids,,2026-12-28
-us-7bpqr,http://example.com,Q19880684,,,Williams Life Radio,1,en-wikipedia,,2026-12-28
+us-7bpqr,,Q19880684,,,Williams Life Radio,1,en-wikipedia,,2026-12-28
 us-7bpqr,,Q19880684,,,,3,wikidata-ids,,2026-12-28
 us-7xby7,,Q6325636,classic-rock,,Custer County Broadcasting Co.,1,en-wikipedia,,2026-12-28
 us-7xby7,http://www.kbbn.com,Q6325636,,,,3,station-websites,en-wikipedia,2026-12-28
 us-81z90,http://www.bbnradio.org/,Q14704934,religion,,"Bible Broadcasting Network, Inc.",1,en-wikipedia,,2026-12-28
 us-81z90,,Q14704934,,,,3,wikidata-ids,,2026-12-28
 us-84bvv,,Q14704904,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-84bvv,https://kgor.iheart.com/,Q14704904,oldies,,,3,station-websites,en-wikipedia,2026-12-28
+us-84bvv,https://kgor.iheart.com/,,oldies,,,2,en-wikipedia,radio-browser,2026-12-28
+us-84bvv,,Q14704904,,,,3,wikidata-ids,,2026-12-28
 us-87kx4,,Q104862511,,,St. Ludgerus Catholic Church,1,en-wikipedia,,2026-12-28
 us-87kx4,http://www.creightonradio.com/,,varied,,,2,en-wikipedia,radio-browser,2026-12-28
 us-87kx4,,Q104862511,,,,3,wikidata-ids,,2026-12-28
-us-8dxx9,,Q6334881,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-8dxx9,https://997thelake.iheart.com/,Q6334881,oldies,,,3,station-websites,en-wikipedia,2026-12-28
+us-8dxx9,https://997thelake.iheart.com/,Q6334881,oldies,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-8dxx9,,Q6334881,,,,3,wikidata-ids,,2026-12-28
 us-8seh0,,Q6328482,top-40,,"Eagle Communications, Inc.",1,en-wikipedia,,2026-12-28
 us-8seh0,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
 us-8seh0,https://mix97one.com/,Q6328482,,,,3,station-websites,en-wikipedia,2026-12-28
@@ -129,14 +130,14 @@ us-a27t4,https://nebraskapublicmedia.org/en/,,,,,2,own-websites,listed-wikidata,
 us-a27t4,,Q6327039,,,,3,wikidata-ids,,2026-12-28
 us-a5r49,,Q6340271,public,,Heart City Radio Company,1,en-wikipedia,,2026-12-28
 us-a5r49,https://www.kvsh.com/,Q6340271,,,,3,station-websites,en-wikipedia,2026-12-28
-us-ae5d4,http://www.sunny1013.com/,Q6333213,soft-rock,,"KNZA, Inc.",1,en-wikipedia,,2026-12-28
+us-ae5d4,,Q6333213,soft-rock,,"KNZA, Inc.",1,en-wikipedia,,2026-12-28
 us-ae5d4,,Q6333213,,,,3,wikidata-ids,,2026-12-28
 us-aj08b,https://www.trinityarapahoe.org/home,Q85772754,religion,,,1,en-wikipedia,,2026-12-28
 us-aj08b,,Q85772754,,,,3,wikidata-ids,,2026-12-28
 us-akdy2,https://rivercountry.newschannelnebraska.com/b103-and-otoe-county-country,Q6334212,country,,,1,en-wikipedia,,2026-12-28
 us-akdy2,,Q6334212,,,,3,wikidata-ids,,2026-12-28
-us-an729,,Q14704902,,,iHeartMedia,1,en-wikipedia,,2026-12-28
-us-an729,https://wolfradio933.iheart.com/,Q14704902,country,,,3,station-websites,en-wikipedia,2026-12-28
+us-an729,https://wolfradio933.iheart.com/,Q14704902,country,,iHeartMedia,1,en-wikipedia,,2026-12-28
+us-an729,,Q14704902,,,,3,wikidata-ids,,2026-12-28
 us-aqd38,,Q6334257,country,,Nebraska Rural Radio Association,1,en-wikipedia,,2026-12-28
 us-aqd38,https://ruralradio.com/kneb-fm/,Q6334257,,,,3,station-websites,en-wikipedia,2026-12-28
 us-aw47j,https://platteriverradio.com/espn/,Q6330574,sport,,"Flood Communications Tri-Cities, L.L.C.",1,en-wikipedia,,2026-12-28
@@ -197,7 +198,8 @@ us-j1cvw,,Q6331629,,,,3,wikidata-ids,,2026-12-28
 us-j4b8y,,Q6336940,,,My Bridge Radio,1,en-wikipedia,,2026-12-28
 us-j4b8y,https://mybridgeradio.net/,Q6336940,religious-music,,,3,station-websites,en-wikipedia,2026-12-28
 us-jgqk3,,Q6328848,,,iHeartMedia,1,en-wikipedia,,2026-12-28
-us-jgqk3,https://kfab.iheart.com/,Q6328848,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-jgqk3,https://kfab.iheart.com/,,news,,,2,en-wikipedia,radio-browser,2026-12-28
+us-jgqk3,,Q6328848,,,,3,wikidata-ids,,2026-12-28
 us-jr80v,https://www.mycentralnebraska.com/stations/kz-100/,Q6342294,country,,Connoisseur Media,1,en-wikipedia,,2026-12-28
 us-jr80v,,Q6342294,,,,3,wikidata-ids,,2026-12-28
 us-js79h,,Q6335272,oldies,,,1,en-wikipedia,,2026-12-28
@@ -221,8 +223,8 @@ us-m4r31,https://nebraskapublicmedia.org/en/,,,,,2,own-websites,listed-wikidata,
 us-m4r31,,Q14704922,,,,3,wikidata-ids,,2026-12-28
 us-mnx06,,Q14704926,,,Nebraska Rural Radio Association,1,en-wikipedia,,2026-12-28
 us-mnx06,https://ruralradio.com/kuvr/,Q14704926,oldies,,,3,station-websites,en-wikipedia,2026-12-28
-us-mwfea,,Q14704918,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-mwfea,https://kmcx.iheart.com/,Q14704918,country,,,3,station-websites,en-wikipedia,2026-12-28
+us-mwfea,https://kmcx.iheart.com/,Q14704918,country,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-mwfea,,Q14704918,,,,3,wikidata-ids,,2026-12-28
 us-n0s05,,Q6334278,,,"Red Beacon Communications, LLC",1,en-wikipedia,,2026-12-28
 us-n0s05,https://northeast.newschannelnebraska.com/94rock,,classic-rock,,,2,en-wikipedia,radio-browser,2026-12-28
 us-n0s05,,Q6334278,,,,3,wikidata-ids,,2026-12-28
@@ -316,7 +318,8 @@ us-vsnw1,https://www.kslt.com/,Q6337897,religion,,,3,station-websites,en-wikiped
 us-wgjnk,,Q6338952,,,KNZA Inc.,1,en-wikipedia,,2026-12-28
 us-wgjnk,https://mscnews.net/our-stations/ktnc-101-7-fm-and-1230-am,Q6338952,oldies,,,3,station-websites,en-wikipedia,2026-12-28
 us-wkbea,,Q6334883,news,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-wkbea,https://930koga.iheart.com/,Q6334883,,,,3,station-websites,en-wikipedia,2026-12-28
+us-wkbea,https://930koga.iheart.com/,,,,,2,en-wikipedia,radio-browser,2026-12-28
+us-wkbea,,Q6334883,,,,3,wikidata-ids,,2026-12-28
 us-wqyjg,,Q6334842,,,"Armada Media - McCook, LLC",1,en-wikipedia,,2026-12-28
 us-wqyjg,,,news,,,2,en-wikipedia,radio-browser,2026-12-28
 us-wqyjg,https://www.huskeradio.com/,Q6334842,,,,3,station-websites,en-wikipedia,2026-12-28
@@ -324,8 +327,8 @@ us-wwbab,https://nebraskapublicmedia.org/en/listen/nebraska-public-media-omaha/,
 us-wwbab,,Q6335109,,,,3,wikidata-ids,,2026-12-28
 us-wybrr,,Q6330943,top-40,,Rosebud Sioux Tribe,1,en-wikipedia,,2026-12-28
 us-wybrr,https://www.kiniradio.org,Q6330943,,,,3,station-websites,en-wikipedia,2026-12-28
-us-x5h4g,,Q6337682,top-40,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-x5h4g,https://1071kissfm.iheart.com/,Q6337682,,,,3,station-websites,en-wikipedia,2026-12-28
+us-x5h4g,https://1071kissfm.iheart.com/,Q6337682,top-40,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-x5h4g,,Q6337682,,,,3,wikidata-ids,,2026-12-28
 us-x7gtr,https://ruralradio.com/kool,Q6325486,oldies,,Nebraska Rural Radio Association,1,en-wikipedia,,2026-12-28
 us-x7gtr,,Q6325486,,,,3,wikidata-ids,,2026-12-28
 us-xa8mp,,Q6331762,,,SummitMedia,1,en-wikipedia,,2026-12-28

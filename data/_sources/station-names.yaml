@@ -1,0 +1,11 @@
+id: station-names
+title: Names of stations, looked up one by one
+publisher: the stations
+url: https://github.com/cariacou/FMbassy/blob/main/data/_tables/name_decisions.csv
+kind: broadcaster
+licence: none-stated
+attribution: the stations' own pages (single facts)
+terms: A name each, read on the station's or its owner's own page; data/_tables/name_decisions.csv has the page of every one. No terms are stated for them as a whole
+redistribute: yes
+fetched: 2026-12-29
+obtained: hand

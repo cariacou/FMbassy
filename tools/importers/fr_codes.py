@@ -11,6 +11,8 @@ import fr_jorf
 from euwest_lib import Build, SI_TERMS, cached, cached_date, plain, si, si_url, source
 from euwest_codes import CODES
 
+import stationdb as db
+
 PAGES = {  # station: (cached page as text, publisher, address, source id)
     "Europe 1": ("europe1", "https://www.europe1.fr/frequences"), "RTL": ("rtl", "https://www.rtl.fr/frequences"), "RTL2": ("rtl2", "https://www.rtl2.fr/frequences"),
     "Fun Radio": ("funradio", "https://www.funradio.fr/frequences"), "Skyrock": ("skyrock", "https://www.skyrock.fm/frequences"),
@@ -62,8 +64,71 @@ def same(a, b):
     return a == b or min(len(a), len(b)) > 3 and (a in b or b in a)
 
 
+class France(Build):
+    """A station that was merged into another goes to that one, under any name the sources still use."""
+
+    def __init__(self):
+        super().__init__("fr", "fr")
+        stations = db.read("fr", "stations")
+        names = {s["id"]: s["name"] for s in stations if not s["until"]}
+        on_air = {plain(n) for n in names.values()}
+        self.merged = {plain(s["name"]): names[s["replaced_by"]] for s in stations if s["replaced_by"] in names and plain(s["name"]) not in on_air}
+
+    def station(self, name, *a, **kw):
+        return super().station(self.merged.get(plain(name), name), *a, **kw)
+
+
+FILES = [os.path.join(db.ROOT, "data", "fr", k + ".csv") for k in ("stations", "fm", "origins", "names")]
+
+
+def settle(before):
+    """After a run: what others have changed since stays. A transmitter that is the same but for the spelling of its town, or for a code or place the Journal officiel does not print,
+    keeps its row, with the new power; a name that differs only in capitals and accents stays as it was. [before]: the bytes of FILES."""
+    fm, stations, lines, names = (db.read("fr", k) for k in ("fm", "stations", "origins", "names"))
+    for path, was in zip(FILES, before):
+        with open(path, "wb") as f:
+            f.write(was)
+    same = lambda r: (r["station"], r["freq_khz"], db.plain_name(r["site"]))  # noqa: E731
+    old, new = collections.defaultdict(list), collections.defaultdict(list)
+    for r in db.read("fr", "fm"):
+        old[same(r)].append(r)
+    for r in fm:
+        new[same(r)].append(r)
+    placed = {k[:2] for k, rows in old.items() if k[2] and any(not r["until"] for r in rows)}
+    on_air = {k[:2] for k, rows in new.items() if any(not r["until"] for r in rows)}
+    told = collections.defaultdict(lambda: collections.defaultdict(list))
+    for o in lines:
+        if o["table"] == "fm":
+            told[o["station"], o["key"]][o["field"]].append((o["src"], o["conf"], o["seen"], o["url"]))
+    out = []
+    for k, rows in new.items():
+        was, on = [r for r in old[k] if not r["until"]], [r for r in rows if not r["until"]]
+        if on and was and all(any(all(not r[c] or not w[c] or r[c] == w[c] for c in ("pi", "ps")) for w in was) for r in on):
+            if len(was) == len(on) == 1 and on[0]["erp_kw"]:
+                was[0]["erp_kw"] = on[0]["erp_kw"]
+            out += old[k]
+        elif was and not on and k[1] and not k[2] and k[:2] in on_air:  # listed with its town now
+            out += old[k]
+        elif not old[k] and k[1] and not k[2] and k[:2] in placed:  # known with its town
+            continue
+        else:
+            out += [{**r, "origin": dict(told[k[0], db.origin_key("fm", r)])} for r in rows]
+    for k, rows in old.items():  # without its town, and dropped because the town is known: it stays
+        if k not in new and k[:2] in on_air:
+            out += rows
+    db.write("fr", "fm", out)
+    had = {s["id"]: s for s in db.read("fr", "stations")}
+    for s in stations:
+        w = had.get(s["id"])
+        if w and not s["until"] and db.plain_name(w["name"]) == db.plain_name(s["name"]):
+            s.update(name=w["name"], conf=max(s["conf"], w["conf"]), src=w["src"], seen=w["seen"])
+    db.write("fr", "stations", stations)
+    db.write("fr", "names", names)
+
+
 def main():
-    b, own = Build("fr", "fr"), {p: n[0] for p, n in CODES["fr"].items()}
+    before = [open(path, "rb").read() for path in FILES]
+    b, own = France(), {p: n[0] for p, n in CODES["fr"].items()}
     for dom, pub in {"radiovis.radio-screen.com": "Radio Screen, for its stations", "nostalgiefrance.nrjaudio.fm": "NRJ Group"}.items():
         path = cached("si", dom + ".xml")
         seen, url = cached_date(path), si_url(path)
@@ -103,12 +168,15 @@ def main():
         users[k[1]].add(k[0])
     for k, r in b._fm.items():
         r["shared"] = "1" if k[1] and len(users[k[1]]) > 1 else ""
+    country = db.read_flat(os.path.join(db.ROOT, "data", "fr", "country.yaml"))  # dab_lists.py writes about DAB
+    dab = {k: v for k, v in country.items() if k.startswith("dab_")}
     b.write({"code": "FR", "name": "France", "rds": "yes", "fm_low_khz": "87500", "fm_high_khz": "108000", "fm_step_khz": "100", "am_step_khz": "9", "fm_level": "most", "fm_as_of": seen,
-             "fm_basis": "RDS code tables and FM licences of the regulator as printed in the Journal officiel, licences of private stations since 2021 and those of Radio France, without withdrawn ones; frequency pages of six broadcasters; RadioDNS files",
-             "am_level": "none", "dab_level": "none", "dab_as_of": seen, "dab_basis": "Only the services in the two public RadioDNS files; the DAB licences in the Journal officiel give no service id",
+             "fm_basis": "RDS code tables and FM licences of the regulator as printed in the Journal officiel, licences of private stations since 2021 and those of Radio France, without withdrawn ones; frequency pages of six broadcasters; RadioDNS files; our own list of names by PI",
+             "am_level": "none", **dab,
              "notes": "Codes with a second digit 2 are national, 4 to F name a region. The local stations of ici share a few codes, so they need the frequency. "
                       "Local programmes of national brands are listed under the brand, without a code. Not here: the overseas departments and territories, temporary licences and their codes (F3xx). "
                       "Missing: most DAB service ids. The regulator's own spreadsheet needs its consent and was not used."})
+    settle(before)
 
 
 def brand(name):

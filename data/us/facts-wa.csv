@@ -1,6 +1,6 @@
 station,website,wikidata,genre,languages,owner,conf,src,src2,seen
-us-02mr7,,Q14713766,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-02mr7,https://hooptown1015.iheart.com/,Q14713766,hip-hop,,,3,station-websites,en-wikipedia,2026-12-28
+us-02mr7,https://hooptown1015.iheart.com/,Q14713766,hip-hop,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-02mr7,,Q14713766,,,,3,wikidata-ids,,2026-12-28
 us-07rws,,Q6341341,,,Morgan Murphy Media,1,en-wikipedia,,2026-12-28
 us-07rws,,,sport,,,2,en-wikipedia,radio-browser,2026-12-28
 us-07rws,https://700espn.com/,Q6341341,,,,3,station-websites,en-wikipedia,2026-12-28
@@ -8,8 +8,8 @@ us-09j0z,,Q6339122,talk,,,1,en-wikipedia,,2026-12-28
 us-09j0z,https://www.ktrw.com,Q6339122,,,,3,station-websites,en-wikipedia,2026-12-28
 us-0av0d,,Q14713728,rock,,Green River Foundation,1,en-wikipedia,,2026-12-28
 us-0av0d,http://www.kgrg1.com,Q14713728,,,,3,own-websites,,2026-12-28
-us-0fjq1,,Q6331597,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-0fjq1,https://957thejet.iheart.com/,Q6331597,oldies,,,3,station-websites,en-wikipedia,2026-12-28
+us-0fjq1,https://957thejet.iheart.com/,Q6331597,oldies,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-0fjq1,,Q6331597,,,,3,wikidata-ids,,2026-12-28
 us-0kddf,https://laestaciondelafamilia.org/,Q14713751,spanish-music,,Centro Familiar Cristiano,1,en-wikipedia,,2026-12-28
 us-0kddf,,Q14713751,,,,3,wikidata-ids,,2026-12-28
 us-0m0th,,Q6334678,,,,3,wikidata-ids,,2026-12-28
@@ -21,11 +21,10 @@ us-19mqz,https://1150kknw.com/,Q6332004,,,,3,station-websites,en-wikipedia,2026-
 us-1fkqy,https://kqes.net/,,,,,3,station-websites,radio-browser,2026-12-28
 us-1mw8x,https://laranchera1045kzjj.com/,Q118512168,spanish-music,,,1,en-wikipedia,,2026-12-28
 us-1mw8x,,Q118512168,,,,3,wikidata-ids,,2026-12-28
-us-1ncp9,,Q3812047,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-1ncp9,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-1ncp9,https://www.audacy.com/kisw,Q3812047,rock,,,3,station-websites,en-wikipedia,2026-12-28
-us-1rf11,,Q6335070,top-40,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-1rf11,https://kissfm1053.com,Q6335070,,,,3,station-websites,en-wikipedia,2026-12-28
+us-1ncp9,https://www.audacy.com/kisw,Q3812047,rock,en,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-1ncp9,,Q3812047,,,,3,wikidata-ids,,2026-12-28
+us-1rf11,https://kissfm1053.com,Q6335070,top-40,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-1rf11,,Q6335070,,,,3,wikidata-ids,,2026-12-28
 us-1t396,https://www.1490kwok.com/,Q6340774,sport,,Connoisseur Media,1,en-wikipedia,,2026-12-28
 us-1t396,,Q6340774,,,,3,wikidata-ids,,2026-12-28
 us-1twnm,,Q6340244,,,Multicultural Broadcasting,1,en-wikipedia,,2026-12-28
@@ -34,31 +33,32 @@ us-1wgcj,http://www.kxrwvancouver.org,Q29097741,varied,,Media Institute for Soci
 us-1wgcj,,Q29097741,,,,3,wikidata-ids,,2026-12-28
 us-1xytg,http://klck1400.com,Q14713734,talk,,,1,en-wikipedia,,2026-12-28
 us-1xytg,,Q14713734,,,,3,wikidata-ids,,2026-12-28
-us-1zs0z,,Q6327657,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-1zs0z,https://929thebull.com/,Q6327657,country,,,3,station-websites,en-wikipedia,2026-12-28
+us-1zs0z,https://929thebull.com/,Q6327657,country,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-1zs0z,,Q6327657,,,,3,wikidata-ids,,2026-12-28
 us-233x0,,Q42531112,news,,,1,en-wikipedia,,2026-12-28
 us-233x0,https://www.kvru.org/,Q42531112,,,,3,station-websites,en-wikipedia,2026-12-28
 us-27e6f,,Q6335469,,,"Spokane Public Radio, Inc.",1,en-wikipedia,,2026-12-28
 us-27e6f,https://www.spokanepublicradio.org,Q6335469,jazz,,,3,station-websites,en-wikipedia,2026-12-28
 us-2b64k,,Q60788523,,,"Radio Pacific, Inc.",1,en-wikipedia,,2026-12-28
 us-2b64k,https://www.myclallamcounty.com/z-104-9-on-air/,Q60788523,oldies,,,3,station-websites,en-wikipedia,2026-12-28
-us-2bzh4,,Q6325416,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-2bzh4,https://katsfm.com/,Q6325416,rock,,,3,station-websites,en-wikipedia,2026-12-28
+us-2bzh4,https://katsfm.com/,Q6325416,rock,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-2bzh4,,Q6325416,,,,3,wikidata-ids,,2026-12-28
 us-2nf1z,https://talk1067.com,Q6340735,talk,,Townsquare Media,1,en-wikipedia,,2026-12-28
 us-2nf1z,,Q6340735,,,,3,wikidata-ids,,2026-12-28
 us-2s7p9,,Q6338334,,,Skagit Valley College Board of Trustees,1,en-wikipedia,,2026-12-28
 us-2s7p9,https://www.ksvr.org,,spanish-music,,,2,en-wikipedia,radio-browser,2026-12-28
 us-2s7p9,,Q6338334,,,,3,wikidata-ids,,2026-12-28
 us-2vx8s,,Q14713733,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-2vx8s,https://989kkzx.iheart.com/,Q14713733,classic-rock,,,3,station-websites,en-wikipedia,2026-12-28
+us-2vx8s,https://989kkzx.iheart.com/,,classic-rock,,,2,en-wikipedia,radio-browser,2026-12-28
+us-2vx8s,,Q14713733,,,,3,wikidata-ids,,2026-12-28
 us-2zacp,,Q6341305,country,,"Ellensburg Radio Broadcasting, LLC",1,en-wikipedia,,2026-12-28
 us-2zacp,,Q6341305,,,,3,wikidata-ids,,2026-12-28
 us-313f4,,Q6326987,religion,,CRISTA Ministries,1,en-wikipedia,,2026-12-28
 us-313f4,https://www.spirit1053.com/,Q6326987,,,,3,station-websites,en-wikipedia,2026-12-28
 us-32jkm,,Q6324858,soft-rock,,Saga Communications,1,en-wikipedia,,2026-12-28
 us-32jkm,https://www.kafe.com,Q6324858,,,,3,station-websites,en-wikipedia,2026-12-28
-us-36edv,,Q6330139,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-36edv,https://seattle.binnews.com/,Q6330139,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-36edv,https://seattle.binnews.com/,Q6330139,news,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-36edv,,Q6330139,,,,3,wikidata-ids,,2026-12-28
 us-36sev,https://psd401.net/kghp-fm/,Q14713726,varied,,Peninsula School District,1,en-wikipedia,,2026-12-28
 us-36sev,,Q14713726,,,,3,wikidata-ids,,2026-12-28
 us-36vft,https://laradiodeaqui.com/,Q6342666,spanish-music,,,1,en-wikipedia,,2026-12-28
@@ -79,10 +79,10 @@ us-3srgv,https://www.outlaw.fm,Q25002063,country,,,3,station-websites,en-wikiped
 us-3y0dk,http://www.kjemjazz.org,Q16893501,,,Washington State University,1,en-wikipedia,,2026-12-28
 us-3y0dk,,,jazz,,,2,en-wikipedia,radio-browser,2026-12-28
 us-3y0dk,,Q16893501,,,,3,wikidata-ids,,2026-12-28
-us-3ze1y,https://www.klove.com/,Q6333120,,,,3,own-websites,,2026-12-28
-us-3zxbb,,Q6334221,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-3zxbb,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-3zxbb,https://www.audacy.com/1077theend,Q6334221,rock,,,3,station-websites,en-wikipedia,2026-12-28
+us-3ze1y,http://www.klove.com,,,,,1,listed-wikidata,,2026-12-28
+us-3ze1y,,Q6333120,,,,3,wikidata-ids,,2026-12-28
+us-3zxbb,https://www.audacy.com/1077theend,Q6334221,rock,en,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-3zxbb,,Q6334221,,,,3,wikidata-ids,,2026-12-28
 us-40g1y,,Q6332111,oldies,,Stephens Media Group,1,en-wikipedia,,2026-12-28
 us-40g1y,https://big957.com,Q6332111,,,,3,station-websites,en-wikipedia,2026-12-28
 us-40hdz,,Q6337330,soft-rock,,Hubbard Broadcasting,1,en-wikipedia,,2026-12-28
@@ -115,8 +115,8 @@ us-5w4nj,http://www.radioofhope.org,Q6336957,religion,,"Olympic Media, Inc.",1,e
 us-5w4nj,,Q6336957,,,,3,wikidata-ids,,2026-12-28
 us-5wass,,Q14713760,,,Multicultural Broadcasting,1,en-wikipedia,,2026-12-28
 us-5wass,https://kxpa.com/,Q14713760,varied,,,3,station-websites,en-wikipedia,2026-12-28
-us-5x52f,,Q6328893,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-5x52f,https://1059thebrew.iheart.com/,Q6328893,rock,,,3,station-websites,en-wikipedia,2026-12-28
+us-5x52f,https://1059thebrew.iheart.com/,Q6328893,rock,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-5x52f,,Q6328893,,,,3,wikidata-ids,,2026-12-28
 us-5yws4,https://www.greenriver.edu/students/get-involved/radio-stations.html,Q6329851,top-40,,Green River College,1,en-wikipedia,,2026-12-28
 us-5yws4,,Q6329851,,,,3,wikidata-ids,,2026-12-28
 us-60p38,https://www.kxsu.org/,,,,,3,station-websites,radio-browser,2026-12-28
@@ -152,8 +152,8 @@ us-73gt2,https://kzuu.org/,Q6342714,,,,3,station-websites,en-wikipedia,2026-12-2
 us-75gaa,,Q6325221,,,"J & J Broadcasting, Inc.",1,en-wikipedia,,2026-12-28
 us-75gaa,http://www.kapsradio.com,Q6325221,country,,,3,station-websites,en-wikipedia,2026-12-28
 us-77gr6,,Q6334690,,,,3,wikidata-ids,,2026-12-28
-us-7cgbq,,Q6331263,,,iHeartMedia,1,en-wikipedia,,2026-12-28
-us-7cgbq,https://alt961.iheart.com/,Q6331263,rock,,,3,station-websites,en-wikipedia,2026-12-28
+us-7cgbq,http://alt961.iheart.com,Q6331263,rock,,iHeartMedia,1,en-wikipedia,,2026-12-28
+us-7cgbq,,Q6331263,,,,3,wikidata-ids,,2026-12-28
 us-7hx22,https://www.kghifm.org/,,,,,3,own-websites,,2026-12-28
 us-7n144,,Q14713747,,,"Radio Palouse, Inc.",1,en-wikipedia,,2026-12-28
 us-7n144,https://pullmanradio.com/,,news,,,2,en-wikipedia,radio-browser,2026-12-28
@@ -162,7 +162,7 @@ us-7rnqg,https://www.kkrt.com,Q6340618,sport,,Connoisseur Media,1,en-wikipedia,,
 us-7rnqg,,Q6340618,,,,3,wikidata-ids,,2026-12-28
 us-7vagb,,Q6332903,,,Washington Interstate Broadcasting Company,1,en-wikipedia,,2026-12-28
 us-7vagb,https://www.klog.com,Q6332903,oldies,,,3,station-websites,en-wikipedia,2026-12-28
-us-7wjt0,https://www.mix993kdrm.com/,Q6326226,,,,1,en-wikipedia,,2026-12-28
+us-7wjt0,,Q6326226,,,,1,en-wikipedia,,2026-12-28
 us-7wjt0,,,country,,,2,en-wikipedia,radio-browser,2026-12-28
 us-7wjt0,,Q6326226,,,,3,wikidata-ids,,2026-12-28
 us-7zfcr,,Q6325475,,,Van Zandt Community Hall Association,1,en-wikipedia,,2026-12-28
@@ -170,12 +170,12 @@ us-7zfcr,https://www.kavz.org/,Q6325475,varied,,,3,station-websites,en-wikipedia
 us-84f27,,Q14713743,soft-rock,,,1,en-wikipedia,,2026-12-28
 us-84f27,https://www.kozi.com/,Q14713743,,,,3,station-websites,en-wikipedia,2026-12-28
 us-8bn0q,,Q6326157,,,,3,wikidata-ids,,2026-12-28
-us-8mr26,,Q6331314,,,iHeartMedia,1,en-wikipedia,,2026-12-28
-us-8mr26,https://jackseattle.iheart.com/,Q6331314,adult-hits,,,3,station-websites,en-wikipedia,2026-12-28
+us-8mr26,https://jackseattle.iheart.com/,Q6331314,adult-hits,,iHeartMedia,1,en-wikipedia,,2026-12-28
+us-8mr26,,Q6331314,,,,3,wikidata-ids,,2026-12-28
 us-8y4c4,https://www.kxro.com/,Q6341525,news,,Connoisseur Media,1,en-wikipedia,,2026-12-28
 us-8y4c4,,Q6341525,,,,3,wikidata-ids,,2026-12-28
-us-8zcj9,,Q6328779,religious-music,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
-us-8zcj9,https://www.klove.com/,Q6328779,,,,3,station-websites,en-wikipedia,2026-12-28
+us-8zcj9,http://www.klove.com,Q6328779,religious-music,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
+us-8zcj9,,Q6328779,,,,3,wikidata-ids,,2026-12-28
 us-8zne0,https://www.myinlandnorthwest.com,Q1518275,news,,,1,en-wikipedia,,2026-12-28
 us-8zne0,,Q1518275,,,,3,wikidata-ids,,2026-12-28
 us-91akg,,Q6339189,,,"Sacred Heart Radio, Inc.",1,en-wikipedia,,2026-12-28
@@ -184,18 +184,18 @@ us-98cge,,Q6329485,,,Stephens Media Group,1,en-wikipedia,,2026-12-28
 us-98cge,https://1035thegame.com/,Q6329485,sport,,,3,station-websites,en-wikipedia,2026-12-28
 us-9b5sy,,Q6335665,,,Pacific Public Media,1,en-wikipedia,,2026-12-28
 us-9b5sy,https://www.knkx.org,Q6335665,jazz,,,3,station-websites,en-wikipedia,2026-12-28
-us-9q947,,Q6331088,soft-rock,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-9q947,https://kiss981.iheart.com,Q6331088,,,,3,station-websites,en-wikipedia,2026-12-28
+us-9q947,https://kiss981.iheart.com,Q6331088,soft-rock,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-9q947,,Q6331088,,,,3,wikidata-ids,,2026-12-28
 us-9rpvv,,Q6328775,talk,,,1,en-wikipedia,,2026-12-28
 us-9rpvv,,Q6328775,,,,3,wikidata-ids,,2026-12-28
 us-9yjsj,http://kdyk.lazetaradio.com,Q6328195,spanish-music,,Centro Familiar Cristiano,1,en-wikipedia,,2026-12-28
 us-9yjsj,,Q6328195,,,,3,wikidata-ids,,2026-12-28
-us-acbch,,Q6335815,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-acbch,https://thequake1021.com,Q6335815,classic-rock,,,3,station-websites,en-wikipedia,2026-12-28
+us-acbch,https://thequake1021.com,Q6335815,classic-rock,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-acbch,,Q6335815,,,,3,wikidata-ids,,2026-12-28
 us-afn3b,,Q6335360,news,,,1,en-wikipedia,,2026-12-28
 us-afn3b,https://www.kozi.com/,Q6335360,,,,3,station-websites,en-wikipedia,2026-12-28
-us-ah4g4,,Q6333942,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-ah4g4,https://www.audacy.com/hot1037seattle,Q6333942,hip-hop,,,3,station-websites,en-wikipedia,2026-12-28
+us-ah4g4,https://www.audacy.com/hot1037seattle,Q6333942,hip-hop,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-ah4g4,,Q6333942,,,,3,wikidata-ids,,2026-12-28
 us-ahcrw,,Q6339897,religion,,Centro Familiar Cristiano,1,en-wikipedia,,2026-12-28
 us-ahcrw,,Q6339897,,,,3,wikidata-ids,,2026-12-28
 us-at7h1,,Q6324916,classical,,Gonzaga University,1,en-wikipedia,,2026-12-28
@@ -211,11 +211,11 @@ us-bh9aq,,Q14713759,country,,Stephens Media Group,1,en-wikipedia,,2026-12-28
 us-bh9aq,https://1041kxdd.com/,Q14713759,,,,3,station-websites,en-wikipedia,2026-12-28
 us-br2qb,https://www.live95.com,Q6331164,oldies,,"Premier Broadcasters, Incorporated",1,en-wikipedia,,2026-12-28
 us-br2qb,,Q6331164,,,,3,wikidata-ids,,2026-12-28
-us-bs3x7,,Q14713735,religious-music,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
-us-bs3x7,https://www.klove.com/,Q14713735,,,,3,station-websites,en-wikipedia,2026-12-28
+us-bs3x7,http://www.klove.com/,Q14713735,religious-music,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
+us-bs3x7,,Q14713735,,,,3,wikidata-ids,,2026-12-28
 us-bzhrx,,Q6330940,,,"Beethoven, a Nonprofit Corporation",1,en-wikipedia,,2026-12-28
 us-bzhrx,https://classicalking.org/,Q6330940,classical,,,3,station-websites,en-wikipedia,2026-12-28
-us-c115p,http://inlandnwbroadcasting.com/radio-products/kclx,Q6326947,country,,"Inland Northwest Broadcasting, LLC",1,en-wikipedia,,2026-12-28
+us-c115p,,Q6326947,country,,"Inland Northwest Broadcasting, LLC",1,en-wikipedia,,2026-12-28
 us-c115p,,Q6326947,,,,3,wikidata-ids,,2026-12-28
 us-c1yqe,https://worship247.com/,Q6331755,religious-music,,247 Media Broadcasting,1,en-wikipedia,,2026-12-28
 us-c1yqe,,Q6331755,,,,3,wikidata-ids,,2026-12-28
@@ -242,10 +242,10 @@ us-d2f1f,,Q6337362,,,,3,wikidata-ids,,2026-12-28
 us-d73n1,http://www.lanuevaradio.com/,Q1527542,spanish-music,,Connoisseur Media,1,en-wikipedia,,2026-12-28
 us-d73n1,,Q1527542,,,,3,wikidata-ids,,2026-12-28
 us-dcvmm,,Q6334692,,,,3,wikidata-ids,,2026-12-28
-us-de4zs,,Q6341883,religious-music,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
-us-de4zs,https://www.klove.com/,Q6341883,,,,3,station-websites,en-wikipedia,2026-12-28
-us-dg6q2,,Q6331145,oldies,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-dg6q2,https://mega993online.com,Q6331145,,,,3,station-websites,en-wikipedia,2026-12-28
+us-de4zs,http://www.klove.com,Q6341883,religious-music,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
+us-de4zs,,Q6341883,,,,3,wikidata-ids,,2026-12-28
+us-dg6q2,https://mega993online.com,Q6331145,oldies,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-dg6q2,,Q6331145,,,,3,wikidata-ids,,2026-12-28
 us-dg7w1,,Q6329887,nostalgia,,BJ & Skip's For The Music Foundation,1,en-wikipedia,,2026-12-28
 us-dg7w1,https://www.kbrd.org/,Q6329887,,,,3,station-websites,en-wikipedia,2026-12-28
 us-dgha9,,Q6339175,,,Bonneville International,1,en-wikipedia,,2026-12-28
@@ -283,8 +283,8 @@ us-f7fw9,http://www.radiopunjab.com/,Q6331820,talk,pa,New Media Broadcasting,1,e
 us-f7fw9,,Q6331820,,,,3,wikidata-ids,,2026-12-28
 us-f8k9c,,Q6339679,,,University of Washington,1,en-wikipedia,,2026-12-28
 us-f8k9c,https://www.kuow.org/,Q6339679,news,,,3,station-websites,en-wikipedia,2026-12-28
-us-fag6h,,Q6339462,,,iHeartMedia,1,en-wikipedia,,2026-12-28
-us-fag6h,https://933kjr.iheart.com/,Q6339462,sport,,,3,station-websites,en-wikipedia,2026-12-28
+us-fag6h,https://933kjr.iheart.com/,Q6339462,sport,,iHeartMedia,1,en-wikipedia,,2026-12-28
+us-fag6h,,Q6339462,,,,3,wikidata-ids,,2026-12-28
 us-fhdg9,,Q6341452,,,Pacific Beach Food Bank,1,en-wikipedia,,2026-12-28
 us-fhdg9,,,varied,,,2,en-wikipedia,radio-browser,2026-12-28
 us-fhdg9,https://www.kxpbradio.com/,Q6341452,,,,3,station-websites,en-wikipedia,2026-12-28
@@ -292,20 +292,20 @@ us-fj4a6,,Q6332519,religious-music,es,Iglesia Pentecostal Víspera del Fin,1,en-
 us-fj4a6,https://laestaciondelafamilia.org/,Q6332519,,,,3,station-websites,en-wikipedia,2026-12-28
 us-fppg7,,Q6333301,oldies,,,1,en-wikipedia,,2026-12-28
 us-fppg7,https://www.tracingthefjord.com/kmas,Q6333301,,,,3,station-websites,en-wikipedia,2026-12-28
-us-g07cj,,Q6328957,top-40,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-g07cj,https://kffm.com/,Q6328957,,,,3,station-websites,en-wikipedia,2026-12-28
+us-g07cj,https://kffm.com/,Q6328957,top-40,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-g07cj,,Q6328957,,,,3,wikidata-ids,,2026-12-28
 us-g1hgd,,Q6332852,soft-rock,,Ohana Media Group,1,en-wikipedia,,2026-12-28
 us-g1hgd,https://www.clammy997.com,Q6332852,,,,3,station-websites,en-wikipedia,2026-12-28
 us-g2x2c,,Q6332108,sport,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
 us-g2x2c,,Q6332108,,,,3,wikidata-ids,,2026-12-28
-us-g3ycb,,Q6328793,soft-rock,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-g3ycb,https://keyw.com/,Q6328793,,,,3,station-websites,en-wikipedia,2026-12-28
-us-g76n2,,Q14709024,adult-hits,es,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-g76n2,https://juan925fm.com/,Q14709024,,,,3,station-websites,en-wikipedia,2026-12-28
+us-g3ycb,https://keyw.com/,Q6328793,soft-rock,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-g3ycb,,Q6328793,,,,3,wikidata-ids,,2026-12-28
+us-g76n2,http://juan925fm.com,Q14709024,adult-hits,es,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-g76n2,,Q14709024,,,,3,wikidata-ids,,2026-12-28
 us-ga777,,Q6325690,varied,,Bellevue College,1,en-wikipedia,,2026-12-28
 us-ga777,https://www.kbcs.fm/,Q6325690,,,,3,station-websites,en-wikipedia,2026-12-28
-us-gbe1y,,Q14713745,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-gbe1y,https://kpq.com,Q14713745,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-gbe1y,https://kpq.com,Q14713745,news,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-gbe1y,,Q14713745,,,,3,wikidata-ids,,2026-12-28
 us-gh9d7,,Q6336493,oldies,,"Inland Northwest Broadcasting, LLC",1,en-wikipedia,,2026-12-28
 us-gh9d7,,Q6336493,,,,3,wikidata-ids,,2026-12-28
 us-gjr84,http://www.kix953.com,Q6341663,country,,Connoisseur Media,1,en-wikipedia,,2026-12-28
@@ -320,8 +320,8 @@ us-gs0dr,,Q6325178,religious-music,,Centro Familiar Cristiano,1,en-wikipedia,,20
 us-gs0dr,,,,es,,2,en-wikipedia,radio-browser,2026-12-28
 us-gs0dr,https://tufamiliafm.com,Q6325178,,,,3,station-websites,en-wikipedia,2026-12-28
 us-gvm0h,,Q6342548,,,iHeartMedia,1,en-wikipedia,,2026-12-28
-us-gvm0h,,,classic-rock,,,2,en-wikipedia,radio-browser,2026-12-28
-us-gvm0h,https://kzok.iheart.com/,Q6342548,,,,3,station-websites,en-wikipedia,2026-12-28
+us-gvm0h,http://kzok.iheart.com,,classic-rock,,,2,en-wikipedia,radio-browser,2026-12-28
+us-gvm0h,,Q6342548,,,,3,wikidata-ids,,2026-12-28
 us-gypqe,,Q6337000,talk,,New Age Media Ltd.,1,en-wikipedia,,2026-12-28
 us-gypqe,https://radioindia.ca/,Q6337000,,,,3,station-websites,en-wikipedia,2026-12-28
 us-h2wqr,,Q6328462,,,Bicoastal Media,1,en-wikipedia,,2026-12-28
@@ -333,8 +333,8 @@ us-h4zsq,,Q14687178,country,,"Inland Northwest Broadcasting, LLC",1,en-wikipedia
 us-h4zsq,,Q14687178,,,,3,wikidata-ids,,2026-12-28
 us-he70h,,Q6325960,,,Sacred Heart Radio,1,en-wikipedia,,2026-12-28
 us-he70h,https://sacredheartradio.org/,Q6325960,religion,,,3,station-websites,en-wikipedia,2026-12-28
-us-hg6b0,,Q6335169,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-hg6b0,https://1027kord.com/,Q6335169,country,,,3,station-websites,en-wikipedia,2026-12-28
+us-hg6b0,http://1027kord.com,Q6335169,country,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-hg6b0,,Q6335169,,,,3,wikidata-ids,,2026-12-28
 us-hty78,,Q1719335,,,Clover Park Technical College,1,en-wikipedia,,2026-12-28
 us-hty78,https://www.nwpb.org,Q1719335,public,,,3,station-websites,en-wikipedia,2026-12-28
 us-hv575,,Q6334677,,,,3,wikidata-ids,,2026-12-28
@@ -351,8 +351,8 @@ us-jj594,http://www.kasbfm.com/,Q6325301,public,,Bellevue School District #405,1
 us-jj594,,Q6325301,,,,3,wikidata-ids,,2026-12-28
 us-jjcpd,http://www.kwiq.com,Q6340616,country,,Connoisseur Media,1,en-wikipedia,,2026-12-28
 us-jjcpd,,Q6340616,,,,3,wikidata-ids,,2026-12-28
-us-jjr8r,,Q6331181,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-jjr8r,https://newstalkkit.com/,Q6331181,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-jjr8r,http://www.newstalkkit.com/,Q6331181,news,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-jjr8r,,Q6331181,,,,3,wikidata-ids,,2026-12-28
 us-jk1n2,,Q6328774,,,Stephens Media Group,1,en-wikipedia,,2026-12-28
 us-jk1n2,https://key101fm.com/,Q6328774,oldies,,,3,station-websites,en-wikipedia,2026-12-28
 us-jktnp,https://www.koolops.org,Q14713725,oldies,,Eastern Washington University,1,en-wikipedia,,2026-12-28
@@ -368,9 +368,8 @@ us-k9dqc,,Q22073391,,,,3,wikidata-ids,,2026-12-28
 us-kampj,,Q14713720,talk,,Multicultural Broadcasting,1,en-wikipedia,,2026-12-28
 us-kampj,https://kari55.com/,Q14713720,,,,3,station-websites,en-wikipedia,2026-12-28
 us-kehm6,,Q6340962,,,,3,wikidata-ids,,2026-12-28
-us-kfk6h,,Q14713738,soft-rock,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-kfk6h,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-kfk6h,https://www.audacy.com/emma941seattle,Q14713738,,,,3,station-websites,en-wikipedia,2026-12-28
+us-kfk6h,https://www.audacy.com/emma941seattle,Q14713738,soft-rock,en,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-kfk6h,,Q14713738,,,,3,wikidata-ids,,2026-12-28
 us-ks8kb,,Q6338378,,,,3,wikidata-ids,,2026-12-28
 us-kw04v,https://www.kxxo.com,Q6341675,spanish-music,es,"3 Cities, Inc.",1,en-wikipedia,,2026-12-28
 us-kw04v,,Q6341675,,,,3,wikidata-ids,,2026-12-28
@@ -408,8 +407,8 @@ us-n8g8d,http://www.radiohankook.com/,Q6338295,,,,3,station-websites,en-wikipedi
 us-nb0ea,,Q202306,,,,3,wikidata-ids,,2026-12-28
 us-ncw0z,,Q6339552,top-40,,Stephens Media Group,1,en-wikipedia,,2026-12-28
 us-ncw0z,https://power991fm.com/,Q6339552,,,,3,station-websites,en-wikipedia,2026-12-28
-us-njs2g,,Q6324695,soft-rock,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-njs2g,https://995theapple.com/,Q6324695,,,,3,station-websites,en-wikipedia,2026-12-28
+us-njs2g,http://995theapple.com,Q6324695,soft-rock,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-njs2g,,Q6324695,,,,3,wikidata-ids,,2026-12-28
 us-nktb5,,Q14713746,top-40,,Hubbard Broadcasting,1,en-wikipedia,,2026-12-28
 us-nktb5,https://www.movin925.com/,Q14713746,,,,3,station-websites,en-wikipedia,2026-12-28
 us-nvtzs,,Q6339531,,,Western Washington University,1,en-wikipedia,,2026-12-28
@@ -428,8 +427,8 @@ us-pef7n,,Q12027624,college,,Central Washington University,1,en-wikipedia,,2026-
 us-pef7n,https://www.881theburg.com/,Q12027624,,,,3,station-websites,en-wikipedia,2026-12-28
 us-pft9x,,Q6341351,,,Morgan Murphy Media,1,en-wikipedia,,2026-12-28
 us-pft9x,https://kxly920.com/,Q6341351,news,,,3,station-websites,en-wikipedia,2026-12-28
-us-pg1f0,,Q6342545,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-pg1f0,https://1340thehawk.com/,Q6342545,sport,,,3,station-websites,en-wikipedia,2026-12-28
+us-pg1f0,https://1340thehawk.com/,Q6342545,sport,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-pg1f0,,Q6342545,,,,3,wikidata-ids,,2026-12-28
 us-pjgff,https://laradiodeaqui.com/,Q6339585,spanish-music,,,1,en-wikipedia,,2026-12-28
 us-pjgff,,Q6339585,,,,3,wikidata-ids,,2026-12-28
 us-pvvnp,,Q6337645,news,,KSER Foundation,1,en-wikipedia,,2026-12-28
@@ -456,8 +455,8 @@ us-rbe7j,,Q14713769,,,Morgan Murphy Media,1,en-wikipedia,,2026-12-28
 us-rbe7j,,,top-40,,,2,en-wikipedia,radio-browser,2026-12-28
 us-rbe7j,https://929zzu.com,Q14713769,,,,3,station-websites,en-wikipedia,2026-12-28
 us-rbf5x,https://www.kgyfm.com/,Q39048491,,,,3,own-websites,,2026-12-28
-us-re3he,,Q6341538,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-re3he,https://97rockonline.com/,Q6341538,rock,,,3,station-websites,en-wikipedia,2026-12-28
+us-re3he,http://97rockonline.com/,Q6341538,rock,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-re3he,,Q6341538,,,,3,wikidata-ids,,2026-12-28
 us-rekc6,https://laradiodeaqui.com/,Q6332555,spanish-music,,,1,en-wikipedia,,2026-12-28
 us-rekc6,,Q6332555,,,,3,wikidata-ids,,2026-12-28
 us-rmqb8,https://www.gograysharbor.com/sunny/,Q14713729,soft-rock,,"Jodesha Broadcasting, Inc.",1,en-wikipedia,,2026-12-28
@@ -467,16 +466,16 @@ us-rqsaq,,,soft-rock,,,2,en-wikipedia,radio-browser,2026-12-28
 us-rqsaq,https://streamdb00web.securenetsystems.net/cirrusencore/TWILIGHT967,Q6325707,,,,3,station-websites,en-wikipedia,2026-12-28
 us-rs1f4,http://radiopunjab.com,Q14713768,,,,1,en-wikipedia,,2026-12-28
 us-rs1f4,,Q14713768,,,,3,wikidata-ids,,2026-12-28
-us-rsnx5,,Q6329148,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-rsnx5,https://1090thepatriot.iheart.com/,Q6329148,talk,,,3,station-websites,en-wikipedia,2026-12-28
+us-rsnx5,https://1090thepatriot.iheart.com/,Q6329148,talk,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-rsnx5,,Q6329148,,,,3,wikidata-ids,,2026-12-28
 us-rz4e0,http://www.familyradio.com/,,,,,1,listed-wikidata,,2026-12-28
 us-rz4e0,,Q14713730,,,,3,wikidata-ids,,2026-12-28
 us-s0d5b,http://laestaciondelafamilia.org,Q6328202,religion,,Centro Familiar Cristiano,1,en-wikipedia,,2026-12-28
 us-s0d5b,,Q6328202,,,,3,wikidata-ids,,2026-12-28
 us-s0rrd,https://laradiodeseattle.com,Q6327709,spanish-music,,Bustos Media,1,en-wikipedia,,2026-12-28
 us-s0rrd,,Q6327709,,,,3,wikidata-ids,,2026-12-28
-us-sfzxw,,Q6333158,,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
-us-sfzxw,https://www.klove.com/,Q6333158,,,,3,station-websites,en-wikipedia,2026-12-28
+us-sfzxw,http://klove.com,Q6333158,,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
+us-sfzxw,,Q6333158,,,,3,wikidata-ids,,2026-12-28
 us-sk583,,Q6325598,sport,,"Bicoastal Media Licenses IV, LLC",1,en-wikipedia,,2026-12-28
 us-sk583,https://kedoam.com,Q6325598,,,,3,station-websites,en-wikipedia,2026-12-28
 us-spg6z,,Q6341949,varied,,Confederated Tribes and Bands of the Yakama Nation,1,en-wikipedia,,2026-12-28
@@ -486,8 +485,8 @@ us-t0kn3,https://laradiodeaqui.com/,Q6333700,spanish-music,,,1,en-wikipedia,,202
 us-t0kn3,,Q6333700,,,,3,wikidata-ids,,2026-12-28
 us-t1b32,,Q6335045,,,Lotus Communications,1,en-wikipedia,,2026-12-28
 us-t1b32,https://www.nwnewsradio.com/,Q6335045,news,,,3,station-websites,en-wikipedia,2026-12-28
-us-t1sp5,,Q6331613,,,iHeartMedia,1,en-wikipedia,,2026-12-28
-us-t1sp5,https://950kjr.iheart.com/,Q6331613,sport,,,3,station-websites,en-wikipedia,2026-12-28
+us-t1sp5,https://950kjr.iheart.com/,Q6331613,sport,,iHeartMedia,1,en-wikipedia,,2026-12-28
+us-t1sp5,,Q6331613,,,,3,wikidata-ids,,2026-12-28
 us-t4v8y,,Q6342731,,,Iglesia Pentecostal Vispera del Fin,1,en-wikipedia,,2026-12-28
 us-t4v8y,,Q6342731,,,,3,wikidata-ids,,2026-12-28
 us-t57cb,,Q6334688,,,,3,wikidata-ids,,2026-12-28
@@ -523,9 +522,8 @@ us-w4tds,,Q6335047,,,Lotus Communications,1,en-wikipedia,,2026-12-28
 us-w4tds,https://www.nwnewsradio.com/,Q6335047,news,,,3,station-websites,en-wikipedia,2026-12-28
 us-wewbn,,Q60749230,religion,,Divine Mercy Broadcasting,1,en-wikipedia,,2026-12-28
 us-wewbn,,Q60749230,,,,3,wikidata-ids,,2026-12-28
-us-wmeb2,,Q6332186,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-wmeb2,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-wmeb2,https://www.audacy.com/seattlewolf,Q6332186,country,,,3,station-websites,en-wikipedia,2026-12-28
+us-wmeb2,https://www.audacy.com/seattlewolf,Q6332186,country,en,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-wmeb2,,Q6332186,,,,3,wikidata-ids,,2026-12-28
 us-wr9jz,,Q6342168,,,,1,en-wikipedia,,2026-12-28
 us-wr9jz,https://gorgecountry.com/,Q6342168,country,,,3,station-websites,en-wikipedia,2026-12-28
 us-wsp4q,https://kloi.org/,Q6332907,,,,3,own-websites,,2026-12-28
@@ -545,13 +543,13 @@ us-x9cys,,Q6336574,,,,3,wikidata-ids,,2026-12-28
 us-xav3e,,Q6324935,,,,3,wikidata-ids,,2026-12-28
 us-xmnwr,https://www.myinlandnorthwest.com,Q6337488,news,,"HBG-Spokane II, LLC",1,en-wikipedia,,2026-12-28
 us-xmnwr,,Q6337488,,,,3,wikidata-ids,,2026-12-28
-us-xr0ha,,Q6340968,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-xr0ha,https://talk1067.com/,Q6340968,talk,,,3,station-websites,en-wikipedia,2026-12-28
+us-xr0ha,https://talk1067.com/,Q6340968,talk,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-xr0ha,,Q6340968,,,,3,wikidata-ids,,2026-12-28
 us-xs0t8,http://kups.fm,Q14713753,,,University of Puget Sound,1,en-wikipedia,,2026-12-28
 us-xs0t8,,,public,,,2,en-wikipedia,radio-browser,2026-12-28
 us-xs0t8,,Q14713753,,,,3,wikidata-ids,,2026-12-28
-us-xv0xx,,Q6325948,top-40,,iHeartMedia,1,en-wikipedia,,2026-12-28
-us-xv0xx,https://hits1061seattle.iheart.com/,Q6325948,,,,3,station-websites,en-wikipedia,2026-12-28
+us-xv0xx,https://hits1061seattle.iheart.com/,Q6325948,top-40,,iHeartMedia,1,en-wikipedia,,2026-12-28
+us-xv0xx,,Q6325948,,,,3,wikidata-ids,,2026-12-28
 us-xz9fp,,Q14713754,religion,,Wenatchee Youth Radio,1,en-wikipedia,,2026-12-28
 us-xz9fp,https://fearless963.com/,Q14713754,,,,3,station-websites,en-wikipedia,2026-12-28
 us-y11hd,,Q14713739,,,"North Cascades Broadcasting, Inc.",1,en-wikipedia,,2026-12-28
@@ -569,34 +567,33 @@ us-yc5y8,,Q6331069,,,Bonneville International,1,en-wikipedia,,2026-12-28
 us-yc5y8,https://mynorthwest.com/kiro-radio,Q6331069,news,,,3,station-websites,en-wikipedia,2026-12-28
 us-yk1pn,,Q6335723,,,"Blue Sky Broadcasting, Inc.",1,en-wikipedia,,2026-12-28
 us-yk1pn,https://www.kpndradio.com/,Q6335723,rock,,,3,station-websites,en-wikipedia,2026-12-28
-us-yqgk9,https://pullmanradio.com,Q6330375,country,,Radio Palouse,1,en-wikipedia,,2026-12-28
-us-yqgk9,,Q6330375,,,,3,wikidata-ids,,2026-12-28
 us-yx1yb,,Q6336302,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-yx1yb,https://590kqnt.iheart.com/,Q6336302,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-yx1yb,http://590kqnt.iheart.com,,news,,,2,en-wikipedia,radio-browser,2026-12-28
+us-yx1yb,,Q6336302,,,,3,wikidata-ids,,2026-12-28
 us-yysrk,,Q6331599,,,Stephens Media Group,1,en-wikipedia,,2026-12-28
 us-yysrk,,,rock,,,2,en-wikipedia,radio-browser,2026-12-28
 us-yysrk,https://941thebear.com/,Q6331599,,,,3,station-websites,en-wikipedia,2026-12-28
-us-z1bje,,Q6334521,,,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
-us-z1bje,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-z1bje,https://www.audacy.com/947,Q6334521,rock,,,3,station-websites,en-wikipedia,2026-12-28
+us-z1bje,https://www.audacy.com/947,Q6334521,rock,en,"Audacy, Inc.",1,en-wikipedia,,2026-12-28
+us-z1bje,,Q6334521,,,,3,wikidata-ids,,2026-12-28
 us-z2wyx,,Q6328354,,,"Bicoastal Media, LLC",1,en-wikipedia,,2026-12-28
 us-z2wyx,https://kbamcountry.com,Q6328354,country,,,3,station-websites,en-wikipedia,2026-12-28
 us-z4gn6,,Q6337096,,,Stephens Media Group,1,en-wikipedia,,2026-12-28
 us-z4gn6,http://thehawkyakima.com/,Q6337096,classic-rock,,,3,station-websites,en-wikipedia,2026-12-28
 us-z85ym,http://www.ksvu.org,Q6338337,varied,,Skagit Valley College Board of Trustees,1,en-wikipedia,,2026-12-28
 us-z85ym,,Q6338337,,,,3,wikidata-ids,,2026-12-28
-us-zb5xr,,Q6335073,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-zb5xr,https://610kona.com,Q6335073,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-zb5xr,https://610kona.com,Q6335073,,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-zb5xr,,,news,,,2,en-wikipedia,radio-browser,2026-12-28
+us-zb5xr,,Q6335073,,,,3,wikidata-ids,,2026-12-28
 us-zecr1,,Q6336436,,,,3,wikidata-ids,,2026-12-28
 us-zesqx,http://kznw.lazetaradio.com,Q25001540,spanish-music,,Bustos Media,1,en-wikipedia,,2026-12-28
 us-zesqx,,Q25001540,,,,3,wikidata-ids,,2026-12-28
 us-zg1m1,https://www.ktbi.com/,,,,,3,own-websites,,2026-12-28
-us-zhf9a,,Q6342038,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-zhf9a,https://kissin977.com,Q6342038,country,,,3,station-websites,en-wikipedia,2026-12-28
+us-zhf9a,https://kissin977.com,Q6342038,country,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-zhf9a,,Q6342038,,,,3,wikidata-ids,,2026-12-28
 us-zq9q1,,Q14713718,,,Stephens Media Group,1,en-wikipedia,,2026-12-28
 us-zq9q1,https://1061thebridge.com,Q14713718,religious-music,,,3,station-websites,en-wikipedia,2026-12-28
 us-zqmz5,https://www.kghifm.org/,,,,,3,own-websites,,2026-12-28
-us-zqyb5,,Q6329036,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-zqyb5,https://newstalk870.am/,Q6329036,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-zqyb5,https://newstalk870.am/,Q6329036,news,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-zqyb5,,Q6329036,,,,3,wikidata-ids,,2026-12-28
 us-zxnbq,,Q6327463,country,,North Country Broadcasting,1,en-wikipedia,,2026-12-28
 us-zxnbq,,Q6327463,,,,3,wikidata-ids,,2026-12-28

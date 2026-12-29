@@ -119,6 +119,31 @@ def distance_km(a, b):
     return 2 * 6371 * math.asin(min(1, math.sqrt(h)))
 
 
+def beside_unproven(bearers, unproven, kin):
+    """Shortens `reach_km` of FM transmitters where a row that is not in the pack ([unproven]: one weak source has it, or this edition may not carry it) names another
+    station on the frequency: an answer by place is then given only where the listed transmitter is clearly the nearer one. A row in the very same town counts less than
+    one of a higher confidence. [kin]: station -> what makes two of them the same (its network, else its name)."""
+    by_khz = collections.defaultdict(list)
+    for o in unproven:
+        by_khz[o["freq_khz"]].append(o)
+    cut = 0
+    for b in bearers:
+        if b["system"] != "fm" or b["until"] or b["lat"] is None or not b["freq_khz"]:
+            continue
+        for khz in (b["freq_khz"] - 50, b["freq_khz"], b["freq_khz"] + 50):
+            for o in by_khz.get(khz, ()):
+                if abs(o["lat"] - b["lat"]) > 5 or o["station"] == b["station"] or kin(o["station"]) & kin(b["station"]):
+                    continue
+                km = distance_km(b, o)
+                if km <= 3 and o["conf"] < b["conf"]:
+                    continue
+                reach = max(1, int(km / (4 if b["site_kind"] == "town" else 3)))
+                if reach < b["reach_km"]:
+                    b["reach_km"] = reach
+                    cut += 1
+    return cut
+
+
 def key_of(b):
     """The lookup key a bearer is found by (docs/CONTRACT.md, Keys)."""
     if b["system"] == "dab":
@@ -153,8 +178,9 @@ def classify(bearers):
         else:
             cls = {}
             for b in rows:
-                near = [o for o in rows if o["station"] != b["station"]
-                        and (key[0] == "freq" or b["freq_khz"] is None or o["freq_khz"] is None or abs(o["freq_khz"] - b["freq_khz"]) <= 50)]
+                # A row without a frequency gives way to one with (docs/CONTRACT.md, Lookup): only its like can be taken for it.
+                near = [o for o in rows if o["station"] != b["station"] and (key[0] == "freq" or (b["freq_khz"] is None) == (o["freq_khz"] is None)
+                                                                             and (b["freq_khz"] is None or abs(o["freq_khz"] - b["freq_khz"]) <= 50))]
                 if b["shared"] and near:
                     cls[id(b)] = "ambiguous"
                 elif not near:
@@ -180,14 +206,18 @@ def number(text):
 CALL = re.compile(r"[KWCXV][A-Z0-9]{2,6}(-(FM|AM|LP|HD\d|FM\d+))*")
 
 
-LICENCE_NAME = re.compile(r"(RTRFM|ECRD|FM|OM) \d{4,6}")  # Brazil: kind of licence and its number
+# What a register writes for a name: Brazil the kind of licence and its number, Spain "the town council's station of ...".
+LICENCE_NAME = re.compile(r"(RTRFM|ECRD|FM|OM) \d{4,6}|Emiss?ora municipal d(e |els? |')\S.*")
+
+
+CHECKED_NAMES = "station-names"  # a person or program looked this brand up because the listed name is wrong or old: it takes the place of any name
 
 
 def add_facts(stations, facts, names, country, calls={}):
     """Lays names.csv and facts.csv over the stations, the surest row first: a brand takes the place of a call sign, and a brand of
-    confidence 3 that of a name which is only the licence holder's; never of another name;
+    confidence 3 that of a name which is only the licence holder's; of another name only one of CHECKED_NAMES;
     other fields fill what is empty. The call sign stays in `callsign`; `aka` is every other name but the short ones, call signs first.
-    A name equal to `callsign` is a call sign or a licence number, no brand; [calls]: station -> the call signs of its transmitters."""
+    A name equal to `callsign` is a call sign or what a licence says, no brand; [calls]: station -> the call signs of its transmitters."""
     if country in AMERICAS:
         for s in stations.values():
             if CALL.fullmatch(s["name"]):
@@ -208,8 +238,8 @@ def add_facts(stations, facts, names, country, calls={}):
     for i, s in stations.items():
         s.update(short="", aka="")
         rows = also.get(i, ())
-        brand = next((r for r in rows if r["kind"] == "brand"), None)
-        if brand and (s["name"] == s.get("callsign", "") or brand["conf"] == "3" and s["name"] == s["owner"]):
+        brand = next((r for r in rows if r["kind"] == "brand" and r["src"] == CHECKED_NAMES), None) or next((r for r in rows if r["kind"] == "brand"), None)
+        if brand and (s["name"] == s.get("callsign", "") or brand["conf"] == "3" and s["name"] == s["owner"] or brand["src"] == CHECKED_NAMES):
             s.update(name=brand["name"], lang=brand["lang"] or "en")
             s.setdefault("facts", set()).update(x for x in (brand["src"], brand["src2"]) if x)
         s["short"] = next((r["name"] for r in rows if r["kind"] == "short"), "")
@@ -293,7 +323,7 @@ def load(ccs, systems, min_conf, today, without=()):
             result.append(r)
         return result
     d = {k: [] for k in ("country", "station", "name", "link", "bearer", "region", "ensemble", "ensemble_site", "origin")}
-    origins = {}
+    origins, unproven, kin = {}, [], {}
     for cc in ccs:
         code = cc.upper()
         path = os.path.join(db.ROOT, "data", cc, "country.yaml")
@@ -341,9 +371,16 @@ def load(ccs, systems, min_conf, today, without=()):
             if system == "fm" and c.get("fm_total") and here:       # a published total: the level follows from what is in this pack
                 mine = [b for b in bearers if b["system"] == "fm" and not b["until"] and b["station"] in keep]
                 have = sum(1 for b in mine if b["freq_khz"]) if c["fm_total_unit"] == "transmitters" else len({b["station"] for b in mine})
-                c["fm_level"] = db.level_of(have * 100 / int(c["fm_total"]), level)
+                c["fm_level"] = db.level_of(have * 100 / int(c["fm_total"]), level, db.whole_total(c))
             elif level not in (None, "none", "n/a") and here < rows:
                 c[system + "_level"] = "none" if not here else level if level not in ("complete", "most") else "most" if here >= 0.8 * rows else "major"
+        if "fm" in systems:
+            told, listed = {b["row"] for b in bearers if b["station"] in keep}, db.read_flat(path)["fm_level"]
+            unproven += [dict(station=r["station"], freq_khz=int(r["freq_khz"]), lat=float(r["lat"]), lon=float(r["lon"]), conf=int(r["conf"])) for r in db.read(cc, "fm")
+                         if r["freq_khz"] and r["lat"] and not r["until"] and ("fm", r["station"], db.origin_key("fm", r)) not in told
+                         and (r["conf"] != "1" or listed != "complete")]  # against a whole official list a weak source says nothing
+            for s in db.read(cc, "stations"):
+                kin[s["id"]] = {s["network"] or s["id"], db.plain_name(s["name"])}
         d["name"] += [r for r in read(cc, "names") if r["station"] in keep and sure(r) >= min_conf]
         d["link"] += [r for r in read(cc, "links") if r["station"] in keep and not r["dead"]]
         d["region"] += [dict(r, country=code) for r in read(cc, "regions")]
@@ -351,6 +388,7 @@ def load(ccs, systems, min_conf, today, without=()):
         d["ensemble_site"] += [dict(r, country=code) for r in read(cc, "dabtx") if not r["until"]]
     d["bearer"].sort(key=lambda b: (b["system"], b["country"], b["freq_khz"] or 0, b["code"] or "", b["scope"] or "", b["station"], b["facility"] or "",
                                     b["lat"] or 0, b["lon"] or 0, b["site"] or ""))
+    beside_unproven(d["bearer"], unproven, lambda i: kin.get(i, {i}))
     heard_in(d["bearer"], d["region"])
     classify(d["bearer"])
     for n, b in enumerate(d["bearer"], 1):

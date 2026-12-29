@@ -1,11 +1,11 @@
 station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
 us-d65w8,,,,88100,WQWA-LP,197179,US-WI,Columbus,tx,43.37,-89.05,0.1,,,,3,us-fcc-lms,2026-12-28
-us-cnvxc,,,,88100,WHID,4215,US-WI,Green Bay,tx,44.41,-88.00,1.85,,,,3,us-fcc-lms,2026-12-28
+us-cnvxc,,,,88100,WHID,4215,US-WI,Green Bay,tx,44.36,-87.99,17,,,,3,us-fcc-lms,2026-12-28
 us-n424d,,,,88100,WJTY,32365,US-WI,Lancaster,tx,42.95,-90.43,49,,,,3,us-fcc-lms,2026-12-28
-us-8nzv7,,,,88100,WHJL,176585,US-WI,Merrill,tx,45.35,-89.65,3,,,,3,us-fcc-lms,2026-12-28
+us-8nzv7,,,,88100,WHJL,176585,US-WI,Merrill,tx,45.35,-89.65,63,,,,3,us-fcc-lms,2026-12-28
 us-m9vs5,,,,88100,WMWK,21010,US-WI,Milwaukee,tx,43.10,-87.90,4.6,,,,3,us-fcc-lms,2026-12-28
 us-59990,,,,88100,WWEN,88658,US-WI,Wentworth,tx,46.54,-92.07,1.8,,,,3,us-fcc-lms,2026-12-28
-us-xq7r5,,,,88300,WHWC,63078,US-WI,Menomonie,tx,45.05,-91.86,7.6,,,,3,us-fcc-lms,2026-12-28
+us-xq7r5,,,,88300,WHWC,63078,US-WI,Menomonie,tx,45.05,-91.86,71,,,,3,us-fcc-lms,2026-12-28
 us-7fyn6,,,,88500,W203CC,49771,US-WI,Ashland,tx,46.59,-90.84,0.038,,,,3,us-fcc-lms,2026-12-28
 us-68ph8,,,,88500,WGNV,19877,US-WI,Milladore,tx,44.64,-89.85,100,,,,3,us-fcc-lms,2026-12-28
 us-73y2z,,,,88500,W203AV,89736,US-WI,North Fond Du Lac,tx,43.83,-88.49,0.08,,,,3,us-fcc-lms,2026-12-28
@@ -43,7 +43,7 @@ us-6mgwx,,,,89900,WVFL,91710,US-WI,Fond Du Lac,tx,43.80,-88.34,1,,,,3,us-fcc-lms
 us-tka40,,,,89900,WORT,3596,US-WI,Madison,tx,43.05,-89.49,2,,,,3,us-fcc-lms,2026-12-28
 us-eq5dc,,,,89900,WHSF,172402,US-WI,Rhinelander,tx,45.77,-89.25,16.5,,,,3,us-fcc-lms,2026-12-28
 us-gb9cy,,,,89900,WWSP,4286,US-WI,Stevens Point,tx,44.48,-89.68,30,,,,3,us-fcc-lms,2026-12-28
-us-e6mgz,,,,90100,WORQ,36412,US-WI,Green Bay,tx,44.36,-87.99,4.2,,,,3,us-fcc-lms,2026-12-28
+us-e6mgz,,,,90100,WORQ,36412,US-WI,Green Bay,tx,44.36,-87.99,18,,,,3,us-fcc-lms,2026-12-28
 us-8gfng,,,,90100,W211AU,84900,US-WI,Monroe,tx,42.58,-89.69,0.013,,,,3,us-fcc-lms,2026-12-28
 us-07bbr,,,,90100,WVCS,175594,US-WI,Owen,tx,45.02,-90.50,1.9,,,,3,us-fcc-lms,2026-12-28
 us-jmf9d,,,,90100,WGIF,768237,US-WI,Rice Lake,tx,45.35,-91.85,6,,,,3,us-fcc-lms,2026-12-28
@@ -51,14 +51,14 @@ us-vhdt3,,,,90300,WHLA,63055,US-WI,La Crosse,tx,43.81,-91.37,97,,,,3,us-fcc-lms,
 us-df6z2,,,,90300,WJWD,93445,US-WI,Marshall,tx,43.34,-89.10,9.7,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,90300,W212CQ,77607,US-WI,Menomonie,tx,44.87,-92.08,0.01,,,,3,us-fcc-lms,2026-12-28
 us-9crqm,,,,90300,WRST-FM,4291,US-WI,Oshkosh,tx,44.03,-88.55,0.96,,,,3,us-fcc-lms,2026-12-28
-us-1eb82,,,,90300,WHBM,63058,US-WI,Park Falls,tx,45.95,-90.27,17.9,,,,3,us-fcc-lms,2026-12-28
+us-1eb82,,,,90300,WHBM,63058,US-WI,Park Falls,tx,45.95,-90.27,35,,,,3,us-fcc-lms,2026-12-28
 us-2fv37,,,,90300,W212BB,88618,US-WI,Wausau,tx,44.89,-89.65,0.01,,,,3,us-fcc-lms,2026-12-28
 us-jbkzb,,,,90500,WVCF,73038,US-WI,Eau Claire,tx,44.98,-91.43,1.6,,,,3,us-fcc-lms,2026-12-28
 us-v8md0,,,,90500,W213CE,83023,US-WI,Madison,tx,43.06,-89.53,0.25,,,,3,us-fcc-lms,2026-12-28
 us-hxnqh,,,,90500,WSUP,4278,US-WI,Platteville,tx,42.73,-90.49,1,,,,3,us-fcc-lms,2026-12-28
 us-v3kb4,,,,90500,WPFF,20612,US-WI,Sturgeon Bay,tx,44.90,-87.37,100,,,,3,us-fcc-lms,2026-12-28
 us-wxf27,,,,90500,WEQW,767916,US-WI,Westfield,tx,44.02,-89.56,8,,,,3,us-fcc-lms,2026-12-28
-us-kawcm,,,,90700,WHAD,63091,US-WI,Delafield,tx,43.03,-88.39,22.5,,,,3,us-fcc-lms,2026-12-28
+us-kawcm,,,,90700,WHAD,63091,US-WI,Delafield,tx,43.03,-88.39,72,,,,3,us-fcc-lms,2026-12-28
 us-33rwv,,,,90700,WMVM,59353,US-WI,Goodman,tx,45.77,-88.41,9.3,,,,3,us-fcc-lms,2026-12-28
 us-y43ab,,,,90700,WVSS,4287,US-WI,Menomonie,tx,44.92,-92.08,0.59,,,,3,us-fcc-lms,2026-12-28
 us-q9xne,,,,90700,WEPP-FM,762161,US-WI,Rice Lake,tx,45.52,-91.77,1,,,,3,us-fcc-lms,2026-12-28
@@ -67,7 +67,7 @@ us-6t4zs,,,,90900,WYVM,176342,US-WI,Sheboygan,tx,43.86,-87.77,6.1,,,,3,us-fcc-lm
 us-q3kez,,,,90900,WHRM,63083,US-WI,Wausau,tx,44.92,-89.69,82,,,,3,us-fcc-lms,2026-12-28
 us-xs7e3,,,,91100,WOVM,36786,US-WI,Appleton,tx,44.16,-88.24,42,,,,3,us-fcc-lms,2026-12-28
 us-h15yy,,,,91100,WAWA,768625,US-WI,Columbus,tx,43.37,-89.05,0.9,,,,3,us-fcc-lms,2026-12-28
-us-vcr4j,,,,91100,WGTD,23347,US-WI,Kenosha,tx,42.61,-87.85,0.68,,,,3,us-fcc-lms,2026-12-28
+us-vcr4j,,,,91100,WGTD,23347,US-WI,Kenosha,tx,42.61,-87.85,3.2,,,,3,us-fcc-lms,2026-12-28
 us-8gfng,,,,91100,W216BL,91912,US-WI,Mcfarland,tx,43.05,-89.28,0.12,,,,3,us-fcc-lms,2026-12-28
 us-tx1zg,,,,91300,WHEM,63152,US-WI,Eau Claire,tx,44.76,-91.52,2,,,,3,us-fcc-lms,2026-12-28
 us-4he4y,,,,91300,WHHI,63056,US-WI,Highland,tx,43.05,-90.37,100,,,,3,us-fcc-lms,2026-12-28
@@ -83,7 +83,7 @@ us-hd4za,,,,91700,WDKV,90675,US-WI,Fond Du Lac,tx,43.66,-88.44,20,,,,3,us-fcc-lm
 us-bhm1r,,,,91700,WQQA,175375,US-WI,Forestville,tx,44.56,-87.50,12,,,,3,us-fcc-lms,2026-12-28
 us-bshnf,,,,91700,WSUM,79040,US-WI,Madison,tx,42.90,-89.56,5.5,,,,3,us-fcc-lms,2026-12-28
 us-5embk,,,,91700,WMSE,42675,US-WI,Milwaukee,tx,43.05,-87.91,3.2,,,,3,us-fcc-lms,2026-12-28
-us-21yfh,,,,91700,WXPR,72220,US-WI,Rhinelander,tx,45.77,-89.25,10,,,,3,us-fcc-lms,2026-12-28
+us-21yfh,,,,91700,WXPR,72220,US-WI,Rhinelander,tx,45.77,-89.25,100,,,,3,us-fcc-lms,2026-12-28
 us-j680y,,,,91700,WSHS,60041,US-WI,Sheboygan,tx,43.78,-87.72,0.175,,,,3,us-fcc-lms,2026-12-28
 us-5fd30,,,,91700,WSUW,4284,US-WI,Whitewater,tx,42.84,-88.74,1.3,,,,3,us-fcc-lms,2026-12-28
 us-s7s8n,,,,91700,WRAO,175071,US-WI,Wisconsin Rapids,tx,44.30,-89.95,30,,,,3,us-fcc-lms,2026-12-28
@@ -94,15 +94,16 @@ us-0b18z,,,,91900,WHDI,83611,US-WI,Sister Bay,tx,45.24,-87.09,11,,,,3,us-fcc-lms
 us-wp31s,,,,91900,WDRT,171832,US-WI,Viroqua,tx,43.61,-90.89,3,,,,3,us-fcc-lms,2026-12-28
 us-62m9p,,,,91900,WXPW,72222,US-WI,Wausau,tx,44.92,-89.69,0.054,,,,3,us-fcc-lms,2026-12-28
 us-m32ph,,,,91900,WLBL-FM,63031,US-WI,Wausau,tx,44.92,-89.69,0.054,,,,3,us-fcc-lms,2026-12-28
-us-8dnwe,,,,92100,W221DA,147140,US-WI,Howard,tx,44.48,-88.00,0.25,,,,3,us-fcc-lms,2026-12-28
+us-8dnwe,,,,92100,W221DA,147140,US-WI,Howard,tx,44.48,-88.00,0.25,,,2026-12-28,3,us-fcc-lms,2026-12-28
+us-rcezb,,,,92100,W221DA,147140,US-WI,Howard,tx,44.48,-88.00,0.25,,,,3,us-fcc-lms,2026-12-28
 us-dgb4p,,,,92100,WLTU,14701,US-WI,Manitowoc,tx,44.13,-87.63,3.7,,,,3,us-fcc-lms,2026-12-28
 us-jk4my,,,,92100,WRJC-FM,73958,US-WI,Mauston,tx,43.79,-90.20,2,,,,3,us-fcc-lms,2026-12-28
-us-krk2j,,,,92100,WMEQ-FM,52473,US-WI,Menomonie,tx,45.07,-91.67,6.6,,,,3,us-fcc-lms,2026-12-28
-us-pxcw1,,,,92100,WVTY,41438,US-WI,Racine,tx,42.68,-87.85,0.55,,,,3,us-fcc-lms,2026-12-28
+us-krk2j,,,,92100,WMEQ-FM,52473,US-WI,Menomonie,tx,44.92,-91.70,17.5,,,,3,us-fcc-lms,2026-12-28
+us-pxcw1,,,,92100,WVTY,41438,US-WI,Racine,tx,42.76,-87.96,2.7,,,,3,us-fcc-lms,2026-12-28
 us-1kq0y,,,,92100,W221CN,155144,US-WI,Stevens Point,tx,44.54,-89.59,0.25,,,,3,us-fcc-lms,2026-12-28
-us-8ptaq,,,,92100,WXXM,17383,US-WI,Sun Prairie,tx,43.17,-89.26,3.7,,,,3,us-fcc-lms,2026-12-28
+us-8ptaq,13C6,A0,,92100,WXXM,17383,US-WI,Sun Prairie,tx,43.17,-89.26,3.7,,,,3,us-fcc-lms,2026-12-29
 us-j83rr,,,,92300,W222AU,155642,US-WI,Beloit,tx,42.46,-89.03,0.25,,,,3,us-fcc-lms,2026-12-28
-us-gter0,,,,92300,WJMQ,58581,US-WI,Clintonville,tx,44.72,-88.58,6,,,,3,us-fcc-lms,2026-12-28
+us-gter0,,,,92300,WJMQ,58581,US-WI,Clintonville,tx,44.57,-88.74,6,,,,3,us-fcc-lms,2026-12-28
 us-0zr75,,,,92300,WRLS-FM,69639,US-WI,Hayward,tx,46.02,-91.51,6,,,,3,us-fcc-lms,2026-12-28
 us-gxkpe,,,,92300,K222AG,77917,US-WI,La Crosse,tx,43.76,-91.29,0.25,,,,3,us-fcc-lms,2026-12-28
 us-bz52g,,,,92300,W222DB,154843,US-WI,Ladysmith,tx,45.46,-91.10,0.17,,,,3,us-fcc-lms,2026-12-28
@@ -123,26 +124,27 @@ us-xrp1q,,,,92700,WDUX-FM,36246,US-WI,Waupaca,tx,44.35,-89.06,6,,,,3,us-fcc-lms,
 us-n0nks,,,,92900,WYNW,87600,US-WI,Birnamwood,tx,45.00,-89.37,6,,,,3,us-fcc-lms,2026-12-28
 us-q57ey,,,,92900,WKZY,81813,US-WI,Chilton,tx,44.07,-88.26,5.8,,,,3,us-fcc-lms,2026-12-28
 us-y08nk,,,,92900,WLDF,777026,US-WI,Lac Du Flambeau,tx,45.97,-89.88,6,,,,3,us-fcc-lms,2026-12-28
-us-tgyfk,,,,92900,WECL,64011,US-WI,Lake Hallie,tx,44.83,-91.45,5.2,,,,3,us-fcc-lms,2026-12-28
+us-tgyfk,,,,92900,WECL,64011,US-WI,Lake Hallie,tx,44.83,-91.45,5.8,,,,3,us-fcc-lms,2026-12-28
 us-298d9,,,,92900,W225BF,154850,US-WI,Mauston,tx,43.79,-90.20,0.25,,,,3,us-fcc-lms,2026-12-28
-us-hv5jh,,,,92900,W225CP,142814,US-WI,Milwaukee,tx,43.10,-87.90,0.099,,,,3,us-fcc-lms,2026-12-28
+us-hv5jh,,,,92900,W225CP,142814,US-WI,Milwaukee,tx,43.15,-88.12,0.2,,,,3,us-fcc-lms,2026-12-28
 us-7j6jp,,,,92900,WPPS-LP,195892,US-WI,Oconto Falls,tx,44.84,-88.20,0.1,,,,3,us-fcc-lms,2026-12-28
 us-2bzvx,,,,93100,WPCA-LP,131741,US-WI,Amery,tx,45.32,-92.34,0.05,,,,3,us-fcc-lms,2026-12-28
 us-g59bp,,,,93100,WJQM,78226,US-WI,De Forest,tx,43.16,-89.22,6,,,,3,us-fcc-lms,2026-12-28
 us-bntqv,,,,93100,W226BD,145106,US-WI,Green Bay,tx,44.48,-88.00,0.25,,,,3,us-fcc-lms,2026-12-28
-us-n4mek,,,,93100,WJBL,21697,US-WI,Ladysmith,tx,45.47,-91.08,4.9,,,,3,us-fcc-lms,2026-12-28
+us-n4mek,,,,93100,WJBL,21697,US-WI,Ladysmith,tx,45.47,-91.12,4.9,,,,3,us-fcc-lms,2026-12-28
 us-pe7sd,,,,93100,W278BQ,155590,US-WI,Manitowoc,tx,44.13,-87.63,0.038,,,,3,us-fcc-lms,2026-12-28
 us-6j4c8,,,,93100,W226CQ,202393,US-WI,Ripon,tx,43.82,-88.85,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6m1t9,,,,93100,W226CK,200894,US-WI,River Falls,tx,44.89,-92.65,0.25,,,,3,us-fcc-lms,2026-12-28
 us-73y2z,,,,93100,W226BM,141036,US-WI,Wisconsin Rapids,tx,44.40,-89.79,0.25,,,,3,us-fcc-lms,2026-12-28
-us-e16ca,,,,93300,WBSZ,24084,US-WI,Ashland,tx,46.66,-90.93,71,,,,3,us-fcc-lms,2026-12-28
+us-e16ca,,,,93300,WBSZ,24084,US-WI,Ashland,tx,46.57,-90.87,71,,,,3,us-fcc-lms,2026-12-28
 us-k6bzq,,,,93300,WIZM-FM,20665,US-WI,La Crosse,tx,43.81,-91.37,100,,,,3,us-fcc-lms,2026-12-28
-us-qfwg4,,,,93300,WLVE,59974,US-WI,Milwaukee,tx,43.04,-87.92,22,,,,3,us-fcc-lms,2026-12-28
+us-qfwg4,,,,93300,WLVE,59974,US-WI,Milwaukee,tx,43.10,-87.90,16,,,,3,us-fcc-lms,2026-12-28
 us-wteas,,,,93300,W227CH,150015,US-WI,Sturgeon Bay,tx,44.84,-87.37,0.08,,,,3,us-fcc-lms,2026-12-28
 us-sdznx,,,,93300,WNRB-LP,131637,US-WI,Wausau,tx,44.89,-89.65,0.006,,,,3,us-fcc-lms,2026-12-28
-us-j6wdp,,,,93500,W228BQ,154846,US-WI,Ladysmith,tx,45.47,-91.12,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4w338,,,,93500,W228BQ,154846,US-WI,Ladysmith,tx,45.52,-91.79,0.038,,,,3,us-fcc-lms,2026-12-28
+us-j6wdp,,,,93500,W228BQ,154846,US-WI,Ladysmith,tx,45.47,-91.12,0.25,,,2026-12-28,3,us-fcc-lms,2026-12-28
 us-k5xst,,,,93500,W228DH,37814,US-WI,Marshfield,tx,44.67,-90.17,0.08,,,,3,us-fcc-lms,2026-12-28
-us-bntqv,,,,93500,WGEE,42089,US-WI,New London,tx,44.51,-88.61,50,,,,3,us-fcc-lms,2026-12-28
+us-bntqv,,,,93500,WGEE,42089,US-WI,New London,tx,44.55,-88.55,50,,,,3,us-fcc-lms,2026-12-28
 us-4xpde,,,,93500,WPSA-LP,195859,US-WI,Portage,tx,43.55,-89.43,0.1,,,,3,us-fcc-lms,2026-12-28
 us-qrz2b,,,,93700,W229DE,201228,US-WI,Fond Du Lac,tx,43.77,-88.45,0.25,,,,3,us-fcc-lms,2026-12-28
 us-k5xst,,,,93700,K229BH,141273,US-WI,La Crosse,tx,43.75,-91.30,0.041,,,,3,us-fcc-lms,2026-12-28
@@ -150,7 +152,7 @@ us-wwzjt,,,,93700,W229CQ,146071,US-WI,Milwaukee,tx,43.04,-87.90,0.25,,,,3,us-fcc
 us-2gkxg,,,,93700,WBGR-FM,25132,US-WI,Monroe,tx,42.58,-89.69,36,,,,3,us-fcc-lms,2026-12-28
 us-fm1nt,,,,93700,WBFM,9968,US-WI,Sheboygan,tx,43.72,-87.73,6,,,,3,us-fcc-lms,2026-12-28
 us-pc8m1,,,,93700,WGHF-LP,132409,US-WI,Superior,tx,46.73,-92.10,0.1,,,,3,us-fcc-lms,2026-12-28
-us-rd2wx,,,,93700,WCYE,49802,US-WI,Three Lakes,tx,45.88,-89.25,100,,,,3,us-fcc-lms,2026-12-28
+us-rd2wx,,,,93700,WCYE,49802,US-WI,Three Lakes,tx,45.77,-89.25,100,,,,3,us-fcc-lms,2026-12-28
 us-5acpe,,,,93900,W230DJ,147649,US-WI,Cedarburg,tx,43.29,-87.99,0.25,,,,3,us-fcc-lms,2026-12-28
 us-2eajk,,,,93900,W230AN,86422,US-WI,Hayward,tx,46.01,-91.49,0.25,,,,3,us-fcc-lms,2026-12-28
 us-mqgme,,,,93900,WMMA-FM,4918,US-WI,Nekoosa,tx,44.22,-89.83,18,,,,3,us-fcc-lms,2026-12-28
@@ -158,25 +160,25 @@ us-9dp27,,,,93900,W230DB,200842,US-WI,Oshkosh,tx,44.05,-88.53,0.25,,,,3,us-fcc-l
 us-1m20t,,,,93900,W230BU,142640,US-WI,Rothschild,tx,44.98,-89.60,0.25,,,,3,us-fcc-lms,2026-12-28
 us-fjcr8,,,,93900,WDOR-FM,17308,US-WI,Sturgeon Bay,tx,44.91,-87.37,77,,,,3,us-fcc-lms,2026-12-28
 us-68ph8,,,,94100,W231AS,144722,US-WI,Antigo,tx,45.10,-89.13,0.019,,,,3,us-fcc-lms,2026-12-28
-us-r5ftm,,,,94100,WIAL,7063,US-WI,Elk Mound,tx,44.83,-91.45,5.2,,,,3,us-fcc-lms,2026-12-28
+us-r5ftm,,,,94100,WIAL,7063,US-WI,Elk Mound,tx,44.83,-91.45,84,,,,3,us-fcc-lms,2026-12-28
 us-x91ax,,,,94100,W231DL,142445,US-WI,Onalaska,tx,43.92,-91.27,0.25,,,,3,us-fcc-lms,2026-12-28
-us-9e25r,,,,94100,WJJO,73142,US-WI,Watertown,tx,43.06,-89.06,15.5,,,,3,us-fcc-lms,2026-12-28
-us-100yc,,,,94300,WYDR,9962,US-WI,Neenah-Menasha,tx,44.32,-88.55,13,,,,3,us-fcc-lms,2026-12-28
-us-fw86g,,,,94300,WQPC,53302,US-WI,Prairie Du Chien,tx,43.05,-91.15,36,,,,3,us-fcc-lms,2026-12-28
+us-9e25r,,,,94100,WJJO,73142,US-WI,Watertown,tx,43.06,-89.06,50,,,,3,us-fcc-lms,2026-12-28
+us-100yc,,,,94300,WYDR,9962,US-WI,Neenah-Menasha,tx,44.16,-88.28,13,,,,3,us-fcc-lms,2026-12-28
+us-fw86g,,,,94300,WQPC,53302,US-WI,Prairie Du Chien,tx,43.06,-91.10,36,,,,3,us-fcc-lms,2026-12-28
 us-73y2z,,,,94300,W232BE,154852,US-WI,Stevens Point,tx,44.51,-89.57,0.17,,,,3,us-fcc-lms,2026-12-28
 us-k5xst,,,,94300,W232CV,46393,US-WI,Wausau,tx,44.89,-89.65,0.01,,,,3,us-fcc-lms,2026-12-28
 us-x1nbr,,,,94500,WRJO,4908,US-WI,Eagle River,tx,46.17,-89.37,50,,,,3,us-fcc-lms,2026-12-28
 us-wm5x6,,,,94500,W233CN,144465,US-WI,Madison,tx,43.02,-89.40,0.25,,,,3,us-fcc-lms,2026-12-28
 us-9ts5j,,,,94500,WKTI,74095,US-WI,Milwaukee,tx,43.09,-87.90,14,,,,3,us-fcc-lms,2026-12-28
 us-hqmxn,,,,94500,WRGW-LP,132173,US-WI,Shawano,tx,44.78,-88.59,0.1,,,,3,us-fcc-lms,2026-12-28
-us-abz7m,,,,94500,WTMB,30305,US-WI,Tomah,tx,43.96,-90.32,8.3,,,,3,us-fcc-lms,2026-12-28
+us-abz7m,,,,94500,WTMB,30305,US-WI,Tomah,tx,43.90,-90.49,8.3,,,,3,us-fcc-lms,2026-12-28
 us-anfec,,,,94700,W234BG,150567,US-WI,Chetek,tx,45.52,-91.79,0.035,,,,3,us-fcc-lms,2026-12-28
-us-jyrgz,,,,94700,WZOR,4098,US-WI,Mishicot,tx,44.38,-87.62,21.5,,,,3,us-fcc-lms,2026-12-28
-us-41gqk,,,,94700,WOZZ,43881,US-WI,Mosinee,tx,44.95,-89.70,50,,,,3,us-fcc-lms,2026-12-28
+us-jyrgz,,,,94700,WZOR,4098,US-WI,Mishicot,tx,44.34,-87.79,21.5,,,,3,us-fcc-lms,2026-12-28
+us-41gqk,,,,94700,WOZZ,43881,US-WI,Mosinee,tx,44.99,-90.00,50,,,,3,us-fcc-lms,2026-12-28
 us-nx6cv,,,,94900,WOLX-FM,60236,US-WI,Baraboo,tx,43.43,-89.65,37,,,,3,us-fcc-lms,2026-12-28
 us-rhghm,,,,94900,W235CQ,79083,US-WI,Clintonville,tx,44.57,-88.74,0.25,,,,3,us-fcc-lms,2026-12-28
 us-pc7yk,,,,94900,W235AG,86541,US-WI,Sheboygan,tx,43.75,-87.75,0.018,,,,3,us-fcc-lms,2026-12-28
-us-07h4j,,,,95100,WQRB,5870,US-WI,Bloomer,tx,45.01,-91.33,8.9,,,,3,us-fcc-lms,2026-12-28
+us-07h4j,,,,95100,WQRB,5870,US-WI,Bloomer,tx,44.93,-91.54,8.9,,,,3,us-fcc-lms,2026-12-28
 us-j2f1r,,,,95100,W236AG,20621,US-WI,Fond Du Lac,tx,43.78,-88.45,0.08,,,,3,us-fcc-lms,2026-12-28
 us-fmm1z,,,,95100,WLST,47935,US-WI,Marinette,tx,45.06,-87.66,100,,,,3,us-fcc-lms,2026-12-28
 us-mqr4q,,,,95100,W236CO,155964,US-WI,Marshfield,tx,44.98,-89.60,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -192,27 +194,28 @@ us-s5zk1,,,,95500,WWMV-LP,193450,US-WI,Madison,tx,43.07,-89.50,0.1,,,,3,us-fcc-l
 us-px236,,,,95500,W238BC,144788,US-WI,Manitowoc,tx,44.14,-87.59,0.08,,,,3,us-fcc-lms,2026-12-28
 us-rtr8a,,,,95500,W238CB,150566,US-WI,Monroe,tx,42.58,-89.69,0.25,,,,3,us-fcc-lms,2026-12-28
 us-8nfhb,,,,95500,WIFC,74102,US-WI,Wausau,tx,44.92,-89.69,100,,,,3,us-fcc-lms,2026-12-28
-us-12xp9,,,,95700,WSCM,65632,US-WI,Baldwin,tx,44.94,-92.31,4,,,,3,us-fcc-lms,2026-12-28
+us-12xp9,,,,95700,WSCM,65632,US-WI,Baldwin,tx,44.94,-92.42,4,,,,3,us-fcc-lms,2026-12-28
 us-qsn5b,,,,95700,W234DR,155647,US-WI,Beloit,tx,42.55,-88.96,0.13,,,,3,us-fcc-lms,2026-12-28
-us-g3q8y,,,,95700,WRQT,36208,US-WI,La Crosse,tx,43.81,-91.37,1.2,,,,3,us-fcc-lms,2026-12-28
-us-as9cc,,,,95700,WRIT-FM,60233,US-WI,Milwaukee,tx,43.09,-87.92,15,,,,3,us-fcc-lms,2026-12-28
-us-7vbt4,,,,95900,W240DC,155168,US-WI,Chippewa Falls,tx,44.83,-91.45,0.25,,,,3,us-fcc-lms,2026-12-28
-us-jy13q,,,,95900,WKSZ,1518,US-WI,De Pere,tx,44.39,-88.03,4.5,,,,3,us-fcc-lms,2026-12-28
-us-cjx1f,,,,95900,WMQA-FM,55209,US-WI,Minocqua,tx,45.87,-89.71,22,,,,3,us-fcc-lms,2026-12-28
+us-g3q8y,,,,95700,WRQT,36208,US-WI,La Crosse,tx,43.63,-91.29,50,,,,3,us-fcc-lms,2026-12-28
+us-as9cc,126F,A0,,95700,WRIT-FM,60233,US-WI,Milwaukee,tx,43.09,-87.92,34,,,,3,us-fcc-lms,2026-12-29
+us-7vbt4,,,,95900,W240DC,155168,US-WI,Chippewa Falls,tx,44.83,-91.45,0.25,,,2026-12-28,3,us-fcc-lms,2026-12-28
+us-c6g12,,,,95900,W240DC,155168,US-WI,Chippewa Falls,tx,44.83,-91.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-jy13q,,,,95900,WKSZ,1518,US-WI,De Pere,tx,44.36,-87.99,4.5,,,,3,us-fcc-lms,2026-12-28
+us-cjx1f,,,,95900,WMQA-FM,55209,US-WI,Minocqua,tx,45.82,-89.72,22,,,,3,us-fcc-lms,2026-12-28
 us-81f1h,,,,95900,WBKY,39625,US-WI,Stoughton,tx,42.80,-89.05,2,,,,3,us-fcc-lms,2026-12-28
 us-36072,,,,96100,WLKG,67290,US-WI,Lake Geneva,tx,42.61,-88.44,6,,,,3,us-fcc-lms,2026-12-28
-us-02ad8,,,,96100,W241CI,144520,US-WI,Milwaukee,tx,43.04,-87.90,0.099,,,,3,us-fcc-lms,2026-12-28
-us-v1vqm,,,,96100,WJMC-FM,67197,US-WI,Rice Lake,tx,45.51,-91.77,0.89,,,,3,us-fcc-lms,2026-12-28
-us-q2kfq,,,,96100,WTCX,54510,US-WI,Ripon,tx,43.82,-88.85,4,,,,3,us-fcc-lms,2026-12-28
+us-02ad8,,,,96100,W241CI,144520,US-WI,Milwaukee,tx,43.04,-87.92,0.099,,,,3,us-fcc-lms,2026-12-28
+us-v1vqm,,,,96100,WJMC-FM,67197,US-WI,Rice Lake,tx,45.62,-91.75,50,,,,3,us-fcc-lms,2026-12-28
+us-q2kfq,,,,96100,WTCX,54510,US-WI,Ripon,tx,43.82,-88.72,4,,,,3,us-fcc-lms,2026-12-28
 us-a8ptm,,,,96100,W241CJ,147857,US-WI,Shawano,tx,44.78,-88.63,0.25,,,,3,us-fcc-lms,2026-12-28
 us-e058z,,,,96100,W241AG,147291,US-WI,Sheboygan,tx,43.72,-87.73,0.25,,,,3,us-fcc-lms,2026-12-28
 us-0vr9k,,,,96100,WLXR,39627,US-WI,Tomah,tx,44.03,-90.82,44,,,,3,us-fcc-lms,2026-12-28
-us-ev689,,,,96300,WMAD,50055,US-WI,Cross Plains,tx,43.21,-89.60,5.1,,,,3,us-fcc-lms,2026-12-28
 us-18gmv,,,,96300,WHYS-LP,131585,US-WI,Eau Claire,tx,44.81,-91.50,0.1,,,,3,us-fcc-lms,2026-12-28
 us-gw74a,,,,96300,WTSW-LP,132217,US-WI,Manitowoc,tx,44.08,-87.66,0.1,,,,3,us-fcc-lms,2026-12-28
 us-bdn0y,,,,96300,W242CZ,200648,US-WI,Merrill,tx,45.18,-89.64,0.25,,,,3,us-fcc-lms,2026-12-28
 us-mp56e,,,,96300,WSFQ,30467,US-WI,Peshtigo,tx,45.12,-87.85,49,,,,3,us-fcc-lms,2026-12-28
 us-8ed1a,,,,96300,WILW-LP,193884,US-WI,Waupaca,tx,44.36,-89.10,0.047,,,,3,us-fcc-lms,2026-12-28
+us-ev689,145B,A0,,96300,WMAD,50055,US-WI,Cross Plains,tx,43.21,-89.60,5.1,,,,3,us-fcc-lms,2026-12-29
 us-eyk1v,,,,96500,WKLH,36370,US-WI,Milwaukee,tx,43.10,-87.91,20,,,,3,us-fcc-lms,2026-12-28
 us-n1xxj,,,,96500,W243ER,201271,US-WI,New Holstein,tx,44.16,-88.28,0.25,,,,3,us-fcc-lms,2026-12-28
 us-h899p,,,,96500,WNWX,190431,US-WI,Rhinelander,tx,45.67,-89.21,6.6,,,,3,us-fcc-lms,2026-12-28
@@ -228,7 +231,7 @@ us-hdaaa,,,,96900,WJLM-LP,131883,US-WI,Altoona,tx,44.80,-91.45,0.1,,,,3,us-fcc-l
 us-xqbzp,,,,96900,W245DE,200833,US-WI,Dodgeville,tx,42.92,-90.14,0.25,,,,3,us-fcc-lms,2026-12-28
 us-2079e,,,,96900,W245BS,73056,US-WI,Green Bay,tx,44.50,-88.01,0.12,,,,3,us-fcc-lms,2026-12-28
 us-3mxeh,,,,96900,W245CT,157694,US-WI,Hayward,tx,45.99,-91.54,0.25,,,,3,us-fcc-lms,2026-12-28
-us-1sxwy,,,,96900,WWWX,50052,US-WI,Oshkosh,tx,44.11,-88.51,6,,,,3,us-fcc-lms,2026-12-28
+us-1sxwy,,,,96900,WWWX,50052,US-WI,Oshkosh,tx,44.10,-88.53,6,,,,3,us-fcc-lms,2026-12-28
 us-qfwg4,,,,96900,W245AK,139381,US-WI,Sheboygan,tx,43.77,-87.77,0.038,,,,3,us-fcc-lms,2026-12-28
 us-6pr79,,,,96900,WULD-LP,194462,US-WI,Waterloo,tx,43.18,-88.92,0.069,,,,3,us-fcc-lms,2026-12-28
 us-8vkht,,,,96900,W245DQ,201582,US-WI,Waunakee,tx,43.26,-89.34,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -239,31 +242,31 @@ us-6sxc9,,,,97300,W247CY,201584,US-WI,Baraboo,tx,43.51,-89.85,0.25,,,,3,us-fcc-l
 us-yxg8p,,,,97300,WHRC-LP,132228,US-WI,Chippewa Falls,tx,44.89,-91.40,0.1,,,,3,us-fcc-lms,2026-12-28
 us-ghq6z,,,,97300,W247BX,156574,US-WI,Marinette,tx,45.15,-87.69,0.12,,,,3,us-fcc-lms,2026-12-28
 us-kgrc3,,,,97300,W247CI,144601,US-WI,Middleton,tx,43.09,-89.53,0.04,,,,3,us-fcc-lms,2026-12-28
-us-v54ee,,,,97300,WRNW,26609,US-WI,Milwaukee,tx,43.11,-87.93,15,,,,3,us-fcc-lms,2026-12-28
 us-3xd35,,,,97300,W247AS,141333,US-WI,New London,tx,44.42,-88.80,0.01,,,,3,us-fcc-lms,2026-12-28
 us-xpbsx,,,,97300,WHDG,55211,US-WI,Rhinelander,tx,45.38,-89.19,100,,,,3,us-fcc-lms,2026-12-28
+us-v54ee,12F4,A0,,97300,WRNW,26609,US-WI,Milwaukee,tx,43.11,-87.93,15.5,,,,3,us-fcc-lms,2026-12-29
 us-w11we,,,,97500,WTAQ-FM,164253,US-WI,Glenmore,tx,44.41,-88.01,3,,,,3,us-fcc-lms,2026-12-28
 us-v667p,,,,97500,W248DE,202720,US-WI,Wisconsin Rapids,tx,44.39,-89.63,0.25,,,,3,us-fcc-lms,2026-12-28
 us-3774b,,,,97700,WVCB-LP,788366,US-WI,Ashland,tx,46.61,-90.84,0.1,,,,3,us-fcc-lms,2026-12-28
 us-qg0jq,,,,97700,W279EG,202460,US-WI,Baraboo,tx,43.54,-89.99,0.25,,,,3,us-fcc-lms,2026-12-28
 us-n7nph,,,,97700,WAQE-FM,85769,US-WI,Barron,tx,45.51,-91.77,47,,,,3,us-fcc-lms,2026-12-28
 us-1b8ch,,,,97700,WGLR-FM,33052,US-WI,Lancaster,tx,42.86,-90.70,11.5,,,,3,us-fcc-lms,2026-12-28
-us-zpqe9,,,,97700,WFDL-FM,69779,US-WI,Lomira,tx,43.71,-88.22,17.5,,,,3,us-fcc-lms,2026-12-28
+us-zpqe9,,,,97700,WFDL-FM,69779,US-WI,Lomira,tx,43.65,-88.44,17.5,,,,3,us-fcc-lms,2026-12-28
 us-1xz1x,,,,97700,W249DH,145228,US-WI,Madison,tx,43.05,-89.49,0.225,,,,3,us-fcc-lms,2026-12-28
-us-7625q,,,,97700,WQDC,21714,US-WI,Sturgeon Bay,tx,44.84,-87.38,1.85,,,,3,us-fcc-lms,2026-12-28
+us-7625q,,,,97700,WQDC,21714,US-WI,Sturgeon Bay,tx,44.90,-87.37,1.85,,,,3,us-fcc-lms,2026-12-28
 us-f7x0s,,,,97700,W249EJ,140530,US-WI,Tomahawk,tx,45.49,-89.73,0.25,,,,3,us-fcc-lms,2026-12-28
 us-2rd2h,,,,97900,W250CV,202335,US-WI,Green Bay,tx,44.41,-88.00,0.25,,,,3,us-fcc-lms,2026-12-28
 us-pawhv,,,,97900,K250AZ,155068,US-WI,La Crosse,tx,43.75,-91.30,0.25,,,,3,us-fcc-lms,2026-12-28
 us-ztaaa,,,,97900,W250BN,155293,US-WI,Milwaukee,tx,43.04,-87.90,0.18,,,,3,us-fcc-lms,2026-12-28
-us-tgnt9,,,,97900,WSPT,2104,US-WI,Stevens Point,tx,44.54,-89.59,100,,,,3,us-fcc-lms,2026-12-28
-us-tcg20,,,,98100,WISM-FM,1130,US-WI,Altoona,tx,44.83,-91.45,5.2,,,,3,us-fcc-lms,2026-12-28
-us-drpze,,,,98100,WLKN,67716,US-WI,Cleveland,tx,43.99,-87.76,5.8,,,,3,us-fcc-lms,2026-12-28
+us-tgnt9,,,,97900,WSPT,2104,US-WI,Stevens Point,tx,44.54,-89.60,100,,,,3,us-fcc-lms,2026-12-28
+us-tcg20,,,,98100,WISM-FM,1130,US-WI,Altoona,tx,44.78,-91.47,25,,,,3,us-fcc-lms,2026-12-28
+us-drpze,,,,98100,WLKN,67716,US-WI,Cleveland,tx,43.98,-87.77,5.8,,,,3,us-fcc-lms,2026-12-28
 us-6te38,,,,98100,W251BU,152103,US-WI,Kenosha,tx,42.61,-87.85,0.25,,,,3,us-fcc-lms,2026-12-28
-us-mtsnt,,,,98100,WMGN,41900,US-WI,Madison,tx,42.96,-89.38,18,,,,3,us-fcc-lms,2026-12-28
+us-mtsnt,,,,98100,WMGN,41900,US-WI,Madison,tx,42.96,-89.38,36,,,,3,us-fcc-lms,2026-12-28
 us-wyxbz,,,,98100,W251CD,152431,US-WI,Superior,tx,46.79,-92.12,0.25,,,,3,us-fcc-lms,2026-12-28
-us-41y8h,,,,98300,WJMR-FM,26222,US-WI,Menomonee Falls,tx,43.15,-88.12,4.9,,,,3,us-fcc-lms,2026-12-28
+us-41y8h,,,,98300,WJMR-FM,26222,US-WI,Menomonee Falls,tx,43.05,-87.98,4.9,,,,3,us-fcc-lms,2026-12-28
 us-5t18q,,,,98300,W252DR,144663,US-WI,Oshkosh,tx,44.03,-88.63,0.25,,,,3,us-fcc-lms,2026-12-28
-us-8m8pm,,,,98300,WCQM,48846,US-WI,Park Falls,tx,45.92,-90.45,100,,,,3,us-fcc-lms,2026-12-28
+us-8m8pm,,,,98300,WCQM,48846,US-WI,Park Falls,tx,45.88,-90.44,100,,,,3,us-fcc-lms,2026-12-28
 us-dfyha,,,,98500,W253DH,201160,US-WI,Baraboo,tx,43.43,-89.65,0.21,,,,3,us-fcc-lms,2026-12-28
 us-m34j3,,,,98500,WQLH,25121,US-WI,Green Bay,tx,44.64,-88.14,100,,,,3,us-fcc-lms,2026-12-28
 us-g2z4x,,,,98500,W253CN,200703,US-WI,Neillsville,tx,44.59,-90.62,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -271,7 +274,7 @@ us-g5vc8,,,,98500,W253CW,202897,US-WI,Plymouth,tx,43.74,-87.94,0.25,,,,3,us-fcc-
 us-nbhz9,,,,98700,W254AX,122217,US-WI,Antigo,tx,45.11,-89.15,0.25,,,,3,us-fcc-lms,2026-12-28
 us-xxtrw,,,,98700,W254CN,138368,US-WI,Eau Claire,tx,44.80,-91.47,0.25,,,,3,us-fcc-lms,2026-12-28
 us-h4svf,,,,98700,W254DL,202715,US-WI,Marshfield,tx,44.70,-90.16,0.25,,,,3,us-fcc-lms,2026-12-28
-us-hxdgt,,,,98700,WMDC,46698,US-WI,Mayville,tx,43.50,-88.42,6,,,,3,us-fcc-lms,2026-12-28
+us-hxdgt,,,,98700,WMDC,46698,US-WI,Mayville,tx,43.44,-88.53,6,,,,3,us-fcc-lms,2026-12-28
 us-8nzv7,,,,98700,W254BB,122222,US-WI,Medford,tx,45.14,-90.34,0.17,,,,3,us-fcc-lms,2026-12-28
 us-0z7vv,,,,98700,W254CU,144413,US-WI,Milwaukee,tx,43.05,-87.98,0.099,,,,3,us-fcc-lms,2026-12-28
 us-srdw4,,,,98700,WVMO-LP,193317,US-WI,Monona,tx,43.06,-89.34,0.1,,,,3,us-fcc-lms,2026-12-28
@@ -283,16 +286,16 @@ us-0080s,,,,98900,WOMT-FM,85300,US-WI,Two Rivers,tx,43.98,-87.77,6,,,,3,us-fcc-l
 us-zvwzh,,,,98900,W255DN,200651,US-WI,Wausau,tx,44.89,-89.65,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6v5rh,,,,99100,W228EP,7875,US-WI,Chippewa Falls,tx,44.80,-91.47,0.25,,,,3,us-fcc-lms,2026-12-28
 us-g95qz,,,,99100,WIDE-LP,132183,US-WI,Madison,tx,43.05,-89.46,0.1,,,,3,us-fcc-lms,2026-12-28
-us-hw2py,,,,99100,WMYX-FM,27029,US-WI,Milwaukee,tx,42.95,-88.06,3.9,,,,3,us-fcc-lms,2026-12-28
+us-hw2py,,,,99100,WMYX-FM,27029,US-WI,Milwaukee,tx,42.95,-88.06,50,,,,3,us-fcc-lms,2026-12-28
 us-fa3s4,,,,99100,W256DD,147235,US-WI,Oshkosh,tx,44.14,-88.54,0.25,,,,3,us-fcc-lms,2026-12-28
-us-cffxj,,,,99100,WKFX,55339,US-WI,Rice Lake,tx,45.38,-91.85,44,,,,3,us-fcc-lms,2026-12-28
+us-cffxj,,,,99100,WKFX,55339,US-WI,Rice Lake,tx,45.37,-91.92,44,,,,3,us-fcc-lms,2026-12-28
 us-845my,,,,99100,W256CZ,86309,US-WI,Stevens Point,tx,44.53,-89.63,0.25,,,,3,us-fcc-lms,2026-12-28
 us-4dsxr,,,,99100,WAUP-LP,193603,US-WI,Waupaca,tx,44.36,-89.07,0.069,,,,3,us-fcc-lms,2026-12-28
 us-jc0t4,,,,99300,WDMP-FM,17056,US-WI,Dodgeville,tx,42.92,-90.14,1.55,,,,3,us-fcc-lms,2026-12-28
-us-djehd,,,,99300,WKEB,72385,US-WI,Medford,tx,45.13,-90.33,23,,,,3,us-fcc-lms,2026-12-28
-us-zvtyx,,,,99300,WOWN,72156,US-WI,Shawano,tx,44.85,-88.41,14,,,,3,us-fcc-lms,2026-12-28
+us-djehd,,,,99300,WKEB,72385,US-WI,Medford,tx,45.16,-90.34,23,,,,3,us-fcc-lms,2026-12-28
+us-zvtyx,,,,99300,WOWN,72156,US-WI,Shawano,tx,44.75,-88.33,14,,,,3,us-fcc-lms,2026-12-28
 us-kgrc3,,,,99500,W258CM,153013,US-WI,Madison,tx,43.17,-89.26,0.25,,,,3,us-fcc-lms,2026-12-28
-us-ywf0d,,,,99500,WPKR,42093,US-WI,Omro,tx,43.85,-88.86,25,,,,3,us-fcc-lms,2026-12-28
+us-ywf0d,,,,99500,WPKR,42093,US-WI,Omro,tx,43.83,-88.67,25,,,,3,us-fcc-lms,2026-12-28
 us-4dhj9,,,,99500,W258DW,201643,US-WI,Seneca,tx,43.26,-90.94,0.175,,,,3,us-fcc-lms,2026-12-28
 us-agg26,,,,99700,W259CG,93090,US-WI,Alma,tx,44.37,-92.08,0.15,,,,3,us-fcc-lms,2026-12-28
 us-qg0jq,,,,99700,W259BC,155147,US-WI,Baraboo,tx,43.43,-89.65,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -304,23 +307,23 @@ us-fe1ny,,,,99900,WJVL,61391,US-WI,Janesville,tx,42.73,-89.17,11,,,,3,us-fcc-lms
 us-mwp0b,,,,99900,W260DL,200996,US-WI,Oshkosh,tx,44.06,-88.53,0.155,,,,3,us-fcc-lms,2026-12-28
 us-nxk0g,,,,99900,W260DP,202827,US-WI,Pewaukee,tx,43.08,-88.19,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6te38,,,,99900,W260CV,157055,US-WI,Racine,tx,42.71,-87.83,0.25,,,,3,us-fcc-lms,2026-12-28
-us-svsvm,,,,99900,WSAU-FM,73119,US-WI,Rudolph,tx,44.36,-89.66,13,,,,3,us-fcc-lms,2026-12-28
+us-svsvm,,,,99900,WSAU-FM,73119,US-WI,Rudolph,tx,44.34,-89.65,13,,,,3,us-fcc-lms,2026-12-28
 us-h97js,,,,100100,WSJP-FM,73051,US-WI,Port Washington,tx,43.42,-87.99,6,,,,3,us-fcc-lms,2026-12-28
 us-h425s,,,,100100,WDDC,35515,US-WI,Portage,tx,43.53,-89.43,3.1,,,,3,us-fcc-lms,2026-12-28
-us-c8phj,,,,100100,WRHN,49800,US-WI,Rhinelander,tx,45.64,-89.38,100,,,,3,us-fcc-lms,2026-12-28
+us-c8phj,,,,100100,WRHN,49800,US-WI,Rhinelander,tx,45.63,-89.39,100,,,,3,us-fcc-lms,2026-12-28
 us-b291s,,,,100100,WLCW,17040,US-WI,West Salem,tx,43.85,-91.20,3.6,,,,3,us-fcc-lms,2026-12-28
 us-gndyf,,,,100300,W262DD,200129,US-WI,Janesville,tx,42.72,-89.01,0.25,,,,3,us-fcc-lms,2026-12-28
 us-856dk,,,,100300,W262CJ,156567,US-WI,Milwaukee,tx,43.10,-87.90,0.099,,,,3,us-fcc-lms,2026-12-28
-us-8dnwe,,,,100300,WNCY-FM,9965,US-WI,Neenah-Menasha,tx,44.25,-88.44,45,,,,3,us-fcc-lms,2026-12-28
-us-79zep,,,,100500,WTLX,4477,US-WI,Monona,tx,43.37,-89.07,6,,,,3,us-fcc-lms,2026-12-28
+us-8dnwe,,,,100300,WNCY-FM,9965,US-WI,Neenah-Menasha,tx,44.26,-88.19,45,,,,3,us-fcc-lms,2026-12-28
+us-79zep,,,,100500,WTLX,4477,US-WI,Monona,tx,43.13,-89.40,6,,,,3,us-fcc-lms,2026-12-28
 us-36zf4,,,,100500,WAVL,170968,US-WI,Rothschild,tx,44.84,-89.77,25,,,,3,us-fcc-lms,2026-12-28
 us-73y2z,,,,100500,W263BQ,140875,US-WI,Sheboygan,tx,43.77,-87.77,0.15,,,,3,us-fcc-lms,2026-12-28
 us-v3kb4,,,,100700,W264CN,155122,US-WI,Appleton,tx,44.29,-88.35,0.013,,,,3,us-fcc-lms,2026-12-28
-us-eb11g,,,,100700,WBIZ-FM,2108,US-WI,Eau Claire,tx,44.80,-91.47,100,,,,3,us-fcc-lms,2026-12-28
+us-eb11g,,,,100700,WBIZ-FM,2108,US-WI,Eau Claire,tx,44.93,-91.54,100,,,,3,us-fcc-lms,2026-12-28
 us-59722,,,,100700,W264DN,200506,US-WI,Fond Du Lac,tx,43.79,-88.47,0.25,,,,3,us-fcc-lms,2026-12-28
 us-73y2z,,,,100700,W264BE,155136,US-WI,Manitowoc,tx,44.14,-87.59,0.08,,,,3,us-fcc-lms,2026-12-28
-us-2566g,,,,100700,WKKV-FM,68758,US-WI,Racine,tx,42.81,-88.05,50,,,,3,us-fcc-lms,2026-12-28
 us-04cfy,,,,100700,W264DS,202315,US-WI,Waupaca,tx,44.35,-89.06,0.25,,,,3,us-fcc-lms,2026-12-28
+us-2566g,1729,A0,,100700,WKKV-FM,68758,US-WI,Racine,tx,42.81,-88.05,50,,,,3,us-fcc-lms,2026-12-29
 us-8mtbs,,,,100900,W265CV,140503,US-WI,Madison,tx,43.06,-89.54,0.25,,,,3,us-fcc-lms,2026-12-28
 us-845my,,,,100900,W265DC,155297,US-WI,Marshfield,tx,44.61,-90.04,0.16,,,,3,us-fcc-lms,2026-12-28
 us-73y2z,,,,100900,W265CR,150229,US-WI,Nekoosa,tx,44.34,-89.91,0.12,,,,3,us-fcc-lms,2026-12-28
@@ -339,13 +342,13 @@ us-qdyxx,,,,101300,W267AF,14546,US-WI,Rhinelander,tx,45.63,-89.39,0.25,,,,3,us-f
 us-abbwe,,,,101300,W267CO,201155,US-WI,Sparta,tx,43.90,-90.58,0.25,,,,3,us-fcc-lms,2026-12-28
 us-d2qs3,,,,101300,W267BB,73058,US-WI,Wausau,tx,44.92,-89.69,0.25,,,,3,us-fcc-lms,2026-12-28
 us-r1p9a,,,,101300,W267CL,150574,US-WI,West Bend,tx,43.43,-88.30,0.22,,,,3,us-fcc-lms,2026-12-28
-us-aqx0w,,,,101500,WWJC,185159,US-WI,Augusta,tx,44.66,-90.96,4,,,,3,us-fcc-lms,2026-12-28
+us-aqx0w,,,,101500,WWJC,185159,US-WI,Augusta,tx,44.66,-90.96,1,,,,3,us-fcc-lms,2026-12-28
 us-73y2z,,,,101500,W268BG,143318,US-WI,Green Bay,tx,44.49,-88.02,0.205,,,,3,us-fcc-lms,2026-12-28
 us-73y2z,,,,101500,W268BC,150234,US-WI,Oshkosh,tx,44.06,-88.53,0.055,,,,3,us-fcc-lms,2026-12-28
-us-18fjc,,,,101500,WIBA-FM,17385,US-WI,Sauk City,tx,43.00,-89.43,16,,,,3,us-fcc-lms,2026-12-28
 us-03wxm,,,,101500,W268BR,150270,US-WI,Sheboygan,tx,43.72,-87.73,0.25,,,,3,us-fcc-lms,2026-12-28
 us-r5evk,,,,101500,WLCB-LP,195176,US-WI,Slades Corners,tx,42.58,-88.29,0.1,,,,3,us-fcc-lms,2026-12-28
 us-2eajk,,,,101500,W268AT,138580,US-WI,Spooner,tx,45.79,-91.92,0.019,,,,3,us-fcc-lms,2026-12-28
+us-18fjc,19E2,A0,,101500,WIBA-FM,17385,US-WI,Sauk City,tx,43.06,-89.54,12,,,,3,us-fcc-lms,2026-12-29
 us-73y2z,,,,101700,W269CJ,150176,US-WI,Appleton,tx,44.22,-88.41,0.055,,,,3,us-fcc-lms,2026-12-28
 us-tqwre,,,,101700,W269DZ,201533,US-WI,Eagle River,tx,45.98,-89.25,0.25,,,,3,us-fcc-lms,2026-12-28
 us-vcr4j,,,,101700,W269BV,147262,US-WI,Elkhorn,tx,42.66,-88.50,0.027,,,,3,us-fcc-lms,2026-12-28
@@ -360,17 +363,18 @@ us-9qhsw,,,,101900,W270AJ,86397,US-WI,Green Bay,tx,44.48,-88.00,0.25,,,,3,us-fcc
 us-df6z2,,,,101900,W270AU,139064,US-WI,Madison,tx,43.05,-89.49,0.01,,,,3,us-fcc-lms,2026-12-28
 us-p4yyg,,,,101900,WOCT-LP,131805,US-WI,Oshkosh,tx,44.02,-88.54,0.1,,,,3,us-fcc-lms,2026-12-28
 us-whnb4,,,,101900,W270BC,148075,US-WI,Peshtigo,tx,45.06,-87.72,0.25,,,,3,us-fcc-lms,2026-12-28
-us-j3698,,,,101900,WDEZ,70522,US-WI,Wausau,tx,44.98,-89.60,100,,,,3,us-fcc-lms,2026-12-28
+us-j3698,,,,101900,WDEZ,70522,US-WI,Wausau,tx,44.92,-89.69,100,,,,3,us-fcc-lms,2026-12-28
 us-3xd35,,,,102100,W271AC,20616,US-WI,Appleton,tx,44.24,-88.50,0.038,,,,3,us-fcc-lms,2026-12-28
-us-kegz2,,,,102100,W271DQ,86124,US-WI,Baraboo,tx,43.28,-89.42,0.2,,,,3,us-fcc-lms,2026-12-28
-us-wdeq0,,,,102100,WRKU,85794,US-WI,Forestville,tx,44.77,-87.48,2.6,,,,3,us-fcc-lms,2026-12-28
-us-p2w3t,,,,102100,WLUM,63595,US-WI,Milwaukee,tx,43.04,-87.92,22,,,,3,us-fcc-lms,2026-12-28
+us-g675q,,,,102100,W271DQ,86124,US-WI,Baraboo,tx,43.43,-89.65,0.25,,,,3,us-fcc-lms,2026-12-28
+us-kegz2,,,,102100,W271DQ,86124,US-WI,Baraboo,tx,43.28,-89.42,0.2,,,2026-12-28,3,us-fcc-lms,2026-12-28
+us-wdeq0,,,,102100,WRKU,85794,US-WI,Forestville,tx,44.71,-87.41,2.6,,,,3,us-fcc-lms,2026-12-28
+us-p2w3t,,,,102100,WLUM,63595,US-WI,Milwaukee,tx,43.11,-87.93,8.8,,,,3,us-fcc-lms,2026-12-28
 us-08506,,,,102100,W271CM,56618,US-WI,Sparta,tx,43.97,-90.86,0.25,,,,3,us-fcc-lms,2026-12-28
-us-a86qj,,,,102300,WQTC-FM,59609,US-WI,Manitowoc,tx,44.09,-87.66,4.5,,,,3,us-fcc-lms,2026-12-28
+us-a86qj,,,,102300,WQTC-FM,59609,US-WI,Manitowoc,tx,44.13,-87.63,4.5,,,,3,us-fcc-lms,2026-12-28
 us-8nzv7,,,,102300,W272BT,155161,US-WI,Mosinee,tx,44.79,-89.76,0.099,,,,3,us-fcc-lms,2026-12-28
 us-88ya5,,,,102300,W272AY,86507,US-WI,Park Falls,tx,45.88,-90.42,0.076,,,,3,us-fcc-lms,2026-12-28
 us-zrd7c,,,,102300,WVRQ-FM,57256,US-WI,Viroqua,tx,43.52,-90.86,3.3,,,,3,us-fcc-lms,2026-12-28
-us-qdcac,,,,102300,WAUH,87540,US-WI,Wautoma,tx,44.07,-89.29,5.3,,,,3,us-fcc-lms,2026-12-28
+us-qdcac,,,,102300,WAUH,87540,US-WI,Wautoma,tx,44.03,-89.15,5.3,,,,3,us-fcc-lms,2026-12-28
 us-cvq7m,,,,102300,WHTL-FM,72325,US-WI,Whitehall,tx,44.41,-91.28,1.55,,,,3,us-fcc-lms,2026-12-28
 us-r773v,,,,102500,WNWC-FM,49781,US-WI,Madison,tx,43.04,-89.51,50,,,,3,us-fcc-lms,2026-12-28
 us-fhdtq,,,,102500,WDYD-LP,131630,US-WI,Merrill,tx,45.21,-89.67,0.096,,,,3,us-fcc-lms,2026-12-28
@@ -380,7 +384,7 @@ us-y0qxm,,,,102500,W239CV,156035,US-WI,Oshkosh,tx,44.07,-88.54,0.25,,,,3,us-fcc-
 us-9vh6a,,,,102500,KDKE,71355,US-WI,Superior,tx,46.79,-92.12,100,,,,3,us-fcc-lms,2026-12-28
 us-jj39f,,,,102700,WIEC-LP,132418,US-WI,Eau Claire,tx,44.80,-91.49,0.054,,,,3,us-fcc-lms,2026-12-28
 us-99gf3,,,,102700,WKBH-FM,72206,US-WI,Onalaska,tx,43.72,-91.29,4,,,,3,us-fcc-lms,2026-12-28
-us-73y2z,,,,102700,WRVM,73974,US-WI,Suring,tx,44.99,-88.40,100,,,,3,us-fcc-lms,2026-12-28
+us-73y2z,,,,102700,WRVM,73974,US-WI,Suring,tx,45.00,-88.40,100,,,,3,us-fcc-lms,2026-12-28
 us-avge0,,,,102900,W275CR,201496,US-WI,Hurley,tx,46.47,-90.01,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6pkbd,,,,102900,WMUU-LP,197230,US-WI,Madison,tx,43.07,-89.39,0.059,,,,3,us-fcc-lms,2026-12-28
 us-xxycf,,,,102900,WHQG,36372,US-WI,Milwaukee,tx,43.05,-87.98,50,,,,3,us-fcc-lms,2026-12-28
@@ -388,11 +392,11 @@ us-kegz2,,,,102900,WBOO,59232,US-WI,Reedsburg,tx,43.59,-90.01,3.6,,,,3,us-fcc-lm
 us-8gfng,,,,102900,W275CH,56488,US-WI,Ripon,tx,43.85,-88.86,0.013,,,,3,us-fcc-lms,2026-12-28
 us-nkdpe,,,,102900,W275AC,43882,US-WI,Wausau,tx,44.98,-89.60,0.25,,,,3,us-fcc-lms,2026-12-28
 us-73y2z,,,,103100,W276BC,141054,US-WI,Ellison Bay,tx,45.24,-87.09,0.038,,,,3,us-fcc-lms,2026-12-28
-us-5ea5c,,,,103100,W276CO,143763,US-WI,Fond Du Lac,tx,43.78,-88.44,0.25,,,,3,us-fcc-lms,2026-12-28
+us-5ea5c,,,,103100,W276CO,143763,US-WI,Fond Du Lac,tx,43.78,-88.44,0.12,,,,3,us-fcc-lms,2026-12-28
 us-9wz48,,,,103100,W276CP,149979,US-WI,Hallie,tx,44.89,-91.39,0.25,,,,3,us-fcc-lms,2026-12-28
 us-fyjr8,,,,103100,W276DJ,200551,US-WI,Park Falls,tx,45.92,-90.45,0.25,,,,3,us-fcc-lms,2026-12-28
 us-bjgvm,,,,103100,WOGB,89,US-WI,Reedsville,tx,44.36,-87.99,3.6,,,,3,us-fcc-lms,2026-12-28
-us-rcj0r,,,,103300,W277CW,148016,US-WI,Hudson,tx,45.11,-92.71,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rcj0r,,,,103300,W277CW,148016,US-WI,Hudson,tx,45.09,-92.57,0.25,,,,3,us-fcc-lms,2026-12-28
 us-dnm7w,,,,103300,W266DX,203159,US-WI,Janesville,tx,42.80,-89.05,0.25,,,,3,us-fcc-lms,2026-12-28
 us-vcr4j,,,,103300,W277BM,147272,US-WI,Lake Geneva,tx,42.61,-88.43,0.019,,,,3,us-fcc-lms,2026-12-28
 us-d2vj5,,,,103300,W277AE,76223,US-WI,Madison,tx,43.04,-89.51,0.12,,,,3,us-fcc-lms,2026-12-28
@@ -402,43 +406,43 @@ us-6cq63,,,,103300,W277BR,150067,US-WI,Sheboygan,tx,43.77,-87.77,0.055,,,,3,us-f
 us-y7s42,,,,103300,W277BP,155773,US-WI,Sturgeon Bay,tx,44.84,-87.33,0.25,,,,3,us-fcc-lms,2026-12-28
 us-nxk0g,,,,103300,W241BQ,152779,US-WI,Watertown,tx,43.20,-88.76,0.25,,,,3,us-fcc-lms,2026-12-28
 us-qrz2b,,,,103300,W277AC,24447,US-WI,Waupun,tx,43.64,-88.72,0.25,,,,3,us-fcc-lms,2026-12-28
-us-c0151,,,,103300,WGLX-FM,73054,US-WI,Wisconsin Rapids,tx,44.42,-89.84,100,,,,3,us-fcc-lms,2026-12-28
+us-c0151,,,,103300,WGLX-FM,73054,US-WI,Wisconsin Rapids,tx,44.64,-89.85,100,,,,3,us-fcc-lms,2026-12-28
 us-kaypp,,,,103500,W278AU,155133,US-WI,Appleton,tx,44.26,-88.37,0.25,,,,3,us-fcc-lms,2026-12-28
 us-2van8,,,,103500,WCWL-LP,132491,US-WI,Clearwater Lake,tx,45.86,-89.19,0.096,,,,3,us-fcc-lms,2026-12-28
 us-a8xzw,,,,103500,WADR-LP,197277,US-WI,Janesville,tx,42.68,-89.02,0.1,,,,3,us-fcc-lms,2026-12-28
 us-q3ndd,,,,103500,WLSP-LP,193367,US-WI,Sun Prairie,tx,43.18,-89.23,0.022,,,,3,us-fcc-lms,2026-12-28
-us-k5xst,,,,103700,WWIB,63428,US-WI,Hallie,tx,45.11,-91.16,100,,,,3,us-fcc-lms,2026-12-28
-us-zwdmm,,,,103700,W279DD,141819,US-WI,New Richmond,tx,45.09,-92.57,0.25,,,,3,us-fcc-lms,2026-12-28
+us-k5xst,,,,103700,WWIB,63428,US-WI,Hallie,tx,45.10,-91.16,100,,,,3,us-fcc-lms,2026-12-28
+us-zwdmm,,,,103700,W279DD,141819,US-WI,New Richmond,tx,44.97,-92.67,0.25,,,,3,us-fcc-lms,2026-12-28
 us-8nzv7,,,,103700,W279EN,14545,US-WI,Phelps,tx,46.07,-89.08,0.027,,,,3,us-fcc-lms,2026-12-28
 us-b8k2x,,,,103700,WXSS,27031,US-WI,Wauwatosa,tx,43.10,-87.91,19.5,,,,3,us-fcc-lms,2026-12-28
 us-53k2d,,,,103900,WEQC,762365,US-WI,Crandon,tx,45.57,-88.88,13.5,,,,3,us-fcc-lms,2026-12-28
 us-8nzv7,,,,103900,W280DT,148608,US-WI,Lac Du Flambeau,tx,45.98,-89.89,0.24,,,,3,us-fcc-lms,2026-12-28
 us-w6jnq,,,,103900,WTPN,166060,US-WI,Westby,tx,43.61,-90.89,2.75,,,,3,us-fcc-lms,2026-12-28
-us-vkhdv,,,,103900,WVBO,69781,US-WI,Winneconne,tx,44.25,-88.75,25,,,,3,us-fcc-lms,2026-12-28
-us-efx21,,,,104100,WRLU,85829,US-WI,Algoma,tx,44.60,-87.44,2.4,,,,3,us-fcc-lms,2026-12-28
-us-qdwk9,,,,104100,WZEE,41980,US-WI,Madison,tx,43.05,-89.48,12,,,,3,us-fcc-lms,2026-12-28
-us-e9s3f,,,,104100,WXVM,57224,US-WI,Merrill,tx,45.22,-89.66,8.3,,,,3,us-fcc-lms,2026-12-28
+us-vkhdv,,,,103900,WVBO,69781,US-WI,Winneconne,tx,44.14,-88.48,25,,,,3,us-fcc-lms,2026-12-28
+us-efx21,,,,104100,WRLU,85829,US-WI,Algoma,tx,44.71,-87.41,2.4,,,,3,us-fcc-lms,2026-12-28
+us-e9s3f,,,,104100,WXVM,57224,US-WI,Merrill,tx,44.89,-89.65,8.3,,,,3,us-fcc-lms,2026-12-28
 us-2xx5p,,,,104100,WXRW-LP,195569,US-WI,Milwaukee,tx,43.07,-87.90,0.1,,,,3,us-fcc-lms,2026-12-28
 us-e6mgz,,,,104100,W281AV,141117,US-WI,Sheboygan,tx,43.77,-87.77,0.038,,,,3,us-fcc-lms,2026-12-28
+us-qdwk9,1718,A0,,104100,WZEE,41980,US-WI,Madison,tx,43.05,-89.49,12,,,,3,us-fcc-lms,2026-12-29
 us-dsx8p,,,,104300,WBQR-LP,195638,US-WI,Brookfield,tx,43.10,-88.10,0.1,,,,3,us-fcc-lms,2026-12-28
 us-4dhj9,,,,104300,W282BU,154110,US-WI,Prairie Du Chien,tx,43.06,-91.10,0.25,,,,3,us-fcc-lms,2026-12-28
-us-2vm1r,,,,104300,WFZZ,7120,US-WI,Seymour,tx,44.51,-88.33,5.6,,,,3,us-fcc-lms,2026-12-28
-us-c6g12,,,,104500,WAXX,9866,US-WI,Eau Claire,tx,44.83,-91.45,5.2,,,,3,us-fcc-lms,2026-12-28
+us-2vm1r,,,,104300,WFZZ,7120,US-WI,Seymour,tx,44.52,-88.33,5.6,,,,3,us-fcc-lms,2026-12-28
+us-c6g12,,,,104500,WAXX,9866,US-WI,Eau Claire,tx,44.66,-90.96,100,,,,3,us-fcc-lms,2026-12-28
 us-0wp2j,,,,104500,W283DD,200517,US-WI,Marinette,tx,45.07,-87.67,0.25,,,,3,us-fcc-lms,2026-12-28
 us-9krry,,,,104500,WXER,60042,US-WI,Plymouth,tx,43.73,-88.05,5.1,,,,3,us-fcc-lms,2026-12-28
 us-s2y9k,,,,104500,WSLD,60612,US-WI,Whitewater,tx,42.73,-88.75,6,,,,3,us-fcc-lms,2026-12-28
-us-kt0c5,,,,104700,WZOS,34905,US-WI,Berlin,tx,43.95,-88.99,6,,,,3,us-fcc-lms,2026-12-28
+us-kt0c5,,,,104700,WZOS,34905,US-WI,Berlin,tx,43.91,-88.89,6,,,,3,us-fcc-lms,2026-12-28
 us-w3vd4,,,,104700,WSWJ-LP,194350,US-WI,Hager City,tx,44.62,-92.56,0.023,,,,3,us-fcc-lms,2026-12-28
 us-eahzg,,,,104700,W284CW,138668,US-WI,Madison,tx,43.17,-89.26,0.25,,,,3,us-fcc-lms,2026-12-28
 us-zhgf2,,,,104700,WPBO-LP,788421,US-WI,Platteville,tx,42.76,-90.41,0.004,,,,3,us-fcc-lms,2026-12-28
-us-awwgb,,,,104700,WDDW,53506,US-WI,Sturtevant,tx,42.75,-87.89,4.2,,,,3,us-fcc-lms,2026-12-28
+us-awwgb,,,,104700,WDDW,53506,US-WI,Sturtevant,tx,42.86,-87.84,4.2,,,,3,us-fcc-lms,2026-12-28
 us-8rg2p,,,,104700,WHWA,184111,US-WI,Washburn,tx,46.61,-90.84,25,,,,3,us-fcc-lms,2026-12-28
 us-67x2f,,,,104900,WZEZ,66824,US-WI,Balsam Lake,tx,45.49,-92.19,22,,,,3,us-fcc-lms,2026-12-28
 us-3xd35,,,,104900,WPCK,119,US-WI,Denmark,tx,44.49,-87.76,10,,,,3,us-fcc-lms,2026-12-28
 us-tdcqf,,,,104900,WTKM-FM,34303,US-WI,Hartford,tx,43.28,-88.38,5.8,,,,3,us-fcc-lms,2026-12-28
 us-4v5mm,,,,104900,WEQL,7057,US-WI,La Crosse,tx,43.72,-91.29,0.8,,,,3,us-fcc-lms,2026-12-28
 us-rx35m,,,,104900,WCWB,2109,US-WI,Marathon,tx,44.84,-89.77,21,,,,3,us-fcc-lms,2026-12-28
-us-vtj9y,,,,104900,WNFM,59234,US-WI,Reedsburg,tx,43.54,-90.03,3.2,,,,3,us-fcc-lms,2026-12-28
+us-vtj9y,,,,104900,WNFM,59234,US-WI,Reedsburg,tx,43.59,-90.01,3.2,,,,3,us-fcc-lms,2026-12-28
 us-751wp,,,,105100,W286DS,140786,US-WI,Appleton,tx,44.25,-88.44,0.12,,,,3,us-fcc-lms,2026-12-28
 us-hezch,,,,105100,W286CK,150461,US-WI,Eau Claire,tx,44.80,-91.47,0.185,,,,3,us-fcc-lms,2026-12-28
 us-85pwp,,,,105100,WSBW,165986,US-WI,Ephraim,tx,45.23,-87.09,3.1,,,,3,us-fcc-lms,2026-12-28
@@ -458,17 +462,17 @@ us-brnwc,,,,105700,WCFW,7874,US-WI,Chippewa Falls,tx,44.87,-91.29,25,,,,3,us-fcc
 us-zmtwd,,,,105700,WPGR-LP,132243,US-WI,Clear Lake,tx,45.26,-92.17,0.022,,,,3,us-fcc-lms,2026-12-28
 us-mdnwb,,,,105700,W289CB,157544,US-WI,Milwaukee,tx,43.10,-87.91,0.25,,,,3,us-fcc-lms,2026-12-28
 us-x387p,,,,105700,W289CT,203254,US-WI,Minocqua,tx,45.82,-89.72,0.25,,,,3,us-fcc-lms,2026-12-28
-us-xkxjk,,,,105700,WXCX,85876,US-WI,Siren,tx,45.85,-92.45,6,,,,3,us-fcc-lms,2026-12-28
-us-xa8rs,,,,105900,WWHG,59612,US-WI,Evansville,tx,42.73,-89.26,1.7,,,,3,us-fcc-lms,2026-12-28
+us-xkxjk,,,,105700,WXCX,85876,US-WI,Siren,tx,45.83,-92.48,6,,,,3,us-fcc-lms,2026-12-28
+us-xa8rs,,,,105900,WWHG,59612,US-WI,Evansville,tx,42.73,-89.25,1.7,,,,3,us-fcc-lms,2026-12-28
 us-wxf26,,,,105900,WKPO,164089,US-WI,Soldiers Grove,tx,43.57,-90.82,25,,,,3,us-fcc-lms,2026-12-28
 us-cr98q,,,,105900,WSNP-LP,191760,US-WI,Stevens Point,tx,44.53,-89.56,0.1,,,,3,us-fcc-lms,2026-12-28
 us-c14wf,,,,105900,WEGZ,15972,US-WI,Washburn,tx,46.69,-90.99,100,,,,3,us-fcc-lms,2026-12-28
-us-cqae7,,,,106100,WCWI,57267,US-WI,Adams,tx,43.95,-89.82,6,,,,3,us-fcc-lms,2026-12-28
+us-cqae7,,,,106100,WCWI,57267,US-WI,Adams,tx,43.96,-89.83,6,,,,3,us-fcc-lms,2026-12-28
 us-2nzx4,,,,106100,WACD,49814,US-WI,Antigo,tx,45.11,-89.15,10,,,,3,us-fcc-lms,2026-12-28
 us-3xd35,,,,106100,W291CM,155872,US-WI,Appleton,tx,44.29,-88.35,0.013,,,,3,us-fcc-lms,2026-12-28
-us-gmac1,,,,106100,WMIL-FM,63919,US-WI,Waukesha,tx,43.09,-87.90,12,,,,3,us-fcc-lms,2026-12-28
+us-gmac1,1533,A0,,106100,WMIL-FM,63919,US-WI,Waukesha,tx,43.10,-87.90,12,,,,3,us-fcc-lms,2026-12-29
 us-1pa0m,,,,106300,W292EG,142726,US-WI,Eau Claire,tx,44.80,-91.47,0.13,,,,3,us-fcc-lms,2026-12-28
-us-8sjm8,,,,106300,WQCC,43209,US-WI,La Crosse,tx,43.72,-91.29,0.3,,,,3,us-fcc-lms,2026-12-28
+us-8sjm8,,,,106300,WQCC,43209,US-WI,La Crosse,tx,43.85,-91.20,18,,,,3,us-fcc-lms,2026-12-28
 us-8nzv7,,,,106300,W292CG,36490,US-WI,Land O' Lakes,tx,46.13,-89.21,0.12,,,,3,us-fcc-lms,2026-12-28
 us-brg3k,,,,106300,WWQM-FM,19623,US-WI,Middleton,tx,43.05,-89.49,4.5,,,,3,us-fcc-lms,2026-12-28
 us-kaypp,,,,106300,W292FA,148035,US-WI,Oshkosh,tx,44.14,-88.55,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -477,38 +481,38 @@ us-djvzy,,,,106300,WPLT,5039,US-WI,Sarona,tx,45.67,-91.98,3.4,,,,3,us-fcc-lms,20
 us-kaypp,,,,106300,W292DR,155962,US-WI,Wrightstown,tx,44.36,-87.99,0.25,,,,3,us-fcc-lms,2026-12-28
 us-bcf1n,,,,106500,WYTE,24444,US-WI,Marshfield,tx,44.64,-89.85,100,,,,3,us-fcc-lms,2026-12-28
 us-8nr0s,,,,106500,W293CX,155072,US-WI,Milwaukee,tx,43.07,-87.95,0.099,,,,3,us-fcc-lms,2026-12-28
-us-wz0m6,,,,106500,WHBZ,41614,US-WI,Sheboygan Falls,tx,43.71,-87.71,6,,,,3,us-fcc-lms,2026-12-28
+us-wz0m6,,,,106500,WHBZ,41614,US-WI,Sheboygan Falls,tx,43.72,-87.73,6,,,,3,us-fcc-lms,2026-12-28
 us-ejth8,,,,106500,WKCH,59406,US-WI,Whitewater,tx,42.91,-88.75,6,,,,3,us-fcc-lms,2026-12-28
 us-jrgjp,,,,106700,WKRU,31912,US-WI,Allouez,tx,44.48,-87.94,25,,,,3,us-fcc-lms,2026-12-28
-us-2va68,,,,106700,WATQ,36357,US-WI,Chetek,tx,45.32,-91.62,35,,,,3,us-fcc-lms,2026-12-28
+us-2va68,,,,106700,WATQ,36357,US-WI,Chetek,tx,45.18,-91.73,35,,,,3,us-fcc-lms,2026-12-28
 us-gxkpe,,,,106700,W294CU,202363,US-WI,Lacrosse,tx,44.09,-91.34,0.25,,,,3,us-fcc-lms,2026-12-28
 us-anbkg,,,,106700,WRIS-FM,89056,US-WI,Mount Horeb,tx,43.01,-89.87,2.9,,,,3,us-fcc-lms,2026-12-28
-us-y0qxm,,,,106900,W300CM,156021,US-WI,Appleton,tx,44.23,-88.47,0.025,,,,3,us-fcc-lms,2026-12-28
+us-y0qxm,,,,106900,W300CM,156021,US-WI,Appleton,tx,44.23,-88.47,0.09,,,,3,us-fcc-lms,2026-12-28
 us-1j94z,,,,106900,WLGE,170981,US-WI,Baileys Harbor,tx,45.05,-87.14,6,,,,3,us-fcc-lms,2026-12-28
 us-gypkd,,,,106900,WRXS,67484,US-WI,Brookfield,tx,43.05,-87.98,4.4,,,,3,us-fcc-lms,2026-12-28
 us-jk9d9,,,,106900,WPAK-FM,191574,US-WI,Tigerton,tx,44.60,-88.89,3.5,,,,3,us-fcc-lms,2026-12-28
-us-0n0wh,,,,106900,WNNO-FM,2806,US-WI,Wisconsin Dells,tx,43.61,-89.61,6,,,,3,us-fcc-lms,2026-12-28
+us-0n0wh,,,,106900,WNNO-FM,2806,US-WI,Wisconsin Dells,tx,43.64,-89.72,6,,,,3,us-fcc-lms,2026-12-28
 us-8nzv7,,,,107100,W296AD,14549,US-WI,Eagle River,tx,45.88,-89.22,0.25,,,,3,us-fcc-lms,2026-12-28
 us-hy8ys,,,,107100,WFON,36420,US-WI,Fond Du Lac,tx,43.84,-88.37,6,,,,3,us-fcc-lms,2026-12-28
 us-aar99,,,,107100,W296DL,200364,US-WI,Medford,tx,45.16,-90.34,0.25,,,,3,us-fcc-lms,2026-12-28
 us-7p2qx,,,,107100,WOCO-FM,36465,US-WI,Oconto,tx,44.89,-87.96,3,,,,3,us-fcc-lms,2026-12-28
-us-49sba,,,,107100,WPVL-FM,35513,US-WI,Platteville,tx,42.75,-90.47,4.2,,,,3,us-fcc-lms,2026-12-28
+us-49sba,,,,107100,WPVL-FM,35513,US-WI,Platteville,tx,42.69,-90.62,4.2,,,,3,us-fcc-lms,2026-12-28
 us-d3es1,,,,107100,WLBI-LP,132459,US-WI,Tomahawk,tx,45.47,-89.71,0.1,,,,3,us-fcc-lms,2026-12-28
 us-tkc9g,,,,107300,W297CH,201577,US-WI,Durand,tx,44.58,-91.91,0.25,,,,3,us-fcc-lms,2026-12-28
 us-99des,,,,107300,WSJY,24442,US-WI,Fort Atkinson,tx,42.80,-89.05,26,,,,3,us-fcc-lms,2026-12-28
 us-6vtqx,,,,107300,W297BY,150179,US-WI,Franklin,tx,42.86,-87.84,0.25,,,,3,us-fcc-lms,2026-12-28
-us-bpm0n,,,,107300,WNXR,8611,US-WI,Iron River,tx,46.59,-91.25,21,,,,3,us-fcc-lms,2026-12-28
+us-bpm0n,,,,107300,WNXR,8611,US-WI,Iron River,tx,46.55,-91.41,21,,,,3,us-fcc-lms,2026-12-28
 us-tny8h,,,,107300,W297CK,200508,US-WI,Sheboygan,tx,43.72,-87.74,0.25,,,,3,us-fcc-lms,2026-12-28
 us-4bhm1,,,,107300,W297BW,148535,US-WI,Viroqua,tx,43.57,-90.82,0.25,,,,3,us-fcc-lms,2026-12-28
 us-68ph8,,,,107300,W297AK,144858,US-WI,Waupaca,tx,44.36,-89.10,0.027,,,,3,us-fcc-lms,2026-12-28
 us-73y2z,,,,107300,W297AH,143483,US-WI,Wautoma,tx,44.09,-89.21,0.08,,,,3,us-fcc-lms,2026-12-28
 us-sgav9,,,,107500,W298DK,202401,US-WI,Amery,tx,45.40,-92.42,0.25,,,,3,us-fcc-lms,2026-12-28
 us-4fm3a,,,,107500,WDUZ-FM,6861,US-WI,Brillion,tx,44.36,-87.99,3.6,,,,3,us-fcc-lms,2026-12-28
-us-ke41z,,,,107500,WCCN-FM,10029,US-WI,Neillsville,tx,44.57,-90.59,100,,,,3,us-fcc-lms,2026-12-28
+us-ke41z,,,,107500,WCCN-FM,10029,US-WI,Neillsville,tx,44.59,-90.62,100,,,,3,us-fcc-lms,2026-12-28
 us-52ayy,,,,107500,W298BV,148633,US-WI,Rhinelander,tx,45.69,-89.36,0.17,,,,3,us-fcc-lms,2026-12-28
 us-ja486,,,,107700,W299AC,63805,US-WI,La Crosse,tx,43.76,-91.29,0.092,,,,3,us-fcc-lms,2026-12-28
 us-6sed1,,,,107700,WLWR-LP,131536,US-WI,Marinette,tx,45.12,-87.62,0.1,,,,3,us-fcc-lms,2026-12-28
-us-pc7yk,,,,107700,WVCY-FM,73059,US-WI,Milwaukee,tx,42.96,-88.08,43,,,,3,us-fcc-lms,2026-12-28
+us-pc7yk,,,,107700,WVCY-FM,73059,US-WI,Milwaukee,tx,42.96,-88.07,43,,,,3,us-fcc-lms,2026-12-28
 us-e6mgz,,,,107700,W299BW,140762,US-WI,Oshkosh,tx,44.06,-88.53,0.05,,,,3,us-fcc-lms,2026-12-28
 us-9pwhg,,,,107700,W299CQ,200349,US-WI,Rice Lake,tx,45.51,-91.77,0.25,,,,3,us-fcc-lms,2026-12-28
 us-s83ew,,,,107700,W299CD,157727,US-WI,Richland Center,tx,43.32,-90.43,0.16,,,,3,us-fcc-lms,2026-12-28

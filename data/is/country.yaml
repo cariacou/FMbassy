@@ -5,7 +5,9 @@ fm_low_khz: 87500
 fm_high_khz: 108000
 fm_step_khz: 50
 am_step_khz: 9
-fm_level: some
+fm_level: national
+fm_as_of: 2026-12-29
+fm_basis: All transmitters of Rás 1 and Rás 2 from RÚV's own table, Útvarp Saga and Lindin from their own pages; the other private stations in Reykjavík from Wikipedia (confidence 1)
 am_level: none
 dab_level: none
-notes: Reykjavík's frequencies of the national stations and a few local ones from Wikipedia. The transmitter network outside Reykjavík is missing: neither the regulator nor RÚV offers a list that could be found.
+notes: Missing: Bylgjan's transmitters outside Reykjavík and a second source for its frequency there, K100, Gullbylgjan and the other private stations. RÚV counts about 230 FM transmitters.

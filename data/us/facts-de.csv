@@ -1,8 +1,8 @@
 station,website,wikidata,genre,languages,owner,conf,src,src2,seen
 us-19gr1,,Q54953585,,,Loud Media,1,en-wikipedia,,2026-12-28
 us-19gr1,https://www.951wsnj.com,Q54953585,rock,,,3,station-websites,en-wikipedia,2026-12-28
-us-1cgtt,,Q7957492,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-1cgtt,https://foxsports1290am.iheart.com/,Q7957492,sport,,,3,station-websites,en-wikipedia,2026-12-28
+us-1cgtt,https://foxsports1290am.iheart.com/,Q7957492,sport,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-1cgtt,,Q7957492,,,,3,wikidata-ids,,2026-12-28
 us-36cys,,Q7946386,top-40,,Forever Media,1,en-wikipedia,,2026-12-28
 us-36cys,https://www.foreverdelmarva.com/eagle977/,Q7946386,,,,3,station-websites,en-wikipedia,2026-12-28
 us-3zhgs,,Q7957638,,,"Priority Radio, Inc.",1,en-wikipedia,,2026-12-28
@@ -29,8 +29,8 @@ us-8bznf,,Q7953006,jazz,,Brandywine School District Board of Education,1,en-wiki
 us-8bznf,https://mphs.brandywineschools.org/learning/wmph-917-fm-radio,Q7953006,,,,3,station-websites,en-wikipedia,2026-12-28
 us-c0k4r,,Q7951818,,,"The Bridge of Hope, Inc.",1,en-wikipedia,,2026-12-28
 us-c0k4r,https://www.wearethebridge.org/,Q7951818,religion,,,3,station-websites,en-wikipedia,2026-12-28
-us-cy67p,,Q7948575,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-cy67p,https://wdsd.iheart.com/,Q7948575,country,,,3,station-websites,en-wikipedia,2026-12-28
+us-cy67p,https://wdsd.iheart.com/,Q7948575,country,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-cy67p,,Q7948575,,,,3,wikidata-ids,,2026-12-28
 us-dfsxh,https://radiorehoboth.com/,Q104862058,rock,,"East Sussex Public Broadcasting Company, Inc.",1,en-wikipedia,,2026-12-28
 us-dfsxh,,Q104862058,,,,3,wikidata-ids,,2026-12-28
 us-dptdx,,Q7951578,top-40,,"Ritmo Broadcasting, LLC",1,en-wikipedia,,2026-12-28
@@ -53,12 +53,12 @@ us-jhvcf,,,hip-hop,en,,2,en-wikipedia,radio-browser,2026-12-28
 us-jhvcf,https://power1017.com/,Q7958272,,,,3,station-websites,en-wikipedia,2026-12-28
 us-k347n,https://www.foreverdelmarva.com/cool955/,Q7958190,oldies,,Forever Media,1,en-wikipedia,,2026-12-28
 us-k347n,,Q7958190,,,,3,wikidata-ids,,2026-12-28
-us-kbr6g,,Q7954963,soft-rock,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-kbr6g,https://929tomfm.iheart.com/,Q7954963,,,,3,station-websites,en-wikipedia,2026-12-28
+us-kbr6g,https://929tomfm.iheart.com/,Q7954963,soft-rock,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-kbr6g,,Q7954963,,,,3,wikidata-ids,,2026-12-28
 us-md6f4,,Q7953768,,,Irie Radio,1,en-wikipedia,,2026-12-28
 us-md6f4,https://ocean98.com/,Q7953768,rock,,,3,station-websites,en-wikipedia,2026-12-28
 us-mywfs,,Q7950728,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-mywfs,https://wilm.iheart.com/,,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-mywfs,https://wilm.iheart.com/,,news,,,2,en-wikipedia,radio-browser,2026-12-28
 us-nfq4t,,Q7948362,,,Draper Holdings Business Trust,1,en-wikipedia,,2026-12-28
 us-nfq4t,https://www.wdel.com/,Q7948362,news,,,3,station-websites,en-wikipedia,2026-12-28
 us-nwsds,,Q104862052,,,Afro-American Historical Society of Delaware,1,en-wikipedia,,2026-12-28
@@ -74,8 +74,8 @@ us-rm5ay,,Q7956275,,,Delaware Department of Transportation,1,en-wikipedia,,2026-
 us-rm5ay,https://deldot.gov/Traffic/wtmc/,Q7956275,,,,3,station-websites,en-wikipedia,2026-12-28
 us-skg8z,,Q7954901,religion,,"Peter & John Radio Fellowship, Inc",1,en-wikipedia,,2026-12-28
 us-skg8z,https://www.brightfm.com,Q7954901,,,,3,station-websites,en-wikipedia,2026-12-28
-us-svphv,,Q7957310,religion,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
-us-svphv,https://www.klove.com/,Q7957310,,,,3,station-websites,en-wikipedia,2026-12-28
+us-svphv,http://www.klove.com/,Q7957310,religion,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
+us-svphv,,Q7957310,,,,3,wikidata-ids,,2026-12-28
 us-tq7mh,,Q7949665,,,,1,en-wikipedia,,2026-12-28
 us-tq7mh,https://www.wgmd.com,Q7949665,talk,,,3,station-websites,en-wikipedia,2026-12-28
 us-vk31t,,Q85813851,,,Newark Community Radio Inc,1,en-wikipedia,,2026-12-28
@@ -83,8 +83,8 @@ us-vk31t,http://radionewark.org,,talk,,,2,en-wikipedia,radio-browser,2026-12-28
 us-vk31t,,Q85813851,,,,3,wikidata-ids,,2026-12-28
 us-w5bv9,https://www.foreverdelmarva.com/thechicken1013/,Q7953288,country,,Forever Media,1,en-wikipedia,,2026-12-28
 us-w5bv9,,Q7953288,,,,3,wikidata-ids,,2026-12-28
-us-xp3px,,Q7948518,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-xp3px,https://wdov.iheart.com/,Q7948518,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-xp3px,https://wdov.iheart.com/,Q7948518,news,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-xp3px,,Q7948518,,,,3,wikidata-ids,,2026-12-28
 us-yt40f,,Q7955962,top-40,,Draper Holdings Business Trust,1,en-wikipedia,,2026-12-28
 us-yt40f,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
 us-yt40f,https://www.wstw.com/,Q7955962,,,,3,station-websites,en-wikipedia,2026-12-28

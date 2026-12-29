@@ -25,6 +25,10 @@ Every importer writes through `stationdb.save` (tools/stationdb.py); `common.Tab
    (it writes `docs/BLOCKED.md`). Importers refuse such a source, the next import drops its rows, and the check fails on it. Look there
    first when you find a new source. Never add rows copied from a blocked source, not even marked as such.
 
+**Names, closures and doubles a person looked up** are in `data/_tables/name_decisions.csv`, one line each with the page that proves it: `name`, `noname`, `close`, `merge`, `move`. After every import
+`python tools/importers/station_names.py [cc ...]` lays them over the country again (the `run` column of `refresh.csv` does it). A name goes into `names.csv` as the brand, source `station-names`; the
+regulator's stays in `stations.csv`. A test fails when an import has undone a line. A wrong name you find: add a line, never edit `names.csv` by hand.
+
 `data/<cc>/ids.txt` holds the retired ids, one `<id> retired` a line: the station was taken out on purpose (its source may not be used), and the id is never used again.
 `python tools/check.py --base origin/main` refuses a change that loses an id. After an import look at what `tools/refresh.py` reports with LOOK: an id whose name and transmitters are all others
 may have been given to a different station.
@@ -33,6 +37,7 @@ A row may have `origin={field: [(src, conf, seen, url)]}` (`euwest_lib.Build` do
 the row or the value goes. A station may have `aka="One | Two"`: `stationdb.save` files the names, and the old name of a renamed station as `former`.
 
 What is due, and how each source is read again: [REFRESH.md](REFRESH.md). Once a month: `python tools/check_links.py --state <file outside git>`.
+Every quarter: `python -I tools/lost_websites.py --fetch`. A domain a station gives up is soon a gambling page; the tool lists them, and `data/_tables/lost_hosts.csv` keeps them out.
 
 ## Taking something out on request
 Add the source to `data/_tables/blocked.csv` with the status `removed`, run `python tools/blocked.py`, delete `data/_sources/<id>.yaml`, and take its
@@ -44,7 +49,7 @@ sh tools/prepush.sh                                                  # all check
 python tools/build.py --previous <last index.json> --earlier-pictures <folder with the logos-*.sqlite of the releases before>
 python tools/readme.py && python tools/frontpage.py --png            # README, COVERAGE.md, numbers.json, UPDATES.md, credits: commit them
 python tools/release.py build <folder of originals> --previous <last index.json>
-python tools/release_notes.py build
+python tools/release_notes.py build --previous <last index.json> --news <what is new, a text file>
 ```
 The files of `build/` then go into a release with the tag `v<version>`. The newest release is the one devices find ([UPDATES.md](UPDATES.md)), so a trial is never published as a normal release.
 After a take-down build without `--earlier-pictures`.

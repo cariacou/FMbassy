@@ -221,7 +221,7 @@ at-h3kk7,A8FF,E0,,89800,,,AT-5,Tamsweg,tx,47.12,13.81,0.0372,,,,3,at-rtr,2026-12
 at-tk699,A201,E0,,89900,,,AT-6,Kalwang,tx,47.41,14.75,0.012,,,,3,at-rtr,2026-12-28
 at-ptcym,A746,E0,,89900,,,AT-4,S Georgen Att,tx,47.93,13.43,0.1122,,,,3,at-rtr,2026-12-28
 at-fpchb,AA40,E0,,89900,,,AT-7,Reutte 1,tx,47.48,10.64,0.2818,,,,3,at-rtr,2026-12-28
-at-5jacz,AC0C,E0,,89900,,,AT-9,Wien 1,tx,48.28,16.33,100,,,,3,at-rtr,2026-12-28
+at-5jacz,AC0C,E0,RADIO-W,89900,,,AT-9,Wien 1,tx,48.28,16.33,100,,,,3,at-rtr,2026-12-29
 at-tk699,A201,E0,,90000,,,AT-6,Breitenau Mixn,tx,47.39,15.41,0.02,,,,3,at-rtr,2026-12-28
 at-tk699,A201,E0,,90000,,,AT-4,Engelhartszell,tx,48.51,13.74,0.02,,,,3,at-rtr,2026-12-28
 at-tk699,A201,E0,,90000,,,AT-7,Laengenfeld,tx,47.06,10.97,0.015,,,,3,at-rtr,2026-12-28
@@ -919,7 +919,7 @@ at-tk699,A201,E0,,97700,,,AT-5,Hallein,tx,47.65,13.09,0.08,,,,3,at-rtr,2026-12-2
 at-fbhmj,A203,E0,,97700,,,AT-6,S Kathrein Hau,tx,47.48,15.71,0.004,,,,3,at-rtr,2026-12-28
 at-xppzz,A213,E0,,97700,,,AT-5,Lend,tx,47.28,13.10,0.2,,,,3,at-rtr,2026-12-28
 at-h3kk7,A3FF,E0,,97700,,,AT-7,Hintertux 2,tx,47.11,11.68,0.0708,,,,3,at-rtr,2026-12-28
-at-h3kk7,A3FF,E0,,97700,,,AT-6,Obdach,tx,47.09,14.70,0.1,,,,3,at-rtr,2026-12-28
+at-h3kk7,A3FF,E0,kronehit,97700,,,AT-6,Obdach,tx,47.09,14.70,0.1,,,,3,at-rtr,2026-12-29
 at-h3kk7,A9FF,E0,,97700,,,AT-6,Obdach,tx,47.09,14.70,0.1,,,,3,at-rtr,2026-12-28
 at-bzhac,AA0A,E0,,97700,,,AT-7,S Leonhard Pzt,tx,47.12,10.81,0.0302,,,,3,at-rtr,2026-12-28
 at-h3kk7,AAFF,E0,,97700,,,AT-7,Hintertux 2,tx,47.11,11.68,0.0708,,,,3,at-rtr,2026-12-28
@@ -1273,7 +1273,7 @@ at-h3kk7,A3FF,E0,,102100,,,AT-7,Sillian,tx,46.74,12.46,0.1,,,,3,at-rtr,2026-12-2
 at-g8g3c,A540,E0,,102100,,,AT-2,Steuerberg,tx,46.77,14.10,0.1002,,,,3,at-rtr,2026-12-28
 at-w27rb,A952,E0,,102100,,,AT-6,Gratkorn,tx,47.14,15.37,0.0813,,,,3,at-rtr,2026-12-28
 at-h3kk7,AAFF,E0,,102100,,,AT-7,Sillian,tx,46.74,12.46,0.1,,,,3,at-rtr,2026-12-28
-at-2dnn4,AC62,E0,,102100,,,AT-9,Wien Innere Stadt,tx,48.21,16.38,0.1,,,,3,at-rtr,2026-12-28
+at-2dnn4,AC62,E0,WELLE 1,102100,,,AT-9,Wien Innere Stadt,tx,48.21,16.38,0.1,,,,3,at-rtr,2026-12-29
 at-ctq43,A3DD,E0,,102200,,,AT-2,Greifenburg 2,tx,46.72,13.15,0.1,,,,3,at-rtr,2026-12-28
 at-2f5hk,A3E0,E0,,102200,,,AT-6,Leibnitz 1,tx,46.77,15.57,0.1585,,,,3,at-rtr,2026-12-28
 at-46vt5,A647,E0,,102200,,,AT-3,Lunz 2,tx,47.86,15.08,0.1995,,,,3,at-rtr,2026-12-28
@@ -1436,7 +1436,7 @@ at-h3kk7,A9FF,E0,,103700,,,AT-6,Rottenmann,tx,47.54,14.34,0.1995,,,,3,at-rtr,202
 at-0a9c9,AA54,E0,,103700,,,AT-7,Mayrhofen 1,tx,47.20,11.90,0.1,,,,3,at-rtr,2026-12-28
 at-0a9c9,AA54,E0,,103700,,,AT-7,Niederndorf,tx,47.62,12.22,0.0501,,,,3,at-rtr,2026-12-28
 at-h3kk7,AAFF,E0,,103700,,,AT-7,Prutz,tx,47.06,10.68,0.1,,,,3,at-rtr,2026-12-28
-at-xppzz,A213,E0,,103800,,,AT-9,Wien 1,tx,48.28,16.33,100,,,,3,at-rtr,2026-12-28
+at-xppzz,A213,E0,FM4,103800,,,AT-9,Wien 1,tx,48.28,16.33,100,,,,3,at-rtr,2026-12-29
 at-46vt5,AA47,E0,,103800,,,AT-7,Inzing 2,tx,47.24,11.22,0.5012,,,,3,at-rtr,2026-12-28
 at-46vt5,AC47,E0,,103800,,,AT-7,Inzing 2,tx,47.24,11.22,0.5012,,,,3,at-rtr,2026-12-28
 at-fbhmj,A203,E0,,103900,,,AT-7,Kufstein,tx,47.48,12.43,4.5,,,,3,at-rtr,2026-12-28
@@ -1547,7 +1547,7 @@ at-2f5hk,A3E0,E0,,105300,,,AT-5,Schwarzach Pg,tx,47.31,13.24,0.3162,,,,3,at-rtr,
 at-2f5hk,A3E0,E0,,105300,,,AT-7,Woergl 4,tx,47.49,12.11,0.1,,,,3,at-rtr,2026-12-28
 at-h3kk7,A3FF,E0,,105300,,,AT-2,Brueckl,tx,46.73,14.51,0.3162,,,,3,at-rtr,2026-12-28
 at-h3kk7,A3FF,E0,,105300,,,AT-8,S Gallenkirch 2,tx,47.03,9.97,0.0316,,,,3,at-rtr,2026-12-28
-at-h3kk7,A3FF,E0,,105300,,,AT-3,S Poelten,tx,48.33,15.34,100,,,,3,at-rtr,2026-12-28
+at-h3kk7,A3FF,E0,kronehit,105300,,,AT-3,S Poelten,tx,48.33,15.34,100,,,,3,at-rtr,2026-12-29
 at-h3kk7,A3FF,E0,,105300,,,AT-8,Sonntag,tx,47.23,9.92,0.0316,,,,3,at-rtr,2026-12-28
 at-h3kk7,A5FF,E0,,105300,,,AT-2,Brueckl,tx,46.73,14.51,0.3162,,,,3,at-rtr,2026-12-28
 at-h3kk7,A6FF,E0,,105300,,,AT-3,S Poelten,tx,48.33,15.34,100,,,,3,at-rtr,2026-12-28

@@ -1,11 +1,17 @@
 table,station,key,field,src,url,conf,seen
+dab,ch-5dea8,421F E1 4241,label,onair-channels,,1,2026-12-29
+dab,ch-azbyd,42A1 E1 4241,label,onair-channels,,1,2026-12-29
+dab,ch-bc3jy,4F17 E1 4241,label,onair-channels,,1,2026-12-29
+dab,ch-gsxj8,4F20 E1 4241,label,onair-channels,,1,2026-12-29
 facts,ch-144j8,3,website,own-websites,https://www.radiocentral.ch/,3,2026-12-28
 facts,ch-1dy78,3,website,own-websites,https://www.radiopilatus.ch/,3,2026-12-28
+facts,ch-1ghxd,3,website,own-websites,https://www.radiofm1.ch/,3,2026-12-29
 facts,ch-1macr,2,website,own-websites,https://luxradio.ch/,2,2026-12-28
 facts,ch-2jrps,2,website,own-websites,https://www.radioswissclassic.ch/de,2,2026-12-28
 facts,ch-3ym5c,2,website,own-websites,https://www.radioswissjazz.ch/de,2,2026-12-28
 facts,ch-40hfx,3,website,own-websites,https://www.radiomunot.ch/,3,2026-12-28
 facts,ch-43x39,3,website,own-websites,https://www.grrif.ch/,3,2026-12-28
+facts,ch-4fmxv,1,website,own-websites,https://ajour.ch/canal3,1,2026-12-28
 facts,ch-5dea8,3,website,own-websites,https://www.radiolac.ch/,3,2026-12-28
 facts,ch-5ed0m,2,website,own-websites,https://radioreveil.ch/,2,2026-12-28
 facts,ch-5mrv3,3,website,own-websites,https://www.srf.ch/radio-srf-2-kultur,3,2026-12-28
@@ -16,6 +22,7 @@ facts,ch-7jvhz,3,website,own-websites,https://www.radiozuerisee.ch/,3,2026-12-28
 facts,ch-7pz6n,2,website,own-websites,https://toxic.fm/site/,2,2026-12-28
 facts,ch-7ydsv,3,website,own-websites,https://energy.ch/stations/energy-bern,3,2026-12-28
 facts,ch-882s1,2,website,own-websites,https://www.basilisk.ch/,2,2026-12-28
+facts,ch-8v28z,3,website,own-websites,https://www.rockstarradio.ch/,3,2026-12-29
 facts,ch-99h2b,3,website,own-websites,https://www.rhonefm.ch/,3,2026-12-28
 facts,ch-9q72t,3,website,own-websites,https://www.lora.ch/,3,2026-12-28
 facts,ch-9sbrg,3,website,own-websites,https://www.rfj.ch/,3,2026-12-28
@@ -38,6 +45,7 @@ facts,ch-kpkzd,3,website,own-websites,https://energy.ch/stations/energy-zuerich,
 facts,ch-kr035,2,website,own-websites,https://www.rts.ch/rts-premiere/,2,2026-12-28
 facts,ch-mh9td,3,website,own-websites,https://www.rts.ch/rts-couleur3,3,2026-12-28
 facts,ch-mpf85,3,website,own-websites,https://radio3i.ch/,3,2026-12-28
+facts,ch-nxybc,3,website,own-websites,https://www.yesfm.ch/,3,2026-12-29
 facts,ch-pam0d,3,website,own-websites,https://radioticino.com/,3,2026-12-28
 facts,ch-pnd7s,3,website,own-websites,https://www.rtn.ch/,3,2026-12-28
 facts,ch-q3enf,2,website,own-websites,https://www.kanalk.ch/,2,2026-12-28
@@ -56,3 +64,7 @@ facts,ch-y973p,3,website,own-websites,https://www.toponline.ch/radio-top/,3,2026
 facts,ch-yjtdr,2,website,own-websites,https://www.srf.ch/radio-srf-3,2,2026-12-28
 facts,ch-z6w25,2,website,own-websites,https://www.rts.ch/rts-option-musique/,2,2026-12-28
 facts,ch-zagbf,3,website,own-websites,https://www.neo1.ch/,3,2026-12-28
+fm,ch-5dea8,"95600 46.38,6.56 Publier Chez Demay 421F",pi,ch-rdnsmediaonegroupch-radiodns,http://rdns.mediaonegroup.ch/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ch-5mrv3,"107300 47.13,7.06 Nods Chasseral 43B2",pi,world-fm-receivers,,2,2026-12-29
+fm,ch-bc3jy,"103300 46.38,6.56 Publier Chez Demay 4F17",pi,ch-rdnsmediaonegroupch-radiodns,http://rdns.mediaonegroup.ch/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,ch-gsxj8,"106500 46.38,6.56 Publier Chez Demay 4F20",pi,ch-rdnsmediaonegroupch-radiodns,http://rdns.mediaonegroup.ch/radiodns/spi/3.1/SI.xml,3,2026-12-29

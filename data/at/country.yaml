@@ -17,5 +17,7 @@ fm_basis: Every FM transmitter of RTR's Medien-Frequenzbuch, with its PI
 am_level: complete
 am_as_of: 2026-12-28
 am_basis: RTR's Medien-Frequenzbuch
-dab_level: none
-notes: RTR writes a PI whose area digit varies as A4v3FF; both codes (A4FF and A3FF) are listed, as the broadcasters register them at RadioDNS. Its DAB multiplexes have programme names but no service ids, so DAB is empty.
+dab_level: most
+dab_as_of: 2026-12-28
+dab_basis: KommAustria's decisions on every multiplex, against the programmes its frequency book names today
+notes: RTR writes a PI whose area digit varies as A4v3FF; both codes (A4FF and A3FF) are listed, as the broadcasters register them at RadioDNS. DAB: missing are Servus Radio, Radio Grün Weiß and Radio MediaMarkt in Styria, on air since the last published table, and the ensemble id of Vienna's multiplex (mux 4530). Radio ONE, jö.live, arabella MAGIC, ERF Süd and INFORADIO: the table has their former names (confidence 2); oe24's id may have changed (1). On multiplex III a programme with five service ids has one for each region.

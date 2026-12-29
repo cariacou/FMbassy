@@ -1,6 +1,8 @@
 station,kind,lang,name,until,conf,src,src2,seen
 us-0165j,brand,en,Radio Alegria,,3,station-websites,en-wikipedia,2026-12-28
-us-0320v,brand,en,Radio Aleluya,,1,en-wikipedia,,2026-12-28
+us-01v1c,brand,,Bott Radio Network,,3,station-names,,2026-12-29
+us-0320v,brand,en,Radio Aleluya,,2,en-wikipedia,station-websites,2026-12-29
+us-0326d,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-03xfv,brand,en,TUDN Radio Lubbock,,1,en-wikipedia,,2026-12-28
 us-04fgf,brand,en,Radio Vida,,1,en-wikipedia,,2026-12-28
 us-056ht,brand,en,Timeless AM 1410,,1,en-wikipedia,,2026-12-28
@@ -10,21 +12,22 @@ us-098xy,brand,en,Radio Manantial,,3,station-websites,en-wikipedia,2026-12-28
 us-09a4c,brand,en,Houston's Eagle @ 106.9 & 107.5,,3,station-websites,en-wikipedia,2026-12-28
 us-0a503,brand,en,KPFT 90.1,,3,station-websites,en-wikipedia,2026-12-28
 us-0aetc,brand,en,News Radio KLBJ,,1,en-wikipedia,,2026-12-28
-us-0anfb,brand,en,KTXK 91.5,,1,radio-browser,,2026-12-28
+us-0anfb,brand,en,KTXK 91.5,,2,radio-browser,station-websites,2026-12-29
 us-0f72t,brand,en,Magic 106.5,,3,station-websites,en-wikipedia,2026-12-28
 us-0g0b3,brand,en,Latino Mix 107.9,,1,en-wikipedia,,2026-12-28
 us-0gvg9,brand,en,Y100.5FM,,1,en-wikipedia,,2026-12-28
 us-0h0km,brand,en,KVRX 91.7 FM,,3,station-websites,en-wikipedia,2026-12-28
-us-0j1aw,brand,en,Alt 103.7,,3,station-websites,en-wikipedia,2026-12-28
+us-0j1aw,brand,en,Alt 103.7,,1,en-wikipedia,,2026-12-28
 us-0j5tt,brand,en,KGNC 97-9,,2,en-wikipedia,radio-browser,2026-12-28
 us-0m8nh,brand,en,Hits 105.3,,3,station-websites,en-wikipedia,2026-12-28
-us-0nz2y,brand,en,Kicker 99.3,,1,en-wikipedia,,2026-12-28
+us-0nz2y,brand,en,99.3 Classic Kicker Country,,3,station-names,,2026-12-29
+us-0nz2y,other,en,Kicker 99.3,,1,en-wikipedia,,2026-12-29
 us-0q5p1,brand,en,K-Lakes 93.5,,1,en-wikipedia,,2026-12-28
-us-0rn4k,brand,en,Sportstalk 790,,3,station-websites,en-wikipedia,2026-12-28
+us-0rn4k,brand,en,Sportstalk 790,,2,en-wikipedia,radio-browser,2026-12-29
 us-0swj1,brand,en,Candy 95,,3,station-websites,en-wikipedia,2026-12-28
 us-0wfc2,brand,en,106.7 The Eagle,,3,station-websites,en-wikipedia,2026-12-28
 us-0wma8,brand,en,105.5 Rocket,,1,en-wikipedia,,2026-12-28
-us-0xv6m,brand,en,Radio Aleluya,,1,en-wikipedia,,2026-12-28
+us-0xv6m,brand,en,Radio Aleluya,,2,en-wikipedia,station-websites,2026-12-29
 us-0xw5k,brand,en,Newstalk 710 & 97.5 KGNC,,1,en-wikipedia,,2026-12-28
 us-0y07s,brand,en,KIUN 1400,,1,en-wikipedia,,2026-12-28
 us-0yqwj,brand,en,Magic 102.5,,1,en-wikipedia,,2026-12-28
@@ -32,234 +35,260 @@ us-0znzy,brand,en,K-Bey 103.9,,3,station-websites,en-wikipedia,2026-12-28
 us-1067m,brand,en,The Zone 1150 AM & 93.7 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-1067m,short,en,The Zone,,3,station-websites,en-wikipedia,2026-12-28
 us-10jna,brand,en,102-7 & 106-9 The Blaze,,3,station-websites,en-wikipedia,2026-12-28
-us-11rh6,brand,en,99.5 The Wolf,,3,station-websites,en-wikipedia,2026-12-28
-us-14qre,brand,en,92.5 and 93.3 The Bull,,3,station-websites,en-wikipedia,2026-12-28
-us-15gq3,brand,en,95.5 KLAQ,,3,station-websites,en-wikipedia,2026-12-28
+us-11rh6,brand,en,99.5 The Wolf,,1,en-wikipedia,,2026-12-28
+us-14qre,brand,en,92.5 and 93.3 The Bull,,2,en-wikipedia,radio-browser,2026-12-29
+us-15gq3,brand,en,95.5 KLAQ,,2,en-wikipedia,radio-browser,2026-12-28
 us-15te8,brand,en,95X,,3,station-websites,en-wikipedia,2026-12-28
 us-1809q,brand,en,KAMU Radio FM 90.9,,3,station-websites,radio-browser,2026-12-28
-us-19f5x,brand,en,Radio Aleluya 840 AM,,1,en-wikipedia,,2026-12-28
+us-19f5x,brand,en,Radio Aleluya 840 AM,,2,en-wikipedia,station-websites,2026-12-29
 us-19f5x,short,en,Radio Aleluya,,1,en-wikipedia,,2026-12-28
+us-1acvv,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-1axbz,brand,en,Radio Cristiana,,1,en-wikipedia,,2026-12-28
-us-1br5k,brand,en,KSTX 89.1 FM,,1,radio-browser,,2026-12-28
-us-1btr5,brand,en,KLOT 107.7 LP,,1,en-wikipedia,,2026-12-28
+us-1br5k,brand,en,KSTX 89.1 FM,,2,radio-browser,station-websites,2026-12-29
+us-1btr5,brand,en,KLOT 107.7 LP,,2,en-wikipedia,station-websites,2026-12-29
 us-1enz5,brand,en,La Grande 107.5,,3,station-websites,en-wikipedia,2026-12-28
 us-1f9k8,brand,en,Christian Radio Southeast Texas,,3,own-websites,,2026-12-28
 us-1fa9t,brand,en,Q Country 96.1,,3,station-websites,en-wikipedia,2026-12-28
-us-1h6hb,brand,en,KLVI NewsTalk 560,,1,en-wikipedia,,2026-12-28
+us-1gnna,brand,,Relevant Radio,,3,station-names,,2026-12-29
+us-1h6hb,brand,en,KLVI NewsTalk 560,,2,en-wikipedia,radio-browser,2026-12-29
 us-1j4pm,brand,en,Radio Sangam,,1,en-wikipedia,,2026-12-28
 us-1n0vm,brand,en,The Texas Legend Live & Local,,1,en-wikipedia,,2026-12-28
 us-1nw0c,brand,en,KGNB 1420 AM,,3,station-websites,en-wikipedia,2026-12-28
 us-1xk0n,brand,en,K-Lake 97.7,,3,station-websites,en-wikipedia,2026-12-28
-us-1zh3f,brand,en,Norteño 720 y 104.1,,1,en-wikipedia,,2026-12-28
+us-1zh3f,brand,en,Norteño 720 y 104.1,,2,en-wikipedia,station-websites,2026-12-29
 us-20mv5,brand,en,Big Country 97.1,,3,station-websites,en-wikipedia,2026-12-28
 us-226t9,brand,en,Radio Amistad,,3,station-websites,en-wikipedia,2026-12-28
-us-22rhq,brand,en,93.7 The Beat,,3,station-websites,en-wikipedia,2026-12-28
+us-22rhq,brand,en,93.7 The Beat,,1,en-wikipedia,,2026-12-28
 us-23rf2,brand,en,Texas Knockout 105.7,,1,en-wikipedia,,2026-12-28
 us-23rf2,short,en,Texas Knockout,,1,en-wikipedia,,2026-12-28
-us-25r5w,brand,en,Dalkora,,1,en-wikipedia,,2026-12-28
+us-25r5w,brand,en,Dalkora,,2,en-wikipedia,station-websites,2026-12-29
+us-2d1ys,brand,,Maranatha Radio 97.9FM,,3,station-names,,2026-12-29
 us-2dzsg,brand,en,Armor of God Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-2f51v,brand,en,95.5FM KMLS,,1,en-wikipedia,,2026-12-28
 us-2f57x,brand,en,98.5 KWBY Country,,1,en-wikipedia,,2026-12-28
 us-2f57x,short,en,KWBY Country,,1,en-wikipedia,,2026-12-28
-us-2gdrz,brand,en,K-Love,,3,station-websites,en-wikipedia,2026-12-28
+us-2gdrz,brand,en,K-Love,,1,en-wikipedia,,2026-12-28
 us-2hgx5,brand,en,The Best,,1,en-wikipedia,,2026-12-28
-us-2k7mn,brand,en,La Mejor,,1,en-wikipedia,,2026-12-28
+us-2k7mn,brand,en,La Mejor FM,,3,station-names,,2026-12-29
+us-2k7mn,other,en,La Mejor,,1,en-wikipedia,,2026-12-29
 us-2nqfg,brand,en,KLGD 106.9 FM,,1,en-wikipedia,,2026-12-28
 us-2nx70,brand,en,Texas Mix,,1,en-wikipedia,,2026-12-28
 us-2qjhw,brand,en,102-7 & 106-9 The Blaze,,3,station-websites,en-wikipedia,2026-12-28
-us-2sb5f,brand,en,Lone Star 92.5,,3,station-websites,en-wikipedia,2026-12-28
-us-2sym0,brand,en,FMX 94.5,,3,station-websites,en-wikipedia,2026-12-28
+us-2sb5f,brand,en,Lone Star 92.5,,2,en-wikipedia,radio-browser,2026-12-28
+us-2sym0,brand,en,FMX 94.5,,1,en-wikipedia,,2026-12-28
+us-2t1vn,brand,,CSN International,,3,station-names,,2026-12-29
 us-2tqtr,brand,en,Simply Beautiful 91.3,,2,en-wikipedia,radio-browser,2026-12-28
 us-2tqtr,short,en,Simply Beautiful,,2,en-wikipedia,radio-browser,2026-12-28
-us-31td5,brand,en,Fox Sports Radio 1700,,3,station-websites,en-wikipedia,2026-12-28
+us-31td5,brand,en,Fox Sports Radio 1700,,1,en-wikipedia,,2026-12-28
 us-32w5m,brand,en,La Tricolor,,2,en-wikipedia,radio-browser,2026-12-28
 us-338yz,brand,en,KSST 1230 AM,,3,station-websites,en-wikipedia,2026-12-28
 us-34w2b,brand,en,KCWM 1460,,3,station-websites,en-wikipedia,2026-12-28
+us-356ef,brand,,The Gospel Station,,3,station-names,,2026-12-29
 us-363g5,brand,en,KOOP Radio 91.7 FM,,3,station-websites,radio-browser,2026-12-28
 us-363g5,short,en,KOOP Radio,,3,station-websites,radio-browser,2026-12-28
+us-36mqx,brand,,Texas Public Radio,,3,station-names,,2026-12-29
 us-39dhr,brand,en,Radio Voz AM,,1,en-wikipedia,,2026-12-28
 us-3bjkf,brand,en,Great Gospel 1500,,1,en-wikipedia,,2026-12-28
+us-3chh8,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-3czgy,brand,en,Country 92.7 FM,,1,en-wikipedia,,2026-12-28
 us-3f90s,brand,en,1270 AM,,1,en-wikipedia,,2026-12-28
-us-3g084,brand,en,Vida Unida 91.7,,1,en-wikipedia,,2026-12-28
-us-3gx0g,brand,en,106-5 Jack FM,,1,en-wikipedia,,2026-12-28
+us-3g084,brand,en,Vida Unida 91.7,,2,en-wikipedia,station-websites,2026-12-29
+us-3gx0g,brand,en,106-5 Jack FM,,2,en-wikipedia,station-websites,2026-12-29
 us-3hdbb,brand,en,La Nueva,,1,en-wikipedia,,2026-12-28
-us-3m852,brand,en,Latino Mix 104.9,,3,station-websites,en-wikipedia,2026-12-28
+us-3m852,brand,en,Latino Mix 104.9,,1,en-wikipedia,,2026-12-28
 us-3nryw,brand,en,The Breeze,,3,station-websites,en-wikipedia,2026-12-28
 us-3qbtv,brand,en,La Rancherita,,1,en-wikipedia,,2026-12-28
 us-3qqvt,brand,en,Relevant Radio,,3,station-websites,en-wikipedia,2026-12-28
-us-3rgdj,brand,en,Your Public Radio Station,,3,own-websites,,2026-12-28
-us-3t1h5,brand,en,Ticket 760 AM,,3,station-websites,en-wikipedia,2026-12-28
-us-3tbv3,brand,en,104.9 The Ridge,,1,en-wikipedia,,2026-12-28
+us-3t1h5,brand,en,Ticket 760 AM,,2,en-wikipedia,radio-browser,2026-12-29
+us-3tbv3,brand,en,Life Radio,,3,station-names,,2026-12-29
+us-3tbv3,former,en,104.9 The Ridge,,1,en-wikipedia,,2026-12-29
 us-3twd8,brand,en,Poder 93.3,,3,station-websites,en-wikipedia,2026-12-28
-us-3w72s,brand,en,102.5 Kiss FM,,3,station-websites,en-wikipedia,2026-12-28
-us-3yt41,brand,en,94-5 The Buzz,,3,station-websites,en-wikipedia,2026-12-28
-us-3z8sy,brand,en,Cypress Radio 103.5 FM,,1,en-wikipedia,,2026-12-28
+us-3w72s,brand,en,102.5 Kiss FM,,1,en-wikipedia,,2026-12-28
+us-3yt41,brand,en,94-5 The Buzz,,1,en-wikipedia,,2026-12-28
+us-3z8sy,brand,en,Cypress Radio 103.5 FM,,2,en-wikipedia,station-websites,2026-12-29
 us-3z8sy,short,en,Cypress Radio,,1,en-wikipedia,,2026-12-28
 us-3zq72,brand,en,Comanche Country,,3,station-websites,en-wikipedia,2026-12-28
 us-410as,brand,en,Country Legends,,1,en-wikipedia,,2026-12-28
 us-41qb6,brand,en,La Suavecita 93.9/1150,,1,en-wikipedia,,2026-12-28
-us-41xev,brand,en,99.7 FM KBCY,,3,station-websites,en-wikipedia,2026-12-28
+us-41xev,brand,en,99.7 FM KBCY,,1,en-wikipedia,,2026-12-28
 us-43965,brand,en,Alcance Broadcast Network,,1,en-wikipedia,,2026-12-28
 us-458x3,brand,en,Rock 92.7,,3,station-websites,en-wikipedia,2026-12-28
 us-45ep5,brand,en,Patriot Talk 920,,3,station-websites,en-wikipedia,2026-12-28
 us-466g1,brand,en,Solid Ground Radio 91.1,,1,en-wikipedia,,2026-12-28
-us-4903h,brand,en,94.3 The Well,,1,en-wikipedia,,2026-12-28
+us-4903h,brand,en,94.3 The Well,,2,en-wikipedia,station-websites,2026-12-29
 us-498n9,brand,en,La Ranchera 106.7 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-498n9,short,en,La Ranchera,,3,station-websites,en-wikipedia,2026-12-28
-us-4bn7n,brand,en,Qué Buena 92.9,,3,station-websites,en-wikipedia,2026-12-28
+us-4bn7n,brand,en,Qué Buena 92.9,,1,en-wikipedia,,2026-12-28
 us-4c0k9,brand,en,FM 100,,1,en-wikipedia,,2026-12-28
-us-4d0r5,brand,en,Mix 92.7,,1,en-wikipedia,,2026-12-28
+us-4d0r5,brand,en,Mix 92.7,,2,en-wikipedia,station-websites,2026-12-29
 us-4ejnx,brand,en,La Raza 95.1 y 104.9,,1,en-wikipedia,,2026-12-28
 us-4eq9k,brand,en,95.5 K-Hits,,3,station-websites,en-wikipedia,2026-12-28
-us-4gxxh,brand,en,102.7 Bob FM,,1,en-wikipedia,,2026-12-28
+us-4gxxh,brand,en,102.7 Bob FM,,2,en-wikipedia,station-websites,2026-12-29
 us-4hm35,brand,en,Walk By Faith Radio 98.7 FM 1420 AM,,1,en-wikipedia,,2026-12-28
-us-4j2jv,brand,en,107.9 The Fan,,1,en-wikipedia,,2026-12-28
+us-4j2jv,brand,en,107.9 The Fan,,2,en-wikipedia,station-websites,2026-12-29
 us-4kgk8,brand,en,La Caliente,,1,en-wikipedia,,2026-12-28
 us-4kzd3,brand,en,KGNZ FM 88.1,,3,station-websites,en-wikipedia,2026-12-28
-us-4m5tp,brand,en,99.1 K-99 Country,,3,station-websites,en-wikipedia,2026-12-28
+us-4m5tp,brand,en,99.1 K-99 Country,,1,en-wikipedia,,2026-12-28
 us-4n587,brand,en,The Gulf Coast Rocker,,1,en-wikipedia,,2026-12-28
 us-4n86v,brand,en,KUEH 101.5 FM,,1,radio-browser,,2026-12-28
 us-4p0n9,brand,en,930AM The Answer,,3,station-websites,en-wikipedia,2026-12-28
-us-4psaf,brand,en,NewsTalk 1230,,3,station-websites,en-wikipedia,2026-12-28
-us-4rxjm,brand,en,Big Dog 106,,3,station-websites,en-wikipedia,2026-12-28
+us-4psaf,brand,en,NewsTalk 1230,,1,en-wikipedia,,2026-12-28
+us-4rxjm,brand,en,Big Dog 106,,1,en-wikipedia,,2026-12-28
 us-4t94a,brand,en,Pure Country,,1,en-wikipedia,,2026-12-28
 us-4yda5,brand,en,Backyard Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-4ykcv,brand,en,Z-92.3,,1,en-wikipedia,,2026-12-28
 us-513d0,brand,en,Sports Radio Corpus Christi,,3,station-websites,en-wikipedia,2026-12-28
 us-528a0,brand,en,97.9 & 103.9 Sunny FM,,1,en-wikipedia,,2026-12-28
 us-53tp2,brand,en,Hot 96.3,,1,en-wikipedia,,2026-12-28
-us-569cr,brand,en,Que Buena 104.3,,3,station-websites,en-wikipedia,2026-12-28
-us-56tv6,brand,en,102.5 The Bear,,3,station-websites,en-wikipedia,2026-12-28
+us-5444a,brand,,Relevant Radio,,3,station-names,,2026-12-29
+us-569cr,brand,en,Que Buena 104.3,,1,en-wikipedia,,2026-12-28
+us-56tv6,brand,en,102.5 The Bear,,1,en-wikipedia,,2026-12-28
 us-572b9,brand,en,92.7 KISS FM,,1,en-wikipedia,,2026-12-28
 us-593km,brand,en,103.9 The Pulse,,1,en-wikipedia,,2026-12-28
-us-59df8,brand,en,Mexicanísima 99.3,,1,en-wikipedia,,2026-12-28
-us-59df8,short,en,Mexicanísima,,1,en-wikipedia,,2026-12-28
-us-5cp7g,brand,en,Kicker 102-5,,3,station-websites,en-wikipedia,2026-12-28
+us-59df8,brand,en,KOKE FM,,3,station-names,,2026-12-29
+us-59df8,other,en,Mexicanísima 99.3,,1,en-wikipedia,,2026-12-29
+us-5cp7g,brand,en,Kicker 102-5,,1,en-wikipedia,,2026-12-28
 us-5czs6,brand,en,Encore 104.9,,3,station-websites,en-wikipedia,2026-12-28
 us-5dk6m,brand,en,Real Country,,1,en-wikipedia,,2026-12-28
 us-5e8fw,brand,en,Fuzión 94.5,,1,en-wikipedia,,2026-12-28
+us-5hj7q,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
+us-5mczd,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
 us-5pb4p,brand,en,Freedom 1300,,3,station-websites,en-wikipedia,2026-12-28
-us-5rw2z,brand,en,KATH 910 AM,,1,radio-browser,,2026-12-28
+us-5rw2z,brand,en,Guadalupe Radio Network,,3,station-names,,2026-12-29
+us-5rw2z,other,en,KATH 910 AM,,1,radio-browser,,2026-12-29
 us-5s47m,brand,en,Radio Punjab,,1,en-wikipedia,,2026-12-28
-us-5thrh,brand,en,Rock 108,,3,station-websites,en-wikipedia,2026-12-28
-us-5tz4b,brand,en,Dallas' BIN,,3,station-websites,en-wikipedia,2026-12-28
+us-5sbwd,brand,,American Family Radio,,3,station-names,,2026-12-29
+us-5thrh,brand,en,Rock 108,,1,en-wikipedia,,2026-12-28
+us-5tz4b,brand,en,Dallas' BIN,,1,en-wikipedia,,2026-12-28
 us-5x0ea,brand,en,Radio Cristiana,,1,en-wikipedia,,2026-12-28
-us-5xx85,brand,en,Air1,,3,station-websites,en-wikipedia,2026-12-28
+us-5xx85,brand,en,Air1,,1,en-wikipedia,,2026-12-28
 us-5ywsb,brand,en,Three Angels Broadcasting Network,,1,en-wikipedia,,2026-12-28
-us-61db7,brand,en,Vibe 107.5,,3,station-websites,en-wikipedia,2026-12-28
+us-61db7,brand,en,Vibe 107.5,,1,en-wikipedia,,2026-12-28
 us-63th7,brand,en,K-Car,,1,en-wikipedia,,2026-12-28
-us-64ene,brand,en,VCY America,,1,en-wikipedia,,2026-12-28
-us-685ww,brand,en,Mix 100.3,,1,en-wikipedia,,2026-12-28
+us-64ene,brand,en,VCY America,,3,station-names,,2026-12-29
+us-685ww,brand,en,Mix 100.3,,2,en-wikipedia,station-websites,2026-12-29
 us-69wmq,brand,en,Kool 99.3,,1,en-wikipedia,,2026-12-28
-us-6b1j7,brand,en,104.9 Shooter-FM,,1,en-wikipedia,,2026-12-28
+us-6b1j7,brand,en,104.9 Shooter-FM,,2,en-wikipedia,station-websites,2026-12-29
 us-6e78w,brand,en,Today's Traditional Country,,1,en-wikipedia,,2026-12-28
 us-6f0zy,brand,en,LA ISLA 107.7 & 95.9,,1,en-wikipedia,,2026-12-28
-us-6f770,brand,en,95One The Wolf,,1,en-wikipedia,,2026-12-28
+us-6f770,brand,en,KABW The Wolf,,3,station-names,,2026-12-29
+us-6f770,other,en,95One The Wolf,,1,en-wikipedia,,2026-12-29
 us-6fvmj,brand,en,Double T 97.3,,3,station-websites,en-wikipedia,2026-12-28
 us-6gv6a,brand,en,Radio Vida,,3,station-websites,en-wikipedia,2026-12-28
-us-6h2h8,brand,en,Mix 93.1,,3,station-websites,en-wikipedia,2026-12-28
-us-6hdma,brand,en,96.3 K-Hey Country,,3,station-websites,en-wikipedia,2026-12-28
-us-6hdma,short,en,K-Hey Country,,3,station-websites,en-wikipedia,2026-12-28
-us-6nc62,brand,en,Hometown Radio KBEC,,1,en-wikipedia,,2026-12-28
+us-6h2h8,brand,en,Mix 93.1,,1,en-wikipedia,,2026-12-28
+us-6hdma,brand,en,96.3 K-Hey Country,,2,en-wikipedia,radio-browser,2026-12-28
+us-6hdma,short,en,K-Hey Country,,2,en-wikipedia,radio-browser,2026-12-28
+us-6nc62,brand,en,Hometown Radio KBEC,,3,station-names,,2026-12-29
 us-6nrhc,brand,en,K-Hits 95.5,,3,station-websites,en-wikipedia,2026-12-28
 us-6nw06,brand,en,88.1 The Raider,,1,en-wikipedia,,2026-12-28
 us-6p1xz,brand,en,96.9 KSBJ,,1,en-wikipedia,,2026-12-28
-us-6pazk,brand,en,Power 102.1,,3,station-websites,en-wikipedia,2026-12-28
+us-6pazk,brand,en,Power 102.1,,2,en-wikipedia,radio-browser,2026-12-29
 us-6pdfq,brand,en,La Ley 103.5,,1,en-wikipedia,,2026-12-28
+us-6s0bt,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
 us-6tqxc,brand,en,The Word 100.7 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-6tqxc,short,en,The Word,,3,station-websites,en-wikipedia,2026-12-28
 us-6y64m,brand,en,Wild 105.5,,3,station-websites,en-wikipedia,2026-12-28
-us-6yth9,brand,en,98.7 The Spot,,3,station-websites,en-wikipedia,2026-12-28
+us-6yth9,brand,en,98.7 The Spot,,1,en-wikipedia,,2026-12-28
 us-70791,brand,en,The Buzz,,1,en-wikipedia,,2026-12-28
 us-708q3,brand,en,107.9 The Bull,,1,en-wikipedia,,2026-12-28
-us-71pv3,brand,en,104.1 KRBE,,3,station-websites,en-wikipedia,2026-12-28
+us-71pv3,brand,en,104.1 KRBE,,1,en-wikipedia,,2026-12-28
 us-7259e,brand,en,Visión Hispana,,1,en-wikipedia,,2026-12-28
-us-72msk,brand,en,99.5 The Fox,,3,station-websites,en-wikipedia,2026-12-28
-us-759ek,brand,en,Mix 96.1,,3,station-websites,en-wikipedia,2026-12-28
+us-72msk,brand,en,99.5 The Fox,,1,en-wikipedia,,2026-12-28
+us-72yjw,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
+us-74h9d,brand,,American Family Radio,,3,station-names,,2026-12-29
+us-759ek,brand,en,Mix 96.1,,1,en-wikipedia,,2026-12-28
+us-7603e,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
 us-771qe,brand,en,AM 1070 The Answer,,3,station-websites,en-wikipedia,2026-12-28
 us-771qe,short,en,The Answer,,3,station-websites,en-wikipedia,2026-12-28
 us-77h9g,brand,en,99.7 & 94.1 KFRO,,3,station-websites,en-wikipedia,2026-12-28
 us-77tq6,brand,en,Power 103-7,,1,en-wikipedia,,2026-12-28
 us-78m5y,brand,en,94.3 The Ox,,3,station-websites,en-wikipedia,2026-12-28
-us-7a0b6,brand,en,98X FM,,1,en-wikipedia,,2026-12-28
+us-7a0b6,brand,en,98X FM,,2,en-wikipedia,station-websites,2026-12-29
 us-7aq18,brand,en,News/Talk 550 KTSA and FM 107.1,,2,en-wikipedia,radio-browser,2026-12-28
-us-7bwzc,brand,en,KHCB Radio Network,,1,en-wikipedia,,2026-12-28
+us-7bwzc,brand,en,KHCB Radio Network,,3,station-names,,2026-12-29
 us-7cj1n,brand,en,92.1 The Team,,3,station-websites,en-wikipedia,2026-12-28
 us-7d5bp,brand,en,K-JIM AM 1500 - FM 101.3,,1,en-wikipedia,,2026-12-28
 us-7d6m0,brand,en,My Kiss 103.1,,1,en-wikipedia,,2026-12-28
 us-7ech4,brand,en,1260 News Talk Sports,,3,station-websites,en-wikipedia,2026-12-28
-us-7fkmr,brand,en,News/Talk 94.7 & 1470,,3,station-websites,en-wikipedia,2026-12-28
+us-7fkmr,brand,en,News/Talk 94.7 & 1470,,1,en-wikipedia,,2026-12-28
 us-7fvrn,brand,en,KWMC 1490AM,,3,station-websites,radio-browser,2026-12-28
 us-7gfmd,brand,en,Classic Rock 98-5,,1,en-wikipedia,,2026-12-28
-us-7jry2,brand,en,C101 Rocks,,3,station-websites,en-wikipedia,2026-12-28
+us-7jry2,brand,en,C101 Rocks,,1,en-wikipedia,,2026-12-28
 us-7kkhr,brand,en,CSN,,3,station-websites,en-wikipedia,2026-12-28
-us-7p31k,brand,en,Amor 95.1,,3,station-websites,en-wikipedia,2026-12-28
+us-7p31k,brand,en,Amor 95.1,,1,en-wikipedia,,2026-12-28
 us-7r59e,brand,en,La Poderosa 96.1,,3,station-websites,en-wikipedia,2026-12-28
 us-7r8qs,brand,en,La Raza 98.5 y 101.7,,1,en-wikipedia,,2026-12-28
 us-7revh,brand,en,104.5 The Eagle,,3,station-websites,en-wikipedia,2026-12-28
-us-7sdrd,brand,en,NewsRadio 1360 KKTX,,3,station-websites,en-wikipedia,2026-12-28
-us-7sxae,brand,en,News Radio 690 KTSM,,3,station-websites,en-wikipedia,2026-12-28
+us-7sdrd,brand,en,NewsRadio 1360 KKTX,,1,en-wikipedia,,2026-12-28
+us-7sxae,brand,en,News Radio 690 KTSM,,2,en-wikipedia,radio-browser,2026-12-28
 us-7t0fe,brand,en,News 88.7,,3,station-websites,en-wikipedia,2026-12-28
-us-7t0gf,brand,en,Your Only Alternative,,3,station-websites,en-wikipedia,2026-12-28
-us-7y26q,brand,en,Houston's BIN 1320,,3,station-websites,en-wikipedia,2026-12-28
+us-7t0gf,brand,en,KSYM,,3,station-names,,2026-12-29
+us-7y26q,brand,en,Houston's BIN 1320,,1,en-wikipedia,,2026-12-28
 us-7yn4w,brand,en,Wimberley Valley Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-7zzpc,brand,en,KHBR 1560 AM,,3,station-websites,en-wikipedia,2026-12-28
 us-81edc,brand,en,La Radio Cristiana,,1,en-wikipedia,,2026-12-28
 us-82jxg,brand,en,90.3 KBJS,,3,station-websites,en-wikipedia,2026-12-28
-us-83hs8,brand,en,106.1 KISS-FM,,3,station-websites,en-wikipedia,2026-12-28
-us-8499x,brand,en,98 Rocks,,1,en-wikipedia,,2026-12-28
-us-84ps2,brand,en,Radio Aleluya,,1,en-wikipedia,,2026-12-28
+us-83hs8,brand,en,106.1 KISS-FM,,2,en-wikipedia,radio-browser,2026-12-28
+us-8499x,brand,en,98 Rocks,,2,en-wikipedia,station-websites,2026-12-29
+us-84ps2,brand,en,Radio Aleluya,,2,en-wikipedia,station-websites,2026-12-29
 us-8537y,brand,en,Willy 103.3,,3,station-websites,en-wikipedia,2026-12-28
 us-85sxh,brand,en,KELG 1440AM,,1,en-wikipedia,,2026-12-28
-us-86cq7,brand,en,KASE 100.7,,3,station-websites,en-wikipedia,2026-12-28
+us-86cq7,brand,en,KASE 100.7,,1,en-wikipedia,,2026-12-28
 us-87qyx,brand,en,K-Buck Country 104.9,,1,en-wikipedia,,2026-12-28
 us-88hjf,brand,en,Sun Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-89bdq,brand,en,La Voz 93.3 FM,,3,station-websites,en-wikipedia,2026-12-28
-us-8bbwa,brand,en,KTBB 97.5 FM,,1,en-wikipedia,,2026-12-28
+us-8aqy8,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
+us-8bbwa,other,en,KTBB 97.5 FM,,1,en-wikipedia,,2026-12-29
 us-8bnnj,brand,en,Radio Esperanza,,3,station-websites,en-wikipedia,2026-12-28
-us-8d48w,brand,en,93.1 the Beat,,3,station-websites,en-wikipedia,2026-12-28
-us-8erza,brand,en,Aggie 96,,3,station-websites,en-wikipedia,2026-12-28
+us-8cg8g,brand,en,Donate to KCBI FM,,3,own-websites,,2026-12-28
+us-8d48w,brand,en,93.1 the Beat,,1,en-wikipedia,,2026-12-28
+us-8erza,brand,en,Aggie 96,,1,en-wikipedia,,2026-12-28
 us-8ey5k,brand,en,KBYG 106.3,,3,station-websites,en-wikipedia,2026-12-28
 us-8ffc5,brand,en,Texas FM 106,,1,en-wikipedia,,2026-12-28
-us-8kbxt,brand,en,Radio Santo Toribio,,1,en-wikipedia,,2026-12-28
-us-8n0q5,brand,en,98.7 The Bomb,,3,station-websites,en-wikipedia,2026-12-28
-us-8nc64,brand,en,90.5 FM Houston,,1,radio-browser,,2026-12-28
+us-8kbxt,brand,en,Guadalupe Radio Network,,3,station-names,,2026-12-29
+us-8kbxt,other,en,Radio Santo Toribio,,1,en-wikipedia,,2026-12-29
+us-8n0q5,brand,en,98.7 The Bomb,,1,en-wikipedia,,2026-12-28
+us-8nc64,brand,en,90.5 KJIC,,3,station-names,,2026-12-29
+us-8nc64,other,en,90.5 FM Houston,,1,radio-browser,,2026-12-29
 us-8s9ck,brand,en,The Big Station,,1,en-wikipedia,,2026-12-28
 us-8xetq,brand,en,Radio Saigon Dallas,,3,station-websites,en-wikipedia,2026-12-28
 us-91avc,brand,en,107.9 RGV FM,,2,en-wikipedia,radio-browser,2026-12-28
 us-9279c,brand,en,89.5 KMOC,,3,station-websites,radio-browser,2026-12-28
 us-92zsc,brand,en,La Lupe 103.3,,1,en-wikipedia,,2026-12-28
-us-93ewn,brand,en,96.5 The Rock,,3,station-websites,en-wikipedia,2026-12-28
+us-93ewn,brand,en,96.5 The Rock,,1,en-wikipedia,,2026-12-28
 us-94k30,brand,en,The One,,3,station-websites,en-wikipedia,2026-12-28
 us-95hr6,brand,en,KSCK 100.5,,1,en-wikipedia,,2026-12-28
 us-961zs,brand,en,KTFB 89.3,,1,radio-browser,,2026-12-28
 us-974hn,brand,en,92.3 The Fox,,2,en-wikipedia,radio-browser,2026-12-28
 us-97jd0,brand,en,AM 1090,,1,en-wikipedia,,2026-12-28
-us-98ha0,brand,en,101.7 Jack FM,,3,station-websites,en-wikipedia,2026-12-28
-us-98zcs,brand,en,B93,,3,station-websites,en-wikipedia,2026-12-28
+us-98ha0,brand,en,101.7 Jack FM,,1,en-wikipedia,,2026-12-28
+us-98s9k,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
+us-98zcs,brand,en,B93,,1,en-wikipedia,,2026-12-28
 us-98zkz,brand,en,100.9 KWFB,,3,station-websites,en-wikipedia,2026-12-28
-us-99n4k,brand,en,K-BAT 99.9,,3,station-websites,en-wikipedia,2026-12-28
-us-9acpg,brand,en,104.9 The Beat,,1,en-wikipedia,,2026-12-28
+us-99n4k,brand,en,K-BAT 99.9,,2,en-wikipedia,radio-browser,2026-12-28
+us-9acpg,brand,en,104.9 The Beat,,2,en-wikipedia,station-websites,2026-12-29
 us-9av8g,brand,en,Majic 102.1,,3,station-websites,en-wikipedia,2026-12-28
-us-9cvra,brand,en,KKVI-LP 92.9 92K,,1,radio-browser,,2026-12-28
+us-9c42k,brand,,CSN International,,3,station-names,,2026-12-29
+us-9cvra,brand,en,KKVI-LP 92.9 92K,,2,radio-browser,station-websites,2026-12-29
 us-9ftrw,brand,en,No Hit Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-9h3fv,brand,en,106.3 The Raider,,3,station-websites,en-wikipedia,2026-12-28
 us-9hxxp,brand,en,94.9 The Outlaw,,1,en-wikipedia,,2026-12-28
 us-9m5wg,brand,en,Lonestar 92.9,,3,station-websites,en-wikipedia,2026-12-28
 us-9mkwx,brand,en,94.7 KIXY FM,,3,station-websites,en-wikipedia,2026-12-28
 us-9mvx1,brand,en,Hot Country 96.1,,3,station-websites,en-wikipedia,2026-12-28
-us-9tf1g,brand,en,93.1 KISS-FM,,3,station-websites,en-wikipedia,2026-12-28
+us-9tf1g,brand,en,93.1 KISS-FM,,2,en-wikipedia,radio-browser,2026-12-29
 us-9vs8b,brand,en,NewsTalk 95.9,,1,en-wikipedia,,2026-12-28
 us-9y7qf,brand,en,92.3 The Depot,,3,station-websites,en-wikipedia,2026-12-28
+us-9zd8n,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-a1tmv,brand,en,The Red Dirt Rebel,,3,station-websites,en-wikipedia,2026-12-28
 us-a2kdt,brand,en,KCTA 1030 AM,,2,en-wikipedia,radio-browser,2026-12-28
-us-a4e63,brand,en,Norteño 104.1 y 720AM,,1,en-wikipedia,,2026-12-28
-us-a5m92,brand,en,Wild 104,,3,station-websites,en-wikipedia,2026-12-28
+us-a4e63,brand,en,Norteño 104.1 y 720AM,,2,en-wikipedia,station-websites,2026-12-29
+us-a5m92,brand,en,Wild 104,,1,en-wikipedia,,2026-12-28
+us-a5z2r,brand,,High Plains Public Radio,,3,station-names,,2026-12-29
 us-a63t4,brand,en,Red de Radio Amistad,,1,en-wikipedia,,2026-12-28
 us-a6jy6,brand,en,105.5 The X,,1,en-wikipedia,,2026-12-28
-us-a7h7g,brand,en,Estereo Latino 93.3,,3,station-websites,en-wikipedia,2026-12-28
-us-a7h7g,short,en,Estereo Latino,,3,station-websites,en-wikipedia,2026-12-28
+us-a7h7g,brand,en,Estereo Latino 93.3,,1,en-wikipedia,,2026-12-28
+us-a7h7g,short,en,Estereo Latino,,1,en-wikipedia,,2026-12-28
 us-a8hnr,brand,en,K-Star Country,,3,station-websites,en-wikipedia,2026-12-28
 us-a96mc,brand,en,K-Best 95.7,,3,station-websites,en-wikipedia,2026-12-28
 us-abz6z,brand,en,101.9 KBUS,,3,station-websites,en-wikipedia,2026-12-28
@@ -268,37 +297,39 @@ us-ackzf,brand,en,89.3 KSBJ,,1,en-wikipedia,,2026-12-28
 us-ad9ch,brand,en,89.3 KSBJ,,1,en-wikipedia,,2026-12-28
 us-ag084,brand,en,KEYE AM 1400 FM 96.7,,3,station-websites,en-wikipedia,2026-12-28
 us-ag9c1,brand,en,Tarleton Public Radio,,3,station-websites,en-wikipedia,2026-12-28
-us-agkpa,brand,en,Talk 1370,,3,station-websites,en-wikipedia,2026-12-28
+us-agkpa,brand,en,Talk 1370,,1,en-wikipedia,,2026-12-28
+us-ah753,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
 us-aht4k,brand,en,Magic 97.3,,3,station-websites,en-wikipedia,2026-12-28
 us-ahwbm,brand,en,KCYR-LP 101.5,,1,radio-browser,,2026-12-28
 us-aj0jv,brand,en,93.7 MY FM,,3,station-websites,en-wikipedia,2026-12-28
-us-ajhqm,brand,en,US 105,,3,station-websites,en-wikipedia,2026-12-28
-us-ajxzv,brand,en,95.5 K-FOX,,3,station-websites,en-wikipedia,2026-12-28
+us-ajhqm,brand,en,US 105,,1,en-wikipedia,,2026-12-28
+us-ajxzv,brand,en,95.5 K-FOX,,1,en-wikipedia,,2026-12-28
 us-ak8bd,brand,en,KBBW AM 1010,,3,station-websites,en-wikipedia,2026-12-28
 us-amxzx,brand,en,Business Radio 860,,1,en-wikipedia,,2026-12-28
-us-aqfnk,brand,en,Radio Jalapeño,,1,en-wikipedia,,2026-12-28
-us-ashb0,brand,en,ESPN 97.5/92.5,,1,en-wikipedia,,2026-12-28
+us-aqfnk,brand,en,Radio Jalapeño,,2,en-wikipedia,station-websites,2026-12-29
+us-ashb0,brand,en,ESPN 97.5/92.5,,2,en-wikipedia,station-websites,2026-12-29
 us-ay0aq,brand,en,Hot Country 107.3,,1,en-wikipedia,,2026-12-28
 us-ay0aq,short,en,Hot Country,,1,en-wikipedia,,2026-12-28
 us-ayp8c,brand,en,Radio Poder,,1,en-wikipedia,,2026-12-28
 us-ayva6,brand,en,89.5 KVNE,,3,station-websites,en-wikipedia,2026-12-28
-us-b03en,brand,en,98.7 Jack FM,,3,station-websites,en-wikipedia,2026-12-28
+us-b03en,brand,en,98.7 Jack FM,,1,en-wikipedia,,2026-12-28
+us-b11km,brand,,Relevant Radio,,3,station-names,,2026-12-29
 us-b2vzq,brand,en,Latino 93.5 y 99.1,,3,station-websites,en-wikipedia,2026-12-28
 us-b2w3j,brand,en,101.1 The Bull,,1,en-wikipedia,,2026-12-28
 us-b6x6w,brand,en,K-Alamo KLMO Tejano 98.9 FM,,2,en-wikipedia,radio-browser,2026-12-28
 us-b788x,brand,en,93.7 KLBJ,,3,station-websites,en-wikipedia,2026-12-28
 us-b7jwa,brand,en,KCYL 1450 AM,,1,en-wikipedia,,2026-12-28
 us-b801h,brand,en,100.7 The Word,,3,station-websites,en-wikipedia,2026-12-28
-us-b8ge3,brand,en,News Talk 102.3,,1,en-wikipedia,,2026-12-28
+us-b8ge3,brand,en,News Talk 102.3,,2,en-wikipedia,station-websites,2026-12-29
 us-b9jgv,brand,en,99.9 KERB,,1,radio-browser,,2026-12-28
-us-bb0ac,brand,en,La Mejor 104.5,,1,en-wikipedia,,2026-12-28
-us-bbjnr,brand,en,Rock 101,,1,en-wikipedia,,2026-12-28
+us-bb0ac,brand,en,La Mejor 104.5,,3,station-names,,2026-12-29
+us-bbjnr,brand,en,Rock 101,,2,station-names,en-wikipedia,2026-12-29
 us-bcc9d,brand,en,KMFA Classical 89.5,,3,station-websites,en-wikipedia,2026-12-28
 us-bcc9d,short,en,KMFA Classical,,3,station-websites,en-wikipedia,2026-12-28
 us-bdsed,brand,en,89.7 WAY-FM,,1,en-wikipedia,,2026-12-28
 us-be1wt,brand,en,Virgen de Guadalupe Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-beatf,brand,en,Cowboy 93,,3,station-websites,en-wikipedia,2026-12-28
-us-bf0mn,brand,en,102.3 The Bull,,3,station-websites,en-wikipedia,2026-12-28
+us-bf0mn,brand,en,102.3 The Bull,,1,en-wikipedia,,2026-12-28
 us-bfa7n,brand,en,10-10 AM,,1,en-wikipedia,,2026-12-28
 us-bnn6p,brand,en,KEYS 1440,,3,station-websites,en-wikipedia,2026-12-28
 us-bnyzf,brand,en,Southern Gospel Radio,,1,en-wikipedia,,2026-12-28
@@ -310,48 +341,51 @@ us-byg3r,brand,en,The Twister 1470 AM/102.7 FM,,1,en-wikipedia,,2026-12-28
 us-byg3r,short,en,The Twister,,1,en-wikipedia,,2026-12-28
 us-bzb73,brand,en,Life Changing,,3,station-websites,en-wikipedia,2026-12-28
 us-c06j9,brand,en,News and Information 570 KLIF,,1,en-wikipedia,,2026-12-28
+us-c06j9,other,en,News and Information 570 KLIF,,1,en-wikipedia,,2026-12-29
+us-c25sn,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
 us-c2pz8,brand,en,Gospel 1330 & 104-9,,3,station-websites,en-wikipedia,2026-12-28
 us-c4dwy,brand,en,The Rock,,2,en-wikipedia,radio-browser,2026-12-28
-us-c7015,brand,en,100.7 The Score,,1,en-wikipedia,,2026-12-28
-us-c8cd6,brand,en,"104-1, 103-7 The Ranch",,1,en-wikipedia,,2026-12-28
+us-c7015,brand,en,100.7 The Score,,2,en-wikipedia,station-websites,2026-12-29
+us-c8cd6,brand,en,The Ranch,,2,station-names,en-wikipedia,2026-12-29
+us-c8cd6,other,en,"104-1, 103-7 The Ranch",,1,en-wikipedia,,2026-12-29
 us-cb7vd,brand,en,Manantial FM,,3,station-websites,en-wikipedia,2026-12-28
-us-cdmqh,brand,en,AM 1300 The Zone,,3,station-websites,en-wikipedia,2026-12-28
+us-cdmqh,brand,en,AM 1300 The Zone,,2,en-wikipedia,radio-browser,2026-12-29
 us-cebvb,brand,en,101.9 The Beat,,3,station-websites,en-wikipedia,2026-12-28
 us-cfnm3,brand,en,KTTF 95.3 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-cg0c3,brand,en,KXOX Radio,,3,own-websites,,2026-12-28
 us-cgbjq,brand,en,Marfa Public Radio,,3,station-websites,en-wikipedia,2026-12-28
-us-cgd37,brand,en,96-7 KISS-FM,,3,station-websites,en-wikipedia,2026-12-28
+us-cgd37,brand,en,96-7 KISS-FM,,2,en-wikipedia,radio-browser,2026-12-28
 us-cgspp,brand,en,NewsTalk 1560,,3,station-websites,en-wikipedia,2026-12-28
-us-chgg0,brand,en,KTEM Newsradio 1400,,3,station-websites,en-wikipedia,2026-12-28
+us-chgg0,brand,en,KTEM Newsradio 1400,,1,en-wikipedia,,2026-12-28
 us-chx5b,brand,en,The Coyote,,3,station-websites,en-wikipedia,2026-12-28
 us-cj9xg,brand,en,Newsradio 1200 WOAI,,1,en-wikipedia,,2026-12-28
-us-cmdy7,brand,en,Majic 95.5,,3,station-websites,en-wikipedia,2026-12-28
+us-cmdy7,brand,en,Majic 95.5,,1,en-wikipedia,,2026-12-28
 us-cmxp9,brand,en,90.9 KCBI FM,,3,station-websites,en-wikipedia,2026-12-28
-us-cn46v,brand,en,The Zone,,1,en-wikipedia,,2026-12-28
+us-cn46v,brand,en,The Zone,,2,en-wikipedia,station-websites,2026-12-29
 us-cp3a6,brand,en,98-3 KORA,,3,station-websites,en-wikipedia,2026-12-28
 us-cq54k,brand,en,97.5 FM,,1,en-wikipedia,,2026-12-28
 us-ct3wm,brand,en,89.3 KSBJ,,3,station-websites,en-wikipedia,2026-12-28
 us-cwr4q,brand,en,Radio Esperanza,,3,station-websites,en-wikipedia,2026-12-28
 us-cx51r,brand,en,The Cat 92.1 FM & AM 1510,,3,station-websites,en-wikipedia,2026-12-28
 us-cx51r,short,en,The Cat,,3,station-websites,en-wikipedia,2026-12-28
-us-cxmjr,brand,en,Rev FM,,1,en-wikipedia,,2026-12-28
-us-cxp45,brand,en,Tejano 95.7,,1,en-wikipedia,,2026-12-28
+us-cxmjr,brand,en,Rev FM,,2,en-wikipedia,station-websites,2026-12-29
+us-cxp45,brand,en,Tejano 95.7,,2,en-wikipedia,station-websites,2026-12-29
 us-cyapk,brand,en,106.5 BANDTANGO Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-cyapk,short,en,BANDTANGO Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-cynbd,brand,en,94.9 KILE,,1,radio-browser,,2026-12-28
 us-d08pe,brand,en,Radio Nueva Vida,,3,station-websites,en-wikipedia,2026-12-28
 us-d0wkw,brand,en,ESPN Central Texas,,1,en-wikipedia,,2026-12-28
 us-d11m7,brand,en,Biz Talk Radio,,1,en-wikipedia,,2026-12-28
-us-d3amr,brand,en,100.3 Jack FM,,3,station-websites,en-wikipedia,2026-12-28
-us-d54s5,brand,en,101.5 KNUE,,3,station-websites,en-wikipedia,2026-12-28
-us-d5qpj,brand,en,Awesome 98!,,3,station-websites,en-wikipedia,2026-12-28
-us-d6vjq,brand,en,Tejano 99.9,,3,station-websites,en-wikipedia,2026-12-28
+us-d3amr,brand,en,100.3 Jack FM,,1,en-wikipedia,,2026-12-28
+us-d54s5,brand,en,101.5 KNUE,,1,en-wikipedia,,2026-12-28
+us-d5qpj,brand,en,Awesome 98!,,1,en-wikipedia,,2026-12-28
+us-d6vjq,brand,en,Tejano 99.9,,1,en-wikipedia,,2026-12-28
 us-d7yc3,brand,en,KMKB Radio 88.5,,3,own-websites,,2026-12-28
 us-db1fw,brand,en,91.7 KXT,,3,station-websites,en-wikipedia,2026-12-28
-us-dbda5,brand,en,104.5 Kiss FM,,3,station-websites,en-wikipedia,2026-12-28
+us-dbda5,brand,en,104.5 Kiss FM,,1,en-wikipedia,,2026-12-28
 us-dc2ds,brand,en,Luna 98.3,,3,station-websites,en-wikipedia,2026-12-28
 us-dg86s,brand,en,Happy Radio 92.5,,3,station-websites,en-wikipedia,2026-12-28
-us-dkpn0,brand,en,96.9 KISS FM,,3,station-websites,en-wikipedia,2026-12-28
+us-dkpn0,brand,en,96.9 KISS FM,,1,en-wikipedia,,2026-12-28
 us-dkv61,brand,en,La Suavecita 93.9/1150,,2,en-wikipedia,radio-browser,2026-12-28
 us-dnbd4,brand,en,La Mejor,,3,station-websites,en-wikipedia,2026-12-28
 us-ds8yj,brand,en,Country Classics,,3,station-websites,en-wikipedia,2026-12-28
@@ -362,64 +396,66 @@ us-e107k,brand,en,K-Sam,,3,station-websites,en-wikipedia,2026-12-28
 us-e1rme,brand,en,Radio Esperanza,,1,en-wikipedia,,2026-12-28
 us-e2kde,brand,en,AM 630 The Word,,3,station-websites,en-wikipedia,2026-12-28
 us-e3afg,brand,en,KORG-LP FM,,1,en-wikipedia,,2026-12-28
-us-e5qyc,brand,en,97.5 KGKL,,3,station-websites,en-wikipedia,2026-12-28
+us-e5qyc,brand,en,97.5 KGKL,,1,en-wikipedia,,2026-12-28
 us-e6q1t,brand,en,88.5 KVFE Life Changing Radio,,1,radio-browser,,2026-12-28
 us-ec01y,brand,en,Majic 104.9,,2,en-wikipedia,radio-browser,2026-12-28
 us-ed1fq,brand,en,Jazz 91.7,,1,en-wikipedia,,2026-12-28
 us-edw2c,brand,en,KOXE 101.3 fm,,3,station-websites,en-wikipedia,2026-12-28
 us-efmzn,brand,en,KXTN 1350 AM Tejano & Proud,,1,en-wikipedia,,2026-12-28
-us-eg88a,brand,en,Mega 101,,3,station-websites,en-wikipedia,2026-12-28
+us-eg88a,brand,en,Mega 101,,1,en-wikipedia,,2026-12-28
 us-ej4kt,brand,en,E-Tex Radio Network,,1,en-wikipedia,,2026-12-28
 us-ejbht,brand,en,La Ley 98.3,,1,en-wikipedia,,2026-12-28
 us-ejp1s,brand,en,95.3 FM 1490 AM,,3,station-websites,en-wikipedia,2026-12-28
+us-ejw8p,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-ek0as,brand,en,KLUB Tejano 106.9,,1,en-wikipedia,,2026-12-28
 us-ek0as,short,en,KLUB Tejano,,1,en-wikipedia,,2026-12-28
 us-emmhh,brand,en,KSEM 106.3 FM,,3,station-websites,en-wikipedia,2026-12-28
-us-epgte,brand,en,The Bridge,,1,en-wikipedia,,2026-12-28
+us-epgte,brand,en,The Bridge,,2,en-wikipedia,radio-browser,2026-12-29
 us-eqc4p,brand,en,101.9 The Fire,,3,station-websites,en-wikipedia,2026-12-28
+us-eqyf9,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
 us-etg1s,brand,en,Texas Thunder Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-ev3fh,brand,en,Maverick 100.9,,3,station-websites,en-wikipedia,2026-12-28
-us-evxvp,brand,en,Kiss FM 105.5 & 106.3,,3,station-websites,en-wikipedia,2026-12-28
+us-evxvp,brand,en,Kiss FM 105.5 & 106.3,,1,en-wikipedia,,2026-12-28
 us-evzwy,brand,en,SportsRadio 96.7 & 1310 The Ticket,,1,en-wikipedia,,2026-12-28
 us-ey1hh,brand,en,La Invasora 94.7,,1,en-wikipedia,,2026-12-28
 us-eyrwr,brand,en,The Range,,3,station-websites,en-wikipedia,2026-12-28
 us-ezf4q,brand,en,99.5 KISS,,3,station-websites,en-wikipedia,2026-12-28
 us-f06q7,brand,en,Sangeet Radio,,3,station-websites,en-wikipedia,2026-12-28
+us-f0xe8,brand,,Bible Broadcasting Network,,3,station-names,,2026-12-29
 us-f213z,brand,en,FM 96.1,,1,en-wikipedia,,2026-12-28
-us-f39qd,brand,en,News Talk 940 AM,,3,station-websites,en-wikipedia,2026-12-28
-us-f49pn,brand,en,La Super K,,1,en-wikipedia,,2026-12-28
+us-f39qd,brand,en,News Talk 940 AM,,1,en-wikipedia,,2026-12-28
+us-f49pn,brand,en,La Super K,,2,en-wikipedia,station-websites,2026-12-29
 us-f55bp,brand,en,93.3 The Wolf,,1,en-wikipedia,,2026-12-28
 us-f7fw6,brand,en,97.5 Real Country,,3,station-websites,en-wikipedia,2026-12-28
 us-f7fw6,short,en,Real Country,,3,station-websites,en-wikipedia,2026-12-28
 us-fbaar,brand,en,Puro Tejano 1530 AM,,1,en-wikipedia,,2026-12-28
 us-fbaar,short,en,Puro Tejano,,1,en-wikipedia,,2026-12-28
-us-fbah8,brand,en,Qué Buena 102.9,,3,station-websites,en-wikipedia,2026-12-28
+us-fbah8,brand,en,Qué Buena 102.9,,1,en-wikipedia,,2026-12-28
 us-fbqrn,brand,en,92.1 Hank FM,,3,station-websites,en-wikipedia,2026-12-28
 us-fc017,brand,en,"Renegade Radio, 92.3 KNRG",,3,station-websites,en-wikipedia,2026-12-28
 us-fc3kz,brand,en,Texas 99.1,,3,station-websites,en-wikipedia,2026-12-28
 us-fcfrc,brand,en,Guadalupe Radio Network,,3,station-websites,en-wikipedia,2026-12-28
 us-fcy87,brand,en,94.1 & 104.9 The Lake,,3,station-websites,en-wikipedia,2026-12-28
 us-fcy87,short,en,The Lake,,3,station-websites,en-wikipedia,2026-12-28
-us-fhwyx,brand,en,KSBJ,,3,own-websites,,2026-12-28
 us-fjpzt,brand,en,93.5 The Coyote,,1,en-wikipedia,,2026-12-28
-us-fmj57,brand,en,El Patron,,3,station-websites,en-wikipedia,2026-12-28
+us-fmj57,brand,en,El Patron,,1,en-wikipedia,,2026-12-28
 us-fmk24,brand,en,Majic 95.9,,3,station-websites,radio-browser,2026-12-28
 us-fp44p,brand,en,660 AM The Answer,,3,station-websites,en-wikipedia,2026-12-28
 us-fp44p,short,en,The Answer,,3,station-websites,en-wikipedia,2026-12-28
 us-fqbet,brand,en,88.3 The Journey,,3,station-websites,en-wikipedia,2026-12-28
-us-fqkzz,brand,en,KSBJ,,3,own-websites,,2026-12-28
 us-fr2mk,brand,en,Tejano 1600,,1,en-wikipedia,,2026-12-28
 us-fr8ds,brand,en,Kicks 99.1,,3,station-websites,en-wikipedia,2026-12-28
 us-frjmp,brand,en,La Mejor,,1,en-wikipedia,,2026-12-28
 us-frxkr,brand,en,93.9 KOYN,,3,station-websites,en-wikipedia,2026-12-28
 us-fxj44,brand,en,KUT 90.5,,3,station-websites,en-wikipedia,2026-12-28
 us-fy5jg,brand,en,Radio Vision,,1,en-wikipedia,,2026-12-28
-us-g356q,brand,en,1061 MDX,,1,en-wikipedia,,2026-12-28
-us-g4hj1,brand,en,News Talk 1620 94.5 WTAW,,1,en-wikipedia,,2026-12-28
+us-g356q,brand,en,106.1 MDX,,3,station-names,,2026-12-29
+us-g4hj1,other,en,News Talk 1620 94.5 WTAW,,1,en-wikipedia,,2026-12-29
 us-g4ked,brand,en,Mega 99.3,,3,station-websites,en-wikipedia,2026-12-28
-us-g50n0,brand,en,Kicker 95.1,,3,station-websites,en-wikipedia,2026-12-28
-us-g5z1v,brand,en,102.9 Da Bomb,,1,en-wikipedia,,2026-12-28
+us-g50n0,brand,en,Kicker 95.1,,1,en-wikipedia,,2026-12-28
+us-g5z1v,brand,en,102.9 Da Bomb,,2,en-wikipedia,station-websites,2026-12-29
 us-g6ksa,brand,en,"Texas Country 95.7, The Armadillo",,1,en-wikipedia,,2026-12-28
+us-g7crf,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
 us-g8z9k,brand,en,KCRN 93.9,,1,en-wikipedia,,2026-12-28
 us-gbgfz,brand,en,Radio Esperanza 93.7,,3,station-websites,en-wikipedia,2026-12-28
 us-gbgfz,short,en,Radio Esperanza,,3,station-websites,en-wikipedia,2026-12-28
@@ -430,110 +466,123 @@ us-gftwm,brand,en,All Hit Radio K-DOK,,1,en-wikipedia,,2026-12-28
 us-gjwgd,brand,en,Que Buena 106.7,,3,station-websites,en-wikipedia,2026-12-28
 us-gkwne,brand,en,Radio Amistad,,1,en-wikipedia,,2026-12-28
 us-gqd97,brand,en,KYOK Radio,,3,station-websites,en-wikipedia,2026-12-28
-us-grw69,brand,en,92.5 The Ranch,,3,station-websites,en-wikipedia,2026-12-28
+us-grw69,brand,en,92.5 The Ranch,,1,en-wikipedia,,2026-12-28
 us-gxj6j,brand,en,Texas Tech Public Media,,2,en-wikipedia,radio-browser,2026-12-28
 us-gxx8s,brand,en,95.1 The River,,3,station-websites,en-wikipedia,2026-12-28
-us-gzqdc,brand,en,Lonestar 92.3,,3,station-websites,en-wikipedia,2026-12-28
+us-gzqdc,brand,en,Lonestar 92.3,,1,en-wikipedia,,2026-12-28
 us-h092f,brand,en,Mix 105-3,,3,station-websites,en-wikipedia,2026-12-28
-us-h0gf6,brand,en,Kicks 105,,3,station-websites,en-wikipedia,2026-12-28
-us-h20d2,brand,en,Fox Sports 1510,,3,station-websites,en-wikipedia,2026-12-28
+us-h0gf6,brand,en,Kicks 105,,1,en-wikipedia,,2026-12-28
+us-h20d2,brand,en,Fox Sports 1510,,1,en-wikipedia,,2026-12-28
 us-h2rvm,brand,en,Radio Manantiales de Vida,,1,en-wikipedia,,2026-12-28
 us-h2wwq,brand,en,Hometown Radio 1400 KREW,,1,en-wikipedia,,2026-12-28
 us-h2xds,brand,en,Hot 103.9,,1,en-wikipedia,,2026-12-28
 us-h6a3c,brand,en,Real Country 103.1 KVWC,,1,en-wikipedia,,2026-12-28
-us-h73mx,brand,en,Radio Aleluya,,1,en-wikipedia,,2026-12-28
+us-h73mx,brand,en,Radio Aleluya,,2,en-wikipedia,station-websites,2026-12-29
+us-h9qrh,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-hbbdr,brand,en,KWEL AM 1070 FM 107.1,,3,station-websites,en-wikipedia,2026-12-28
 us-hbdjy,brand,en,KIKZ 1250 AM,,3,station-websites,en-wikipedia,2026-12-28
-us-hdyb3,brand,en,VVA 1600AM,,1,en-wikipedia,,2026-12-28
+us-hdyb3,brand,en,VVA 1600AM,,2,en-wikipedia,station-websites,2026-12-29
 us-he5jw,brand,en,91.9 KAVX,,3,station-websites,radio-browser,2026-12-28
-us-hg79r,brand,en,NewsTalk 860 KSFA,,3,station-websites,en-wikipedia,2026-12-28
+us-hg79r,brand,en,NewsTalk 860 KSFA,,1,en-wikipedia,,2026-12-28
 us-hhcyz,brand,en,KFST AM 860,,3,station-websites,en-wikipedia,2026-12-28
 us-hm6f2,brand,en,106.7 The Eagle,,3,station-websites,en-wikipedia,2026-12-28
 us-hnq2g,brand,en,KWOJ-LP 102.5,,1,radio-browser,,2026-12-28
 us-hp43q,brand,en,97.9 The Box,,3,station-websites,en-wikipedia,2026-12-28
-us-hqcqh,brand,en,Rock 108,,3,station-websites,en-wikipedia,2026-12-28
-us-hr9em,brand,en,96.9 The Breeze,,1,en-wikipedia,,2026-12-28
-us-hsswc,brand,en,KIXS 108,,3,station-websites,en-wikipedia,2026-12-28
+us-hqcqh,brand,en,Rock 108,,1,en-wikipedia,,2026-12-28
+us-hr9em,brand,en,96.9 The Breeze,,2,en-wikipedia,station-websites,2026-12-29
+us-hsswc,brand,en,KIXS 108,,1,en-wikipedia,,2026-12-28
 us-hszex,brand,en,97.5 KITE,,1,en-wikipedia,,2026-12-28
 us-hvqey,brand,en,Newstalk 820 WBAP and FM 93.3,,1,en-wikipedia,,2026-12-28
+us-hvqey,other,en,Newstalk 820 WBAP and FM 93.3,,1,en-wikipedia,,2026-12-29
+us-hwh74,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-hx5v5,brand,en,Newstalk 550,,3,station-websites,en-wikipedia,2026-12-28
-us-hy6wc,brand,en,ESPN 99.7 Childress,,1,en-wikipedia,,2026-12-28
-us-hy6wc,short,en,ESPN Childress,,1,en-wikipedia,,2026-12-28
+us-hy6wc,brand,en,ESPN 99.7,,3,station-names,,2026-12-29
+us-hy6wc,other,en,ESPN 99.7 Childress,,1,en-wikipedia,,2026-12-29
 us-j0k5f,brand,en,94.1 Lite FM,,3,station-websites,en-wikipedia,2026-12-28
 us-j0n9w,brand,en,KBRN Boerne Radio 103.9 FM and 1500 AM,,2,en-wikipedia,radio-browser,2026-12-28
 us-j1ea5,brand,en,K-TEX 106,,3,station-websites,en-wikipedia,2026-12-28
-us-j2vtb,brand,en,Saint Valentine Catholic Radio,,1,en-wikipedia,,2026-12-28
+us-j2vtb,brand,en,Guadalupe Radio Network,,3,station-names,,2026-12-29
+us-j2vtb,other,en,Saint Valentine Catholic Radio,,1,en-wikipedia,,2026-12-29
 us-j3z39,brand,en,Radio Dabang,,3,station-websites,en-wikipedia,2026-12-28
 us-j54mc,brand,en,Victoria News Network,,1,en-wikipedia,,2026-12-28
 us-j5hg4,brand,en,95.3 FM 1490 AM,,3,station-websites,en-wikipedia,2026-12-28
 us-j82kt,brand,en,La Poderosa,,3,station-websites,en-wikipedia,2026-12-28
-us-japgy,brand,en,Big 95,,3,station-websites,en-wikipedia,2026-12-28
+us-japgy,brand,en,Big 95,,1,en-wikipedia,,2026-12-28
 us-jb1th,brand,en,KTEP 88.5 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-jfsqk,brand,en,96 Country,,3,station-websites,en-wikipedia,2026-12-28
 us-jg3vx,brand,en,KPVU 91.3 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-jmbab,brand,en,Radio Manantial 91.1 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-jmbab,short,en,Radio Manantial,,3,station-websites,en-wikipedia,2026-12-28
 us-jn81t,brand,en,Y100,,1,en-wikipedia,,2026-12-28
-us-jnpe4,brand,en,Big 93.9,,3,station-websites,en-wikipedia,2026-12-28
+us-jnpe4,brand,en,Big 93.9,,1,en-wikipedia,,2026-12-28
 us-jnpz0,brand,en,103.7 Mike FM,,3,station-websites,en-wikipedia,2026-12-28
 us-jr9tw,brand,en,105.1 Shooter FM,,1,en-wikipedia,,2026-12-28
-us-js084,brand,en,"NewsTalk 95.1 & 790, KFYO",,3,station-websites,en-wikipedia,2026-12-28
-us-jx7h0,brand,en,105.3 The Fan,,3,station-websites,en-wikipedia,2026-12-28
+us-js084,brand,en,"NewsTalk 95.1 & 790, KFYO",,1,en-wikipedia,,2026-12-28
+us-jx7h0,brand,en,105.3 The Fan,,1,en-wikipedia,,2026-12-28
 us-jz5g6,brand,en,93.7 The Eagle,,3,station-websites,en-wikipedia,2026-12-28
 us-jzqzs,brand,en,Q108 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-k0tf5,brand,en,Kool FM 100.7,,1,en-wikipedia,,2026-12-28
 us-k1te2,brand,en,95.1 Great FM,,3,station-websites,en-wikipedia,2026-12-28
 us-k59p6,brand,en,Amazing 102.5,,1,en-wikipedia,,2026-12-28
 us-k728p,brand,en,The Heartbeat of East Texas,,1,en-wikipedia,,2026-12-28
-us-k88md,brand,en,Pure Country,,1,en-wikipedia,,2026-12-28
+us-k88md,brand,en,Pure Country,,2,en-wikipedia,radio-browser,2026-12-29
 us-k8vms,brand,en,KDET AM 930,,3,station-websites,en-wikipedia,2026-12-28
 us-kbg2g,brand,en,La Z 107.1,,1,en-wikipedia,,2026-12-28
 us-keh4b,brand,en,Sun Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-kfwfr,brand,en,KUTX 98.9,,3,station-websites,en-wikipedia,2026-12-28
+us-kj5ep,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-kj7y4,brand,en,Retro Tejano 104.1,,1,en-wikipedia,,2026-12-28
 us-kj7y4,short,en,Retro Tejano,,1,en-wikipedia,,2026-12-28
 us-kmd2p,brand,en,Fox Sports Abilene 1340,,3,station-websites,en-wikipedia,2026-12-28
 us-kmey1,brand,en,Fuzíon,,3,station-websites,en-wikipedia,2026-12-28
-us-kmvck,brand,en,KEAN 105.1,,3,station-websites,en-wikipedia,2026-12-28
+us-kmvck,brand,en,KEAN 105.1,,1,en-wikipedia,,2026-12-28
 us-knmkz,brand,en,KGGR 1040 AM,,3,station-websites,en-wikipedia,2026-12-28
-us-kpk48,brand,en,101.9 The Bull,,3,station-websites,en-wikipedia,2026-12-28
+us-kpk48,brand,en,101.9 The Bull,,1,en-wikipedia,,2026-12-28
 us-kqj1f,brand,en,La Raza 95.1 y 104.9,,1,en-wikipedia,,2026-12-28
-us-krhdk,brand,en,Rice Radio,,1,radio-browser,,2026-12-28
+us-krhdk,brand,en,Rice Radio,,2,radio-browser,station-websites,2026-12-29
+us-kt645,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-kv16s,brand,en,92.5 KXXE,,3,station-websites,en-wikipedia,2026-12-28
 us-kvm4s,brand,en,Magic 1380,,1,en-wikipedia,,2026-12-28
 us-kw5np,brand,en,KBNG-LP 90.9,,1,radio-browser,,2026-12-28
 us-kwkva,brand,en,KEOS 89.1 FM,,3,station-websites,radio-browser,2026-12-28
-us-kxchy,brand,en,RED-C Catholic Radio,,1,en-wikipedia,,2026-12-28
+us-kxchy,brand,en,Relevant Radio,,3,station-names,,2026-12-29
+us-kxchy,other,en,RED-C Catholic Radio,,1,en-wikipedia,,2026-12-29
 us-kxprq,brand,en,94.5 KLVQ & 95.7 KNET,,1,en-wikipedia,,2026-12-28
 us-ky132,brand,en,Q-100.5 FM,,1,en-wikipedia,,2026-12-28
-us-kzhw7,brand,en,KJ97,,3,station-websites,en-wikipedia,2026-12-28
-us-m5b71,brand,en,The NEW Mix 102.9,,3,station-websites,en-wikipedia,2026-12-28
-us-m5b71,short,en,The NEW Mix,,3,station-websites,en-wikipedia,2026-12-28
+us-kzhw7,brand,en,KJ97,,2,en-wikipedia,radio-browser,2026-12-28
+us-m5b71,brand,en,The NEW Mix 102.9,,1,en-wikipedia,,2026-12-28
+us-m5b71,short,en,The NEW Mix,,1,en-wikipedia,,2026-12-28
 us-m5mxe,brand,en,La Nuestra,,1,en-wikipedia,,2026-12-28
-us-m5v0a,brand,en,KCSA 97.1,,1,radio-browser,,2026-12-28
+us-m5v0a,brand,en,KCSA 97.1,,2,radio-browser,station-websites,2026-12-29
 us-m6yv6,brand,en,Hit Radio 104.7,,1,en-wikipedia,,2026-12-28
 us-m7rpy,brand,en,KPYK 1570,,3,station-websites,en-wikipedia,2026-12-28
-us-mg479,brand,en,Sports 600 ESPN,,3,station-websites,en-wikipedia,2026-12-28
+us-mg479,brand,en,Sports 600 ESPN,,1,en-wikipedia,,2026-12-28
 us-mgpbs,brand,en,101.5 KLJJ,,3,station-websites,en-wikipedia,2026-12-28
 us-mh7w3,brand,en,Canyon 100.5,,1,en-wikipedia,,2026-12-28
 us-mhsxz,brand,en,The New KZZN,,1,en-wikipedia,,2026-12-28
-us-mmyc7,brand,en,105.9 Citizen Radio,,1,radio-browser,,2026-12-28
+us-mkfw1,brand,,Family Life Radio,,3,station-names,,2026-12-29
+us-mmyc7,brand,en,105.9 Citizen Radio,,2,radio-browser,station-websites,2026-12-29
 us-mmyc7,short,en,Citizen Radio,,1,radio-browser,,2026-12-28
 us-mpqpz,brand,en,96.3 Jack FM,,3,station-websites,en-wikipedia,2026-12-28
 us-mrnmd,brand,en,1290 AM 102.9 & 105.5 FM KIVY,,3,station-websites,en-wikipedia,2026-12-28
 us-mrnmd,short,en,KIVY,,3,station-websites,en-wikipedia,2026-12-28
+us-ms1dg,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
 us-mwjnx,brand,en,Hot 106.1 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-mym5r,brand,en,Real Rock 98.9,,1,en-wikipedia,,2026-12-28
 us-mz013,brand,en,Big Star 101.5,,3,station-websites,en-wikipedia,2026-12-28
 us-mz8vx,brand,en,Retro 94.7,,1,en-wikipedia,,2026-12-28
 us-mzxp8,brand,en,The Bet Houston,,1,en-wikipedia,,2026-12-28
 us-n1060,brand,en,Lone Star Sports 920,,1,en-wikipedia,,2026-12-28
+us-n1e20,brand,,Relevant Radio,,3,station-names,,2026-12-29
 us-n44zf,brand,en,ESPN 105.9,,1,en-wikipedia,,2026-12-28
 us-n5knp,brand,en,KNTX 97.3,,3,station-websites,en-wikipedia,2026-12-28
+us-n5xxp,brand,,Bible Broadcasting Network,,3,station-names,,2026-12-29
 us-n626e,brand,en,104.7 The Bear,,1,en-wikipedia,,2026-12-28
 us-n6vj3,brand,en,Retro Country 105.9/103.3,,2,en-wikipedia,radio-browser,2026-12-28
-us-n7jar,brand,en,KPRC 950 AM,,3,station-websites,en-wikipedia,2026-12-28
-us-nc79h,brand,en,The Deuce,,1,en-wikipedia,,2026-12-28
+us-n7jar,brand,en,KPRC 950 AM,,2,en-wikipedia,radio-browser,2026-12-28
+us-n7qtb,brand,,Bott Radio Network,,3,station-names,,2026-12-29
+us-nc79h,brand,en,The Deuce,,2,en-wikipedia,station-websites,2026-12-29
+us-nd14x,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
 us-ndvyk,brand,en,Big Country 95.3,,1,en-wikipedia,,2026-12-28
 us-ne28f,brand,en,KGBT 98.5 La Preferida,,3,station-websites,en-wikipedia,2026-12-28
 us-nfap8,brand,en,Willy 1550 AM & 98.7 FM,,3,station-websites,en-wikipedia,2026-12-28
@@ -541,57 +590,63 @@ us-nfap8,short,en,Willy,,3,station-websites,en-wikipedia,2026-12-28
 us-nfwrx,brand,en,The Choice,,3,station-websites,en-wikipedia,2026-12-28
 us-nh4sc,brand,en,104.9 FunAsia,,3,station-websites,en-wikipedia,2026-12-28
 us-njc8b,brand,en,The Planet,,3,station-websites,en-wikipedia,2026-12-28
-us-nm2cf,brand,en,The X 106.1,,1,en-wikipedia,,2026-12-28
+us-nm2cf,brand,en,The X 106.1,,3,station-names,,2026-12-29
 us-nmbaq,brand,en,Kicks 105-7 KYKX,,2,en-wikipedia,radio-browser,2026-12-28
 us-nme2h,brand,en,Jalapeño 1700 AM,,1,en-wikipedia,,2026-12-28
+us-npfdw,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-nr0a7,brand,en,KAZI 88.7,,3,station-websites,en-wikipedia,2026-12-28
 us-ntnsk,brand,en,Candle 88,,1,en-wikipedia,,2026-12-28
-us-nvgg4,brand,en,Power,,1,en-wikipedia,,2026-12-28
+us-nvgg4,brand,en,La Patrona 107.5 FM,,3,station-names,,2026-12-29
+us-nvgg4,former,en,Power,,1,en-wikipedia,,2026-12-29
 us-nvhdy,brand,en,95.1 The Bee,,2,en-wikipedia,radio-browser,2026-12-28
 us-nwnxv,brand,en,Ké Buena 97.5,,1,en-wikipedia,,2026-12-28
 us-nx4g5,brand,en,Willy 103.5,,3,station-websites,en-wikipedia,2026-12-28
-us-nxc71,brand,en,Mix 97.9,,3,station-websites,en-wikipedia,2026-12-28
-us-nxz8w,brand,en,100.3 The Bull,,3,station-websites,en-wikipedia,2026-12-28
+us-nxc71,brand,en,Mix 97.9,,1,en-wikipedia,,2026-12-28
+us-nxz8w,brand,en,100.3 The Bull,,1,en-wikipedia,,2026-12-28
 us-ny1tq,brand,en,KTBB 97.5 FM,,3,station-websites,en-wikipedia,2026-12-28
-us-p03ft,brand,en,KXIQ 105.1,,1,radio-browser,,2026-12-28
-us-p1f6t,brand,en,Highway 98.9,,3,station-websites,en-wikipedia,2026-12-28
+us-p03ft,brand,en,KXIQ 105.1,,2,radio-browser,station-websites,2026-12-29
+us-p1f6t,brand,en,Highway 98.9,,1,en-wikipedia,,2026-12-28
 us-p32xv,brand,en,Hot 107.3,,3,station-websites,en-wikipedia,2026-12-28
 us-p3tf5,brand,en,Dallas-Fort Worth's BIN,,1,en-wikipedia,,2026-12-28
-us-p64vx,brand,en,The Pirate,,1,en-wikipedia,,2026-12-28
+us-p64vx,brand,en,1420 The Zone,,3,station-names,,2026-12-29
+us-p64vx,former,en,The Pirate,,1,en-wikipedia,,2026-12-29
 us-p6nv2,brand,en,95.7 The Fan,,1,en-wikipedia,,2026-12-28
+us-p6xd1,brand,,Bible Broadcasting Network,,3,station-names,,2026-12-29
 us-p7bhx,brand,en,105.7 RNB,,1,en-wikipedia,,2026-12-28
 us-p7nqt,brand,en,The Message,,1,en-wikipedia,,2026-12-28
 us-p8mqa,brand,en,Romance 105.3 & 101.9,,3,station-websites,en-wikipedia,2026-12-28
 us-p8z0m,brand,en,Radio Maria,,1,en-wikipedia,,2026-12-28
-us-pbqgg,brand,en,Classic Rock 96.1,,3,station-websites,en-wikipedia,2026-12-28
-us-pbqgg,short,en,Classic Rock,,3,station-websites,en-wikipedia,2026-12-28
+us-pbqgg,brand,en,Classic Rock 96.1,,1,en-wikipedia,,2026-12-28
+us-pbqgg,short,en,Classic Rock,,1,en-wikipedia,,2026-12-28
 us-pde7p,brand,en,Call 1310,,3,station-websites,en-wikipedia,2026-12-28
 us-pekc5,brand,en,The River 106.1,,3,station-websites,en-wikipedia,2026-12-28
 us-pewr7,brand,en,1520 AM The Cube,,1,en-wikipedia,,2026-12-28
 us-pf24k,brand,en,La Ley 104.1,,3,station-websites,en-wikipedia,2026-12-28
 us-pff14,brand,en,88.1 Indie,,3,station-websites,en-wikipedia,2026-12-28
 us-pksrt,brand,en,Radio Esperanza,,3,station-websites,en-wikipedia,2026-12-28
-us-pktwj,brand,en,Newsradio 740 KTRH,,3,station-websites,en-wikipedia,2026-12-28
+us-pktwj,brand,en,Newsradio 740 KTRH,,1,en-wikipedia,,2026-12-28
 us-ppees,brand,en,97.9 & 103.9 Sunny FM,,1,en-wikipedia,,2026-12-28
-us-ppzjs,brand,en,Fox Sports 1380,,3,station-websites,en-wikipedia,2026-12-28
+us-ppzjs,brand,en,Fox Sports 1380,,2,en-wikipedia,radio-browser,2026-12-29
 us-pqn92,brand,en,88.3 FM TPR Classical,,1,radio-browser,,2026-12-28
 us-pqn92,short,en,TPR Classical,,1,radio-browser,,2026-12-28
-us-psf3m,brand,en,La Invasora 96.7 y 107.9,,1,en-wikipedia,,2026-12-28
+us-psf3m,brand,en,La Invasora 96.7 y 107.9,,2,en-wikipedia,station-websites,2026-12-29
 us-pthn4,brand,en,KXOX Radio,,3,own-websites,,2026-12-28
 us-pvq9k,brand,en,Texas Thunder Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-pw626,brand,en,92.3 The Ranch,,3,station-websites,en-wikipedia,2026-12-28
 us-pwre4,brand,en,Blazin 105,,1,en-wikipedia,,2026-12-28
 us-pydjk,brand,en,La Raza 93.7,,3,station-websites,en-wikipedia,2026-12-28
 us-pymt9,brand,en,Big Country 97.5,,3,station-websites,en-wikipedia,2026-12-28
-us-q088y,brand,en,107.3 The Fox,,3,station-websites,en-wikipedia,2026-12-28
+us-q088y,brand,en,107.3 The Fox,,1,en-wikipedia,,2026-12-28
+us-q0tc6,brand,,KTSW 89.9,,3,station-names,,2026-12-29
 us-q2ba8,brand,en,102.1 The Eagle,,3,station-websites,en-wikipedia,2026-12-28
 us-q3h3c,brand,en,Fuego 94.7,,1,en-wikipedia,,2026-12-28
 us-q3qtf,brand,en,103.5 Bob FM,,1,en-wikipedia,,2026-12-28
-us-q3sr7,brand,en,102 The Bear,,3,station-websites,en-wikipedia,2026-12-28
-us-q3vt7,brand,en,Cool 92.5,,3,station-websites,en-wikipedia,2026-12-28
+us-q3sr7,brand,en,102 The Bear,,1,en-wikipedia,,2026-12-28
+us-q3vt7,brand,en,Cool 92.5,,1,en-wikipedia,,2026-12-28
+us-q5788,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
 us-q9c0e,brand,en,Q94.5,,2,en-wikipedia,radio-browser,2026-12-28
-us-qadw1,brand,en,ESPN 960,,3,station-websites,en-wikipedia,2026-12-28
-us-qchmc,brand,en,Power 95-9,,3,station-websites,en-wikipedia,2026-12-28
+us-qadw1,brand,en,ESPN 960,,1,en-wikipedia,,2026-12-28
+us-qchmc,brand,en,Power 95-9,,1,en-wikipedia,,2026-12-28
 us-qcmp2,brand,en,101.7 The Patriot,,3,station-websites,en-wikipedia,2026-12-28
 us-qcmp2,short,en,The Patriot,,3,station-websites,en-wikipedia,2026-12-28
 us-qdz90,brand,en,La Raza 98.5 y 101.7,,1,en-wikipedia,,2026-12-28
@@ -601,17 +656,17 @@ us-qeyfv,brand,en,90.9 KSWP,,3,station-websites,radio-browser,2026-12-28
 us-qf01n,brand,en,KSSL Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-qf5hs,brand,en,High Plains Public Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-qhkva,brand,en,KGRO AM 1230,,1,en-wikipedia,,2026-12-28
-us-qjty4,brand,en,KTHP 103.9,,1,en-wikipedia,,2026-12-28
-us-qjyrd,brand,en,Z93,,1,en-wikipedia,,2026-12-28
-us-qm4a5,brand,en,Mix 96.5,,3,station-websites,en-wikipedia,2026-12-28
-us-qngrc,brand,en,Q92,,3,station-websites,en-wikipedia,2026-12-28
+us-qjty4,brand,en,KTHP 103.9,,2,en-wikipedia,station-websites,2026-12-29
+us-qjyrd,brand,en,Z93,,2,en-wikipedia,radio-browser,2026-12-29
+us-qm4a5,brand,en,Mix 96.5,,1,en-wikipedia,,2026-12-28
+us-qngrc,brand,en,Q92,,1,en-wikipedia,,2026-12-28
 us-qpv89,brand,en,96.5 and 93.9 The Raptor,,1,en-wikipedia,,2026-12-28
 us-qq7bd,brand,en,Q97.3,,1,en-wikipedia,,2026-12-28
-us-qqptz,brand,en,Kiss FM 105.5 & 106.3,,3,station-websites,en-wikipedia,2026-12-28
-us-qqwgv,brand,en,The Choice,,1,en-wikipedia,,2026-12-28
+us-qqptz,brand,en,Kiss FM 105.5 & 106.3,,1,en-wikipedia,,2026-12-28
+us-qqwgv,brand,en,The Choice,,2,en-wikipedia,station-websites,2026-12-29
 us-qsm5h,brand,en,KHCB Radio Network,,3,station-websites,en-wikipedia,2026-12-28
 us-qt48p,brand,en,Red de Radio Amistad,,1,en-wikipedia,,2026-12-28
-us-qtn9r,brand,en,Amor 106.5,,3,station-websites,en-wikipedia,2026-12-28
+us-qtn9r,brand,en,Amor 106.5,,1,en-wikipedia,,2026-12-28
 us-qv7my,brand,en,"KSTA Coleman County Texas Radio, since 1951",,3,own-websites,,2026-12-28
 us-qwrsm,brand,en,Country Gospel 90.3,,3,station-websites,en-wikipedia,2026-12-28
 us-qwrsm,short,en,Country Gospel,,3,station-websites,en-wikipedia,2026-12-28
@@ -619,44 +674,52 @@ us-qxhrp,brand,en,Fox Sports 94.1,,1,en-wikipedia,,2026-12-28
 us-qxkr3,brand,en,KONO 101-1,,3,station-websites,en-wikipedia,2026-12-28
 us-qxq1p,brand,en,La Estación para la Familia,,1,en-wikipedia,,2026-12-28
 us-qxqm2,brand,en,The Beach 96.5,,3,station-websites,en-wikipedia,2026-12-28
-us-qyc2d,brand,en,La Grande 94.5FM,,1,en-wikipedia,,2026-12-28
-us-qyc8t,brand,en,Star 102.1,,3,station-websites,en-wikipedia,2026-12-28
+us-qyc2d,brand,en,La Grande 94.5FM,,2,en-wikipedia,station-websites,2026-12-29
+us-qyc8t,brand,en,Star 102.1,,2,en-wikipedia,radio-browser,2026-12-28
 us-qyzt0,brand,en,Radio Libertad,,3,station-websites,en-wikipedia,2026-12-28
-us-qzp3g,brand,en,89.7 FM Guadalupe Radio Network,,1,radio-browser,,2026-12-28
+us-qzp3g,brand,en,Guadalupe Radio Network,,3,station-names,,2026-12-29
+us-qzp3g,other,en,89.7 FM Guadalupe Radio Network,,1,radio-browser,,2026-12-29
+us-r0fgb,brand,,Bible Broadcasting Network,,3,station-names,,2026-12-29
 us-r25mb,brand,en,The Legend,,1,en-wikipedia,,2026-12-28
-us-r4b9h,brand,en,K-Love,,3,station-websites,en-wikipedia,2026-12-28
-us-r4xvd,brand,en,107-3 Kiss-FM,,3,station-websites,en-wikipedia,2026-12-28
+us-r4b9h,brand,en,K-Love,,1,en-wikipedia,,2026-12-28
+us-r4xvd,brand,en,107-3 Kiss-FM,,1,en-wikipedia,,2026-12-28
 us-r5b4g,brand,en,KULM 98.3,,3,station-websites,radio-browser,2026-12-28
 us-r5y13,brand,en,100.9 K-Bar,,1,en-wikipedia,,2026-12-28
-us-r9fgv,brand,en,103-1 Kiss FM,,3,station-websites,en-wikipedia,2026-12-28
-us-rabtt,brand,en,Power 103,,3,station-websites,en-wikipedia,2026-12-28
+us-r9fgv,brand,en,103-1 Kiss FM,,1,en-wikipedia,,2026-12-28
+us-rabtt,brand,en,Power 103,,1,en-wikipedia,,2026-12-28
 us-rcss4,brand,en,99.1 La Preferida,,3,station-websites,en-wikipedia,2026-12-28
 us-rcss4,short,en,La Preferida,,3,station-websites,en-wikipedia,2026-12-28
 us-rd03f,brand,en,KEDT Public Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-rdhxk,brand,en,K-Moo 99.9,,3,station-websites,en-wikipedia,2026-12-28
-us-rg0d1,brand,en,Talk 103.9 and 1340,,3,station-websites,en-wikipedia,2026-12-28
+us-rfzrc,brand,,American Family Radio,,3,station-names,,2026-12-29
+us-rg0d1,brand,en,Talk 103.9 and 1340,,1,en-wikipedia,,2026-12-28
 us-rjc15,brand,en,Tejano 1560,,1,en-wikipedia,,2026-12-28
+us-rkkcg,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-rng44,brand,en,Radio Cristiana,,1,en-wikipedia,,2026-12-28
+us-rpvhp,brand,,Y92.1 FM,,3,station-names,,2026-12-29
 us-rwtff,brand,en,La Caliente 101.3,,3,station-websites,en-wikipedia,2026-12-28
 us-rwtff,short,en,La Caliente,,3,station-websites,en-wikipedia,2026-12-28
 us-rxwtb,brand,en,Country & More,,1,en-wikipedia,,2026-12-28
 us-ry01b,brand,en,KMCM 97 Gold,,1,en-wikipedia,,2026-12-28
-us-rye6e,brand,en,La Invasora 96.7 y 107.9,,1,en-wikipedia,,2026-12-28
-us-ryqkk,brand,en,93.1 Katy Country,,1,en-wikipedia,,2026-12-28
+us-rye6e,brand,en,La Invasora 96.7 y 107.9,,2,en-wikipedia,station-websites,2026-12-29
+us-ryqkk,brand,en,93.1 Katy Country,,2,en-wikipedia,radio-browser,2026-12-29
 us-ryqkk,short,en,Katy Country,,1,en-wikipedia,,2026-12-28
 us-s2bc8,brand,en,AM 1490 KVWC,,1,en-wikipedia,,2026-12-28
+us-s2s93,brand,,MIX 107.7,,3,station-names,,2026-12-29
 us-s4630,brand,en,104-3 The River,,1,en-wikipedia,,2026-12-28
-us-s74cn,brand,en,Q107,,3,station-websites,en-wikipedia,2026-12-28
+us-s74cn,brand,en,Q107,,1,en-wikipedia,,2026-12-28
 us-s8rnc,brand,en,1230 The Source,,1,en-wikipedia,,2026-12-28
+us-s9x7v,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-saaqd,brand,en,Radio Vida,,3,station-websites,en-wikipedia,2026-12-28
 us-sbd7x,brand,en,"KHOY 88.1, Good Company",,3,station-websites,en-wikipedia,2026-12-28
 us-sc0ym,brand,en,News Talk 710 KURV,,3,station-websites,en-wikipedia,2026-12-28
+us-scx61,brand,,VCY America,,3,station-names,,2026-12-29
 us-sdevx,brand,en,Radio Saigon Houston,,1,en-wikipedia,,2026-12-28
 us-se3hj,brand,en,AGAPE Radio,,1,en-wikipedia,,2026-12-28
 us-seegv,brand,en,Call 1310,,3,station-websites,en-wikipedia,2026-12-28
 us-skr5f,brand,en,Classic Hits 102.3 & 107.3,,3,station-websites,en-wikipedia,2026-12-28
 us-sp85k,brand,en,97.9 The Beat,,3,station-websites,en-wikipedia,2026-12-28
-us-spww4,brand,en,Amor 107.1,,3,station-websites,en-wikipedia,2026-12-28
+us-spww4,brand,en,Amor 107.1,,1,en-wikipedia,,2026-12-28
 us-sqkjb,brand,en,103.5 Jack FM,,1,en-wikipedia,,2026-12-28
 us-sr06r,brand,en,K-Bay 102.5,,3,station-websites,en-wikipedia,2026-12-28
 us-srnb3,brand,en,96.3 K Triple-L,,1,en-wikipedia,,2026-12-28
@@ -664,27 +727,29 @@ us-sv2yx,brand,en,Radio Fe,,3,station-websites,en-wikipedia,2026-12-28
 us-sw7xp,brand,en,Marfa Public Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-sw8af,brand,en,95.5 FM KVWR WarningRadio.com,,1,radio-browser,,2026-12-28
 us-sx6pn,brand,en,Hometown Radio,,2,en-wikipedia,radio-browser,2026-12-28
-us-sxhp1,brand,en,FM90,,1,en-wikipedia,,2026-12-28
+us-sxhp1,brand,en,FM90,,2,en-wikipedia,radio-browser,2026-12-29
 us-sxq63,brand,en,Inspirational Country Radio,,1,en-wikipedia,,2026-12-28
-us-sz85v,brand,en,La Grande 107.5,,3,station-websites,en-wikipedia,2026-12-28
+us-sz85v,brand,en,La Grande 107.5,,1,en-wikipedia,,2026-12-28
 us-t1fvc,brand,en,Kick 98.3,,1,en-wikipedia,,2026-12-28
 us-t5pmg,brand,en,Young Country 107.1,,1,en-wikipedia,,2026-12-28
 us-t5pmg,short,en,Young Country,,1,en-wikipedia,,2026-12-28
 us-t5vb2,brand,en,Kickin' Kountry,,1,en-wikipedia,,2026-12-28
 us-t6g49,brand,en,103.3 KWBU,,3,station-websites,en-wikipedia,2026-12-28
-us-t7221,brand,en,97.1 The Eagle,,3,station-websites,en-wikipedia,2026-12-28
+us-t7221,brand,en,97.1 The Eagle,,2,en-wikipedia,radio-browser,2026-12-29
 us-t7p6k,brand,en,KJ316,,1,en-wikipedia,,2026-12-28
 us-t92yq,brand,en,Jesús Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-t9581,brand,en,La Unica 1230 AM,,1,en-wikipedia,,2026-12-28
 us-t995q,brand,en,KGAS Radio,,1,en-wikipedia,,2026-12-28
-us-ta2zq,brand,en,93.7 Genesis Radio,,1,radio-browser,,2026-12-28
+us-ta2zq,brand,en,93.7 Genesis Radio,,2,radio-browser,station-websites,2026-12-29
 us-ta2zq,short,en,Genesis Radio,,1,radio-browser,,2026-12-28
 us-tbb5g,brand,en,El Norte 107.9 FM,,1,en-wikipedia,,2026-12-28
 us-tbb5g,short,en,El Norte,,1,en-wikipedia,,2026-12-28
 us-tbyes,brand,en,Magia 104.5,,1,en-wikipedia,,2026-12-28
-us-tcdkd,brand,en,Amor 107.7,,3,station-websites,en-wikipedia,2026-12-28
+us-tcdkd,brand,en,Amor 107.7,,1,en-wikipedia,,2026-12-28
+us-tdn17,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-tfcdr,brand,en,Radio Libertad,,3,station-websites,en-wikipedia,2026-12-28
 us-tgj8f,brand,en,SportsRadio 96.7 & 1310 The Ticket,,1,en-wikipedia,,2026-12-28
+us-tgqwb,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-tkstm,brand,en,Pecos 97.3 KDNZ-FM,,1,en-wikipedia,,2026-12-28
 us-tkstm,short,en,Pecos KDNZ-FM,,1,en-wikipedia,,2026-12-28
 us-tmrd3,brand,en,K-Buck Country 104.9,,1,en-wikipedia,,2026-12-28
@@ -698,135 +763,149 @@ us-tsx9y,brand,en,KNON 89.3,,3,station-websites,en-wikipedia,2026-12-28
 us-tx3ta,brand,en,Relevant Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-txtne,brand,en,KLTB Radio,,3,own-websites,,2026-12-28
 us-txv82,brand,en,Y100,,3,station-websites,en-wikipedia,2026-12-28
-us-txxjr,brand,en,Kickin' Country 103.1,,3,station-websites,en-wikipedia,2026-12-28
-us-txxjr,short,en,Kickin' Country,,3,station-websites,en-wikipedia,2026-12-28
+us-txxjr,brand,en,Kickin' Country 103.1,,1,en-wikipedia,,2026-12-28
+us-txxjr,short,en,Kickin' Country,,1,en-wikipedia,,2026-12-28
 us-tywxj,brand,en,All Hit Radio K-DOK,,1,en-wikipedia,,2026-12-28
 us-tzfjk,brand,en,92.9 NIN,,1,en-wikipedia,,2026-12-28
 us-v0y3z,brand,en,Gospel 1480,,3,station-websites,en-wikipedia,2026-12-28
-us-v1b10,brand,en,106.3 The Buzz,,3,station-websites,en-wikipedia,2026-12-28
+us-v1b10,brand,en,106.3 The Buzz,,1,en-wikipedia,,2026-12-28
 us-v1bg0,brand,en,Stinger FM,,3,station-websites,en-wikipedia,2026-12-28
 us-v2n71,brand,en,94.1 KDLK,,1,en-wikipedia,,2026-12-28
 us-v4d4m,brand,en,Real Country,,1,en-wikipedia,,2026-12-28
 us-v5a4c,brand,en,KD 101.7,,1,en-wikipedia,,2026-12-28
 us-v5n3y,brand,en,100.1 COOL FM,,3,station-websites,en-wikipedia,2026-12-28
+us-v6f22,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-v78y6,brand,en,95.9 The Ranch,,3,station-websites,en-wikipedia,2026-12-28
 us-v83y1,brand,en,K104,,3,station-websites,en-wikipedia,2026-12-28
-us-v86qa,brand,en,90.1 KERA News,,1,en-wikipedia,,2026-12-28
-us-v9x4m,brand,en,98.5 The Beat,,3,station-websites,en-wikipedia,2026-12-28
-us-vb4z0,brand,en,104.5 Latino Hits,,3,station-websites,en-wikipedia,2026-12-28
-us-vb4z0,short,en,Latino Hits,,3,station-websites,en-wikipedia,2026-12-28
+us-v86qa,other,en,90.1 KERA News,,1,en-wikipedia,,2026-12-29
+us-v9x4m,brand,en,98.5 The Beat,,1,en-wikipedia,,2026-12-28
+us-vb4z0,brand,en,104.5 Latino Hits,,2,en-wikipedia,radio-browser,2026-12-29
+us-vb4z0,short,en,Latino Hits,,1,en-wikipedia,,2026-12-28
+us-vbjj8,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
 us-vcfef,brand,en,Classical 105.7,,3,station-websites,en-wikipedia,2026-12-28
 us-vdng7,brand,en,The Possum,,1,en-wikipedia,,2026-12-28
 us-ve5a5,brand,en,Big Buck Country 98.1,,3,station-websites,en-wikipedia,2026-12-28
 us-ve5a5,short,en,Big Buck Country,,3,station-websites,en-wikipedia,2026-12-28
-us-vgdjn,brand,en,99.9 La Patrona,,1,radio-browser,,2026-12-28
-us-vj57n,brand,en,Sunny 99.1,,3,station-websites,en-wikipedia,2026-12-28
+us-vgdjn,brand,en,99.9 La Patrona,,2,radio-browser,station-websites,2026-12-29
+us-vj57n,brand,en,Sunny 99.1,,2,en-wikipedia,radio-browser,2026-12-29
 us-vk288,brand,en,KFAN 107.9,,3,station-websites,en-wikipedia,2026-12-28
 us-vnes2,brand,en,Lamar University,,3,station-websites,radio-browser,2026-12-28
 us-vprq6,brand,en,Hot Pepper 1220 AM,,1,en-wikipedia,,2026-12-28
 us-vprq6,short,en,Hot Pepper,,1,en-wikipedia,,2026-12-28
 us-vrqge,brand,en,Alpine's Country,,1,en-wikipedia,,2026-12-28
 us-vssdc,brand,en,98.7 KVLF,,1,en-wikipedia,,2026-12-28
-us-vvhas,brand,en,107.1 Nash Icon,,3,station-websites,en-wikipedia,2026-12-28
+us-vvhas,brand,en,107.1 Nash Icon,,1,en-wikipedia,,2026-12-28
 us-vvz1n,brand,en,ESPN 1250,,1,en-wikipedia,,2026-12-28
 us-vwayd,brand,en,Real Country,,1,en-wikipedia,,2026-12-28
 us-vxgcy,brand,en,Dale' 107.1,,3,station-websites,en-wikipedia,2026-12-28
 us-vypg4,brand,en,Planet 102.3,,3,station-websites,en-wikipedia,2026-12-28
+us-vz3nq,brand,,Relevant Radio,,3,station-names,,2026-12-29
 us-vzx1r,brand,en,Fuzíon,,3,station-websites,en-wikipedia,2026-12-28
-us-w2a4h,brand,en,99.1 The Buck,,1,en-wikipedia,,2026-12-28
+us-w2a4h,brand,en,99.1 The Buck,,2,en-wikipedia,station-websites,2026-12-29
 us-w2a87,brand,en,E-Tex Radio Network,,1,en-wikipedia,,2026-12-28
 us-w3c9m,brand,en,Texas Tech Public Media,,2,en-wikipedia,radio-browser,2026-12-28
 us-w3hb9,brand,en,Star 810,,1,en-wikipedia,,2026-12-28
-us-w3t2g,brand,en,New Country 96.3,,3,station-websites,en-wikipedia,2026-12-28
+us-w3t2g,brand,en,New Country 96.3,,1,en-wikipedia,,2026-12-28
 us-w51yb,brand,en,Q94,,1,en-wikipedia,,2026-12-28
 us-wa4zc,brand,en,94.1 San Antonio's Sports Star,,1,en-wikipedia,,2026-12-28
 us-wbt67,brand,en,La Poderosa 1070AM - 98.7FM,,1,en-wikipedia,,2026-12-28
 us-wcz8x,brand,en,Q94.7,,1,en-wikipedia,,2026-12-28
 us-wfx20,brand,en,News/Talk 820 WBAP and on FM 93.3,,1,en-wikipedia,,2026-12-28
+us-wfx20,other,en,News/Talk 820 WBAP and on FM 93.3,,1,en-wikipedia,,2026-12-29
 us-wgqtf,brand,en,KDRX 106.9 FM,,1,en-wikipedia,,2026-12-28
 us-wgywv,brand,en,107.7 Mike FM,,1,en-wikipedia,,2026-12-28
+us-whyve,brand,,The Gospel Station,,3,station-names,,2026-12-29
 us-wj5s8,brand,en,Texas Country Q102,,1,en-wikipedia,,2026-12-28
+us-wmh2p,brand,,106.1 Flip FM,,3,station-names,,2026-12-29
 us-wnzyk,brand,en,94.5 KLVQ & 95.7 KNET,,1,en-wikipedia,,2026-12-28
 us-wrpzx,brand,en,Fuzíon,,3,station-websites,en-wikipedia,2026-12-28
-us-wrqrh,brand,en,98.7 KISS FM,,3,station-websites,en-wikipedia,2026-12-28
-us-wryk1,brand,en,Lonestar 99.5,,3,station-websites,en-wikipedia,2026-12-28
+us-wrqrh,brand,en,98.7 KISS FM,,1,en-wikipedia,,2026-12-28
+us-wryk1,brand,en,Lonestar 99.5,,1,en-wikipedia,,2026-12-28
 us-wwagr,brand,en,99.7 & 94.1 KFRO,,3,station-websites,en-wikipedia,2026-12-28
-us-wwcxz,brand,en,Air-1,,3,station-websites,en-wikipedia,2026-12-28
+us-wwcxz,brand,en,Air-1,,1,en-wikipedia,,2026-12-28
 us-wwx84,brand,en,Kickin' Country,,1,en-wikipedia,,2026-12-28
 us-wx05x,brand,en,News Radio 1250,,1,en-wikipedia,,2026-12-28
 us-wzj0j,brand,en,Hum FM,,3,station-websites,en-wikipedia,2026-12-28
 us-x0f5g,brand,en,Super Mix 101.9,,1,en-wikipedia,,2026-12-28
 us-x1gh8,brand,en,1580 KWED,,2,en-wikipedia,radio-browser,2026-12-28
-us-x21sa,brand,en,NewsRadio 1080 KRLD,,3,station-websites,en-wikipedia,2026-12-28
+us-x21sa,brand,en,NewsRadio 1080 KRLD,,1,en-wikipedia,,2026-12-28
+us-x27rc,brand,,VCY America,,3,station-names,,2026-12-29
 us-x4sz5,brand,en,Manantial FM,,3,station-websites,en-wikipedia,2026-12-28
 us-x5ee0,brand,en,Fuego 99.5,,2,en-wikipedia,radio-browser,2026-12-28
 us-x7vsc,brand,en,AM 1100,,1,en-wikipedia,,2026-12-28
-us-xemkh,brand,en,Que Buena 94.1,,3,station-websites,en-wikipedia,2026-12-28
-us-xgz2q,brand,en,95.7 The Fan,,3,station-websites,en-wikipedia,2026-12-28
+us-xemkh,brand,en,Que Buena 94.1,,1,en-wikipedia,,2026-12-28
+us-xgz2q,brand,en,95.7 The Fan,,1,en-wikipedia,,2026-12-28
 us-xjq59,brand,en,KPYN 900 AM - 103.9 FM,,1,en-wikipedia,,2026-12-28
 us-xjq59,short,en,KPYN,,1,en-wikipedia,,2026-12-28
 us-xjy5m,brand,en,Q101.9,,1,en-wikipedia,,2026-12-28
-us-xnma9,brand,en,B106,,3,station-websites,en-wikipedia,2026-12-28
+us-xnma9,brand,en,B106,,1,en-wikipedia,,2026-12-28
 us-xnmn6,brand,en,Country Legends KKYX 680 AM & 104.9 FM,,3,station-websites,en-wikipedia,2026-12-28
+us-xpmra,brand,,Guadalupe Radio Network,,3,station-names,,2026-12-29
 us-xpvb7,brand,en,La Nuestra,,3,station-websites,en-wikipedia,2026-12-28
 us-xt4ma,brand,en,KLTB Radio,,3,own-websites,,2026-12-28
-us-xwhsj,brand,en,98.1 K-VET,,3,station-websites,en-wikipedia,2026-12-28
+us-xwhsj,brand,en,98.1 K-VET,,2,en-wikipedia,radio-browser,2026-12-28
 us-xwrja,brand,en,La Ley 100.5 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-xxh39,brand,en,Sun Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-xyntn,brand,en,Relevant Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-xzddv,brand,en,KHCB Radio Network,,1,en-wikipedia,,2026-12-28
 us-xzhgq,brand,en,Hits 105,,1,en-wikipedia,,2026-12-28
-us-xzrmt,brand,en,FM 100 KTEX,,3,station-websites,en-wikipedia,2026-12-28
+us-xzrmt,brand,en,FM 100 KTEX,,1,en-wikipedia,,2026-12-28
 us-y10q8,brand,en,La Poderosa 96.1 & 104.3,,3,station-websites,en-wikipedia,2026-12-28
 us-y2v5n,brand,en,Trumpet Radio 98.9,,3,station-websites,en-wikipedia,2026-12-28
 us-y2v5n,short,en,Trumpet Radio,,3,station-websites,en-wikipedia,2026-12-28
-us-y3x8v,brand,en,102.9 The Rattler,,1,en-wikipedia,,2026-12-28
+us-y3x8v,brand,en,102.9 The Rattler,,2,en-wikipedia,station-websites,2026-12-29
 us-y3x8v,short,en,The Rattler,,1,en-wikipedia,,2026-12-28
 us-y4gza,brand,en,Hot Z95,,3,station-websites,en-wikipedia,2026-12-28
 us-y5twg,brand,en,93Q,,3,station-websites,en-wikipedia,2026-12-28
 us-y7eyc,brand,en,KEOM 88.5 Your Community Leader,,3,station-websites,en-wikipedia,2026-12-28
-us-y9we8,brand,en,Sunny 99.9,,3,station-websites,en-wikipedia,2026-12-28
+us-y9we8,brand,en,Sunny 99.9,,2,en-wikipedia,radio-browser,2026-12-29
 us-y9yzc,brand,en,"KACU 89.5, Abilene Public Radio",,3,station-websites,en-wikipedia,2026-12-28
 us-ya86c,brand,en,The Farm Station,,1,en-wikipedia,,2026-12-28
-us-yaqs7,brand,en,KGRW FM 94.7,,1,en-wikipedia,,2026-12-28
+us-yaqs7,brand,en,KGRW FM 94.7,,2,en-wikipedia,station-websites,2026-12-29
 us-ycpmj,brand,en,96.9 KVMV,,3,station-websites,en-wikipedia,2026-12-28
 us-ycy5c,brand,en,Red River Radio,,3,station-websites,en-wikipedia,2026-12-28
-us-ydr7y,brand,en,QX-FM,,1,en-wikipedia,,2026-12-28
-us-yfqdg,brand,en,KTLT 98.1,,3,station-websites,en-wikipedia,2026-12-28
+us-ydr7y,brand,en,QX-FM,,2,en-wikipedia,station-websites,2026-12-29
+us-ydz3t,brand,,Classical 101.1,,3,station-names,,2026-12-29
+us-yfqdg,brand,en,KTLT 98.1,,1,en-wikipedia,,2026-12-28
+us-ygh4d,brand,,High Plains Public Radio,,3,station-names,,2026-12-29
 us-yh56k,brand,en,102.3 The Eagle,,3,station-websites,en-wikipedia,2026-12-28
 us-yk40z,brand,en,KLVT Levelland,,3,station-websites,radio-browser,2026-12-28
 us-yknqg,brand,en,Gospel 1360 KWWJ,,3,station-websites,en-wikipedia,2026-12-28
 us-ynmjw,brand,en,Fiesta 93.9 FM 1510 AM,,3,station-websites,en-wikipedia,2026-12-28
 us-ynmjw,short,en,Fiesta,,3,station-websites,en-wikipedia,2026-12-28
-us-ynw60,brand,en,Mix 94.7,,3,station-websites,en-wikipedia,2026-12-28
+us-ynw60,brand,en,Mix 94.7,,1,en-wikipedia,,2026-12-28
 us-yqs4t,brand,en,Viet Radio 1560,,1,en-wikipedia,,2026-12-28
 us-yrkn7,brand,en,KDKR 91.3,,3,station-websites,en-wikipedia,2026-12-28
-us-ytpww,brand,en,AM 1400 The River,,1,en-wikipedia,,2026-12-28
+us-yspvf,brand,,American Family Radio,,3,station-names,,2026-12-29
+us-ytpww,brand,en,AM 1400 The River,,2,en-wikipedia,station-websites,2026-12-29
 us-ytpww,short,en,The River,,1,en-wikipedia,,2026-12-28
 us-ytxzv,brand,en,94.5 The Pulse,,3,station-websites,en-wikipedia,2026-12-28
-us-yv283,brand,en,La Voz 1360 AM,,1,en-wikipedia,,2026-12-28
-us-yxfcb,brand,en,KSHJ 1430 AM,,1,radio-browser,,2026-12-28
-us-yz2e8,brand,en,WACO 100,,3,station-websites,en-wikipedia,2026-12-28
-us-z107b,brand,en,102.3 The Beat,,3,station-websites,en-wikipedia,2026-12-28
+us-yv283,brand,en,La Voz 1360 AM,,2,en-wikipedia,radio-browser,2026-12-29
+us-yxfcb,brand,en,Guadalupe Radio Network,,3,station-names,,2026-12-29
+us-yxfcb,other,en,KSHJ 1430 AM,,1,radio-browser,,2026-12-29
+us-yz2e8,brand,en,WACO 100,,1,en-wikipedia,,2026-12-28
+us-z107b,brand,en,102.3 The Beat,,2,en-wikipedia,radio-browser,2026-12-29
 us-z1gtv,brand,en,97.5 K-Lake,,2,en-wikipedia,radio-browser,2026-12-28
 us-z1kcr,brand,en,KPIT 91.7 FM,,3,own-websites,,2026-12-28
+us-z2qn5,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-z7a7q,brand,en,Super Tejano 102.1,,3,station-websites,en-wikipedia,2026-12-28
 us-z7a7q,short,en,Super Tejano,,3,station-websites,en-wikipedia,2026-12-28
-us-z86mr,brand,en,NewsTalk 96.3 FM 1290 AM,,3,station-websites,en-wikipedia,2026-12-28
-us-z86mr,short,en,NewsTalk,,3,station-websites,en-wikipedia,2026-12-28
+us-z86mr,brand,en,NewsTalk 96.3 FM 1290 AM,,1,en-wikipedia,,2026-12-28
+us-z86mr,short,en,NewsTalk,,1,en-wikipedia,,2026-12-28
 us-zae60,brand,en,COUNTRY AM 910,,1,en-wikipedia,,2026-12-28
 us-zbg8h,brand,en,Digital 94.9 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-zd1pb,brand,en,88.9 KETR,,3,station-websites,radio-browser,2026-12-28
 us-zdm17,brand,en,94.3 The Fuse,,3,station-websites,en-wikipedia,2026-12-28
 us-zdpv1,brand,en,KMVL 100.5 FM,,3,station-websites,en-wikipedia,2026-12-28
-us-zgn1d,brand,en,Mix 94.1,,3,station-websites,en-wikipedia,2026-12-28
+us-zgn1d,brand,en,Mix 94.1,,1,en-wikipedia,,2026-12-28
 us-zjn0z,brand,en,Houston's Eagle @ 106.9 & 107.5,,3,station-websites,en-wikipedia,2026-12-28
-us-zn43v,brand,en,Mix 104.7,,3,station-websites,en-wikipedia,2026-12-28
+us-zn43v,brand,en,Mix 104.7,,1,en-wikipedia,,2026-12-28
 us-znqg3,brand,en,La Suavecita 101.1,,1,en-wikipedia,,2026-12-28
 us-znqg3,short,en,La Suavecita,,1,en-wikipedia,,2026-12-28
-us-zpemf,brand,en,100.9 The Eagle,,1,en-wikipedia,,2026-12-28
+us-zpemf,brand,en,100.9 The Eagle,,2,en-wikipedia,station-websites,2026-12-29
 us-zrh1j,brand,en,106.9 The Ranch,,3,station-websites,en-wikipedia,2026-12-28
-us-ztk5s,brand,en,Talk Radio 1190,,3,station-websites,en-wikipedia,2026-12-28
-us-zw232,brand,en,99.9 KLUR,,3,station-websites,en-wikipedia,2026-12-28
+us-zrnpc,brand,,Relevant Radio,,3,station-names,,2026-12-29
+us-ztk5s,brand,en,Talk Radio 1190,,2,en-wikipedia,radio-browser,2026-12-28
+us-zw232,brand,en,99.9 KLUR,,1,en-wikipedia,,2026-12-28
 us-zwf3v,brand,en,KJAS 107.3,,3,station-websites,en-wikipedia,2026-12-28
 us-zxzes,brand,en,91.1 FM,,1,en-wikipedia,,2026-12-28

@@ -1,25 +1,25 @@
 {
- "version": "2026.12.1",
- "date": "2026-12-28",
- "stations": 51073,
- "countries": 149,
- "logos": 7587,
- "websites": 17111,
- "fm": 93041,
- "am": 7408,
- "dab": 3692,
+ "version": "2026.12.2",
+ "date": "2026-12-29",
+ "stations": 53251,
+ "countries": 151,
+ "logos": 7653,
+ "websites": 16295,
+ "fm": 102077,
+ "am": 7337,
+ "dab": 4361,
  "hd": 2590,
  "open": {
-  "stations": 38983,
-  "countries": 24,
-  "logos": 6029,
-  "websites": 180,
-  "fm": 55494,
-  "am": 5861,
-  "dab": 2338,
+  "stations": 39871,
+  "countries": 25,
+  "logos": 5875,
+  "websites": 195,
+  "fm": 56599,
+  "am": 5769,
+  "dab": 2337,
   "hd": 2508,
-  "countries_main": 20,
-  "countries_few": 4,
+  "countries_main": 22,
+  "countries_few": 3,
   "largest": [
    "United States",
    "Brazil",
@@ -27,28 +27,28 @@
    "Canada",
    "Argentina",
    "United Kingdom",
-   "France",
-   "Japan"
+   "Spain",
+   "France"
   ],
-  "size": "99.6MB",
-  "size_data": "5.3MB"
+  "size": "103.7MB",
+  "size_data": "5.5MB"
  },
- "size": "126.7MB",
- "size_data": "8.0MB",
+ "size": "138.5MB",
+ "size_data": "9.2MB",
  "levels": {
-  "complete": 34,
-  "most": 7,
-  "major": 15,
-  "national": 30,
-  "some": 63
+  "complete": 35,
+  "most": 10,
+  "major": 17,
+  "national": 28,
+  "some": 61
  },
  "updates": {
-  "pack": "126.7MB",
-  "data": "28.1MB",
-  "data_gz": "8.0MB",
-  "pictures": 7633,
-  "pictures_file": "109.3MB",
-  "picture": "9KB"
+  "pack": "138.5MB",
+  "data": "32.9MB",
+  "data_gz": "9.2MB",
+  "pictures": 7611,
+  "pictures_file": "115.1MB",
+  "picture": "10KB"
  },
  "fm_percent": {
   "AR": {
@@ -56,6 +56,7 @@
    "have": 1989,
    "total": 2044,
    "unit": "transmitters",
+   "whole": true,
    "year": 2025,
    "kind": "official",
    "source": "https://www.argentina.gob.ar/dine/listado-de-servicios-de-comunicacion-audiovisual"
@@ -65,6 +66,7 @@
    "have": 1776,
    "total": 1776,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://data.rtr.at/api/v1/tables/MedienFrequenzbuch.csv"
@@ -74,6 +76,7 @@
    "have": 2737,
    "total": 2737,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.acma.gov.au/list-transmitters-licence-broadcast"
@@ -83,6 +86,7 @@
    "have": 106,
    "total": 106,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://haac.bj/storage/uploads/repertoire_radio.pdf"
@@ -92,6 +96,7 @@
    "have": 9559,
    "total": 9561,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.gov.br/mcom/pt-br/acesso-a-informacao/dados-abertos"
@@ -101,6 +106,7 @@
    "have": 3,
    "total": 31,
    "unit": "stations",
+   "whole": false,
    "year": 2019,
    "kind": "estimate",
    "source": "https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/bf.json"
@@ -110,6 +116,7 @@
    "have": 2594,
    "total": 2600,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://open.canada.ca/data/en/dataset/508040d7-6fa9-46e4-afbc-aa61f3ca317e"
@@ -119,6 +126,7 @@
    "have": 298,
    "total": 302,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.haca.ci/annuaires/repertoire-des-operateurs-radio"
@@ -128,6 +136,7 @@
    "have": 2614,
    "total": 2614,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Actualiza_noviembre_2026_web.xlsx"
@@ -137,6 +146,7 @@
    "have": 1517,
    "total": 1517,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://mintic.gov.co/portal/maparadio/842/w3-channel.html"
@@ -146,15 +156,17 @@
    "have": 1403,
    "total": 1408,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://data.ctu.gov.cz/dataset/prehled-rozhlasovych-vysilacu"
   },
   "DE": {
-   "percent": 55.8,
-   "have": 1709,
-   "total": 3062,
+   "percent": 87.2,
+   "have": 2422,
+   "total": 2777,
    "unit": "transmitters",
+   "whole": false,
    "year": 2026,
    "kind": "estimate",
    "source": "https://de.wikipedia.org/wiki/Liste_der_UKW-H%C3%B6rfunksender_in_Deutschland"
@@ -164,6 +176,7 @@
    "have": 27,
    "total": 313,
    "unit": "transmitters",
+   "whole": true,
    "year": 2024,
    "kind": "official",
    "source": "https://indotel.gob.do/wp-content/uploads/2024/09/Listado-FM-web-vf1-1_10-9-20224.xlsx"
@@ -173,15 +186,17 @@
    "have": 242,
    "total": 242,
    "unit": "transmitters",
+   "whole": true,
    "year": 2025,
    "kind": "official",
    "source": "https://ttja.ee/sites/default/files/documents/2025-07/FMraadio_2025.07.04.pdf"
   },
   "ES": {
-   "percent": 61.9,
-   "have": 2802,
+   "percent": 86.5,
+   "have": 3913,
    "total": 4523,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/areas-interes/espectro-radioelectrico/servicio-radiodifusion-sonora-tv/estaciones-radiodifusion-fm"
@@ -191,24 +206,27 @@
    "have": 954,
    "total": 954,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://opendata.traficom.fi/api/v13/Radioasematiedot"
   },
   "FR": {
-   "percent": 84.1,
-   "have": 6728,
+   "percent": 85.2,
+   "have": 6821,
    "total": 8000,
    "unit": "transmitters",
+   "whole": false,
    "year": 2026,
    "kind": "estimate",
    "source": "https://www.arcom.fr/en/radio-and-audio-numeric"
   },
   "GB": {
-   "percent": 100.0,
-   "have": 2300,
+   "percent": 99.9,
+   "have": 2299,
    "total": 2300,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/radio-tech-parameters"
@@ -218,24 +236,37 @@
    "have": 363,
    "total": 571,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://nca.org.gh/wp-content/uploads/2026/08/Q2-2026-FM-DATA-1.pdf"
+  },
+  "GR": {
+   "percent": 99.8,
+   "have": 1046,
+   "total": 1048,
+   "unit": "transmitters",
+   "whole": false,
+   "year": 2026,
+   "kind": "estimate",
+   "source": "https://www.esr.gr/wp-content/uploads/bnl.xlsx"
   },
   "HK": {
    "percent": 100.0,
    "have": 72,
    "total": 72,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://data.gov.hk/en-data/dataset/hk-ofca-ofca-ofca-dataset-21"
   },
   "HR": {
-   "percent": 49.8,
-   "have": 302,
+   "percent": 68.4,
+   "have": 415,
    "total": 606,
    "unit": "transmitters",
+   "whole": true,
    "year": 2025,
    "kind": "official",
    "source": "https://www.sabor.hr/sites/default/files/uploads/sabor/2026-05-29/161102/IZVJ_HAKOM_2025.pdf"
@@ -245,15 +276,17 @@
    "have": 376,
    "total": 376,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://nmhh.hu/cikk/183544"
   },
   "IE": {
-   "percent": 49.1,
-   "have": 30,
+   "percent": 72.1,
+   "have": 44,
    "total": 61,
    "unit": "stations",
+   "whole": false,
    "year": 2026,
    "kind": "official",
    "source": "https://www.cnam.ie/general-public/tv-radio-on-demand/broadcasters/"
@@ -263,15 +296,17 @@
    "have": 1562,
    "total": 1610,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.mib.gov.in/sites/default/files/2026-12/details-of-407-pvt-fm-operational-details-as-on-15-12-2026.pdf"
   },
   "IT": {
-   "percent": 43.3,
-   "have": 7498,
+   "percent": 53.7,
+   "have": 9298,
    "total": 17288,
    "unit": "transmitters",
+   "whole": false,
    "year": 2026,
    "kind": "estimate",
    "source": "https://www.italiaoggi.it/marketing-e-media/media/radio-italiane-a-rischio-per-le-interferenze-con-lestero-scadono-i-termini-ue-per-la-soluzione-bjfn4pa9"
@@ -281,6 +316,7 @@
    "have": 1540,
    "total": 1547,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.tele.soumu.go.jp/j/musen/webapi/"
@@ -290,6 +326,7 @@
    "have": 48,
    "total": 976,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.ca.go.ke/sites/default/files/2026-06/Sector%20Statistics%20Report%20Quarter%203%20%20FY%202025-2026.pdf"
@@ -299,6 +336,7 @@
    "have": 508,
    "total": 514,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.data.go.kr/data/15173356/fileData.do"
@@ -308,6 +346,7 @@
    "have": 306,
    "total": 306,
    "unit": "transmitters",
+   "whole": true,
    "year": 2022,
    "kind": "official",
    "source": "http://www.trc.gov.lk/content/files/spectrum/Re-UseOfFrequenciesinFMBroadcasting.pdf"
@@ -317,6 +356,7 @@
    "have": 342,
    "total": 342,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://rrt.lt/veiklos-sritys/elektroniniai-rysiai/radijo-spektras/radijas-ir-televizija"
@@ -326,6 +366,7 @@
    "have": 66,
    "total": 66,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.ilr.lu/publications/liste-des-emetteurs-de-programmes-de-radio/"
@@ -335,6 +376,7 @@
    "have": 276,
    "total": 276,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.esakari.lv/lv/fm-apraides-staciju-saraksts"
@@ -344,6 +386,7 @@
    "have": 1139,
    "total": 1139,
    "unit": "transmitters",
+   "whole": true,
    "year": 2023,
    "kind": "official",
    "source": "https://www.haca.ma/fr/frequences-radios"
@@ -353,6 +396,7 @@
    "have": 226,
    "total": 226,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://consiliuaudiovizual.md/registers/registrul-furnizorilor-de-servicii-media-de-radiodifuziune-sonora/"
@@ -362,24 +406,27 @@
    "have": 2081,
    "total": 2083,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.datos.gob.mx/dataset/infraestructura_estaciones_am_fm"
   },
   "NL": {
-   "percent": 44.3,
-   "have": 363,
+   "percent": 67.0,
+   "have": 549,
    "total": 819,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://antenneregister.nl/"
   },
   "NO": {
-   "percent": 10.7,
-   "have": 14,
+   "percent": 21.5,
+   "have": 28,
    "total": 130,
    "unit": "stations",
+   "whole": false,
    "year": 2026,
    "kind": "official",
    "source": "https://www.medietilsynet.no/tv-film-radio/radio/oversikt-over-konsesjonarer-og-ledige-sendernett-for-radio/"
@@ -389,15 +436,17 @@
    "have": 13,
    "total": 736,
    "unit": "stations",
+   "whole": false,
    "year": 2019,
    "kind": "estimate",
    "source": "https://github.com/factbook/factbook.json/blob/master/south-asia/np.json"
   },
   "PA": {
-   "percent": 83.9,
-   "have": 167,
+   "percent": 96.4,
+   "have": 192,
    "total": 199,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://asep.gob.pa/wp-content/uploads/radio_tv/estadisticas/2026/801_abril_2026.pdf"
@@ -407,6 +456,7 @@
    "have": 181,
    "total": 5484,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://cdn.www.gob.pe/uploads/document/file/1021243/344298-autorizadas_sonora_23dic2026.pdf?v=1798058055"
@@ -416,6 +466,7 @@
    "have": 1187,
    "total": 1187,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://ntc.gov.ph/wp-content/uploads/2026/BSD/FM_102026.pdf"
@@ -425,6 +476,7 @@
    "have": 1152,
    "total": 1154,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://bip.uke.gov.pl/pozwolenia-radiowe/"
@@ -434,6 +486,7 @@
    "have": 541,
    "total": 541,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.conatel.gov.py/wp-content/uploads/2026/08/RNST-Sonora-de-Pequena-y-Mediana-Cobertura-08.2026.pdf"
@@ -443,6 +496,7 @@
    "have": 1013,
    "total": 1013,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://media.cna.ro/Radio_Licente_audiovizuale_47a6d297fb.pdf"
@@ -452,15 +506,27 @@
    "have": 7,
    "total": 264,
    "unit": "stations",
+   "whole": false,
    "year": 2024,
    "kind": "official",
    "source": "https://www.ratel.rs/storage/upload/2025/03/ETF---Studija-optimalnog-broja-FM-stanica-u-Republici-Srbiji---korigovana---Decembar-2024.pdf"
+  },
+  "SG": {
+   "percent": 100.0,
+   "have": 17,
+   "total": 17,
+   "unit": "transmitters",
+   "whole": false,
+   "year": 2025,
+   "kind": "estimate",
+   "source": "https://en.wikipedia.org/wiki/List_of_radio_stations_in_Singapore"
   },
   "SK": {
    "percent": 100.0,
    "have": 450,
    "total": 450,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.teleoff.gov.sk/urad/odbory-oddelenia/odbor-spravy-frekvencneho-spektra/sprava-frekvencii-regulacia/rozhlasove-analogove-pozemske-vysielanie/zoznam-fm-vysielacov/"
@@ -470,6 +536,7 @@
    "have": 251,
    "total": 251,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://www.telediffusion.net.tn/radios_fm.html"
@@ -479,6 +546,7 @@
    "have": 36,
    "total": 37,
    "unit": "transmitters",
+   "whole": true,
    "year": 2025,
    "kind": "official",
    "source": "https://tatt.org.tt/wp-content/uploads/2025/04/Concessions-Granted-at-31st-March-2025-FOR-PUBLICATION-Final.pdf"
@@ -488,6 +556,7 @@
    "have": 292,
    "total": 292,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://data.gov.tw/dataset/29232"
@@ -497,6 +566,7 @@
    "have": 1256,
    "total": 1256,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://nrada.gov.ua/wp-content/uploads/2026/12/dodatok_perelik-subyektiv-u-sferi-media-stanom-na-01.12.2026.xlsx"
@@ -506,15 +576,17 @@
    "have": 272,
    "total": 280,
    "unit": "transmitters",
+   "whole": true,
    "year": 2024,
    "kind": "official",
    "source": "https://www.ucc.co.ug/wp-content/uploads/2025/02/LICENSED-RADIOS-AS-AT-30-DECEMBER-2024.pdf"
   },
   "US": {
-   "percent": 99.7,
-   "have": 22172,
+   "percent": 99.8,
+   "have": 22183,
    "total": 22225,
    "unit": "transmitters",
+   "whole": true,
    "year": 2026,
    "kind": "official",
    "source": "https://docs.fcc.gov/public/attachments/DA-26-652A1.pdf"
@@ -524,6 +596,7 @@
    "have": 1185,
    "total": 1274,
    "unit": "transmitters",
+   "whole": true,
    "year": 2017,
    "kind": "official",
    "source": "https://www.gov.za/sites/default/files/gcis_document/201712/41362gen982.pdf"
@@ -537,9 +610,7 @@
   "Mauritius",
   "Micronesia",
   "Palau",
-  "Qatar",
   "Sierra Leone",
-  "Singapore",
   "Thailand",
   "Yemen"
  ]

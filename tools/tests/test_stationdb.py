@@ -141,11 +141,19 @@ class PackTest(unittest.TestCase):
             con = sqlite3.connect(os.path.join(root, "c", "fmbassy-world.sqlite"))
             self.assertEqual(con.execute("SELECT COUNT(*) FROM bearer WHERE system='dab'").fetchone()[0], 1)
             con.close()
-        self.assertEqual(names, [["Test 95.5", "KFI AM 640", "Shared 95"], ["KABC", "KFI AM 640", "KABD"]])
+        self.assertEqual(names, [["Test 95.5", "KFI AM 640", "Shared 95", "KBYU", "WMIA"], ["KABC", "KFI AM 640", "KABD", "KBYU", "WMIA"]])
         self.assertEqual(dab, [3, 1])
         self.assertEqual(levels, ["complete", "major"])
         self.assertIn("GB: 2 of 8 transmitters", done.stdout)
         self.assertIn("US: 2 of 3 names, 2 of 3 brands", done.stdout)
+
+    def test_what_a_licence_says_is_no_name(self):
+        """It is in `callsign` too, which the contract calls nameless; a brand takes its place."""
+        row = dict.fromkeys("website wikidata genre languages owner".split(), "")
+        s = {i: dict(row, id=i, name=n, lang="es", conf="3") for i, n in (("a", "Emisora municipal de Antas"), ("b", "Emissora municipal d'Artà"), ("c", "Radio Municipal de Torrent"))}
+        build.add_facts(s, [], [dict(station="b", kind="brand", name="Artà Ràdio", lang="ca", conf="3", src="x", src2="", until="")], "ES")
+        self.assertEqual([(x["name"], x.get("callsign", "")) for x in s.values()],
+                         [("Emisora municipal de Antas",) * 2, ("Artà Ràdio", "Emissora municipal d'Artà"), ("Radio Municipal de Torrent", "")])
 
     def test_a_brand_in_place_of_the_licence_holder(self):
         import build
@@ -167,6 +175,11 @@ class PackTest(unittest.TestCase):
         for pi, call in self.vectors["callsigns"]:
             self.assertEqual(lookup.pi_to_callsign(pi, self.pack.special), call)
             self.assertEqual(lookup.callsign_to_pi(call, self.pack.special), pi)
+        for pi, call in self.vectors["canadian"]:
+            self.assertEqual(lookup.pi_to_canadian(pi), call)
+            self.assertEqual(lookup.canadian_to_pi(call + "-FM"), pi)
+        both = [n for n in range(1, 65536) if lookup.pi_to_canadian(f"{n:04X}") and lookup.pi_to_callsign(f"{n:04X}", self.pack.special)]
+        self.assertEqual(both, [])
 
     def test_callsigns_round_trip(self):
         for n in range(0, 2 * 17576, 7):
@@ -230,10 +243,21 @@ class PackTest(unittest.TestCase):
             self.assertFalse(os.path.exists(os.path.join(out, "logos-2027.1.1.sqlite")))
             self.assertFalse(os.path.exists(os.path.join(out, "fmbassy-GB.sqlite")))  # only on request
 
+    def test_beside_a_station_only_a_weak_list_has(self):
+        """No sure answer halfway to a transmitter that is not in the pack; one of the same station, or in the same town from a weaker list, changes nothing."""
+        row = lambda station, lat, conf=2, **more: dict(station=station, system="fm", until=None, freq_khz=99400, lat=lat, lon=9.0, conf=conf, site_kind="town", reach_km=38, **more)
+        kin = {"a": {"a"}, "b": {"b"}, "a2": {"a"}}.get
+
+        def reach(other, conf=2):
+            b = row("a", 45.0, conf)
+            build.beside_unproven([b], [other], kin)
+            return b["reach_km"]
+        self.assertEqual([reach(row("b", 45.18, 1)), reach(row("a2", 45.18, 1)), reach(row("b", 45.0, 1)), reach(row("b", 45.0, 2)), reach(row("b", 48.0, 1))], [5, 38, 38, 1, 38])
+
     def test_every_program_is_in_the_list(self):
         with open(os.path.join(REPO, "tools", "README.md"), encoding="utf-8") as f:
             listed = set(re.findall(r"^\| `(\w+\.py)`", f.read(), re.M))
-        there = {n for n in os.listdir(os.path.join(REPO, "tools")) if n.endswith(".py") and n != "export_public.py"}  # that one stays private
+        there = {n for n in os.listdir(os.path.join(REPO, "tools")) if n.endswith(".py") and n not in ("export_public.py", "public_commit.py")}  # those stay private
         self.assertEqual(listed, there)
 
     def test_the_tables_in_the_contract(self):
@@ -305,7 +329,7 @@ class CheckTest(unittest.TestCase):
             return out
 
     def test_fixture_is_clean(self):
-        self.assertEqual(run_check(FIXTURE), (0, "7 countries, 0 errors, 0 warnings\n"))
+        self.assertEqual(run_check(FIXTURE), (0, "8 countries, 0 errors, 0 warnings\n"))
 
     def test_errors(self):
         for name, change, said in (
@@ -370,6 +394,49 @@ class CheckTest(unittest.TestCase):
                               {"fm": [dict(station="b", freq_khz="92300", region="XX-A", site="Alfa"), dict(station="c", freq_khz="92300", region="XX-B", site="Beta")]})
         self.assertEqual((ids["b"], ids["c"]), ("xx-1", "xx-2"))
         self.assertNotIn(ids["a"], ("xx-1", "xx-2"))
+
+    def test_a_code_from_another_program_keeps_the_place_and_its_source(self):
+        with tempfile.TemporaryDirectory() as root:
+            shutil.copytree(FIXTURE, root, dirs_exist_ok=True)
+            import unittest.mock as mock
+            with mock.patch.object(db, "ROOT", root):
+                rows = db.read("de", "fm")
+                r = next(r for r in rows if r["freq_khz"] and r["pi"] and not r["facility"])
+                i, r["pi"], r["ps"] = r["station"], "", ""
+                r.update(lat="48.10", lon="2.10", site_kind="town", origin={"lat": [("x-place", "2", "2026-12-01", "")]})
+                db.write("de", "fm", rows)
+                rows, told = db.read("de", "fm"), db.told("de", "fm")
+                r = next(r for r in rows if r["station"] == i and r["lat"] == "48.10")
+                before = told(r)
+                r["pi"] = "D123"
+                r["origin"] = {**before, "pi": [("x-air", "2", "2026-12-02", "")]}
+                db.write("de", "fm", rows)
+                got = {(o["field"], o["src"]) for o in db.read("de", "origins") if o["station"] == i and o["key"].endswith("D123")}
+        self.assertEqual(got, {("lat", "x-place"), ("pi", "x-air")})
+
+    def test_a_translator_goes_its_own_way(self):
+        """A station and its translator part: the station keeps the id, whatever their numbers. What a closed row says counts only where nobody has the transmitter now."""
+        import unittest.mock as mock
+        row = lambda station, facility, until="": dict(station=station, freq_khz="9" + facility, region="XX-A", site="", facility=facility, until=until)
+        old = {"stations": [dict(id="xx-1", name="KAAA", replaced_by=""), dict(id="xx-2", name="K200AA", replaced_by="")],
+               "fm": [row("xx-1", "0900"), row("xx-1", "0100"), row("xx-2", "0100", "2026-01-01")]}
+        with mock.patch.object(db, "read", lambda cc, kind, root=None: old.get(kind, [])), mock.patch.object(db, "read_ids", lambda cc: ["xx-1", "xx-2"]):
+            ids = db.find_ids("xx", {"0100": dict(name="K201BB"), "0900": dict(name="KAAA")}, {"fm": [row("0100", "0100"), row("0900", "0900")]})
+        self.assertEqual(ids["0900"], "xx-1")
+        self.assertNotIn(ids["0100"], ("xx-1", "xx-2"))
+
+    def test_what_a_station_becomes(self):
+        """All transmitters of a station are another's now: it is closed and names that one."""
+        with tempfile.TemporaryDirectory() as root:
+            shutil.copytree(FIXTURE, root, dirs_exist_ok=True)
+            import unittest.mock as mock
+            with mock.patch.object(db, "ROOT", root):
+                st = lambda i, name: dict(id=i, name=name, kind="station", lang="en", conf="3", src="x-test", seen="2026-01-01")
+                tx = lambda i, n: dict(station=i, freq_khz="9" + n, facility=n, lat="50.00", lon="8.00", site_kind="tx", conf="3", src="x-test", seen="2026-01-01")
+                db.save("fr", {"stations": [st("fr-k0001", "One"), st("fr-k0002", "One-FM1")], "fm": [tx("fr-k0001", "0100"), tx("fr-k0002", "0200")]}, {"x-test"}, "2026-01-01")
+                db.save("fr", {"stations": [st("fr-k0001", "One")], "fm": [tx("fr-k0001", "0100"), tx("fr-k0001", "0200")]}, {"x-test"}, "2026-02-01")
+                s = {s["id"]: s for s in db.read("fr", "stations")}
+        self.assertEqual([(s[i]["until"], s[i]["replaced_by"]) for i in ("fr-k0001", "fr-k0002")], [("", ""), ("2026-02-01", "fr-k0001")])
 
     def test_a_frequency_given_to_somebody_else(self):
         """The same transmitter with another call sign and another name is a new station; with the same call sign it was renamed, with the same name it got a new licence."""
@@ -447,12 +514,12 @@ class CheckTest(unittest.TestCase):
             columns, rows = db.read_csv(path)
             few = ["id", "kind", "name", "lang", "conf", "src", "seen"]
             with open(path, "w", encoding="utf-8", newline="\n") as f:
-                f.write("\n".join([",".join(few + ["website"])] + [",".join(rows[n][c] for c in few) + more for n, more in ((2, ""), (0, ",https://example.org/a"), (1, ""))]) + "\n")
+                f.write("\n".join([",".join(few + ["website"])] + [",".join(rows[n][c] for c in few) + more for n, more in ((2, ""), (0, ",https://example.org/a"), (1, ""), (3, ""), (4, ""))]) + "\n")
             env = {**os.environ, "FMBASSY_ROOT": root}
             for more, code in ((["us"], 1), (["--sort", "us"], 0), (["us"], 0)):
                 self.assertEqual(subprocess.run([sys.executable, os.path.join(REPO, "tools", "check.py"), *more], env=env, capture_output=True).returncode, code, more)
             self.assertEqual([(r["id"], r["website"]) for r in db.read("us", "stations", root)],
-                             [("us-00001", "https://example.org/a"), ("us-00002", ""), ("us-00003", "")])
+                             [("us-00001", "https://example.org/a"), ("us-00002", ""), ("us-00003", ""), ("us-00004", ""), ("us-00005", "")])
             self.assertEqual(columns, db.read_csv(path)[0])
             with open(path, encoding="utf-8") as f:
                 head, *rows = f.read().splitlines()
@@ -471,6 +538,41 @@ class CheckTest(unittest.TestCase):
             with open(path, "w", encoding="utf-8", newline="\n") as f:
                 f.write(text.replace("https://example.org/", "https://static.rozhlas.cz/x"))
             self.assertIn("static.rozhlas.cz is in data/_tables/closed_hosts.csv", run_check(root)[1])
+
+    def test_lost_logos(self):
+        """A logo from a domain that went to somebody else."""
+        import unittest.mock as mock
+        with tempfile.TemporaryDirectory() as root:
+            os.makedirs(os.path.join(root, "logos"))
+            with open(os.path.join(root, "logos", "logos.csv"), "w", encoding="utf-8") as f:
+                f.write("station,origin_url,page_url\nxx-1,https://www.lost.example/a.png,\nxx-2,https://good.example/a.png,https://good.example/\n")
+            rep = check.Report()
+            with mock.patch.object(db, "ROOT", root), mock.patch.object(db, "table", lambda name: [{"host": "lost.example"}]):
+                check.check_lost_logos(rep)
+        self.assertEqual([e for e in rep.errors if "xx-1" in str(e)], rep.errors)
+        self.assertEqual(len(rep.errors), 1)
+
+    def test_a_closed_page_gives_no_name(self):
+        """The terms of klove.com forbid copying: its page names no station, but the address another source gives for it stays."""
+        import na_names
+        self.assertTrue(db.closed("https://www.klove.com/music") and db.closed("http://b93.hellorayo.co.uk/") and not db.closed("https://notklove.com/"))
+        row = dict(call="KLVR", khz={91900}, states={"US-CA"}, own={91900}, places=set())
+        box = dict(branding="", website="https://www.klove.com/", owner="Educational Media Foundation")
+        open_page, closed = (dict(asked=u, url=u, status=200, title="KLVR 91.9 K-LOVE", site_name="K-LOVE", og_title="", description="KLVR 91.9") for u in ("https://klvr.example/", "https://www.klove.com/"))
+        found = na_names.facts_of("us-00001", row, box, [], closed, set(), set())
+        self.assertNotIn("3", found)
+        self.assertEqual(found["1"]["website"], "https://www.klove.com/")
+        self.assertIn("3", na_names.facts_of("us-00001", row, box, [], open_page, set(), set()))
+
+    def test_lost_hosts(self):
+        """A domain that went to somebody else is no station's website, with or without www."""
+        with tempfile.TemporaryDirectory() as root:
+            shutil.copytree(FIXTURE, root, dirs_exist_ok=True)
+            cc = next(c for c in db.countries(root) if db.files(c, "stations", root))
+            rows = db.read(cc, "stations", root)
+            rows[0]["website"] = "https://www.kwsb.org/live"
+            db.write(cc, "stations", rows, root=root)
+            self.assertIn("website kwsb.org is not the station's any more", run_check(root)[1])
 
     def test_country_codes(self):
         """First digit and ECC name one country: E1 on a German code, a British id with another country's digit."""
@@ -714,6 +816,15 @@ class ImporterTest(unittest.TestCase):
                 again = {s["id"]: s for s in db.read("de", "stations")}
                 self.assertEqual([again[first[n]["id"]]["name"] for n in ("Radio Welle Nord", "Radio Sund")], ["Welle Nord", "Radio Sund Mitte"])
                 self.assertIn("Radio Welle Nord", db.other_names("de")[first["Radio Welle Nord"]["id"]])
+                # A place that another source told of the transmitter stays when the importer runs again, as one row.
+                rows = db.read("de", "fm")
+                for r in rows:
+                    if r["pi"] == "D111":
+                        r.update(lat="52.10", lon="9.20", site_kind="town", origin={"lat": [("x-place", "2", "2027-01-01", "")]})
+                db.write("de", "fm", rows)
+                build([("Welle Nord", "D111", 90100), ("Radio Sund", "D112", 90300)])
+                self.assertEqual([(r["lat"], r["site_kind"], r["until"]) for r in db.read("de", "fm") if r["pi"] == "D111"], [("52.10", "town", "")])
+                self.assertEqual([o["src"] for o in db.read("de", "origins") if o["field"] == "lat"], ["x-place"])
                 build([("Welle Nord", "D111", 90100)])
                 last = {s["id"]: s for s in db.read("de", "stations")}
                 self.assertLessEqual(set(again), set(last))
@@ -913,7 +1024,7 @@ class SeenTest(unittest.TestCase):
             rows[0]["site"] = "Elsewhere"
             db.write("us", "fm", rows, root=root)
             self.assertEqual(sorted((r["site"], r["seen"]) for r in db.read("us", "fm", root)),
-                             [("Elsewhere", "2027-05-01"), ("Los Angeles", "2026-12-01"), ("Oxnard", "2026-12-01")])
+                             [("Elsewhere", "2027-05-01"), ("Fresno", "2026-12-01"), ("Los Angeles", "2026-12-01"), ("Miami", "2026-12-01"), ("Naples", "2026-12-01"), ("Oxnard", "2026-12-01")])
 
 
 class TurnedTest(unittest.TestCase):
@@ -942,6 +1053,7 @@ class FmTotalTest(unittest.TestCase):
 
     def test_the_word_follows_from_the_percentage(self):
         self.assertEqual([db.level_of(p, "most") for p in (100, 95, 94.9, 80, 79.9, 50, 49.9)], ["complete", "complete", "most", "most", "major", "major", "some"])
+        self.assertEqual([db.level_of(100, "complete", u) for u in (True, False)], ["complete", "most"])  # relays may be missing
         self.assertEqual((db.level_of(10, "national"), db.level_of(60, "national")), ("national", "major"))
 
     def test_frequency_with_three_decimals(self):

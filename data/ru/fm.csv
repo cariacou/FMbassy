@@ -1,4 +1,5 @@
 station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+ru-vnfc7,7205,E0,,,,,,,,,,,,,,2,ru-radiodns-names,2026-12-29
 ru-19yng,,,,87500,,,RU-AST,Astrakhan,town,46.35,48.04,,,,,3,ru-station-pages,2026-12-28
 ru-0cpmj,,,,87500,,,RU-CHE,Chelyabinsk,town,55.16,61.43,,,,,1,ru-wikipedia,2026-12-28
 ru-v39s5,,,,87500,,,RU-KLU,Kaluga,town,54.53,36.27,,,,,3,ru-station-pages,2026-12-28
@@ -16,8 +17,8 @@ ru-kjnhr,,,,87600,,,RU-SVE,Yekaterinburg,town,56.86,60.62,,,,,1,ru-wikipedia,202
 ru-3cmpd,,,,87700,,,RU-OMS,Omsk,town,54.99,73.37,,,,,1,ru-wikipedia,2026-12-28
 ru-vnfc7,,,,87700,,,RU-CHE,Zlatoust,town,55.17,59.65,,,,,3,ru-station-pages,2026-12-28
 ru-h5622,,,,87800,,,RU-NIZ,Arzamas,town,55.40,43.84,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,87800,,,RU-KEM,Leninsk-Kuznetsky,town,54.66,86.17,,,,,3,ru-station-pages,2026-12-28
 ru-7jz92,,,,87800,,,RU-BA,Ufa,town,54.74,55.97,,,,,1,ru-wikipedia,2026-12-28
+ru-vnfc7,7205,E0,,87800,,,RU-KEM,Leninsk-Kuznetsky,town,54.66,86.17,,,,,3,ru-station-pages,2026-12-29
 ru-19yng,,,,87900,,,RU-ALT,Barnaul,town,53.36,83.73,,,,,3,ru-station-pages,2026-12-28
 ru-1rx1c,,,,87900,,,RU-KDA,Krasnodar,town,45.05,38.98,,,,,3,ru-radiovera-ru,2026-12-28
 ru-h5622,,,,87900,,,RU-TUL,Lipki,town,54.33,37.52,,,,,3,ru-station-pages,2026-12-28
@@ -62,13 +63,13 @@ ru-h5622,,,,88500,,,RU-TYU,Yalutorovsk,town,56.65,66.30,,,,,3,ru-station-pages,2
 ru-rawm0,,,,88600,,,RU-NVS,Novosibirsk,town,55.02,82.93,,,,,1,ru-wikipedia,2026-12-28
 ru-s8gzg,,,,88600,,,RU-OMS,Omsk,town,54.99,73.37,,,,,1,ru-wikipedia,2026-12-28
 ru-vnfc7,,,,88600,,,RU-LEN,Volkhov,town,59.92,32.34,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,88700,,,RU-KIR,Kirov,town,58.60,49.66,,,,,3,ru-station-pages,2026-12-28
 ru-v39s5,,,,88700,,,RU-KDA,Krasnodar,town,45.05,38.98,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,88700,,,RU-MOS,Moscow,town,55.75,37.62,,,,,3,ru-station-pages,2026-12-28
 ru-j5rpa,,,,88700,,,RU-SAM,Samara,town,53.21,50.14,,,,,1,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,88700,,,RU-PER,Solikamsk,town,59.67,56.74,,,,,3,ru-station-pages,2026-12-28
 ru-19yng,,,,88700,,,RU-BA,Ufa,town,54.74,55.97,,,,,3,ru-station-pages,2026-12-28
 ru-1rx1c,,,,88700,,,RU-ME,Yoshkar-Ola,town,56.64,47.89,,,,,3,ru-radiovera-ru,2026-12-28
+ru-vnfc7,7205,E0,,88700,,,RU-KIR,Kirov,town,58.60,49.66,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,88700,,,RU-MOS,Moscow,town,55.75,37.62,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,88700,,,RU-PER,Solikamsk,town,59.67,56.74,,,,,3,ru-station-pages,2026-12-29
 ru-h5622,,,,88800,,,RU-TUL,Belëv,town,53.81,36.13,,,,,3,ru-station-pages,2026-12-28
 ru-rawm0,,,,88800,,,RU-NIZ,Nizhniy Novgorod,town,56.33,44.00,,,,,1,ru-wikipedia,2026-12-28
 ru-1rx1c,,,,88800,,,RU-PSK,Pskov,town,57.82,28.33,,,,,3,ru-radiovera-ru,2026-12-28
@@ -77,11 +78,11 @@ ru-51ken,,,,88800,,,RU-SVE,Yekaterinburg,town,56.86,60.62,,,,,1,ru-wikipedia,202
 ru-vnfc7,,,,88800,,,RU-KDA,Yeysk,town,46.69,38.28,,,,,3,ru-station-pages,2026-12-28
 ru-xv1rs,,,,88800,,,RU-TA,Zainsk,town,55.32,52.07,,,,,3,ru-station-pages,2026-12-28
 ru-qqc3p,,,,88900,,,RU-TA,Kazan,town,55.79,49.12,,,,,1,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,88900,,,RU-MOW,Ozherel’ye,town,54.79,38.27,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,88900,,,RU-PER,Perm,town,58.01,56.25,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,88900,,,RU-KAM,Petropavlovsk-Kamchatsky,town,53.06,158.63,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,88900,,,RU-SPE,Saint Petersburg,town,59.94,30.31,,,,,3,ru-station-pages,2026-12-28
 ru-a6b86,,,,88900,,,RU-TOM,Tomsk,town,56.50,84.98,,,,,3,ru-station-pages,2026-12-28
+ru-vnfc7,7205,E0,,88900,,,RU-MOW,Ozherel’ye,town,54.79,38.27,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,88900,,,RU-PER,Perm,town,58.01,56.25,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,88900,,,RU-KAM,Petropavlovsk-Kamchatsky,town,53.06,158.63,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,88900,,,RU-SPE,Saint Petersburg,town,59.94,30.31,,,,,3,ru-station-pages,2026-12-29
 ru-h5622,,,,89000,,,RU-STA,Mikhaylovsk,town,45.13,42.03,,,,,3,ru-station-pages,2026-12-28
 ru-h5622,,,,89000,,,RU-STA,Nevinnomyssk,town,44.63,41.94,,,,,3,ru-station-pages,2026-12-28
 ru-3cmpd,,,,89000,,,RU-ROS,Rostov-na-Donu,town,47.22,39.71,,,,,1,ru-wikipedia,2026-12-28
@@ -140,9 +141,9 @@ ru-v39s5,,,,90000,,,RU-ULY,Ulyanovsk,town,54.33,48.39,,,,,3,ru-station-pages,202
 ru-v39s5,,,,90100,,,RU-AST,Astrakhan,town,46.35,48.04,,,,,3,ru-station-pages,2026-12-28
 ru-19yng,,,,90100,,,RU-OMS,Omsk,town,54.99,73.37,,,,,3,ru-station-pages,2026-12-28
 ru-h5622,,,,90100,,,RU-STA,Pyatigorsk,town,44.05,43.05,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,90100,,,RU-MOW,Serpukhov,town,54.92,37.42,,,,,3,ru-station-pages,2026-12-28
 ru-y1mcg,,,,90100,,,RU-SPE,St. Petersburg,town,59.94,30.31,,,,,2,ru-wikipedia,2026-12-28
 ru-h5622,,,,90100,,,RU-STA,Yessentuki,town,44.05,42.86,,,,,3,ru-station-pages,2026-12-28
+ru-vnfc7,7205,E0,,90100,,,RU-MOW,Serpukhov,town,54.92,37.42,,,,,3,ru-station-pages,2026-12-29
 ru-n5xpr,,,,90200,,,RU-TA,Kazan,town,55.79,49.12,,,,,1,ru-wikipedia,2026-12-28
 ru-vnfc7,,,,90200,,,RU-KHA,Khabarovsk,town,48.46,135.10,,,,,3,ru-station-pages,2026-12-28
 ru-3cmpd,,,,90200,,,RU-KDA,Krasnodar,town,45.05,38.98,,,,,1,ru-wikipedia,2026-12-28
@@ -187,13 +188,13 @@ ru-600e6,,,,91000,,,RU-TY,Kyzyl,town,51.71,94.44,,,,,3,ru-station-pages,2026-12-
 ru-vnfc7,,,,91000,,,RU-KDA,Labinsk,town,44.64,40.74,,,,,3,ru-station-pages,2026-12-28
 ru-fxnxc,,,,91000,,,RU-SAM,Samara,town,53.21,50.14,,,,,1,ru-wikipedia,2026-12-28
 ru-h5622,,,,91000,,,RU-MOW,Taldom,town,56.73,37.53,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,91100,,,RU-TA,Kazan,town,55.79,49.12,,,,,3,ru-station-pages,2026-12-28
 ru-gnz8b,,,,91100,,,RU-SPE,St. Petersburg,town,59.94,30.31,,,,,2,ru-wikipedia,2026-12-28
 ru-m1meq,,,,91100,,,RU-BA,Ufa,town,54.74,55.97,,,,,1,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,91200,,,RU-ZAB,Chita,town,52.04,113.49,,,,,3,ru-station-pages,2026-12-28
+ru-vnfc7,7205,E0,,91100,,,RU-TA,Kazan,town,55.79,49.12,,,,,3,ru-station-pages,2026-12-29
 ru-m1meq,,,,91200,,,RU-MOS,Moscow,town,55.75,37.62,,,,,1,ru-wikipedia,2026-12-28
 ru-m1meq,,,,91200,,,RU-PER,Perm,town,58.01,56.25,,,,,1,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,91200,,,RU-ROS,Rostov-on-Don,town,47.22,39.71,,,,,3,ru-station-pages,2026-12-28
+ru-vnfc7,7205,E0,,91200,,,RU-ZAB,Chita,town,52.04,113.49,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,91200,,,RU-ROS,Rostov-on-Don,town,47.22,39.71,,,,,3,ru-station-pages,2026-12-29
 ru-xd52m,,,,91300,,,RU-CHE,Satka,town,55.04,59.05,,,,,3,ru-station-pages,2026-12-28
 ru-v39s5,,,,91300,,,RU-PRI,Vladivostok,town,43.11,131.87,,,,,3,ru-station-pages,2026-12-28
 ru-v39s5,,,,91400,,,RU-UD,Izhevsk,town,56.85,53.20,,,,,3,ru-station-pages,2026-12-28
@@ -257,12 +258,12 @@ ru-7jz92,,,,92700,,,RU-SVE,Yekaterinburg,town,56.86,60.62,,,,,1,ru-wikipedia,202
 ru-19yng,,,,92800,,,RU-UD,Izhevsk,town,56.85,53.20,,,,,3,ru-station-pages,2026-12-28
 ru-d4jrj,,,,92800,,,RU-MOS,Moscow,town,55.75,37.62,,,,,1,ru-wikipedia,2026-12-28
 ru-8r4ha,,,,92800,,,RU-NIZ,Nizhniy Novgorod,town,56.33,44.00,,,,,2,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,92800,,,RU-KEM,Novokuznetsk,town,53.76,87.14,,,,,3,ru-station-pages,2026-12-28
 ru-1n675,,,,92800,,,RU-NVS,Novosibirsk,town,55.02,82.93,,,,,1,ru-wikipedia,2026-12-28
 ru-ecns5,,,,92800,,,RU-ROS,Rostov-na-Donu,town,47.22,39.71,,,,,1,ru-wikipedia,2026-12-28
 ru-600e6,,,,92800,,,RU-TYU,Tyumen,town,57.15,65.53,,,,,3,ru-station-pages,2026-12-28
 ru-a8yqf,,,,92800,,,RU-BEL,Valuyki,town,50.20,38.12,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,92800,,,RU-KRS,Zheleznogorsk,town,52.34,35.36,,,,,3,ru-station-pages,2026-12-28
+ru-vnfc7,7205,E0,,92800,,,RU-KEM,Novokuznetsk,town,53.76,87.14,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,92800,,,RU-KRS,Zheleznogorsk,town,52.34,35.36,,,,,3,ru-station-pages,2026-12-29
 ru-1rx1c,,,,92900,,,RU-SPE,Saint Petersburg,town,59.94,30.31,,,,,3,ru-radiovera-ru,2026-12-28
 ru-ecns5,,,,92900,,,RU-SAM,Samara,town,53.21,50.14,,,,,2,ru-wikipedia,2026-12-28
 ru-19yng,,,,93000,,,RU-CHE,Chelyabinsk,town,55.16,61.43,,,,,3,ru-station-pages,2026-12-28
@@ -277,8 +278,8 @@ ru-vnfx7,,,,93100,,,RU-TA,Kazan,town,55.79,49.12,,,,,1,ru-wikipedia,2026-12-28
 ru-sq6yc,,,,93100,,,RU-KYA,Krasnoyarsk,town,56.04,92.93,,,,,1,ru-wikipedia,2026-12-28
 ru-3hm5f,,,,93100,,,RU-PER,Perm,town,58.01,56.25,,,,,1,ru-wikipedia,2026-12-28
 ru-19yng,,,,93200,,,RU-NVS,Berdsk,town,54.75,83.10,,,,,3,ru-station-pages,2026-12-28
-ru-7jz92,,,,93200,,,RU-MOS,Moscow,town,55.75,37.62,,,,,1,ru-wikipedia,2026-12-28
 ru-19yng,,,,93200,,,RU-NVS,Novosibirsk,town,55.02,82.93,,,,,3,ru-station-pages,2026-12-28
+ru-7jz92,7714,E0,,93200,,,RU-MOS,Moscow,town,55.75,37.62,,,,,1,ru-wikipedia,2026-12-29
 ru-19yng,,,,93300,,,RU-SPE,Saint Petersburg,town,59.94,30.31,,,,,3,ru-station-pages,2026-12-28
 ru-t55gp,,,,93400,,,RU-VGG,Volgograd,town,48.71,44.50,,,,,1,ru-wikipedia,2026-12-28
 ru-xd52m,,,,93500,,,RU-TA,Kazan,town,55.79,49.12,,,,,3,ru-station-pages,2026-12-28
@@ -370,10 +371,10 @@ ru-v39s5,,,,95600,,,RU-KEM,Novokuznetsk,town,53.76,87.14,,,,,3,ru-station-pages,
 ru-1rx1c,,,,95600,,,RU-ORL,Orël,town,52.97,36.08,,,,,3,ru-radiovera-ru,2026-12-28
 ru-h5622,,,,95700,,,RU-CU,Kozlovka,town,55.84,48.25,,,,,3,ru-station-pages,2026-12-28
 ru-1rx1c,,,,95700,,,RU-ROS,Rostov-on-Don,town,47.22,39.71,,,,,3,ru-radiovera-ru,2026-12-28
-ru-vnfc7,,,,95700,,,RU-SAM,Samara,town,53.21,50.14,,,,,3,ru-station-pages,2026-12-28
 ru-v39s5,,,,95700,,,RU-VGG,Volgograd,town,48.71,44.50,,,,,3,ru-station-pages,2026-12-28
 ru-h5622,,,,95700,,,RU-ME,Volzhsk,town,55.87,48.36,,,,,3,ru-station-pages,2026-12-28
 ru-h5622,,,,95700,,,RU-TA,Zelenodolsk,town,55.84,48.52,,,,,3,ru-station-pages,2026-12-28
+ru-vnfc7,7205,E0,,95700,,,RU-SAM,Samara,town,53.21,50.14,,,,,3,ru-station-pages,2026-12-29
 ru-vnfc7,,,,95800,,,RU-VLA,Aleksandrov,town,56.40,38.71,,,,,3,ru-station-pages,2026-12-28
 ru-600e6,,,,95800,,,RU-KYA,Krasnoyarsk,town,56.04,92.93,,,,,3,ru-station-pages,2026-12-28
 ru-v39s5,,,,95800,,,RU-NVS,Novosibirsk,town,55.02,82.93,,,,,3,ru-station-pages,2026-12-28
@@ -456,11 +457,11 @@ ru-0cpmj,,,,97400,,,RU-NVS,Novosibirsk,town,55.02,82.93,,,,,1,ru-wikipedia,2026-
 ru-vnfc7,,,,97500,,,RU-KEM,Myski,town,53.72,87.80,,,,,3,ru-station-pages,2026-12-28
 ru-19yng,,,,97600,,,RU-NIZ,Dzerzhinsk,town,56.24,43.46,,,,,3,ru-station-pages,2026-12-28
 ru-h5622,,,,97600,,,RU-CHE,Kyshtym,town,55.72,60.55,,,,,3,ru-station-pages,2026-12-28
-ru-t8a0q,,,,97600,,,RU-MOS,Moscow,town,55.75,37.62,,,,,1,ru-wikipedia,2026-12-28
 ru-19yng,,,,97600,,,RU-NIZ,Nizhniy Novgorod,town,56.33,44.00,,,,,3,ru-station-pages,2026-12-28
 ru-9g3rj,,,,97600,,,RU-PER,Perm,town,58.01,56.25,,,,,1,ru-wikipedia,2026-12-28
 ru-rawm0,,,,97600,,,RU-SPE,St. Petersburg,town,59.94,30.31,,,,,2,ru-wikipedia,2026-12-28
 ru-n5xpr,,,,97600,,,RU-VGG,Volgograd,town,48.71,44.50,,,,,1,ru-wikipedia,2026-12-28
+ru-t8a0q,7740,E0,VESTI FM,97600,,,RU-MOS,Moscow,town,55.75,37.62,,,,,1,ru-wikipedia,2026-12-29
 ru-xv1rs,,,,97700,,,RU-TA,Al’met’yevsk,town,54.90,52.32,,,,,3,ru-station-pages,2026-12-28
 ru-vnfc7,,,,97700,,,RU-CU,Cheboksary,town,56.13,47.25,,,,,3,ru-station-pages,2026-12-28
 ru-vnfc7,,,,97700,,,RU-OMS,Omsk,town,54.99,73.37,,,,,3,ru-station-pages,2026-12-28
@@ -536,10 +537,10 @@ ru-vnfc7,,,,98900,,,RU-VGG,Novoanninskiy,town,50.53,42.67,,,,,3,ru-station-pages
 ru-51ken,,,,98900,,,RU-PER,Perm,town,58.01,56.25,,,,,1,ru-wikipedia,2026-12-28
 ru-v39s5,,,,98900,,,RU-VLA,Vladimir,town,56.14,40.40,,,,,3,ru-station-pages,2026-12-28
 ru-1tn2x,,,,98900,,,RU-SVE,Yekaterinburg,town,56.86,60.62,,,,,1,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,99000,,,RU-MOW,Dubna,town,56.74,37.19,,,,,3,ru-station-pages,2026-12-28
 ru-v39s5,,,,99000,,,RU-CE,Grozny,town,43.31,45.69,,,,,3,ru-station-pages,2026-12-28
 ru-3cmpd,,,,99000,,,RU-SPE,St. Petersburg,town,59.94,30.31,,,,,1,ru-wikipedia,2026-12-28
 ru-h5622,,,,99000,,,RU-CU,Tsivil’sk,town,55.87,47.48,,,,,3,ru-station-pages,2026-12-28
+ru-vnfc7,7205,E0,,99000,,,RU-MOW,Dubna,town,56.74,37.19,,,,,3,ru-station-pages,2026-12-29
 ru-1rx1c,,,,99100,,,RU-AST,Akhtubinsk,town,48.28,46.17,,,,,3,ru-radiovera-ru,2026-12-28
 ru-kada4,,,,99100,,,RU-CHE,Chelyabinsk,town,55.16,61.43,,,,,1,ru-wikipedia,2026-12-28
 ru-v39s5,,,,99100,,,RU-KHA,Khabarovsk,town,48.46,135.10,,,,,3,ru-station-pages,2026-12-28
@@ -550,7 +551,7 @@ ru-9g3rj,,,,99100,,,RU-NVS,Novosibirsk,town,55.02,82.93,,,,,1,ru-wikipedia,2026-
 ru-v39s5,,,,99100,,,RU-PNZ,Penza,town,53.20,45.01,,,,,3,ru-station-pages,2026-12-28
 ru-600e6,,,,99100,,,RU-KEM,Prokop’yevsk,town,53.92,86.72,,,,,3,ru-station-pages,2026-12-28
 ru-m1meq,,,,99100,,,RU-SAM,Samara,town,53.21,50.14,,,,,1,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,99100,,,RU-VOR,Voronezh,town,51.67,39.19,,,,,3,ru-station-pages,2026-12-28
+ru-vnfc7,7205,E0,HUMOR FM,99100,,,RU-VOR,Voronezh,town,51.67,39.19,,,,,3,ru-station-pages,2026-12-29
 ru-3cmpd,,,,99200,,,RU-TA,Kazan,town,55.79,49.12,,,,,1,ru-wikipedia,2026-12-28
 ru-rawm0,,,,99200,,,RU-MOS,Moscow,town,55.75,37.62,,,,,2,ru-wikipedia,2026-12-28
 ru-m1meq,,,,99200,,,RU-ROS,Rostov-na-Donu,town,47.22,39.71,,,,,1,ru-wikipedia,2026-12-28
@@ -566,11 +567,11 @@ ru-xcdcm,,,,99400,,,RU-PER,Perm,town,58.01,56.25,,,,,1,ru-wikipedia,2026-12-28
 ru-1rx1c,,,,99400,,,RU-KO,Ukhta,town,63.57,53.69,,,,,3,ru-radiovera-ru,2026-12-28
 ru-xd52m,,,,99400,,,RU-SVE,Yekaterinburg,town,56.86,60.62,,,,,3,ru-station-pages,2026-12-28
 ru-m1meq,,,,99500,,,RU-CHE,Chelyabinsk,town,55.16,61.43,,,,,1,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,99500,,,RU-IVA,Kineshma,town,57.44,42.13,,,,,3,ru-station-pages,2026-12-28
 ru-19yng,,,,99500,,,RU-KYA,Krasnoyarsk,town,56.04,92.93,,,,,3,ru-station-pages,2026-12-28
 ru-0cpmj,,,,99500,,,RU-NIZ,Nizhniy Novgorod,town,56.33,44.00,,,,,1,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,99500,,,RU-NVS,Novosibirsk,town,55.02,82.93,,,,,3,ru-station-pages,2026-12-28
 ru-v39s5,,,,99500,,,RU-VOR,Voronezh,town,51.67,39.19,,,,,3,ru-station-pages,2026-12-28
+ru-vnfc7,7205,E0,,99500,,,RU-IVA,Kineshma,town,57.44,42.13,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,99500,,,RU-NVS,Novosibirsk,town,55.02,82.93,,,,,3,ru-station-pages,2026-12-29
 ru-1rx1c,,,,99600,,,RU-TA,Al’met’yevsk,town,54.90,52.32,,,,,3,ru-radiovera-ru,2026-12-28
 ru-51yq9,,,,99600,,,RU-MOS,Moscow,town,55.75,37.62,,,,,1,ru-wikipedia,2026-12-28
 ru-h5622,,,,99600,,,RU-KR,Petrozavodsk,town,61.78,34.35,,,,,3,ru-station-pages,2026-12-28
@@ -670,8 +671,8 @@ ru-kada4,,,,100900,,,RU-NIZ,Nizhniy Novgorod,town,56.33,44.00,,,,,1,ru-wikipedia
 ru-600e6,,,,100900,,,RU-ROS,Orlovskiy,town,46.87,42.05,,,,,3,ru-station-pages,2026-12-28
 ru-a8yqf,,,,100900,,,RU-BEL,Prokhorovka,town,51.04,36.73,,,,,3,ru-station-pages,2026-12-28
 ru-a8yqf,,,,100900,,,RU-BEL,Shebekino,town,50.41,36.93,,,,,3,ru-station-pages,2026-12-28
-ru-2bn69,,,,100900,,,RU-SPE,St. Petersburg,town,59.94,30.31,,,,,2,ru-wikipedia,2026-12-28
 ru-a8yqf,,,,100900,,,RU-BEL,Stroitel,town,50.79,36.48,,,,,3,ru-station-pages,2026-12-28
+ru-2bn69,7890,E0,PITER FM,100900,,,RU-SPE,St. Petersburg,town,59.94,30.31,,,,,2,ru-wikipedia,2026-12-29
 ru-2byv5,,,,101000,,,RU-KEM,Kemerovo,town,55.35,86.10,,,,,3,ru-station-pages,2026-12-28
 ru-n5xpr,,,,101000,,,RU-OMS,Omsk,town,54.99,73.37,,,,,1,ru-wikipedia,2026-12-28
 ru-1rx1c,,,,101000,,,RU-KR,Petrozavodsk,town,61.78,34.35,,,,,3,ru-radiovera-ru,2026-12-28
@@ -705,15 +706,15 @@ ru-v39s5,,,,101300,,,RU-YAN,Muravlenko,town,63.79,74.52,,,,,3,ru-station-pages,2
 ru-vnfc7,,,,101300,,,RU-PER,Ochër,town,57.88,54.72,,,,,3,ru-station-pages,2026-12-28
 ru-xcr5w,,,,101400,,,RU-NIZ,Nizhniy Novgorod,town,56.33,44.00,,,,,1,ru-wikipedia,2026-12-28
 ru-4rd3h,,,,101400,,,RU-NVS,Novosibirsk,town,55.02,82.93,,,,,1,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,101400,,,RU-KR,Petrozavodsk,town,61.78,34.35,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,101400,,,RU-KYA,Sharypovo,town,55.54,89.20,,,,,3,ru-station-pages,2026-12-28
 ru-wtmk4,,,,101400,,,RU-SPE,St. Petersburg,town,59.94,30.31,,,,,3,ru-station-pages,2026-12-28
+ru-vnfc7,7205,E0,,101400,,,RU-KR,Petrozavodsk,town,61.78,34.35,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,101400,,,RU-KYA,Sharypovo,town,55.54,89.20,,,,,3,ru-station-pages,2026-12-29
 ru-3cmpd,,,,101500,,,RU-MOS,Moscow,town,55.75,37.62,,,,,1,ru-wikipedia,2026-12-28
 ru-0cpmj,,,,101500,,,RU-OMS,Omsk,town,54.99,73.37,,,,,1,ru-wikipedia,2026-12-28
 ru-7r3a6,,,,101500,,,RU-PER,Perm,town,58.01,56.25,,,,,1,ru-wikipedia,2026-12-28
 ru-kada4,,,,101500,,,RU-SAM,Samara,town,53.21,50.14,,,,,1,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,101500,,,RU-IRK,Tayshet,town,55.93,97.99,,,,,3,ru-station-pages,2026-12-28
 ru-0bjz2,,,,101500,,,RU-VGG,Volgograd,town,48.71,44.50,,,,,1,ru-wikipedia,2026-12-28
+ru-vnfc7,7205,E0,,101500,,,RU-IRK,Tayshet,town,55.93,97.99,,,,,3,ru-station-pages,2026-12-29
 ru-mheje,,,,101600,,,RU-CHE,Chelyabinsk,town,55.16,61.43,,,,,1,ru-wikipedia,2026-12-28
 ru-a77d9,,,,101600,,,RU-ROS,Rostov-na-Donu,town,47.22,39.71,,,,,1,ru-wikipedia,2026-12-28
 ru-xp9d2,,,,101600,,,RU-BA,Ufa,town,54.74,55.97,,,,,1,ru-wikipedia,2026-12-28
@@ -739,7 +740,6 @@ ru-gnz8b,,,,102000,,,RU-CHE,Chelyabinsk,town,55.16,61.43,,,,,1,ru-wikipedia,2026
 ru-a8yqf,,,,102000,,,RU-BEL,Chernyanka,town,50.94,37.82,,,,,3,ru-station-pages,2026-12-28
 ru-600e6,,,,102000,,,RU-ZAB,Krasnokamensk,town,50.09,118.03,,,,,3,ru-station-pages,2026-12-28
 ru-h5622,,,,102000,,,RU-LEN,Lodeynoye Pole,town,60.73,33.56,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,102000,,,RU-TAM,Michurinsk,town,52.91,40.48,,,,,3,ru-station-pages,2026-12-28
 ru-h5622,,,,102000,,,RU-CU,Novocheboksarsk,town,56.11,47.48,,,,,3,ru-station-pages,2026-12-28
 ru-qqc3p,,,,102000,,,RU-NVS,Novosibirsk,town,55.02,82.93,,,,,1,ru-wikipedia,2026-12-28
 ru-a8yqf,,,,102000,,,RU-BEL,Novy Oskol,town,50.76,37.86,,,,,3,ru-station-pages,2026-12-28
@@ -747,7 +747,8 @@ ru-qqc3p,,,,102000,,,RU-PER,Perm,town,58.01,56.25,,,,,1,ru-wikipedia,2026-12-28
 ru-h5622,,,,102000,,,RU-LEN,Podporozh’ye,town,60.91,34.16,,,,,3,ru-station-pages,2026-12-28
 ru-d4jrj,,,,102000,,,RU-SPE,St. Petersburg,town,59.94,30.31,,,,,1,ru-wikipedia,2026-12-28
 ru-xgjkn,,,,102000,,,RU-VGG,Volgograd,town,48.71,44.50,,,,,1,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,102000,,,RU-SVE,Yekaterinburg,town,56.86,60.62,,,,,3,ru-station-pages,2026-12-28
+ru-vnfc7,7205,E0,,102000,,,RU-TAM,Michurinsk,town,52.91,40.48,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,102000,,,RU-SVE,Yekaterinburg,town,56.86,60.62,,,,,3,ru-station-pages,2026-12-29
 ru-fxnxc,,,,102100,,,RU-MOS,Moscow,town,55.75,37.62,,,,,2,ru-wikipedia,2026-12-28
 ru-n5xpr,,,,102100,,,RU-SAM,Samara,town,53.21,50.14,,,,,1,ru-wikipedia,2026-12-28
 ru-t8a0q,,,,102100,,,RU-BA,Ufa,town,54.74,55.97,,,,,1,ru-wikipedia,2026-12-28
@@ -849,7 +850,7 @@ ru-x72hj,,,,103400,,,RU-SPE,St. Petersburg,town,59.94,30.31,,,,,1,ru-wikipedia,2
 ru-v39s5,,,,103400,,,RU-TOM,Tomsk,town,56.50,84.98,,,,,3,ru-station-pages,2026-12-28
 ru-wgk67,,,,103400,,,RU-VOR,Voronezh,town,51.67,39.19,,,,,1,ru-wikipedia,2026-12-28
 ru-1rx1c,,,,103400,,,RU-TYU,Yarkovo,town,57.40,67.07,,,,,3,ru-radiovera-ru,2026-12-28
-ru-a8yqf,,,,103500,,,RU-MOW,Alekseyevka,town,55.63,37.80,,,,,3,ru-station-pages,2026-12-28
+ru-a8yqf,,,,103500,,,RU-BEL,Alekseyevka,town,50.63,38.69,,,,,3,ru-station-pages,2026-12-28
 ru-1rx1c,,,,103500,,,RU-TYU,Aromashevo,town,56.87,68.65,,,,,3,ru-radiovera-ru,2026-12-28
 ru-a8yqf,,,,103500,,,RU-BEL,Biruch,town,50.65,38.40,,,,,3,ru-station-pages,2026-12-28
 ru-ecns5,,,,103500,,,RU-CHE,Chelyabinsk,town,55.16,61.43,,,,,1,ru-wikipedia,2026-12-28
@@ -911,7 +912,7 @@ ru-h5622,,,,104300,,,RU-LEN,Pikalëvo,town,59.52,34.17,,,,,3,ru-station-pages,20
 ru-f2gdb,,,,104300,,,RU-SAM,Samara,town,53.21,50.14,,,,,1,ru-wikipedia,2026-12-28
 ru-h5622,,,,104300,,,RU-LEN,Tikhvin,town,59.64,33.53,,,,,3,ru-station-pages,2026-12-28
 ru-19yng,,,,104300,,,RU-TVE,Tver,town,56.86,35.90,,,,,3,ru-station-pages,2026-12-28
-ru-x72hj,,,,104300,,,RU-VOR,Voronezh,town,51.67,39.19,,,,,2,ru-wikipedia,2026-12-28
+ru-x72hj,7970,E0,,104300,,,RU-VOR,Voronezh,town,51.67,39.19,,,,,2,ru-wikipedia,2026-12-29
 ru-0jctg,,,,104400,,,RU-CHE,Kasli,town,55.89,60.75,,,,,3,ru-station-pages,2026-12-28
 ru-0jctg,,,,104400,,,RU-CHE,Kyshtym,town,55.72,60.55,,,,,3,ru-station-pages,2026-12-28
 ru-1rx1c,,,,104400,,,RU-KB,Nalchik,town,43.50,43.62,,,,,3,ru-radiovera-ru,2026-12-28
@@ -930,29 +931,29 @@ ru-vnfc7,,,,104500,,,RU-MOW,Volokolamsk,town,56.03,35.97,,,,,3,ru-station-pages,
 ru-1rx1c,,,,104500,,,RU-TVE,Vyshniy Volochëk,town,57.59,34.57,,,,,3,ru-radiovera-ru,2026-12-28
 ru-9pe1n,,,,104500,,,RU-SVE,Yekaterinburg,town,56.86,60.62,,,,,1,ru-wikipedia,2026-12-28
 ru-yyefp,,,,104600,,,,,,,,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,104600,,,RU-KDA,Belorechensk,town,44.77,39.87,,,,,3,ru-station-pages,2026-12-28
 ru-n5xpr,,,,104600,,,RU-KYA,Krasnoyarsk,town,56.04,92.93,,,,,1,ru-wikipedia,2026-12-28
 ru-t8a0q,,,,104600,,,RU-NVS,Novosibirsk,town,55.02,82.93,,,,,1,ru-wikipedia,2026-12-28
 ru-600e6,,,,104600,,,RU-TOM,Parabel’,town,58.70,81.49,,,,,3,ru-station-pages,2026-12-28
 ru-x72hj,,,,104600,,,RU-ROS,Rostov-na-Donu,town,47.22,39.71,,,,,2,ru-wikipedia,2026-12-28
 ru-600e6,,,,104600,,,RU-TOM,Seversk,town,56.60,84.89,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,104600,,,RU-MOW,Shatura,town,55.57,39.53,,,,,3,ru-station-pages,2026-12-28
 ru-600e6,,,,104600,,,RU-TOM,Tomsk,town,56.50,84.98,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,104600,,,RU-VLA,Yur’yev-Pol’skiy,town,56.50,39.68,,,,,3,ru-station-pages,2026-12-28
+ru-vnfc7,7205,E0,,104600,,,RU-KDA,Belorechensk,town,44.77,39.87,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,104600,,,RU-MOW,Shatura,town,55.57,39.53,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,104600,,,RU-VLA,Yur’yev-Pol’skiy,town,56.50,39.68,,,,,3,ru-station-pages,2026-12-29
 ru-vnfc7,,,,104700,,,RU-SAR,Balakovo,town,52.03,47.80,,,,,3,ru-station-pages,2026-12-28
 ru-h5622,,,,104700,,,RU-VLA,Gorokhovets,town,56.20,42.69,,,,,3,ru-station-pages,2026-12-28
 ru-x72hj,,,,104700,,,RU-TA,Kazan,town,55.79,49.12,,,,,1,ru-wikipedia,2026-12-28
 ru-ecns5,,,,104700,,,RU-KDA,Krasnodar,town,45.05,38.98,,,,,1,ru-wikipedia,2026-12-28
 ru-59q8b,,,,104700,,,RU-MOS,Moscow,town,55.75,37.62,,,,,3,ru-station-pages,2026-12-28
 ru-kada4,,,,104700,,,RU-PER,Perm,town,58.01,56.25,,,,,1,ru-wikipedia,2026-12-28
-ru-vnfc7,,,,104800,,,RU-MOW,Kolomna,town,55.07,38.78,,,,,3,ru-station-pages,2026-12-28
 ru-600e6,,,,104800,,,RU-TOM,Kozhevnikovo,town,56.26,83.97,,,,,3,ru-station-pages,2026-12-28
 ru-1rx1c,,,,104800,,,RU-TY,Kyzyl,town,51.71,94.44,,,,,3,ru-radiovera-ru,2026-12-28
 ru-h5622,,,,104800,,,RU-NIZ,Lukoyanov,town,55.03,44.48,,,,,3,ru-station-pages,2026-12-28
 ru-wgk67,,,,104800,,,RU-SAM,Samara,town,53.21,50.14,,,,,1,ru-wikipedia,2026-12-28
 ru-2byv5,,,,104800,,,RU-KEM,Sheregesh,town,52.92,87.99,,,,,3,ru-station-pages,2026-12-28
-ru-7zdr8,,,,104800,,,RU-SPE,St. Petersburg,town,59.94,30.31,,,,,1,ru-wikipedia,2026-12-28
 ru-0rc29,,,,104800,,,RU-VOR,Voronezh,town,51.67,39.19,,,,,2,ru-wikipedia,2026-12-28
+ru-vnfc7,7205,E0,,104800,,,RU-MOW,Kolomna,town,55.07,38.78,,,,,3,ru-station-pages,2026-12-29
+ru-7zdr8,7706,E0,KALINA,104800,,,RU-SPE,St. Petersburg,town,59.94,30.31,,,,,1,ru-wikipedia,2026-12-29
 ru-n0ry7,,,,104900,,,RU-CHE,Chelyabinsk,town,55.16,61.43,,,,,1,ru-wikipedia,2026-12-28
 ru-a8yqf,,,,104900,,,RU-BEL,Grayvoron,town,50.48,35.68,,,,,3,ru-station-pages,2026-12-28
 ru-1rx1c,,,,104900,,,RU-TYU,Ishim,town,56.11,69.49,,,,,3,ru-radiovera-ru,2026-12-28
@@ -1053,11 +1054,11 @@ ru-h5622,,,,105900,,,RU-MOW,Shatura,town,55.57,39.53,,,,,3,ru-station-pages,2026
 ru-h5622,,,,105900,,,RU-CU,Shumerlya,town,55.50,46.41,,,,,3,ru-station-pages,2026-12-28
 ru-fxnxc,,,,105900,,,RU-SPE,St. Petersburg,town,59.94,30.31,,,,,1,ru-wikipedia,2026-12-28
 ru-vnfc7,,,,105900,,,RU-SAM,Syzran,town,53.16,48.47,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,106000,,,RU-KDA,Armavir,town,45.00,41.11,,,,,3,ru-station-pages,2026-12-28
-ru-vnfc7,,,,106000,,,RU-IRK,Irkutsk,town,52.30,104.29,,,,,3,ru-station-pages,2026-12-28
 ru-x72hj,,,,106000,,,RU-KDA,Krasnodar,town,45.05,38.98,,,,,2,ru-wikipedia,2026-12-28
 ru-mheje,,,,106000,,,RU-BA,Ufa,town,54.74,55.97,,,,,1,ru-wikipedia,2026-12-28
 ru-7jz92,,,,106000,,,RU-VGG,Volgograd,town,48.71,44.50,,,,,1,ru-wikipedia,2026-12-28
+ru-vnfc7,7205,E0,,106000,,,RU-KDA,Armavir,town,45.00,41.11,,,,,3,ru-station-pages,2026-12-29
+ru-vnfc7,7205,E0,,106000,,,RU-IRK,Irkutsk,town,52.30,104.29,,,,,3,ru-station-pages,2026-12-29
 ru-h5622,,,,106100,,,RU-TA,Al’met’yevsk,town,54.90,52.32,,,,,3,ru-station-pages,2026-12-28
 ru-h5622,,,,106100,,,RU-TVE,Kashin,town,57.36,37.61,,,,,3,ru-station-pages,2026-12-28
 ru-h5622,,,,106100,,,RU-TAM,Michurinsk,town,52.91,40.48,,,,,3,ru-station-pages,2026-12-28
@@ -1065,13 +1066,13 @@ ru-6kyjv,,,,106100,,,RU-SAM,Samara,town,53.21,50.14,,,,,1,ru-wikipedia,2026-12-2
 ru-46wg1,,,,106100,,,RU-VOR,Voronezh,town,51.67,39.19,,,,,1,ru-wikipedia,2026-12-28
 ru-19yng,,,,106200,,,RU-CU,Cheboksary,town,56.13,47.25,,,,,3,ru-station-pages,2026-12-28
 ru-19yng,,,,106200,,,RU-KEM,Kemerovo,town,55.35,86.10,,,,,3,ru-station-pages,2026-12-28
-ru-mheje,,,,106200,,,RU-MOS,Moscow,town,55.75,37.62,,,,,3,ru-europaplus-ru,2026-12-28
 ru-19yng,,,,106200,,,RU-CU,Novocheboksarsk,town,56.11,47.48,,,,,3,ru-station-pages,2026-12-28
 ru-y6qxr,,,,106200,,,RU-NVS,Novosibirsk,town,55.02,82.93,,,,,1,ru-wikipedia,2026-12-28
 ru-fxnxc,,,,106200,,,RU-OMS,Omsk,town,54.99,73.37,,,,,1,ru-wikipedia,2026-12-28
 ru-0rc29,,,,106200,,,RU-PER,Perm,town,58.01,56.25,,,,,1,ru-wikipedia,2026-12-28
 ru-h5622,,,,106200,,,RU-LEN,Priozërsk,town,61.04,30.14,,,,,3,ru-station-pages,2026-12-28
 ru-fxnxc,,,,106200,,,RU-SVE,Yekaterinburg,town,56.86,60.62,,,,,1,ru-wikipedia,2026-12-28
+ru-mheje,7760,E0,,106200,,,RU-MOS,Moscow,town,55.75,37.62,,,,,3,ru-europaplus-ru,2026-12-29
 ru-wgk67,,,,106300,,,RU-CHE,Chelyabinsk,town,55.16,61.43,,,,,1,ru-wikipedia,2026-12-28
 ru-fxnxc,,,,106300,,,RU-TA,Kazan,town,55.79,49.12,,,,,1,ru-wikipedia,2026-12-28
 ru-vnfc7,,,,106300,,,RU-UD,Sarapul,town,56.48,53.80,,,,,3,ru-station-pages,2026-12-28

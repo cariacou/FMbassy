@@ -107,6 +107,11 @@
   "note": {
    "type": "string",
    "maxLength": 300
+  },
+  "weak": {
+   "type": "string",
+   "maxLength": 80,
+   "description": "why a better picture should replace it first: a mark without the name, an anniversary version, a little cut; else empty"
   }
  },
  "required": [
@@ -135,7 +140,8 @@
   "holder",
   "author",
   "pin",
-  "note"
+  "note",
+  "weak"
  ],
  "x-sort": [
   "station",

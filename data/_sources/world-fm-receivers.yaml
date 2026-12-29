@@ -1,0 +1,11 @@
+id: world-fm-receivers
+title: RDS of FM stations as open receivers decoded it
+publisher: Operators of open FM receivers
+url: https://servers.fmdx.org/
+kind: observation
+licence: none-stated
+attribution: Open FM receivers
+terms: Frequency, PI, PS and alternative frequencies as received off air, read from the receivers' public status without tuning them; no licence stated. What the receiver software adds from a transmitter list is not read
+redistribute: yes
+fetched: 2026-12-29
+obtained: program

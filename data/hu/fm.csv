@@ -33,7 +33,7 @@ hu-mvx37,BA17,E0,,89200,,,,Abádszalók,town,47.47,20.60,,,,,3,hu-nmhh-fm-local,
 hu-8e6tj,B201,E0,,89400,,,,Csávoly,town,46.19,19.15,,,,,3,hu-nmhh-fm-public,2026-12-28
 hu-c4tv8,B426,E0,,89400,,,,Csorna,town,47.61,17.25,,,,,3,hu-nmhh-fm-local,2026-12-28
 hu-ashzs,B203,E0,,89500,,,,Barcs,town,45.96,17.46,,,,,3,hu-nmhh-fm-public,2026-12-28
-hu-mvx37,B317,E0,,89500,,,,Budapest,town,47.50,19.04,,,,,3,hu-nmhh-fm-regional,2026-12-28
+hu-mvx37,B317,E0,RADIO 1,89500,,,,Budapest,town,47.50,19.04,,,,,3,hu-nmhh-fm-regional,2026-12-29
 hu-rsb75,B4A2,E0,,89600,,,,Tiszaújváros,town,47.93,21.08,,,,,3,hu-nmhh-fm-regional,2026-12-28
 hu-e3k2e,B536,E0,,89600,,,,Törökszentmiklós,town,47.18,20.42,,,,,3,hu-nmhh-fm-community,2026-12-28
 hu-v2mss,B596,E0,,89600,,,,Nyíregyháza,town,47.96,21.72,,,,,3,hu-nmhh-fm-community,2026-12-28
@@ -80,14 +80,14 @@ hu-ashzs,B203,E0,,91600,,,,Vasvár,town,47.05,16.80,,,,,3,hu-nmhh-fm-public,2026
 hu-5erty,B206,E0,,91600,,,,Szentes,town,46.66,20.26,,,,,3,hu-nmhh-fm-public,2026-12-28
 hu-1bwn4,B3AA,E0,,91600,,,,Cece,town,46.77,18.63,,,,,3,hu-nmhh-fm-regional,2026-12-28
 hu-1bwn4,B3AA,E0,,91700,,,,Kiskőrös,town,46.62,19.29,,,,,3,hu-nmhh-fm-regional,2026-12-28
-hu-rbg8z,B3CC,E0,,91700,,,,Pécel,town,47.49,19.34,,,,,3,hu-nmhh-fm-regional,2026-12-28
+hu-rbg8z,B3CC,E0,MARIA R.,91700,,,,Pécel,town,47.49,19.34,,,,,3,hu-nmhh-fm-regional,2026-12-29
 hu-4aqm4,B6A3,E0,,91800,,,,Eger,town,47.90,20.37,,,,,3,hu-nmhh-fm-regional,2026-12-28
 hu-q2e2c,B71B,E0,,91800,,,,Békéscsaba,town,46.68,21.10,,,,,3,hu-nmhh-fm-local,2026-12-28
 hu-zgtjd,BA17,E0,,91800,,,,Püspökladány,town,47.32,21.12,,,,,3,hu-nmhh-fm-local,2026-12-28
 hu-ashzs,B203,E0,,91900,,,,Sátoraljaújhely,town,48.39,21.66,,,,,3,hu-nmhh-fm-public,2026-12-28
 hu-v4735,B42B,E0,,91900,,,,Vác,town,47.78,19.14,,,,,3,hu-nmhh-fm-local,2026-12-28
 hu-ashzs,B203,E0,,92000,,,,Paks,town,46.62,18.86,,,,,3,hu-nmhh-fm-public,2026-12-28
-hu-qmp8j,B421,E0,,92100,,,,Budapest,town,47.50,19.04,,,,,3,hu-nmhh-fm-regional,2026-12-28
+hu-qmp8j,B421,E0,KLASSZIK,92100,,,,Budapest,town,47.50,19.04,,,,,3,hu-nmhh-fm-regional,2026-12-29
 hu-5erty,B206,E0,,92200,,,,Baja,town,46.18,18.95,,,,,3,hu-nmhh-fm-public,2026-12-28
 hu-kewdy,B347,E0,,92200,,,,Szolnok,town,47.18,20.20,,,,,3,hu-nmhh-fm-local,2026-12-28
 hu-q2e2c,B91B,E0,,92200,,,,Keszthely,town,46.77,17.24,,,,,3,hu-nmhh-fm-regional,2026-12-28
@@ -262,7 +262,7 @@ hu-q2e2c,B91B,E0,,100700,,,,Nagykanizsa,town,46.45,16.99,,,,,3,hu-nmhh-fm-region
 hu-5erty,B206,E0,,100800,,,,Budapest,town,47.50,19.04,,,,,3,hu-nmhh-fm-public,2026-12-28
 hu-5erty,B206,E0,,100900,,,,Békéscsaba,town,46.68,21.10,,,,,3,hu-nmhh-fm-public,2026-12-28
 hu-mvx37,BD17,E0,,100900,,,,Villány,town,45.87,18.45,,,,,3,hu-nmhh-fm-local,2026-12-28
-hu-br39d,B208,E0,,101100,,,,Debrecen,town,47.53,21.62,,,,,3,hu-nmhh-fm-national,2026-12-28
+hu-br39d,B208,E0,RETRO,101100,,,,Debrecen,town,47.53,21.62,,,,,3,hu-nmhh-fm-national,2026-12-29
 hu-5erty,B206,E0,,101200,,,,Szolnok,town,47.18,20.20,,,,,3,hu-nmhh-fm-public,2026-12-28
 hu-br39d,B208,E0,,101200,,,,Vasvár,town,47.05,16.80,,,,,3,hu-nmhh-fm-national,2026-12-28
 hu-1bwn4,B3AA,E0,,101200,,,,Pécs,town,46.08,18.23,,,,,3,hu-nmhh-fm-regional,2026-12-28
@@ -280,7 +280,7 @@ hu-3bhwz,B3A3,E0,,101800,,,,Tokaj,town,48.12,21.41,,,,,3,hu-nmhh-fm-local,2026-1
 hu-1bwn4,B3AA,E0,,101800,,,,Tapolca,town,46.88,17.44,,,,,3,hu-nmhh-fm-regional,2026-12-28
 hu-yec53,B73C,E0,,101800,,,,Székesfehérvár,town,47.19,18.41,,,,,3,hu-nmhh-fm-regional,2026-12-28
 hu-xxg92,B02E,E0,,101900,,,,Tamási,town,46.63,18.28,,,,,3,hu-nmhh-fm-local,2026-12-28
-hu-br39d,B208,E0,,102000,,,,Sopron,town,47.69,16.59,,,,,3,hu-nmhh-fm-national,2026-12-28
+hu-br39d,B208,E0,RETRO,102000,,,,Sopron,town,47.69,16.59,,,,,3,hu-nmhh-fm-national,2026-12-29
 hu-w9vwg,B377,E0,,102100,,,,Mezőkövesd,town,47.82,20.58,,,,,3,hu-nmhh-fm-regional,2026-12-28
 hu-1bwn4,B3AA,E0,,102100,,,,Budapest,town,47.50,19.04,,,,,3,hu-nmhh-fm-regional,2026-12-28
 hu-7styp,B048,E0,,102200,,,,Tiszakécske,town,46.93,20.10,,,,,3,hu-nmhh-fm-local,2026-12-28

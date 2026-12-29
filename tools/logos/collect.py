@@ -14,10 +14,12 @@ import random
 import re
 import shutil
 import sys
+import threading
 import time
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import doubt  # noqa: E402
 import net  # noqa: E402
 import packs  # noqa: E402
 import pictures  # noqa: E402
@@ -339,12 +341,18 @@ def signed(s, url):
         any(re.search(r"(?<!\d)%d[.-]?%d(?!\d)" % divmod(k // 100, 10), name) for _, _, k in s["fm"] if k)
 
 
+def on_commons(page):
+    """The name of the file when [page] is a file page of Wikimedia Commons."""
+    m = re.fullmatch(r"https://commons\.wikimedia\.org/wiki/File:(.+)", page or "")
+    return urllib.parse.unquote(m[1]).replace("_", " ") if m else ""
+
+
 def candidates(s, m, lists):
     """Every picture that may be the station's logo, the best first within each group."""
-    out = []
+    out, spoken = [], stations.spoken(s) + s["calls"]
 
     def add(tier, url, how, **kw):
-        if url and not (tier == "site" and websites.GENERIC.search(url)) and not any(c["url"] == url for c in out):
+        if url and not (tier in ("site", "rb", "web") and (websites.GENERIC.search(url) or doubt.button(url, spoken))) and not any(c["url"] == url for c in out):
             out.append(dict(tier=tier, url=url, how=how, basis=kw.pop("basis", GROUP.get(tier)), **kw))
     for v in m["si"][:3]:
         for u in radiodns.best_logos(v):
@@ -393,7 +401,11 @@ def candidates(s, m, lists):
                 continue
             add("pack", u, "code", path=f, page="/".join(u.replace("raw.githubusercontent.com", "github.com").split("/")[:5]))
     for r in searched().get(s["id"], []):
-        if r["image"]:
+        name = on_commons(r["page"])
+        if name:
+            for width in (960,) if name.lower().endswith(".svg") else (500, 250):
+                add("wiki", wikimedia.address(name, "commons", width), "web search", basis="commons", where="commons", file=name, page=r["page"])
+        elif r["image"]:
             add("site" if r["note"].startswith("newer") else "web", r["image"], "web search", page=r["page"])  # newer: seen beside the logo held
     for e in m["entries"]:
         if e["favicon"] and not of_another(s, e["favicon"], lists.call_signs) and strangers(s, lists.icons[e["favicon"]], m["also"]) == 0:
@@ -455,9 +467,13 @@ def keep(data, url, etag="", modified=""):
 
 
 def write(f, data):
-    with open(f + ".part", "wb") as a:
+    part = "%s.%d.part" % (f, threading.get_ident())  # two addresses may give the same picture at once
+    with open(part, "wb") as a:
         a.write(data)
-    os.replace(f + ".part", f)
+    try:
+        os.replace(part, f)
+    except PermissionError:
+        os.path.exists(f) and os.remove(part)
 
 
 asked = set()  # in this run: an address whose server had a bad moment is asked again in the next one
@@ -498,12 +514,15 @@ def usable(c):
     return v[1] >= pictures.SMALLEST
 
 
+DOUBTED = ("site", "rb", "web")  # where parts of a page come from; the other sources state that the file is the logo
+
+
 def judge(s, got, banned):
     """For each group its first usable picture (128px or more before a smaller one), in the order of the contract."""
     out = {}
     for c in got:
         v = verdict(c["url"])
-        if not usable(c) or v[0] in banned or (s["id"], v[0]) in banned:
+        if not usable(c) or v[0] in banned or (s["id"], v[0]) in banned or c["tier"] in DOUBTED and doubt.refused(v[0]):
             continue
         group = "held" if store.held(c["url"], c.get("page")) else c["basis"] if c["tier"] != "wiki" else "wiki"
         if group not in out or (out[group]["side"] < pictures.SMALL <= v[1]):
@@ -530,8 +549,8 @@ def banned():
     out = {(r["station"], r["hash"]) if r["station"] else r["hash"] for r in rows}
     shapes = {h: int(shape, 16) for h, shape in store.rows("SELECT hash, phash FROM master") if shape}
     out |= {h for h, x in shapes.items() if any((x ^ g).bit_count() <= 14 for g in BUILDERS) or any((x ^ g).bit_count() <= 6 for g in TEMPLATE)}
-    # The same picture in another size is refused too when it is an icon that says nothing; the logos of two sisters may be as alike as that.
-    for station, h in {(r["station"], r["hash"]) for r in rows if r["station"] and r["hash"] in shapes and re.search("generic|icon", r["why"])}:
+    # The same picture in another size is refused too when it says nothing, is cut off or came from a foreign site; the logos of two sisters may be as alike as that.
+    for station, h in {(r["station"], r["hash"]) for r in rows if r["station"] and r["hash"] in shapes and re.search("generic|icon|cut off|blurred|not the site|site that is not", r["why"])}:
         out |= {(station, o) for o, x in shapes.items() if (x ^ shapes[h]).bit_count() <= 6}
     return out
 

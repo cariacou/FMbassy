@@ -1,4 +1,17 @@
 station,sid,ecc,eid,label,short_label,since,until,conf,src,seen
+fr-6j3p3,F201,E1,F044,FRANCE INTER,,,,2,fr-tdf-dab,2026-12-29
+fr-34dw0,F202,E1,F044,FRANCE CULTURE,,,,2,fr-tdf-dab,2026-12-29
+fr-7rxnb,F203,E1,F044,FRANCE MUSIQUE,,,,2,fr-tdf-dab,2026-12-29
+fr-pe4qx,F204,E1,F044,FIP,,,,2,fr-tdf-dab,2026-12-29
+fr-rs929,F206,E1,F044,FRANCE INFO,,,,2,fr-tdf-dab,2026-12-29
+fr-5qkby,F211,E1,F043,RTL,,,,2,fr-tdf-dab,2026-12-29
+fr-nmwva,F212,E1,F044,RFM DAB+,,,,2,fr-tdf-dab,2026-12-29
+fr-ysjbg,F213,E1,F044,EUROPE 1 DAB+,,,,2,fr-tdf-dab,2026-12-29
+fr-fcvjj,F214,E1,F043,SKYROCK,,,,2,fr-tdf-dab,2026-12-29
+fr-t6g5x,F215,E1,F043,RTL2,,,,2,fr-tdf-dab,2026-12-29
+fr-v4ark,F216,E1,F044,RMC,,,,2,fr-tdf-dab,2026-12-29
+fr-xgn4p,F217,E1,F043,FUN RADIO,,,,2,fr-tdf-dab,2026-12-29
+fr-cq3qy,F218,E1,F043,NOSTALGIE,,,,2,fr-tdf-dab,2026-12-29
 fr-c9hat,F21B,E1,F002,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-c9hat,F21B,E1,F008,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-c9hat,F21B,E1,F00A,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
@@ -52,6 +65,8 @@ fr-t9sy7,F21D,E1,F059,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-t9sy7,F21D,E1,F065,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-t9sy7,F21D,E1,F067,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-t9sy7,F21D,E1,F069,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
+fr-x6984,F220,E1,F043,NRJ,,,,2,fr-tdf-dab,2026-12-29
+fr-9p2wr,F221,E1,F043,RADIO CLASSIQUE,,,,2,fr-tdf-dab,2026-12-29
 fr-62ahq,F222,E1,F012,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-jhgvy,F223,E1,F002,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-jhgvy,F223,E1,F007,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
@@ -63,6 +78,9 @@ fr-jhgvy,F223,E1,F02C,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-jhgvy,F223,E1,F032,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-jhgvy,F223,E1,F035,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-jhgvy,F223,E1,F038,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
+fr-k972m,F224,E1,F043,CHERIE FM,,,,2,fr-tdf-dab,2026-12-29
+fr-ps3mq,F225,E1,F043,M RADIO,,,,2,fr-tdf-dab,2026-12-29
+fr-vmp47,F226,E1,F043,RIRE ET CHANSONS,,,,2,fr-tdf-dab,2026-12-29
 fr-9d65y,F436,E1,F003,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-0fn4f,F438,E1,F003,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-0fn4f,F438,E1,F007,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
@@ -77,7 +95,8 @@ fr-4m126,F447,E1,F008,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-4m126,F447,E1,F042,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-tppmz,F460,E1,F041,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-dwcmx,F4F9,E1,F001,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
-fr-ecja2,F4FA,E1,F041,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
+fr-cjpw9,F4FA,E1,F041,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
+fr-hkc7e,F536,E1,F09A,,,,,3,fr-radiodnsfrequence3com-radiodns,2026-12-29
 fr-ane5c,F57B,E1,F02E,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-ane5c,F57B,E1,F030,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28
 fr-ane5c,F57B,E1,F04E,,,,,3,fr-radiovisradioscreencom-radiodns,2026-12-28

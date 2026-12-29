@@ -1,32 +1,38 @@
 station,kind,lang,name,until,conf,src,src2,seen
-us-07g55,brand,en,Air1,,3,station-websites,en-wikipedia,2026-12-28
-us-096k2,brand,en,K99 Country,,3,station-websites,en-wikipedia,2026-12-28
+us-07g55,brand,en,Air1,,1,en-wikipedia,,2026-12-28
+us-096k2,brand,en,K99 Country,,1,en-wikipedia,,2026-12-28
 us-097a5,brand,en,Sound Radio,,1,en-wikipedia,,2026-12-28
-us-0be67,brand,en,WDRO 101.3,,1,radio-browser,,2026-12-28
+us-0be67,brand,en,WDRO 101.3,,2,radio-browser,station-websites,2026-12-29
 us-0chge,brand,en,1580 The Game,,2,en-wikipedia,radio-browser,2026-12-28
 us-1257k,brand,en,"WURC-FM 88.1, Rust College Public Radio",,1,en-wikipedia,,2026-12-28
 us-17pjr,brand,en,Y101,,3,station-websites,en-wikipedia,2026-12-28
 us-17t05,brand,en,1490AM and 93.7FM WHOC,,1,en-wikipedia,,2026-12-28
 us-17t05,short,en,and WHOC,,1,en-wikipedia,,2026-12-28
 us-185pe,brand,en,G 92.1,,1,en-wikipedia,,2026-12-28
-us-1jejy,brand,en,Gospel 1300 AM & 103.5 FM,,1,en-wikipedia,,2026-12-28
+us-1jejy,brand,en,Gospel 1300 AM & 103.5 FM,,2,en-wikipedia,radio-browser,2026-12-29
 us-1jejy,short,en,Gospel,,1,en-wikipedia,,2026-12-28
+us-1kc89,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-1rkd5,brand,en,WNAU AM 1470,,1,en-wikipedia,,2026-12-28
 us-1xfnd,brand,en,Supertalk Mississippi,,3,station-websites,en-wikipedia,2026-12-28
-us-23bp5,brand,en,Big 99.3,,3,station-websites,en-wikipedia,2026-12-28
+us-1z5vp,brand,,American Family Radio,,3,station-names,,2026-12-29
+us-23bp5,brand,en,Big 99.3,,1,en-wikipedia,,2026-12-28
 us-2amcp,brand,en,Kiss 97.3,,3,station-websites,en-wikipedia,2026-12-28
 us-2cgnt,brand,en,Majic 104.3,,1,en-wikipedia,,2026-12-28
-us-2wd1g,brand,en,Meridian's News Talk Leader,,3,station-websites,en-wikipedia,2026-12-28
+us-2wd1g,brand,en,WALT 102.1,,3,station-names,,2026-12-29
 us-3m9j0,brand,en,Majic 107.5,,3,station-websites,en-wikipedia,2026-12-28
 us-3nvn3,brand,en,g 96.7,,1,en-wikipedia,,2026-12-28
-us-3pdaf,brand,en,Wizard 106.7,,3,station-websites,en-wikipedia,2026-12-28
+us-3pdaf,brand,en,Wizard 106.7,,1,en-wikipedia,,2026-12-28
 us-3rn46,brand,en,News Talk 104.9 FM,,1,en-wikipedia,,2026-12-28
 us-3rn46,short,en,News Talk,,1,en-wikipedia,,2026-12-28
+us-40t3t,brand,,American Family Radio,,3,station-names,,2026-12-29
+us-48qx1,brand,,American Family Radio,,3,station-names,,2026-12-29
+us-4ctwk,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-4f6r1,brand,en,SonLife Radio,,1,en-wikipedia,,2026-12-28
 us-4ged4,brand,en,Alive 96.5,,1,en-wikipedia,,2026-12-28
 us-4hame,brand,en,93.1 WGDQ,,1,en-wikipedia,,2026-12-28
+us-4n0k6,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-4pq1b,brand,en,Blues 102.1,,1,en-wikipedia,,2026-12-28
-us-4sbyz,brand,en,Magic 93.7,,3,station-websites,en-wikipedia,2026-12-28
+us-4sbyz,brand,en,Magic 93.7,,2,en-wikipedia,radio-browser,2026-12-29
 us-54dnn,brand,en,95 Country,,3,station-websites,en-wikipedia,2026-12-28
 us-585nb,brand,en,Classic Book Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-58nag,brand,en,WACR 105.3 FM,,3,station-websites,en-wikipedia,2026-12-28
@@ -36,35 +42,42 @@ us-5e1gf,brand,en,Q105,,1,en-wikipedia,,2026-12-28
 us-5pg8p,brand,en,92.1 Rebel Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-5syw9,brand,en,River 101.3,,3,station-websites,en-wikipedia,2026-12-28
 us-5tz9x,brand,en,1370 WMGO,,1,en-wikipedia,,2026-12-28
+us-5za9q,brand,,American Family Radio,,3,station-names,,2026-12-29
+us-5zew4,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-64901,brand,en,102.7 The Pearl,,1,en-wikipedia,,2026-12-28
-us-6a3n3,brand,en,91.1 The Junction,,1,en-wikipedia,,2026-12-28
+us-6a3n3,brand,en,WMSV 91.1 FM The Junction,,3,station-names,,2026-12-29
+us-6a3n3,other,en,91.1 The Junction,,1,en-wikipedia,,2026-12-29
 us-6a3n3,short,en,The Junction,,1,en-wikipedia,,2026-12-28
 us-6bvag,brand,en,99.9 The Fox,,1,en-wikipedia,,2026-12-28
 us-6bvwg,brand,en,My Power Gospel,,3,station-websites,en-wikipedia,2026-12-28
 us-6hazv,brand,en,Pulse 104.3 and 580 AM,,3,station-websites,en-wikipedia,2026-12-28
 us-6nxtx,brand,en,Inspiration 97,,1,en-wikipedia,,2026-12-28
 us-6ptm2,brand,en,Star 101,,3,station-websites,en-wikipedia,2026-12-28
+us-6rxwe,brand,,CSN International,,3,station-names,,2026-12-29
 us-6va5y,brand,en,The Hype 100.9,,3,station-websites,en-wikipedia,2026-12-28
 us-6w6sb,brand,en,Waybo Radio,,1,en-wikipedia,,2026-12-28
 us-6z62s,brand,en,Mix 106.1,,1,en-wikipedia,,2026-12-28
 us-72trc,brand,en,Joy Christian Radio,,3,station-websites,en-wikipedia,2026-12-28
-us-730x1,brand,en,Joy 98.9,,1,en-wikipedia,,2026-12-28
+us-730x1,brand,en,Joy 98.9,,2,en-wikipedia,station-websites,2026-12-29
 us-78ecs,brand,en,1350 and 92.9 WKCU,,1,en-wikipedia,,2026-12-28
 us-7cexk,brand,en,News Talk 1490,,2,en-wikipedia,radio-browser,2026-12-28
 us-7efbe,brand,en,102 JKX,,1,en-wikipedia,,2026-12-28
+us-7fbg4,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-7p1cn,brand,en,Q92,,1,en-wikipedia,,2026-12-28
 us-7qr82,brand,en,Supertalk Mississippi,,3,station-websites,en-wikipedia,2026-12-28
-us-7s8kz,brand,en,WPAS 89.1 FM Pascagoula,,1,radio-browser,,2026-12-28
-us-7s8kz,short,en,WPAS Pascagoula,,1,radio-browser,,2026-12-28
+us-7s8kz,brand,en,American Family Radio,,3,station-names,,2026-12-29
+us-7s8kz,other,en,WPAS 89.1 FM Pascagoula,,1,radio-browser,,2026-12-29
 us-7vnkk,brand,en,Force 3,,3,station-websites,en-wikipedia,2026-12-28
+us-8e3k8,brand,,CSN International,,3,station-names,,2026-12-29
 us-8ffwp,brand,en,1069 Country Legends,,3,station-websites,en-wikipedia,2026-12-28
 us-8nge9,brand,en,SonLife Radio,,1,en-wikipedia,,2026-12-28
 us-90969,brand,en,95.1 The Farm,,3,station-websites,en-wikipedia,2026-12-28
 us-9a1fa,brand,en,WVSD 91.7 FM,,1,en-wikipedia,,2026-12-28
 us-9chr9,brand,en,FM 95,,1,en-wikipedia,,2026-12-28
-us-9fjcc,brand,en,Z-98.5,,1,en-wikipedia,,2026-12-28
-us-9h3qa,brand,en,AM 620 FM 104.7 WJDX,,3,station-websites,en-wikipedia,2026-12-28
+us-9fjcc,brand,en,Z-98.5,,2,en-wikipedia,station-websites,2026-12-29
+us-9h3qa,brand,en,AM 620 FM 104.7 WJDX,,1,en-wikipedia,,2026-12-28
 us-9j8zy,brand,en,Hot 105.3,,1,en-wikipedia,,2026-12-28
+us-9qdyt,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-9w2f8,brand,en,94.3 The Bridge,,3,station-websites,en-wikipedia,2026-12-28
 us-a1336,brand,en,FM 95.3 & AM 1390 WNLA,,1,en-wikipedia,,2026-12-28
 us-a3k4m,brand,en,KIX 92.1,,3,station-websites,en-wikipedia,2026-12-28
@@ -78,60 +91,64 @@ us-ba7st,brand,en,95.1 The Beat,,3,station-websites,en-wikipedia,2026-12-28
 us-bnnp7,brand,en,Power 106.5,,3,station-websites,en-wikipedia,2026-12-28
 us-bpm74,brand,en,Mix 102,,3,station-websites,en-wikipedia,2026-12-28
 us-c4v1b,brand,en,Supertalk Mississippi,,3,station-websites,en-wikipedia,2026-12-28
-us-c92s9,brand,en,Power 101.1 FM,,1,en-wikipedia,,2026-12-28
+us-c92s9,brand,en,Power 101.1 FM,,2,en-wikipedia,radio-browser,2026-12-29
 us-cha42,brand,en,Super Talk Mississippi,,3,station-websites,en-wikipedia,2026-12-28
 us-cmr12,brand,en,The Heat,,1,en-wikipedia,,2026-12-28
 us-cx1y0,brand,en,103.9 WYAB,,3,station-websites,en-wikipedia,2026-12-28
-us-d4dmm,brand,en,Lazer 96.1,,1,en-wikipedia,,2026-12-28
+us-d4dmm,brand,en,Lazer 96.1,,2,en-wikipedia,radio-browser,2026-12-29
 us-d5dmc,brand,en,WAMY 96.5 & 1580,,3,station-websites,en-wikipedia,2026-12-28
 us-d61yr,brand,en,100.5 The New Sound Of Country,,3,station-websites,en-wikipedia,2026-12-28
-us-d8xy6,brand,en,102.5 The Concert Hall,,1,en-wikipedia,,2026-12-28
+us-d8xy6,brand,en,102.5 The Concert Hall,,2,en-wikipedia,station-websites,2026-12-29
 us-d8xy6,short,en,The Concert Hall,,1,en-wikipedia,,2026-12-28
-us-dgyjr,brand,en,KZ103,,3,station-websites,en-wikipedia,2026-12-28
-us-dx65s,brand,en,Miss 103,,3,station-websites,en-wikipedia,2026-12-28
+us-dgyjr,brand,en,KZ103,,1,en-wikipedia,,2026-12-28
+us-dx65s,brand,en,Miss 103,,1,en-wikipedia,,2026-12-28
 us-e0srr,brand,en,K106,,3,station-websites,en-wikipedia,2026-12-28
 us-e51k5,brand,en,1400 The Fan,,2,en-wikipedia,radio-browser,2026-12-28
 us-e57jk,brand,en,107.7 WAZA,,2,en-wikipedia,radio-browser,2026-12-28
 us-eb4en,brand,en,88.1 WDSW The Trail,,1,en-wikipedia,,2026-12-28
 us-eb4en,short,en,WDSW The Trail,,1,en-wikipedia,,2026-12-28
 us-ebm7z,brand,en,WSJC 810 AM,,3,station-websites,radio-browser,2026-12-28
+us-efrc4,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-ejmq2,brand,en,The Score 92.7,,3,station-websites,en-wikipedia,2026-12-28
 us-ev5dp,brand,en,US96.3,,3,station-websites,en-wikipedia,2026-12-28
 us-evep0,brand,en,SuperTalk Mississippi 99.3,,3,station-websites,en-wikipedia,2026-12-28
-us-f22h6,brand,en,91.7 The Gold,,1,en-wikipedia,,2026-12-28
-us-f3f8e,brand,en,Jam'n 106.3,,1,en-wikipedia,,2026-12-28
-us-f82at,brand,en,Wild 106.3,,3,station-websites,en-wikipedia,2026-12-28
+us-f22h6,brand,en,The Gold,,3,station-names,,2026-12-29
+us-f22h6,other,en,91.7 The Gold,,1,en-wikipedia,,2026-12-29
+us-f3f8e,brand,en,Jam'n 106.3,,2,en-wikipedia,station-websites,2026-12-29
+us-f82at,brand,en,Wild 106.3,,1,en-wikipedia,,2026-12-28
 us-fdq0r,brand,en,Q101,,3,station-websites,en-wikipedia,2026-12-28
-us-fhnbf,brand,en,Z106.7,,3,station-websites,en-wikipedia,2026-12-28
-us-fr7jc,brand,en,K-Love,,3,station-websites,en-wikipedia,2026-12-28
+us-fhnbf,brand,en,Z106.7,,2,en-wikipedia,radio-browser,2026-12-29
+us-fr7jc,brand,en,K-Love,,1,en-wikipedia,,2026-12-28
 us-g5whe,brand,en,WGTC Radio,,3,station-websites,en-wikipedia,2026-12-28
 us-gg5ks,brand,en,85 Alive WLRC,,1,en-wikipedia,,2026-12-28
-us-gpk0p,brand,en,Jackson's BIN 98.1,,3,station-websites,en-wikipedia,2026-12-28
-us-gpk0p,short,en,Jackson's BIN,,3,station-websites,en-wikipedia,2026-12-28
-us-grdym,brand,en,Hallelujah 95.5,,3,station-websites,en-wikipedia,2026-12-28
+us-gpk0p,brand,en,Jackson's BIN 98.1,,1,en-wikipedia,,2026-12-28
+us-gpk0p,short,en,Jackson's BIN,,1,en-wikipedia,,2026-12-28
+us-grdym,brand,en,Hallelujah 95.5,,2,en-wikipedia,radio-browser,2026-12-29
 us-gtybx,brand,en,Classic Hits 1260 AM★97.3 FM,,1,en-wikipedia,,2026-12-28
 us-gtybx,short,en,Classic Hits ★,,1,en-wikipedia,,2026-12-28
 us-gxvyy,brand,en,88.5 WMUW The Edge,,3,station-websites,en-wikipedia,2026-12-28
 us-gxvyy,short,en,WMUW The Edge,,3,station-websites,en-wikipedia,2026-12-28
 us-gzz3q,brand,en,Truth Radio 940,,1,en-wikipedia,,2026-12-28
-us-h014p,brand,en,Cruisin' 98,,1,en-wikipedia,,2026-12-28
+us-h014p,brand,en,Cruisin' 98,,2,en-wikipedia,station-websites,2026-12-29
 us-h0fab,brand,en,Good News Radio,,3,station-websites,en-wikipedia,2026-12-28
-us-h5ntx,brand,en,Tupelo's Talk AM 1060 101.1 FM,,3,station-websites,en-wikipedia,2026-12-28
-us-h5ntx,short,en,Tupelo's Talk,,3,station-websites,en-wikipedia,2026-12-28
-us-hdtvx,brand,en,FM 88,,1,en-wikipedia,,2026-12-28
+us-h5ntx,brand,en,Tupelo's Talk AM 1060 101.1 FM,,1,en-wikipedia,,2026-12-28
+us-h5ntx,short,en,Tupelo's Talk,,1,en-wikipedia,,2026-12-28
+us-hdtvx,brand,en,WJSU,,3,station-names,,2026-12-29
+us-hdtvx,other,en,FM 88,,1,en-wikipedia,,2026-12-29
 us-hf4ec,brand,en,Outlaw 102.9,,1,en-wikipedia,,2026-12-28
-us-hfsjg,brand,en,WRJW 1320 AM Country,,1,radio-browser,,2026-12-28
-us-hfsjg,short,en,WRJW Country,,1,radio-browser,,2026-12-28
-us-hs6c3,brand,en,ESPN 105.9 The Zone,,1,en-wikipedia,,2026-12-28
-us-hs6c3,short,en,ESPN The Zone,,1,en-wikipedia,,2026-12-28
+us-hfsjg,brand,en,WRJW Radio,,3,station-names,,2026-12-29
+us-hfsjg,other,en,WRJW 1320 AM Country,,1,radio-browser,,2026-12-29
+us-hs6c3,brand,en,The Zone 105.9,,2,station-names,en-wikipedia,2026-12-29
+us-hs6c3,other,en,ESPN 105.9 The Zone,,1,en-wikipedia,,2026-12-29
 us-hvbz0,brand,en,95.3 Gorilla,,3,station-websites,en-wikipedia,2026-12-28
 us-hxmsk,brand,en,SuperTalk Mississippi,,3,own-websites,,2026-12-28
-us-j9aq8,brand,en,92.5 The Beat,,3,station-websites,en-wikipedia,2026-12-28
+us-j9aq8,brand,en,92.5 The Beat,,1,en-wikipedia,,2026-12-28
 us-j9v30,brand,en,97.9 The Buzz,,1,en-wikipedia,,2026-12-28
 us-jjxcy,brand,en,Rejoice 1490 AM 96.5 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-k5hcs,brand,en,91.9 WDSV,,1,en-wikipedia,,2026-12-28
 us-k6x86,brand,en,Miss 98,,3,station-websites,en-wikipedia,2026-12-28
-us-ktqvm,brand,en,K-LOVE,,3,station-websites,en-wikipedia,2026-12-28
+us-k81ca,brand,,American Family Radio,,3,station-names,,2026-12-29
+us-ktqvm,brand,en,K-LOVE,,1,en-wikipedia,,2026-12-28
 us-kybjz,brand,en,WRBE FM 106.9,,1,en-wikipedia,,2026-12-28
 us-m63tj,brand,en,105.7 The Legend,,3,station-websites,en-wikipedia,2026-12-28
 us-mban5,brand,en,Waybo Radio,,1,en-wikipedia,,2026-12-28
@@ -140,50 +157,56 @@ us-mv3w8,brand,en,Q103-1,,1,en-wikipedia,,2026-12-28
 us-mvgve,brand,en,105.9 The Monkey,,3,station-websites,en-wikipedia,2026-12-28
 us-n4dg4,brand,en,Max 99.1,,1,en-wikipedia,,2026-12-28
 us-ngkj8,brand,en,97-9 CPR Rocks,,1,en-wikipedia,,2026-12-28
-us-nj48x,brand,en,WFOI 100.5,,1,radio-browser,,2026-12-28
-us-npxzt,brand,en,99 Jams,,1,en-wikipedia,,2026-12-28
+us-nj48x,brand,en,WFOI 100.5,,2,radio-browser,station-websites,2026-12-29
+us-npxzt,brand,en,99 Jams,,2,station-names,en-wikipedia,2026-12-29
 us-nw34k,brand,en,Kicker 108,,3,station-websites,en-wikipedia,2026-12-28
 us-p5037,brand,en,Hattiesburg's Talk Station,,1,en-wikipedia,,2026-12-28
 us-pegpp,brand,en,WGNL 104.3 FM,,3,station-websites,en-wikipedia,2026-12-28
 us-pmcc1,brand,en,The Awesome AM,,3,station-websites,en-wikipedia,2026-12-28
-us-q1z2x,brand,en,K-101,,1,en-wikipedia,,2026-12-28
+us-q1z2x,brand,en,K-101,,2,en-wikipedia,station-websites,2026-12-29
+us-qc7rj,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-qj6p6,brand,en,V 105.5,,2,en-wikipedia,radio-browser,2026-12-28
-us-qsb6v,brand,en,Kudzu Classic Country 104.9,,1,en-wikipedia,,2026-12-28
+us-qsb6v,brand,en,Kudzu 104.9,,3,station-names,,2026-12-29
+us-qsb6v,other,en,Kudzu Classic Country 104.9,,1,en-wikipedia,,2026-12-29
 us-qtnkx,brand,en,Jammin' 104,,3,station-websites,en-wikipedia,2026-12-28
 us-qvrn9,brand,en,95.1 The Farm,,3,station-websites,en-wikipedia,2026-12-28
-us-qxywg,brand,en,B92 The Boss,,1,en-wikipedia,,2026-12-28
+us-qxywg,brand,en,B92.1 The Boss,,3,station-names,,2026-12-29
+us-qxywg,other,en,B92 The Boss,,1,en-wikipedia,,2026-12-29
 us-r8sng,brand,en,Smooth Soul 100.5,,3,station-websites,en-wikipedia,2026-12-28
 us-r8sng,short,en,Smooth Soul,,3,station-websites,en-wikipedia,2026-12-28
+us-raae7,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-rf2s9,brand,en,The Hawg,,1,en-wikipedia,,2026-12-28
 us-rmp7e,brand,en,94.3 W BAD FM,,1,en-wikipedia,,2026-12-28
 us-rwzsj,brand,en,Kiss 104.1,,3,station-websites,en-wikipedia,2026-12-28
+us-ryv9k,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-s4x5r,brand,en,jz 94.5,,3,station-websites,en-wikipedia,2026-12-28
-us-s6mqh,brand,en,K-Love,,3,station-websites,en-wikipedia,2026-12-28
+us-s6mqh,brand,en,K-Love,,1,en-wikipedia,,2026-12-28
 us-s6ss3,brand,en,95.3 The Rebel,,3,station-websites,en-wikipedia,2026-12-28
 us-sfr86,brand,en,The Bee 95.3 99.7 FM/1400 AM,,1,en-wikipedia,,2026-12-28
 us-sg4zh,brand,en,Radio Maria,,1,en-wikipedia,,2026-12-28
-us-t2501,brand,en,Jackie 96.9,,1,en-wikipedia,,2026-12-28
+us-sq7c9,brand,,American Family Radio,,3,station-names,,2026-12-29
+us-t2501,brand,en,Jackie 96.9,,2,en-wikipedia,station-websites,2026-12-29
 us-t8gq5,brand,en,G93,,1,en-wikipedia,,2026-12-28
 us-t9h0s,brand,en,K-Love,,1,en-wikipedia,,2026-12-28
 us-tgb3e,brand,en,Sunny 93.3,,3,station-websites,en-wikipedia,2026-12-28
-us-tjabv,brand,en,B-95,,1,en-wikipedia,,2026-12-28
+us-tjabv,brand,en,B-95,,2,en-wikipedia,station-websites,2026-12-29
 us-tmzqk,brand,en,Power 92 Jamz,,3,station-websites,en-wikipedia,2026-12-28
 us-tr0xm,brand,en,SuperTalk Mississippi,,3,own-websites,,2026-12-28
 us-tzxd6,brand,en,Merle 100.1,,3,station-websites,en-wikipedia,2026-12-28
-us-v08j9,brand,en,Air1,,3,station-websites,en-wikipedia,2026-12-28
+us-v08j9,brand,en,Air1,,1,en-wikipedia,,2026-12-28
 us-v5y34,brand,en,G103.3,,1,en-wikipedia,,2026-12-28
 us-v7g7q,brand,en,Oldies 98.3,,3,station-websites,en-wikipedia,2026-12-28
 us-v8azg,brand,en,Delta Country 105.7,,3,station-websites,en-wikipedia,2026-12-28
 us-v8azg,short,en,Delta Country,,3,station-websites,en-wikipedia,2026-12-28
 us-v8fy6,brand,en,Coast 102,,3,station-websites,en-wikipedia,2026-12-28
-us-v8j61,brand,en,97 OKK,,1,en-wikipedia,,2026-12-28
-us-vcsz5,brand,en,V101,,3,station-websites,en-wikipedia,2026-12-28
+us-v8j61,brand,en,97 OKK,,2,en-wikipedia,station-websites,2026-12-29
+us-vcsz5,brand,en,V101,,1,en-wikipedia,,2026-12-28
 us-vcwxp,brand,en,Kicks 96,,1,en-wikipedia,,2026-12-28
-us-vmge9,brand,en,KZ-94.3,,1,en-wikipedia,,2026-12-28
+us-vmge9,brand,en,KZ-94.3,,2,en-wikipedia,station-websites,2026-12-29
 us-vs5wt,brand,en,Breezy 103,,3,station-websites,en-wikipedia,2026-12-28
 us-vsbhe,brand,en,Rock 104,,2,en-wikipedia,radio-browser,2026-12-28
-us-vt6z9,brand,en,Tupelo's BIN 107.7,,3,station-websites,en-wikipedia,2026-12-28
-us-vt6z9,short,en,Tupelo's BIN,,3,station-websites,en-wikipedia,2026-12-28
+us-vt6z9,brand,en,Tupelo's BIN 107.7,,1,en-wikipedia,,2026-12-28
+us-vt6z9,short,en,Tupelo's BIN,,1,en-wikipedia,,2026-12-28
 us-w3ag8,brand,en,Praise 95.9 FM & 910 AM,,1,en-wikipedia,,2026-12-28
 us-w3ag8,short,en,Praise,,1,en-wikipedia,,2026-12-28
 us-w5fe5,brand,en,Mix 95.9,,1,en-wikipedia,,2026-12-28
@@ -192,23 +215,27 @@ us-wc922,brand,en,Rejoice AM 1190 and FM 104.3,,1,en-wikipedia,,2026-12-28
 us-wcf0w,brand,en,K-Love,,1,en-wikipedia,,2026-12-28
 us-wecjd,brand,en,The Shark,,3,station-websites,en-wikipedia,2026-12-28
 us-why2n,brand,en,South Mississippi's Talk Station 98.3,,1,en-wikipedia,,2026-12-28
-us-x06eh,brand,en,Rock 92.5,,3,station-websites,en-wikipedia,2026-12-28
+us-wnbf5,brand,,American Family Radio,,3,station-names,,2026-12-29
+us-x06eh,brand,en,Rock 92.5,,1,en-wikipedia,,2026-12-28
 us-xbeck,brand,en,News Talk 107-1,,1,en-wikipedia,,2026-12-28
 us-xe02a,brand,en,The Refuge 107.1 WLSM-FM,,1,en-wikipedia,,2026-12-28
-us-xettc,brand,en,Real 105.1,,3,station-websites,en-wikipedia,2026-12-28
-us-xg1xb,brand,en,SL100,,3,station-websites,en-wikipedia,2026-12-28
-us-xmdfp,brand,en,Hallelujah 95.7,,3,station-websites,en-wikipedia,2026-12-28
+us-xettc,brand,en,Real 105.1,,1,en-wikipedia,,2026-12-28
+us-xg1xb,brand,en,SL100,,1,en-wikipedia,,2026-12-28
+us-xmdfp,brand,en,Hallelujah 95.7,,2,en-wikipedia,radio-browser,2026-12-29
 us-xmk5e,brand,en,Mix 98.7,,3,station-websites,en-wikipedia,2026-12-28
 us-xtkz7,brand,en,Supertalk Mississippi,,1,en-wikipedia,,2026-12-28
-us-xvxt9,brand,en,WAON 100.5,,1,radio-browser,,2026-12-28
+us-xvxt9,brand,en,WAON 100.5,,2,radio-browser,station-websites,2026-12-29
+us-y1491,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-y1c2a,brand,en,B 100,,1,en-wikipedia,,2026-12-28
-us-y5jxd,brand,en,97-7,,1,en-wikipedia,,2026-12-28
-us-y7035,brand,en,Heaven 106.1,,3,station-websites,en-wikipedia,2026-12-28
+us-y5jxd,brand,en,97.7 The Beat of the Capital,,3,station-names,,2026-12-29
+us-y5jxd,other,en,97-7,,1,en-wikipedia,,2026-12-29
+us-y7035,brand,en,Heaven 106.1,,1,en-wikipedia,,2026-12-28
 us-ykjkd,brand,en,104.9 The Legend,,1,en-wikipedia,,2026-12-28
 us-yxe46,brand,en,94.9 Nash FM,,1,en-wikipedia,,2026-12-28
 us-yyxb5,brand,en,Bullseye 95.5,,3,station-websites,en-wikipedia,2026-12-28
 us-z0s7x,brand,en,Southern Miss Radio,,2,en-wikipedia,radio-browser,2026-12-28
 us-z3vk1,brand,en,WTWG 1050 am,,3,station-websites,en-wikipedia,2026-12-28
 us-zgg7y,brand,en,93.5 The Legend,,3,station-websites,en-wikipedia,2026-12-28
+us-zkdgq,brand,,American Family Radio,,3,station-names,,2026-12-29
 us-zs24c,brand,en,Q105,,1,en-wikipedia,,2026-12-28
-us-zxwfj,brand,en,K-Love,,3,station-websites,en-wikipedia,2026-12-28
+us-zxwfj,brand,en,K-Love,,1,en-wikipedia,,2026-12-28

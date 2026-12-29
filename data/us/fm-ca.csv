@@ -1,6 +1,7 @@
 station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
 us-dqyd2,,,,88100,KRTM,91840,US-CA,Banning,tx,34.04,-116.81,0.15,,,,3,us-fcc-lms,2026-12-28
-us-64t8a,,,,88100,K201BV,35499,US-CA,Benicia-Martinez,tx,38.01,-122.14,0.004,,,,3,us-fcc-lms,2026-12-28
+us-64t8a,,,,88100,K201BV,35499,US-CA,Benicia-Martinez,tx,38.01,-122.14,0.004,,,2026-12-28,3,us-fcc-lms,2026-12-28
+us-r04jh,,,,88100,K201BV,35499,US-CA,Benicia-Martinez,tx,38.01,-122.14,0.004,,,,3,us-fcc-lms,2026-12-28
 us-5g378,,,,88100,KWTF,175619,US-CA,Bodega Bay,tx,38.34,-122.98,0.1,,,,3,us-fcc-lms,2026-12-28
 us-7jrrb,,,,88100,KDUP,172273,US-CA,Cedarville,tx,41.64,-120.09,0.27,,,,3,us-fcc-lms,2026-12-28
 us-g7f21,,,,88100,K201AD,28593,US-CA,"China Lake, Etc.",tx,35.48,-117.68,0.009,,,,3,us-fcc-lms,2026-12-28
@@ -22,10 +23,10 @@ us-3d3m7,,,,88100,K201JE,20776,US-CA,Richvale,tx,39.21,-121.82,0.01,,,,3,us-fcc-
 us-3d3m7,,,,88100,K201ES,90670,US-CA,Ripley/Blythe,tx,33.62,-114.77,0.05,,,,3,us-fcc-lms,2026-12-28
 us-f7e1z,,,,88100,KEBR,20746,US-CA,Sacramento,tx,38.25,-121.50,8.4,,,,3,us-fcc-lms,2026-12-28
 us-hzkq7,,,,88100,KYML,767224,US-CA,San Diego Country Estates,tx,33.01,-116.59,0.06,,,,3,us-fcc-lms,2026-12-28
-us-d3grh,,,,88100,KSRH,58923,US-CA,San Rafael,tx,37.98,-122.53,0.005,,,,3,us-fcc-lms,2026-12-28
+us-d3grh,,,,88100,KSRH,58923,US-CA,San Rafael,tx,37.97,-122.51,0.007,,,,3,us-fcc-lms,2026-12-28
 us-z5fe6,,,,88100,KZSC,66310,US-CA,Santa Cruz,tx,37.00,-122.05,20,,,,3,us-fcc-lms,2026-12-28
 us-839z1,,,,88100,K201AJ,8353,US-CA,"South Lake Tahoe, Et",tx,38.92,-119.96,0.019,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,88100,K205EK,8422,US-CA,Susanville,tx,40.45,-120.57,0.011,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88100,K205EK,8422,US-CA,Susanville,tx,40.44,-120.64,0.099,,,,3,us-fcc-lms,2026-12-28
 us-7mgtj,,,,88100,K201FV,87063,US-CA,Truckee,tx,39.33,-120.20,0.065,,,,3,us-fcc-lms,2026-12-28
 us-cjrnh,,,,88300,KTCN,174673,US-CA,Acton,tx,34.49,-118.12,0.12,,,,3,us-fcc-lms,2026-12-28
 us-kfpz0,,,,88300,K202DM,20525,US-CA,Barstow,tx,34.97,-117.04,0.01,,,,3,us-fcc-lms,2026-12-28
@@ -40,32 +41,32 @@ us-q5y8c,,,,88300,KUCR,66318,US-CA,Riverside,tx,33.97,-117.29,0.15,,,,3,us-fcc-l
 us-r0h07,,,,88300,KSDS,58818,US-CA,San Diego,tx,32.80,-117.17,22,,,,3,us-fcc-lms,2026-12-28
 us-r04jh,,,,88300,K202CT,81204,US-CA,Santa Rosa,tx,38.51,-122.66,0.01,,,,3,us-fcc-lms,2026-12-28
 us-8ca8c,,,,88300,KCLU-FM,8220,US-CA,Thousand Oaks,tx,34.22,-118.95,3.2,,,,3,us-fcc-lms,2026-12-28
-us-wrn8f,,,,88500,KQED-FM2,789877,US-CA,Alamo,tx,37.82,-122.06,0.14,,,,3,us-fcc-lms,2026-12-28
-us-bkbjq,,,,88500,KKRN,172603,US-CA,Bella Vista,tx,40.91,-121.83,1,,,,3,us-fcc-lms,2026-12-28
+us-r04jh,,,,88500,KQED-FM2,789877,US-CA,Alamo,tx,37.82,-122.06,0.14,,,,3,us-fcc-lms,2026-12-28
+us-bkbjq,,,,88500,KKRN,172603,US-CA,Bella Vista,tx,40.91,-121.83,0.6,,,,3,us-fcc-lms,2026-12-28
 us-hny2f,,,,88500,KWTW,86741,US-CA,Bishop,tx,37.41,-118.19,0.9,,,,3,us-fcc-lms,2026-12-28
-us-eryj4,,,,88500,KERU-FM,19750,US-CA,Blythe,tx,33.61,-114.60,1,,,,3,us-fcc-lms,2026-12-28
-us-dpdft,,,,88500,K219LL,152139,US-CA,Chualar,tx,36.76,-121.50,0.01,,,,3,us-fcc-lms,2026-12-28
-us-nzqkr,,,,88500,KQED-FM4,789889,US-CA,Concord,tx,37.93,-122.12,0.075,,,,3,us-fcc-lms,2026-12-28
+us-eryj4,,,,88500,KERU-FM,19750,US-CA,Blythe,tx,33.57,-114.35,1,,,,3,us-fcc-lms,2026-12-28
+us-dpdft,,,,88500,K219LL,152139,US-CA,Chualar,tx,36.76,-121.50,0.0077,,,,3,us-fcc-lms,2026-12-28
+us-r04jh,,,,88500,KQED-FM4,789889,US-CA,Concord,tx,37.93,-122.12,0.075,,,,3,us-fcc-lms,2026-12-28
 us-bxtnt,,,,88500,KYUA,93175,US-CA,Inyokern,tx,35.48,-117.70,1,,,,3,us-fcc-lms,2026-12-28
 us-k3e8h,,,,88500,KVUH,90983,US-CA,Laytonville,tx,39.69,-123.58,1,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,88500,K215EQ,71998,US-CA,Lompoc,tx,34.73,-120.43,0.007,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88500,K215EQ,71998,US-CA,Lompoc,tx,34.73,-120.43,0.01,,,,3,us-fcc-lms,2026-12-28
 us-01370,,,,88500,KOCV,58529,US-CA,Mission Viejo,tx,33.50,-117.60,1.8,,,,3,us-fcc-lms,2026-12-28
-us-nxag9,,,,88500,KCSN,62949,US-CA,Northridge,tx,34.32,-118.55,0.37,,,,3,us-fcc-lms,2026-12-28
+us-nxag9,,,,88500,KCSN,62949,US-CA,Northridge,tx,34.32,-118.56,0.37,,,,3,us-fcc-lms,2026-12-28
 us-mb1my,,,,88500,KPSC,69394,US-CA,Palm Springs,tx,33.87,-116.44,1.6,,,,3,us-fcc-lms,2026-12-28
 us-fy2np,,,,88500,KFTT,766461,US-CA,Penn Valley,tx,39.13,-121.10,0.1,,,,3,us-fcc-lms,2026-12-28
-us-vqedg,,,,88500,KQED-FM3,789882,US-CA,Pleasanton,tx,37.74,-122.00,0.07,,,,3,us-fcc-lms,2026-12-28
-us-aq68x,,,,88500,KQED-FM5,791427,US-CA,San Francisco,tx,38.02,-121.99,0.3,,,,3,us-fcc-lms,2026-12-28
-us-r04jh,,,,88500,KQED-FM,35501,US-CA,San Francisco,tx,37.76,-122.45,58,,,,3,us-fcc-lms,2026-12-28
+us-r04jh,,,,88500,KQED-FM3,789882,US-CA,Pleasanton,tx,37.74,-122.00,0.07,,,,3,us-fcc-lms,2026-12-28
+us-r04jh,,,,88500,KQED-FM,35501,US-CA,San Francisco,tx,37.69,-122.44,110,,,,3,us-fcc-lms,2026-12-28
 us-r04jh,,,,88500,KQED-FM1,789869,US-CA,San Francisco,tx,37.88,-122.22,0.45,,,,3,us-fcc-lms,2026-12-28
+us-r04jh,,,,88500,KQED-FM5,791427,US-CA,San Francisco,tx,38.02,-121.99,0.3,,,,3,us-fcc-lms,2026-12-28
 us-f1t01,,,,88500,KARQ,52246,US-CA,San Luis Obispo,tx,35.36,-120.66,2.8,,,,3,us-fcc-lms,2026-12-28
 us-9zz9s,,,,88500,KAWF,89071,US-CA,Selma,tx,36.20,-119.57,40,,,,3,us-fcc-lms,2026-12-28
 us-kfpz0,,,,88500,KHMS,20539,US-CA,Victorville,tx,34.61,-117.29,0.2,,,,3,us-fcc-lms,2026-12-28
 us-nxag9,,,,88500,KCSN-FM1,137504,US-CA,West Los Angeles,tx,34.06,-118.42,0.8,,,,3,us-fcc-lms,2026-12-28
 us-89emv,,,,88500,KWLK,124890,US-CA,Westwood,tx,40.34,-120.87,0.27,,,,3,us-fcc-lms,2026-12-28
-us-zvp33,,,,88700,KISL,65567,US-CA,Avalon,tx,33.34,-118.33,0.2,,,,3,us-fcc-lms,2026-12-28
+us-zvp33,,,,88700,KISL,65567,US-CA,Avalon,tx,33.34,-118.32,0.2,,,,3,us-fcc-lms,2026-12-28
 us-exgqs,,,,88700,K204GG,35599,US-CA,Banning,tx,34.04,-116.97,0.014,,,,3,us-fcc-lms,2026-12-28
-us-e9pp7,,,,88700,KFHM,175096,US-CA,Big Bear City,tx,34.27,-116.86,0.007,,,,3,us-fcc-lms,2026-12-28
-us-19hq0,,,,88700,KUBO,54495,US-CA,Calexico,tx,32.96,-115.84,17,,,,3,us-fcc-lms,2026-12-28
+us-e9pp7,,,,88700,KFHM,175096,US-CA,Big Bear City,tx,34.24,-116.84,0.145,,,,3,us-fcc-lms,2026-12-28
+us-19hq0,,,,88700,KUBO,54495,US-CA,Calexico,tx,32.80,-115.50,3,,,,3,us-fcc-lms,2026-12-28
 us-3d3m7,,,,88700,K204DK,92862,US-CA,Chico,tx,39.73,-121.68,0.01,,,,3,us-fcc-lms,2026-12-28
 us-ywdw6,,,,88700,KSPC,52922,US-CA,Claremont,tx,34.14,-117.72,0.4,,,,3,us-fcc-lms,2026-12-28
 us-2fgbc,,,,88700,K204BW,16262,US-CA,"Death Valley, Etc.",tx,36.22,-117.09,0.1,,,,3,us-fcc-lms,2026-12-28
@@ -84,14 +85,15 @@ us-r4rzc,,,,88900,KTLW,37813,US-CA,Lancaster,tx,34.85,-118.16,5.8,,,,3,us-fcc-lm
 us-amwfv,,,,88900,KXLU,38938,US-CA,Los Angeles,tx,33.97,-118.42,2.9,,,,3,us-fcc-lms,2026-12-28
 us-5h90n,,,,88900,K205BN,18797,US-CA,Los Gatos,tx,37.16,-121.91,0.033,,,,3,us-fcc-lms,2026-12-28
 us-mnp60,,,,88900,KXWB,174137,US-CA,Nipomo,tx,34.84,-120.40,0.52,,,,3,us-fcc-lms,2026-12-28
-us-7f7p0,,,,88900,K205BM,18788,US-CA,Oakland,tx,37.88,-122.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6hh1b,,,,88900,K205BM,18788,US-CA,Oakland,tx,37.88,-122.23,0.25,,,,3,us-fcc-lms,2026-12-28
+us-7f7p0,,,,88900,K205BM,18788,US-CA,Oakland,tx,37.88,-122.23,0.25,,,2026-12-28,3,us-fcc-lms,2026-12-28
 us-2gwv3,,,,88900,KFPR,66567,US-CA,Redding,tx,40.60,-122.65,0.75,,,,3,us-fcc-lms,2026-12-28
 us-839z1,,,,88900,KXPR,8358,US-CA,Sacramento,tx,38.49,-121.26,50,,,,3,us-fcc-lms,2026-12-28
 us-y42b9,,,,88900,K205EP,93751,US-CA,Santa Clarita,tx,34.33,-118.60,0.01,,,,3,us-fcc-lms,2026-12-28
 us-mgj90,,,,88900,KLVM,51718,US-CA,Santa Cruz,tx,36.53,-121.62,1.25,,,,3,us-fcc-lms,2026-12-28
-us-0526b,,,,88900,KSDW,52141,US-CA,Temecula,tx,33.47,-117.14,1.4,,,,3,us-fcc-lms,2026-12-28
+us-0526b,,,,88900,KSDW,52141,US-CA,Temecula,tx,33.37,-116.94,0.27,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,88900,K212EK,76689,US-CA,Victorville,tx,34.61,-117.29,0.01,,,,3,us-fcc-lms,2026-12-28
-us-0vkd6,,,,88900,KDUV,12912,US-CA,Visalia,tx,36.33,-119.39,0.9,,,,3,us-fcc-lms,2026-12-28
+us-0vkd6,,,,88900,KDUV,12912,US-CA,Visalia,tx,36.29,-118.84,1,,,,3,us-fcc-lms,2026-12-28
 us-ybh20,,,,88900,K205DK,92058,US-CA,Yucca Valley,tx,34.08,-116.34,0.01,,,,3,us-fcc-lms,2026-12-28
 us-pcmk6,,,,89100,KCEA,41168,US-CA,Atherton,tx,37.49,-122.28,0.1,,,,3,us-fcc-lms,2026-12-28
 us-c788b,,,,89100,KPRX,72186,US-CA,Bakersfield,tx,35.49,-118.89,11,,,,3,us-fcc-lms,2026-12-28
@@ -113,12 +115,12 @@ us-rjhbk,,,,89100,K206DF,91893,US-CA,Talmage,tx,39.12,-123.23,0.01,,,,3,us-fcc-l
 us-rnybe,,,,89100,KCFH,175014,US-CA,Two Harbors,tx,33.44,-118.50,0.1,,,,3,us-fcc-lms,2026-12-28
 us-147kp,,,,89300,KPFB,51243,US-CA,Berkeley,tx,37.87,-122.27,0.46,,,,3,us-fcc-lms,2026-12-28
 us-12fnn,,,,89300,K207AN,67809,US-CA,Blythe,tx,33.58,-114.35,0.005,,,,3,us-fcc-lms,2026-12-28
-us-natw8,,,,89300,KBCZ,175847,US-CA,Boulder Creek,tx,37.13,-122.12,0.032,,,,3,us-fcc-lms,2026-12-28
+us-natw8,,,,89300,KBCZ,175847,US-CA,Boulder Creek,tx,37.12,-122.10,0.115,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,89300,K207ER,91484,US-CA,Burney,tx,40.88,-121.77,0.01,,,,3,us-fcc-lms,2026-12-28
 us-8cwq2,,,,89300,K207CR,90662,US-CA,Cedarville,tx,41.64,-120.09,0.075,,,,3,us-fcc-lms,2026-12-28
-us-3d3m7,,,,89300,K207CE,78615,US-CA,Cottonwood,tx,40.34,-121.95,0.01,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,89300,K207CE,78615,US-CA,Cottonwood,tx,40.34,-121.95,0.001,,,,3,us-fcc-lms,2026-12-28
 us-3wcdy,,,,89300,KOHL,22626,US-CA,Fremont,tx,37.54,-121.90,0.145,,,,3,us-fcc-lms,2026-12-28
-us-c79v5,,,,89300,KVPR,72188,US-CA,Fresno,tx,36.85,-119.67,0.7,,,,3,us-fcc-lms,2026-12-28
+us-c79v5,,,,89300,KVPR,72188,US-CA,Fresno,tx,37.07,-119.43,2.45,,,,3,us-fcc-lms,2026-12-28
 us-p5450,,,,89300,KPJP,92527,US-CA,Greenville,tx,40.23,-121.02,4.5,,,,3,us-fcc-lms,2026-12-28
 us-kbyyn,,,,89300,KCRI,59087,US-CA,Indio,tx,33.80,-116.22,3.2,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,89300,K207DJ,106681,US-CA,Lake Isabella,tx,35.71,-118.56,0.01,,,,3,us-fcc-lms,2026-12-28
@@ -136,8 +138,7 @@ us-nvq2a,,,,89300,KMTG,58847,US-CA,San Jose,tx,37.20,-121.86,0.3,,,,3,us-fcc-lms
 us-ps5dj,,,,89300,KLFF,38281,US-CA,San Luis Obispo,tx,35.36,-120.66,4.4,,,,3,us-fcc-lms,2026-12-28
 us-sx4vx,,,,89300,KPCC-FM1,178427,US-CA,Santa Clarita,tx,34.39,-118.33,0.003,,,,3,us-fcc-lms,2026-12-28
 us-e55pm,,,,89300,K207FA,83662,US-CA,Twentynine Palms,tx,34.15,-116.20,0.01,,,,3,us-fcc-lms,2026-12-28
-us-1etq7,,,,89300,KPCC-FM3,198689,US-CA,West Los Angeles,tx,34.04,-118.47,0.7,,,,3,us-fcc-lms,2026-12-28
-us-st3vw,,,,89300,KPCC-FM2,198690,US-CA,West Los Angeles,tx,34.04,-118.47,0.35,,,,3,us-fcc-lms,2026-12-28
+us-sx4vx,,,,89300,KPCC-FM3,198689,US-CA,West Los Angeles,tx,34.04,-118.47,0.7,,,,3,us-fcc-lms,2026-12-28
 us-wx70y,,,,89300,K207BU,63025,US-CA,Yreka,tx,41.61,-122.62,0.01,,,,3,us-fcc-lms,2026-12-28
 us-ff1bs,,,,89500,K208BS,71806,US-CA,Bishop,tx,37.41,-118.19,0.026,,,,3,us-fcc-lms,2026-12-28
 us-qf5hr,,,,89500,KBES,4938,US-CA,Ceres,tx,37.59,-120.96,0.15,,,,3,us-fcc-lms,2026-12-28
@@ -174,7 +175,7 @@ us-r6vg0,,,,89700,KIPE,176712,US-CA,Pine Hills,tx,40.63,-124.18,0.32,,,,3,us-fcc
 us-sfp42,,,,89700,K209AU,71825,US-CA,"Portola, Etc.",tx,39.77,-120.44,0.008,,,,3,us-fcc-lms,2026-12-28
 us-6eyj6,,,,89700,KSQT,53696,US-CA,Prunedale,tx,36.76,-121.50,0.45,,,,3,us-fcc-lms,2026-12-28
 us-n5qp9,,,,89700,KLXP,24706,US-CA,Randsburg,tx,35.48,-117.70,6.8,,,,3,us-fcc-lms,2026-12-28
-us-te24v,,,,89700,KSGN,35600,US-CA,Riverside,tx,34.20,-117.29,2.25,,,,3,us-fcc-lms,2026-12-28
+us-te24v,,,,89700,KSGN,35600,US-CA,Riverside,tx,34.20,-117.29,2.75,,,,3,us-fcc-lms,2026-12-28
 us-4zay0,,,,89700,KCLM,87300,US-CA,Santa Maria,tx,34.91,-120.19,2.45,,,,3,us-fcc-lms,2026-12-28
 us-qhdpd,,,,89700,KWNK-FM,768324,US-CA,Tahoma,tx,39.02,-120.12,0.1,,,,3,us-fcc-lms,2026-12-28
 us-48e9y,,,,89700,KARM,26360,US-CA,Visalia,tx,36.64,-118.94,1,,,,3,us-fcc-lms,2026-12-28
@@ -186,22 +187,22 @@ us-ksx2z,,,,89900,KJCU,87930,US-CA,Fort Bragg,tx,39.44,-123.73,0.13,,,,3,us-fcc-
 us-kqzh8,,,,89900,KHSG,172843,US-CA,Garberville,tx,40.12,-123.69,0.075,,,,3,us-fcc-lms,2026-12-28
 us-r6fv5,,,,89900,KCRH,61061,US-CA,Hayward,tx,37.64,-122.11,0.018,,,,3,us-fcc-lms,2026-12-28
 us-sfp42,,,,89900,K210BC,71805,US-CA,"Johnstonville, Etc.",tx,40.45,-120.36,0.098,,,,3,us-fcc-lms,2026-12-28
-us-3d3m7,,,,89900,K210EN,83977,US-CA,Joshua Tree,tx,34.08,-116.34,0.01,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,89900,K210EN,83977,US-CA,Joshua Tree,tx,34.15,-116.39,0.01,,,,3,us-fcc-lms,2026-12-28
 us-ffbhy,,,,89900,KEFR,20997,US-CA,Le Grand,tx,37.53,-120.03,1.8,,,,3,us-fcc-lms,2026-12-28
 us-0dxzg,,,,89900,K210CL,90642,US-CA,Lemon Grove,tx,32.70,-116.94,0.001,,,,3,us-fcc-lms,2026-12-28
 us-c6j3z,,,,89900,KDFL,766057,US-CA,Livermore,tx,37.59,-121.66,0.05,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,89900,K210EV,91412,US-CA,Pine Grove,tx,38.42,-120.59,0.01,,,,3,us-fcc-lms,2026-12-28
 us-9wm6s,,,,89900,K210EW,90332,US-CA,Rosamond,tx,34.83,-118.17,0.25,,,,3,us-fcc-lms,2026-12-28
 us-1vf69,,,,89900,K210AD,33702,US-CA,Santa Barbara,tx,34.47,-119.68,0.01,,,,3,us-fcc-lms,2026-12-28
-us-v7wkp,,,,89900,KFER,59064,US-CA,Santa Cruz,tx,37.01,-121.97,0.1,,,,3,us-fcc-lms,2026-12-28
+us-v7wkp,,,,89900,KFER,59064,US-CA,Santa Cruz,tx,37.01,-121.97,0.2,,,,3,us-fcc-lms,2026-12-28
 us-0dxzg,,,,89900,KCRW,59086,US-CA,Santa Monica,tx,34.12,-118.39,6.9,,,,3,us-fcc-lms,2026-12-28
 us-nxag9,,,,89900,K210EO,93735,US-CA,Santa Paula,tx,34.33,-119.02,0.009,,,,3,us-fcc-lms,2026-12-28
 us-x055s,,,,89900,KFRS,86669,US-CA,Soledad,tx,36.27,-121.27,0.25,,,,3,us-fcc-lms,2026-12-28
 us-nxag9,,,,89900,K210CH,90441,US-CA,Ventura,tx,34.30,-119.27,0.01,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,89900,K204DM,92613,US-CA,Yreka,tx,41.73,-122.75,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,89900,K204DM,92613,US-CA,Yreka,tx,41.73,-122.78,0.01,,,,3,us-fcc-lms,2026-12-28
 us-2acp2,,,,90100,KTQX,54494,US-CA,Bakersfield,tx,35.45,-118.59,0.57,,,,3,us-fcc-lms,2026-12-28
 us-n5fex,,,,90100,KWBP,173373,US-CA,Big Pine,tx,36.98,-118.12,0.29,,,,3,us-fcc-lms,2026-12-28
-us-p57c5,,,,90100,KSUR,768419,US-CA,Big Sur,tx,36.25,-121.80,0.001,,,,3,us-fcc-lms,2026-12-28
+us-p57c5,,,,90100,KSUR,768419,US-CA,Big Sur,tx,36.26,-121.80,0.05,,,,3,us-fcc-lms,2026-12-28
 us-pc28c,,,,90100,KZFR,24541,US-CA,Chico,tx,39.81,-121.63,6.3,,,,3,us-fcc-lms,2026-12-28
 us-7wvcq,,,,90100,KHSF,172798,US-CA,Ferndale,tx,40.50,-124.29,0.3,,,,3,us-fcc-lms,2026-12-28
 us-c53qn,,,,90100,K211DF,63459,US-CA,Foothill Farms,tx,38.67,-121.33,0.245,,,,3,us-fcc-lms,2026-12-28
@@ -213,7 +214,7 @@ us-pcqqj,,,,90100,K211EF,93412,US-CA,South Lake Tahoe,tx,38.92,-119.96,0.25,,,,3
 us-gm7av,,,,90100,KZSU,65452,US-CA,Stanford,tx,37.41,-122.18,0.5,,,,3,us-fcc-lms,2026-12-28
 us-c53qn,,,,90100,KYCC,63464,US-CA,Stockton,tx,37.96,-121.28,41,,,,3,us-fcc-lms,2026-12-28
 us-tcjd1,,,,90100,KSAK,46740,US-CA,Walnut,tx,34.04,-117.84,0.01,,,,3,us-fcc-lms,2026-12-28
-us-516s1,,,,90100,KLRD,60144,US-CA,Yucaipa,tx,34.03,-117.04,0.85,,,,3,us-fcc-lms,2026-12-28
+us-516s1,,,,90100,KLRD,60144,US-CA,Yucaipa,tx,34.06,-116.89,0.6,,,,3,us-fcc-lms,2026-12-28
 us-8cwq2,,,,90300,K212FD,93063,US-CA,Azalea,tx,41.22,-122.30,0.022,,,,3,us-fcc-lms,2026-12-28
 us-9wm6s,,,,90300,KMRO-FM3,188114,US-CA,Camarillo,tx,34.26,-118.64,0.01,,,,3,us-fcc-lms,2026-12-28
 us-9wm6s,,,,90300,KMRO,65404,US-CA,Camarillo,tx,34.41,-119.18,10.5,,,,3,us-fcc-lms,2026-12-28
@@ -226,20 +227,20 @@ us-c53qn,,,,90300,K212BJ,83192,US-CA,Dublin,tx,37.70,-121.95,0.2,,,,3,us-fcc-lms
 us-r1sy6,,,,90300,KLIE-LP,193081,US-CA,"Fountain Valley,",tx,33.64,-117.94,0.09,,,,3,us-fcc-lms,2026-12-28
 us-m8bcz,,,,90300,KFNO,20924,US-CA,Fresno,tx,37.07,-119.43,2.2,,,,3,us-fcc-lms,2026-12-28
 us-922wp,,,,90300,KLAI,85065,US-CA,Laytonville,tx,39.69,-123.58,0.5,,,,3,us-fcc-lms,2026-12-28
-us-mhq89,,,,90300,K215GA,51716,US-CA,Los Gatos,tx,37.27,-122.19,0.065,,,,3,us-fcc-lms,2026-12-28
+us-mhq89,,,,90300,K215GA,51716,US-CA,Los Gatos,tx,37.19,-122.04,0.085,,,,3,us-fcc-lms,2026-12-28
 us-gjhgn,,,,90300,KAZU,43591,US-CA,Pacific Grove,tx,36.55,-121.79,3.1,,,,3,us-fcc-lms,2026-12-28
 us-ybh20,,,,90300,K212GC,91086,US-CA,Pomona,tx,34.14,-117.72,0.01,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,90300,K212DF,91892,US-CA,Red Bluff,tx,40.26,-122.09,0.0155,,,,3,us-fcc-lms,2026-12-28
 us-h25jz,,,,90300,KDFC,69143,US-CA,San Francisco,tx,37.85,-122.50,1,,,,3,us-fcc-lms,2026-12-28
 us-v7d66,,,,90300,KCTZ,174362,US-CA,San Lucas,tx,36.17,-121.05,0.6,,,,3,us-fcc-lms,2026-12-28
 us-9wm6s,,,,90300,KMRO-FM2,85929,US-CA,Santa Barbara,tx,34.47,-119.68,1.2,,,,3,us-fcc-lms,2026-12-28
-us-yp88e,,,,90300,K212FA,90605,US-CA,Temple City,tx,34.23,-118.07,0.099,,,,3,us-fcc-lms,2026-12-28
+us-yp88e,,,,90300,K212FA,90605,US-CA,Temple City,tx,34.23,-118.07,0.01,,,,3,us-fcc-lms,2026-12-28
 us-yhmb4,,,,90500,KHSU,28111,US-CA,Arcata,tx,40.73,-123.97,8.5,,,,3,us-fcc-lms,2026-12-28
 us-vgz8d,,,,90500,KRAM,762494,US-CA,Borrego Springs,tx,33.26,-116.37,0.47,,,,3,us-fcc-lms,2026-12-28
 us-g53as,,,,90500,KIBC,7862,US-CA,Burney,tx,40.87,-121.77,3,,,,3,us-fcc-lms,2026-12-28
 us-y4gr2,,,,90500,KVHS,11903,US-CA,Concord,tx,38.03,-122.00,0.41,,,,3,us-fcc-lms,2026-12-28
 us-4ndwh,,,,90500,KLXF,43333,US-CA,Modesto,tx,37.61,-120.96,5,,,,3,us-fcc-lms,2026-12-28
-us-4j3f2,,,,90500,KWMR-FM1,792716,US-CA,Point Reyes Station,tx,38.26,-122.90,0.1,,,,3,us-fcc-lms,2026-12-28
+us-ysd8j,,,,90500,KWMR-FM1,792716,US-CA,Point Reyes Station,tx,38.26,-122.90,0.1,,,,3,us-fcc-lms,2026-12-28
 us-ysd8j,,,,90500,KWMR,89129,US-CA,Point Reyes Station,tx,38.08,-122.87,0.32,,,,3,us-fcc-lms,2026-12-28
 us-sfp42,,,,90500,K213BF,71821,US-CA,Quincy,tx,39.94,-120.93,0.074,,,,3,us-fcc-lms,2026-12-28
 us-gz6g7,,,,90500,KSJS,58845,US-CA,San Jose,tx,37.21,-121.78,1.5,,,,3,us-fcc-lms,2026-12-28
@@ -249,8 +250,8 @@ us-pcqqj,,,,90500,KKTO,8331,US-CA,Tahoe City,tx,39.31,-119.88,38,,,,3,us-fcc-lms
 us-f1qz0,,,,90500,KRXU,768720,US-CA,Willows,tx,39.29,-122.33,10,,,,3,us-fcc-lms,2026-12-28
 us-frq8v,,,,90500,KLXY,21210,US-CA,Woodlake,tx,36.29,-118.84,0.7,,,,3,us-fcc-lms,2026-12-28
 us-69d4e,,,,90500,KNLM,173947,US-CA,Yucca Valley,tx,34.15,-116.20,3.5,,,,3,us-fcc-lms,2026-12-28
-us-z2d15,,,,90700,KZCF,176739,US-CA,Atwater,tx,37.33,-120.55,1,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,90700,K214ED,91104,US-CA,Bakersfield,tx,35.44,-118.74,0.01,,,,3,us-fcc-lms,2026-12-28
+us-z2d15,,,,90700,KZCF,176739,US-CA,Atwater,tx,37.40,-120.63,0.17,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,90700,K214ED,91104,US-CA,Bakersfield,tx,35.45,-118.59,0.01,,,,3,us-fcc-lms,2026-12-28
 us-zgz57,,,,90700,KALX,68999,US-CA,Berkeley,tx,37.88,-122.25,0.5,,,,3,us-fcc-lms,2026-12-28
 us-vy99x,,,,90700,KFSR,8349,US-CA,Fresno,tx,36.81,-119.75,7.5,,,,3,us-fcc-lms,2026-12-28
 us-y42b9,,,,90700,KHRI,78377,US-CA,Hollister,tx,36.87,-121.40,0.17,,,,3,us-fcc-lms,2026-12-28
@@ -284,7 +285,7 @@ us-wykwx,,,,90900,KCFQ,766527,US-CA,Santa Nella,tx,37.14,-121.03,0.1,,,,3,us-fcc
 us-0t0ny,,,,90900,K215CQ,89938,US-CA,Santa Rosa,tx,38.44,-122.71,0.016,,,,3,us-fcc-lms,2026-12-28
 us-wtamm,,,,90900,KGZO,27153,US-CA,Shafter,tx,35.28,-119.75,1.9,,,,3,us-fcc-lms,2026-12-28
 us-spja5,,,,90900,K215AG,33703,US-CA,"Solvang, Etc.",tx,34.53,-119.96,0.01,,,,3,us-fcc-lms,2026-12-28
-us-ay61z,,,,90900,KTGP,767340,US-CA,Susanville,tx,40.45,-120.57,0.4,,,,3,us-fcc-lms,2026-12-28
+us-ay61z,,,,90900,KTGP,767340,US-CA,Susanville,tx,40.45,-120.57,0.065,,,,3,us-fcc-lms,2026-12-28
 us-bz6e3,,,,90900,K215DS,106678,US-CA,Truckee,tx,39.32,-119.94,0.006,,,,3,us-fcc-lms,2026-12-28
 us-9bs7m,,,,90900,KBDG,3051,US-CA,Turlock,tx,37.52,-120.87,0.73,,,,3,us-fcc-lms,2026-12-28
 us-x1gez,,,,91100,K216EM,88940,US-CA,Arcadia,tx,34.21,-118.06,0.099,,,,3,us-fcc-lms,2026-12-28
@@ -295,11 +296,11 @@ us-sv00y,,,,91100,K216BD,63010,US-CA,"Fort Jones, Etc.",tx,41.74,-122.78,0.295,,
 us-tx3jv,,,,91100,KMUD,55426,US-CA,Garberville,tx,40.12,-123.69,9,,,,3,us-fcc-lms,2026-12-28
 us-3qs5j,,,,91100,KEDR,766076,US-CA,Glenhaven,tx,39.04,-122.77,0.1,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,91100,K216AX,71971,US-CA,Laurel,tx,37.06,-122.12,0.01,,,,3,us-fcc-lms,2026-12-28
-us-njqbq,,,,91100,KDEZ,768411,US-CA,North Shore,tx,33.66,-115.99,0.11,,,,3,us-fcc-lms,2026-12-28
+us-njqbq,,,,91100,KDEZ,768411,US-CA,North Shore,tx,33.65,-115.99,0.115,,,,3,us-fcc-lms,2026-12-28
 us-j2qjv,,,,91100,KROV,173181,US-CA,Oroville,tx,39.50,-121.31,0.225,,,,3,us-fcc-lms,2026-12-28
-us-9pv4j,,,,91100,KKLP,175839,US-CA,Perris,tx,34.04,-116.97,2,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,91100,K216FA,93062,US-CA,Quartz Hill,tx,34.55,-118.21,0.01,,,,3,us-fcc-lms,2026-12-28
-us-vk9z7,,,,91100,KCSM,58913,US-CA,San Mateo,tx,37.54,-122.33,8.9,,,,3,us-fcc-lms,2026-12-28
+us-9pv4j,,,,91100,KKLP,175839,US-CA,Perris,tx,33.83,-116.95,0.285,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91100,K216FA,93062,US-CA,Quartz Hill,tx,34.55,-118.22,0.01,,,,3,us-fcc-lms,2026-12-28
+us-vk9z7,,,,91100,KCSM,58913,US-CA,San Mateo,tx,37.54,-122.33,11,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,91100,K216FQ,71984,US-CA,Santa Maria,tx,34.84,-120.40,0.01,,,,3,us-fcc-lms,2026-12-28
 us-k80vr,,,,91100,KRCG-FM,57946,US-CA,Santa Rosa,tx,38.74,-122.85,0.12,,,,3,us-fcc-lms,2026-12-28
 us-pd1qc,,,,91100,KDSC,69116,US-CA,Thousand Oaks,tx,34.41,-119.19,4.8,,,,3,us-fcc-lms,2026-12-28
@@ -307,7 +308,7 @@ us-41rx0,,,,91100,K216CX,8425,US-CA,Yucca Valley,tx,34.12,-116.49,0.056,,,,3,us-
 us-n3em5,,,,91300,KFRB,20902,US-CA,Bakersfield,tx,35.44,-118.74,2.8,,,,3,us-fcc-lms,2026-12-28
 us-dwapx,,,,91300,KWTH,87122,US-CA,Barstow,tx,34.64,-116.63,1.55,,,,3,us-fcc-lms,2026-12-28
 us-sv00y,,,,91300,K217AS,28555,US-CA,Big Bend & Bush Bar,tx,41.01,-121.95,0.043,,,,3,us-fcc-lms,2026-12-28
-us-h2zwt,,,,91300,KDOX,173521,US-CA,Big Pine,tx,37.41,-118.19,0.096,,,,3,us-fcc-lms,2026-12-28
+us-h2zwt,,,,91300,KDOX,173521,US-CA,Big Pine,tx,37.41,-118.19,0.66,,,,3,us-fcc-lms,2026-12-28
 us-vp8br,,,,91300,KKJD,172590,US-CA,Borrego Springs,tx,33.24,-116.38,0.19,,,,3,us-fcc-lms,2026-12-28
 us-5dn8d,,,,91300,KZBV,176698,US-CA,Carmel Valley,tx,36.43,-121.68,0.1,,,,3,us-fcc-lms,2026-12-28
 us-f2eh1,,,,91300,K217EZ,92688,US-CA,Coachella,tx,33.80,-116.22,0.019,,,,3,us-fcc-lms,2026-12-28
@@ -343,25 +344,25 @@ us-rjhbk,,,,91500,K218CP,90737,US-CA,Santa Barbara,tx,34.47,-119.68,0.01,,,,3,us
 us-51jqf,,,,91500,KUSC-FM1,164824,US-CA,Santa Clarita,tx,34.33,-118.60,0.2,,,,3,us-fcc-lms,2026-12-28
 us-h1zga,,,,91500,K218EN,156255,US-CA,Santa Rosa,tx,38.67,-122.63,0.01,,,,3,us-fcc-lms,2026-12-28
 us-taepm,,,,91500,KZYZ,41161,US-CA,Willits,tx,39.33,-123.27,1.7,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,91700,K212BD,8427,US-CA,Barstow,tx,34.97,-117.04,0.01,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,91700,K212BD,8427,US-CA,Barstow,tx,34.97,-117.04,0.006,,,,3,us-fcc-lms,2026-12-28
 us-84re7,,,,91700,K219LU,93411,US-CA,Bishop,tx,37.35,-118.29,0.01,,,,3,us-fcc-lms,2026-12-28
 us-pvpzr,,,,91700,KCHO,68938,US-CA,Chico,tx,39.96,-121.71,7.7,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,91700,K219LS,72005,US-CA,Garberville,tx,40.12,-123.69,0.01,,,,3,us-fcc-lms,2026-12-28
-us-vhcsy,,,,91700,KXSR,8328,US-CA,Groveland,tx,38.06,-120.25,3.4,,,,3,us-fcc-lms,2026-12-28
+us-vhcsy,,,,91700,KXSR,8328,US-CA,Groveland,tx,38.06,-120.25,4,,,,3,us-fcc-lms,2026-12-28
 us-3d3m7,,,,91700,K219LN,93799,US-CA,Kernville,tx,35.71,-118.56,0.01,,,,3,us-fcc-lms,2026-12-28
 us-3d3m7,,,,91700,K220IR,77019,US-CA,Lewiston,tx,40.60,-122.65,0.01,,,,3,us-fcc-lms,2026-12-28
 us-n9c27,,,,91700,KHCS,77680,US-CA,Palm Desert,tx,33.87,-116.43,0.96,,,,3,us-fcc-lms,2026-12-28
 us-9vx35,,,,91700,KNBX,51720,US-CA,San Ardo,tx,35.95,-121.00,3,,,,3,us-fcc-lms,2026-12-28
 us-apxjq,,,,91700,KALW,58830,US-CA,San Francisco,tx,37.75,-122.45,1.9,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,91700,K219ME,77025,US-CA,San Luis Obispo,tx,35.36,-120.66,0.01,,,,3,us-fcc-lms,2026-12-28
-us-9wm6s,,,,91700,K219DK,85689,US-CA,Victorville,tx,34.61,-117.29,0.025,,,,3,us-fcc-lms,2026-12-28
+us-9wm6s,,,,91700,K219DK,85689,US-CA,Victorville,tx,34.61,-117.29,0.01,,,,3,us-fcc-lms,2026-12-28
 us-1mbm7,,,,91700,KFHL,89679,US-CA,Wasco,tx,35.42,-119.23,6,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,91900,K220GJ,87499,US-CA,Borrego Springs,tx,33.26,-116.37,0.05,,,,3,us-fcc-lms,2026-12-28
 us-2gwv3,,,,91900,K220EB,66612,US-CA,Burney,tx,40.87,-121.77,0.01,,,,3,us-fcc-lms,2026-12-28
 us-kj3qj,,,,91900,KHSR,28112,US-CA,Crescent City,tx,41.76,-124.19,4.5,,,,3,us-fcc-lms,2026-12-28
 us-a2pta,,,,91900,KWUN,768687,US-CA,Grass Valley,tx,39.25,-120.96,0.53,,,,3,us-fcc-lms,2026-12-28
 us-sv00y,,,,91900,K220BZ,62960,US-CA,Happy Camp,tx,41.86,-123.35,0.085,,,,3,us-fcc-lms,2026-12-28
-us-0j8pb,,,,91900,KPAP,767348,US-CA,Joshua Tree,tx,34.14,-116.20,0.01,,,,3,us-fcc-lms,2026-12-28
+us-0j8pb,,,,91900,KPAP,767348,US-CA,Joshua Tree,tx,34.13,-116.28,0.22,,,,3,us-fcc-lms,2026-12-28
 us-s5egy,,,,91900,KHKL,106474,US-CA,Laytonville,tx,39.69,-123.58,0.1,,,,3,us-fcc-lms,2026-12-28
 us-6f36x,,,,91900,K220GR,88906,US-CA,Los Banos,tx,37.00,-120.90,0.08,,,,3,us-fcc-lms,2026-12-28
 us-3d3m7,,,,91900,K220IA,106581,US-CA,Maple Creek,tx,40.73,-123.98,0.01,,,,3,us-fcc-lms,2026-12-28
@@ -381,60 +382,60 @@ us-3cw81,,,,91900,K220FR,76219,US-CA,Thousand Oaks,tx,34.21,-118.82,0.25,,,,3,us
 us-cww5m,,,,91900,KPSV-FM,174791,US-CA,Tulare,tx,36.03,-119.54,25,,,,3,us-fcc-lms,2026-12-28
 us-fgq9s,,,,91900,KCSS,8368,US-CA,Turlock,tx,37.53,-120.86,6,,,,3,us-fcc-lms,2026-12-28
 us-7f7p0,,,,91900,K220JB,81500,US-CA,Vacaville,tx,38.41,-122.11,0.01,,,,3,us-fcc-lms,2026-12-28
-us-9eqjy,,,,92100,KQKZ,35108,US-CA,Bakersfield,tx,35.37,-119.00,3.6,,,,3,us-fcc-lms,2026-12-28
+us-9eqjy,,,,92100,KQKZ,35108,US-CA,Bakersfield,tx,35.49,-118.89,3.6,,,,3,us-fcc-lms,2026-12-28
 us-484sr,,,,92100,K221GB,121962,US-CA,Barstow,tx,34.90,-117.03,0.027,,,,3,us-fcc-lms,2026-12-28
-us-04e08,,,,92100,KRDA,39567,US-CA,Clovis,tx,36.96,-119.67,39,,,,3,us-fcc-lms,2026-12-28
+us-04e08,,,,92100,KRDA,39567,US-CA,Clovis,tx,37.13,-119.68,39,,,,3,us-fcc-lms,2026-12-28
 us-vfs99,,,,92100,KCVV-FM,762170,US-CA,Cottonwood,tx,40.42,-122.28,6,,,,3,us-fcc-lms,2026-12-28
 us-fn7nx,,,,92100,KARJ,49206,US-CA,Escondido,tx,33.11,-117.16,0.47,,,,3,us-fcc-lms,2026-12-28
 us-1d6xs,,,,92100,K221BK,43920,US-CA,Etna,tx,41.74,-122.78,0.037,,,,3,us-fcc-lms,2026-12-28
 us-khfvk,,,,92100,KKDV-FM3,36033,US-CA,Martinez,tx,38.01,-122.14,0.253,,,,3,us-fcc-lms,2026-12-28
 us-a67vd,,,,92100,K221DQ,83451,US-CA,Petaluma,tx,38.33,-122.60,0.01,,,,3,us-fcc-lms,2026-12-28
-us-2b9wp,,,,92100,KVMX-FM,36028,US-CA,Placerville,tx,38.72,-120.80,6,,,,3,us-fcc-lms,2026-12-28
+us-2b9wp,,,,92100,KVMX-FM,36028,US-CA,Placerville,tx,38.64,-120.64,6,,,,3,us-fcc-lms,2026-12-28
 us-4zay0,,,,92100,K221FV,81483,US-CA,San Luis Obispo,tx,35.26,-120.67,0.25,,,,3,us-fcc-lms,2026-12-28
 us-q5p99,,,,92100,KMEE,16771,US-CA,Thermal,tx,33.66,-115.99,1.3,,,,3,us-fcc-lms,2026-12-28
 us-khfvk,,,,92100,KKDV,36032,US-CA,Walnut Creek,tx,37.90,-122.09,3,,,,3,us-fcc-lms,2026-12-28
-us-zb2yq,,,,92300,K222DA,200709,US-CA,Cathedral City,tx,33.86,-116.50,0.099,,,,3,us-fcc-lms,2026-12-28
+us-zb2yq,,,,92300,K222DA,200709,US-CA,Cathedral City,tx,33.87,-116.44,0.099,,,,3,us-fcc-lms,2026-12-28
 us-2gwv3,,,,92300,K222BR,66602,US-CA,"Dunsmuir,Mccloud,",tx,41.22,-122.30,0.01,,,,3,us-fcc-lms,2026-12-28
 us-zsp1h,,,,92300,KRED,35530,US-CA,Eureka,tx,40.73,-123.97,25,,,,3,us-fcc-lms,2026-12-28
 us-yaby3,,,,92300,K222CO,146312,US-CA,Lagunitas,tx,38.03,-122.72,0.01,,,,3,us-fcc-lms,2026-12-28
 us-6my37,,,,92300,K222DE,202812,US-CA,Linden,tx,38.05,-121.05,0.25,,,,3,us-fcc-lms,2026-12-28
-us-6nsaq,,,,92300,KRRL,35022,US-CA,Los Angeles,tx,34.23,-118.07,40,,,,3,us-fcc-lms,2026-12-28
 us-w4fjx,,,,92300,K222BX,142714,US-CA,Modesto,tx,37.64,-121.00,0.115,,,,3,us-fcc-lms,2026-12-28
 us-pvpzr,,,,92300,K222AQ,148348,US-CA,Oroville,tx,39.46,-121.58,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6xaaw,,,,92300,KSJO-FM1,203495,US-CA,Pleasanton,tx,37.66,-121.93,0.067,,,,3,us-fcc-lms,2026-12-28
 us-6xaaw,,,,92300,KSJO,4117,US-CA,San Jose,tx,37.21,-121.78,32,,,,3,us-fcc-lms,2026-12-28
-us-6nsaq,,,,92300,KRRL-FM1,198144,US-CA,Santa Clarita,tx,34.33,-118.60,0.32,,,,3,us-fcc-lms,2026-12-28
 us-jp03j,,,,92300,KRJF-LP,196504,US-CA,Santa Rosa,tx,38.49,-122.73,0.1,,,,3,us-fcc-lms,2026-12-28
+us-6nsaq,1EA9,A0,,92300,KRRL,35022,US-CA,Los Angeles,tx,34.23,-118.07,43,,,,3,us-fcc-lms,2026-12-29
+us-6nsaq,1EA9,A0,,92300,KRRL-FM1,198144,US-CA,Santa Clarita,tx,34.33,-118.60,0.32,,,,3,us-fcc-lms,2026-12-29
 us-439hg,,,,92500,KMYX-FM,21209,US-CA,Arvin,tx,35.19,-118.71,0.62,,,,3,us-fcc-lms,2026-12-28
-us-vww3p,,,,92500,KMZR,11707,US-CA,Atwater,tx,37.29,-120.57,6,,,,3,us-fcc-lms,2026-12-28
+us-vww3p,,,,92500,KMZR,11707,US-CA,Atwater,tx,37.28,-120.63,6,,,,3,us-fcc-lms,2026-12-28
 us-m4xb4,,,,92500,KFGD-LP,193033,US-CA,Fresno,tx,36.79,-119.71,0.1,,,,3,us-fcc-lms,2026-12-28
-us-2mx1v,,,,92500,KSRW,46683,US-CA,Independence,tx,36.82,-118.14,0.08,,,,3,us-fcc-lms,2026-12-28
+us-2mx1v,,,,92500,KSRW,46683,US-CA,Independence,tx,36.98,-118.12,0.87,,,,3,us-fcc-lms,2026-12-28
 us-2mx1v,,,,92500,K223BF,141163,US-CA,Mammoth Mountain,tx,37.64,-119.02,0.01,,,,3,us-fcc-lms,2026-12-28
 us-v727q,,,,92500,KCAN-LP,124874,US-CA,Needles,tx,34.83,-114.61,0.1,,,,3,us-fcc-lms,2026-12-28
 us-n93xc,,,,92500,KOWS-LP,124420,US-CA,Occidental,tx,38.38,-122.90,0.007,,,,3,us-fcc-lms,2026-12-28
 us-90y9g,,,,92500,KKAL,64343,US-CA,Paso Robles,tx,35.36,-120.66,4.8,,,,3,us-fcc-lms,2026-12-28
-us-4rb0m,,,,92500,K223DL,155866,US-CA,Petaluma,tx,38.33,-122.60,0.01,,,,3,us-fcc-lms,2026-12-28
+us-4rb0m,,,,92500,K223DL,155866,US-CA,Petaluma,tx,38.50,-122.61,0.01,,,,3,us-fcc-lms,2026-12-28
 us-02kwq,,,,92500,KBEB,10146,US-CA,Sacramento,tx,38.71,-121.48,50,,,,3,us-fcc-lms,2026-12-28
 us-nk6db,,,,92500,K223AJ,27945,US-CA,Ukiah-Lakeport,tx,39.13,-123.08,0.01,,,,3,us-fcc-lms,2026-12-28
 us-sz6rb,,,,92500,KQLH-LP,195813,US-CA,Yucaipa,tx,34.03,-117.01,0.1,,,,3,us-fcc-lms,2026-12-28
 us-jhmrb,,,,92700,KYZA,1244,US-CA,Adelanto,tx,34.61,-117.29,0.3,,,,3,us-fcc-lms,2026-12-28
 us-qymav,,,,92700,KEXC,36029,US-CA,Alameda,tx,37.76,-122.45,0.79,,,,3,us-fcc-lms,2026-12-28
-us-059cm,,,,92700,KBQB,10813,US-CA,Chico,tx,39.75,-121.84,0.3,,,,3,us-fcc-lms,2026-12-28
+us-059cm,,,,92700,KBQB,10813,US-CA,Chico,tx,39.81,-121.63,1.5,,,,3,us-fcc-lms,2026-12-28
 us-c76ez,,,,92700,K224ER,156215,US-CA,Eureka,tx,40.73,-123.97,0.25,,,,3,us-fcc-lms,2026-12-28
 us-tvzm5,,,,92700,K224DK,139831,US-CA,Fontana,tx,34.02,-117.30,0.005,,,,3,us-fcc-lms,2026-12-28
 us-6thcc,,,,92700,KYLA,9304,US-CA,Fountain Valley,tx,33.61,-117.81,0.69,,,,3,us-fcc-lms,2026-12-28
-us-0zj1m,,,,92700,KKUU,11658,US-CA,Indio,tx,33.80,-116.22,1.15,,,,3,us-fcc-lms,2026-12-28
-us-w60ht,,,,92700,KUTM,189478,US-CA,Kerman,tx,36.36,-120.46,6,,,,3,us-fcc-lms,2026-12-28
+us-0zj1m,,,,92700,KKUU,11658,US-CA,Indio,tx,33.87,-116.23,4.2,,,,3,us-fcc-lms,2026-12-28
+us-w60ht,,,,92700,KUTM,189478,US-CA,Kerman,tx,36.36,-120.46,5.4,,,,3,us-fcc-lms,2026-12-28
 us-kyykm,,,,92700,K224EY,145229,US-CA,Los Angeles,tx,34.05,-118.26,0.25,,,,3,us-fcc-lms,2026-12-28
-us-zge26,,,,92700,KTOM-FM,40145,US-CA,Marina,tx,36.57,-121.80,1,,,,3,us-fcc-lms,2026-12-28
 us-8ds96,,,,92700,KMIO-LP,787840,US-CA,Oakhurst,tx,37.40,-119.62,0.1,,,,3,us-fcc-lms,2026-12-28
 us-4hnrc,,,,92700,K224DZ,60306,US-CA,Quincy,tx,39.94,-120.93,0.25,,,,3,us-fcc-lms,2026-12-28
 us-hxydk,,,,92700,KZIQ-FM,30158,US-CA,Ridgecrest,tx,35.62,-117.64,3,,,,3,us-fcc-lms,2026-12-28
 us-g5ng2,,,,92700,KYCT,198770,US-CA,Shasta Lake,tx,40.65,-122.52,0.285,,,,3,us-fcc-lms,2026-12-28
-us-6p584,,,,92700,KZSQ-FM,11708,US-CA,Sonora,tx,37.99,-120.41,0.39,,,,3,us-fcc-lms,2026-12-28
+us-6p584,,,,92700,KZSQ-FM,11708,US-CA,Sonora,tx,38.01,-120.36,0.38,,,,3,us-fcc-lms,2026-12-28
 us-d9nz4,,,,92700,K224FB,156407,US-CA,Stockton,tx,37.96,-121.26,0.2,,,,3,us-fcc-lms,2026-12-28
 us-kc0cg,,,,92700,KAIV,21689,US-CA,Thousand Oaks,tx,34.16,-118.90,1.4,,,,3,us-fcc-lms,2026-12-28
 us-8cwq2,,,,92700,K224AO,54042,US-CA,"Weed,Etc.",tx,41.42,-122.41,0.056,,,,3,us-fcc-lms,2026-12-28
+us-zge26,13A4,A0,,92700,KTOM-FM,40145,US-CA,Marina,tx,36.55,-121.79,6.9,,,,3,us-fcc-lms,2026-12-29
 us-kbyyn,,,,92900,K225BA,141934,US-CA,Borrego Springs,tx,33.26,-116.37,0.05,,,,3,us-fcc-lms,2026-12-28
 us-5ww64,,,,92900,KFGY,22879,US-CA,Healdsburg,tx,38.76,-122.84,2.3,,,,3,us-fcc-lms,2026-12-28
 us-f1t01,,,,92900,K225AO,144309,US-CA,Lompoc,tx,34.60,-120.49,0.01,,,,3,us-fcc-lms,2026-12-28
@@ -443,37 +444,37 @@ us-d193g,,,,92900,KXFG,63912,US-CA,Menifee,tx,33.59,-117.15,6,,,,3,us-fcc-lms,20
 us-xx1w7,,,,92900,KJEE,43589,US-CA,Montecito,tx,34.47,-119.68,0.82,,,,3,us-fcc-lms,2026-12-28
 us-xpm4e,,,,92900,K225DF,142491,US-CA,Needles,tx,35.10,-114.53,0.25,,,,3,us-fcc-lms,2026-12-28
 us-8kk1m,,,,92900,K225AU,147784,US-CA,Nevada City,tx,39.25,-120.97,0.08,,,,3,us-fcc-lms,2026-12-28
-us-35mzk,,,,92900,KOSO,35426,US-CA,Patterson,tx,37.61,-121.04,6,,,,3,us-fcc-lms,2026-12-28
 us-687y8,,,,92900,KCXU-LP,192235,US-CA,San Jose,tx,37.33,-121.89,0.1,,,,3,us-fcc-lms,2026-12-28
 us-xxp6g,,,,92900,K225BQ,141268,US-CA,Santa Margarita,tx,35.36,-120.66,0.01,,,,3,us-fcc-lms,2026-12-28
 us-fvs2n,,,,92900,K225CG,138887,US-CA,Santa Maria,tx,34.90,-120.59,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6fwrz,,,,92900,KFSO-FM,2099,US-CA,Visalia,tx,36.64,-118.94,17,,,,3,us-fcc-lms,2026-12-28
 us-y9brt,,,,92900,KYWS-LP,194136,US-CA,West Sacramento,tx,38.56,-121.54,0.03,,,,3,us-fcc-lms,2026-12-28
+us-35mzk,16DA,A0,,92900,KOSO,35426,US-CA,Patterson,tx,37.61,-121.04,6,,,,3,us-fcc-lms,2026-12-29
 us-vs8w8,,,,93100,KSLG-FM,71700,US-CA,Arcata,tx,40.73,-123.97,50,,,,3,us-fcc-lms,2026-12-28
 us-pma3k,,,,93100,KXSM,34526,US-CA,Chualar,tx,36.46,-121.30,2.5,,,,3,us-fcc-lms,2026-12-28
 us-01x1q,,,,93100,K226BT,140886,US-CA,Indio,tx,33.80,-116.22,0.036,,,,3,us-fcc-lms,2026-12-28
 us-bbhqd,,,,93100,KCBS-FM,9612,US-CA,Los Angeles,tx,34.23,-118.07,27.5,,,,3,us-fcc-lms,2026-12-28
 us-yysc5,,,,93100,K226CO,200665,US-CA,Mount Shasta,tx,41.22,-122.31,0.12,,,,3,us-fcc-lms,2026-12-28
-us-3395c,,,,93100,KFBK-FM,60300,US-CA,Pollock Pines,tx,38.57,-120.63,20.5,,,,3,us-fcc-lms,2026-12-28
+us-3395c,,,,93100,KFBK-FM,60300,US-CA,Pollock Pines,tx,38.64,-120.64,20.5,,,,3,us-fcc-lms,2026-12-28
 us-1eare,,,,93100,KRBH-LP,124306,US-CA,Red Bluff,tx,40.18,-122.25,0.1,,,,3,us-fcc-lms,2026-12-28
-us-q7sbd,,,,93100,KKXX-FM,35953,US-CA,Shafter,tx,35.35,-119.01,1,,,,3,us-fcc-lms,2026-12-28
+us-q7sbd,,,,93100,KKXX-FM,35953,US-CA,Shafter,tx,35.47,-119.03,4,,,,3,us-fcc-lms,2026-12-28
 us-s5nb3,,,,93300,KBHR,51566,US-CA,Big Bear City,tx,34.28,-116.79,1.3,,,,3,us-fcc-lms,2026-12-28
-us-r2bsd,,,,93300,KRHV,15553,US-CA,Big Pine,tx,37.16,-118.29,0.89,,,,3,us-fcc-lms,2026-12-28
+us-r2bsd,,,,93300,KRHV,15553,US-CA,Big Pine,tx,37.41,-118.19,0.89,,,,3,us-fcc-lms,2026-12-28
 us-19dc2,,,,93300,K227BN,141781,US-CA,Brawley,tx,32.98,-115.56,0.05,,,,3,us-fcc-lms,2026-12-28
 us-2h12x,,,,93300,K227CW,140280,US-CA,Calexico,tx,32.68,-115.50,0.05,,,,3,us-fcc-lms,2026-12-28
-us-ph4td,,,,93300,K227DY,66227,US-CA,Chico,tx,39.75,-121.74,0.125,,,,3,us-fcc-lms,2026-12-28
+us-589tb,,,,93300,K227DY,66227,US-CA,Chico,tx,39.75,-121.74,0.125,,,,3,us-fcc-lms,2026-12-28
+us-ph4td,,,,93300,K227DY,66227,US-CA,Chico,tx,39.75,-121.74,0.125,,,2026-12-28,3,us-fcc-lms,2026-12-28
 us-vv98d,,,,93300,KNTO,18858,US-CA,Chowchilla,tx,37.22,-120.20,2.95,,,,3,us-fcc-lms,2026-12-28
 us-qbkbe,,,,93300,KIIW-LP,195328,US-CA,Dobbins,tx,39.38,-121.22,0.1,,,,3,us-fcc-lms,2026-12-28
-us-m3bz1,,,,93300,KHTS-FM,20697,US-CA,El Cajon,tx,32.73,-117.08,50,,,,3,us-fcc-lms,2026-12-28
 us-d3pm2,,,,93300,KFZR-LP,194173,US-CA,Frazier Park,tx,34.82,-118.94,0.1,,,,3,us-fcc-lms,2026-12-28
-us-0my30,,,,93300,KCFZ-LP,193748,US-CA,Fresno,tx,36.74,-119.69,0.01,,,,3,us-fcc-lms,2026-12-28
-us-hvy20,,,,93300,KPHD-LP,195901,US-CA,Modesto,tx,37.65,-121.03,0.1,,,,3,us-fcc-lms,2026-12-28
+us-0my30,,,,93300,KCFZ-LP,193748,US-CA,Fresno,tx,36.73,-119.69,0.05,,,,3,us-fcc-lms,2026-12-28
+us-hvy20,,,,93300,KPHD-LP,195901,US-CA,Modesto,tx,37.64,-121.00,0.05,,,,3,us-fcc-lms,2026-12-28
 us-4xcwz,,,,93300,KYRR-LP,123766,US-CA,Nevada City,tx,39.32,-120.94,0.007,,,,3,us-fcc-lms,2026-12-28
 us-8b7e8,,,,93300,K227BX,155851,US-CA,Palm Springs,tx,33.87,-116.44,0.01,,,,3,us-fcc-lms,2026-12-28
 us-prhsq,,,,93300,KRZZ-FM1,1083,US-CA,"Pleasanton, Etc.",tx,37.88,-121.92,0.19,,,,3,us-fcc-lms,2026-12-28
 us-930wz,,,,93300,K227AE,40830,US-CA,Redding,tx,40.65,-122.53,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6jpp7,,,,93300,KZHP-LP,194417,US-CA,Sacramento,tx,38.60,-121.49,0.049,,,,3,us-fcc-lms,2026-12-28
-us-prhsq,,,,93300,KRZZ,1092,US-CA,San Francisco,tx,37.72,-122.12,16,,,,3,us-fcc-lms,2026-12-28
+us-prhsq,,,,93300,KRZZ,1092,US-CA,San Francisco,tx,37.69,-122.44,6,,,,3,us-fcc-lms,2026-12-28
 us-wvfjf,,,,93300,KZOZ,36025,US-CA,San Luis Obispo,tx,35.36,-120.66,23,,,,3,us-fcc-lms,2026-12-28
 us-056wr,,,,93300,K227BI,139642,US-CA,Santa Barbara,tx,34.47,-119.68,0.25,,,,3,us-fcc-lms,2026-12-28
 us-4hnrc,,,,93300,KJDX,50306,US-CA,Susanville,tx,40.45,-120.57,100,,,,3,us-fcc-lms,2026-12-28
@@ -481,15 +482,16 @@ us-f66kw,,,,93300,K227AW,144147,US-CA,Truckee,tx,39.24,-120.14,0.0063,,,,3,us-fc
 us-s1bp1,,,,93300,KOXZ-LP,197322,US-CA,Ventura,tx,34.30,-119.27,0.002,,,,3,us-fcc-lms,2026-12-28
 us-frqct,,,,93300,KYLO-LP,124758,US-CA,Woodland,tx,38.67,-121.79,0.1,,,,3,us-fcc-lms,2026-12-28
 us-wdvyf,,,,93300,KETQ-LP,194914,US-CA,Yuba City,tx,39.14,-121.59,0.088,,,,3,us-fcc-lms,2026-12-28
+us-m3bz1,147C,A0,,93300,KHTS-FM,20697,US-CA,El Cajon,tx,32.73,-117.08,50,,,,3,us-fcc-lms,2026-12-29
 us-wqceq,,,,93500,K228FU,201401,US-CA,Barstow,tx,34.91,-117.03,0.018,,,,3,us-fcc-lms,2026-12-28
 us-ybh20,,,,93500,K228CO,28845,US-CA,Barstow,tx,34.61,-117.29,0.006,,,,3,us-fcc-lms,2026-12-28
 us-0enxx,,,,93500,K228GB,146385,US-CA,Lake Isabella,tx,35.71,-118.56,0.078,,,,3,us-fcc-lms,2026-12-28
 us-tr3wk,,,,93500,K228FD,147459,US-CA,Monterey,tx,36.51,-121.72,0.13,,,,3,us-fcc-lms,2026-12-28
-us-rp7e8,,,,93500,KDEY-FM,10099,US-CA,Ontario,tx,34.18,-117.58,5,,,,3,us-fcc-lms,2026-12-28
-us-8nwme,,,,93500,KDAY,10100,US-CA,Redondo Beach,tx,33.80,-118.37,0.27,,,,3,us-fcc-lms,2026-12-28
+us-rp7e8,,,,93500,KDEY-FM,10099,US-CA,Ontario,tx,34.18,-117.57,5,,,,3,us-fcc-lms,2026-12-28
+us-8nwme,,,,93500,KDAY,10100,US-CA,Redondo Beach,tx,34.01,-118.36,4.2,,,,3,us-fcc-lms,2026-12-28
 us-62gtb,,,,93500,KQAV,70879,US-CA,Rosamond,tx,34.87,-118.27,3,,,,3,us-fcc-lms,2026-12-28
 us-2xmgs,,,,93500,KWDC-LP,193193,US-CA,Stockton,tx,38.00,-121.32,0.1,,,,3,us-fcc-lms,2026-12-28
-us-9s199,,,,93500,KKBN,11977,US-CA,Twain Harte,tx,38.06,-120.25,0.4,,,,3,us-fcc-lms,2026-12-28
+us-9s199,,,,93500,KKBN,11977,US-CA,Twain Harte,tx,38.01,-120.36,0.4,,,,3,us-fcc-lms,2026-12-28
 us-c53qn,,,,93500,K228DM,63458,US-CA,Vacaville,tx,38.34,-122.00,0.01,,,,3,us-fcc-lms,2026-12-28
 us-gfzte,,,,93500,KMKX,65699,US-CA,Willits,tx,39.52,-123.09,0.89,,,,3,us-fcc-lms,2026-12-28
 us-stj4q,,,,93700,K229CD,139797,US-CA,Bakersfield,tx,35.49,-118.89,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -504,71 +506,71 @@ us-2pswk,,,,93700,K229BO,86285,US-CA,"Rancho Bernardo, Etc",tx,33.01,-116.97,0.0
 us-ht3b6,,,,93700,K229CA,141377,US-CA,Redding,tx,40.65,-122.53,0.099,,,,3,us-fcc-lms,2026-12-28
 us-snnwq,,,,93700,KZRT,190406,US-CA,Ridgecrest,tx,35.62,-117.67,1.7,,,,3,us-fcc-lms,2026-12-28
 us-vdyjc,,,,93700,KJZY-FM1,88782,US-CA,Rohnert Park,tx,38.39,-122.68,1.2,,,,3,us-fcc-lms,2026-12-28
-us-az33y,,,,93700,KYRV,11273,US-CA,Roseville,tx,38.72,-121.24,19,,,,3,us-fcc-lms,2026-12-28
 us-fw52d,,,,93700,KCZP-LP,193134,US-CA,San Diego,tx,32.72,-117.16,0.05,,,,3,us-fcc-lms,2026-12-28
 us-4bkkz,,,,93700,K229DD,144139,US-CA,San Francisco,tx,37.76,-122.45,0.099,,,,3,us-fcc-lms,2026-12-28
 us-35ewh,,,,93700,KDB,51169,US-CA,Santa Barbara,tx,34.47,-119.68,12.5,,,,3,us-fcc-lms,2026-12-28
-us-vdyjc,,,,93700,KJZY,31444,US-CA,Sebastopol,tx,38.42,-122.68,0.06,,,,3,us-fcc-lms,2026-12-28
+us-vdyjc,,,,93700,KJZY,31444,US-CA,Sebastopol,tx,38.42,-122.68,6,,,,3,us-fcc-lms,2026-12-28
 us-bpwpp,,,,93700,K229CN,141249,US-CA,Tassajara,tx,37.82,-121.78,0.01,,,,3,us-fcc-lms,2026-12-28
+us-az33y,112F,A0,,93700,KYRV,11273,US-CA,Roseville,tx,38.74,-121.21,25,,,,3,us-fcc-lms,2026-12-29
 us-j1tms,,,,93900,KCTM-LP,788726,US-CA,Arbuckle,tx,39.02,-122.06,0.1,,,,3,us-fcc-lms,2026-12-28
 us-12fnn,,,,93900,K230AO,151246,US-CA,Barstow,tx,34.97,-117.04,0.01,,,,3,us-fcc-lms,2026-12-28
 us-4zya3,,,,93900,KPAY-FM,51637,US-CA,Chico,tx,39.95,-121.72,2,,,,3,us-fcc-lms,2026-12-28
-us-m9km7,,,,93900,KEXA,67104,US-CA,King City,tx,36.22,-121.18,5.4,,,,3,us-fcc-lms,2026-12-28
-us-93jdt,,,,93900,KLLI,59987,US-CA,Los Angeles,tx,34.16,-118.20,18.5,,,,3,us-fcc-lms,2026-12-28
+us-m9km7,,,,93900,KEXA,67104,US-CA,King City,tx,36.38,-121.22,5.4,,,,3,us-fcc-lms,2026-12-28
+us-93jdt,,,,93900,KLLI,59987,US-CA,Los Angeles,tx,34.23,-118.07,18.5,,,,3,us-fcc-lms,2026-12-28
 us-7dvz5,,,,93900,KBBU,43335,US-CA,Modesto,tx,37.65,-121.02,4,,,,3,us-fcc-lms,2026-12-28
 us-93jdt,,,,93900,KLLI-FM1,170041,US-CA,Santa Clarita,tx,34.43,-118.53,0.25,,,,3,us-fcc-lms,2026-12-28
 us-t4smz,,,,93900,KRLT,55494,US-CA,South Lake Tahoe,tx,38.96,-119.94,3,,,,3,us-fcc-lms,2026-12-28
 us-gg0x1,,,,93900,K230CA,83228,US-CA,Woodland,tx,38.66,-122.19,0.01,,,,3,us-fcc-lms,2026-12-28
-us-mv8jy,,,,94100,KISV,18060,US-CA,Bakersfield,tx,35.35,-119.01,1,,,,3,us-fcc-lms,2026-12-28
-us-mhq89,,,,94100,KPFA,51246,US-CA,Berkeley,tx,37.87,-122.22,36,,,,3,us-fcc-lms,2026-12-28
+us-mv8jy,,,,94100,KISV,18060,US-CA,Bakersfield,tx,35.44,-118.74,4.5,,,,3,us-fcc-lms,2026-12-28
+us-mhq89,,,,94100,KPFA,51246,US-CA,Berkeley,tx,37.87,-122.22,59,,,,3,us-fcc-lms,2026-12-28
 us-k1k87,,,,94100,KSVB-LP,193717,US-CA,Big Bear City,tx,34.25,-116.86,0.1,,,,3,us-fcc-lms,2026-12-28
 us-vs3a4,,,,94100,KFXM-LP,779603,US-CA,Cherry Valley,tx,33.98,-116.96,0.1,,,,3,us-fcc-lms,2026-12-28
 us-0shxz,,,,94100,K231AK,17403,US-CA,Fort Bragg,tx,39.48,-123.76,0.0095,,,,3,us-fcc-lms,2026-12-28
-us-e3r32,,,,94100,KNCO-FM,48339,US-CA,Grass Valley,tx,39.25,-120.97,2.35,,,,3,us-fcc-lms,2026-12-28
+us-e3r32,,,,94100,KNCO-FM,48339,US-CA,Grass Valley,tx,39.23,-121.06,2.35,,,,3,us-fcc-lms,2026-12-28
 us-6z9nj,,,,94100,KLGE,82688,US-CA,Hydesville,tx,40.50,-124.29,4.5,,,,3,us-fcc-lms,2026-12-28
 us-06k0g,,,,94100,K231DC,201010,US-CA,Lemoore,tx,36.31,-119.73,0.11,,,,3,us-fcc-lms,2026-12-28
 us-efx12,,,,94100,KBKY,78433,US-CA,Merced,tx,37.47,-120.24,6,,,,3,us-fcc-lms,2026-12-28
 us-mhq89,,,,94100,KPFA-FM3,164571,US-CA,Oakley,tx,37.89,-121.90,0.045,,,,3,us-fcc-lms,2026-12-28
 us-mpkep,,,,94100,KLMM,46401,US-CA,Oceano,tx,34.90,-120.59,0.34,,,,3,us-fcc-lms,2026-12-28
 us-8atdv,,,,94100,KIND-LP,194972,US-CA,Oxnard,tx,34.24,-119.20,0.1,,,,3,us-fcc-lms,2026-12-28
-us-0tq0w,,,,94100,KMYI,58821,US-CA,San Diego,tx,32.73,-117.08,20,,,,3,us-fcc-lms,2026-12-28
 us-bqr7f,,,,94100,K231CR,158544,US-CA,Santa Barbara,tx,34.47,-119.68,0.25,,,,3,us-fcc-lms,2026-12-28
 us-bqtb4,,,,94100,K231AI,7095,US-CA,Willits,tx,39.33,-123.28,0.01,,,,3,us-fcc-lms,2026-12-28
-us-g5z58,,,,94300,KDUC,21495,US-CA,Barstow,tx,34.97,-117.04,3,,,,3,us-fcc-lms,2026-12-28
+us-0tq0w,1228,A0,,94100,KMYI,58821,US-CA,San Diego,tx,32.84,-117.25,77,,,,3,us-fcc-lms,2026-12-29
+us-g5z58,,,,94300,KDUC,21495,US-CA,Barstow,tx,34.97,-117.04,4.6,,,,3,us-fcc-lms,2026-12-28
 us-2fgbc,,,,94300,K232AM,28564,US-CA,"China Lake, Etc.",tx,35.48,-117.68,0.009,,,,3,us-fcc-lms,2026-12-28
 us-fm7cf,,,,94300,KCRE-FM,52106,US-CA,Crescent City,tx,41.76,-124.19,25,,,,3,us-fcc-lms,2026-12-28
 us-6vb0v,,,,94300,K232CX,14059,US-CA,Desert Hot Springs,tx,33.87,-116.43,0.099,,,,3,us-fcc-lms,2026-12-28
 us-r1x7x,,,,94300,KEBN,50513,US-CA,Garden Grove,tx,33.78,-117.89,6,,,,3,us-fcc-lms,2026-12-28
-us-tmpbv,,,,94300,KGRB,24464,US-CA,Jackson,tx,38.41,-120.68,0.8,,,,3,us-fcc-lms,2026-12-28
-us-ahq0s,,,,94300,KOKO-FM,3970,US-CA,Kerman,tx,36.36,-120.46,6,,,,3,us-fcc-lms,2026-12-28
+us-tmpbv,,,,94300,KGRB,24464,US-CA,Jackson,tx,38.40,-120.66,4.3,,,,3,us-fcc-lms,2026-12-28
+us-ahq0s,,,,94300,KOKO-FM,3970,US-CA,Kerman,tx,36.74,-120.09,6,,,,3,us-fcc-lms,2026-12-28
 us-sp3x2,,,,94300,KRBN,170993,US-CA,Manton,tx,40.49,-121.90,2.1,,,,3,us-fcc-lms,2026-12-28
 us-mhq89,,,,94300,K232FZ,142901,US-CA,Monterey,tx,36.59,-121.92,0.01,,,,3,us-fcc-lms,2026-12-28
 us-dwea3,,,,94300,KHSH-LP,195609,US-CA,Redlands,tx,34.04,-117.10,0.1,,,,3,us-fcc-lms,2026-12-28
 us-k9zh9,,,,94300,KJVA-LP,124517,US-CA,San Bernardino,tx,34.16,-117.32,0.1,,,,3,us-fcc-lms,2026-12-28
-us-0ktpp,,,,94300,KBUA,10097,US-CA,San Fernando,tx,34.28,-118.47,3,,,,3,us-fcc-lms,2026-12-28
+us-0ktpp,,,,94300,KBUA,10097,US-CA,San Fernando,tx,34.28,-118.47,6,,,,3,us-fcc-lms,2026-12-28
 us-0ktpp,,,,94300,KBUA-FM1,10098,US-CA,Valencia & Newhall,tx,34.33,-118.58,0.046,,,,3,us-fcc-lms,2026-12-28
 us-x7cmv,,,,94300,KAZB,762546,US-CA,Wilkerson,tx,37.27,-118.38,0.3,,,,3,us-fcc-lms,2026-12-28
 us-8cwq2,,,,94300,K232BH,74440,US-CA,Yreka,tx,41.75,-122.70,0.071,,,,3,us-fcc-lms,2026-12-28
 us-kam4e,,,,94500,KCNO,33732,US-CA,Alturas,tx,41.56,-120.42,100,,,,3,us-fcc-lms,2026-12-28
 us-n75qc,,,,94500,KBFE-LP,192328,US-CA,Bakersfield,tx,35.38,-119.05,0.091,,,,3,us-fcc-lms,2026-12-28
 us-rnz23,,,,94500,KVBB-LP,193597,US-CA,Big Bear Lake,tx,34.25,-116.88,0.099,,,,3,us-fcc-lms,2026-12-28
-us-gz4md,,,,94500,KSEH,6666,US-CA,Brawley,tx,32.81,-115.54,50,,,,3,us-fcc-lms,2026-12-28
+us-gz4md,,,,94500,KSEH,6666,US-CA,Brawley,tx,32.91,-115.53,50,,,,3,us-fcc-lms,2026-12-28
 us-2qwzn,,,,94500,KWQA-LP,195770,US-CA,Chico,tx,39.72,-121.84,0.1,,,,3,us-fcc-lms,2026-12-28
 us-8ka9f,,,,94500,KAWJ,164118,US-CA,Coarsegold,tx,37.42,-119.75,0.48,,,,3,us-fcc-lms,2026-12-28
 us-bhk66,,,,94500,K233AV,146102,US-CA,El Paso De Robles,tx,35.65,-120.74,0.01,,,,3,us-fcc-lms,2026-12-28
-us-qbqy1,,,,94500,KSPE,61058,US-CA,Ellwood,tx,34.43,-119.89,0.88,,,,3,us-fcc-lms,2026-12-28
+us-qbqy1,,,,94500,KSPE,61058,US-CA,Ellwood,tx,34.53,-119.96,0.88,,,,3,us-fcc-lms,2026-12-28
 us-jg77t,,,,94500,K233AW,138001,US-CA,Fortuna,tx,40.50,-124.29,0.25,,,,3,us-fcc-lms,2026-12-28
 us-2abzx,,,,94500,KJNV,35401,US-CA,Gilroy,tx,37.21,-121.78,44,,,,3,us-fcc-lms,2026-12-28
-us-pzr0r,,,,94500,KGEN-FM,25970,US-CA,Hanford,tx,36.28,-119.60,3.3,,,,3,us-fcc-lms,2026-12-28
+us-pzr0r,,,,94500,KGEN-FM,25970,US-CA,Hanford,tx,36.20,-119.57,3.3,,,,3,us-fcc-lms,2026-12-28
 us-gm98g,,,,94500,K233CM,152120,US-CA,Petaluma,tx,38.34,-122.54,0.057,,,,3,us-fcc-lms,2026-12-28
-us-f0ffa,,,,94500,KMYT,2910,US-CA,Temecula,tx,33.48,-117.18,0.54,,,,3,us-fcc-lms,2026-12-28
 us-0shxz,,,,94500,KWNE,7087,US-CA,Ukiah,tx,39.13,-123.08,2.2,,,,3,us-fcc-lms,2026-12-28
+us-f0ffa,1233,A0,,94500,KMYT,2910,US-CA,Temecula,tx,33.48,-117.18,0.54,,,,3,us-fcc-lms,2026-12-29
 us-14sj4,,,,94700,KEWB,54487,US-CA,Anderson,tx,40.65,-122.53,4.2,,,,3,us-fcc-lms,2026-12-28
 us-pfznt,,,,94700,KHHA-LP,784448,US-CA,Arcata,tx,40.87,-124.09,0.1,,,,3,us-fcc-lms,2026-12-28
 us-gn4ga,,,,94700,KFLG-FM,55495,US-CA,Big River,tx,34.55,-114.19,19.5,,,,3,us-fcc-lms,2026-12-28
 us-h85y2,,,,94700,K234CR,28582,US-CA,"China Lake, Etc.",tx,35.48,-117.68,0.009,,,,3,us-fcc-lms,2026-12-28
 us-z62ej,,,,94700,KKDO,6810,US-CA,Fair Oaks,tx,38.67,-121.33,25,,,,3,us-fcc-lms,2026-12-28
-us-azf4b,,,,94700,KTWV,25437,US-CA,Los Angeles,tx,34.23,-118.07,48,,,,3,us-fcc-lms,2026-12-28
+us-azf4b,,,,94700,KTWV,25437,US-CA,Los Angeles,tx,34.22,-118.06,58,,,,3,us-fcc-lms,2026-12-28
 us-24av8,,,,94700,K234CV,71833,US-CA,Modesto,tx,37.80,-120.88,0.25,,,,3,us-fcc-lms,2026-12-28
 us-z02m1,,,,94700,K234DH,203190,US-CA,Monterey,tx,36.55,-121.79,0.25,,,,3,us-fcc-lms,2026-12-28
 us-b065b,,,,94700,K234DD,202109,US-CA,Santa Rosa,tx,38.51,-122.66,0.032,,,,3,us-fcc-lms,2026-12-28
@@ -576,13 +578,13 @@ us-rjhbk,,,,94700,K234AL,151436,US-CA,Sonora,tx,37.98,-120.40,0.009,,,,3,us-fcc-
 us-k9p6q,,,,94700,KLOB,40518,US-CA,Thousand Palms,tx,33.87,-116.43,1.15,,,,3,us-fcc-lms,2026-12-28
 us-1w7p7,,,,94900,KHDR,89128,US-CA,Baker,tx,35.44,-115.92,1.45,,,,3,us-fcc-lms,2026-12-28
 us-7thkd,,,,94900,K235BX,142606,US-CA,Calexico,tx,32.68,-115.43,0.027,,,,3,us-fcc-lms,2026-12-28
-us-10e90,,,,94900,KXTT,164119,US-CA,Maricopa,tx,35.08,-119.43,6,,,,3,us-fcc-lms,2026-12-28
-us-58bve,,,,94900,KYLD-FM1,59990,US-CA,Pleasanton,tx,37.88,-121.92,0.186,,,,3,us-fcc-lms,2026-12-28
-us-vhehw,,,,94900,KBZT,58816,US-CA,San Diego,tx,32.84,-117.25,22.5,,,,3,us-fcc-lms,2026-12-28
-us-58bve,,,,94900,KYLD,59989,US-CA,San Francisco,tx,37.69,-122.44,30,,,,3,us-fcc-lms,2026-12-28
-us-f8q25,,,,94900,KPYG-FM1,164769,US-CA,San Luis Obispo,tx,35.36,-120.66,1,,,,3,us-fcc-lms,2026-12-28
-us-m388n,,,,94900,KPYG,9851,US-CA,Santa Margarita,tx,35.51,-120.62,5,,,,3,us-fcc-lms,2026-12-28
+us-10e90,,,,94900,KXTT,164119,US-CA,Maricopa,tx,35.09,-119.46,6,,,,3,us-fcc-lms,2026-12-28
+us-vhehw,,,,94900,KBZT,58816,US-CA,San Diego,tx,32.84,-117.25,26.5,,,,3,us-fcc-lms,2026-12-28
+us-m388n,,,,94900,KPYG-FM1,164769,US-CA,San Luis Obispo,tx,35.36,-120.66,1,,,,3,us-fcc-lms,2026-12-28
+us-m388n,,,,94900,KPYG,9851,US-CA,Santa Margarita,tx,35.52,-121.06,25,,,,3,us-fcc-lms,2026-12-28
 us-9dz53,,,,94900,KBOS-FM,9748,US-CA,Tulare,tx,36.64,-118.94,17.5,,,,3,us-fcc-lms,2026-12-28
+us-58bve,1581,A0,,94900,KYLD-FM1,59990,US-CA,Pleasanton,tx,37.88,-121.92,0.186,,,,3,us-fcc-lms,2026-12-29
+us-58bve,1581,A0,,94900,KYLD,59989,US-CA,San Francisco,tx,37.69,-122.44,30,,,,3,us-fcc-lms,2026-12-29
 us-fc2hk,,,,95100,K236BQ,84777,US-CA,Carmichael,tx,38.67,-121.33,0.25,,,,3,us-fcc-lms,2026-12-28
 us-j7s24,,,,95100,KMXI,40843,US-CA,Chico,tx,39.95,-121.72,8.7,,,,3,us-fcc-lms,2026-12-28
 us-y0yav,,,,95100,KWXZ-LP,195561,US-CA,Coachella,tx,33.68,-116.18,0.05,,,,3,us-fcc-lms,2026-12-28
@@ -595,10 +597,10 @@ us-spja5,,,,95100,K236AF,83032,US-CA,Lompoc,tx,34.60,-120.49,0.01,,,,3,us-fcc-lm
 us-zdds3,,,,95100,KMDR,170994,US-CA,Mckinleyville,tx,40.83,-124.00,2.3,,,,3,us-fcc-lms,2026-12-28
 us-hdsdk,,,,95100,KHOP,52528,US-CA,Oakdale,tx,37.79,-120.52,29.5,,,,3,us-fcc-lms,2026-12-28
 us-8pbhp,,,,95100,KFRG,1241,US-CA,San Bernardino,tx,34.20,-117.29,50,,,,3,us-fcc-lms,2026-12-28
-us-x6ppw,,,,95100,KBBY-FM,7745,US-CA,Ventura,tx,34.24,-119.20,12.5,,,,3,us-fcc-lms,2026-12-28
+us-x6ppw,,,,95100,KBBY-FM,7745,US-CA,Ventura,tx,34.11,-119.06,12.5,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,95300,K237GK,56806,US-CA,Dorris,tx,41.63,-122.23,0.01,,,,3,us-fcc-lms,2026-12-28
 us-92eby,,,,95300,KYFC-LP,124429,US-CA,El Centro,tx,32.79,-115.54,0.05,,,,3,us-fcc-lms,2026-12-28
-us-fedp1,,,,95300,KOZT,8326,US-CA,Fort Bragg,tx,39.76,-123.81,35,,,,3,us-fcc-lms,2026-12-28
+us-fedp1,,,,95300,KOZT,8326,US-CA,Fort Bragg,tx,39.41,-123.74,35,,,,3,us-fcc-lms,2026-12-28
 us-kfpz0,,,,95300,K237CG,28567,US-CA,Inyokern,tx,35.48,-117.70,0.007,,,,3,us-fcc-lms,2026-12-28
 us-d1rva,,,,95300,KBHH,82085,US-CA,Kerman,tx,36.36,-120.46,6,,,,3,us-fcc-lms,2026-12-28
 us-05c86,,,,95300,KJLV,35569,US-CA,Los Gatos,tx,37.20,-121.95,0.87,,,,3,us-fcc-lms,2026-12-28
@@ -606,7 +608,7 @@ us-88zsb,,,,95300,KLLY,7709,US-CA,Oildale,tx,35.46,-119.02,12.5,,,,3,us-fcc-lms,
 us-v7xsk,,,,95300,KXTZ,30108,US-CA,Pismo Beach,tx,35.16,-120.64,4.2,,,,3,us-fcc-lms,2026-12-28
 us-8zgj0,,,,95300,K237GZ,201186,US-CA,San Francisco,tx,37.69,-122.44,0.04,,,,3,us-fcc-lms,2026-12-28
 us-338kf,,,,95300,K237DA,139742,US-CA,Tom's Place,tx,37.57,-118.68,0.01,,,,3,us-fcc-lms,2026-12-28
-us-akb8h,,,,95300,KUIC,54261,US-CA,Vacaville,tx,38.46,-121.97,0.435,,,,3,us-fcc-lms,2026-12-28
+us-akb8h,,,,95300,KUIC,54261,US-CA,Vacaville,tx,38.39,-122.10,0.49,,,,3,us-fcc-lms,2026-12-28
 us-akb8h,,,,95300,KUIC-FM2,54262,US-CA,Vallejo,tx,38.10,-122.27,0.05,,,,3,us-fcc-lms,2026-12-28
 us-j6z9f,,,,95500,KKHK,29337,US-CA,Carmel,tx,36.55,-121.79,1.7,,,,3,us-fcc-lms,2026-12-28
 us-24ntf,,,,95500,K238AE,81208,US-CA,Clearlake,tx,39.05,-122.77,0.16,,,,3,us-fcc-lms,2026-12-28
@@ -620,7 +622,6 @@ us-98w05,,,,95500,KCBP,184977,US-CA,Westley,tx,37.45,-121.19,6,,,,3,us-fcc-lms,2
 us-qenx7,,,,95500,K238AV,139605,US-CA,Yuba City,tx,39.21,-121.82,0.126,,,,3,us-fcc-lms,2026-12-28
 us-5eefp,,,,95700,KVPM,198792,US-CA,Arvin,tx,35.01,-119.01,1.45,,,,3,us-fcc-lms,2026-12-28
 us-sr207,,,,95700,K239CE,140884,US-CA,Borrego Springs,tx,33.24,-116.38,0.004,,,,3,us-fcc-lms,2026-12-28
-us-kkq61,,,,95700,KSSX,67664,US-CA,Carlsbad,tx,32.73,-117.08,5,,,,3,us-fcc-lms,2026-12-28
 us-6c42d,,,,95700,KZSX-LP,780585,US-CA,Cherry Valley,tx,33.98,-116.96,0.1,,,,3,us-fcc-lms,2026-12-28
 us-p34bf,,,,95700,KDRT-LP,123794,US-CA,Davis,tx,38.55,-121.73,0.099,,,,3,us-fcc-lms,2026-12-28
 us-t0c90,,,,95700,KCJP-LP,192960,US-CA,El Centro,tx,32.79,-115.55,0.025,,,,3,us-fcc-lms,2026-12-28
@@ -628,23 +629,25 @@ us-qbbj1,,,,95700,K239CK,147797,US-CA,Elk Grove,tx,38.45,-121.35,0.25,,,,3,us-fc
 us-2xbec,,,,95700,KJFX,65773,US-CA,Fresno,tx,36.95,-119.49,17.5,,,,3,us-fcc-lms,2026-12-28
 us-jh70a,,,,95700,KPAT,54755,US-CA,Orcutt,tx,34.74,-120.45,3.3,,,,3,us-fcc-lms,2026-12-28
 us-6rwee,,,,95700,KALF,40919,US-CA,Red Bluff,tx,39.92,-122.67,7,,,,3,us-fcc-lms,2026-12-28
-us-661bp,,,,95700,KUGA-LP,195421,US-CA,Sacramento,tx,38.56,-121.45,0.05,,,,3,us-fcc-lms,2026-12-28
-us-ar7ff,,,,95700,KGMZ-FM3,792359,US-CA,San Francisco,tx,37.40,-121.98,1.75,,,,3,us-fcc-lms,2026-12-28
-us-dmtf3,,,,95700,KGMZ-FM4,792360,US-CA,San Francisco,tx,37.35,-121.90,0.1,,,,3,us-fcc-lms,2026-12-28
+us-661bp,,,,95700,KUGA-LP,195421,US-CA,Sacramento,tx,38.57,-121.46,0.05,,,,3,us-fcc-lms,2026-12-28
 us-wjvnt,,,,95700,KGMZ-FM,25446,US-CA,San Francisco,tx,37.69,-122.44,6.9,,,,3,us-fcc-lms,2026-12-28
+us-wjvnt,,,,95700,KGMZ-FM3,792359,US-CA,San Francisco,tx,37.40,-121.98,1.75,,,,3,us-fcc-lms,2026-12-28
+us-wjvnt,,,,95700,KGMZ-FM4,792360,US-CA,San Francisco,tx,37.35,-121.90,0.1,,,,3,us-fcc-lms,2026-12-28
 us-wjvnt,,,,95700,KGMZ-FM2,25447,US-CA,Walnut Creek,tx,37.88,-121.92,0.186,,,,3,us-fcc-lms,2026-12-28
 us-2xes1,,,,95700,K239CN,142038,US-CA,Watsonville,tx,37.06,-121.78,0.037,,,,3,us-fcc-lms,2026-12-28
-us-aa9sd,,,,95900,KXXZ,27984,US-CA,Barstow,tx,34.97,-117.04,8.9,,,,3,us-fcc-lms,2026-12-28
-us-w23q3,,,,95900,KCAQ,70563,US-CA,Camarillo,tx,34.22,-119.23,1.2,,,,3,us-fcc-lms,2026-12-28
-us-90q4y,,,,95900,KBYN,15005,US-CA,City Of Angels,tx,38.30,-120.34,0.86,,,,3,us-fcc-lms,2026-12-28
+us-kkq61,1173,A0,,95700,KSSX,67664,US-CA,Carlsbad,tx,32.84,-117.25,30,,,,3,us-fcc-lms,2026-12-29
+us-aa9sd,,,,95900,KXXZ,27984,US-CA,Barstow,tx,34.86,-117.05,8.9,,,,3,us-fcc-lms,2026-12-28
+us-w23q3,,,,95900,KCAQ,70563,US-CA,Camarillo,tx,34.35,-119.34,1.2,,,,3,us-fcc-lms,2026-12-28
+us-90q4y,,,,95900,KBYN,15005,US-CA,City Of Angels,tx,38.38,-120.19,0.86,,,,3,us-fcc-lms,2026-12-28
 us-56h8h,,,,95900,K240DX,79122,US-CA,Eureka,tx,40.83,-124.00,0.2,,,,3,us-fcc-lms,2026-12-28
 us-fcyex,,,,95900,KRSH,16257,US-CA,Healdsburg,tx,38.74,-122.85,2.75,,,,3,us-fcc-lms,2026-12-28
-us-n3kga,,,,95900,KJJZ,165313,US-CA,Indian Wells,tx,33.74,-116.28,1.75,,,,3,us-fcc-lms,2026-12-28
+us-n3kga,,,,95900,KJJZ,165313,US-CA,Indian Wells,tx,33.80,-116.23,1.75,,,,3,us-fcc-lms,2026-12-28
 us-mnm7j,,,,95900,KAIA,2195,US-CA,La Mirada,tx,33.83,-117.81,6,,,,3,us-fcc-lms,2026-12-28
 us-7megn,,,,95900,K240FH,202591,US-CA,Lake Isabella,tx,35.71,-118.56,0.11,,,,3,us-fcc-lms,2026-12-28
-us-fedp1,,,,95900,K240AQ,14997,US-CA,Mendocino,tx,39.27,-123.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-6sker,,,,95900,K240AQ,14997,US-CA,Mendocino,tx,39.27,-123.69,0.25,,,,3,us-fcc-lms,2026-12-28
+us-fedp1,,,,95900,K240AQ,14997,US-CA,Mendocino,tx,39.27,-123.69,0.25,,,2026-12-28,3,us-fcc-lms,2026-12-28
 us-8cwq2,,,,95900,K240AG,51176,US-CA,Nubieber & Mcarthur,tx,41.07,-121.22,0.719,,,,3,us-fcc-lms,2026-12-28
-us-zeec4,,,,95900,KNLF,48496,US-CA,Quincy,tx,39.97,-120.89,1,,,,3,us-fcc-lms,2026-12-28
+us-zeec4,,,,95900,KNLF,48496,US-CA,Quincy,tx,39.94,-120.95,1,,,,3,us-fcc-lms,2026-12-28
 us-9wm6s,,,,95900,K240AK,71978,US-CA,Soledad,tx,36.38,-121.43,0.027,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,95900,K240CD,71988,US-CA,"Soquel, Etc.",tx,37.10,-121.89,0.028,,,,3,us-fcc-lms,2026-12-28
 us-fedp1,,,,95900,K240AU,5037,US-CA,Ukiah,tx,39.33,-123.27,0.09,,,,3,us-fcc-lms,2026-12-28
@@ -656,28 +659,28 @@ us-2cqd1,,,,96100,KBPT-LP,196243,US-CA,Bishop,tx,37.37,-118.42,0.1,,,,3,us-fcc-l
 us-bec1x,,,,96100,KYDO,63471,US-CA,Campo,tx,32.68,-116.52,25,,,,3,us-fcc-lms,2026-12-28
 us-6g2qk,,,,96100,K241CL,144685,US-CA,Fresno,tx,36.74,-119.85,0.2,,,,3,us-fcc-lms,2026-12-28
 us-zgvys,,,,96100,KCEL,164156,US-CA,Mojave,tx,35.09,-118.27,0.63,,,,3,us-fcc-lms,2026-12-28
-us-4rd8w,,,,96100,KSQQ,14247,US-CA,Morgan Hill,tx,37.13,-121.65,4.7,,,,3,us-fcc-lms,2026-12-28
+us-4rd8w,,,,96100,KSQQ,14247,US-CA,Morgan Hill,tx,37.18,-121.80,4.7,,,,3,us-fcc-lms,2026-12-28
 us-x8d22,,,,96100,KEXU-LP,194853,US-CA,Oakland,tx,37.78,-122.24,0.1,,,,3,us-fcc-lms,2026-12-28
 us-rkv5b,,,,96100,K241CT,157948,US-CA,Oceanside,tx,33.11,-117.20,0.25,,,,3,us-fcc-lms,2026-12-28
-us-3m5j7,,,,96100,KYMX,72116,US-CA,Sacramento,tx,38.64,-121.55,25,,,,3,us-fcc-lms,2026-12-28
+us-3m5j7,,,,96100,KYMX,72116,US-CA,Sacramento,tx,38.64,-121.55,50,,,,3,us-fcc-lms,2026-12-28
 us-hzkq7,,,,96100,K241CH,142736,US-CA,San Diego,tx,32.80,-117.13,0.011,,,,3,us-fcc-lms,2026-12-28
-us-86yek,,,,96100,KRQB,25809,US-CA,San Jacinto,tx,33.80,-117.00,1.4,,,,3,us-fcc-lms,2026-12-28
+us-86yek,,,,96100,KRQB,25809,US-CA,San Jacinto,tx,34.04,-116.97,1.4,,,,3,us-fcc-lms,2026-12-28
 us-hpsaj,,,,96100,KSLY,58894,US-CA,San Luis Obispo,tx,35.36,-120.66,4.5,,,,3,us-fcc-lms,2026-12-28
-us-jz591,,,,96100,KUSF-LP,196917,US-CA,San Rafael,tx,37.98,-122.53,0.008,,,,3,us-fcc-lms,2026-12-28
+us-jz591,,,,96100,KUSF-LP,196917,US-CA,San Rafael,tx,37.87,-122.54,0.007,,,,3,us-fcc-lms,2026-12-28
 us-bec1x,,,,96100,KYDO-FM1,178665,US-CA,Santee,tx,32.70,-116.93,0.7,,,,3,us-fcc-lms,2026-12-28
-us-45hx9,,,,96100,KYTO,83787,US-CA,Shingletown,tx,40.55,-121.90,1.9,,,,3,us-fcc-lms,2026-12-28
+us-45hx9,,,,96100,KYTO,83787,US-CA,Shingletown,tx,40.49,-121.90,1.9,,,,3,us-fcc-lms,2026-12-28
 us-50f1c,,,,96300,KSSB,52469,US-CA,Calipatria,tx,33.12,-115.51,6,,,,3,us-fcc-lms,2026-12-28
 us-q0se5,,,,96300,KFMI,41243,US-CA,Eureka,tx,40.73,-123.97,30,,,,3,us-fcc-lms,2026-12-28
 us-x56t1,,,,96300,K242BR,85371,US-CA,Indio,tx,33.87,-116.43,0.02,,,,3,us-fcc-lms,2026-12-28
-us-bey5w,,,,96300,KXCM,67029,US-CA,Joshua Tree,tx,34.14,-116.17,2.3,,,,3,us-fcc-lms,2026-12-28
-us-x0ezb,,,,96300,KXOL-FM,28848,US-CA,Los Angeles,tx,34.08,-118.20,22,,,,3,us-fcc-lms,2026-12-28
+us-bey5w,,,,96300,KXCM,67029,US-CA,Joshua Tree,tx,34.15,-116.20,6,,,,3,us-fcc-lms,2026-12-28
+us-x0ezb,,,,96300,KXOL-FM,28848,US-CA,Los Angeles,tx,34.20,-118.26,6.6,,,,3,us-fcc-lms,2026-12-28
 us-tp5ey,,,,96300,KUBB,7707,US-CA,Mariposa,tx,37.53,-120.03,1.95,,,,3,us-fcc-lms,2026-12-28
 us-v7105,,,,96300,KARC-LP,194242,US-CA,Oroville,tx,39.51,-121.53,0.1,,,,3,us-fcc-lms,2026-12-28
 us-frwsq,,,,96300,K242CW,156020,US-CA,Oxnard,tx,34.24,-119.20,0.13,,,,3,us-fcc-lms,2026-12-28
 us-9wm6s,,,,96300,K242CR,142343,US-CA,Palmdale,tx,34.55,-118.22,0.01,,,,3,us-fcc-lms,2026-12-28
 us-msa74,,,,96300,K242AT,10925,US-CA,"Salinas, Etc.",tx,36.76,-121.50,0.25,,,,3,us-fcc-lms,2026-12-28
 us-x0ezb,,,,96300,KXOL-FM1,191381,US-CA,Santa Clarita,tx,34.33,-118.60,0.014,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,96300,K259AU,139416,US-CA,Stockton,tx,37.96,-121.28,0.038,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,96300,K259AU,139416,US-CA,Stockton,tx,37.96,-121.28,0.009,,,,3,us-fcc-lms,2026-12-28
 us-78r4x,,,,96300,KAJK,162465,US-CA,Susanville,tx,40.44,-120.64,1.5,,,,3,us-fcc-lms,2026-12-28
 us-mz8y3,,,,96300,K242AD,68733,US-CA,Ukiah,tx,39.12,-123.23,0.25,,,,3,us-fcc-lms,2026-12-28
 us-fq33y,,,,96300,K242CS,138853,US-CA,Victorville,tx,34.61,-117.29,0.13,,,,3,us-fcc-lms,2026-12-28
@@ -690,14 +693,14 @@ us-0gsgw,,,,96500,K243CH,76978,US-CA,Jackson,tx,38.40,-120.66,0.1,,,,3,us-fcc-lm
 us-2mx1v,,,,96500,K243AK,90491,US-CA,Mammoth Lakes,tx,37.71,-118.66,0.01,,,,3,us-fcc-lms,2026-12-28
 us-43tzv,,,,96500,KOIT-FM3,6374,US-CA,"Martinez, Etc.",tx,37.93,-122.12,3.3,,,,3,us-fcc-lms,2026-12-28
 us-5hfxk,,,,96500,K243CT,203013,US-CA,Redding,tx,40.65,-122.52,0.099,,,,3,us-fcc-lms,2026-12-28
-us-rwbze,,,,96500,KUBU-LP,192473,US-CA,Sacramento,tx,38.55,-121.55,0.045,,,,3,us-fcc-lms,2026-12-28
-us-h45ax,,,,96500,KYXY,51671,US-CA,San Diego,tx,32.70,-116.94,2.5,,,,3,us-fcc-lms,2026-12-28
+us-rwbze,,,,96500,KUBU-LP,192473,US-CA,Sacramento,tx,38.57,-121.48,0.045,,,,3,us-fcc-lms,2026-12-28
+us-h45ax,,,,96500,KYXY,51671,US-CA,San Diego,tx,32.84,-117.25,26.5,,,,3,us-fcc-lms,2026-12-28
 us-43tzv,,,,96500,KOIT,6380,US-CA,San Francisco,tx,37.76,-122.45,24,,,,3,us-fcc-lms,2026-12-28
-us-5yzpc,,,,96500,KOIT-FM4,762699,US-CA,San Francisco,tx,37.88,-122.22,0.6,,,,3,us-fcc-lms,2026-12-28
-us-b2q0r,,,,96500,KOIT-FM5,762824,US-CA,San Francisco,tx,37.82,-122.06,0.099,,,,3,us-fcc-lms,2026-12-28
-us-nsmeq,,,,96500,KOIT-FM7,762826,US-CA,San Francisco,tx,37.90,-122.07,0.099,,,,3,us-fcc-lms,2026-12-28
-us-samjc,,,,96500,KOIT-FM6,762825,US-CA,San Francisco,tx,37.74,-122.00,0.062,,,,3,us-fcc-lms,2026-12-28
-us-z7rj8,,,,96500,KOIT-FM8,762827,US-CA,San Francisco,tx,38.02,-121.99,0.32,,,,3,us-fcc-lms,2026-12-28
+us-43tzv,,,,96500,KOIT-FM4,762699,US-CA,San Francisco,tx,37.88,-122.22,0.6,,,,3,us-fcc-lms,2026-12-28
+us-43tzv,,,,96500,KOIT-FM5,762824,US-CA,San Francisco,tx,37.82,-122.06,0.099,,,,3,us-fcc-lms,2026-12-28
+us-43tzv,,,,96500,KOIT-FM6,762825,US-CA,San Francisco,tx,37.74,-122.00,0.062,,,,3,us-fcc-lms,2026-12-28
+us-43tzv,,,,96500,KOIT-FM7,762826,US-CA,San Francisco,tx,37.90,-122.07,0.099,,,,3,us-fcc-lms,2026-12-28
+us-43tzv,,,,96500,KOIT-FM8,762827,US-CA,San Francisco,tx,38.02,-121.99,0.32,,,,3,us-fcc-lms,2026-12-28
 us-ty56b,,,,96500,K243CL,138838,US-CA,San Luis Obispo,tx,35.36,-120.66,0.099,,,,3,us-fcc-lms,2026-12-28
 us-67r0j,,,,96500,KZAA-LP,196434,US-CA,Santa Barbara,tx,34.42,-119.69,0.1,,,,3,us-fcc-lms,2026-12-28
 us-bnyvh,,,,96500,KLCA,41884,US-CA,Tahoe City,tx,39.31,-119.88,6.1,,,,3,us-fcc-lms,2026-12-28
@@ -705,30 +708,30 @@ us-8vqnh,,,,96500,KFLS-FM,74252,US-CA,Tulelake,tx,42.10,-121.63,20,,,,3,us-fcc-l
 us-z824c,,,,96500,K243CF,140937,US-CA,Yuba City,tx,39.21,-121.82,0.2,,,,3,us-fcc-lms,2026-12-28
 us-azf4b,,,,96700,K244AM,28576,US-CA,"China Lake, Etc.",tx,35.48,-117.68,0.009,,,,3,us-fcc-lms,2026-12-28
 us-q8qjv,,,,96700,KZZH-LP,195765,US-CA,Eureka,tx,40.80,-124.17,0.1,,,,3,us-fcc-lms,2026-12-28
-us-gj7f1,,,,96700,KALZ,2097,US-CA,Fowler,tx,36.70,-119.73,25,,,,3,us-fcc-lms,2026-12-28
+us-gj7f1,,,,96700,KALZ,2097,US-CA,Fowler,tx,36.69,-119.73,25,,,,3,us-fcc-lms,2026-12-28
 us-hpf7r,,,,96700,KNOB,79003,US-CA,Healdsburg,tx,38.74,-122.85,2.75,,,,3,us-fcc-lms,2026-12-28
 us-5jjc3,,,,96700,KUNA-FM,52182,US-CA,La Quinta,tx,33.80,-116.23,0.97,,,,3,us-fcc-lms,2026-12-28
-us-dgssw,,,,96700,KGAP-LP,196198,US-CA,Los Angeles,tx,34.21,-118.33,0.004,,,,3,us-fcc-lms,2026-12-28
+us-dgssw,,,,96700,KGAP-LP,196198,US-CA,Los Angeles,tx,34.21,-118.33,0.05,,,,3,us-fcc-lms,2026-12-28
 us-vhcsy,,,,96700,K244DV,141049,US-CA,Merced,tx,37.43,-120.44,0.01,,,,3,us-fcc-lms,2026-12-28
 us-gtzqm,,,,96700,KZAP,56714,US-CA,Paradise,tx,39.95,-121.72,2.45,,,,3,us-fcc-lms,2026-12-28
 us-1nf73,,,,96700,KCAL-FM,59272,US-CA,Redlands,tx,34.20,-117.29,1.75,,,,3,us-fcc-lms,2026-12-28
-us-bk5xy,,,,96700,KMRQ,12963,US-CA,Riverbank,tx,37.68,-120.92,6,,,,3,us-fcc-lms,2026-12-28
 us-y9rsv,,,,96700,KWIZ,37225,US-CA,Santa Ana,tx,33.80,-117.80,6,,,,3,us-fcc-lms,2026-12-28
 us-97hy9,,,,96700,KLJR-FM,35925,US-CA,Santa Paula,tx,34.33,-119.04,0.28,,,,3,us-fcc-lms,2026-12-28
 us-avxjt,,,,96700,KSYV,51185,US-CA,Solvang,tx,34.69,-120.27,0.42,,,,3,us-fcc-lms,2026-12-28
 us-1nf73,,,,96700,KCAL-FM1,59273,US-CA,"Twin Peaks, Etc.",tx,34.23,-117.23,0.075,,,,3,us-fcc-lms,2026-12-28
 us-1qt9v,,,,96700,K244AH,49192,US-CA,Ukiah,tx,39.12,-123.23,0.01,,,,3,us-fcc-lms,2026-12-28
 us-97hy9,,,,96700,KLJR-FM1,35926,US-CA,Ventura,tx,34.29,-119.29,0.003,,,,3,us-fcc-lms,2026-12-28
-us-m4sr2,,,,96700,KWIZ-FM1,789494,US-CA,Whittier,tx,33.95,-118.01,0.61,,,,3,us-fcc-lms,2026-12-28
+us-y9rsv,,,,96700,KWIZ-FM1,789494,US-CA,Whittier,tx,33.95,-118.01,0.61,,,,3,us-fcc-lms,2026-12-28
+us-bk5xy,117A,A0,,96700,KMRQ,12963,US-CA,Riverbank,tx,37.68,-120.92,6,,,,3,us-fcc-lms,2026-12-29
 us-8cwq2,,,,96900,K245CP,51179,US-CA,Alturas & Termo,tx,41.16,-120.56,0.062,,,,3,us-fcc-lms,2026-12-28
 us-0d0zc,,,,96900,K245CS,62961,US-CA,"Central Valley, Etc.",tx,40.65,-122.52,0.1,,,,3,us-fcc-lms,2026-12-28
 us-0ej6c,,,,96900,KYBU,170179,US-CA,Covelo,tx,39.79,-123.25,0.1,,,,3,us-fcc-lms,2026-12-28
 us-12fnn,,,,96900,K245BL,143730,US-CA,Desert Center,tx,33.66,-115.45,0.01,,,,3,us-fcc-lms,2026-12-28
 us-4kzb8,,,,96900,KEPT-LP,193012,US-CA,"Hayward, California",tx,37.58,-121.99,0.1,,,,3,us-fcc-lms,2026-12-28
-us-mm49e,,,,96900,K245CL,143699,US-CA,Lancaster,tx,34.55,-118.22,0.13,,,,3,us-fcc-lms,2026-12-28
+us-mm49e,,,,96900,K245CL,143699,US-CA,Lancaster,tx,34.74,-118.13,0.25,,,,3,us-fcc-lms,2026-12-28
 us-h596w,,,,96900,KWVP-LP,786696,US-CA,Le Grand,tx,37.23,-120.25,0.1,,,,3,us-fcc-lms,2026-12-28
 us-4k65c,,,,96900,KNAC,89344,US-CA,Lenwood,tx,34.86,-117.05,2.25,,,,3,us-fcc-lms,2026-12-28
-us-w6d4x,,,,96900,KEBT,11622,US-CA,Lost Hills,tx,35.32,-119.71,18.5,,,,3,us-fcc-lms,2026-12-28
+us-w6d4x,,,,96900,KEBT,11622,US-CA,Lost Hills,tx,35.33,-119.72,15.5,,,,3,us-fcc-lms,2026-12-28
 us-nxftn,,,,96900,KWAV,7714,US-CA,Monterey,tx,36.53,-121.62,18,,,,3,us-fcc-lms,2026-12-28
 us-3qw67,,,,96900,K245DK,202889,US-CA,Napa,tx,38.26,-122.28,0.012,,,,3,us-fcc-lms,2026-12-28
 us-txgab,,,,96900,KGPC-LP,191477,US-CA,Oakland,tx,37.79,-122.26,0.1,,,,3,us-fcc-lms,2026-12-28
@@ -740,18 +743,18 @@ us-24a9r,,,,96900,K245AI,142730,US-CA,San Pasqual,tx,33.01,-116.97,0.25,,,,3,us-
 us-m010v,,,,96900,K245DD,202781,US-CA,Santa Barbara,tx,34.47,-119.68,0.25,,,,3,us-fcc-lms,2026-12-28
 us-cgjr8,,,,96900,KPTL-LP,197097,US-CA,Temecula,tx,33.51,-117.08,0.05,,,,3,us-fcc-lms,2026-12-28
 us-0m9bv,,,,97100,KOYT-LP,193468,US-CA,Anza,tx,33.57,-116.70,0.05,,,,3,us-fcc-lms,2026-12-28
-us-12fnn,,,,97100,K246CL,156541,US-CA,Apple Valley,tx,34.61,-117.29,0.11,,,,3,us-fcc-lms,2026-12-28
+us-12fnn,,,,97100,K246CL,156541,US-CA,Apple Valley,tx,34.61,-117.29,0.01,,,,3,us-fcc-lms,2026-12-28
 us-ygyke,,,,97100,KCHP-LP,124464,US-CA,Arcata,tx,40.88,-124.09,0.093,,,,3,us-fcc-lms,2026-12-28
 us-emj1h,,,,97100,KYMC-LP,788262,US-CA,Desert Hot Springs,tx,33.92,-116.62,0.1,,,,3,us-fcc-lms,2026-12-28
 us-xxp6g,,,,97100,K246BO,146718,US-CA,El Paso De Robles,tx,35.65,-120.74,0.01,,,,3,us-fcc-lms,2026-12-28
 us-x3g20,,,,97100,KRTO,7101,US-CA,Guadalupe,tx,34.90,-120.59,0.36,,,,3,us-fcc-lms,2026-12-28
-us-ksgww,,,,97100,KNX-FM,25075,US-CA,Los Angeles,tx,34.23,-118.07,7,,,,3,us-fcc-lms,2026-12-28
+us-ksgww,,,,97100,KNX-FM,25075,US-CA,Los Angeles,tx,34.23,-118.07,21,,,,3,us-fcc-lms,2026-12-28
 us-hxmve,,,,97100,KXCP-LP,196880,US-CA,Palm Desert,tx,33.80,-116.35,0.1,,,,3,us-fcc-lms,2026-12-28
 us-7mpk7,,,,97100,KTSE-FM,29542,US-CA,Patterson,tx,37.62,-121.40,4.4,,,,3,us-fcc-lms,2026-12-28
 us-g2vge,,,,97100,KULV,85173,US-CA,Ukiah,tx,39.13,-123.08,0.13,,,,3,us-fcc-lms,2026-12-28
 us-00tqz,,,,97100,KSEQ,7717,US-CA,Visalia,tx,36.64,-118.94,17,,,,3,us-fcc-lms,2026-12-28
 us-zqyqw,,,,97300,KBHJ,190450,US-CA,Blythe,tx,33.61,-114.57,0.24,,,,3,us-fcc-lms,2026-12-28
-us-jgvaf,,,,97300,KLLC-FM6,791634,US-CA,Concord,tx,37.93,-122.12,0.36,,,,3,us-fcc-lms,2026-12-28
+us-1asdh,,,,97300,KLLC-FM6,791634,US-CA,Concord,tx,37.93,-122.12,0.36,,,,3,us-fcc-lms,2026-12-28
 us-42wx5,,,,97300,KCFS-LP,196905,US-CA,El Dorado Hills,tx,38.70,-121.20,0.07,,,,3,us-fcc-lms,2026-12-28
 us-504n3,,,,97300,KWFN-FM4,203664,US-CA,Escondido,tx,32.98,-117.12,0.16,,,,3,us-fcc-lms,2026-12-28
 us-r0xkw,,,,97300,K247CL,139808,US-CA,Indio,tx,33.80,-116.23,0.034,,,,3,us-fcc-lms,2026-12-28
@@ -761,11 +764,11 @@ us-88d0m,,,,97300,K247CN,156359,US-CA,Mojave,tx,34.98,-118.17,0.25,,,,3,us-fcc-l
 us-vjjhx,,,,97300,KEBF-LP,190768,US-CA,Morro Bay,tx,35.37,-120.84,0.1,,,,3,us-fcc-lms,2026-12-28
 us-1asdh,,,,97300,KLLC-FM2,178408,US-CA,Pleasanton,tx,37.66,-121.84,4.8,,,,3,us-fcc-lms,2026-12-28
 us-504n3,,,,97300,KWFN-FM2,203667,US-CA,Ramona,tx,33.01,-116.97,0.036,,,,3,us-fcc-lms,2026-12-28
-us-504n3,,,,97300,KWFN,30832,US-CA,San Diego,tx,32.73,-117.08,38,,,,3,us-fcc-lms,2026-12-28
-us-0aaht,,,,97300,KLLC-FM3,791631,US-CA,San Francisco,tx,37.88,-122.22,1,,,,3,us-fcc-lms,2026-12-28
-us-1asdh,,,,97300,KLLC,9624,US-CA,San Francisco,tx,37.85,-122.50,3,,,,3,us-fcc-lms,2026-12-28
-us-7wz5y,,,,97300,KLLC-FM4,791632,US-CA,San Francisco,tx,37.82,-122.06,0.15,,,,3,us-fcc-lms,2026-12-28
-us-ma11b,,,,97300,KLLC-FM7,791635,US-CA,San Francisco,tx,38.02,-121.99,0.5,,,,3,us-fcc-lms,2026-12-28
+us-504n3,,,,97300,KWFN,30832,US-CA,San Diego,tx,32.72,-117.07,50,,,,3,us-fcc-lms,2026-12-28
+us-1asdh,,,,97300,KLLC-FM3,791631,US-CA,San Francisco,tx,37.88,-122.22,1,,,,3,us-fcc-lms,2026-12-28
+us-1asdh,,,,97300,KLLC-FM4,791632,US-CA,San Francisco,tx,37.82,-122.06,0.15,,,,3,us-fcc-lms,2026-12-28
+us-1asdh,,,,97300,KLLC-FM7,791635,US-CA,San Francisco,tx,38.02,-121.99,0.5,,,,3,us-fcc-lms,2026-12-28
+us-1asdh,,,,97300,KLLC,9624,US-CA,San Francisco,tx,37.85,-122.50,82,,,,3,us-fcc-lms,2026-12-28
 us-504n3,,,,97300,KWFN-FM3,203665,US-CA,San Marcos,tx,33.11,-117.16,0.03,,,,3,us-fcc-lms,2026-12-28
 us-fexmp,,,,97300,K247BL,81591,US-CA,Tularcitos & Carmel,tx,36.54,-121.63,0.01,,,,3,us-fcc-lms,2026-12-28
 us-7jege,,,,97300,KXWS-LP,194542,US-CA,Watsonville,tx,36.93,-121.82,0.05,,,,3,us-fcc-lms,2026-12-28
@@ -773,8 +776,8 @@ us-4jfv7,,,,97300,KNCQ,40828,US-CA,Weaverville,tx,40.60,-122.65,28,,,,3,us-fcc-l
 us-vs7tg,,,,97500,KHUG-LP,196070,US-CA,Castaic,tx,34.50,-118.64,0.1,,,,3,us-fcc-lms,2026-12-28
 us-338kf,,,,97500,K248AT,139743,US-CA,Crestview,tx,37.71,-118.66,0.01,,,,3,us-fcc-lms,2026-12-28
 us-1n2rz,,,,97500,KLSB,3159,US-CA,Goleta,tx,34.53,-119.96,17.5,,,,3,us-fcc-lms,2026-12-28
-us-2c1q6,,,,97500,KABX-FM,41173,US-CA,Merced,tx,37.38,-120.46,8.8,,,,3,us-fcc-lms,2026-12-28
-us-s1n7m,,,,97500,KLYY,58809,US-CA,Riverside,tx,33.97,-117.29,3,,,,3,us-fcc-lms,2026-12-28
+us-2c1q6,,,,97500,KABX-FM,41173,US-CA,Merced,tx,37.45,-120.14,8.8,,,,3,us-fcc-lms,2026-12-28
+us-s1n7m,,,,97500,KLYY,58809,US-CA,Riverside,tx,34.23,-117.14,72,,,,3,us-fcc-lms,2026-12-28
 us-2gyw1,,,,97500,KDEE-LP,123915,US-CA,Sacramento,tx,38.61,-121.44,0.1,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,97500,K249AQ,71986,US-CA,San Ardo & Bradley,tx,35.95,-120.99,0.01,,,,3,us-fcc-lms,2026-12-28
 us-j8sek,,,,97500,KLQS-LP,195731,US-CA,San Fernando,tx,34.32,-118.37,0.077,,,,3,us-fcc-lms,2026-12-28
@@ -784,39 +787,36 @@ us-e6jwt,,,,97700,KOGI-LP,192753,US-CA,Big Pine,tx,37.15,-118.28,0.1,,,,3,us-fcc
 us-rjhbk,,,,97700,K249EU,157256,US-CA,Blythe,tx,33.61,-114.59,0.01,,,,3,us-fcc-lms,2026-12-28
 us-zeyrw,,,,97700,KQVO,8175,US-CA,Calexico,tx,32.68,-115.43,6,,,,3,us-fcc-lms,2026-12-28
 us-1f3xe,,,,97700,KKDS-LP,124327,US-CA,Eureka,tx,40.81,-124.15,0.1,,,,3,us-fcc-lms,2026-12-28
-us-589tb,,,,97700,KHHZ,50709,US-CA,Gridley,tx,39.57,-121.42,1.5,,,,3,us-fcc-lms,2026-12-28
-us-b1qfz,,,,97700,KWIN,60425,US-CA,Lodi,tx,38.05,-121.25,6,,,,3,us-fcc-lms,2026-12-28
+us-589tb,,,,97700,KHHZ,50709,US-CA,Gridley,tx,39.50,-121.31,1.5,,,,3,us-fcc-lms,2026-12-28
+us-b1qfz,,,,97700,KWIN,60425,US-CA,Lodi,tx,38.07,-121.26,6,,,,3,us-fcc-lms,2026-12-28
 us-t595t,,,,97700,KWAI,58843,US-CA,Los Altos,tx,37.32,-121.76,6,,,,3,us-fcc-lms,2026-12-28
 us-5m6ap,,,,97700,KVPW,52808,US-CA,Mecca,tx,33.80,-116.23,1.6,,,,3,us-fcc-lms,2026-12-28
 us-2gvt7,,,,97700,KLPV,2320,US-CA,Mojave,tx,34.98,-118.17,3,,,,3,us-fcc-lms,2026-12-28
-us-q388k,,,,97700,KVRV,51218,US-CA,Monte Rio,tx,38.32,-123.10,2.05,,,,3,us-fcc-lms,2026-12-28
+us-q388k,,,,97700,KVRV,51218,US-CA,Monte Rio,tx,38.54,-122.96,2.05,,,,3,us-fcc-lms,2026-12-28
 us-1cta2,,,,97700,K249FJ,202836,US-CA,Rocklin,tx,38.78,-121.30,0.25,,,,3,us-fcc-lms,2026-12-28
 us-ssx5y,,,,97700,K249DJ,19082,US-CA,San Pablo,tx,37.96,-122.31,0.01,,,,3,us-fcc-lms,2026-12-28
-us-dr7bt,,,,97700,KNZR-FM,8109,US-CA,Shafter,tx,35.44,-119.26,4.1,,,,3,us-fcc-lms,2026-12-28
+us-dr7bt,,,,97700,KNZR-FM,8109,US-CA,Shafter,tx,35.46,-119.02,4.1,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,97700,K249EW,56805,US-CA,Shasta,tx,40.60,-122.65,0.01,,,,3,us-fcc-lms,2026-12-28
 us-8cwq2,,,,97700,K249CS,8394,US-CA,"Susanville, Etc.",tx,40.45,-120.36,0.068,,,,3,us-fcc-lms,2026-12-28
 us-crr6n,,,,97900,KPOD-FM,37153,US-CA,Crescent City,tx,41.76,-124.19,6,,,,3,us-fcc-lms,2026-12-28
-us-v9dpw,,,,97900,KLAX-FM,61638,US-CA,East Los Angeles,tx,34.05,-118.36,33,,,,3,us-fcc-lms,2026-12-28
-us-7y1wg,,,,97900,KLMG,51221,US-CA,Esparto,tx,38.75,-121.89,6,,,,3,us-fcc-lms,2026-12-28
-us-h41cg,,,,97900,KMGV,18409,US-CA,Fresno,tx,36.74,-119.80,2.1,,,,3,us-fcc-lms,2026-12-28
+us-v9dpw,,,,97900,KLAX-FM,61638,US-CA,East Los Angeles,tx,34.16,-118.20,33,,,,3,us-fcc-lms,2026-12-28
+us-7y1wg,,,,97900,KLMG,51221,US-CA,Esparto,tx,38.76,-121.88,6,,,,3,us-fcc-lms,2026-12-28
+us-h41cg,,,,97900,KMGV,18409,US-CA,Fresno,tx,37.07,-119.43,2.1,,,,3,us-fcc-lms,2026-12-28
 us-j64zf,,,,97900,K250BG,142712,US-CA,Hemet,tx,33.83,-116.95,0.01,,,,3,us-fcc-lms,2026-12-28
 us-5h97h,,,,97900,K250BR,143851,US-CA,Modesto,tx,37.65,-121.02,0.25,,,,3,us-fcc-lms,2026-12-28
-us-w08rw,,,,97900,KLUK,8385,US-CA,Needles,tx,35.07,-114.42,29.5,,,,3,us-fcc-lms,2026-12-28
+us-w08rw,,,,97900,KLUK,8385,US-CA,Needles,tx,35.03,-114.37,29.5,,,,3,us-fcc-lms,2026-12-28
 us-xpbkj,,,,97900,KARW,15197,US-CA,Salinas,tx,36.55,-121.79,1.7,,,,3,us-fcc-lms,2026-12-28
 us-88d0m,,,,97900,K250BS,156323,US-CA,Solimar Beach,tx,34.47,-119.68,0.25,,,,3,us-fcc-lms,2026-12-28
 us-p3m3d,,,,97900,K250BV,143657,US-CA,Ventura,tx,34.24,-119.20,0.17,,,,3,us-fcc-lms,2026-12-28
 us-355a1,,,,97900,KLLG-LP,197092,US-CA,Willits,tx,39.41,-123.36,0.1,,,,3,us-fcc-lms,2026-12-28
 us-c2z0v,,,,98100,K251CC,151386,US-CA,Beaumont,tx,34.04,-116.97,0.0078,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,98100,K251BI,151108,US-CA,Bellevue,tx,38.06,-120.25,0.01,,,,3,us-fcc-lms,2026-12-28
-us-qwnkh,,,,98100,KISQ-FM3,59973,US-CA,Concord,tx,37.88,-121.92,1,,,,3,us-fcc-lms,2026-12-28
 us-srggs,,,,98100,KMKE-LP,124536,US-CA,Eureka,tx,40.79,-124.18,0.1,,,,3,us-fcc-lms,2026-12-28
 us-bmk7c,,,,98100,K251AH,83340,US-CA,Grand Terrace,tx,34.02,-117.30,0.008,,,,3,us-fcc-lms,2026-12-28
 us-0e1rc,,,,98100,K251BX,150925,US-CA,Palm Desert,tx,33.80,-116.23,0.158,,,,3,us-fcc-lms,2026-12-28
-us-qwnkh,,,,98100,KISQ-FM2,59993,US-CA,Pleasanton,tx,37.66,-121.84,10,,,,3,us-fcc-lms,2026-12-28
 us-8cwq2,,,,98100,KVIP-FM,51183,US-CA,Redding,tx,40.65,-122.52,30,,,,3,us-fcc-lms,2026-12-28
 us-mnn49,,,,98100,K251CA,156726,US-CA,Sacramento,tx,38.50,-121.56,0.24,,,,3,us-fcc-lms,2026-12-28
-us-72sjf,,,,98100,KXSN,34589,US-CA,San Diego,tx,32.84,-117.25,26,,,,3,us-fcc-lms,2026-12-28
-us-qwnkh,,,,98100,KISQ,59964,US-CA,San Francisco,tx,37.69,-122.44,2.85,,,,3,us-fcc-lms,2026-12-28
+us-72sjf,,,,98100,KXSN,34589,US-CA,San Diego,tx,32.84,-117.25,26.5,,,,3,us-fcc-lms,2026-12-28
 us-azdzb,,,,98100,KKJG,71713,US-CA,San Luis Obispo,tx,35.36,-120.66,4.5,,,,3,us-fcc-lms,2026-12-28
 us-qmk3e,,,,98100,K251CF,71814,US-CA,Santa Clarita,tx,34.43,-118.53,0.1,,,,3,us-fcc-lms,2026-12-28
 us-qsy8a,,,,98100,KNFS-LP,124351,US-CA,Tulare,tx,36.21,-119.34,0.1,,,,3,us-fcc-lms,2026-12-28
@@ -824,12 +824,15 @@ us-bhj0p,,,,98100,KRXV-FM1,203576,US-CA,Victorville,tx,34.61,-117.29,0.07,,,,3,u
 us-mgetm,,,,98100,KRWI,198809,US-CA,Wofford Heights,tx,35.71,-118.56,0.077,,,,3,us-fcc-lms,2026-12-28
 us-bhj0p,,,,98100,KRXV,34554,US-CA,Yermo,tx,35.00,-116.84,1.55,,,,3,us-fcc-lms,2026-12-28
 us-vgd66,,,,98100,K251CE,156176,US-CA,Yuba City,tx,39.21,-121.82,0.125,,,,3,us-fcc-lms,2026-12-28
+us-qwnkh,1704,A0,,98100,KISQ-FM3,59973,US-CA,Concord,tx,37.88,-121.92,1,,,,3,us-fcc-lms,2026-12-29
+us-qwnkh,1704,A0,,98100,KISQ-FM2,59993,US-CA,Pleasanton,tx,37.66,-121.84,10,,,,3,us-fcc-lms,2026-12-29
+us-qwnkh,1704,A0,,98100,KISQ,59964,US-CA,San Francisco,tx,37.85,-122.50,75,,,,3,us-fcc-lms,2026-12-29
 us-pvpzr,,,,98300,K252AL,1118,US-CA,"Chester, Etc.",tx,40.24,-121.03,0.009,,,,3,us-fcc-lms,2026-12-28
 us-ct7d7,,,,98300,K252BI,27436,US-CA,Fortuna,tx,40.45,-124.14,0.25,,,,3,us-fcc-lms,2026-12-28
 us-rnqsc,,,,98300,KXBX-FM,49198,US-CA,Lakeport,tx,39.05,-122.77,4.8,,,,3,us-fcc-lms,2026-12-28
 us-qmk1y,,,,98300,K252FO,151809,US-CA,Los Angeles,tx,34.28,-118.47,0.25,,,,3,us-fcc-lms,2026-12-28
-us-w42sk,,,,98300,KDAR,3077,US-CA,Oxnard,tx,34.24,-119.20,3,,,,3,us-fcc-lms,2026-12-28
-us-hjjh5,,,,98300,KZLA,86866,US-CA,Riverdale,tx,36.61,-120.00,1,,,,3,us-fcc-lms,2026-12-28
+us-w42sk,,,,98300,KDAR,3077,US-CA,Oxnard,tx,34.35,-119.33,1.5,,,,3,us-fcc-lms,2026-12-28
+us-hjjh5,,,,98300,KZLA,86866,US-CA,Riverdale,tx,36.61,-120.00,25,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,98300,K252CK,71995,US-CA,Salinas,tx,36.53,-121.62,0.01,,,,3,us-fcc-lms,2026-12-28
 us-w42sk,,,,98300,KDAR-FM1,161997,US-CA,Santa Barbara,tx,34.47,-119.68,3.7,,,,3,us-fcc-lms,2026-12-28
 us-ms8fh,,,,98300,K252BF,35138,US-CA,Temecula,tx,33.45,-117.13,0.003,,,,3,us-fcc-lms,2026-12-28
@@ -838,46 +841,47 @@ us-rnqsc,,,,98300,KXBX-FM1,130943,US-CA,Ukiah,tx,39.12,-123.23,1,,,,3,us-fcc-lms
 us-ajkeg,,,,98300,KRCV,19088,US-CA,West Covina,tx,34.07,-117.81,6,,,,3,us-fcc-lms,2026-12-28
 us-8w5qe,,,,98300,K252FN,156103,US-CA,Willows,tx,39.53,-122.17,0.25,,,,3,us-fcc-lms,2026-12-28
 us-9rx3d,,,,98500,KDES-FM,24253,US-CA,Cathedral City,tx,33.87,-116.44,38,,,,3,us-fcc-lms,2026-12-28
-us-xxeg8,,,,98500,KDFO,64607,US-CA,Delano,tx,35.71,-118.79,8,,,,3,us-fcc-lms,2026-12-28
+us-xxeg8,,,,98500,KDFO,64607,US-CA,Delano,tx,35.51,-119.06,8,,,,3,us-fcc-lms,2026-12-28
 us-sfp42,,,,98500,K253CI,71816,US-CA,Exeter,tx,36.29,-119.09,0.25,,,,3,us-fcc-lms,2026-12-28
 us-1qt9v,,,,98500,KMFB,762184,US-CA,Fort Bragg,tx,39.46,-123.76,3.5,,,,3,us-fcc-lms,2026-12-28
 us-srtdb,,,,98500,KRAJ,183344,US-CA,Johannesburg,tx,35.48,-117.70,0.34,,,,3,us-fcc-lms,2026-12-28
-us-yeqdt,,,,98500,KRYZ-LP,195075,US-CA,Mariposa,tx,37.52,-119.98,0.003,,,,3,us-fcc-lms,2026-12-28
+us-yeqdt,,,,98500,KRYZ-LP,195075,US-CA,Mariposa,tx,37.48,-119.97,0.031,,,,3,us-fcc-lms,2026-12-28
 us-6fcdm,,,,98500,KUFX-FM2,65413,US-CA,Morgan Hill,tx,37.15,-121.61,0.04,,,,3,us-fcc-lms,2026-12-28
 us-1y8jh,,,,98500,KOLS-LP,192537,US-CA,Oakhurst,tx,37.40,-119.62,0.1,,,,3,us-fcc-lms,2026-12-28
 us-fwbm9,,,,98500,K253AD,156524,US-CA,Oceanside,tx,33.11,-117.20,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6fcdm,,,,98500,KUFX-FM3,136624,US-CA,Pleasanton,tx,37.66,-121.93,0.15,,,,3,us-fcc-lms,2026-12-28
 us-3d3m7,,,,98500,K253CC,142401,US-CA,Red Bluff,tx,40.26,-122.09,0.0155,,,,3,us-fcc-lms,2026-12-28
-us-rrzj1,,,,98500,KRXQ,20354,US-CA,Sacramento,tx,38.64,-121.10,50,,,,3,us-fcc-lms,2026-12-28
+us-rrzj1,,,,98500,KRXQ,20354,US-CA,Sacramento,tx,38.65,-121.10,50,,,,3,us-fcc-lms,2026-12-28
 us-6fcdm,,,,98500,KBAY,65415,US-CA,San Jose,tx,37.20,-121.95,10,,,,3,us-fcc-lms,2026-12-28
 us-dedjt,,,,98500,K253BR,156138,US-CA,San Luis Obispo,tx,35.36,-120.66,0.25,,,,3,us-fcc-lms,2026-12-28
-us-6nbxq,,,,98500,K253AX,138912,US-CA,Shasta,tx,41.22,-122.31,0.139,,,,3,us-fcc-lms,2026-12-28
+us-6nbxq,,,,98500,K253AX,138912,US-CA,Shasta,tx,41.22,-122.31,0.139,,,2026-12-28,3,us-fcc-lms,2026-12-28
+us-hnr90,,,,98500,K253AX,138912,US-CA,Shasta,tx,41.22,-122.31,0.139,,,,3,us-fcc-lms,2026-12-28
 us-b9mpz,,,,98500,K253AA,54980,US-CA,Susanville,tx,40.45,-120.57,0.011,,,,3,us-fcc-lms,2026-12-28
 us-rp77g,,,,98700,KXTS,72925,US-CA,Geyserville,tx,38.74,-122.85,2.75,,,,3,us-fcc-lms,2026-12-28
 us-17vgq,,,,98700,KSGZ,191509,US-CA,Greenfield,tx,36.46,-121.30,2.5,,,,3,us-fcc-lms,2026-12-28
 us-xxp6g,,,,98700,K254CA,141271,US-CA,Guadalupe,tx,34.90,-120.59,0.01,,,,3,us-fcc-lms,2026-12-28
 us-2pswk,,,,98700,K254AH,85653,US-CA,Isla Vista,tx,34.47,-119.68,0.01,,,,3,us-fcc-lms,2026-12-28
-us-wby8h,,,,98700,KYSR,36019,US-CA,Los Angeles,tx,34.12,-118.39,75,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,98700,K254BF,92350,US-CA,Oroville,tx,39.65,-121.46,0.01,,,,3,us-fcc-lms,2026-12-28
 us-90gk6,,,,98700,K254CN,54041,US-CA,Redding,tx,40.65,-122.52,0.08,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,98700,K254AR,88576,US-CA,Truckee,tx,39.32,-119.94,0.01,,,,3,us-fcc-lms,2026-12-28
 us-qq6x1,,,,98700,KNVU-LP,197391,US-CA,Victorville,tx,34.61,-117.29,0.001,,,,3,us-fcc-lms,2026-12-28
-us-b8nqv,,,,98700,KLOQ-FM,65374,US-CA,Winton,tx,37.39,-120.61,6,,,,3,us-fcc-lms,2026-12-28
+us-b8nqv,,,,98700,KLOQ-FM,65374,US-CA,Winton,tx,37.28,-120.63,6,,,,3,us-fcc-lms,2026-12-28
+us-wby8h,1145,A0,,98700,KYSR,36019,US-CA,Los Angeles,tx,34.12,-118.39,75,,,,3,us-fcc-lms,2026-12-29
 us-ffq34,,,,98900,K255CN,156168,US-CA,Auburn,tx,38.93,-121.06,0.004,,,,3,us-fcc-lms,2026-12-28
 us-jwqtn,,,,98900,KWLU,54981,US-CA,Chester,tx,40.23,-121.02,1.1,,,,3,us-fcc-lms,2026-12-28
 us-h85y2,,,,98900,K255BZ,28570,US-CA,"China Lake, Etc.",tx,35.48,-117.68,0.009,,,,3,us-fcc-lms,2026-12-28
-us-3bea3,,,,98900,KCVR-FM,12063,US-CA,Columbia,tx,38.04,-120.40,6,,,,3,us-fcc-lms,2026-12-28
-us-21751,,,,98900,KSOF,54560,US-CA,Dinuba,tx,36.64,-118.94,17,,,,3,us-fcc-lms,2026-12-28
-us-kpmkt,,,,98900,KHWY,34556,US-CA,Essex,tx,34.76,-115.25,9,,,,3,us-fcc-lms,2026-12-28
+us-3bea3,,,,98900,KCVR-FM,12063,US-CA,Columbia,tx,38.04,-120.37,6,,,,3,us-fcc-lms,2026-12-28
+us-kpmkt,,,,98900,KHWY,34556,US-CA,Essex,tx,34.88,-115.07,9,,,,3,us-fcc-lms,2026-12-28
 us-5f342,,,,98900,K255AK,84116,US-CA,Happy Camp,tx,41.86,-123.35,0.047,,,,3,us-fcc-lms,2026-12-28
-us-41a9n,,,,98900,KRVC,165983,US-CA,Hornbrook,tx,41.95,-122.73,1.25,,,,3,us-fcc-lms,2026-12-28
+us-41a9n,,,,98900,KRVC,165983,US-CA,Hornbrook,tx,42.08,-122.70,1.25,,,,3,us-fcc-lms,2026-12-28
 us-yc8se,,,,98900,KZLQ-LP,195343,US-CA,La Quinta,tx,33.80,-116.23,0.003,,,,3,us-fcc-lms,2026-12-28
 us-wsene,,,,98900,KTEH-LP,196151,US-CA,Los Molinos,tx,40.07,-122.10,0.1,,,,3,us-fcc-lms,2026-12-28
 us-d4a0x,,,,98900,KHHT,191523,US-CA,Mettler,tx,35.01,-119.01,1.4,,,,3,us-fcc-lms,2026-12-28
-us-w381t,,,,98900,KSOL-FM3,14485,US-CA,Pleasanton,tx,37.88,-121.92,0.185,,,,3,us-fcc-lms,2026-12-28
+us-bav85,,,,98900,KSOL-FM3,14485,US-CA,Pleasanton,tx,37.88,-121.92,0.185,,,,3,us-fcc-lms,2026-12-28
 us-y4360,,,,98900,KBQS-LP,197555,US-CA,Sacramento,tx,38.56,-121.54,0.033,,,,3,us-fcc-lms,2026-12-28
-us-bav85,,,,98900,KSOL,70032,US-CA,San Francisco,tx,37.76,-122.45,4.3,,,,3,us-fcc-lms,2026-12-28
-us-48pj7,,,,98900,KSOL-FM2,70028,US-CA,"Sausalito, Etc.",tx,37.85,-122.50,0.15,,,,3,us-fcc-lms,2026-12-28
+us-bav85,,,,98900,KSOL,70032,US-CA,San Francisco,tx,37.76,-122.45,6.1,,,,3,us-fcc-lms,2026-12-28
+us-bav85,,,,98900,KSOL-FM2,70028,US-CA,"Sausalito, Etc.",tx,37.85,-122.50,0.15,,,,3,us-fcc-lms,2026-12-28
+us-21751,14F9,A0,,98900,KSOF,54560,US-CA,Dinuba,tx,36.64,-118.94,17,,,,3,us-fcc-lms,2026-12-29
 us-294b5,,,,99100,KILN-LP,193503,US-CA,Alturas,tx,41.48,-120.54,0.1,,,,3,us-fcc-lms,2026-12-28
 us-ffw2d,,,,99100,K255CL,85884,US-CA,Clarksville,tx,38.65,-121.10,0.25,,,,3,us-fcc-lms,2026-12-28
 us-a1q6g,,,,99100,KJNY,39505,US-CA,Ferndale,tx,40.50,-124.29,6,,,,3,us-fcc-lms,2026-12-28
@@ -886,10 +890,9 @@ us-9rwd8,,,,99100,KLDB-LP,196172,US-CA,Los Angeles,tx,34.13,-118.37,0.003,,,,3,u
 us-p3ypn,,,,99100,KFEP-LP,196192,US-CA,Los Angeles,tx,34.13,-118.37,0.003,,,,3,us-fcc-lms,2026-12-28
 us-xprmz,,,,99100,KZUT-LP,197117,US-CA,Los Angeles,tx,34.13,-118.37,0.003,,,,3,us-fcc-lms,2026-12-28
 us-6v3ax,,,,99100,KBUU-LP,195574,US-CA,Malibu,tx,34.04,-118.79,0.071,,,,3,us-fcc-lms,2026-12-28
-us-tk5ft,,,,99100,K256CU,150768,US-CA,Palm Springs,tx,33.86,-116.50,0.099,,,,3,us-fcc-lms,2026-12-28
+us-tk5ft,,,,99100,K256CU,150768,US-CA,Palm Springs,tx,33.87,-116.44,0.054,,,,3,us-fcc-lms,2026-12-28
 us-ybh20,,,,99100,K256BS,138849,US-CA,Palmdale,tx,34.55,-118.22,0.01,,,,3,us-fcc-lms,2026-12-28
 us-50md4,,,,99100,K256CX,141730,US-CA,Pasadena,tx,34.11,-118.00,0.25,,,,3,us-fcc-lms,2026-12-28
-us-w5jwa,,,,99100,KGGI,10135,US-CA,Riverside,tx,33.97,-117.29,0.6,,,,3,us-fcc-lms,2026-12-28
 us-b14ge,,,,99100,KSQL,70033,US-CA,Santa Cruz,tx,37.11,-121.84,1.1,,,,3,us-fcc-lms,2026-12-28
 us-455zr,,,,99100,KXFM,5470,US-CA,Santa Maria,tx,34.91,-120.19,2.3,,,,3,us-fcc-lms,2026-12-28
 us-y0whx,,,,99100,K256DA,147418,US-CA,Santa Rosa,tx,38.42,-122.68,0.175,,,,3,us-fcc-lms,2026-12-28
@@ -897,20 +900,21 @@ us-qhahe,,,,99100,KWSV-LP,197314,US-CA,Simi Valley,tx,34.28,-118.66,0.1,,,,3,us-
 us-w1kmv,,,,99100,K256BV,156240,US-CA,Ukiah,tx,39.13,-123.08,0.01,,,,3,us-fcc-lms,2026-12-28
 us-zd622,,,,99100,KTPC-LP,195799,US-CA,Venice,tx,34.00,-118.47,0.05,,,,3,us-fcc-lms,2026-12-28
 us-5q4mp,,,,99100,KARA,88177,US-CA,Williams,tx,39.21,-121.82,0.55,,,,3,us-fcc-lms,2026-12-28
+us-w5jwa,127C,A0,,99100,KGGI,10135,US-CA,Riverside,tx,34.23,-117.14,2.55,,,,3,us-fcc-lms,2026-12-29
 us-a8zrv,,,,99300,KKBB,7720,US-CA,Bakersfield,tx,35.46,-119.02,10,,,,3,us-fcc-lms,2026-12-28
 us-r7x1a,,,,99300,KZRP-LP,778239,US-CA,Cambria,tx,35.56,-121.08,0.1,,,,3,us-fcc-lms,2026-12-28
 us-hy64t,,,,99300,KVYN-FM1,93373,US-CA,Cordelia,tx,38.15,-122.19,0.007,,,,3,us-fcc-lms,2026-12-28
-us-5x4gv,,,,99300,KJWL,31538,US-CA,Fresno,tx,36.81,-119.74,14.5,,,,3,us-fcc-lms,2026-12-28
-us-zr307,,,,99300,KMXX,6665,US-CA,Imperial,tx,32.86,-115.56,6,,,,3,us-fcc-lms,2026-12-28
+us-5x4gv,,,,99300,KJWL,31538,US-CA,Fresno,tx,36.74,-119.79,14.5,,,,3,us-fcc-lms,2026-12-28
+us-zr307,,,,99300,KMXX,6665,US-CA,Imperial,tx,32.91,-115.53,6,,,,3,us-fcc-lms,2026-12-28
 us-56twc,,,,99300,K257BE,10942,US-CA,"Los Gatos, Etc.",tx,37.50,-121.87,0.01,,,,3,us-fcc-lms,2026-12-28
 us-qx0v3,,,,99300,K257CA,46742,US-CA,Mount Shasta,tx,41.22,-122.30,0.052,,,,3,us-fcc-lms,2026-12-28
 us-ftah4,,,,99300,KJBU-LP,195126,US-CA,Oxnard,tx,34.16,-119.16,0.1,,,,3,us-fcc-lms,2026-12-28
 us-30ze7,,,,99300,K257GL,200830,US-CA,Paso Robles,tx,35.66,-120.69,0.25,,,,3,us-fcc-lms,2026-12-28
 us-18kss,,,,99300,K257FV,155937,US-CA,San Diego,tx,33.11,-117.20,0.25,,,,3,us-fcc-lms,2026-12-28
 us-t5p05,,,,99300,K257GE,156438,US-CA,San Francisco,tx,37.76,-122.45,0.099,,,,3,us-fcc-lms,2026-12-28
-us-d250d,,,,99300,KWLZ,54039,US-CA,Shasta Lake City,tx,40.62,-122.28,1.6,,,,3,us-fcc-lms,2026-12-28
+us-d250d,,,,99300,KWLZ,54039,US-CA,Shasta Lake City,tx,40.65,-122.52,1.6,,,,3,us-fcc-lms,2026-12-28
 us-hy64t,,,,99300,KVYN,74429,US-CA,St. Helena,tx,38.43,-122.33,6,,,,3,us-fcc-lms,2026-12-28
-us-erccr,,,,99300,KJOY,32215,US-CA,Stockton,tx,38.02,-121.27,4,,,,3,us-fcc-lms,2026-12-28
+us-erccr,,,,99300,KJOY,32215,US-CA,Stockton,tx,37.99,-121.29,4,,,,3,us-fcc-lms,2026-12-28
 us-c12yf,,,,99300,K257EK,151434,US-CA,Susanville,tx,40.44,-120.64,0.012,,,,3,us-fcc-lms,2026-12-28
 us-bg80v,,,,99300,K257DV,146520,US-CA,Twenty-Nine Palms,tx,34.08,-115.96,0.01,,,,3,us-fcc-lms,2026-12-28
 us-gg0x1,,,,99500,K258DG,156154,US-CA,Angels Camp,tx,38.02,-120.59,0.01,,,,3,us-fcc-lms,2026-12-28
@@ -922,13 +926,13 @@ us-b66n1,,,,99500,KXFB-LP,195056,US-CA,Fallbrook,tx,33.37,-117.18,0.05,,,,3,us-f
 us-dx3cp,,,,99500,KLOK-FM,49100,US-CA,Greenfield,tx,36.46,-121.30,30,,,,3,us-fcc-lms,2026-12-28
 us-egce6,,,,99500,KLUI,20025,US-CA,Lakeport,tx,39.13,-123.08,2.45,,,,3,us-fcc-lms,2026-12-28
 us-20rwt,,,,99500,K258BQ,55427,US-CA,Laytonville,tx,40.03,-124.04,0.25,,,,3,us-fcc-lms,2026-12-28
-us-d6mzd,,,,99500,KKLA-FM,48453,US-CA,Los Angeles,tx,34.16,-118.20,9,,,,3,us-fcc-lms,2026-12-28
+us-d6mzd,,,,99500,KKLA-FM,48453,US-CA,Los Angeles,tx,34.22,-118.06,10,,,,3,us-fcc-lms,2026-12-28
 us-rw0ys,,,,99500,K258AU,141050,US-CA,Merced,tx,37.43,-120.44,0.01,,,,3,us-fcc-lms,2026-12-28
 us-8vyaf,,,,99500,K258AB,18799,US-CA,Modesto,tx,37.64,-121.00,0.25,,,,3,us-fcc-lms,2026-12-28
 us-m33v1,,,,99500,KMRJ,15475,US-CA,Rancho Mirage,tx,33.87,-116.23,3,,,,3,us-fcc-lms,2026-12-28
 us-br28e,,,,99500,K258CY,151365,US-CA,Santa Maria,tx,34.74,-120.45,0.25,,,,3,us-fcc-lms,2026-12-28
-us-hhztk,,,,99500,KLOK-FM1,198308,US-CA,Watsonville,tx,36.88,-121.75,0.09,,,,3,us-fcc-lms,2026-12-28
-us-tshkg,,,,99500,KXGO,190384,US-CA,Willow Creek,tx,40.94,-123.86,0.5,,,,3,us-fcc-lms,2026-12-28
+us-dx3cp,,,,99500,KLOK-FM1,198308,US-CA,Watsonville,tx,36.88,-121.75,0.09,,,,3,us-fcc-lms,2026-12-28
+us-tshkg,,,,99500,KXGO,190384,US-CA,Willow Creek,tx,40.95,-123.63,0.5,,,,3,us-fcc-lms,2026-12-28
 us-3d3m7,,,,99700,K259CA,88496,US-CA,Caliente,tx,35.45,-118.59,0.01,,,,3,us-fcc-lms,2026-12-28
 us-sfp42,,,,99700,K259CE,71809,US-CA,"Chester, Etc.",tx,40.24,-121.03,0.01,,,,3,us-fcc-lms,2026-12-28
 us-rbysy,,,,99700,K259AP,8329,US-CA,Davis,tx,38.54,-121.75,0.003,,,,3,us-fcc-lms,2026-12-28
@@ -938,75 +942,75 @@ us-g582q,,,,99700,KESC,58653,US-CA,Morro Bay,tx,35.36,-120.66,0.285,,,,3,us-fcc-
 us-7bjgp,,,,99700,KHYZ,34555,US-CA,Mountain Pass,tx,35.49,-115.56,8.4,,,,3,us-fcc-lms,2026-12-28
 us-fwweq,,,,99700,KIOO,7708,US-CA,Porterville,tx,36.11,-119.03,25,,,,3,us-fcc-lms,2026-12-28
 us-vx6f1,,,,99700,K259BD,143757,US-CA,Rosamond,tx,34.87,-118.27,0.025,,,,3,us-fcc-lms,2026-12-28
-us-2g5e8,,,,99700,KMVQ-FM8,762833,US-CA,San Francisco,tx,38.02,-121.99,0.3,,,,3,us-fcc-lms,2026-12-28
-us-5v1dq,,,,99700,KMVQ-FM4,762830,US-CA,San Francisco,tx,37.82,-122.06,0.19,,,,3,us-fcc-lms,2026-12-28
-us-75kd5,,,,99700,KMVQ-FM7,762829,US-CA,San Francisco,tx,37.88,-122.22,0.46,,,,3,us-fcc-lms,2026-12-28
-us-9xf9n,,,,99700,KMVQ-FM6,762832,US-CA,San Francisco,tx,37.90,-122.07,2,,,,3,us-fcc-lms,2026-12-28
-us-drwre,,,,99700,KMVQ-FM5,762831,US-CA,San Francisco,tx,37.74,-122.00,0.11,,,,3,us-fcc-lms,2026-12-28
-us-x7acp,,,,99700,KMVQ-FM,1084,US-CA,San Francisco,tx,37.69,-122.44,45,,,,3,us-fcc-lms,2026-12-28
+us-x7acp,,,,99700,KMVQ-FM,1084,US-CA,San Francisco,tx,37.69,-122.44,40,,,,3,us-fcc-lms,2026-12-28
+us-x7acp,,,,99700,KMVQ-FM7,762829,US-CA,San Francisco,tx,37.88,-122.22,0.46,,,,3,us-fcc-lms,2026-12-28
+us-x7acp,,,,99700,KMVQ-FM4,762830,US-CA,San Francisco,tx,37.82,-122.06,0.19,,,,3,us-fcc-lms,2026-12-28
+us-x7acp,,,,99700,KMVQ-FM5,762831,US-CA,San Francisco,tx,37.74,-122.00,0.11,,,,3,us-fcc-lms,2026-12-28
+us-x7acp,,,,99700,KMVQ-FM6,762832,US-CA,San Francisco,tx,37.90,-122.07,2,,,,3,us-fcc-lms,2026-12-28
+us-x7acp,,,,99700,KMVQ-FM8,762833,US-CA,San Francisco,tx,38.02,-121.99,0.3,,,,3,us-fcc-lms,2026-12-28
 us-evb8e,,,,99700,K259BI,138715,US-CA,Ventura,tx,34.35,-119.34,0.05,,,,3,us-fcc-lms,2026-12-28
 us-x7acp,,,,99700,KMVQ-FM3,1090,US-CA,Walnut Creek,tx,37.88,-121.92,0.185,,,,3,us-fcc-lms,2026-12-28
 us-nhv5m,,,,99900,KTYD-FM1,14530,US-CA,"Buellton, Etc.",tx,34.59,-120.19,0.6,,,,3,us-fcc-lms,2026-12-28
 us-e19xy,,,,99900,K260AA,49101,US-CA,Carmel Valley,tx,36.53,-121.62,0.25,,,,3,us-fcc-lms,2026-12-28
 us-rccjy,,,,99900,KPHT-LP,192508,US-CA,Laytonville,tx,39.68,-123.48,0.1,,,,3,us-fcc-lms,2026-12-28
 us-8jvc9,,,,99900,KRCX-FM,56513,US-CA,Marysville,tx,39.21,-121.82,1.75,,,,3,us-fcc-lms,2026-12-28
-us-0hfet,,,,99900,KCIV,6504,US-CA,Mount Bullion,tx,37.51,-120.04,1.9,,,,3,us-fcc-lms,2026-12-28
-us-kwe5h,,,,99900,KOLA,55240,US-CA,San Bernardino,tx,33.97,-117.28,29.5,,,,3,us-fcc-lms,2026-12-28
-us-nhv5m,,,,99900,KTYD,14528,US-CA,Santa Barbara,tx,34.47,-119.68,2.25,,,,3,us-fcc-lms,2026-12-28
+us-0hfet,,,,99900,KCIV,6504,US-CA,Mount Bullion,tx,37.53,-120.03,1.9,,,,3,us-fcc-lms,2026-12-28
+us-kwe5h,,,,99900,KOLA,55240,US-CA,San Bernardino,tx,33.97,-117.29,29.5,,,,3,us-fcc-lms,2026-12-28
+us-nhv5m,,,,99900,KTYD,14528,US-CA,Santa Barbara,tx,34.47,-119.68,34,,,,3,us-fcc-lms,2026-12-28
 us-7z8fh,,,,99900,KDUB-LP,195674,US-CA,Watsonville,tx,36.95,-121.74,0.1,,,,3,us-fcc-lms,2026-12-28
 us-wwwx3,,,,99900,K260BQ,34544,US-CA,Willow Creek,tx,40.87,-123.73,0.056,,,,3,us-fcc-lms,2026-12-28
 us-0vkd6,,,,100100,K261CO,12914,US-CA,Bakersfield,tx,35.37,-119.00,0.038,,,,3,us-fcc-lms,2026-12-28
 us-0zjw6,,,,100100,K261AY,24946,US-CA,"Bridgeport, Etc.",tx,38.09,-119.15,0.008,,,,3,us-fcc-lms,2026-12-28
 us-d8z4b,,,,100100,K261AC,28585,US-CA,"China Lake, Etc.",tx,35.48,-117.68,0.009,,,,3,us-fcc-lms,2026-12-28
 us-tfjvh,,,,100100,K261EH,140417,US-CA,Clovis,tx,36.83,-119.48,0.002,,,,3,us-fcc-lms,2026-12-28
-us-vbgcv,,,,100100,KZRO,21223,US-CA,Dunsmuir,tx,41.02,-122.10,12.5,,,,3,us-fcc-lms,2026-12-28
-us-50ghv,,,,100100,KGBA-FM,66640,US-CA,Holtville,tx,32.80,-115.50,6,,,,3,us-fcc-lms,2026-12-28
+us-vbgcv,,,,100100,KZRO,21223,US-CA,Dunsmuir,tx,41.29,-122.24,12.5,,,,3,us-fcc-lms,2026-12-28
+us-50ghv,,,,100100,KGBA-FM,66640,US-CA,Holtville,tx,32.81,-115.50,6,,,,3,us-fcc-lms,2026-12-28
 us-f4b19,,,,100100,KKLJ,49854,US-CA,Julian,tx,33.16,-116.62,0.11,,,,3,us-fcc-lms,2026-12-28
 us-xf3va,,,,100100,KZST-FM1,55431,US-CA,Petaluma,tx,38.33,-122.59,0.046,,,,3,us-fcc-lms,2026-12-28
-us-j17mx,,,,100100,KGXY-LP,197365,US-CA,Point Bonita,tx,37.87,-122.54,0.05,,,,3,us-fcc-lms,2026-12-28
+us-j17mx,,,,100100,KGXY-LP,197365,US-CA,Point Bonita,tx,37.86,-122.58,0.05,,,,3,us-fcc-lms,2026-12-28
 us-gkz6m,,,,100100,KRAQ-LP,195336,US-CA,Rancho Mirage,tx,33.80,-116.23,0.003,,,,3,us-fcc-lms,2026-12-28
 us-xf3va,,,,100100,KZST-FM2,55436,US-CA,Rohnert Park Petalum,tx,38.39,-122.68,1.2,,,,3,us-fcc-lms,2026-12-28
-us-xf3va,,,,100100,KZST,55430,US-CA,Santa Rosa,tx,38.42,-122.68,0.06,,,,3,us-fcc-lms,2026-12-28
-us-jffa3,,,,100100,KQOD,9134,US-CA,Stockton,tx,38.02,-121.27,6,,,,3,us-fcc-lms,2026-12-28
+us-xf3va,,,,100100,KZST,55430,US-CA,Santa Rosa,tx,38.42,-122.68,6,,,,3,us-fcc-lms,2026-12-28
 us-5m0c4,,,,100100,KKZQ,85024,US-CA,Tehachapi,tx,35.07,-118.37,0.34,,,,3,us-fcc-lms,2026-12-28
+us-jffa3,1BAF,A0,,100100,KQOD,9134,US-CA,Stockton,tx,38.00,-121.21,6,,,,3,us-fcc-lms,2026-12-29
 us-rc3bq,,,,100300,KJMB-FM,29590,US-CA,Blythe,tx,33.62,-114.59,36,,,,3,us-fcc-lms,2026-12-28
 us-qr4cj,,,,100300,KHEX,31618,US-CA,Concow,tx,39.77,-121.48,1.65,,,,3,us-fcc-lms,2026-12-28
-us-22ch8,,,,100300,KWPT,49308,US-CA,Fortuna,tx,40.38,-124.16,12,,,,3,us-fcc-lms,2026-12-28
+us-22ch8,,,,100300,KWPT,49308,US-CA,Fortuna,tx,40.42,-124.11,12,,,,3,us-fcc-lms,2026-12-28
 us-vxnkn,,,,100300,KRQK,51264,US-CA,Lompoc,tx,34.74,-120.45,3.7,,,,3,us-fcc-lms,2026-12-28
 us-bmk7c,,,,100300,KKLQ,70038,US-CA,Los Angeles,tx,34.23,-118.07,5.4,,,,3,us-fcc-lms,2026-12-28
-us-dkmsj,,,,100300,K262DK,156181,US-CA,Muscatel,tx,36.77,-119.83,0.005,,,,3,us-fcc-lms,2026-12-28
-us-av3nn,,,,100300,KMAK,56145,US-CA,Orange Cove,tx,36.68,-119.34,0.072,,,,3,us-fcc-lms,2026-12-28
-us-q6qan,,,,100300,KBRG,68839,US-CA,San Jose,tx,37.11,-121.84,3.1,,,,3,us-fcc-lms,2026-12-28
+us-dkmsj,,,,100300,K262DK,156181,US-CA,Muscatel,tx,36.78,-119.86,0.1,,,,3,us-fcc-lms,2026-12-28
+us-av3nn,,,,100300,KMAK,56145,US-CA,Orange Cove,tx,36.75,-119.28,0.072,,,,3,us-fcc-lms,2026-12-28
+us-q6qan,,,,100300,KBRG,68839,US-CA,San Jose,tx,37.11,-121.84,14.5,,,,3,us-fcc-lms,2026-12-28
 us-bmk7c,,,,100300,KKLQ-FM2,198254,US-CA,Santa Clarita,tx,34.33,-118.60,0.1,,,,3,us-fcc-lms,2026-12-28
 us-56h8h,,,,100500,K263CE,78808,US-CA,Crescent City,tx,41.84,-124.13,0.041,,,,3,us-fcc-lms,2026-12-28
-us-m5cjp,,,,100500,KMQA,3395,US-CA,East Porterville,tx,35.81,-118.65,2,,,,3,us-fcc-lms,2026-12-28
-us-9d3qf,,,,100500,KTDE,35875,US-CA,Gualala,tx,38.77,-123.53,6,,,,3,us-fcc-lms,2026-12-28
+us-m5cjp,,,,100500,KMQA,3395,US-CA,East Porterville,tx,35.76,-118.76,2,,,,3,us-fcc-lms,2026-12-28
+us-9d3qf,,,,100500,KTDE,35875,US-CA,Gualala,tx,38.83,-123.57,6,,,,3,us-fcc-lms,2026-12-28
 us-vx4rr,,,,100500,K263CC,202104,US-CA,Heber,tx,32.74,-115.55,0.25,,,,3,us-fcc-lms,2026-12-28
-us-skx95,,,,100500,KMEN,88205,US-CA,Mendota,tx,36.75,-120.38,6,,,,3,us-fcc-lms,2026-12-28
+us-skx95,,,,100500,KMEN,88205,US-CA,Mendota,tx,36.65,-120.35,6,,,,3,us-fcc-lms,2026-12-28
 us-zszea,,,,100500,K263BH,144145,US-CA,New Auberry,tx,37.07,-119.43,0.02,,,,3,us-fcc-lms,2026-12-28
-us-xfhwc,,,,100500,KPSI-FM,35497,US-CA,Palm Springs,tx,33.87,-116.43,0.7,,,,3,us-fcc-lms,2026-12-28
+us-xfhwc,,,,100500,KPSI-FM,35497,US-CA,Palm Springs,tx,33.95,-116.41,25,,,,3,us-fcc-lms,2026-12-28
 us-81ta6,,,,100500,KZZO,65481,US-CA,Sacramento,tx,38.64,-121.09,115,,,,3,us-fcc-lms,2026-12-28
 us-qa2c2,,,,100500,KUPV-LP,197133,US-CA,Santa Rosa,tx,38.51,-122.66,0.002,,,,3,us-fcc-lms,2026-12-28
-us-sj6xv,,,,100500,KXDZ,70781,US-CA,Templeton,tx,35.51,-120.62,1.65,,,,3,us-fcc-lms,2026-12-28
+us-sj6xv,,,,100500,KXDZ,70781,US-CA,Templeton,tx,35.51,-120.62,1.35,,,,3,us-fcc-lms,2026-12-28
 us-z3xpb,,,,100500,KEFC-LP,123909,US-CA,Turlock,tx,37.51,-120.84,0.1,,,,3,us-fcc-lms,2026-12-28
 us-4zya3,,,,100500,K263AD,71380,US-CA,"Weaverville, Etc.",tx,40.72,-122.98,0.01,,,,3,us-fcc-lms,2026-12-28
 us-0zjw6,,,,100700,KIBS,24945,US-CA,Bishop,tx,37.42,-118.18,1,,,,3,us-fcc-lms,2026-12-28
 us-k8dms,,,,100700,KTHU,52509,US-CA,Corning,tx,39.89,-122.63,50,,,,3,us-fcc-lms,2026-12-28
 us-g7mqp,,,,100700,K264CI,138850,US-CA,Corona,tx,33.83,-117.64,0.013,,,,3,us-fcc-lms,2026-12-28
-us-y304w,,,,100700,K264CK,156322,US-CA,Fresno,tx,36.82,-119.88,0.25,,,,3,us-fcc-lms,2026-12-28
-us-qgjpz,,,,100700,KATJ-FM,29224,US-CA,George,tx,34.59,-117.30,0.26,,,,3,us-fcc-lms,2026-12-28
+us-y304w,,,,100700,K264CK,156322,US-CA,Fresno,tx,36.84,-119.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-qgjpz,,,,100700,KATJ-FM,29224,US-CA,George,tx,34.61,-117.29,0.26,,,,3,us-fcc-lms,2026-12-28
 us-v39x4,,,,100700,K264AF,87064,US-CA,Guasti,tx,34.04,-117.89,0.25,,,,3,us-fcc-lms,2026-12-28
 us-re158,,,,100700,K264CQ,141734,US-CA,Los Angeles,tx,34.02,-118.35,0.06,,,,3,us-fcc-lms,2026-12-28
 us-8ka9f,,,,100700,K264AL,144179,US-CA,Merced,tx,37.29,-120.48,0.12,,,,3,us-fcc-lms,2026-12-28
-us-7efm2,,,,100700,KPRC-FM,8204,US-CA,Salinas,tx,36.53,-121.62,1.4,,,,3,us-fcc-lms,2026-12-28
 us-zndje,,,,100700,KFBG,42117,US-CA,San Diego,tx,32.84,-117.25,26,,,,3,us-fcc-lms,2026-12-28
-us-decvk,,,,100700,KCLA-LP,197367,US-CA,San Pedro,tx,33.73,-118.29,0.064,,,,3,us-fcc-lms,2026-12-28
-us-4hs17,,,,100700,KVVZ,40136,US-CA,San Rafael,tx,37.99,-122.50,6,,,,3,us-fcc-lms,2026-12-28
+us-decvk,,,,100700,KCLA-LP,197367,US-CA,San Pedro,tx,33.74,-118.29,0.05,,,,3,us-fcc-lms,2026-12-28
+us-4hs17,,,,100700,KVVZ,40136,US-CA,San Rafael,tx,37.98,-122.53,6,,,,3,us-fcc-lms,2026-12-28
 us-pzra9,,,,100700,KGXX,183357,US-CA,Susanville,tx,40.44,-120.64,1.5,,,,3,us-fcc-lms,2026-12-28
 us-ej2qv,,,,100700,KHAY,35848,US-CA,Ventura,tx,34.35,-119.33,39,,,,3,us-fcc-lms,2026-12-28
 us-z0w8m,,,,100700,K264BP,151072,US-CA,West Sonora,tx,38.01,-120.36,0.01,,,,3,us-fcc-lms,2026-12-28
+us-7efm2,1958,A0,,100700,KPRC-FM,8204,US-CA,Salinas,tx,36.53,-121.62,1.4,,,,3,us-fcc-lms,2026-12-29
 us-y6x9e,,,,100900,K265BT,19842,US-CA,Arcata,tx,40.73,-123.98,0.25,,,,3,us-fcc-lms,2026-12-28
-us-cz2t5,,,,100900,KAEH,3727,US-CA,Beaumont,tx,33.94,-116.97,1.5,,,,3,us-fcc-lms,2026-12-28
+us-cz2t5,,,,100900,KAEH,3727,US-CA,Beaumont,tx,33.91,-117.00,1.5,,,,3,us-fcc-lms,2026-12-28
 us-pbewg,,,,100900,KHMU,183310,US-CA,Buttonwillow,tx,35.33,-119.72,3.8,,,,3,us-fcc-lms,2026-12-28
 us-av42k,,,,100900,K265FH,141752,US-CA,Cathedral City,tx,33.87,-116.43,0.19,,,,3,us-fcc-lms,2026-12-28
 us-pvpzr,,,,100900,K265AA,1116,US-CA,"Chester, Etc.",tx,40.24,-121.03,0.025,,,,3,us-fcc-lms,2026-12-28
@@ -1021,32 +1025,32 @@ us-c1z9s,,,,100900,KTPI-FM,84860,US-CA,Johannesburg,tx,35.48,-117.70,1.5,,,,3,us
 us-nkghc,,,,100900,KPEG-LP,191955,US-CA,Lompoc,tx,34.63,-120.47,0.1,,,,3,us-fcc-lms,2026-12-28
 us-dwt63,,,,100900,K265FI,200633,US-CA,Pismo Beach,tx,35.16,-120.64,0.25,,,,3,us-fcc-lms,2026-12-28
 us-msa74,,,,100900,K265CY,15875,US-CA,San Jose,tx,37.16,-121.91,0.007,,,,3,us-fcc-lms,2026-12-28
-us-hgcyw,,,,100900,KMIX,60420,US-CA,Tracy,tx,37.78,-121.36,6,,,,3,us-fcc-lms,2026-12-28
+us-hgcyw,,,,100900,KMIX,60420,US-CA,Tracy,tx,37.62,-121.40,6,,,,3,us-fcc-lms,2026-12-28
 us-kyf6q,,,,100900,KVCB-LP,192237,US-CA,Vacaville,tx,38.34,-121.98,0.1,,,,3,us-fcc-lms,2026-12-28
-us-x5hn1,,,,101100,KHYL,10144,US-CA,Auburn,tx,38.86,-121.03,36,,,,3,us-fcc-lms,2026-12-28
 us-ecyg7,,,,101100,K266CG,138886,US-CA,Bakersfield,tx,35.47,-119.03,0.25,,,,3,us-fcc-lms,2026-12-28
 us-19hq0,,,,101100,K266BX,141317,US-CA,Cactus City,tx,33.66,-115.99,0.01,,,,3,us-fcc-lms,2026-12-28
 us-6xk8q,,,,101100,K266BD,141381,US-CA,Carmel Valley,tx,36.55,-121.79,0.099,,,,3,us-fcc-lms,2026-12-28
 us-v2rfn,,,,101100,KFUG-LP,196881,US-CA,Crescent City,tx,41.75,-124.17,0.1,,,,3,us-fcc-lms,2026-12-28
 us-mvwns,,,,101100,KWYE,18406,US-CA,Fresno,tx,36.93,-119.64,10,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,101100,K275BO,72001,US-CA,Las Cruces,tx,34.52,-119.96,0.01,,,,3,us-fcc-lms,2026-12-28
-us-q57ak,,,,101100,KRTH,28631,US-CA,Los Angeles,tx,34.23,-118.07,16,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,101100,K275BO,72001,US-CA,Las Cruces,tx,34.53,-119.96,0.01,,,,3,us-fcc-lms,2026-12-28
+us-q57ak,,,,101100,KRTH,28631,US-CA,Los Angeles,tx,34.23,-118.07,51,,,,3,us-fcc-lms,2026-12-28
 us-1jby1,,,,101100,KWCA,86670,US-CA,Palo Cedro,tx,40.65,-122.52,4.9,,,,3,us-fcc-lms,2026-12-28
 us-a4782,,,,101100,KVIB-LP,197704,US-CA,San Diego,tx,32.73,-117.15,0.05,,,,3,us-fcc-lms,2026-12-28
+us-x5hn1,14F7,A0,,101100,KHYL,10144,US-CA,Auburn,tx,38.86,-121.03,36,,,,3,us-fcc-lms,2026-12-29
 us-knnge,,,,101300,KWIE,191522,US-CA,Hinkley,tx,34.86,-117.05,2.25,,,,3,us-fcc-lms,2026-12-28
-us-4p952,,,,101300,KATY-FM,33611,US-CA,Idyllwild,tx,33.73,-116.71,1.55,,,,3,us-fcc-lms,2026-12-28
+us-4p952,,,,101300,KATY-FM,33611,US-CA,Idyllwild,tx,33.73,-116.75,1.55,,,,3,us-fcc-lms,2026-12-28
 us-31cne,,,,101300,K267BA,84014,US-CA,Lakeport,tx,39.04,-122.77,0.01,,,,3,us-fcc-lms,2026-12-28
 us-eh20n,,,,101300,KERW,63523,US-CA,Los Osos-Baywood Par,tx,35.36,-120.66,3.6,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,101300,K267AJ,91890,US-CA,Mt. Shasta,tx,41.29,-122.24,0.013,,,,3,us-fcc-lms,2026-12-28
 us-8ed69,,,,101300,KRGR-LP,124092,US-CA,Paradise,tx,39.75,-121.62,0.005,,,,3,us-fcc-lms,2026-12-28
-us-ttegq,,,,101300,KIOI-FM2,90740,US-CA,Pleasanton,tx,37.66,-121.93,0.9,,,,3,us-fcc-lms,2026-12-28
 us-k7cfw,,,,101300,K267CG,82178,US-CA,Porterville,tx,36.10,-119.05,0.25,,,,3,us-fcc-lms,2026-12-28
-us-ttegq,,,,101300,KIOI,34930,US-CA,San Francisco,tx,37.69,-122.44,125,,,,3,us-fcc-lms,2026-12-28
 us-jdzf8,,,,101300,KLPU-LP,787122,US-CA,Ventura,tx,34.28,-119.28,0.05,,,,3,us-fcc-lms,2026-12-28
-us-ttegq,,,,101300,KIOI-FM1,4085,US-CA,Walnut Creek,tx,37.93,-122.12,0.15,,,,3,us-fcc-lms,2026-12-28
+us-ttegq,1694,A0,,101300,KIOI-FM2,90740,US-CA,Pleasanton,tx,37.66,-121.93,0.9,,,,3,us-fcc-lms,2026-12-29
+us-ttegq,1694,A0,,101300,KIOI,34930,US-CA,San Francisco,tx,37.69,-122.44,125,,,,3,us-fcc-lms,2026-12-29
+us-ttegq,1694,A0,,101300,KIOI-FM1,4085,US-CA,Walnut Creek,tx,37.93,-122.12,0.15,,,,3,us-fcc-lms,2026-12-29
 us-eda8x,,,,101500,KOCL-LP,195397,US-CA,Anaheim,tx,33.85,-117.88,0.1,,,,3,us-fcc-lms,2026-12-28
 us-2ea57,,,,101500,KIXF,68412,US-CA,Baker,tx,35.44,-115.92,4.3,,,,3,us-fcc-lms,2026-12-28
-us-67133,,,,101500,KGFM,36234,US-CA,Bakersfield,tx,35.35,-119.01,1,,,,3,us-fcc-lms,2026-12-28
+us-67133,,,,101500,KGFM,36234,US-CA,Bakersfield,tx,35.44,-118.74,6.7,,,,3,us-fcc-lms,2026-12-28
 us-12fnn,,,,101500,K268CH,157274,US-CA,Blythe,tx,33.62,-114.50,0.01,,,,3,us-fcc-lms,2026-12-28
 us-yvvx3,,,,101500,KORM-LP,124781,US-CA,Corona,tx,33.83,-117.50,0.1,,,,3,us-fcc-lms,2026-12-28
 us-1mbw4,,,,101500,KQSG-LP,196570,US-CA,El Monte,tx,34.06,-118.12,0.1,,,,3,us-fcc-lms,2026-12-28
@@ -1058,29 +1062,29 @@ us-3ffdf,,,,101500,KQBH-LP,194772,US-CA,Los Angeles,tx,34.04,-118.20,0.05,,,,3,u
 us-8jh7j,,,,101500,KFQM-LP,196468,US-CA,Los Angeles,tx,34.05,-118.55,0.05,,,,3,us-fcc-lms,2026-12-28
 us-9bv7r,,,,101500,K268DD,144884,US-CA,Los Angeles,tx,34.01,-118.37,0.065,,,,3,us-fcc-lms,2026-12-28
 us-wgvem,,,,101500,KZKA-LP,196700,US-CA,Los Angeles,tx,34.05,-118.26,0.025,,,,3,us-fcc-lms,2026-12-28
-us-msa74,,,,101500,KAMB,34427,US-CA,Merced,tx,37.47,-120.24,1.85,,,,3,us-fcc-lms,2026-12-28
+us-msa74,,,,101500,KAMB,34427,US-CA,Merced,tx,37.53,-120.03,1.85,,,,3,us-fcc-lms,2026-12-28
 us-1ctt1,,,,101500,KOCI-LP,124219,US-CA,Newport Beach,tx,33.63,-117.91,0.042,,,,3,us-fcc-lms,2026-12-28
 us-4fdxr,,,,101500,KOCC-LP,124258,US-CA,Oxnard,tx,34.20,-119.16,0.1,,,,3,us-fcc-lms,2026-12-28
 us-7mrch,,,,101500,K268AH,82427,US-CA,Palm Springs,tx,33.87,-116.23,0.25,,,,3,us-fcc-lms,2026-12-28
-us-venj7,,,,101500,KROJ-LP,196858,US-CA,Panorama City,tx,34.29,-118.43,0.04,,,,3,us-fcc-lms,2026-12-28
-us-cdgj4,,,,101500,K268AJ,83453,US-CA,Redding,tx,40.66,-122.37,0.001,,,,3,us-fcc-lms,2026-12-28
-us-gkv6f,,,,101500,KGB-FM,34454,US-CA,San Diego,tx,32.73,-117.08,50,,,,3,us-fcc-lms,2026-12-28
+us-venj7,,,,101500,KROJ-LP,196858,US-CA,Panorama City,tx,34.26,-118.42,0.1,,,,3,us-fcc-lms,2026-12-28
+us-cdgj4,,,,101500,K268AJ,83453,US-CA,Redding,tx,40.65,-122.52,0.01,,,,3,us-fcc-lms,2026-12-28
 us-dj5dv,,,,101500,KSDE-LP,787918,US-CA,San Dimas,tx,34.10,-117.80,0.1,,,,3,us-fcc-lms,2026-12-28
 us-5ngbr,,,,101500,KZNQ-LP,196311,US-CA,Santa Clarita,tx,34.43,-118.58,0.1,,,,3,us-fcc-lms,2026-12-28
 us-kxgc3,,,,101500,KTKE,88673,US-CA,Truckee,tx,39.24,-120.14,0.14,,,,3,us-fcc-lms,2026-12-28
 us-qfn2z,,,,101500,K268DU,200953,US-CA,Victorville,tx,34.61,-117.29,0.01,,,,3,us-fcc-lms,2026-12-28
-us-z0vdx,,,,101500,KCCL,52516,US-CA,Woodland,tx,38.58,-121.73,5.7,,,,3,us-fcc-lms,2026-12-28
+us-z0vdx,,,,101500,KCCL,52516,US-CA,Woodland,tx,38.60,-121.68,5.7,,,,3,us-fcc-lms,2026-12-28
+us-gkv6f,1991,A0,,101500,KGB-FM,34454,US-CA,San Diego,tx,32.73,-117.08,50,,,,3,us-fcc-lms,2026-12-29
 us-hmyp3,,,,101700,KMWM,191562,US-CA,Alturas,tx,41.50,-120.62,0.5,,,,3,us-fcc-lms,2026-12-28
 us-34br5,,,,101700,KXSB,43999,US-CA,Big Bear Lake,tx,34.21,-116.87,0.3,,,,3,us-fcc-lms,2026-12-28
 us-dcfsf,,,,101700,KCDU,54621,US-CA,Carmel,tx,36.55,-121.79,2.35,,,,3,us-fcc-lms,2026-12-28
 us-7e1ec,,,,101700,K269AT,21748,US-CA,Grenada,tx,41.61,-122.62,0.007,,,,3,us-fcc-lms,2026-12-28
-us-078mb,,,,101700,KEGE,164155,US-CA,Hamilton City,tx,39.83,-122.04,0.53,,,,3,us-fcc-lms,2026-12-28
+us-078mb,,,,101700,KEGE,164155,US-CA,Hamilton City,tx,39.95,-121.72,0.53,,,,3,us-fcc-lms,2026-12-28
 us-vczvp,,,,101700,KKIQ-FM1,67660,US-CA,Hayward,tx,37.68,-122.08,0.46,,,,3,us-fcc-lms,2026-12-28
 us-hjjh5,,,,101700,K269FA,143153,US-CA,Huron,tx,36.20,-120.10,0.1,,,,3,us-fcc-lms,2026-12-28
 us-2hmw2,,,,101700,KSBL,35592,US-CA,Isla Vista,tx,34.50,-119.85,0.89,,,,3,us-fcc-lms,2026-12-28
 us-041nx,,,,101700,KJNI-LP,193349,US-CA,Lake Elsinore,tx,33.66,-117.26,0.1,,,,3,us-fcc-lms,2026-12-28
 us-gkjsz,,,,101700,K269DD,51180,US-CA,"Lakehead, Etc.",tx,40.91,-122.44,0.045,,,,3,us-fcc-lms,2026-12-28
-us-vczvp,,,,101700,KKIQ,67818,US-CA,Livermore,tx,37.59,-121.66,2.45,,,,3,us-fcc-lms,2026-12-28
+us-vczvp,,,,101700,KKIQ,67818,US-CA,Livermore,tx,37.59,-121.66,4.1,,,,3,us-fcc-lms,2026-12-28
 us-x1s6e,,,,101700,KHTH-FM1,22891,US-CA,Petaluma,tx,38.33,-122.60,0.045,,,,3,us-fcc-lms,2026-12-28
 us-5y51r,,,,101700,K269FB,147348,US-CA,San Francisco,tx,37.79,-122.41,0.24,,,,3,us-fcc-lms,2026-12-28
 us-3r1xn,,,,101700,K269GX,201259,US-CA,San Jose,tx,37.32,-121.76,0.06,,,,3,us-fcc-lms,2026-12-28
@@ -1091,49 +1095,49 @@ us-vczvp,,,,101700,KKIQ-FM2,67820,US-CA,Tracy,tx,37.78,-121.36,0.845,,,,3,us-fcc
 us-hk0js,,,,101900,KYAD-LP,196442,US-CA,Bakersfield,tx,35.38,-118.95,0.1,,,,3,us-fcc-lms,2026-12-28
 us-tqq80,,,,101900,K270AI,88469,US-CA,Cathedral City,tx,33.87,-116.43,0.095,,,,3,us-fcc-lms,2026-12-28
 us-1gtxr,,,,101900,KLBN,29296,US-CA,Fresno,tx,37.07,-119.43,2.25,,,,3,us-fcc-lms,2026-12-28
-us-zzarn,,,,101900,KSCA,24548,US-CA,Glendale,tx,34.23,-118.07,3.2,,,,3,us-fcc-lms,2026-12-28
+us-zzarn,,,,101900,KSCA,24548,US-CA,Glendale,tx,34.22,-118.06,4.8,,,,3,us-fcc-lms,2026-12-28
 us-8rdrk,,,,101900,K270AV,144768,US-CA,Mendocino,tx,39.34,-123.78,0.01,,,,3,us-fcc-lms,2026-12-28
 us-tj5ab,,,,101900,K270BE,143581,US-CA,Modesto,tx,37.63,-121.00,0.24,,,,3,us-fcc-lms,2026-12-28
 us-hnr90,,,,101900,K270AA,18802,US-CA,Redding,tx,40.61,-122.38,0.09,,,,3,us-fcc-lms,2026-12-28
 us-zzarn,,,,101900,KSCA-FM1,190827,US-CA,Santa Clarita,tx,34.33,-118.60,0.09,,,,3,us-fcc-lms,2026-12-28
-us-d67za,,,,101900,KMRT-LP,788328,US-CA,Santa Cruz,tx,37.08,-121.85,0.004,,,,3,us-fcc-lms,2026-12-28
-us-x0v8j,,,,101900,KHHM,50302,US-CA,Shingle Springs,tx,38.89,-120.97,47,,,,3,us-fcc-lms,2026-12-28
+us-d67za,,,,101900,KMRT-LP,788328,US-CA,Santa Cruz,tx,37.04,-121.97,0.1,,,,3,us-fcc-lms,2026-12-28
+us-x0v8j,,,,101900,KHHM,50302,US-CA,Shingle Springs,tx,38.85,-120.94,47,,,,3,us-fcc-lms,2026-12-28
 us-0xtrc,,,,101900,KJVV,189522,US-CA,Twentynine Palms,tx,34.15,-116.20,1,,,,3,us-fcc-lms,2026-12-28
 us-symfm,,,,102100,K271DD,81345,US-CA,Bakersfield,tx,35.45,-119.21,0.25,,,,3,us-fcc-lms,2026-12-28
 us-s16k3,,,,102100,K271BP,151853,US-CA,Carmel,tx,36.55,-121.79,0.099,,,,3,us-fcc-lms,2026-12-28
 us-4ek7d,,,,102100,KSSI,60883,US-CA,China Lake,tx,35.48,-117.70,1.55,,,,3,us-fcc-lms,2026-12-28
 us-symfm,,,,102100,K271DF,144609,US-CA,Conner,tx,35.20,-119.09,0.065,,,,3,us-fcc-lms,2026-12-28
-us-w155h,,,,102100,KLVJ,51503,US-CA,Encinitas,tx,32.84,-117.25,6.5,,,,3,us-fcc-lms,2026-12-28
-us-f66jb,,,,102100,KRKC-FM,34885,US-CA,King City,tx,36.04,-121.01,2.85,,,,3,us-fcc-lms,2026-12-28
+us-w155h,,,,102100,KLVJ,51503,US-CA,Encinitas,tx,32.84,-117.25,26.5,,,,3,us-fcc-lms,2026-12-28
+us-f66jb,,,,102100,KRKC-FM,34885,US-CA,King City,tx,35.95,-121.00,2.85,,,,3,us-fcc-lms,2026-12-28
 us-gd3tx,,,,102100,KCEZ,55437,US-CA,Los Molinos,tx,39.89,-122.63,25,,,,3,us-fcc-lms,2026-12-28
 us-mtfhd,,,,102100,K271AC,59093,US-CA,Ojai,tx,34.35,-119.34,0.01,,,,3,us-fcc-lms,2026-12-28
 us-0q39d,,,,102100,K271BV,148589,US-CA,Orcutt,tx,34.90,-120.59,0.25,,,,3,us-fcc-lms,2026-12-28
 us-52w4w,,,,102100,K271CY,202913,US-CA,Oxnard,tx,34.24,-119.20,0.25,,,,3,us-fcc-lms,2026-12-28
 us-5z0ta,,,,102100,KRBQ-FM2,137626,US-CA,San Francisco,tx,37.88,-121.92,1,,,,3,us-fcc-lms,2026-12-28
-us-5z0ta,,,,102100,KRBQ,65486,US-CA,San Francisco,tx,37.85,-122.50,16,,,,3,us-fcc-lms,2026-12-28
+us-5z0ta,,,,102100,KRBQ,65486,US-CA,San Francisco,tx,37.85,-122.50,33,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,102100,K271CJ,72007,US-CA,Scotia,tx,40.50,-124.29,0.14,,,,3,us-fcc-lms,2026-12-28
 us-d6qkf,,,,102100,K271BX,140748,US-CA,Stockton,tx,37.96,-121.28,0.019,,,,3,us-fcc-lms,2026-12-28
 us-yg7k7,,,,102300,KZXY-FM,57920,US-CA,Apple Valley,tx,34.41,-117.19,6,,,,3,us-fcc-lms,2026-12-28
 us-rhqrt,,,,102300,KCHC-LP,785862,US-CA,Chowchilla,tx,37.11,-120.20,0.1,,,,3,us-fcc-lms,2026-12-28
 us-nye0d,,,,102300,KJLH,64639,US-CA,Compton,tx,34.00,-118.36,5.6,,,,3,us-fcc-lms,2026-12-28
-us-62dd1,,,,102300,KBLO,54541,US-CA,Corcoran,tx,36.11,-119.38,19.5,,,,3,us-fcc-lms,2026-12-28
+us-62dd1,,,,102300,KBLO,54541,US-CA,Corcoran,tx,36.18,-119.40,19.5,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,102300,K272AY,71987,US-CA,Crescent City,tx,41.52,-123.93,0.01,,,,3,us-fcc-lms,2026-12-28
 us-hmh6k,,,,102300,K272DI,59089,US-CA,Fillmore,tx,34.33,-119.04,0.01,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,102300,K272DX,142323,US-CA,Grass Valley,tx,39.25,-120.96,0.01,,,,3,us-fcc-lms,2026-12-28
-us-s82hy,,,,102300,KRHQ,43132,US-CA,Indio,tx,33.72,-116.22,2.6,,,,3,us-fcc-lms,2026-12-28
+us-s82hy,,,,102300,KRHQ,43132,US-CA,Indio,tx,33.87,-116.23,2.6,,,,3,us-fcc-lms,2026-12-28
 us-a3gf5,,,,102300,K272FI,156050,US-CA,Lancaster,tx,34.74,-118.13,0.008,,,,3,us-fcc-lms,2026-12-28
-us-vf9g9,,,,102300,KJSN,12960,US-CA,Modesto,tx,37.68,-120.93,6,,,,3,us-fcc-lms,2026-12-28
 us-5xdas,,,,102300,KYOE,16414,US-CA,Point Arena,tx,38.90,-123.54,1.2,,,,3,us-fcc-lms,2026-12-28
 us-za5rn,,,,102300,K272FQ,158467,US-CA,Riverside,tx,33.97,-117.29,0.055,,,,3,us-fcc-lms,2026-12-28
 us-ygqg8,,,,102300,K272DT,84008,US-CA,Santa Barbara,tx,34.47,-119.68,0.115,,,,3,us-fcc-lms,2026-12-28
 us-fzgzp,,,,102300,K272GD,144742,US-CA,South Fresno,tx,36.84,-119.81,0.005,,,,3,us-fcc-lms,2026-12-28
 us-7e1ec,,,,102300,KHWA,68152,US-CA,Weed,tx,41.22,-122.31,4.8,,,,3,us-fcc-lms,2026-12-28
+us-vf9g9,19A5,A0,,102300,KJSN,12960,US-CA,Modesto,tx,37.68,-120.92,6,,,,3,us-fcc-lms,2026-12-29
 us-g39qt,,,,102500,K273CB,141845,US-CA,Bakersfield,tx,35.49,-118.89,0.25,,,,3,us-fcc-lms,2026-12-28
 us-a4am2,,,,102500,K273CO,156211,US-CA,Big Bear City,tx,34.28,-116.90,0.015,,,,3,us-fcc-lms,2026-12-28
 us-wjw5k,,,,102500,KGGN,184593,US-CA,Hemet,tx,33.59,-116.94,4.3,,,,3,us-fcc-lms,2026-12-28
 us-1f0p9,,,,102500,KCNQ,36324,US-CA,Kernville,tx,35.62,-118.44,0.13,,,,3,us-fcc-lms,2026-12-28
 us-7rmav,,,,102500,KDUQ,21497,US-CA,Ludlow,tx,34.72,-116.17,6,,,,3,us-fcc-lms,2026-12-28
-us-qcsv6,,,,102500,K273CT,143607,US-CA,Oxnard,tx,34.24,-119.20,0.12,,,,3,us-fcc-lms,2026-12-28
+us-qcsv6,,,,102500,K273CT,143607,US-CA,Oxnard,tx,34.24,-119.20,0.15,,,,3,us-fcc-lms,2026-12-28
 us-9j8aw,,,,102500,K273CU,156231,US-CA,Petaluma,tx,38.33,-122.60,0.125,,,,3,us-fcc-lms,2026-12-28
 us-8rdrk,,,,102500,KNHT,17412,US-CA,Rio Dell,tx,40.50,-124.29,4.5,,,,3,us-fcc-lms,2026-12-28
 us-7hebw,,,,102500,KDON-FM,26930,US-CA,Salinas,tx,36.76,-121.50,15,,,,3,us-fcc-lms,2026-12-28
@@ -1141,51 +1145,51 @@ us-c066x,,,,102500,KXSF-LP,192498,US-CA,San Francisco,tx,37.76,-122.45,0.002,,,,
 us-kawp1,,,,102500,KSFP-LP,195885,US-CA,San Francisco,tx,37.76,-122.45,0.002,,,,3,us-fcc-lms,2026-12-28
 us-0zh2c,,,,102500,KSNI-FM,4122,US-CA,Santa Maria,tx,34.84,-120.40,13.5,,,,3,us-fcc-lms,2026-12-28
 us-csjzf,,,,102500,KSFM,59598,US-CA,Woodland,tx,38.59,-121.73,50,,,,3,us-fcc-lms,2026-12-28
-us-ebn4p,,,,102700,KHGE,48777,US-CA,Fresno,tx,36.82,-119.51,50,,,,3,us-fcc-lms,2026-12-28
 us-35x3q,,,,102700,KWVF,190436,US-CA,Guerneville,tx,38.49,-123.03,1.6,,,,3,us-fcc-lms,2026-12-28
-us-437ww,,,,102700,KIIS-FM,19218,US-CA,Los Angeles,tx,34.23,-118.07,4,,,,3,us-fcc-lms,2026-12-28
 us-ygyj5,,,,102700,KKRO,40829,US-CA,Red Bluff,tx,40.34,-121.95,5.5,,,,3,us-fcc-lms,2026-12-28
 us-bf4mf,,,,102700,K274CJ,156339,US-CA,Santa Barbara,tx,34.47,-119.68,0.07,,,,3,us-fcc-lms,2026-12-28
-us-437ww,,,,102700,KIIS-FM1,198147,US-CA,Santa Clarita,tx,34.33,-118.60,0.21,,,,3,us-fcc-lms,2026-12-28
 us-29kt7,,,,102700,K274CG,140902,US-CA,Sonora,tx,38.01,-120.36,0.25,,,,3,us-fcc-lms,2026-12-28
 us-m3mb5,,,,102700,K274DA,141869,US-CA,Thousand Palms,tx,33.87,-116.43,0.175,,,,3,us-fcc-lms,2026-12-28
-us-247p4,,,,102900,KBLX-FM5,762865,US-CA,Berkeley,tx,37.74,-122.00,0.11,,,,3,us-fcc-lms,2026-12-28
+us-ebn4p,131C,A0,,102700,KHGE,48777,US-CA,Fresno,tx,36.82,-119.51,50,,,,3,us-fcc-lms,2026-12-29
+us-437ww,1602,A0,,102700,KIIS-FM,19218,US-CA,Los Angeles,tx,34.23,-118.07,8,,,,3,us-fcc-lms,2026-12-29
+us-437ww,1602,A0,,102700,KIIS-FM1,198147,US-CA,Santa Clarita,tx,34.33,-118.60,0.21,,,,3,us-fcc-lms,2026-12-29
 us-9s2m3,,,,102900,KBLX-FM,28670,US-CA,Berkeley,tx,37.69,-122.44,7.2,,,,3,us-fcc-lms,2026-12-28
-us-evhba,,,,102900,KBLX-FM7,762868,US-CA,Berkeley,tx,38.02,-121.99,0.3,,,,3,us-fcc-lms,2026-12-28
-us-fdx3f,,,,102900,KBLX-FM4,762864,US-CA,Berkeley,tx,37.82,-122.06,0.19,,,,3,us-fcc-lms,2026-12-28
-us-z6zk2,,,,102900,KBLX-FM6,762867,US-CA,Berkeley,tx,37.90,-122.07,0.099,,,,3,us-fcc-lms,2026-12-28
-us-zmg3g,,,,102900,KBLX-FM3,762863,US-CA,Berkeley,tx,37.88,-122.22,0.475,,,,3,us-fcc-lms,2026-12-28
+us-9s2m3,,,,102900,KBLX-FM3,762863,US-CA,Berkeley,tx,37.88,-122.22,0.475,,,,3,us-fcc-lms,2026-12-28
+us-9s2m3,,,,102900,KBLX-FM4,762864,US-CA,Berkeley,tx,37.82,-122.06,0.19,,,,3,us-fcc-lms,2026-12-28
+us-9s2m3,,,,102900,KBLX-FM5,762865,US-CA,Berkeley,tx,37.74,-122.00,0.11,,,,3,us-fcc-lms,2026-12-28
+us-9s2m3,,,,102900,KBLX-FM6,762867,US-CA,Berkeley,tx,37.90,-122.07,0.099,,,,3,us-fcc-lms,2026-12-28
+us-9s2m3,,,,102900,KBLX-FM7,762868,US-CA,Berkeley,tx,38.02,-121.99,0.3,,,,3,us-fcc-lms,2026-12-28
 us-6wy27,,,,102900,KZWS-LP,195417,US-CA,Davis,tx,38.55,-121.73,0.06,,,,3,us-fcc-lms,2026-12-28
 us-hb3cv,,,,102900,KDPT-LP,123601,US-CA,Dos Palos,tx,36.98,-120.64,0.1,,,,3,us-fcc-lms,2026-12-28
 us-c53qn,,,,102900,K275BH,156442,US-CA,Elk Grove,tx,38.45,-121.35,0.023,,,,3,us-fcc-lms,2026-12-28
 us-22ch8,,,,102900,K275BI,83671,US-CA,Eureka,tx,40.83,-124.00,0.099,,,,3,us-fcc-lms,2026-12-28
-us-tqey2,,,,102900,KIWI,8108,US-CA,Mcfarland,tx,35.49,-119.20,25,,,,3,us-fcc-lms,2026-12-28
+us-tqey2,,,,102900,KIWI,8108,US-CA,Mcfarland,tx,35.32,-119.71,25,,,,3,us-fcc-lms,2026-12-28
 us-awvsq,,,,102900,K275CU,152173,US-CA,Monterey,tx,36.51,-121.72,0.23,,,,3,us-fcc-lms,2026-12-28
-us-x8zrq,,,,102900,KXLM,34349,US-CA,Oxnard,tx,34.22,-119.22,5.5,,,,3,us-fcc-lms,2026-12-28
+us-x8zrq,,,,102900,KXLM,34349,US-CA,Oxnard,tx,34.24,-119.20,5.5,,,,3,us-fcc-lms,2026-12-28
 us-8s2fb,,,,102900,K275CO,139391,US-CA,Paradise,tx,39.65,-121.46,0.19,,,,3,us-fcc-lms,2026-12-28
 us-9wm6s,,,,102900,K275CE,145044,US-CA,Patterson,tx,37.63,-121.00,0.23,,,,3,us-fcc-lms,2026-12-28
 us-y9aar,,,,102900,KLFU,762232,US-CA,Randsburg,tx,35.48,-117.70,0.36,,,,3,us-fcc-lms,2026-12-28
 us-hk26w,,,,102900,KLQV,51164,US-CA,San Diego,tx,32.84,-117.25,30,,,,3,us-fcc-lms,2026-12-28
 us-86cx8,,,,102900,K275CJ,158576,US-CA,Santa Maria,tx,34.90,-120.59,0.091,,,,3,us-fcc-lms,2026-12-28
-us-yjrpn,,,,102900,KWYL,67816,US-CA,South Lake Tahoe,tx,39.15,-119.88,7.2,,,,3,us-fcc-lms,2026-12-28
+us-yjrpn,,,,102900,KWYL,67816,US-CA,South Lake Tahoe,tx,39.31,-119.88,39,,,,3,us-fcc-lms,2026-12-28
 us-by556,,,,102900,K275BT,139848,US-CA,Stockton,tx,37.96,-121.28,0.038,,,,3,us-fcc-lms,2026-12-28
-us-9rw5w,,,,103100,KKCY,52507,US-CA,Colusa,tx,39.21,-122.01,0.135,,,,3,us-fcc-lms,2026-12-28
+us-9rw5w,,,,103100,KKCY,52507,US-CA,Colusa,tx,39.21,-121.82,0.135,,,,3,us-fcc-lms,2026-12-28
 us-d4em0,,,,103100,K276AV,60601,US-CA,Happy Camp,tx,41.86,-123.35,0.058,,,,3,us-fcc-lms,2026-12-28
 us-3myda,,,,103100,KAAT-FM1,132814,US-CA,Merced,tx,37.42,-119.75,0.13,,,,3,us-fcc-lms,2026-12-28
 us-qr5ct,,,,103100,KDLE,33904,US-CA,Newport Beach,tx,33.61,-117.81,0.3,,,,3,us-fcc-lms,2026-12-28
-us-3myda,,,,103100,KAAT,8341,US-CA,Oakhurst,tx,37.45,-119.45,25,,,,3,us-fcc-lms,2026-12-28
-us-ywyaa,,,,103100,KGAY-FM,11747,US-CA,Palm Desert,tx,33.87,-116.43,0.64,,,,3,us-fcc-lms,2026-12-28
-us-8ay29,,,,103100,KLUN,2243,US-CA,Paso Robles,tx,35.63,-120.69,1.1,,,,3,us-fcc-lms,2026-12-28
+us-3myda,,,,103100,KAAT,8341,US-CA,Oakhurst,tx,37.45,-119.63,25,,,,3,us-fcc-lms,2026-12-28
+us-ywyaa,,,,103100,KGAY-FM,11747,US-CA,Palm Desert,tx,33.87,-116.43,1.9,,,,3,us-fcc-lms,2026-12-28
+us-8ay29,,,,103100,KLUN,2243,US-CA,Paso Robles,tx,35.65,-120.74,1.1,,,,3,us-fcc-lms,2026-12-28
 us-tgntr,,,,103100,KHRD,82720,US-CA,Redding,tx,40.65,-122.53,4.2,,,,3,us-fcc-lms,2026-12-28
 us-6ynv2,,,,103100,KUTZ-LP,196604,US-CA,Sacramento,tx,38.56,-121.45,0.08,,,,3,us-fcc-lms,2026-12-28
 us-2h9yh,,,,103100,KIPW-LP,193652,US-CA,Salinas,tx,36.66,-121.63,0.1,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,103100,K276EF,89084,US-CA,San Bernardino,tx,34.02,-117.30,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,103100,K276EF,89084,US-CA,San Bernardino,tx,34.24,-117.31,0.01,,,,3,us-fcc-lms,2026-12-28
 us-msa74,,,,103100,K276BR,10939,US-CA,Santa Cruz,tx,37.11,-121.84,0.01,,,,3,us-fcc-lms,2026-12-28
 us-x8j5m,,,,103100,KDLD,33902,US-CA,Santa Monica,tx,34.01,-118.38,3.7,,,,3,us-fcc-lms,2026-12-28
 us-9yshd,,,,103100,K276FY,156278,US-CA,Santa Rosa,tx,38.51,-122.66,0.01,,,,3,us-fcc-lms,2026-12-28
 us-6bgtq,,,,103100,KSRY,66228,US-CA,Tehachapi,tx,35.07,-118.37,1.9,,,,3,us-fcc-lms,2026-12-28
 us-7f7p0,,,,103100,K276EK,145243,US-CA,Vacaville,tx,38.32,-121.99,0.02,,,,3,us-fcc-lms,2026-12-28
-us-1b4n5,,,,103100,KXVV,72717,US-CA,Victorville,tx,34.61,-117.29,3,,,,3,us-fcc-lms,2026-12-28
+us-1b4n5,,,,103100,KXVV,72717,US-CA,Victorville,tx,34.61,-117.29,0.25,,,,3,us-fcc-lms,2026-12-28
 us-488jf,,,,103300,KRHM-LP,123382,US-CA,Bakersfield,tx,35.31,-119.07,0.1,,,,3,us-fcc-lms,2026-12-28
 us-0kdsh,,,,103300,KOFP-LP,195234,US-CA,Fresno,tx,36.73,-119.79,0.013,,,,3,us-fcc-lms,2026-12-28
 us-x0w18,,,,103300,KBAA,87969,US-CA,Grass Valley,tx,39.17,-120.86,1.25,,,,3,us-fcc-lms,2026-12-28
@@ -1193,11 +1197,12 @@ us-b68n5,,,,103300,KHSM,184514,US-CA,Mckinleyville,tx,41.10,-124.13,3.1,,,,3,us-
 us-t31b7,,,,103300,KATM,11239,US-CA,Modesto,tx,37.57,-121.35,50,,,,3,us-fcc-lms,2026-12-28
 us-mnn2p,,,,103300,KCMU-LP,194626,US-CA,Napa,tx,38.30,-122.26,0.1,,,,3,us-fcc-lms,2026-12-28
 us-a7j23,,,,103300,KPCA-LP,194773,US-CA,Petaluma,tx,38.27,-122.63,0.1,,,,3,us-fcc-lms,2026-12-28
-us-s84ef,,,,103300,K277DG,141805,US-CA,San Diego,tx,32.69,-117.12,0.175,,,,3,us-fcc-lms,2026-12-28
+us-s84ef,,,,103300,K277DG,141805,US-CA,San Diego,tx,32.69,-117.12,0.015,,,,3,us-fcc-lms,2026-12-28
 us-v7c1a,,,,103300,K277DH,151282,US-CA,San Diego,tx,32.84,-117.25,0.25,,,,3,us-fcc-lms,2026-12-28
-us-7f7p0,,,,103300,K277CH,147551,US-CA,San Francisco,tx,37.69,-122.43,0.099,,,,3,us-fcc-lms,2026-12-28
+us-1414t,,,,103300,K277CH,147551,US-CA,San Francisco,tx,37.69,-122.43,0.099,,,,3,us-fcc-lms,2026-12-28
+us-7f7p0,,,,103300,K277CH,147551,US-CA,San Francisco,tx,37.69,-122.43,0.099,,,2026-12-28,3,us-fcc-lms,2026-12-28
 us-c52q8,,,,103300,K277BN,147433,US-CA,San Martin,tx,37.17,-121.57,0.023,,,,3,us-fcc-lms,2026-12-28
-us-e38mf,,,,103300,KRUZ,8853,US-CA,Santa Barbara,tx,34.52,-119.95,105,,,,3,us-fcc-lms,2026-12-28
+us-e38mf,,,,103300,KRUZ,8853,US-CA,Santa Barbara,tx,34.52,-119.96,105,,,,3,us-fcc-lms,2026-12-28
 us-f5ww9,,,,103300,KSCU,59061,US-CA,Santa Clara,tx,37.35,-121.94,0.03,,,,3,us-fcc-lms,2026-12-28
 us-pjxjc,,,,103300,KTMQ,85012,US-CA,Temecula,tx,33.48,-117.18,1.25,,,,3,us-fcc-lms,2026-12-28
 us-hvg36,,,,103300,KUKI-FM,31620,US-CA,Ukiah,tx,39.33,-123.27,2.9,,,,3,us-fcc-lms,2026-12-28
@@ -1207,70 +1212,71 @@ us-estrp,,,,103500,K278AH,84736,US-CA,Calistoga,tx,38.57,-122.55,0.08,,,,3,us-fc
 us-w7b2w,,,,103500,KTEA,77773,US-CA,Cambria,tx,35.52,-121.06,6,,,,3,us-fcc-lms,2026-12-28
 us-6p64w,,,,103500,KPST-FM,189509,US-CA,Coachella,tx,33.66,-115.99,1.9,,,,3,us-fcc-lms,2026-12-28
 us-hp12b,,,,103500,KLPC-LP,124525,US-CA,Lone Pine,tx,36.61,-118.06,0.1,,,,3,us-fcc-lms,2026-12-28
-us-h85y2,,,,103500,KOST,34424,US-CA,Los Angeles,tx,34.23,-118.07,8.5,,,,3,us-fcc-lms,2026-12-28
 us-pskvd,,,,103500,KHSL-FM,22974,US-CA,Paradise,tx,39.95,-121.72,2.7,,,,3,us-fcc-lms,2026-12-28
 us-7kt1k,,,,103500,KNTY,20435,US-CA,Sacramento,tx,38.57,-121.48,6,,,,3,us-fcc-lms,2026-12-28
-us-pp1sn,,,,103500,KRAY-FM,33754,US-CA,Salinas,tx,36.63,-121.51,2.5,,,,3,us-fcc-lms,2026-12-28
-us-h85y2,,,,103500,KOST-FM1,198146,US-CA,Santa Clarita,tx,34.33,-118.60,0.5,,,,3,us-fcc-lms,2026-12-28
+us-pp1sn,,,,103500,KRAY-FM,33754,US-CA,Salinas,tx,36.67,-121.53,2.5,,,,3,us-fcc-lms,2026-12-28
 us-gm98g,,,,103500,K278CD,22886,US-CA,Santa Rosa,tx,38.42,-122.68,0.25,,,,3,us-fcc-lms,2026-12-28
 us-8h6ab,,,,103500,KAAD-LP,195585,US-CA,Sonora,tx,37.98,-120.38,0.1,,,,3,us-fcc-lms,2026-12-28
+us-h85y2,16DF,A0,,103500,KOST,34424,US-CA,Los Angeles,tx,34.23,-118.07,11.5,,,,3,us-fcc-lms,2026-12-29
+us-h85y2,16DF,A0,,103500,KOST-FM1,198146,US-CA,Santa Clarita,tx,34.33,-118.60,0.5,,,,3,us-fcc-lms,2026-12-29
 us-z751p,,,,103700,KWOL-LP,124448,US-CA,Arroyo Grande,tx,35.12,-120.58,0.1,,,,3,us-fcc-lms,2026-12-28
 us-8cwq2,,,,103700,K279AG,51178,US-CA,Burney & Montgomery,tx,40.88,-121.77,0.033,,,,3,us-fcc-lms,2026-12-28
 us-sbzyr,,,,103700,KODS,2103,US-CA,Carnelian Bay,tx,39.31,-119.88,6.3,,,,3,us-fcc-lms,2026-12-28
 us-fxg5x,,,,103700,KMLA,55273,US-CA,El Rio,tx,34.30,-119.23,0.95,,,,3,us-fcc-lms,2026-12-28
 us-56h8h,,,,103700,KLKE,6739,US-CA,Garberville,tx,40.33,-124.11,11,,,,3,us-fcc-lms,2026-12-28
-us-k1nj7,,,,103700,KFBT,48776,US-CA,Hanford,tx,36.56,-119.76,9,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,103700,K279BV,92958,US-CA,Johnstonville,tx,40.45,-120.36,0.01,,,,3,us-fcc-lms,2026-12-28
-us-nz132,,,,103700,K279CY,202699,US-CA,Lompoc,tx,34.90,-120.59,0.25,,,,3,us-fcc-lms,2026-12-28
-us-ndm19,,,,103700,KIQQ-FM,79388,US-CA,Newberry Springs,tx,34.83,-116.69,6,,,,3,us-fcc-lms,2026-12-28
-us-327d1,,,,103700,KOSF-FM2,86911,US-CA,"Pleasanton, Etc.",tx,37.88,-121.92,0.185,,,,3,us-fcc-lms,2026-12-28
-us-vx7xg,,,,103700,KSON,59816,US-CA,San Diego,tx,32.70,-116.94,1.8,,,,3,us-fcc-lms,2026-12-28
-us-327d1,,,,103700,KOSF,65484,US-CA,San Francisco,tx,37.69,-122.44,6.4,,,,3,us-fcc-lms,2026-12-28
+us-k1nj7,,,,103700,KFBT,48776,US-CA,Hanford,tx,36.55,-119.75,50,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,103700,K279BV,92958,US-CA,Johnstonville,tx,40.41,-120.64,0.25,,,,3,us-fcc-lms,2026-12-28
+us-nz132,,,,103700,K279CY,202699,US-CA,Lompoc,tx,34.74,-120.45,0.25,,,,3,us-fcc-lms,2026-12-28
+us-ndm19,,,,103700,KIQQ-FM,79388,US-CA,Newberry Springs,tx,34.89,-116.90,6,,,,3,us-fcc-lms,2026-12-28
+us-vx7xg,,,,103700,KSON,59816,US-CA,San Diego,tx,32.84,-117.25,26.5,,,,3,us-fcc-lms,2026-12-28
 us-vv98d,,,,103700,K279AM,151208,US-CA,Turlock,tx,37.58,-120.85,0.019,,,,3,us-fcc-lms,2026-12-28
 us-bmh21,,,,103700,KQBM-LP,193635,US-CA,West Point,tx,38.40,-120.53,0.1,,,,3,us-fcc-lms,2026-12-28
 us-ythe2,,,,103700,K279CO,145443,US-CA,Yucca Valley,tx,34.13,-116.37,0.25,,,,3,us-fcc-lms,2026-12-28
+us-327d1,16D1,A0,,103700,KOSF-FM2,86911,US-CA,"Pleasanton, Etc.",tx,37.88,-121.92,0.185,,,,3,us-fcc-lms,2026-12-29
+us-327d1,16D1,A0,,103700,KOSF,65484,US-CA,San Francisco,tx,37.69,-122.44,6.4,,,,3,us-fcc-lms,2026-12-29
 us-yqycg,,,,103900,KRUR-LP,781416,US-CA,Atascadero,tx,35.48,-120.68,0.1,,,,3,us-fcc-lms,2026-12-28
 us-5n5z5,,,,103900,K280CV,14060,US-CA,Cathedral City,tx,33.87,-116.43,0.25,,,,3,us-fcc-lms,2026-12-28
 us-j2tvb,,,,103900,K280GL,154803,US-CA,Chico,tx,39.96,-121.71,0.25,,,,3,us-fcc-lms,2026-12-28
-us-dqyd2,,,,103900,K280FO,141074,US-CA,Coachella,tx,33.66,-115.99,0.01,,,,3,us-fcc-lms,2026-12-28
-us-p7y7f,,,,103900,KGBB,457,US-CA,Edwards,tx,34.85,-118.16,0.54,,,,3,us-fcc-lms,2026-12-28
+us-dqyd2,,,,103900,K280FO,141074,US-CA,Coachella,tx,33.64,-116.09,0.009,,,,3,us-fcc-lms,2026-12-28
+us-p7y7f,,,,103900,KGBB,457,US-CA,Edwards,tx,34.98,-118.17,6,,,,3,us-fcc-lms,2026-12-28
 us-wtaf9,,,,103900,KRCD,1025,US-CA,Inglewood,tx,34.01,-118.38,6,,,,3,us-fcc-lms,2026-12-28
-us-wcj5z,,,,103900,KHTI,2398,US-CA,Lake Arrowhead,tx,34.23,-117.23,0.18,,,,3,us-fcc-lms,2026-12-28
+us-wcj5z,,,,103900,KHTI,2398,US-CA,Lake Arrowhead,tx,34.23,-117.14,0.18,,,,3,us-fcc-lms,2026-12-28
 us-a9vex,,,,103900,KLVB,56366,US-CA,Lincoln,tx,38.88,-121.13,6,,,,3,us-fcc-lms,2026-12-28
-us-xw59s,,,,103900,KDJK,11241,US-CA,Mariposa,tx,37.49,-119.97,0.071,,,,3,us-fcc-lms,2026-12-28
+us-xw59s,,,,103900,KDJK,11241,US-CA,Mariposa,tx,37.53,-120.03,0.071,,,,3,us-fcc-lms,2026-12-28
 us-cr3tk,,,,103900,K280GP,71798,US-CA,Redding,tx,40.56,-122.33,0.25,,,,3,us-fcc-lms,2026-12-28
 us-vq20b,,,,103900,K280FV,148750,US-CA,Santa Barbara,tx,34.50,-119.85,0.25,,,,3,us-fcc-lms,2026-12-28
 us-e8kwh,,,,103900,KDFG,15936,US-CA,Seaside,tx,36.59,-121.92,1.5,,,,3,us-fcc-lms,2026-12-28
-us-d7e1r,,,,103900,KBDS,456,US-CA,Taft,tx,35.15,-119.47,6,,,,3,us-fcc-lms,2026-12-28
+us-d7e1r,,,,103900,KBDS,456,US-CA,Taft,tx,35.12,-119.46,6,,,,3,us-fcc-lms,2026-12-28
 us-h85y2,,,,103900,K280DT,14241,US-CA,"Thousand Oaks, Etc.",tx,34.16,-118.90,0.005,,,,3,us-fcc-lms,2026-12-28
 us-nyxa6,,,,103900,KEWG-LP,780409,US-CA,Ukiah,tx,39.13,-123.21,0.1,,,,3,us-fcc-lms,2026-12-28
 us-5f342,,,,103900,KSYC-FM,15314,US-CA,Yreka,tx,41.61,-122.62,10,,,,3,us-fcc-lms,2026-12-28
 us-nk9k5,,,,104100,K281BL,87357,US-CA,Coyote,tx,37.32,-121.76,0.25,,,,3,us-fcc-lms,2026-12-28
 us-8b21b,,,,104100,KRDW-LP,785880,US-CA,Crescent City,tx,41.76,-124.16,0.1,,,,3,us-fcc-lms,2026-12-28
 us-bpwpp,,,,104100,K281BR,143260,US-CA,Hollister,tx,36.87,-121.40,0.25,,,,3,us-fcc-lms,2026-12-28
-us-bmkw1,,,,104100,KBOX,7049,US-CA,Lompoc,tx,34.73,-120.43,3.3,,,,3,us-fcc-lms,2026-12-28
+us-bmkw1,,,,104100,KBOX,7049,US-CA,Lompoc,tx,34.74,-120.45,3.3,,,,3,us-fcc-lms,2026-12-28
 us-2qb6y,,,,104100,KHKK,11240,US-CA,Modesto,tx,37.65,-121.48,50,,,,3,us-fcc-lms,2026-12-28
 us-9g3wh,,,,104100,KKLM,183309,US-CA,Murrieta,tx,33.47,-117.14,4.1,,,,3,us-fcc-lms,2026-12-28
 us-4hnrc,,,,104100,K281BT,138917,US-CA,Portola,tx,39.77,-120.44,0.25,,,,3,us-fcc-lms,2026-12-28
-us-7f7p0,,,,104100,K281BU,147473,US-CA,San Francisco,tx,37.69,-122.43,0.093,,,,3,us-fcc-lms,2026-12-28
+us-7f7p0,,,,104100,K281BU,147473,US-CA,San Francisco,tx,37.69,-122.43,0.093,,,2026-12-28,3,us-fcc-lms,2026-12-28
+us-7tz3t,,,,104100,K281BU,147473,US-CA,San Francisco,tx,37.69,-122.43,0.093,,,,3,us-fcc-lms,2026-12-28
 us-2xes1,,,,104100,K281CA,153874,US-CA,Santa Cruz,tx,37.06,-121.78,0.19,,,,3,us-fcc-lms,2026-12-28
 us-m631z,,,,104100,KPPQ-LP,195141,US-CA,Ventura,tx,34.28,-119.23,0.1,,,,3,us-fcc-lms,2026-12-28
-us-8bdff,,,,104100,KJOR,32912,US-CA,Windsor,tx,38.54,-122.90,0.58,,,,3,us-fcc-lms,2026-12-28
-us-dkmsj,,,,104100,KFRR,29051,US-CA,Woodlake,tx,36.41,-119.06,17,,,,3,us-fcc-lms,2026-12-28
+us-8bdff,,,,104100,KJOR,32912,US-CA,Windsor,tx,38.54,-122.90,0.9,,,,3,us-fcc-lms,2026-12-28
+us-dkmsj,,,,104100,KFRR,29051,US-CA,Woodlake,tx,36.64,-118.94,17,,,,3,us-fcc-lms,2026-12-28
 us-ng1s6,,,,104300,KWOH-LP,194666,US-CA,Biola,tx,36.80,-120.02,0.066,,,,3,us-fcc-lms,2026-12-28
 us-sfcrz,,,,104300,KHIP-FM1,9862,US-CA,Carmel Valley,tx,36.53,-121.62,0.87,,,,3,us-fcc-lms,2026-12-28
-us-pzy0q,,,,104300,KXSE,53653,US-CA,Davis,tx,38.65,-121.73,6,,,,3,us-fcc-lms,2026-12-28
+us-pzy0q,,,,104300,KXSE,53653,US-CA,Davis,tx,38.66,-121.72,3.4,,,,3,us-fcc-lms,2026-12-28
 us-dk462,,,,104300,K282AD,33652,US-CA,Eureka,tx,40.50,-124.29,0.25,,,,3,us-fcc-lms,2026-12-28
 us-sfcrz,,,,104300,KHIP,9858,US-CA,Gonzales,tx,36.67,-121.52,2.6,,,,3,us-fcc-lms,2026-12-28
 us-r1fdk,,,,104300,K282BQ,156364,US-CA,Isla Vista,tx,34.50,-119.85,0.2,,,,3,us-fcc-lms,2026-12-28
-us-af44h,,,,104300,KBIG,6360,US-CA,Los Angeles,tx,34.23,-118.07,21,,,,3,us-fcc-lms,2026-12-28
+us-af44h,,,,104300,KBIG,6360,US-CA,Los Angeles,tx,34.23,-118.07,65,,,,3,us-fcc-lms,2026-12-28
 us-g7wzp,,,,104300,K282BS,151371,US-CA,Marysville,tx,39.14,-121.55,0.25,,,,3,us-fcc-lms,2026-12-28
 us-pc7b5,,,,104300,KBQF,166077,US-CA,Mcfarland,tx,35.53,-119.31,6,,,,3,us-fcc-lms,2026-12-28
-us-pkaqn,,,,104300,KHCV,191492,US-CA,Mecca,tx,33.80,-116.22,0.255,,,,3,us-fcc-lms,2026-12-28
+us-pkaqn,,,,104300,KHCV,191492,US-CA,Mecca,tx,33.70,-116.01,6,,,,3,us-fcc-lms,2026-12-28
 us-54a32,,,,104300,K282AE,8332,US-CA,Oakhurst,tx,37.31,-119.67,0.01,,,,3,us-fcc-lms,2026-12-28
 us-fbv0s,,,,104300,KSHA,51641,US-CA,Redding,tx,40.65,-122.52,100,,,,3,us-fcc-lms,2026-12-28
 us-af44h,,,,104300,KBIG-FM1,198145,US-CA,Santa Clarita,tx,34.33,-118.60,0.38,,,,3,us-fcc-lms,2026-12-28
-us-1qn6y,,,,104300,K282CC,202506,US-CA,Ukiah,tx,39.33,-123.27,0.13,,,,3,us-fcc-lms,2026-12-28
+us-1qn6y,,,,104300,K282CC,202506,US-CA,Ukiah,tx,39.40,-123.32,0.047,,,,3,us-fcc-lms,2026-12-28
 us-70jc6,,,,104500,KSTT-FM,42066,US-CA,Atascadero,tx,35.36,-120.66,4.7,,,,3,us-fcc-lms,2026-12-28
 us-9205a,,,,104500,K283CM,151372,US-CA,Auburn,tx,38.86,-121.03,0.25,,,,3,us-fcc-lms,2026-12-28
 us-v590j,,,,104500,K283AR,156504,US-CA,Chico,tx,39.65,-121.46,0.245,,,,3,us-fcc-lms,2026-12-28
@@ -1281,20 +1287,20 @@ us-7z2am,,,,104500,KRVQ-FM,35856,US-CA,Lake Isabella,tx,35.62,-118.44,0.2,,,,3,u
 us-8svw3,,,,104500,KBTW,81804,US-CA,Lenwood,tx,34.97,-117.04,1.1,,,,3,us-fcc-lms,2026-12-28
 us-8bfzx,,,,104500,KNBR-FM3,54773,US-CA,"Pleasanton, Etc.",tx,37.88,-121.92,0.185,,,,3,us-fcc-lms,2026-12-28
 us-g8hp5,,,,104500,KHDZ-LP,195137,US-CA,Porterville,tx,36.05,-119.20,0.066,,,,3,us-fcc-lms,2026-12-28
-us-8bfzx,,,,104500,KNBR-FM,54770,US-CA,San Francisco,tx,37.76,-122.45,8.9,,,,3,us-fcc-lms,2026-12-28
+us-8bfzx,,,,104500,KNBR-FM,54770,US-CA,San Francisco,tx,37.76,-122.45,7.1,,,,3,us-fcc-lms,2026-12-28
 us-ethn8,,,,104500,KCLZ,183327,US-CA,Twentynine Palms Bas,tx,34.15,-116.20,3.8,,,,3,us-fcc-lms,2026-12-28
 us-kb57h,,,,104700,KIHT,191521,US-CA,Amboy,tx,34.72,-115.65,0.76,,,,3,us-fcc-lms,2026-12-28
 us-3kevn,,,,104700,KOCP-FM3,159550,US-CA,Calabasas,tx,34.08,-118.78,0.25,,,,3,us-fcc-lms,2026-12-28
 us-mxpj9,,,,104700,KHUM,33653,US-CA,Cutten,tx,40.73,-123.97,24.5,,,,3,us-fcc-lms,2026-12-28
-us-3kevn,,,,104700,KOCP-FM4,165418,US-CA,Granada Hills,tx,34.32,-118.58,2,,,,3,us-fcc-lms,2026-12-28
+us-3kevn,,,,104700,KOCP-FM4,165418,US-CA,Granada Hills,tx,34.28,-118.47,1.9,,,,3,us-fcc-lms,2026-12-28
 us-n45zg,,,,104700,KXRN-LP,124565,US-CA,Laguna Beach,tx,33.53,-117.78,0.1,,,,3,us-fcc-lms,2026-12-28
-us-3kevn,,,,104700,KOCP-FM5,178198,US-CA,Los Angeles,tx,34.05,-118.26,0.8,,,,3,us-fcc-lms,2026-12-28
+us-3kevn,,,,104700,KOCP-FM5,178198,US-CA,Los Angeles,tx,34.02,-118.42,2.3,,,,3,us-fcc-lms,2026-12-28
 us-6bwfb,,,,104700,K284AO,144827,US-CA,Oildale,tx,35.38,-119.01,0.05,,,,3,us-fcc-lms,2026-12-28
-us-3kevn,,,,104700,KOCP,25092,US-CA,Oxnard,tx,34.42,-119.04,20,,,,3,us-fcc-lms,2026-12-28
+us-3kevn,,,,104700,KOCP,25092,US-CA,Oxnard,tx,34.42,-119.04,18,,,,3,us-fcc-lms,2026-12-28
 us-ye0gj,,,,104700,K284CR,20995,US-CA,Palm Springs,tx,33.87,-116.44,0.175,,,,3,us-fcc-lms,2026-12-28
 us-bbq0n,,,,104700,KHTN,20334,US-CA,Planada,tx,37.53,-120.03,1.95,,,,3,us-fcc-lms,2026-12-28
 us-ybh20,,,,104700,K284CD,141344,US-CA,Quartz Hill,tx,34.55,-118.22,0.007,,,,3,us-fcc-lms,2026-12-28
-us-s2999,,,,104700,KQIE,67354,US-CA,Redlands,tx,33.95,-117.20,0.05,,,,3,us-fcc-lms,2026-12-28
+us-s2999,,,,104700,KQIE,67354,US-CA,Redlands,tx,34.04,-116.97,1.35,,,,3,us-fcc-lms,2026-12-28
 us-7db4f,,,,104700,K284CM,144146,US-CA,Sacramento,tx,38.59,-121.49,0.25,,,,3,us-fcc-lms,2026-12-28
 us-5y5cf,,,,104700,KSXA-LP,196543,US-CA,Santa Ana,tx,33.76,-117.86,0.05,,,,3,us-fcc-lms,2026-12-28
 us-z4e4q,,,,104700,KRQL-LP,192477,US-CA,Santa Ana,tx,33.76,-117.86,0.05,,,,3,us-fcc-lms,2026-12-28
@@ -1310,53 +1316,53 @@ us-n1435,,,,104900,K285FW,150258,US-CA,King City,tx,35.95,-121.00,0.25,,,,3,us-f
 us-2fgbc,,,,104900,K285CP,72507,US-CA,Mammoth Lakes,tx,37.58,-118.55,0.005,,,,3,us-fcc-lms,2026-12-28
 us-tsg0a,,,,104900,KGIG-LP,123802,US-CA,Modesto,tx,37.71,-121.10,0.1,,,,3,us-fcc-lms,2026-12-28
 us-d351z,,,,104900,K285FE,154828,US-CA,Redding,tx,40.49,-121.91,0.099,,,,3,us-fcc-lms,2026-12-28
-us-3e3h1,,,,104900,KEPD,458,US-CA,Ridgecrest,tx,35.61,-117.63,1.5,,,,3,us-fcc-lms,2026-12-28
+us-3e3h1,,,,104900,KEPD,458,US-CA,Ridgecrest,tx,35.48,-117.70,1.5,,,,3,us-fcc-lms,2026-12-28
 us-8ds9y,,,,104900,KRCB-FM,55967,US-CA,Rohnert Park,tx,38.51,-122.66,2.3,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,104900,K285EW,72004,US-CA,San Luis Obispo,tx,35.39,-120.71,0.01,,,,3,us-fcc-lms,2026-12-28
 us-a1npf,,,,104900,KYIX,7914,US-CA,South Oroville,tx,39.65,-121.46,0.255,,,,3,us-fcc-lms,2026-12-28
-us-xsbfs,,,,104900,KXSC,54478,US-CA,Sunnyvale,tx,37.31,-121.82,6,,,,3,us-fcc-lms,2026-12-28
-us-t0zfn,,,,104900,KCRZ,37015,US-CA,Tipton,tx,36.05,-119.49,3.1,,,,3,us-fcc-lms,2026-12-28
+us-xsbfs,,,,104900,KXSC,54478,US-CA,Sunnyvale,tx,37.32,-121.76,6,,,,3,us-fcc-lms,2026-12-28
+us-t0zfn,,,,104900,KCRZ,37015,US-CA,Tipton,tx,36.24,-118.87,3.1,,,,3,us-fcc-lms,2026-12-28
 us-5y51r,,,,104900,K285FA,18542,US-CA,Walnut Creek,tx,37.93,-122.12,0.099,,,,3,us-fcc-lms,2026-12-28
 us-z2cr1,,,,105100,KRFH-LP,191886,US-CA,Arcata,tx,40.88,-124.08,0.1,,,,3,us-fcc-lms,2026-12-28
 us-01m70,,,,105100,KKBZ,38455,US-CA,Auberry,tx,36.95,-119.49,4.7,,,,3,us-fcc-lms,2026-12-28
-us-nnvjj,,,,105100,KLXB,2316,US-CA,Bermuda Dunes,tx,33.69,-116.18,2.05,,,,3,us-fcc-lms,2026-12-28
+us-nnvjj,,,,105100,KLXB,2316,US-CA,Bermuda Dunes,tx,33.87,-116.44,2.05,,,,3,us-fcc-lms,2026-12-28
 us-nq36t,,,,105100,KPFN-LP,192883,US-CA,Laytonville,tx,39.68,-123.50,0.1,,,,3,us-fcc-lms,2026-12-28
 us-1yqwq,,,,105100,KIDI-FM,38306,US-CA,Lompoc,tx,34.74,-120.45,3.4,,,,3,us-fcc-lms,2026-12-28
 us-nns4m,,,,105100,KKGO-FM,43939,US-CA,Los Angeles,tx,34.23,-118.07,18,,,,3,us-fcc-lms,2026-12-28
 us-e3yrg,,,,105100,KUNK,31595,US-CA,Mendocino,tx,39.34,-123.78,0.1,,,,3,us-fcc-lms,2026-12-28
-us-my4rc,,,,105100,KOCN,8082,US-CA,Pacific Grove,tx,36.51,-121.73,1.8,,,,3,us-fcc-lms,2026-12-28
 us-hsnk6,,,,105100,KNCI,20353,US-CA,Sacramento,tx,38.64,-121.09,50,,,,3,us-fcc-lms,2026-12-28
 us-nns4m,,,,105100,KKGO-FM1,180677,US-CA,Santa Clarita,tx,34.33,-118.60,0.06,,,,3,us-fcc-lms,2026-12-28
 us-gg0x1,,,,105100,K286AN,156135,US-CA,Truckee,tx,39.24,-120.14,0.01,,,,3,us-fcc-lms,2026-12-28
 us-yeaj9,,,,105100,KMEC-LP,124562,US-CA,Ukiah,tx,39.15,-123.21,0.075,,,,3,us-fcc-lms,2026-12-28
 us-spx2g,,,,105100,KUAV-LP,194624,US-CA,Winterhaven,tx,32.79,-114.60,0.05,,,,3,us-fcc-lms,2026-12-28
-us-8w8yc,,,,105300,KITS-FM6,791620,US-CA,Alamo,tx,37.82,-122.06,0.22,,,,3,us-fcc-lms,2026-12-28
+us-my4rc,1539,A0,,105100,KOCN,8082,US-CA,Pacific Grove,tx,36.55,-121.79,1.8,,,,3,us-fcc-lms,2026-12-29
+us-sy9y5,,,,105300,KITS-FM6,791620,US-CA,Alamo,tx,37.82,-122.06,0.22,,,,3,us-fcc-lms,2026-12-28
 us-sqyfy,,,,105300,KCJZ,183345,US-CA,Cambria,tx,35.52,-121.06,6,,,,3,us-fcc-lms,2026-12-28
-us-gftyq,,,,105300,KITS-FM8,791622,US-CA,Concord,tx,37.93,-122.12,0.14,,,,3,us-fcc-lms,2026-12-28
+us-sy9y5,,,,105300,KITS-FM8,791622,US-CA,Concord,tx,37.93,-122.12,0.14,,,,3,us-fcc-lms,2026-12-28
 us-m6pgf,,,,105300,KBFP-FM,37774,US-CA,Delano,tx,35.51,-119.06,35,,,,3,us-fcc-lms,2026-12-28
 us-rgs96,,,,105300,KACX,762529,US-CA,Ludlow,tx,34.72,-116.16,0.1,,,,3,us-fcc-lms,2026-12-28
 us-1a9gf,,,,105300,KGDM-LP,124864,US-CA,Merced,tx,37.32,-120.46,0.1,,,,3,us-fcc-lms,2026-12-28
-us-m8ay7,,,,105300,KITS-FM5,791619,US-CA,Orinda,tx,37.88,-122.22,0.57,,,,3,us-fcc-lms,2026-12-28
+us-sy9y5,,,,105300,KITS-FM5,791619,US-CA,Orinda,tx,37.88,-122.22,0.57,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,105300,K288BO,72012,US-CA,Paso Robles,tx,35.63,-120.71,0.01,,,,3,us-fcc-lms,2026-12-28
-us-4nd9v,,,,105300,KITS-FM7,791621,US-CA,Pleasanton,tx,37.74,-122.00,0.135,,,,3,us-fcc-lms,2026-12-28
-us-6fvs3,,,,105300,KIOZ,13504,US-CA,San Diego,tx,32.73,-117.08,6,,,,3,us-fcc-lms,2026-12-28
-us-c5tap,,,,105300,KITS-FM9,791623,US-CA,San Francisco,tx,38.02,-121.99,0.4,,,,3,us-fcc-lms,2026-12-28
-us-fdq3e,,,,105300,KITS-FM11,792358,US-CA,San Francisco,tx,37.35,-121.90,0.2,,,,3,us-fcc-lms,2026-12-28
-us-rzwb7,,,,105300,KITS-FM10,792357,US-CA,San Francisco,tx,37.40,-121.98,2.5,,,,3,us-fcc-lms,2026-12-28
-us-sy9y5,,,,105300,KITS,18510,US-CA,San Francisco,tx,37.69,-122.44,16.5,,,,3,us-fcc-lms,2026-12-28
-us-za6mx,,,,105300,KRDG,41620,US-CA,Shingletown,tx,40.71,-121.82,28,,,,3,us-fcc-lms,2026-12-28
+us-sy9y5,,,,105300,KITS-FM7,791621,US-CA,Pleasanton,tx,37.74,-122.00,0.135,,,,3,us-fcc-lms,2026-12-28
+us-sy9y5,,,,105300,KITS,18510,US-CA,San Francisco,tx,37.69,-122.44,15,,,,3,us-fcc-lms,2026-12-28
+us-sy9y5,,,,105300,KITS-FM9,791623,US-CA,San Francisco,tx,38.02,-121.99,0.4,,,,3,us-fcc-lms,2026-12-28
+us-sy9y5,,,,105300,KITS-FM10,792357,US-CA,San Francisco,tx,37.40,-121.98,2.5,,,,3,us-fcc-lms,2026-12-28
+us-sy9y5,,,,105300,KITS-FM11,792358,US-CA,San Francisco,tx,37.35,-121.90,0.2,,,,3,us-fcc-lms,2026-12-28
+us-za6mx,,,,105300,KRDG,41620,US-CA,Shingletown,tx,40.49,-121.91,28,,,,3,us-fcc-lms,2026-12-28
 us-sy9y5,,,,105300,KITS-FM1,18524,US-CA,Walnut Creek,tx,37.90,-122.08,0.61,,,,3,us-fcc-lms,2026-12-28
+us-6fvs3,16A5,A0,,105300,KIOZ,13504,US-CA,San Diego,tx,32.84,-117.25,26,,,,3,us-fcc-lms,2026-12-29
 us-201xj,,,,105500,KXRS,36829,US-CA,Beaumont,tx,34.03,-116.98,3.1,,,,3,us-fcc-lms,2026-12-28
 us-whg0g,,,,105500,K288DL,23310,US-CA,"Big Pine, Etc.",tx,36.97,-118.12,0.009,,,,3,us-fcc-lms,2026-12-28
 us-0d7s8,,,,105500,KRVR,67043,US-CA,Copperopolis,tx,37.95,-120.71,1,,,,3,us-fcc-lms,2026-12-28
-us-96h03,,,,105500,KSAC-FM,51220,US-CA,Dunnigan,tx,38.93,-121.90,2.55,,,,3,us-fcc-lms,2026-12-28
+us-96h03,,,,105500,KSAC-FM,51220,US-CA,Dunnigan,tx,38.79,-122.12,2.55,,,,3,us-fcc-lms,2026-12-28
 us-d4em0,,,,105500,KKHB,61580,US-CA,Eureka,tx,40.73,-123.95,28,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,105500,K270AF,83335,US-CA,Grover City,tx,35.11,-120.52,0.01,,,,3,us-fcc-lms,2026-12-28
 us-dpxx3,,,,105500,KBUE,34386,US-CA,Long Beach,tx,33.86,-118.22,3,,,,3,us-fcc-lms,2026-12-28
 us-skg9k,,,,105500,KFYV-FM1,7747,US-CA,Oak View,tx,34.41,-119.30,0.048,,,,3,us-fcc-lms,2026-12-28
 us-skg9k,,,,105500,KFYV,7744,US-CA,Ojai,tx,34.35,-119.34,0.31,,,,3,us-fcc-lms,2026-12-28
 us-qxq5n,,,,105500,KVVS,49950,US-CA,Rosamond,tx,34.85,-118.16,6,,,,3,us-fcc-lms,2026-12-28
-us-fcyt3,,,,105500,KWDO,64144,US-CA,San Joaquin,tx,36.36,-120.46,25,,,,3,us-fcc-lms,2026-12-28
+us-fcyt3,,,,105500,KWDO,64144,US-CA,San Joaquin,tx,36.61,-120.00,25,,,,3,us-fcc-lms,2026-12-28
 us-skg9k,,,,105500,KFYV-FM2,7748,US-CA,Ventura,tx,34.28,-119.23,0.013,,,,3,us-fcc-lms,2026-12-28
 us-ybh20,,,,105500,K288DJ,28939,US-CA,"Victorville, Etc.",tx,34.61,-117.29,0.01,,,,3,us-fcc-lms,2026-12-28
 us-j7s24,,,,105500,K288BK,71379,US-CA,"Weaverville, Etc.",tx,40.72,-122.98,0.05,,,,3,us-fcc-lms,2026-12-28
@@ -1372,10 +1378,10 @@ us-fvdxs,,,,105700,K289CT,138839,US-CA,Sacramento,tx,38.67,-121.33,0.25,,,,3,us-
 us-nj821,,,,105700,KVVF,19532,US-CA,Santa Clara,tx,37.36,-121.76,50,,,,3,us-fcc-lms,2026-12-28
 us-ff53n,,,,105900,KCCQ-LP,196068,US-CA,Crescent City,tx,41.75,-124.20,0.1,,,,3,us-fcc-lms,2026-12-28
 us-twcax,,,,105900,K290CT,85824,US-CA,Elk Grove,tx,38.45,-121.35,0.25,,,,3,us-fcc-lms,2026-12-28
-us-hzzfp,,,,105900,KMJ-FM,26933,US-CA,Fresno,tx,37.07,-119.43,1,,,,3,us-fcc-lms,2026-12-28
+us-hzzfp,,,,105900,KMJ-FM,26933,US-CA,Fresno,tx,37.07,-119.43,2.4,,,,3,us-fcc-lms,2026-12-28
 us-0mjk0,,,,105900,K290CN,142802,US-CA,Hughson,tx,37.58,-120.85,0.25,,,,3,us-fcc-lms,2026-12-28
 us-56h8h,,,,105900,K290BZ,157559,US-CA,Kneeland,tx,40.79,-124.18,0.25,,,,3,us-fcc-lms,2026-12-28
-us-x3745,,,,105900,KPWR,35498,US-CA,Los Angeles,tx,34.16,-118.20,25,,,,3,us-fcc-lms,2026-12-28
+us-x3745,,,,105900,KPWR,35498,US-CA,Los Angeles,tx,34.23,-118.07,25,,,,3,us-fcc-lms,2026-12-28
 us-0zc4d,,,,105900,KRAZ,33439,US-CA,Santa Ynez,tx,34.53,-119.96,0.065,,,,3,us-fcc-lms,2026-12-28
 us-grv30,,,,105900,K290CJ,84125,US-CA,Soledad,tx,36.38,-121.43,0.008,,,,3,us-fcc-lms,2026-12-28
 us-6my37,,,,105900,K290AG,86382,US-CA,Stockton,tx,37.96,-121.28,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -1383,28 +1389,28 @@ us-gfh6m,,,,105900,KNTI,65249,US-CA,Ukiah,tx,39.13,-123.08,1.9,,,,3,us-fcc-lms,2
 us-pf90q,,,,105900,KRYC-LP,124521,US-CA,Yuba City,tx,39.13,-121.62,0.1,,,,3,us-fcc-lms,2026-12-28
 us-0d30c,,,,106100,KCFA,9995,US-CA,Arnold,tx,38.38,-120.19,3.8,,,,3,us-fcc-lms,2026-12-28
 us-nypk2,,,,106100,KRRX,41241,US-CA,Burney,tx,40.91,-121.83,100,,,,3,us-fcc-lms,2026-12-28
-us-zsew4,,,,106100,KWWV,25960,US-CA,Cayucos,tx,35.36,-120.66,1.25,,,,3,us-fcc-lms,2026-12-28
+us-zsew4,,,,106100,KWWV,25960,US-CA,Cayucos,tx,35.36,-120.66,1.1,,,,3,us-fcc-lms,2026-12-28
 us-zbn6j,,,,106100,K291CR,157287,US-CA,Encinitas,tx,33.11,-117.20,0.25,,,,3,us-fcc-lms,2026-12-28
 us-99a68,,,,106100,KRAB,17359,US-CA,Greenacres,tx,35.36,-118.73,25,,,,3,us-fcc-lms,2026-12-28
 us-qc2jq,,,,106100,KPLM-FM1,92390,US-CA,Joshua Tree & Twenty,tx,34.15,-116.20,0.2,,,,3,us-fcc-lms,2026-12-28
 us-qc2jq,,,,106100,KPLM,54360,US-CA,Palm Springs,tx,33.87,-116.23,50,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,106100,K238AY,142325,US-CA,Rio Linda,tx,38.65,-121.48,0.01,,,,3,us-fcc-lms,2026-12-28
-us-a90h8,,,,106100,KMEL,35121,US-CA,San Francisco,tx,37.69,-122.44,8.6,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,106100,K238AY,142325,US-CA,Rio Linda,tx,38.71,-121.48,0.027,,,,3,us-fcc-lms,2026-12-28
 us-qc2jq,,,,106100,KPLM-FM2,93671,US-CA,San Jacinto,tx,33.83,-116.95,0.25,,,,3,us-fcc-lms,2026-12-28
 us-21mv0,,,,106100,K291CM,151155,US-CA,Victorville,tx,34.61,-117.29,0.003,,,,3,us-fcc-lms,2026-12-28
-us-a90h8,,,,106100,KMEL-FM2,136936,US-CA,Walnut Creek,tx,38.03,-122.00,6.5,,,,3,us-fcc-lms,2026-12-28
+us-a90h8,1323,A0,,106100,KMEL,35121,US-CA,San Francisco,tx,37.69,-122.44,69,,,,3,us-fcc-lms,2026-12-29
+us-a90h8,1323,A0,,106100,KMEL-FM2,136936,US-CA,Walnut Creek,tx,38.03,-122.00,6.5,,,,3,us-fcc-lms,2026-12-29
 us-mm93h,,,,106300,KINS-FM,165975,US-CA,Blue Lake,tx,40.73,-123.97,3.3,,,,3,us-fcc-lms,2026-12-28
 us-6try6,,,,106300,KBBL,166069,US-CA,Cazadero,tx,38.49,-123.03,1.62,,,,3,us-fcc-lms,2026-12-28
-us-nxmxq,,,,106300,KUFW,18860,US-CA,Kingsburg,tx,36.32,-119.62,16,,,,3,us-fcc-lms,2026-12-28
+us-nxmxq,,,,106300,KUFW,18860,US-CA,Kingsburg,tx,36.45,-119.62,16,,,,3,us-fcc-lms,2026-12-28
 us-9srpe,,,,106300,KGMX,19703,US-CA,Lancaster,tx,34.74,-118.13,3,,,,3,us-fcc-lms,2026-12-28
 us-kafxm,,,,106300,K292HD,156143,US-CA,Los Alamos,tx,34.69,-120.27,0.125,,,,3,us-fcc-lms,2026-12-28
-us-9p614,,,,106300,K292HC,147460,US-CA,Los Angeles,tx,34.06,-118.31,0.25,,,,3,us-fcc-lms,2026-12-28
+us-9p614,,,,106300,K292HC,147460,US-CA,Los Angeles,tx,34.06,-118.31,0.004,,,,3,us-fcc-lms,2026-12-28
 us-ed70r,,,,106300,KGAM,15099,US-CA,Merced,tx,37.43,-120.44,4,,,,3,us-fcc-lms,2026-12-28
 us-1qqwa,,,,106300,KVYB,10329,US-CA,Oak View,tx,34.30,-119.27,0.96,,,,3,us-fcc-lms,2026-12-28
 us-zth6m,,,,106300,K292GN,156157,US-CA,San Bernardino,tx,34.16,-117.32,0.07,,,,3,us-fcc-lms,2026-12-28
 us-24zg5,,,,106300,KALI-FM,29020,US-CA,Santa Ana,tx,33.76,-117.86,6,,,,3,us-fcc-lms,2026-12-28
 us-h85y2,,,,106300,K292CR,34426,US-CA,Simi Valley,tx,34.24,-118.67,0.004,,,,3,us-fcc-lms,2026-12-28
-us-q8mjf,,,,106300,KMJV,54968,US-CA,Soledad,tx,36.43,-121.33,4.7,,,,3,us-fcc-lms,2026-12-28
+us-q8mjf,,,,106300,KMJV,54968,US-CA,Soledad,tx,36.27,-121.27,4.7,,,,3,us-fcc-lms,2026-12-28
 us-jbqxy,,,,106300,KPQW,190394,US-CA,Willows,tx,39.29,-122.33,1.75,,,,3,us-fcc-lms,2026-12-28
 us-2dv39,,,,106500,KALT-FM,82294,US-CA,Alturas,tx,41.50,-120.63,0.5,,,,3,us-fcc-lms,2026-12-28
 us-y3zps,,,,106500,KIXA,55181,US-CA,Lucerne Valley,tx,34.39,-117.06,0.56,,,,3,us-fcc-lms,2026-12-28
@@ -1412,11 +1418,11 @@ us-whg0g,,,,106500,KMMT,39767,US-CA,Mammoth Lakes,tx,37.63,-119.03,0.36,,,,3,us-
 us-za5rn,,,,106500,K293CF,143789,US-CA,Moreno Valley,tx,33.96,-117.28,0.015,,,,3,us-fcc-lms,2026-12-28
 us-ct0k6,,,,106500,KUDL,57889,US-CA,Sacramento,tx,38.64,-121.09,50,,,,3,us-fcc-lms,2026-12-28
 us-hemvy,,,,106500,KLNV,51515,US-CA,San Diego,tx,32.73,-117.08,50,,,,3,us-fcc-lms,2026-12-28
-us-jxq4a,,,,106500,KEZR,1176,US-CA,San Jose,tx,37.36,-121.76,42,,,,3,us-fcc-lms,2026-12-28
+us-jxq4a,,,,106500,KEZR,1176,US-CA,San Jose,tx,37.21,-121.78,42,,,,3,us-fcc-lms,2026-12-28
 us-4saa1,,,,106500,K293AW,152377,US-CA,San Luis Obispo,tx,35.26,-120.67,0.25,,,,3,us-fcc-lms,2026-12-28
-us-arq1f,,,,106500,KEGT,189477,US-CA,San Miguel,tx,35.79,-120.69,6,,,,3,us-fcc-lms,2026-12-28
+us-arq1f,,,,106500,KEGT,189477,US-CA,San Miguel,tx,35.77,-120.66,6,,,,3,us-fcc-lms,2026-12-28
 us-by44s,,,,106500,K293CK,151638,US-CA,Santa Barbara,tx,34.47,-119.68,0.25,,,,3,us-fcc-lms,2026-12-28
-us-09nww,,,,106500,KEAL,164120,US-CA,Taft,tx,35.14,-119.46,6,,,,3,us-fcc-lms,2026-12-28
+us-09nww,,,,106500,KEAL,164120,US-CA,Taft,tx,35.09,-119.46,6,,,,3,us-fcc-lms,2026-12-28
 us-7drhb,,,,106500,K293CL,157713,US-CA,Thousand Palms,tx,33.87,-116.43,0.19,,,,3,us-fcc-lms,2026-12-28
 us-kh12b,,,,106500,K293AU,146005,US-CA,Yreka,tx,41.73,-122.75,0.01,,,,3,us-fcc-lms,2026-12-28
 us-2z9he,,,,106700,K294DK,142301,US-CA,Bakersfield,tx,35.47,-119.03,0.08,,,,3,us-fcc-lms,2026-12-28
@@ -1429,8 +1435,8 @@ us-zp9sp,,,,106700,KRQR,67691,US-CA,Orland,tx,39.89,-122.63,50,,,,3,us-fcc-lms,2
 us-kv0z6,,,,106700,KROQ-FM,28622,US-CA,Pasadena,tx,34.20,-118.26,5.6,,,,3,us-fcc-lms,2026-12-28
 us-9gzb0,,,,106700,K294DA,143644,US-CA,Rosamond,tx,34.98,-118.17,0.18,,,,3,us-fcc-lms,2026-12-28
 us-kv0z6,,,,106700,KROQ-FM1,180881,US-CA,Santa Clarita,tx,34.33,-118.60,0.05,,,,3,us-fcc-lms,2026-12-28
-us-n9r2x,,,,106700,KJUG-FM,71714,US-CA,Tulare,tx,36.29,-118.84,3,,,,3,us-fcc-lms,2026-12-28
-us-w6a85,,,,106700,KPQS,189480,US-CA,Waterford,tx,37.63,-120.75,3,,,,3,us-fcc-lms,2026-12-28
+us-n9r2x,,,,106700,KJUG-FM,71714,US-CA,Tulare,tx,36.24,-118.87,27.1,,,,3,us-fcc-lms,2026-12-28
+us-w6a85,,,,106700,KPQS,189480,US-CA,Waterford,tx,37.65,-120.78,6,,,,3,us-fcc-lms,2026-12-28
 us-bvpp2,,,,106900,KMVE,33526,US-CA,California City,tx,35.21,-117.75,2.35,,,,3,us-fcc-lms,2026-12-28
 us-288v2,,,,106900,K295AH,84739,US-CA,Goleta,tx,34.50,-119.85,0.01,,,,3,us-fcc-lms,2026-12-28
 us-23tt5,,,,106900,K295CX,202864,US-CA,Grass Valley,tx,39.23,-121.06,0.15,,,,3,us-fcc-lms,2026-12-28
@@ -1448,7 +1454,7 @@ us-2mw3n,,,,107100,KSSE,35113,US-CA,Arcadia,tx,34.18,-118.03,6,,,,3,us-fcc-lms,2
 us-52fmb,,,,107100,KCWR,43749,US-CA,Bakersfield,tx,35.37,-119.01,6,,,,3,us-fcc-lms,2026-12-28
 us-4gec6,,,,107100,KQIP-LP,124250,US-CA,Chico,tx,39.73,-121.81,0.1,,,,3,us-fcc-lms,2026-12-28
 us-k9tv0,,,,107100,K296AI,28573,US-CA,"China Lake, Etc.",tx,35.48,-117.68,0.022,,,,3,us-fcc-lms,2026-12-28
-us-4dq8e,,,,107100,KSRT,52879,US-CA,Cloverdale,tx,38.80,-123.02,3.5,,,,3,us-fcc-lms,2026-12-28
+us-4dq8e,,,,107100,KSRT,52879,US-CA,Cloverdale,tx,38.81,-123.05,3.5,,,,3,us-fcc-lms,2026-12-28
 us-g32gy,,,,107100,KSSD,35139,US-CA,Fallbrook,tx,33.38,-117.19,3,,,,3,us-fcc-lms,2026-12-28
 us-s1jcz,,,,107100,K296HB,141880,US-CA,Hemet,tx,33.69,-116.93,0.014,,,,3,us-fcc-lms,2026-12-28
 us-x117s,,,,107100,K296ES,68735,US-CA,Lakeport,tx,39.13,-123.08,0.24,,,,3,us-fcc-lms,2026-12-28
@@ -1460,27 +1466,27 @@ us-wxwkx,,,,107100,K296GB,139604,US-CA,North Highlands,tx,38.74,-121.22,0.25,,,,
 us-fs85s,,,,107100,KOYO-LP,124347,US-CA,Oroville,tx,39.50,-121.55,0.1,,,,3,us-fcc-lms,2026-12-28
 us-nxmxq,,,,107100,K296GH,141442,US-CA,Porterville,tx,36.11,-119.03,0.01,,,,3,us-fcc-lms,2026-12-28
 us-2mw3n,,,,107100,KSSE-FM1,35114,US-CA,San Fernando,tx,34.13,-118.37,0.018,,,,3,us-fcc-lms,2026-12-28
-us-gjcgk,,,,107100,KSES-FM,3155,US-CA,Seaside,tx,36.43,-121.89,1.75,,,,3,us-fcc-lms,2026-12-28
+us-gjcgk,,,,107100,KSES-FM,3155,US-CA,Seaside,tx,36.55,-121.79,1.75,,,,3,us-fcc-lms,2026-12-28
 us-07mce,,,,107100,KESR,82687,US-CA,Shasta Lake City,tx,40.65,-122.53,1.4,,,,3,us-fcc-lms,2026-12-28
 us-msa74,,,,107100,K296FO,157958,US-CA,Sonora,tx,37.98,-120.40,0.2,,,,3,us-fcc-lms,2026-12-28
-us-3j91q,,,,107100,KSSC,33567,US-CA,Ventura,tx,34.30,-119.23,0.37,,,,3,us-fcc-lms,2026-12-28
+us-3j91q,,,,107100,KSSC,33567,US-CA,Ventura,tx,34.35,-119.33,0.37,,,,3,us-fcc-lms,2026-12-28
 us-97pbn,,,,107100,K296BF,51175,US-CA,"Weaverville, Etc.",tx,40.72,-122.98,0.057,,,,3,us-fcc-lms,2026-12-28
-us-s7194,,,,107300,KLVS-FM1,778372,US-CA,Antioch,tx,37.89,-121.90,0.12,,,,3,us-fcc-lms,2026-12-28
+us-7f7p0,,,,107300,KLVS-FM1,778372,US-CA,Antioch,tx,37.89,-121.90,0.12,,,,3,us-fcc-lms,2026-12-28
 us-yaqz1,,,,107300,K297BY,200539,US-CA,Arcata,tx,40.73,-123.97,0.25,,,,3,us-fcc-lms,2026-12-28
-us-ryyjw,,,,107300,KMLM-FM,54364,US-CA,Grover Beach,tx,35.23,-120.44,3.5,,,,3,us-fcc-lms,2026-12-28
+us-ryyjw,,,,107300,KMLM-FM,54364,US-CA,Grover Beach,tx,35.36,-120.66,3.5,,,,3,us-fcc-lms,2026-12-28
 us-n6s44,,,,107300,KIXW-FM,68413,US-CA,Lenwood,tx,34.86,-117.05,2.25,,,,3,us-fcc-lms,2026-12-28
-us-7f7p0,,,,107300,KLVS,69685,US-CA,Livermore,tx,37.82,-121.78,4.1,,,,3,us-fcc-lms,2026-12-28
+us-7f7p0,,,,107300,KLVS,69685,US-CA,Livermore,tx,37.82,-122.06,4.1,,,,3,us-fcc-lms,2026-12-28
 us-m3vxm,,,,107300,K297BU,88155,US-CA,Merced,tx,37.29,-120.44,0.25,,,,3,us-fcc-lms,2026-12-28
 us-qp5w5,,,,107300,K297BO,143069,US-CA,Palm Springs,tx,33.87,-116.44,0.25,,,,3,us-fcc-lms,2026-12-28
 us-qhw38,,,,107300,KWRS-LP,197037,US-CA,Redlands,tx,34.03,-117.01,0.1,,,,3,us-fcc-lms,2026-12-28
-us-473k6,,,,107300,KLVS-FM2,778373,US-CA,Tracy,tx,37.82,-121.78,0.2,,,,3,us-fcc-lms,2026-12-28
+us-7f7p0,,,,107300,KLVS-FM2,778373,US-CA,Tracy,tx,37.82,-121.78,0.2,,,,3,us-fcc-lms,2026-12-28
 us-5yfcx,,,,107300,KVHH-LP,193457,US-CA,Turlock,tx,37.51,-120.84,0.1,,,,3,us-fcc-lms,2026-12-28
 us-w66b4,,,,107500,K298DH,200739,US-CA,Bakersfield,tx,35.35,-118.98,0.25,,,,3,us-fcc-lms,2026-12-28
 us-edt4v,,,,107500,KZSZ,51638,US-CA,Colusa,tx,39.29,-122.33,28,,,,3,us-fcc-lms,2026-12-28
-us-fyjc2,,,,107500,KXO-FM,35970,US-CA,El Centro,tx,32.78,-115.55,50,,,,3,us-fcc-lms,2026-12-28
-us-yrqjs,,,,107500,KPIG-FM,54745,US-CA,Freedom,tx,36.87,-121.77,5.4,,,,3,us-fcc-lms,2026-12-28
+us-fyjc2,,,,107500,KXO-FM,35970,US-CA,El Centro,tx,32.81,-115.55,50,,,,3,us-fcc-lms,2026-12-28
+us-yrqjs,,,,107500,KPIG-FM,54745,US-CA,Freedom,tx,36.83,-121.71,5.4,,,,3,us-fcc-lms,2026-12-28
 us-256qg,,,,107500,KOND,26266,US-CA,Hanford,tx,36.64,-118.94,24.6,,,,3,us-fcc-lms,2026-12-28
-us-ak8gc,,,,107500,KLVE,35086,US-CA,Los Angeles,tx,34.23,-118.07,0.295,,,,3,us-fcc-lms,2026-12-28
+us-ak8gc,,,,107500,KLVE,35086,US-CA,Los Angeles,tx,34.23,-118.07,29.5,,,,3,us-fcc-lms,2026-12-28
 us-ak8gc,,,,107500,KLVE-FM1,190825,US-CA,Santa Clarita,tx,34.33,-118.60,0.1,,,,3,us-fcc-lms,2026-12-28
 us-b065b,,,,107500,K298AZ,147493,US-CA,Santa Rosa,tx,38.51,-122.66,0.017,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,107500,K298AF,72000,US-CA,Shasta,tx,40.56,-122.45,0.05,,,,3,us-fcc-lms,2026-12-28
@@ -1493,28 +1499,29 @@ us-6c8vd,,,,107700,KNYO-LP,123415,US-CA,Fort Bragg,tx,39.44,-123.80,0.1,,,,3,us-
 us-725dd,,,,107700,KSRN,34582,US-CA,Kings Beach,tx,39.31,-119.88,0.23,,,,3,us-fcc-lms,2026-12-28
 us-zm8kj,,,,107700,K299BI,140828,US-CA,Palm Desert,tx,33.87,-116.43,0.25,,,,3,us-fcc-lms,2026-12-28
 us-rc88c,,,,107700,KSAN-FM1,28878,US-CA,"Pleasanton, Etc.",tx,37.88,-121.92,0.185,,,,3,us-fcc-lms,2026-12-28
-us-7cp8w,,,,107700,K249FL,94144,US-CA,San Luis Obispo,tx,35.36,-120.66,0.25,,,,3,us-fcc-lms,2026-12-28
-us-rc88c,,,,107700,KSAN,14484,US-CA,San Mateo,tx,37.69,-122.44,6.8,,,,3,us-fcc-lms,2026-12-28
+us-7cp8w,,,,107700,K249FL,94144,US-CA,San Luis Obispo,tx,35.51,-120.62,0.2,,,,3,us-fcc-lms,2026-12-28
+us-rc88c,,,,107700,KSAN,14484,US-CA,San Mateo,tx,37.69,-122.44,8.9,,,,3,us-fcc-lms,2026-12-28
 us-0hfet,,,,107700,K299BR,142351,US-CA,Sonora,tx,38.02,-120.23,0.132,,,,3,us-fcc-lms,2026-12-28
 us-en8zp,,,,107700,KHSQ,164090,US-CA,Trinidad,tx,40.73,-123.97,1,,,,3,us-fcc-lms,2026-12-28
-us-38hva,,,,107700,KCDZ,43811,US-CA,Twentynine Palms,tx,34.18,-115.95,6.7,,,,3,us-fcc-lms,2026-12-28
+us-38hva,,,,107700,KCDZ,43811,US-CA,Twentynine Palms,tx,34.15,-116.20,6.7,,,,3,us-fcc-lms,2026-12-28
 us-jx3qj,,,,107900,KYXZ-LP,193424,US-CA,Arroyo Grande,tx,35.10,-120.58,0.061,,,,3,us-fcc-lms,2026-12-28
 us-10xe1,,,,107900,KUZZ-FM,7697,US-CA,Bakersfield,tx,35.44,-118.74,6,,,,3,us-fcc-lms,2026-12-28
 us-sjnaw,,,,107900,KBVE,762434,US-CA,Boonville,tx,38.95,-123.22,0.15,,,,3,us-fcc-lms,2026-12-28
-us-hnr90,,,,107900,KKLC,60022,US-CA,Fall River Mills,tx,41.17,-121.87,13,,,,3,us-fcc-lms,2026-12-28
-us-ge0gs,,,,107900,KSEA,68169,US-CA,Greenfield,tx,36.32,-121.24,0.87,,,,3,us-fcc-lms,2026-12-28
-us-vd4y0,,,,107900,K300CC,155854,US-CA,Huron,tx,36.20,-120.10,0.12,,,,3,us-fcc-lms,2026-12-28
+us-hnr90,,,,107900,KKLC,60022,US-CA,Fall River Mills,tx,40.91,-121.83,13,,,,3,us-fcc-lms,2026-12-28
+us-ge0gs,,,,107900,KSEA,68169,US-CA,Greenfield,tx,36.38,-121.43,0.87,,,,3,us-fcc-lms,2026-12-28
+us-ahq0s,,,,107900,K300CC,155854,US-CA,Huron,tx,36.20,-120.10,0.12,,,,3,us-fcc-lms,2026-12-28
+us-vd4y0,,,,107900,K300CC,155854,US-CA,Huron,tx,36.20,-120.10,0.12,,,2026-12-28,3,us-fcc-lms,2026-12-28
 us-516s1,,,,107900,K300CW,156199,US-CA,Indio,tx,33.87,-116.23,0.01,,,,3,us-fcc-lms,2026-12-28
 us-ydajd,,,,107900,KGCE-LP,194780,US-CA,Modesto,tx,37.69,-121.02,0.1,,,,3,us-fcc-lms,2026-12-28
 us-ka2vp,,,,107900,KIMU-LP,195409,US-CA,Morada,tx,37.99,-121.28,0.1,,,,3,us-fcc-lms,2026-12-28
 us-b97bc,,,,107900,KTGY-LP,195319,US-CA,Nipomo,tx,35.03,-120.55,0.1,,,,3,us-fcc-lms,2026-12-28
-us-v0dp0,,,,107900,KLLE,31716,US-CA,North Fork,tx,37.24,-119.57,1.75,,,,3,us-fcc-lms,2026-12-28
+us-v0dp0,,,,107900,KLLE,31716,US-CA,North Fork,tx,37.29,-119.57,1.75,,,,3,us-fcc-lms,2026-12-28
 us-12wr1,,,,107900,KOXC-LP,196712,US-CA,Oxnard,tx,34.19,-119.14,0.1,,,,3,us-fcc-lms,2026-12-28
 us-2acp2,,,,107900,K300DX,141254,US-CA,Palmdale,tx,34.55,-118.22,0.01,,,,3,us-fcc-lms,2026-12-28
 us-a7vtc,,,,107900,KZSR-LP,195527,US-CA,Paso Robles,tx,35.63,-120.71,0.009,,,,3,us-fcc-lms,2026-12-28
 us-q3a31,,,,107900,KZIS,762478,US-CA,Sacramento,tx,38.71,-121.48,50,,,,3,us-fcc-lms,2026-12-28
 us-5r20c,,,,107900,KWVE-FM4,174101,US-CA,San Clemente,tx,33.88,-117.66,0.02,,,,3,us-fcc-lms,2026-12-28
-us-5r20c,,,,107900,KWVE-FM,8410,US-CA,San Clemente,tx,33.43,-117.60,0.53,,,,3,us-fcc-lms,2026-12-28
+us-5r20c,,,,107900,KWVE-FM,8410,US-CA,San Clemente,tx,33.71,-117.53,0.53,,,,3,us-fcc-lms,2026-12-28
 us-95z62,,,,107900,KQRU-LP,196118,US-CA,Santa Clarita,tx,34.43,-118.49,0.1,,,,3,us-fcc-lms,2026-12-28
 us-gm98g,,,,107900,K300AO,148020,US-CA,Santa Rosa,tx,38.42,-122.68,0.25,,,,3,us-fcc-lms,2026-12-28
 us-2xes1,,,,107900,K300DD,88248,US-CA,Watsonville,tx,37.06,-121.78,0.024,,,,3,us-fcc-lms,2026-12-28

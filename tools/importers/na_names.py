@@ -55,7 +55,7 @@ STATES = {r["name"].lower() for cc in AMERICAS for r in db.read(cc, "regions")}
 # Pages about stations that are not theirs: directories, archives, sellers of domains. They confirm nothing and are no station's website.
 NOT_THEIRS = {"iheart.com", "emisoras.com.mx", "radiostationusa.fm", "visitfourcorners.com", "expireddomains.com", "web.archive.org", "facebook.com", "tunein.com",
               "streema.com", "onlineradiobox.com", "mytuner-radio.com", "radio.net", "radio.garden", "radio-locator.com", "en.wikipedia.org", "instagram.com",
-              "twitter.com", "x.com", "youtube.com"}
+              "twitter.com", "x.com", "youtube.com"} | {r["host"] for r in db.table("lost_hosts")}
 
 
 def tokens(text, freqs):
@@ -90,6 +90,32 @@ def same_brand(a, b, freqs):
     return len(p) >= 4 and p in q or len(q) >= 4 and q in p
 
 
+def confirms(name, site, r):
+    """How the station's own page says the brand though its title does not: "address" (979thebeat.com, eagle1023.com), "text" (all its words with the frequency in the
+    page's names or description), or "". A name without a word of its own, or only the call sign, is no brand; a page that names another frequency and not this one confirms nothing."""
+    freqs = frequency_words(r["khz"])
+    call = base(r["call"]).lower()
+    words = [w for w in tokens(name, set()) if w != call and w not in freqs]
+    own = [w for w in words if re.search("[a-z]", w) and w not in GENERIC and w not in r["places"]]
+    if not own or re.search(r"\.(com|org|net|fm)$", name, re.I):
+        return ""
+    page = " | ".join(site.get(k) or "" for k in ("site_name", "title", "app", "og_title", "description"))
+    on = {f for f in khz_in(page) if f > 87_500}
+    if on and not on & r["khz"]:
+        return ""
+    at = re.sub(r"[^a-z0-9]", "", host(site.get("url")).rsplit(".", 1)[0])
+    plain = re.sub(r"[^a-z0-9]", "", "".join(tokens(name, set())))
+    bare = "".join(own)
+    core = re.sub(r"^(fm|am|the|my|listento|radio)|(fm|am|radio|online)$", "", at)
+    if core != call and (len(plain) >= 5 and plain in at or len(plain) >= 3 and re.search(r"\d", plain) and at.startswith(plain) or len(bare) >= 3 and bare in at and any(f in at for f in freqs) or len(bare) >= 7 and bare in at or len(core) >= 6 and re.search("[a-z]{3}", core) and core in plain):
+        return "address"
+    said = set(tokens(page, set()))
+    joined = re.sub(r"[^a-z0-9]", "", "".join(tokens(page, set())))
+    if len(bare) >= 4 and (set(words) <= said and on & r["khz"] or len(plain) >= 6 and plain in joined and on & r["khz"]):
+        return "text"
+    return ""
+
+
 def brand(text, call):
     """The infobox's branding as one name; "" when there is none fit to show."""
     parts = [p for p in re.split(r" \| |; ", clean(text)) if p and not re.search(r"\bHD ?[2-8]\b|^\(.*\)$|formerly", p, re.I)]
@@ -97,7 +123,7 @@ def brand(text, call):
         return ""
     t = re.sub(r"\s*\((?:[^()]*)\)\s*$", "", parts[0]).strip(" \"“”'‘’*;,-–")
     t = re.sub(r"\s*\([^()]*$", "", re.sub(r"\s*[\"“”]\s*", " ", t)).strip()
-    return t if 2 <= len(t) <= 60 and "{" not in t and "[" not in t and not re.search(r"https?:|www\.", t) else ""
+    return t if not db.slogan(t) and 2 <= len(t) <= 60 and "{" not in t and "[" not in t and not re.search(r"https?:|www\.", t) else ""
 
 
 def short_of(name, freqs):
@@ -138,7 +164,7 @@ def segments(site):
     for k in ("site_name", "app", "title", "og_title"):
         for part in re.split(r"\s+[-–—|•·:]\s+|\s*\|\s*", (site or {}).get(k) or ""):
             part = re.sub(r"\s*\([^()]*\)$", "", re.sub(r"\s*[.:]{3,}\s*", " ", part).strip(" \"“”:.​")).replace("​", "")
-            if 2 <= len(part) <= 36 and part not in out and not re.search(r"\bhome\b|iheart|welcome|listen|\.(com|org|net)\b|^www", part, re.I):
+            if 2 <= len(part) <= 36 and part not in out and not db.slogan(part) and not re.search(r"\bhome\b|iheart|welcome|listen|\.(com|org|net)\b|^www", part, re.I):
                 out.append(part)
     return out
 
@@ -284,7 +310,7 @@ def stream_brand(name, r):
 
 LOST = re.compile(r"casino|togel|\btoto\b|totomenang|slots?[ -]?(?:online|gacor|qris|\d)|online slot|\bsitus\b|sportsbook|betting (?:sites|platforms)|nh. c.i|popular online games|"
                   r"fafawin|apuestas|domainmarket|expireddomains|domain (?:owner|is for)|account suspended|suspendedpage|namebright|bluehost[.]com|index of /|welcome to nginx|under construction|"
-                  r"(?:^|\| )coming soon(?: page)?(?=$| \|)", re.I)
+                  r"配资|DESA88|KOITOTO|\bcuan\b|prediksi|judi online|(?:^|\| )coming soon(?: page)?(?=$| \|)", re.I)
 
 
 def lost(site):
@@ -298,7 +324,7 @@ def facts_of(i, r, box, streams, site, cities, calls):
     freqs = frequency_words(r["khz"])
     call = base(r["call"])
     gone = {host(site.get("asked")), host(site.get("url"))} if site and lost(site) else set()
-    if site and (gone or host(site.get("url")) in NOT_THEIRS):
+    if site and (gone or host(site.get("url")) in NOT_THEIRS or db.closed(site.get("url"))):  # a closed site is no source; the article may still give its address
         site = None
     says = {"1": {}, "2": {}, "3": {}}
     b = brand(box.get("branding", ""), call) if box else ""

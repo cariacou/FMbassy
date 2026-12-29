@@ -1,6 +1,42 @@
 table,station,key,field,src,url,conf,seen
+dab,it-2391a,5287 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-3ynxb,5281 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-3ywwj,5233 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-54qbz,5373 E0 500C,label,onair-channels,,1,2026-12-29
+dab,it-54qbz,5373 E0 5022,label,onair-channels,,1,2026-12-29
+dab,it-54qbz,5373 E0 503D,label,onair-channels,,1,2026-12-29
+dab,it-54qbz,5373 E0 505A,label,onair-channels,,1,2026-12-29
+dab,it-54qbz,5373 E0 5067,label,onair-channels,,1,2026-12-29
+dab,it-54qbz,5373 E0 506F,label,onair-channels,,1,2026-12-29
+dab,it-54qbz,5373 E0 5082,label,onair-channels,,1,2026-12-29
+dab,it-54qbz,5373 E0 50A0,label,onair-channels,,1,2026-12-29
+dab,it-95fwr,5282 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-ah4qq,52CC E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-cha9k,5219 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-cz06b,5245 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-e8vt0,5215 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-ftqht,5264 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-g46m3,5284 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-gxw4e,538A E0 5021,label,onair-channels,,1,2026-12-29
+dab,it-gxw4e,538A E0 503D,label,onair-channels,,1,2026-12-29
+dab,it-knap9,5283 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-mqejw,5214 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-r570d,51CC E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-rhrwz,5210 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-wxczg,5009 E0 500A,label,onair-channels,,1,2026-12-29
+dab,it-wxczg,5009 E0 501F,label,onair-channels,,1,2026-12-29
+dab,it-wxczg,5009 E0 5050,label,onair-channels,,1,2026-12-29
+dab,it-wxczg,5009 E0 5064,label,onair-channels,,1,2026-12-29
+dab,it-wxczg,5009 E0 5083,label,onair-channels,,1,2026-12-29
+dab,it-wxczg,5009 E0 50A0,label,onair-channels,,1,2026-12-29
+dab,it-xttyb,5286 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-z9hxt,5227 E0 5009,label,onair-channels,,1,2026-12-29
+dab,it-zwh1n,5285 E0 5009,label,onair-channels,,1,2026-12-29
 facts,it-04v50,3,website,own-websites,https://www.emmerreci.it/,3,2026-12-28
+facts,it-064js,3,website,own-websites,https://www.teleradiopace.tv/,3,2026-12-29
+facts,it-0841t,3,website,own-websites,https://www.radiovaticana.va/,3,2026-12-29
 facts,it-0hbnv,3,website,own-websites,https://www.raiplaysound.it/isoradio,3,2026-12-28
+facts,it-0qb5p,3,website,own-websites,https://www.radioitalia.it/,3,2026-12-28
 facts,it-0xwpw,3,website,own-websites,https://www.icaroplay.it/radioicaro/,3,2026-12-28
 facts,it-148b4,3,website,own-websites,https://www.antennafebea.it/,3,2026-12-28
 facts,it-15r0t,3,website,own-websites,https://www.radiojobel.it/,3,2026-12-28
@@ -11,6 +47,7 @@ facts,it-1qzxx,3,website,own-websites,https://www.virginradio.it/,3,2026-12-28
 facts,it-1rrpe,2,website,own-websites,https://www.lunanetwork.it/,2,2026-12-28
 facts,it-27nb3,2,website,own-websites,https://radiosunbeat.com/,2,2026-12-28
 facts,it-2an8b,3,website,own-websites,https://www.promoradionetwork.it/,3,2026-12-28
+facts,it-2hb5f,3,website,own-websites,https://www.rmqmedia.it/,3,2026-12-29
 facts,it-33ypg,3,website,own-websites,http://www.radioincontro.com/,3,2026-12-28
 facts,it-36vy4,3,website,own-websites,https://www.105.net/,3,2026-12-28
 facts,it-3759r,2,website,own-websites,https://www.radionova.it/,2,2026-12-28
@@ -28,6 +65,8 @@ facts,it-57tpm,2,website,own-websites,https://www.radioclassica.fm/,2,2026-12-28
 facts,it-65ny7,2,website,own-websites,https://www.suedtirol1.it/,2,2026-12-28
 facts,it-6vmpv,2,website,own-websites,https://www.raiplaysound.it/grparlamento,2,2026-12-28
 facts,it-6vphz,3,website,own-websites,https://www.contattoradio.it/,3,2026-12-28
+facts,it-7dvjv,3,website,own-websites,https://www.radiocantu.it/,3,2026-12-28
+facts,it-7yxkk,3,website,own-websites,http://radiokolberovigo.blogspot.com/,3,2026-12-29
 facts,it-829qj,2,website,own-websites,https://amicaradioveneta.it/,2,2026-12-28
 facts,it-a1d10,3,website,own-websites,https://radiozeta.rtl.it/,3,2026-12-28
 facts,it-a4fep,2,website,own-websites,https://www.radiorizzonti.it/,2,2026-12-28
@@ -35,64 +74,1509 @@ facts,it-a6hxj,3,website,own-websites,https://www.radiotoscana.it/,3,2026-12-28
 facts,it-a9jte,2,website,own-websites,https://www.radioholiday.it/,2,2026-12-28
 facts,it-ahay5,2,website,own-websites,https://www.radiodolomiti.com/,2,2026-12-28
 facts,it-c09as,3,website,own-websites,https://www.radiomanila.it/,3,2026-12-28
+facts,it-c1a5x,3,website,own-websites,https://www.radiogrp.it/,3,2026-12-28
 facts,it-c2y7j,3,website,own-websites,https://radioantenna5.it/,3,2026-12-28
 facts,it-c7hnw,2,website,own-websites,https://www.raiplaysound.it/radio3classica,2,2026-12-28
+facts,it-c89qd,3,website,own-websites,https://www.diocesi.terni.it/radiotna/,3,2026-12-29
 facts,it-cha9k,3,website,own-websites,https://www.capital.it/,3,2026-12-28
+facts,it-cz06b,3,website,own-websites,https://www.radio24.ilsole24ore.com/,3,2026-12-29
+facts,it-d7201,3,website,own-websites,https://www.radiosquillace.it/,3,2026-12-29
+facts,it-dnvmn,1,website,own-websites,https://www.teleradiocremona.it/,1,2026-12-29
 facts,it-dq7ks,3,website,own-websites,https://www.radiostudioitalia.it/,3,2026-12-28
 facts,it-e1ptt,2,website,own-websites,https://www.radioecz.it/,2,2026-12-28
 facts,it-e8vt0,3,website,own-websites,https://www.r101.it/,3,2026-12-28
 facts,it-eb6qq,3,website,own-websites,https://www.raiplaysound.it/radio1,3,2026-12-28
 facts,it-echv7,3,website,own-websites,https://radioondefurlane.eu/,3,2026-12-28
+facts,it-eefbf,3,website,own-websites,https://www.radiomivida.com/,3,2026-12-29
+facts,it-ep8dt,3,website,own-websites,http://www.radiorcc.com,3,2026-12-29
 facts,it-eryne,3,website,own-websites,https://www.radiolaser.it/,3,2026-12-28
 facts,it-ev0ff,2,website,own-websites,https://radiocomunitanuova.it/,2,2026-12-28
+facts,it-f1jdj,3,website,own-websites,https://www.radioconcordia.it/,3,2026-12-29
 facts,it-ftqht,3,website,own-websites,https://www.rds.it/,3,2026-12-28
 facts,it-g7tt8,3,website,own-websites,https://www.rtl.it/,3,2026-12-28
 facts,it-gxw4e,2,website,own-websites,https://www.marilu.it/,2,2026-12-28
 facts,it-gzxew,3,website,own-websites,https://www.radioglox.it/,3,2026-12-28
+facts,it-h8vcn,3,website,own-websites,https://www.radiogrp.it/,3,2026-12-28
 facts,it-hendp,2,website,own-websites,https://www.rsn.it/,2,2026-12-28
 facts,it-hepzs,2,website,own-websites,https://studiopiu.net/studiopiu/,2,2026-12-28
 facts,it-hf5xm,2,website,own-websites,https://www.70-80.it/,2,2026-12-28
 facts,it-hnfn5,3,website,own-websites,https://www.radioascoli.it/,3,2026-12-28
 facts,it-hwxbf,2,website,own-websites,https://play.rtl.it/live/2/best/,2,2026-12-28
+facts,it-hxr7j,3,website,own-websites,https://www.radiosubasio.it/,3,2026-12-28
+facts,it-jxwh0,1,website,listed-it-inblu,https://www.radioinblu.it/le-frequenze-delle-radio-del-territorio/,1,2026-12-28
+facts,it-jz57c,3,website,own-websites,http://www.radiosanpaolo.it,3,2026-12-29
+facts,it-k3egb,3,website,own-websites,https://www.ranstereo.it/,3,2026-12-28
 facts,it-kkt2k,2,website,own-websites,https://www.raiplaysound.it/radiotechete,2,2026-12-28
+facts,it-kseg0,1,website,listed-it-inblu,https://www.radioinblu.it/le-frequenze-delle-radio-del-territorio/,1,2026-12-28
 facts,it-ktawz,3,website,own-websites,https://www.bluradio.it/,3,2026-12-28
+facts,it-kw3ej,3,website,own-websites,https://ilgiornaleditrani.it/,3,2026-12-29
+facts,it-m18gp,3,website,own-websites,https://radiorbv.it/,3,2026-12-29
 facts,it-me5nv,2,website,own-websites,https://www.radiosubasio.it/,2,2026-12-28
 facts,it-mh2qe,3,website,own-websites,https://www.radiomontecarlo.net/,3,2026-12-28
 facts,it-mqejw,3,website,own-websites,https://www.deejay.it/,3,2026-12-28
 facts,it-msv5x,3,website,own-websites,https://www.studio54network.it/,3,2026-12-28
+facts,it-mz25a,3,website,own-websites,http://www.rol103.it,3,2026-12-29
 facts,it-mzqaw,2,website,own-websites,https://www.il-meridiano.it/,2,2026-12-28
 facts,it-nrx5m,3,website,own-websites,https://www.radiopiave.it/,3,2026-12-28
+facts,it-nwejn,3,website,own-websites,https://www.radioinblu.it/,3,2026-12-29
 facts,it-p8kjk,3,website,own-websites,https://www.radionuova.com/,3,2026-12-28
+facts,it-pq005,3,website,own-websites,https://www.radioinblu.it/,3,2026-12-29
 facts,it-q3j22,3,website,own-websites,https://www.radiostudiox.it/,3,2026-12-28
 facts,it-q72qz,2,website,own-websites,https://www.lifegate.it/radio,2,2026-12-28
 facts,it-q7vqp,2,website,own-websites,https://www.belllaemonella.it/,2,2026-12-28
 facts,it-qevq3,2,website,own-websites,https://radiobluitalia.it/,2,2026-12-28
 facts,it-qh503,2,website,own-websites,https://www.radiosperanza.it/,2,2026-12-28
+facts,it-qmsec,3,website,own-websites,https://www.voceneldeserto.org/,3,2026-12-29
 facts,it-r09tw,2,website,own-websites,https://www.teleradiomaristella.it/,2,2026-12-28
 facts,it-r0t0s,2,website,own-websites,https://www.radiomater.org/,2,2026-12-28
+facts,it-r2r6t,3,website,own-websites,https://www.raiplaysound.it/radiokids,3,2026-12-29
 facts,it-rxc9n,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q3928775,1,2026-12-28
 facts,it-s26mb,2,website,own-websites,https://radiocafe.it/,2,2026-12-28
 facts,it-s2b5c,2,website,own-websites,https://www.radiolady.it/,2,2026-12-28
 facts,it-s92jy,3,website,own-websites,https://www.radiospazio.it/,3,2026-12-28
+facts,it-s9vy6,3,website,own-websites,https://radiolucesanzenone.it/,3,2026-12-29
 facts,it-smem6,2,website,own-websites,https://www.radiodelta1.it/,2,2026-12-28
+facts,it-snefm,3,website,own-websites,https://www.idearadionelmondo.it/,3,2026-12-29
+facts,it-sqq34,3,website,own-websites,https://www.raiplaysound.it/radiolivenapoli,3,2026-12-29
+facts,it-sz2ge,3,website,own-websites,https://appenninocamerte.it/,3,2026-12-29
 facts,it-t0c70,3,website,own-websites,https://www.radiosantateresa.it/,3,2026-12-28
 facts,it-t1v7g,2,website,own-websites,https://www.ria60.it/,2,2026-12-28
 facts,it-t3a44,2,website,own-websites,https://www.raiplaysound.it/radio1sport,2,2026-12-28
+facts,it-tc4nj,1,website,own-websites,https://www.radiounavocevicina.it/,1,2026-12-29
 facts,it-tem9d,2,website,own-websites,https://www.birikina.it/,2,2026-12-28
+facts,it-tfewy,3,website,own-websites,https://radioincontri.org/,3,2026-12-29
 facts,it-tg5ha,1,website,own-websites,https://www.radiomargherita.com/,1,2026-12-28
 facts,it-thfvr,3,website,own-websites,https://www.discoradio.it/,3,2026-12-28
 facts,it-tn2rg,2,website,own-websites,https://www.radiostudio104.com/,2,2026-12-28
+facts,it-trwyz,3,website,own-websites,https://www.radiorizzonti.net/,3,2026-12-29
+facts,it-tv0pm,1,website,own-websites,http://www.radiolodi.it,1,2026-12-29
 facts,it-v71ze,2,website,own-websites,http://www.senderbozen.rai.it/de/,2,2026-12-28
 facts,it-v96ry,2,website,own-websites,https://www.rmc2.net/webradio/rmc2/,2,2026-12-28
 facts,it-vrh85,2,website,own-websites,https://www.radiogeminione.it/,2,2026-12-28
 facts,it-vt60g,2,website,own-websites,https://www.dieantenne.it/,2,2026-12-28
+facts,it-vz2v7,3,website,own-websites,https://www.radiosantostefano.it/,3,2026-12-29
 facts,it-wkmar,2,website,own-websites,https://radioliberta.net/,2,2026-12-28
 facts,it-wpe5x,2,website,own-websites,https://radiofreccia.rtl.it/,2,2026-12-28
 facts,it-wsxj3,2,website,own-websites,https://www.radiodiva.it/,2,2026-12-28
+facts,it-xchjd,3,website,own-websites,https://www.incontro.it/,3,2026-12-29
 facts,it-xe37d,2,website,own-websites,https://www.radiokemonia.it/,2,2026-12-28
 facts,it-xpae9,2,website,own-websites,https://radionbc.it/,2,2026-12-28
 facts,it-y0pg1,3,website,own-websites,https://www.raiplaysound.it/radio2,3,2026-12-28
-facts,it-ypwqv,2,website,own-websites,https://radiokolbe.it/,2,2026-12-28
+facts,it-yfr03,3,website,own-websites,https://www.radiovera.net/,3,2026-12-29
+facts,it-ypwqv,3,website,own-websites,https://radiokolbe.it/,3,2026-12-29
 facts,it-z6xqw,2,website,own-websites,https://www.raiplaysound.it/radiotuttaitaliana,2,2026-12-28
 facts,it-z9hxt,2,website,own-websites,https://aciradio.it/,2,2026-12-28
 facts,it-zs9d8,3,website,own-websites,https://www.radiobonaria.it/,3,2026-12-28
+facts,it-zv4zm,3,website,own-websites,https://radiokolbe.it/,3,2026-12-29
+fm,it-0bdye,"89100 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
+fm,it-0bdye,"89100 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-0hbnv,"103200 45.55,11.55 Vicenza",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103200 45.56,8.06 Biella",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 39.33,16.40 Celico 5209",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-0hbnv,"103300 40.64,15.81 Potenza 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 40.67,16.60 Matera 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 40.68,14.79 Salerno 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 40.85,14.27 Napoli 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 40.91,14.79 Avellino 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 41.07,14.33 Caserta 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 41.46,15.55 Foggia 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 41.64,13.34 Frosinone 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 42.35,14.16 Chieti 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 42.42,12.11 Viterbo 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 42.46,14.20 Pescara 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 42.56,12.64 Terni 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 42.76,11.11 Grosseto 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 42.96,13.88 San Benedetto del Tronto 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 43.30,13.72 Civitanova Marche 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 43.46,11.88 Arezzo 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 43.54,10.33 Livorno 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 43.61,13.51 Ancona 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 43.71,10.40 Pisa 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 43.78,11.25 Firenze 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 43.82,7.78 Sanremo 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 43.84,10.50 Lucca 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 43.88,11.10 Prato 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 43.91,12.92 Pesaro 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 43.93,10.92 Pistoia 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 44.04,10.14 Massa 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 44.31,8.48 Savona 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 44.40,8.94 Genova 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 44.41,12.20 Ravenna 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 44.49,11.34 Bologna 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 44.60,10.70 Scandiano 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 44.65,10.93 Modena 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 44.80,10.33 Parma 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 44.91,8.61 Alessandria 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 45.05,9.69 Piacenza 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 45.07,11.79 Rovigo 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 45.07,7.69 Torino 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 45.13,10.02 Cremona 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 45.44,10.99 Verona 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 45.54,10.21 Brescia 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103300 45.74,7.32 Aosta 5209",lat,geonames,,2,2026-12-29
+fm,it-0hbnv,"103500 41.75,12.71 Monte Cavo",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-0hbnv,"103500 41.75,12.71 Monte Cavo",region,it-fleetmagazine,,1,2026-12-28
+fm,it-1cyfq,"99600 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
+fm,it-1cyfq,"99600 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-1gym0,"93700 41.92,12.45 Monte Mario",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-1gym0,"93700 41.92,12.45 Monte Mario",region,it-quotidianomotori,,1,2026-12-29
+fm,it-1gym0,"98400 41.75,12.71 Monte Cavo",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-1gym0,"98400 41.75,12.71 Monte Cavo",region,it-quotidianomotori,,1,2026-12-29
+fm,it-1qzxx,"100600 43.30,13.45 Macerata 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"100600 43.30,13.45 Macerata 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"100600 43.30,13.45 Macerata 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101000 43.61,13.51 Ancona 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"101000 43.61,13.51 Ancona 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101000 43.61,13.51 Ancona 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101300 41.60,14.23 Isernia 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"101300 41.60,14.23 Isernia 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101300 41.60,14.23 Isernia 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101400 43.61,13.51 Ancona 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"101400 43.61,13.51 Ancona 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101400 43.61,13.51 Ancona 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101500 43.93,10.92 Pistoia 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"101500 43.93,10.92 Pistoia 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101500 43.93,10.92 Pistoia 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101500 45.70,9.67 Bergamo 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"101500 45.70,9.67 Bergamo 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101500 45.70,9.67 Bergamo 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101500 45.92,8.55 Verbania",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"101500 45.92,8.55 Verbania",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"101800 45.99,9.26 Bellagio 5241",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101800 45.99,9.26 Bellagio 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101800 45.99,9.26 Bellagio 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101800 46.04,9.31 Bellano 5241",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101800 46.04,9.31 Bellano 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"101800 46.04,9.31 Bellano 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"103000 37.08,15.29 Siracusa 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"103000 37.08,15.29 Siracusa 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"103000 37.08,15.29 Siracusa 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"103400 41.13,14.78 Benevento 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"103400 41.13,14.78 Benevento 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"103400 41.13,14.78 Benevento 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"103500 43.11,12.39 Perugia 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"103500 43.11,12.39 Perugia 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"103500 43.11,12.39 Perugia 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"103600 42.76,11.11 Grosseto",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"103600 42.76,11.11 Grosseto",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"104000 38.60,15.91 Joppolo",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-1qzxx,"104000 38.60,15.91 Joppolo",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-1qzxx,"104000 38.93,16.56 Catanzaro 5241",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-1qzxx,"104000 38.93,16.56 Catanzaro 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"104000 38.93,16.56 Catanzaro 5241",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-1qzxx,"104100 40.63,17.94 Brindisi 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"104100 40.63,17.94 Brindisi 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"104100 40.63,17.94 Brindisi 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"104100 43.11,12.39 Perugia 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"104100 43.11,12.39 Perugia 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"104100 43.11,12.39 Perugia 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"104500 44.41,12.20 Ravenna",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"104500 44.41,12.20 Ravenna",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"104500 45.54,10.21 Brescia",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,104500 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"104700 43.71,13.22 Senigallia 5241",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"104700 43.71,13.22 Senigallia 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"104700 43.71,13.22 Senigallia 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"104700 44.10,9.82 La Spezia 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"104700 44.10,9.82 La Spezia 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"104700 44.10,9.82 La Spezia 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,104700 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,104700 5241,region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105000 43.89,8.04 Imperia 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"105000 43.89,8.04 Imperia 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105000 43.89,8.04 Imperia 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105000 45.19,9.16 Pavia",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,105000 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105200 44.80,10.33 Parma 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"105200 44.80,10.33 Parma 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105200 44.80,10.33 Parma 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105200 44.84,11.62 Ferrara 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"105200 44.84,11.62 Ferrara 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105200 44.84,11.62 Ferrara 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105200 45.13,10.02 Cremona",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"105500 39.23,9.12 Cagliari 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"105500 39.23,9.12 Cagliari 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105500 39.23,9.12 Cagliari 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105500 44.40,8.94 Genova 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"105500 44.40,8.94 Genova 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105500 44.40,8.94 Genova 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,105500 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,105500 5241,region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105700 41.46,15.55 Foggia 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"105700 41.46,15.55 Foggia 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105700 41.46,15.55 Foggia 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105900 40.35,18.17 Lecce 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"105900 40.35,18.17 Lecce 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"105900 40.35,18.17 Lecce 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106000 40.75,14.45 Torre Annunziata 5241",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106000 40.75,14.45 Torre Annunziata 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106000 40.75,14.45 Torre Annunziata 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106000 41.07,14.33 Caserta",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"106000 41.07,14.33 Caserta",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"106000 44.14,12.24 Cesena 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"106000 44.14,12.24 Cesena 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106000 44.14,12.24 Cesena 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106000 44.29,11.88 Faenza 5241",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106000 44.29,11.88 Faenza 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106000 44.29,11.88 Faenza 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106000 44.36,11.71 Imola 5241",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106000 44.36,11.71 Imola 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106000 44.36,11.71 Imola 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,106000 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106100 40.92,9.50 Olbia 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"106100 40.92,9.50 Olbia 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106100 40.92,9.50 Olbia 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106300 40.67,16.60 Matera",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"106300 40.67,16.60 Matera",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"106500 44.49,11.34 Bologna 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"106500 44.49,11.34 Bologna 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106500 44.49,11.34 Bologna 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,106500 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106600 41.12,16.87 Bari 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"106600 41.12,16.87 Bari 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106600 41.12,16.87 Bari 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106700 41.64,13.34 Frosinone 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"106700 41.64,13.34 Frosinone 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"106700 41.64,13.34 Frosinone 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,107200 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"107300 44.31,8.48 Savona",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"107300 44.31,8.48 Savona",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"107700 44.21,9.97 Aulla 5241",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"107700 44.21,9.97 Aulla 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"107700 44.21,9.97 Aulla 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,107700 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,107700 5241,region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"107900 42.42,12.11 Viterbo",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"107900 43.59,11.32 Greve in Chianti 5241",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"107900 43.59,11.32 Greve in Chianti 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"107900 43.59,11.32 Greve in Chianti 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,107900 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"87600 38.02,12.54 Trapani 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"87600 38.02,12.54 Trapani 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"87600 38.02,12.54 Trapani 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,87600 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"87900 38.13,15.67 Reggio di Calabria 5241",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-1qzxx,"87900 38.13,15.67 Reggio di Calabria 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"87900 38.13,15.67 Reggio di Calabria 5241",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-1qzxx,87900 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,87900 5241,region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"88000 45.45,8.62 Novara",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"88000 45.82,8.83 Varese 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"88000 45.82,8.83 Varese 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"88000 45.82,8.83 Varese 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,88000 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,88000 5241,region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"88300 42.46,14.20 Pescara 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"88300 42.46,14.20 Pescara 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"88300 42.46,14.20 Pescara 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"88500 39.56,15.91 Bonifati 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"88800 36.93,14.72 Ragusa 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"88800 37.08,15.29 Siracusa 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"88800 37.08,15.29 Siracusa 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"88800 37.08,15.29 Siracusa 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"88800 37.49,15.07 Catania 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"88800 37.49,15.07 Catania 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"88800 37.49,15.07 Catania 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"88800 38.19,15.72 Calanna 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"88800 44.65,10.93 Modena 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"88800 44.65,10.93 Modena 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"88800 44.65,10.93 Modena 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,88800 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"89100 44.04,10.14 Massa",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"89700 40.35,18.17 Lecce",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"89700 40.35,18.17 Lecce",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"89700 44.65,10.93 Modena",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"89700 44.65,10.93 Modena",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,89700 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,89700 5241,region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"90000 40.68,14.79 Salerno 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"90000 40.68,14.79 Salerno 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"90000 40.68,14.79 Salerno 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"90100 45.16,10.80 Mantova 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"90100 45.16,10.80 Mantova 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"90100 45.16,10.80 Mantova 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"90300 39.23,9.12 Cagliari 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"90300 39.23,9.12 Cagliari 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"90300 39.23,9.12 Cagliari 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"90800 41.12,16.87 Bari 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"90800 41.12,16.87 Bari 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"90800 41.12,16.87 Bari 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"90900 40.67,16.60 Matera 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"90900 40.67,16.60 Matera 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"90900 40.67,16.60 Matera 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"91100 44.39,7.55 Cuneo 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"91100 44.39,7.55 Cuneo 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"91100 44.39,7.55 Cuneo 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"91200 41.56,14.67 Campobasso 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"91200 41.56,14.67 Campobasso 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"91200 41.56,14.67 Campobasso 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"91300 43.46,11.88 Arezzo",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"91300 43.46,11.88 Arezzo",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"91500 37.31,13.58 Agrigento 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"91500 37.31,13.58 Agrigento 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"91500 37.31,13.58 Agrigento 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"91700 39.90,8.59 Oristano",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"91700 39.90,8.59 Oristano",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"92200 45.54,10.21 Brescia 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"92200 45.54,10.21 Brescia 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"92200 45.54,10.21 Brescia 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"92700 42.66,13.70 Teramo",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"92700 42.66,13.70 Teramo",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"93100 38.81,16.37 Jacurso 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"93100 45.44,12.33 Venezia 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"93100 45.44,12.33 Venezia 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"93100 45.44,12.33 Venezia 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"93200 38.02,12.54 Trapani 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"93200 38.02,12.54 Trapani 5241",pi,it-radiodns-names,,2,2026-12-28
+fm,it-1qzxx,"93200 38.12,13.36 Palermo",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"93200 38.12,13.36 Palermo",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"93300 46.17,9.87 Sondrio 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"93300 46.17,9.87 Sondrio 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"93300 46.17,9.87 Sondrio 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"93500 42.40,12.86 Rieti 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"93500 42.40,12.86 Rieti 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"93500 42.40,12.86 Rieti 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"93500 42.76,11.11 Grosseto 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"93500 42.76,11.11 Grosseto 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"93500 42.76,11.11 Grosseto 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"93500 44.80,10.33 Parma 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"93500 44.80,10.33 Parma 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"93500 44.80,10.33 Parma 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,93500 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"94000 42.66,13.70 Teramo",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"94000 42.66,13.70 Teramo",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"94200 41.47,12.90 Latina",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"94200 41.90,12.50 Roma",lat,it-virginradio-frequenze,,3,2026-12-29
+fm,it-1qzxx,"94200 41.90,12.50 Roma",region,it-virginradio-frequenze,,3,2026-12-29
+fm,it-1qzxx,"94400 40.85,14.27 Napoli",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"94400 40.91,14.79 Avellino 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"94400 40.91,14.79 Avellino 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"94400 40.91,14.79 Avellino 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"94500 40.32,9.33 Nuoro 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"94500 40.32,9.33 Nuoro 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"94500 40.32,9.33 Nuoro 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"94700 38.15,15.21 Barcellona Pozzo di Gotto 5241",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"94700 38.15,15.21 Barcellona Pozzo di Gotto 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"94700 38.15,15.21 Barcellona Pozzo di Gotto 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"94700 45.07,7.69 Torino 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"94700 45.07,7.69 Torino 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"94700 45.07,7.69 Torino 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"95700 45.77,11.74 Bassano del Grappa 5241",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"95700 45.77,11.74 Bassano del Grappa 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"95700 45.77,11.74 Bassano del Grappa 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96000 39.32,16.31 Lappano 5241",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-1qzxx,"96000 39.32,16.31 Lappano 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96000 39.32,16.31 Lappano 5241",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-1qzxx,"96000 40.46,17.25 Taranto 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"96000 40.46,17.25 Taranto 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96000 40.46,17.25 Taranto 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96200 40.46,17.25 Taranto 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"96200 40.46,17.25 Taranto 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96200 40.46,17.25 Taranto 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96200 45.65,13.78 Trieste 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"96200 45.65,13.78 Trieste 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96200 45.65,13.78 Trieste 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96300 39.16,8.52 Carbonia",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"96300 39.16,8.52 Carbonia",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"96300 45.94,13.62 Gorizia 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"96300 45.94,13.62 Gorizia 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96300 45.94,13.62 Gorizia 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96400 42.85,13.57 Ascoli Piceno 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"96400 42.85,13.57 Ascoli Piceno 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96400 42.85,13.57 Ascoli Piceno 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96500 40.73,8.56 Sassari 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"96500 40.73,8.56 Sassari 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96500 40.73,8.56 Sassari 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96500 42.56,12.64 Terni 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"96500 42.56,12.64 Terni 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96500 42.56,12.64 Terni 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96600 45.96,12.66 Pordenone",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"96700 42.35,14.16 Chieti",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"96700 42.35,14.16 Chieti",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,96700 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96800 45.80,13.53 Monfalcone 5241",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96800 45.80,13.53 Monfalcone 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96800 45.80,13.53 Monfalcone 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96800 46.14,12.22 Belluno 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"96800 46.14,12.22 Belluno 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"96800 46.14,12.22 Belluno 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,96800 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"97400 43.46,11.88 Arezzo 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"97400 43.46,11.88 Arezzo 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"97400 43.46,11.88 Arezzo 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"97600 41.69,12.78 Velletri 5241",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"97600 41.69,12.78 Velletri 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"97600 41.69,12.78 Velletri 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"97600 45.81,9.08 Como 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"97600 45.81,9.08 Como 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"97600 45.81,9.08 Como 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,97600 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,97600 5241,region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"97900 43.32,11.33 Siena 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"97900 43.32,11.33 Siena 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"97900 43.32,11.33 Siena 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98300 46.07,11.12 Trento 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"98300 46.07,11.12 Trento 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98300 46.07,11.12 Trento 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98500 41.64,13.34 Frosinone",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"98500 41.64,13.34 Frosinone",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"98600 45.96,12.66 Pordenone",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"98600 46.07,13.24 Udine",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"98600 46.07,13.24 Udine",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"98700 41.89,12.51 Roma 5241",lat,it-virginradio-frequenze,,3,2026-12-29
+fm,it-1qzxx,"98700 41.89,12.51 Roma 5241",pi,it-virginradio-frequenze,,3,2026-12-29
+fm,it-1qzxx,"98700 41.89,12.51 Roma 5241",region,it-virginradio-frequenze,,3,2026-12-29
+fm,it-1qzxx,"98700 42.42,12.11 Viterbo 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"98700 42.42,12.11 Viterbo 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98700 42.42,12.11 Viterbo 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98700 45.07,7.69 Torino 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"98700 45.07,7.69 Torino 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98700 45.07,7.69 Torino 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98700 45.46,9.19 Milano 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"98700 45.46,9.19 Milano 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98700 45.46,9.19 Milano 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98700 45.86,9.40 Lecco",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,98700 5241,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98800 41.60,14.23 Isernia",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"98800 41.60,14.23 Isernia",region,it-quotidianomotori,,2,2026-12-29
+fm,it-1qzxx,"98800 44.90,8.21 Asti 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"98800 44.90,8.21 Asti 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98800 44.90,8.21 Asti 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98900 44.41,12.20 Ravenna 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"98900 44.41,12.20 Ravenna 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"98900 44.41,12.20 Ravenna 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"99300 39.28,16.97 San Nicola dell'Alto 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"99300 46.14,12.22 Belluno 5241",lat,geonames,,2,2026-12-29
+fm,it-1qzxx,"99300 46.14,12.22 Belluno 5241",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-1qzxx,"99300 46.14,12.22 Belluno 5241",region,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"100400 39.29,16.98 San Nicola dell'Alto 5211",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"101800 43.16,13.72 Fermo 5211",lat,geonames,,2,2026-12-29
+fm,it-36vy4,"104700 38.25,15.71 Scilla 5211",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"105000 38.34,16.41 Roccella Ionica 5211",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"105200 43.71,10.40 Pisa 5211",lat,geonames,,2,2026-12-29
+fm,it-36vy4,"106500 41.46,15.55 Foggia 5211",lat,geonames,,2,2026-12-29
+fm,it-36vy4,"107400 42.06,12.81 Monte Gennaro 5211",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-36vy4,"107400 42.06,12.81 Monte Gennaro 5211",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"107400 42.06,12.81 Monte Gennaro 5211",region,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"87900 45.96,12.66 Pordenone 5211",lat,geonames,,2,2026-12-29
+fm,it-36vy4,"88000 37.57,14.27 Enna 5211",lat,geonames,,2,2026-12-29
+fm,it-36vy4,"90800 38.68,16.12 Stefanaconi 5211",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"95000 38.95,16.51 Tiriolo 5211",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"96100 41.75,12.71 Monte Cavo 5211",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-36vy4,"96100 41.75,12.71 Monte Cavo 5211",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"96100 41.75,12.71 Monte Cavo 5211",region,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"96500 39.32,16.31 Lappano 5211",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"96500 41.92,12.45 Monte Mario 5211",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-36vy4,"96500 41.92,12.45 Monte Mario 5211",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"96500 41.92,12.45 Monte Mario 5211",region,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"97100 38.81,16.37 Jacurso 5211",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"98000 38.75,16.55 Stalettì 5211",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-36vy4,"98900 45.16,10.80 Mantova 5211",lat,geonames,,2,2026-12-29
+fm,it-36vy4,"98900 45.31,9.50 Lodi 5211",lat,geonames,,2,2026-12-29
+fm,it-36vy4,"99300 39.90,8.59 Oristano 5211",lat,geonames,,2,2026-12-29
+fm,it-3v9q1,"100800 45.86,9.40 Lecco 5275",pi,it-radiodnsradiomarconiinfo-radiodns,http://radiodns.radiomarconi.info/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-3v9q1,"101900 45.81,9.08 Como 5275",pi,it-radiodnsradiomarconiinfo-radiodns,http://radiodns.radiomarconi.info/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-3v9q1,"88600 45.82,8.83 Varese 5275",pi,it-radiodnsradiomarconiinfo-radiodns,http://radiodns.radiomarconi.info/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-3v9q1,"94800 45.46,9.19 Milano 5275",pi,it-radiodnsradiomarconiinfo-radiodns,http://radiodns.radiomarconi.info/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-3ywwj,"93100 44.65,10.93 Modena",lat,geonames,,2,2026-12-29
+fm,it-3ywwj,"95800 41.90,12.50 Roma",lat,it-m2o-frequenze,,3,2026-12-28
+fm,it-3ywwj,"95800 41.90,12.50 Roma",region,it-m2o-frequenze,,3,2026-12-28
+fm,it-3ywwj,"96200 44.60,10.70 Scandiano",lat,geonames,,2,2026-12-29
+fm,it-3ywwj,97000,region,it-m2o-frequenze,,3,2026-12-28
+fm,it-3ywwj,"97800 37.07,14.24 Gela",lat,geonames,,2,2026-12-29
+fm,it-3ywwj,"98300 43.16,13.72 Fermo",lat,geonames,,2,2026-12-29
+fm,it-54qbz,"100200 45.41,11.89 Padova 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"100400 44.43,11.91 Lugo 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"101300 44.22,12.04 Forlì 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"101300 44.41,12.20 Ravenna 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"101800 45.96,12.66 Pordenone 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"103100 45.80,13.53 Monfalcone 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"104300 45.94,13.62 Gorizia 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"105400 46.37,13.13 Carnia 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"88200 46.13,12.36 Alpago 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"88600 45.44,10.99 Verona 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"91600 45.07,11.79 Rovigo 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"91600 45.41,11.89 Padova 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"91600 45.44,12.33 Venezia 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"91600 45.67,12.24 Treviso 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"91900 45.68,13.40 Grado 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"91900 45.77,13.37 Aquileia 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"92300 45.44,10.99 Verona 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"94700 45.44,10.99 Verona 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"95000 46.54,12.14 Cortina d'Ampezzo 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,95900 5373,pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"96100 46.07,13.24 Udine 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"97300 44.49,11.34 Bologna 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"97500 44.65,10.93 Modena 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"97500 44.71,10.62 Reggio nell'Emilia 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"97600 44.49,11.34 Bologna 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"97800 45.41,11.89 Padova 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-54qbz,"99300 45.55,11.55 Vicenza 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-5spkq,"102000 37.08,15.29 Siracusa 509D",pi,it-radioin102it-radiodns,https://radioin102.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-5spkq,"102000 37.31,13.58 Agrigento 509D",pi,it-radioin102it-radiodns,https://radioin102.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-5spkq,"102000 37.49,15.07 Catania 509D",pi,it-radioin102it-radiodns,https://radioin102.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-5spkq,"102000 38.02,12.54 Trapani 509D",pi,it-radioin102it-radiodns,https://radioin102.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-5spkq,"102000 38.12,13.36 Palermo 509D",pi,it-radioin102it-radiodns,https://radioin102.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-5spkq,"102000 38.19,15.55 Messina 509D",pi,it-radioin102it-radiodns,https://radioin102.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-7pmsp,"88100 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
+fm,it-7pmsp,"88100 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-8fwpe,"102700 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
+fm,it-8fwpe,"102700 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-a0kvy,"101500 41.90,12.50 Roma 534D",lat,it-station-pages,,3,2026-12-28
+fm,it-a0kvy,"101500 41.90,12.50 Roma 534D",pi,it-station-pages,,3,2026-12-28
+fm,it-a0kvy,"101500 41.90,12.50 Roma 534D",region,it-station-pages,,3,2026-12-28
+fm,it-a1d10,"102700 44.80,10.33 Parma 5299",lat,geonames,,2,2026-12-29
+fm,it-a1d10,"102800 45.19,9.16 Pavia 5299",lat,geonames,,2,2026-12-29
+fm,it-a1d10,"102800 45.45,8.62 Novara 5299",lat,geonames,,2,2026-12-29
+fm,it-a1d10,"103500 44.39,7.55 Cuneo 5299",lat,geonames,,2,2026-12-29
+fm,it-a1d10,"88900 41.90,12.50 Roma",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-a1d10,"88900 41.90,12.50 Roma",region,it-quotidianomotori,,2,2026-12-29
+fm,it-a1d10,"93300 41.90,12.50 Roma",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-a1d10,"93300 41.90,12.50 Roma",region,it-quotidianomotori,,2,2026-12-29
+fm,it-a1d10,"95900 45.07,7.69 Torino 5299",lat,geonames,,2,2026-12-29
+fm,it-a1d10,"98000 45.61,8.85 Busto Arsizio 5299",lat,geonames,,2,2026-12-29
+fm,it-a1d10,"99400 43.88,11.10 Prato 5299",lat,geonames,,2,2026-12-29
+fm,it-a1d10,"99400 43.93,10.92 Pistoia 5299",lat,geonames,,2,2026-12-29
+fm,it-bngx6,"106600 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
+fm,it-bngx6,"106600 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-bq3hd,"99000 41.90,12.50 Roma 5424",lat,it-station-pages,,3,2026-12-28
+fm,it-bq3hd,"99000 41.90,12.50 Roma 5424",pi,it-station-pages,,3,2026-12-28
+fm,it-bq3hd,"99000 41.90,12.50 Roma 5424",region,it-station-pages,,3,2026-12-28
+fm,it-bwpd4,"90900 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
+fm,it-bwpd4,"90900 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-bz3df,"106900 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
+fm,it-bz3df,"106900 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-cb8xc,"89900 41.69,12.78 Velletri",lat,it-station-pages,,3,2026-12-28
+fm,it-cb8xc,"89900 41.69,12.78 Velletri",region,it-station-pages,,3,2026-12-28
+fm,it-cha9k,"101300 40.32,9.33 Nuoro",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"88600 44.65,10.93 Modena",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"90100 45.05,9.69 Piacenza",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"90100 45.13,10.02 Cremona",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"90100 45.19,9.16 Pavia",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"90100 45.32,8.42 Vercelli",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"90100 45.45,8.62 Novara",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"90500 41.75,12.71 Monte Cavo",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-cha9k,"90500 41.75,12.71 Monte Cavo",region,it-radiocapital-frequenze,,3,2026-12-28
+fm,it-cha9k,"95400 45.16,10.80 Mantova",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"95500 41.75,12.71 Monte Cavo",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-cha9k,"95500 41.75,12.71 Monte Cavo",region,it-radiocapital-frequenze,,3,2026-12-28
+fm,it-cha9k,"96800 43.71,10.40 Pisa 5219",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"97300 44.10,9.82 La Spezia",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"97600 43.88,11.10 Prato",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"98100 45.96,12.66 Pordenone",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"99300 45.80,13.53 Monfalcone",lat,geonames,,2,2026-12-29
+fm,it-cha9k,"99900 41.56,14.67 Campobasso",lat,geonames,,2,2026-12-29
+fm,it-cnee9,"104500 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
+fm,it-cnee9,"104500 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-cz06b,"100300 44.06,12.57 Rimini 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"100300 45.92,8.55 Verbania 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"101800 40.67,16.60 Matera 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"103900 43.54,10.33 Livorno 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"104500 38.12,13.36 Palermo 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"104800 45.13,10.02 Cremona 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"104800 45.19,9.16 Pavia 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"104800 45.31,9.50 Lodi 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"104800 45.46,9.19 Milano 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"106400 40.64,15.81 Potenza 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"106800 44.60,10.70 Scandiano 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"106800 44.65,10.93 Modena 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"107900 41.75,12.71 Monte Cavo 5245",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-cz06b,"107900 41.75,12.71 Monte Cavo 5245",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-cz06b,"107900 41.75,12.71 Monte Cavo 5245",region,it-fleetmagazine,,2,2026-12-28
+fm,it-cz06b,"88300 40.46,17.25 Taranto 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"91100 38.13,15.67 Reggio di Calabria 5245",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-cz06b,"92200 39.90,8.59 Oristano 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"92800 40.91,14.79 Avellino 5245",lat,geonames,,2,2026-12-29
+fm,it-cz06b,"94000 38.94,16.56 Catanzaro 5245",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-cz06b,"94000 39.29,16.98 San Nicola dell'Alto 5245",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-cz06b,"94100 38.98,16.30 Lamezia Terme 5245",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-cz06b,"95300 39.32,16.31 Lappano 5245",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-cz06b,"96500 37.07,14.24 Gela 5245",lat,geonames,,2,2026-12-29
+fm,it-e8vt0,"100000 41.90,12.50 Roma",lat,it-r101-frequenze,,3,2026-12-29
+fm,it-e8vt0,"100000 41.90,12.50 Roma",region,it-r101-frequenze,,3,2026-12-29
+fm,it-e8vt0,"100300 40.46,17.25 Taranto",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100300 40.46,17.25 Taranto",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100300 42.42,12.11 Viterbo",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100300 42.42,12.11 Viterbo",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100500 41.12,16.87 Bari",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100500 41.12,16.87 Bari",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100700 40.32,9.33 Nuoro",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100700 40.32,9.33 Nuoro",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100700 40.63,17.94 Brindisi",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100700 40.63,17.94 Brindisi",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100700 45.81,9.08 Como",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100700 45.81,9.08 Como",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100700 45.82,8.83 Varese",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100700 45.82,8.83 Varese",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100800 45.07,7.69 Torino",lat,geonames,,2,2026-12-29
+fm,it-e8vt0,"100800 45.15,10.77 Mantova",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100800 45.15,10.77 Mantova",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100900 41.60,14.23 Isernia",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100900 41.60,14.23 Isernia",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100900 44.80,10.33 Parma",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100900 44.80,10.33 Parma",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100900 44.90,8.21 Asti",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100900 44.90,8.21 Asti",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"100900 45.92,8.55 Verbania",lat,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"100900 45.92,8.55 Verbania",region,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"101000 40.64,15.81 Potenza",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101000 40.64,15.81 Potenza",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101000 44.91,8.61 Alessandria",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101000 44.91,8.61 Alessandria",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101000 45.05,7.67 Torino",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101000 45.05,7.67 Torino",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101000 45.82,8.83 Varese",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101000 45.82,8.83 Varese",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101100 41.13,14.78 Benevento",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101100 41.13,14.78 Benevento",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101100 44.41,12.20 Ravenna",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101100 44.41,12.20 Ravenna",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101100 44.80,10.33 Parma",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101100 44.80,10.33 Parma",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101100 45.80,6.97 Courmayeur",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101100 45.80,6.97 Courmayeur",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101200 45.15,10.77 Mantova",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101200 45.15,10.77 Mantova",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101200 45.54,10.21 Brescia",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101200 45.54,10.21 Brescia",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101300 45.86,9.40 Lecco",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101300 45.86,9.40 Lecco",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101600 39.90,8.59 Oristano",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101600 39.90,8.59 Oristano",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101700 45.74,7.32 Aosta",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"101700 45.74,7.32 Aosta",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"102000 46.14,12.22 Belluno",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"102000 46.14,12.22 Belluno",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"102800 45.94,13.62 Gorizia",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"102800 45.94,13.62 Gorizia",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"102900 44.84,11.62 Ferrara",lat,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"102900 44.84,11.62 Ferrara",region,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"103000 46.07,11.12 Trento",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103000 46.07,11.12 Trento",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103200 40.56,8.32 Alghero",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103200 40.56,8.32 Alghero",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103200 45.96,12.66 Pordenone",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103200 45.96,12.66 Pordenone",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103500 42.40,12.86 Rieti",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103500 42.40,12.86 Rieti",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103600 45.92,8.55 Verbania",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103600 45.92,8.55 Verbania",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103700 44.04,10.14 Massa",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103700 44.04,10.14 Massa",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103700 44.49,11.34 Bologna",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"103700 44.49,11.34 Bologna",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"104000 41.47,12.90 Latina",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"104000 41.47,12.90 Latina",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"104300 40.64,15.81 Potenza",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"104300 40.64,15.81 Potenza",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"104500 43.46,11.88 Arezzo",lat,geonames,,2,2026-12-29
+fm,it-e8vt0,"104500 44.04,10.14 Massa 5215",lat,it-missionline,,2,2026-12-28
+fm,it-e8vt0,"104500 44.04,10.14 Massa 5215",pi,it-missionline,,2,2026-12-28
+fm,it-e8vt0,"104500 44.04,10.14 Massa 5215",region,it-missionline,,2,2026-12-28
+fm,it-e8vt0,"104700 39.30,16.25 Cosenza",lat,geonames,,2,2026-12-29
+fm,it-e8vt0,"104800 40.68,14.79 Salerno",lat,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"104800 40.68,14.79 Salerno",region,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"105000 43.91,12.92 Pesaro",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105000 43.91,12.92 Pesaro",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105100 44.41,8.96 Genova",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105100 44.41,8.96 Genova",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105300 44.31,8.48 Savona",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105300 44.31,8.48 Savona",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105700 40.67,16.60 Matera",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105700 40.67,16.60 Matera",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105800 46.07,13.24 Udine",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105800 46.07,13.24 Udine",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105800 46.17,9.87 Sondrio",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105800 46.17,9.87 Sondrio",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105900 43.91,12.92 Pesaro",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"105900 43.91,12.92 Pesaro",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"106200 44.04,10.14 Massa",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"106200 44.04,10.14 Massa",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"106800 43.26,13.71 Cascinare",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"106800 43.26,13.71 Cascinare",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"106800 43.30,13.45 Macerata",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"106800 43.30,13.45 Macerata",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"106800 44.31,8.48 Savona",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"106800 44.31,8.48 Savona",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"106800 44.41,8.96 Genova",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"106800 44.41,8.96 Genova",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107000 37.57,14.27 Enna",lat,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"107000 37.57,14.27 Enna",region,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"107000 43.91,12.92 Pesaro",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107000 43.91,12.92 Pesaro",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107000 44.06,12.57 Rimini",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107000 44.06,12.57 Rimini",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107000 44.10,9.82 La Spezia",lat,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"107000 44.10,9.82 La Spezia",region,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"107000 44.21,9.97 Aulla",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107000 44.21,9.97 Aulla",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107000 44.84,11.62 Ferrara",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107000 44.84,11.62 Ferrara",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107100 44.17,9.62 Levanto",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107100 44.17,9.62 Levanto",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107100 44.31,8.48 Savona",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107100 44.31,8.48 Savona",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107100 44.41,8.96 Genova",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107100 44.41,8.96 Genova",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107200 41.07,14.33 Caserta",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107200 41.07,14.33 Caserta",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107200 41.46,15.55 Foggia",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107200 41.46,15.55 Foggia",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107200 41.56,14.67 Campobasso",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107200 41.56,14.67 Campobasso",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107300 38.02,12.54 Trapani",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107300 38.02,12.54 Trapani",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107300 41.12,16.87 Bari",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107300 41.12,16.87 Bari",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107300 43.40,13.56 Recanati",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107300 43.40,13.56 Recanati",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107300 43.61,13.51 Ancona",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107300 43.61,13.51 Ancona",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107300 45.96,12.66 Pordenone",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107300 45.96,12.66 Pordenone",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107400 41.46,15.55 Foggia",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107400 41.46,15.55 Foggia",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107400 46.07,13.24 Udine",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107400 46.07,13.24 Udine",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107700 40.35,18.17 Lecce",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107700 40.35,18.17 Lecce",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107900 40.35,18.17 Lecce",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107900 40.35,18.17 Lecce",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107900 42.56,12.64 Terni",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"107900 42.56,12.64 Terni",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"87800 41.07,14.33 Caserta",lat,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"87800 41.07,14.33 Caserta",region,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"88000 41.64,13.34 Frosinone",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"88000 41.64,13.34 Frosinone",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"88600 37.31,13.58 Agrigento",lat,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"88600 37.31,13.58 Agrigento",region,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"88700 45.44,10.99 Verona",lat,geonames,,2,2026-12-29
+fm,it-e8vt0,"89200 36.89,15.07 Noto",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"89200 36.89,15.07 Noto",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"89200 36.93,14.72 Ragusa",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"89200 36.93,14.72 Ragusa",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"89500 45.54,10.21 Brescia",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"89500 45.54,10.21 Brescia",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"90100 43.91,12.92 Pesaro",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"90100 43.91,12.92 Pesaro",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"90400 41.60,14.23 Isernia",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"90400 41.60,14.23 Isernia",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"90700 42.46,14.20 Pescara",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"90700 42.46,14.20 Pescara",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"91300 38.19,15.55 Messina",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"91300 38.19,15.55 Messina",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"91300 38.19,15.72 Calanna",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-e8vt0,"91300 38.19,15.72 Calanna",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-e8vt0,"91300 42.66,13.70 Teramo",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"91300 42.66,13.70 Teramo",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"91300 42.76,11.11 Grosseto",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"91300 42.76,11.11 Grosseto",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"91300 46.17,9.87 Sondrio",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"91300 46.17,9.87 Sondrio",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"91600 43.84,10.50 Lucca",lat,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"91600 43.84,10.50 Lucca",region,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"92000 41.47,12.90 Latina",lat,geonames,,2,2026-12-29
+fm,it-e8vt0,"92000 41.64,13.34 Frosinone",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"92000 41.64,13.34 Frosinone",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"92000 41.90,12.50 Roma",lat,it-r101-frequenze,,3,2026-12-29
+fm,it-e8vt0,"92000 41.90,12.50 Roma",region,it-r101-frequenze,,3,2026-12-29
+fm,it-e8vt0,"92300 40.63,17.94 Brindisi",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"92300 40.63,17.94 Brindisi",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"92300 42.66,13.70 Teramo",lat,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"92300 42.66,13.70 Teramo",region,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"92400 39.01,16.76 Andali",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-e8vt0,"92400 39.01,16.76 Andali",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-e8vt0,"92600 37.08,15.29 Siracusa",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"92600 37.08,15.29 Siracusa",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"92600 40.46,17.25 Taranto",lat,geonames,,2,2026-12-29
+fm,it-e8vt0,"92700 36.93,14.72 Ragusa",lat,geonames,,2,2026-12-29
+fm,it-e8vt0,"92700 37.08,15.29 Siracusa",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"92700 37.08,15.29 Siracusa",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"92700 43.11,12.39 Perugia",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"92700 43.11,12.39 Perugia",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"92800 43.46,11.88 Arezzo",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"92800 43.46,11.88 Arezzo",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"93000 40.83,14.25 Napoli",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"93000 40.83,14.25 Napoli",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"93000 42.76,11.11 Grosseto",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"93000 42.76,11.11 Grosseto",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"93200 43.26,13.71 Cascinare",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"93200 43.26,13.71 Cascinare",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"93200 43.30,13.45 Macerata",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"93200 43.30,13.45 Macerata",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"93800 44.39,7.55 Cuneo",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"93800 44.39,7.55 Cuneo",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"94000 38.13,15.67 Reggio di Calabria",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-e8vt0,"94000 38.13,15.67 Reggio di Calabria",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-e8vt0,"94000 38.19,15.55 Messina",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"94000 38.19,15.55 Messina",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"94100 40.92,9.50 Olbia",lat,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"94100 40.92,9.50 Olbia",region,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"94200 44.49,11.34 Bologna",lat,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"94200 44.49,11.34 Bologna",region,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"94800 45.65,13.78 Trieste",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"94800 45.65,13.78 Trieste",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95000 42.42,12.11 Viterbo",lat,geonames,,2,2026-12-29
+fm,it-e8vt0,"95000 43.11,12.39 Perugia",lat,geonames,,2,2026-12-29
+fm,it-e8vt0,"95000 43.32,11.33 Siena",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95000 43.32,11.33 Siena",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95000 45.65,13.78 Trieste",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95000 45.65,13.78 Trieste",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95300 43.88,11.10 Prato",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95300 43.88,11.10 Prato",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95300 43.93,10.92 Pistoia",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95300 43.93,10.92 Pistoia",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95500 44.49,11.34 Bologna",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95500 44.49,11.34 Bologna",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95500 44.65,10.93 Modena",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95500 44.65,10.93 Modena",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95500 44.71,10.62 Reggio nell'Emilia",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95500 44.71,10.62 Reggio nell'Emilia",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95600 40.68,14.79 Salerno",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95600 40.68,14.79 Salerno",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95600 45.44,10.99 Verona",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95600 45.44,10.99 Verona",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"95900 38.83,16.37 Jacurso",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-e8vt0,"95900 38.83,16.37 Jacurso",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-e8vt0,"96100 37.26,15.15 Augusta",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"96100 37.26,15.15 Augusta",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"96100 37.49,15.07 Catania",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"96100 37.49,15.07 Catania",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"96800 40.67,16.60 Matera",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"96800 40.67,16.60 Matera",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"96800 42.40,12.86 Rieti",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"96800 42.40,12.86 Rieti",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"97000 37.49,15.07 Catania",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"97000 37.49,15.07 Catania",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"97200 38.12,13.36 Palermo",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"97200 38.12,13.36 Palermo",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"98500 45.07,11.79 Rovigo",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"98500 45.07,11.79 Rovigo",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"98700 40.91,14.79 Avellino",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"98700 40.91,14.79 Avellino",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"99200 42.85,13.57 Ascoli Piceno",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"99200 42.85,13.57 Ascoli Piceno",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"99200 44.65,10.93 Modena",lat,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"99200 44.65,10.93 Modena",region,it-quotidianomotori,,1,2026-12-29
+fm,it-e8vt0,"99300 45.96,12.66 Pordenone",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"99300 45.96,12.66 Pordenone",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"99600 40.73,8.56 Sassari",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"99600 40.73,8.56 Sassari",region,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"99700 43.32,11.33 Siena",lat,it-missionline,,1,2026-12-28
+fm,it-e8vt0,"99700 43.32,11.33 Siena",region,it-missionline,,1,2026-12-28
+fm,it-eb6qq,"87600 41.75,12.71 Monte Cavo",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-eb6qq,"87600 41.75,12.71 Monte Cavo",region,it-missionline,,1,2026-12-28
+fm,it-eb6qq,"88400 40.73,8.56 Sassari",lat,geonames,,2,2026-12-29
+fm,it-eb6qq,"88500 39.95,15.98 Laino Castello 5201",pi,it-missionline,,2,2026-12-28
+fm,it-eb6qq,"88500 43.54,10.33 Livorno 5201",lat,geonames,,2,2026-12-29
+fm,it-eb6qq,"88500 43.71,10.40 Pisa 5201",lat,geonames,,2,2026-12-29
+fm,it-eb6qq,"88500 43.84,10.50 Lucca 5201",lat,geonames,,2,2026-12-29
+fm,it-eb6qq,"88800 41.64,13.34 Frosinone",lat,geonames,,2,2026-12-29
+fm,it-eb6qq,"88900 40.92,9.50 Olbia",lat,geonames,,2,2026-12-29
+fm,it-eb6qq,"89100 42.96,13.88 San Benedetto del Tronto",lat,geonames,,2,2026-12-29
+fm,it-eb6qq,"89200 37.51,13.08 Sciacca",lat,geonames,,2,2026-12-29
+fm,it-eb6qq,"89700 41.92,12.45 Monte Mario",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-eb6qq,"89700 41.92,12.45 Monte Mario",region,it-missionline,,1,2026-12-28
+fm,it-eb6qq,"90100 42.76,11.11 Grosseto 5201",lat,geonames,,2,2026-12-29
+fm,it-eb6qq,"91100 46.14,12.22 Belluno",lat,geonames,,2,2026-12-29
+fm,it-eb6qq,"94900 38.12,13.36 Palermo",lat,geonames,,2,2026-12-29
+fm,it-eb6qq,"94900 44.39,7.55 Cuneo",lat,geonames,,2,2026-12-29
+fm,it-ftqht,"100200 38.76,16.56 Stalettì 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"100700 37.92,15.78 Melito di Porto Salvo 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"100700 39.29,16.98 Melissa 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"105900 38.95,16.52 Tiriolo 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"87600 38.94,16.56 Catanzaro 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"89000 38.03,15.71 Motta San Giovanni 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"89300 39.01,16.22 Falerna 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"90000 39.18,16.34 Rogliano 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"90500 37.99,16.01 Palizzi 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"91100 39.45,16.33 Luzzi 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"96100 38.35,15.84 Palmi 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"96100 39.56,15.90 Bonifati 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"96500 38.60,15.91 Joppolo 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"96800 38.66,15.88 Ricadi 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"96800 39.32,16.31 Lappano 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"97000 38.03,15.71 Motta San Giovanni 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"97700 39.87,16.47 Plataci 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-ftqht,"99500 40.00,16.59 Roseto Capo Spulico 5264",pi,it-rds-frequenze,,2,2026-12-28
+fm,it-g7tt8,"102500 40.35,18.17 Lecce 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 40.35,18.17 Lecce 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 40.67,16.60 Matera 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 40.67,16.60 Matera 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 40.91,14.79 Avellino 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 40.91,14.79 Avellino 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 41.46,15.55 Foggia 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 41.46,15.55 Foggia 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 41.60,14.23 Isernia 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 41.60,14.23 Isernia 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 41.64,13.34 Frosinone 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 41.64,13.34 Frosinone 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 42.35,14.16 Chieti 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 42.35,14.16 Chieti 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 42.40,12.86 Rieti 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 42.40,12.86 Rieti 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 42.42,12.11 Viterbo 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 42.42,12.11 Viterbo 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 42.56,12.64 Terni 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 42.56,12.64 Terni 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 42.66,13.70 Teramo 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 42.66,13.70 Teramo 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 42.76,11.11 Grosseto 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 42.76,11.11 Grosseto 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 43.11,12.39 Perugia 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 43.11,12.39 Perugia 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 43.32,11.33 Siena 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 43.32,11.33 Siena 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 43.46,11.88 Arezzo 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 43.46,11.88 Arezzo 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 43.54,10.33 Livorno 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 43.54,10.33 Livorno 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 43.84,10.50 Lucca 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 43.84,10.50 Lucca 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 43.89,8.04 Imperia 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 43.89,8.04 Imperia 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 43.93,10.92 Pistoia 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 43.93,10.92 Pistoia 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 44.04,10.14 Massa 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 44.04,10.14 Massa 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 44.10,9.82 La Spezia 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 44.10,9.82 La Spezia 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 44.39,7.55 Cuneo 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 44.39,7.55 Cuneo 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 44.41,12.20 Ravenna 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 44.41,12.20 Ravenna 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 44.65,10.93 Modena 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 44.65,10.93 Modena 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 44.80,10.33 Parma 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 44.80,10.33 Parma 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 44.84,11.62 Ferrara 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 44.84,11.62 Ferrara 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 44.90,8.21 Asti 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 44.90,8.21 Asti 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 44.91,8.61 Alessandria 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 44.91,8.61 Alessandria 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.05,9.69 Piacenza 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.05,9.69 Piacenza 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.07,11.79 Rovigo 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.07,11.79 Rovigo 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.07,7.69 Torino 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.07,7.69 Torino 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.13,10.02 Cremona 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.13,10.02 Cremona 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.16,10.80 Mantova 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.16,10.80 Mantova 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.19,9.16 Pavia 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.19,9.16 Pavia 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.31,9.50 Lodi 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.31,9.50 Lodi 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.41,11.89 Padova 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.41,11.89 Padova 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.44,10.99 Verona 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.44,10.99 Verona 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.44,12.33 Venezia 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.44,12.33 Venezia 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.45,8.62 Novara 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.45,8.62 Novara 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.46,9.19 Milano 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.46,9.19 Milano 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.54,10.21 Brescia 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.54,10.21 Brescia 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.55,11.55 Vicenza 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.55,11.55 Vicenza 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.56,8.06 Biella 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.56,8.06 Biella 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.67,12.24 Treviso 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.67,12.24 Treviso 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.70,9.67 Bergamo 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.70,9.67 Bergamo 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.81,9.08 Como 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.81,9.08 Como 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.92,8.55 Verbania 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.92,8.55 Verbania 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.94,13.62 Gorizia 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.94,13.62 Gorizia 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 45.96,12.66 Pordenone 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 45.96,12.66 Pordenone 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 46.07,11.12 Trento 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 46.07,11.12 Trento 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 46.07,13.24 Udine 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 46.07,13.24 Udine 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102500 46.14,12.22 Belluno 5218",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"102500 46.14,12.22 Belluno 5218",pi,it-radiodns-names,,2,2026-12-29
+fm,it-g7tt8,"102700 41.12,16.87 Bari",lat,geonames,,2,2026-12-29
+fm,it-g7tt8,"91500 41.92,12.45 Monte Mario",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-g7tt8,"91500 41.92,12.45 Monte Mario",region,it-quotidianomotori,,1,2026-12-29
+fm,it-g7tt8,"92200 42.06,12.81 Monte Gennaro",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-g7tt8,"92200 42.06,12.81 Monte Gennaro",region,it-quotidianomotori,,1,2026-12-29
+fm,it-g7tt8,"92400 41.75,12.71 Monte Cavo",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-g7tt8,"92400 41.75,12.71 Monte Cavo",region,it-quotidianomotori,,1,2026-12-29
+fm,it-j93sn,"94600 45.74,7.32 Aosta",lat,geonames,,2,2026-12-29
+fm,it-me5nv,"87500 45.46,9.19 Milano 53FD",lat,geonames,,2,2026-12-29
+fm,it-me5nv,"92500 42.66,13.70 Teramo 53FD",lat,geonames,,2,2026-12-29
+fm,it-me5nv,"94000 42.06,12.81 Monte Gennaro 53FD",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-me5nv,"94000 42.06,12.81 Monte Gennaro 53FD",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-me5nv,"94000 42.06,12.81 Monte Gennaro 53FD",region,it-fleetmagazine,,2,2026-12-28
+fm,it-me5nv,"94500 41.75,12.71 Monte Cavo 53FD",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-me5nv,"94500 41.75,12.71 Monte Cavo 53FD",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-me5nv,"94500 41.75,12.71 Monte Cavo 53FD",region,it-fleetmagazine,,2,2026-12-28
+fm,it-me5nv,"94500 43.84,10.50 Lucca 53FD",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"100100 46.17,9.87 Sondrio 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"100100 46.17,9.87 Sondrio 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"100100 46.17,9.87 Sondrio 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"100400 45.44,12.33 Venezia 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"100400 45.44,12.33 Venezia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"100400 45.44,12.33 Venezia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"100700 38.81,16.37 Jacurso 5213",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-mh2qe,"100700 38.81,16.37 Jacurso 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"100700 38.81,16.37 Jacurso 5213",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-mh2qe,"100800 40.92,9.50 Olbia 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"100800 40.92,9.50 Olbia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"100800 40.92,9.50 Olbia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"100800 45.65,13.78 Trieste 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"100800 45.65,13.78 Trieste 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"100800 45.65,13.78 Trieste 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,100800 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"100900 45.80,13.53 Monfalcone 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"100900 45.80,13.53 Monfalcone 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"100900 45.80,13.53 Monfalcone 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,100900 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"101000 45.56,8.06 Biella",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"101100 45.44,10.99 Verona 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"101100 45.44,10.99 Verona 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"101100 45.44,10.99 Verona 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"101200 42.42,12.11 Viterbo 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"101200 42.42,12.11 Viterbo 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"101200 42.42,12.11 Viterbo 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"101300 41.46,15.55 Foggia 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"101300 41.46,15.55 Foggia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"101300 41.46,15.55 Foggia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"101300 44.49,11.34 Bologna 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"101300 44.49,11.34 Bologna 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"101300 44.49,11.34 Bologna 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"101500 40.46,17.25 Taranto 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"101500 40.46,17.25 Taranto 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"101500 40.46,17.25 Taranto 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"102000 40.91,14.79 Avellino 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"102000 40.91,14.79 Avellino 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"102000 40.91,14.79 Avellino 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"102000 44.40,8.94 Genova 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"102000 44.40,8.94 Genova 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"102000 44.40,8.94 Genova 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"102000 45.86,9.40 Lecco 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"102000 45.86,9.40 Lecco 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"102000 45.86,9.40 Lecco 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"102400 40.64,15.81 Potenza 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"102400 40.64,15.81 Potenza 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"102400 40.64,15.81 Potenza 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"103000 41.60,14.23 Isernia 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"103000 41.60,14.23 Isernia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"103000 41.60,14.23 Isernia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"103000 45.05,9.69 Piacenza",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,103000 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,103000 5213,region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"103100 44.80,10.33 Parma 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"103100 44.80,10.33 Parma 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"103100 44.80,10.33 Parma 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,103100 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"103300 38.75,16.55 Stalettì 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"103500 38.02,12.54 Trapani 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"103500 38.02,12.54 Trapani 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"103500 38.02,12.54 Trapani 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"103900 45.92,8.55 Verbania",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"104000 37.98,12.96 Alcamo 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"104000 37.98,12.96 Alcamo 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"104000 37.98,12.96 Alcamo 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"104000 39.33,16.31 Lappano 5213",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-mh2qe,"104000 39.33,16.31 Lappano 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"104000 39.33,16.31 Lappano 5213",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-mh2qe,"104500 43.61,13.51 Ancona 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"104500 43.61,13.51 Ancona 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"104500 43.61,13.51 Ancona 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"104600 42.85,13.57 Ascoli Piceno 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"104600 42.85,13.57 Ascoli Piceno 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"104600 42.85,13.57 Ascoli Piceno 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,104600 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,104600 5213,region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105000 39.90,8.59 Oristano 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"105000 39.90,8.59 Oristano 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105000 39.90,8.59 Oristano 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105100 38.25,15.71 Scilla 5213",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-mh2qe,"105100 38.25,15.71 Scilla 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105100 38.25,15.71 Scilla 5213",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-mh2qe,"105100 40.73,8.56 Sassari 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"105100 40.73,8.56 Sassari 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105100 40.73,8.56 Sassari 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,105100 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,105100 5213,region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105300 40.32,9.33 Nuoro 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"105300 40.32,9.33 Nuoro 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105300 40.32,9.33 Nuoro 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105300 44.90,8.21 Asti 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"105300 44.90,8.21 Asti 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105300 44.90,8.21 Asti 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105300 45.32,8.42 Vercelli 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"105300 45.32,8.42 Vercelli 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105300 45.32,8.42 Vercelli 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,105300 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105500 44.80,10.33 Parma 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"105500 44.80,10.33 Parma 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105500 44.80,10.33 Parma 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105500 44.84,11.62 Ferrara 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"105500 44.84,11.62 Ferrara 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105500 44.84,11.62 Ferrara 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105500 45.07,7.69 Torino 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"105500 45.07,7.69 Torino 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105500 45.07,7.69 Torino 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105500 45.58,9.27 Monza 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"105500 46.02,9.24 Menaggio 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105500 46.02,9.24 Menaggio 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105500 46.02,9.24 Menaggio 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,105500 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105600 40.73,8.56 Sassari 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"105600 40.73,8.56 Sassari 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105600 40.73,8.56 Sassari 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105600 44.69,8.03 Alba 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105600 44.69,8.03 Alba 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105600 44.69,8.03 Alba 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105600 44.77,8.36 Nizza Monferrato 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105600 44.77,8.36 Nizza Monferrato 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105600 44.77,8.36 Nizza Monferrato 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105600 45.13,10.02 Cremona 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"105600 45.13,10.02 Cremona 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105600 45.13,10.02 Cremona 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105600 45.54,10.21 Brescia 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"105600 45.54,10.21 Brescia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"105600 45.54,10.21 Brescia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106100 41.89,12.51 Roma 5213",lat,it-radiomontecarlo-frequenze,,3,2026-12-29
+fm,it-mh2qe,"106100 41.89,12.51 Roma 5213",pi,it-radiomontecarlo-frequenze,,3,2026-12-29
+fm,it-mh2qe,"106100 41.89,12.51 Roma 5213",region,it-radiomontecarlo-frequenze,,3,2026-12-29
+fm,it-mh2qe,"106300 41.47,12.90 Latina 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"106300 41.47,12.90 Latina 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106300 41.47,12.90 Latina 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106300 41.89,12.51 Roma 5213",lat,it-radiomontecarlo-frequenze,,3,2026-12-29
+fm,it-mh2qe,"106300 41.89,12.51 Roma 5213",pi,it-radiomontecarlo-frequenze,,3,2026-12-29
+fm,it-mh2qe,"106300 41.89,12.51 Roma 5213",region,it-radiomontecarlo-frequenze,,3,2026-12-29
+fm,it-mh2qe,"106400 43.32,11.33 Siena 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"106400 43.32,11.33 Siena 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106400 43.32,11.33 Siena 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,106400 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,106400 5213,region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106500 43.11,12.39 Perugia 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"106500 43.11,12.39 Perugia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106500 43.11,12.39 Perugia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106500 43.46,11.88 Arezzo 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"106500 43.46,11.88 Arezzo 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106500 43.46,11.88 Arezzo 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106500 43.93,10.92 Pistoia",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"106600 44.10,9.82 La Spezia 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"106600 44.10,9.82 La Spezia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106600 44.10,9.82 La Spezia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,106600 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106700 42.72,12.11 Orvieto 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106700 42.72,12.11 Orvieto 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106700 42.72,12.11 Orvieto 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106700 42.76,11.11 Grosseto 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"106700 42.76,11.11 Grosseto 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106700 42.76,11.11 Grosseto 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106700 43.11,12.39 Perugia",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"106700 44.11,9.96 Sarzana 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106700 44.11,9.96 Sarzana 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106700 44.11,9.96 Sarzana 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,106700 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106900 42.56,12.64 Terni 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"106900 42.56,12.64 Terni 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"106900 42.56,12.64 Terni 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"107600 41.64,13.34 Frosinone",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"107700 40.68,14.79 Salerno 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"107700 40.68,14.79 Salerno 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"107700 40.68,14.79 Salerno 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"87500 40.67,16.60 Matera 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"87500 40.67,16.60 Matera 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"87500 40.67,16.60 Matera 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"88500 41.64,13.34 Frosinone 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"88500 41.64,13.34 Frosinone 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"88500 41.64,13.34 Frosinone 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"89000 45.81,9.08 Como",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"89200 44.65,10.93 Modena 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"89200 44.65,10.93 Modena 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"89200 44.65,10.93 Modena 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"89200 45.16,10.80 Mantova",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"89200 45.74,7.32 Aosta 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"89200 45.74,7.32 Aosta 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"89200 45.74,7.32 Aosta 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,89200 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"89400 45.45,8.62 Novara 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"89400 45.45,8.62 Novara 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"89400 45.45,8.62 Novara 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"89500 45.56,8.06 Biella 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"89500 45.56,8.06 Biella 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"89500 45.56,8.06 Biella 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"89800 45.74,7.32 Aosta 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"89800 45.74,7.32 Aosta 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"89800 45.74,7.32 Aosta 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"90000 38.12,13.36 Palermo 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"90000 38.12,13.36 Palermo 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"90000 38.12,13.36 Palermo 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"90000 38.35,15.84 Palmi 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91000 45.92,8.55 Verbania",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"91100 43.84,10.50 Lucca",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"91300 40.68,14.79 Salerno 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"91300 40.68,14.79 Salerno 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91300 40.68,14.79 Salerno 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,91300 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91500 36.93,14.72 Ragusa 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"91500 36.93,14.72 Ragusa 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91500 36.93,14.72 Ragusa 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91500 42.40,12.86 Rieti 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"91500 42.40,12.86 Rieti 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91500 42.40,12.86 Rieti 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91600 40.96,14.60 Avella 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91600 40.96,14.60 Avella 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91600 40.96,14.60 Avella 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,91600 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,91600 5213,region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91700 39.16,8.52 Carbonia 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"91700 39.16,8.52 Carbonia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91700 39.16,8.52 Carbonia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,91700 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,91700 5213,region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91800 37.08,15.29 Siracusa 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"91800 37.08,15.29 Siracusa 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"91800 37.08,15.29 Siracusa 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,91800 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,91800 5213,region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92000 41.12,16.87 Bari 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"92000 41.12,16.87 Bari 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92000 41.12,16.87 Bari 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92000 43.88,11.10 Prato 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"92300 43.89,8.04 Imperia 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"92300 43.89,8.04 Imperia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92300 43.89,8.04 Imperia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92300 44.91,8.61 Alessandria 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"92300 44.91,8.61 Alessandria 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92300 44.91,8.61 Alessandria 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92300 46.14,12.22 Belluno 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"92300 46.14,12.22 Belluno 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92300 46.14,12.22 Belluno 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92500 41.13,14.78 Benevento 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"92500 41.13,14.78 Benevento 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92500 41.13,14.78 Benevento 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92600 39.56,15.91 Bonifati 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92600 40.35,18.17 Lecce 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"92600 40.35,18.17 Lecce 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"92600 40.35,18.17 Lecce 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"93400 38.34,16.41 Roccella Ionica 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"93800 39.23,9.12 Cagliari 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"93800 39.23,9.12 Cagliari 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"93800 39.23,9.12 Cagliari 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"93900 42.35,14.16 Chieti 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"93900 42.35,14.16 Chieti 5213",pi,it-radiodns-names,,2,2026-12-28
+fm,it-mh2qe,"94000 40.32,9.33 Nuoro 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"94000 40.32,9.33 Nuoro 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"94000 40.32,9.33 Nuoro 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,94000 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"94100 37.28,15.01 Carlentini 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"94100 37.28,15.01 Carlentini 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"94100 37.28,15.01 Carlentini 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"94100 42.46,14.20 Pescara 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"94100 42.46,14.20 Pescara 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"94100 42.46,14.20 Pescara 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,94100 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,94100 5213,region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"94400 44.41,12.20 Ravenna 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"94400 44.41,12.20 Ravenna 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"94400 44.41,12.20 Ravenna 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"94700 45.89,11.04 Rovereto 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"94700 45.89,11.04 Rovereto 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"94700 45.89,11.04 Rovereto 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"95100 39.16,8.52 Carbonia 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"95100 39.16,8.52 Carbonia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"95100 39.16,8.52 Carbonia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"95400 42.66,13.70 Teramo 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"95400 42.66,13.70 Teramo 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"95400 42.66,13.70 Teramo 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"95400 46.07,11.12 Trento 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"95400 46.07,11.12 Trento 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"95400 46.07,11.12 Trento 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"96200 41.67,12.51 Pomezia 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"96200 41.67,12.51 Pomezia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"96200 41.67,12.51 Pomezia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,96200 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"96600 38.93,16.56 Catanzaro 5213",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-mh2qe,"96600 38.93,16.56 Catanzaro 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"96600 38.93,16.56 Catanzaro 5213",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-mh2qe,"96600 39.29,16.98 San Nicola dell'Alto 5213",lat,it-arpacal-cercal,,3,2026-12-29
+fm,it-mh2qe,"96600 39.29,16.98 San Nicola dell'Alto 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"96600 39.29,16.98 San Nicola dell'Alto 5213",region,it-arpacal-cercal,,3,2026-12-29
+fm,it-mh2qe,"96700 43.16,13.72 Fermo",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"96700 43.30,13.72 Civitanova Marche",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"96900 42.76,11.11 Grosseto 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"96900 42.76,11.11 Grosseto 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"96900 42.76,11.11 Grosseto 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"97500 41.77,14.55 Trivento 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"97500 41.77,14.55 Trivento 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"97500 41.77,14.55 Trivento 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,97500 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"97600 38.12,13.36 Palermo 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"97600 38.12,13.36 Palermo 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"97600 38.12,13.36 Palermo 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"97600 42.82,13.72 Sant'Egidio alla Vibrata 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"97600 42.82,13.72 Sant'Egidio alla Vibrata 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"97600 42.82,13.72 Sant'Egidio alla Vibrata 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"97700 40.92,9.50 Olbia 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"97700 40.92,9.50 Olbia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"97700 40.92,9.50 Olbia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"97700 44.31,8.48 Savona 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"97700 44.31,8.48 Savona 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"97700 44.31,8.48 Savona 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98000 40.63,17.94 Brindisi 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"98000 40.63,17.94 Brindisi 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98000 40.63,17.94 Brindisi 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98000 40.64,15.81 Potenza",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"98000 45.70,9.67 Bergamo 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"98000 45.70,9.67 Bergamo 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98000 45.70,9.67 Bergamo 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98300 45.16,10.80 Mantova 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"98300 45.16,10.80 Mantova 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98300 45.16,10.80 Mantova 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98600 40.75,14.65 Nocera Inferiore 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98600 40.75,14.65 Nocera Inferiore 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98600 40.75,14.65 Nocera Inferiore 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98700 45.54,10.21 Brescia 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"98700 45.54,10.21 Brescia 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98700 45.54,10.21 Brescia 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98700 46.07,13.24 Udine 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"98700 46.07,13.24 Udine 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98700 46.07,13.24 Udine 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98800 45.78,12.84 Portogruaro 5213",lat,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98800 45.78,12.84 Portogruaro 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"98800 45.78,12.84 Portogruaro 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,98800 5213,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"99100 37.31,13.58 Agrigento 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"99100 37.31,13.58 Agrigento 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"99100 37.31,13.58 Agrigento 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"99800 44.39,7.55 Cuneo 5213",lat,geonames,,2,2026-12-29
+fm,it-mh2qe,"99800 44.39,7.55 Cuneo 5213",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-mh2qe,"99800 44.39,7.55 Cuneo 5213",region,it-fleetmagazine,,2,2026-12-28
+fm,it-mqejw,"102200 39.56,15.91 Bonifati 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"102600 39.01,16.76 Andali 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"103700 38.94,16.56 Catanzaro 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"104900 39.29,16.98 San Nicola dell'Alto 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"107000 45.31,9.50 Lodi 5214",lat,geonames,,2,2026-12-29
+fm,it-mqejw,"107700 37.99,16.01 Palizzi 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"88200 39.85,16.43 Cerchiara di Calabria 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"88700 38.95,16.52 Tiriolo 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"90100 38.76,16.56 Stalettì 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"90400 38.23,15.71 Scilla 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"93300 45.56,8.06 Biella 5214",lat,geonames,,2,2026-12-29
+fm,it-mqejw,"94000 39.18,16.34 Rogliano 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"95300 39.57,16.61 Corigliano-Rossano 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"95500 38.70,15.97 Zambrone 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"96000 39.05,17.13 Crotone 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"98200 38.75,16.32 Polia 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"98600 38.60,15.92 Joppolo 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"98600 38.81,16.37 Jacurso 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"98700 39.69,15.83 Diamante 5214",pi,it-radiodeejay-frequenze,,2,2026-12-28
+fm,it-mqejw,"98900 39.90,8.59 Oristano 5214",lat,geonames,,2,2026-12-29
+fm,it-nywx8,"87900 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
+fm,it-nywx8,"87900 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-p0tf4,"90700 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
+fm,it-p0tf4,"90700 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-r570d,"101800 38.75,16.55 Stalettì 51CC",pi,it-missionline,,2,2026-12-28
+fm,it-r570d,"102000 38.60,15.92 Spilinga 51CC",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-r570d,"106500 45.44,12.33 Venezia 51CC",lat,geonames,,2,2026-12-29
+fm,it-r570d,"106700 38.81,16.37 Jacurso 51CC",pi,it-missionline,,2,2026-12-28
+fm,it-r570d,"106800 39.45,16.33 Luzzi 51CC",pi,it-missionline,,2,2026-12-28
+fm,it-r570d,"106900 39.01,16.22 Falerna 51CC",pi,it-missionline,,2,2026-12-28
+fm,it-r570d,"107700 39.05,16.33 Decollatura 51CC",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-r570d,"107700 39.79,16.29 Cassano all'Ionio 51CC",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-r570d,"107900 39.02,16.72 Sersale 51CC",pi,it-missionline,,2,2026-12-28
+fm,it-r570d,"107900 39.88,15.98 Mormanno 51CC",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-r570d,"107900 45.31,9.50 Lodi 51CC",lat,geonames,,2,2026-12-29
+fm,it-r570d,"107900 45.58,9.27 Monza 51CC",lat,geonames,,2,2026-12-29
+fm,it-r570d,"87700 38.44,16.29 Nardodipace 51CC",pi,it-missionline,,2,2026-12-28
+fm,it-r570d,"87800 39.33,16.31 Lappano 51CC",pi,it-missionline,,2,2026-12-28
+fm,it-r570d,"88000 39.55,16.12 Cervicati 51CC",pi,it-missionline,,2,2026-12-28
+fm,it-r570d,"89800 38.23,15.71 Scilla 51CC",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-r570d,"91900 39.29,16.98 San Nicola dell'Alto 51CC",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-r570d,"94800 41.90,12.50 Roma 51CC",lat,it-missionline,,2,2026-12-28
+fm,it-r570d,"94800 41.90,12.50 Roma 51CC",pi,it-missionline,,2,2026-12-28
+fm,it-r570d,"94800 41.90,12.50 Roma 51CC",region,it-missionline,,2,2026-12-28
+fm,it-r570d,95100 51CC,pi,it-fleetmagazine,,2,2026-12-28
+fm,it-r570d,95100 51CC,region,it-fleetmagazine,,2,2026-12-28
+fm,it-r570d,"95300 38.93,16.56 Catanzaro 51CC",pi,it-missionline,,2,2026-12-28
+fm,it-rhae0,"96800 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
+fm,it-rhae0,"96800 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-thfvr,"93700 45.74,7.32 Aosta",lat,geonames,,2,2026-12-29
+fm,it-thfvr,"96500 44.10,9.82 La Spezia",lat,geonames,,2,2026-12-29
+fm,it-thfvr,"96500 45.05,9.69 Piacenza",lat,geonames,,2,2026-12-29
+fm,it-thfvr,"96500 45.31,9.50 Lodi",lat,geonames,,2,2026-12-29
+fm,it-thfvr,"96500 45.45,8.62 Novara",lat,geonames,,2,2026-12-29
+fm,it-thfvr,"96500 45.46,9.19 Milano",lat,geonames,,2,2026-12-29
+fm,it-thfvr,"96500 45.58,9.27 Monza",lat,geonames,,2,2026-12-29
+fm,it-thfvr,"96900 45.16,10.80 Mantova",lat,geonames,,2,2026-12-29
+fm,it-tm1t1,"105600 41.90,12.50 Roma",lat,it-radioitalia-frequenze,,3,2026-12-28
+fm,it-tm1t1,"105600 41.90,12.50 Roma",region,it-radioitalia-frequenze,,3,2026-12-28
+fm,it-tm1t1,"91400 41.77,12.92 Valmontone",lat,it-radioitalia-frequenze,,3,2026-12-28
+fm,it-tm1t1,"91400 41.77,12.92 Valmontone",region,it-radioitalia-frequenze,,3,2026-12-28
+fm,it-tm1t1,"97500 41.90,12.50 Roma",lat,it-radioitalia-frequenze,,3,2026-12-28
+fm,it-tm1t1,"97500 41.90,12.50 Roma",region,it-radioitalia-frequenze,,3,2026-12-28
+fm,it-tx3y4,"97900 41.75,12.71 Monte Cavo",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-tx3y4,"97900 41.75,12.71 Monte Cavo",region,it-quotidianomotori,,1,2026-12-29
+fm,it-wpe5x,"102100 41.90,12.50 Roma",lat,it-quotidianomotori,,2,2026-12-29
+fm,it-wpe5x,"102100 41.90,12.50 Roma",region,it-quotidianomotori,,2,2026-12-29
+fm,it-wz53v,"103300 37.49,15.07 Catania 533A",pi,it-rdnsradiotaorminait-radiodns,http://radiotaormina.xdevel.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-y0pg1,"89000 45.07,11.79 Rovigo",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"89000 45.44,12.33 Venezia",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"90500 39.95,15.98 Laino Castello 5202",pi,it-fleetmagazine,,2,2026-12-28
+fm,it-y0pg1,"91100 42.96,13.88 San Benedetto del Tronto",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"91100 43.93,10.92 Pistoia",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"91200 41.75,12.71 Monte Cavo",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-y0pg1,"91200 41.75,12.71 Monte Cavo",region,it-fleetmagazine,,1,2026-12-28
+fm,it-y0pg1,"91700 41.92,12.45 Monte Mario",lat,it-wikipedia-en-rome,,2,2026-12-29
+fm,it-y0pg1,"91700 41.92,12.45 Monte Mario",region,it-fleetmagazine,,1,2026-12-28
+fm,it-y0pg1,"91700 44.49,11.34 Bologna",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"93100 46.14,12.22 Belluno",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"94300 42.46,14.20 Pescara",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"94500 41.60,14.23 Isernia",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"95300 40.92,9.50 Olbia",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"95500 39.31,8.54 Iglesias",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"95600 45.07,7.69 Torino",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"96700 37.49,15.07 Catania",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"96900 38.12,13.36 Palermo",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"97200 46.07,13.24 Udine",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"97400 45.05,9.69 Piacenza 5202",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"97400 45.13,10.02 Cremona 5202",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"97400 45.16,10.80 Mantova 5202",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"97400 45.32,8.42 Vercelli 5202",lat,geonames,,2,2026-12-29
+fm,it-y0pg1,"97500 39.88,9.54 Lanusei",lat,geonames,,2,2026-12-29
+fm,it-yxjgn,"88700 45.42,11.88 Padova 5354",pi,it-vibrafmit-radiodns,https://www.vibrafm.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-yxjgn,"88700 45.44,12.33 Venezia 5354",pi,it-vibrafmit-radiodns,https://www.vibrafm.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-yxjgn,"88700 45.55,11.55 Vicenza 5354",pi,it-vibrafmit-radiodns,https://www.vibrafm.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-yxjgn,"88700 45.67,12.24 Treviso 5354",pi,it-vibrafmit-radiodns,https://www.vibrafm.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-yxjgn,"93400 45.77,11.74 Bassano del Grappa 5354",pi,it-vibrafmit-radiodns,https://www.vibrafm.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"101700 44.32,9.32 Chiavari 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"102700 44.46,10.42 Cinqueterre 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"103500 44.90,8.21 Asti 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"104200 45.46,9.19 Milano 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"104500 38.11,15.66 Reggio Calabria 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"104500 40.34,15.66 Padula 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"104700 43.54,10.33 Livorno 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"104900 38.19,15.55 Messina 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"105800 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
+fm,it-zgdb6,"105800 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-zgdb6,"89000 39.54,16.11 San Marco Argentano 5244",pi,it-station-pages,,3,2026-12-28
+fm,it-zgdb6,"89500 44.10,9.82 La Spezia 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"90500 38.19,15.55 Messina 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"91800 43.54,10.33 Livorno 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"92400 45.92,8.55 Verbania 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"94300 38.19,15.55 Messina 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"95600 44.01,10.55 Bagni di Lucca 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"96000 43.54,10.33 Livorno 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"96400 43.54,10.33 Livorno 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"96700 38.19,15.55 Messina 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"96700 45.46,9.19 Milano 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"97500 39.85,16.09 Morano Calabro 5244",pi,it-station-pages,,3,2026-12-28
+fm,it-zgdb6,"98400 44.41,12.20 Ravenna 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"99300 45.46,9.19 Milano 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zgdb6,"99400 43.54,10.33 Livorno 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29

@@ -11,7 +11,7 @@ fm_low_khz: 87500
 fm_high_khz: 108000
 fm_step_khz: 100
 am_step_khz: 9
-fm_level: major
+fm_level: most
 fm_as_of: 2026-12-28
 fm_basis: Frequency pages of RNE, COPE, Cadena 100, Rock FM, MegaStar, Dial, Radiolé, Kiss FM, Hit FM, Canal Sur, À Punt, RAC1, RAC105 and others; the Generalitat's transmitter table of Catalunya Ràdio; RadioDNS name records with our own list of names; the ministry's lists of regional public transmitters
 am_level: some

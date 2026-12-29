@@ -1,5 +1,5 @@
 """Denmark: the media board's documents (frequency permits of the fifth and sixth FM network; the non-commercial local licences of 6 April 2020 joined with the
-frequency table of the same networks), the commercial stations' own frequency pages and, for the rest of Bauer's stations, Wikipedia."""
+frequency table of the same networks), the commercial stations' own frequency pages. Everything else, DR above all: fm_tables/dk.txt."""
 import os
 import re
 import sys
@@ -7,7 +7,7 @@ import sys
 import pdfplumber
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from nordeast_lib import Build, cached, khz, norm, source, title, town, wiki_source, wiki_tables  # noqa: E402
+from nordeast_lib import Build, cached, khz, norm, source, title, town  # noqa: E402
 from nordeast_pages import plain  # noqa: E402
 
 SEEN, BAUER, JFM = "2026-12-28", "Bauer Media", "Jysk Fynske Medier"
@@ -82,7 +82,7 @@ def main():
     source(fm6, "Frequency permit of the sixth FM network, annex", "Energistyrelsen, published by Slots- og Kulturstyrelsen", base + "0_SLKS/Dokumenter/Medier/Radio/2017/FM6/Bilag_2_Udkast_til_frekvenstilladelse_til_FM6_inkl_teknisk_bilag.pdf", "regulator", SEEN,
            terms="Public tender annex; site, coordinates and frequency taken as facts")
     nova = permits(b, "Nova", "fm5.pdf", fm5, owner=BAUER, genre="top-40", languages="da")
-    permits(b, "Pop FM", "fm6.pdf", fm6, owner=BAUER, genre="pop", languages="da")
+    permits(b, "Radio 100", "fm6.pdf", fm6, owner=BAUER, genre="adult-hits", languages="da")  # Pop FM until 2018
     pages = "dk-station-pages"
     source(pages, "Frequencies on the stations' own sites", "The stations themselves (address in stations.csv)", "https://radioabc.dk/", "broadcaster", SEEN, terms="Single facts: frequency and place that the station's own page names")
     keys = {}
@@ -98,17 +98,6 @@ def main():
         for p, x in found:
             p = re.sub(r"^(ANR (Aalborg|Himmerland)|MHz|ANR) ", "", p).strip(" -")
             b.fm(key, "", khz(x), pages, 3, SEEN, site=p, **town("dk", re.split(r"[/ ]", p)[0] if p.split(" ")[0] not in ("Yding", "Hobro") else "Hobro" if "Hobro" in p else p))
-    for name, page, genre in (("Radio 100", "Radio 100", "adult-hits"), ("The Voice", "The Voice", "top-40"), ("Radio Soft", "Radio Soft", "soft-rock"), ("myROCK", "MyRock", "rock")):
-        src = wiki_source("dk-wikipedia-" + norm(name).replace(" ", ""), page, "da", page, SEEN)
-        key = keys[name] = b.network(name, src, 1, SEEN, owner=BAUER, genre=genre, languages="da")
-        n = 0
-        for _, table in wiki_tables(cached("wp", f"da_{page}.txt")):
-            for r in table:
-                c = [x[0].strip() for x in r]
-                if len(c) >= 2 and re.fullmatch(r"\d{2,3}[.,]\d", c[0]) and c[1]:
-                    b.fm(key, "", khz(c[0]), src, 1, SEEN, site=c[1], **town("dk", re.split(r"[/ ]", c[1])[0]))
-                    n += 1
-        print(name, n)
     lic, table, old = "dk-slks-local-2020", {k.lower(): v for k, v in nets().items()}, old_list()
     source(lic, "Oversigt over tilladelser til ikkekommerciel lokalradio (6 April 2020), with Bilag 3b (frequencies of the networks)", "Radio- og tv-nævnet (Slots- og Kulturstyrelsen)",
            base + "SLKS/Omraader/Medier/Radio/Lokalradio/Ikkekommerciel_lokalradio/Oversigt_tilladelser_ikkekommerciel_lokalradio_6.04.2020.pdf", "regulator", SEEN,
@@ -126,7 +115,7 @@ def main():
             b.fm(key, "", khz(f), lic, 2, SEEN, site=site, **town("dk", site.split(" ")[0] if site.startswith(("Aalborg", "København")) else site))
     print("without a frequency:", left)
     b.write(dict(code="DK", name="Denmark", rds="yes", fm_low_khz="87500", fm_high_khz="108000", fm_step_khz="100", am_step_khz="9", fm_level="none", am_level="none", dab_level="none",
-                 notes="Missing: the frequencies and codes of DR's programmes (no open table found) and all DAB ids. The media board's list of 2017 gives each local network a PI series such as 9v75 with v free (4 to F): not a code, so not imported"))
+                 notes="Missing: all DAB ids. The media board's list of 2017 gives each local network a PI series such as 9v75 with v free (4 to F): not a code, so not imported"))
 
 
 if __name__ == "__main__":

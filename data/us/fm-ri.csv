@@ -2,11 +2,11 @@ station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_k
 us-m0j54,,,,88100,WELH,66656,US-RI,Providence,tx,41.86,-71.32,4,,,,3,us-fcc-lms,2026-12-28
 us-mbx5f,,,,88100,WKIV,84180,US-RI,Westerly,tx,41.41,-71.81,1,,,,3,us-fcc-lms,2026-12-28
 us-0p2q6,,,,88300,WQRI,57426,US-RI,Bristol,tx,41.65,-71.26,0.8,,,,3,us-fcc-lms,2026-12-28
-us-mhj5v,,,,88500,WQNP,768450,US-RI,Narragansett,tx,41.42,-71.48,0.031,,,,3,us-fcc-lms,2026-12-28
+us-mhj5v,,,,88500,WQNP,768450,US-RI,Narragansett,tx,41.42,-71.48,0.13,,,,3,us-fcc-lms,2026-12-28
 us-gjfne,,,,88700,WJMF,7650,US-RI,Smithfield,tx,41.80,-71.56,1.2,,,,3,us-fcc-lms,2026-12-28
 us-132ta,,,,89300,WNPN,163899,US-RI,Newport,tx,41.60,-71.19,7,,,,3,us-fcc-lms,2026-12-28
 us-fxy2z,,,,89500,WNPW,768149,US-RI,Westerly,tx,41.37,-71.73,0.1,,,,3,us-fcc-lms,2026-12-28
-us-658es,,,,90300,WRIU,69206,US-RI,Kingston,tx,41.50,-71.53,0.5,,,,3,us-fcc-lms,2026-12-28
+us-658es,,,,90300,WRIU,69206,US-RI,Kingston,tx,41.50,-71.53,3.4,,,,3,us-fcc-lms,2026-12-28
 us-bks27,,,,90700,WNPH,53078,US-RI,Portsmouth,tx,41.60,-71.27,0.36,,,,3,us-fcc-lms,2026-12-28
 us-qqf5y,,,,91100,WXEV,176949,US-RI,Bradford,tx,41.49,-71.78,0.18,,,,3,us-fcc-lms,2026-12-28
 us-wc36b,,,,91300,WDOM,53676,US-RI,Providence,tx,41.84,-71.44,0.155,,,,3,us-fcc-lms,2026-12-28
@@ -16,23 +16,23 @@ us-xq38d,,,,91500,WSJQ,176661,US-RI,Pascoag,tx,41.97,-71.63,10.3,,,,3,us-fcc-lms
 us-329ms,,,,92300,WPRO-FM,64841,US-RI,Providence,tx,41.80,-71.47,39,,,,3,us-fcc-lms,2026-12-28
 us-9tdc9,,,,92700,W224DG,140739,US-RI,Warwick,tx,41.81,-71.47,0.25,,,,3,us-fcc-lms,2026-12-28
 us-xxe07,,,,93700,W229AN,156667,US-RI,Providence,tx,41.82,-71.38,0.25,,,,3,us-fcc-lms,2026-12-28
-us-kt0nq,,,,94100,WHJY,72298,US-RI,Providence,tx,41.83,-71.37,50,,,,3,us-fcc-lms,2026-12-28
+us-kt0nq,1826,A0,,94100,WHJY,72298,US-RI,Providence,tx,41.83,-71.37,50,,,,3,us-fcc-lms,2026-12-29
 us-xxe07,,,,94900,W235CN,41191,US-RI,Providence,tx,41.83,-71.37,0.25,,,,3,us-fcc-lms,2026-12-28
-us-sq13s,,,,95100,WAST-LP,193137,US-RI,Coventry,tx,41.70,-71.59,0.1,,,,3,us-fcc-lms,2026-12-28
+us-sq13s,,,,95100,WAST-LP,193137,US-RI,Coventry,tx,41.70,-71.59,0.09,,,,3,us-fcc-lms,2026-12-28
 us-3fbpk,,,,95500,WLVO,7313,US-RI,Providence,tx,41.83,-71.37,18.5,,,,3,us-fcc-lms,2026-12-28
-us-7kae3,,,,95900,WCRI-FM,67119,US-RI,Block Island,tx,41.17,-71.56,6,,,,3,us-fcc-lms,2026-12-28
+us-7kae3,,,,95900,WCRI-FM,67119,US-RI,Block Island,tx,41.17,-71.57,6,,,,3,us-fcc-lms,2026-12-28
 us-qedrt,,,,96500,W243AI,77591,US-RI,Newport,tx,41.50,-71.31,0.055,,,,3,us-fcc-lms,2026-12-28
 us-afw83,,,,96500,WIGV-LP,124214,US-RI,Providence,tx,41.79,-71.42,0.1,,,,3,us-fcc-lms,2026-12-28
-us-yk551,,,,99300,WMNP,71295,US-RI,Block Island,tx,41.18,-71.57,6,,,,3,us-fcc-lms,2026-12-28
+us-yk551,,,,99300,WMNP,71295,US-RI,Block Island,tx,41.17,-71.57,6,,,,3,us-fcc-lms,2026-12-28
 us-mfa0b,,,,99500,W258DU,201051,US-RI,Woonsocket,tx,42.00,-71.51,0.15,,,,3,us-fcc-lms,2026-12-28
-us-g5z6t,,,,99700,WEAN-FM,4376,US-RI,Wakefield-Peacedale,tx,41.42,-71.55,2.3,,,,3,us-fcc-lms,2026-12-28
+us-g5z6t,,,,99700,WEAN-FM,4376,US-RI,Wakefield-Peacedale,tx,41.57,-71.63,2.3,,,,3,us-fcc-lms,2026-12-28
 us-sb700,,,,99900,W260DC,26352,US-RI,Woonsocket,tx,42.00,-71.46,0.25,,,,3,us-fcc-lms,2026-12-28
-us-s6z08,,,,100300,WKKB,52318,US-RI,Middletown,tx,41.57,-71.28,1.55,,,,3,us-fcc-lms,2026-12-28
+us-s6z08,,,,100300,WKKB,52318,US-RI,Middletown,tx,41.60,-71.19,1.55,,,,3,us-fcc-lms,2026-12-28
 us-mp5d5,,,,101100,W266DI,200512,US-RI,Newport,tx,41.50,-71.31,0.25,,,,3,us-fcc-lms,2026-12-28
 us-3xsrv,,,,101100,WVVX-LP,196448,US-RI,Providence,tx,41.80,-71.44,0.1,,,,3,us-fcc-lms,2026-12-28
 us-k6w71,,,,101100,WBRU-LP,196244,US-RI,Providence,tx,41.80,-71.44,0.1,,,,3,us-fcc-lms,2026-12-28
 us-wpdy9,,,,101100,WFOO-LP,195178,US-RI,Providence,tx,41.80,-71.44,0.1,,,,3,us-fcc-lms,2026-12-28
-us-a8r70,,,,101500,WWBB,54568,US-RI,Providence,tx,41.83,-71.37,6,,,,3,us-fcc-lms,2026-12-28
+us-a8r70,1EDB,A0,,101500,WWBB,54568,US-RI,Providence,tx,41.83,-71.41,6,,,,3,us-fcc-lms,2026-12-29
 us-t96mj,,,,102100,W271CR,71534,US-RI,Providence,tx,41.83,-71.37,0.099,,,,3,us-fcc-lms,2026-12-28
 us-3ys39,,,,102700,WNPE,22874,US-RI,Narragansett Pier,tx,41.42,-71.48,1.95,,,,3,us-fcc-lms,2026-12-28
 us-81et4,,,,102900,W275DA,202495,US-RI,Providence,tx,41.80,-71.47,0.05,,,,3,us-fcc-lms,2026-12-28

@@ -399,6 +399,54 @@ class Refusing(unittest.TestCase):
         self.assertEqual("", public.why_not(dict(row, page_url="https://notaudacy.com/")))
 
 
+class Doubt(unittest.TestCase):
+    """Parts of a page that are no logo."""
+
+    def picture(self, size, draw, ground=(0, 0, 0, 0)):
+        im = Image.new("RGBA", size, ground)
+        draw(ImageDraw.Draw(im))
+        return im
+
+    def ring(self, c):
+        def draw(d):
+            d.ellipse((10, 10, 290, 290), outline=c, width=20)
+            d.line((60, 60, 240, 240), fill=c, width=16)
+            d.line((60, 240, 240, 60), fill=c, width=16)
+            for x in range(70, 230, 30):
+                d.rectangle((x, 130, x + 12, 170), fill=c)
+        return self.picture((300, 300), draw)
+
+    def test_buttons_by_name(self):
+        import doubt
+        for n in ("Listen Live Button 2023.png", "Radio-PS-logo-lytt-til-oss.png", "app-store-badge.svg", "google_play.png", "ecouter-en-direct.png", "play-button.png", "btn_play.png"):
+            self.assertTrue(doubt.button("https://x.org/a/" + n), n)
+        for n in ("logo.png", "playfm-logo.png", "display.png", "listening-post.png", "power-player.png", "play-fm.png"):
+            self.assertFalse(doubt.button("https://x.org/a/" + n), n)
+        self.assertFalse(doubt.button("https://x.org/play-live-logo.png", ["Play Live FM"]) or doubt.button("https://x.org/listenlive.png", ["ListenLive"]))
+
+    def test_strip_of_logos(self):
+        import doubt
+        three = self.picture((600, 100), lambda d: [d.ellipse((x, 5, x + 90, 95), fill=c) for x, c in ((0, "red"), (250, "blue"), (500, "green"))])
+        word = self.picture((600, 100), lambda d: [d.rectangle((x, 10, x + 60, 90), fill="navy") for x in range(0, 600, 75)])
+        self.assertTrue(doubt.strip(three))
+        self.assertFalse(doubt.strip(word))
+
+    def test_white_shape_small(self):
+        import doubt
+        self.assertTrue(doubt.white(self.ring("white")))
+        self.assertFalse(doubt.white(self.ring("red")))
+        self.assertTrue(doubt.shape(self.picture((300, 300), lambda d: d.ellipse((10, 10, 290, 290), fill="red"))))
+        self.assertFalse(doubt.shape(self.ring("red")))
+        self.assertTrue(doubt.small(self.picture((183, 48), lambda d: d.rectangle((0, 0, 182, 47), fill="red"))))
+        self.assertFalse(doubt.small(self.picture((300, 80), lambda d: d.rectangle((0, 0, 299, 79), fill="red"))))
+
+    def test_cut_out_of_a_wider_logo(self):
+        import doubt
+        letters = lambda first, last: self.picture((200, 200), lambda d: [d.rectangle((x, y, x + 40, y + 12), fill="black") for x in range(first, last, 50) for y in range(50, 150, 30)], "white")
+        self.assertTrue(doubt.cut(letters(-20, 200)))
+        self.assertFalse(doubt.cut(letters(20, 150)))
+
+
 class Rebuild(unittest.TestCase):
     def test_only_what_is_seen_counts(self):
         import rebuild

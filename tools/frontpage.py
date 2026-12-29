@@ -114,7 +114,7 @@ def coverage(text):
 
 def signal(folder):
     """One country's CSV files: (stations on FM, those whose RDS code is known, the middle of its transmitters or None). A code is known when a row
-    lists the PI, or when the call sign gives it (United States: the lookup computes it)."""
+    lists the PI, or when the call sign gives it (United States, Canada: the lookup computes it)."""
     on = {r["id"] for r in db.read(folder, "stations", db.REPO) if not r.get("until")}
     fm, coded, lat, lon = set(), set(), [], []
     for file in db.files(folder, "fm", db.REPO):
@@ -138,7 +138,7 @@ def special():
 
 @functools.lru_cache(None)
 def call_pi(call):
-    return lookup.callsign_to_pi(call, special())
+    return lookup.callsign_to_pi(call, special()) or lookup.canadian_to_pi(call)
 
 
 @functools.lru_cache(None)
@@ -199,7 +199,7 @@ def block(n, all_rows=None):
            "- **FM coverage** says how much of a country's FM is here, counted in transmitters or stations as its source counts them:"
            " `97%` against an official total, `~40%` against an estimate. It is rounded down.",
            "- **Logo, Website, RDS code** are shares of the stations listed here: those with a logo, those with a website, and of the stations on FM those whose RDS code"
-           " we know (in the United States the code follows from the call sign).",
+           " we know (in the United States and Canada the code follows from the call sign).",
            f"- **{NONE}** means nothing to say: no credible total for the country, or no RDS there.",
            "- **FM, AM, DAB, HD** count the stations on each; HD is HD Radio. A name leads to the country's files.", "", "</details>", "",
            "On a phone, swipe the table sideways.", "", *table(top), ""]

@@ -133,9 +133,8 @@ def at(folder):
     write_country("at", code="AT", name="Austria", rds="yes", fm_low_khz="87500", fm_high_khz="108000", fm_step_khz="50", am_step_khz="9",
                   fm_level="complete", fm_as_of=t.seen, fm_basis="Every FM transmitter of RTR's Medien-Frequenzbuch, with its PI",
                   am_level="complete" if t.bearers["am"] else "none", am_as_of=t.seen, am_basis="RTR's Medien-Frequenzbuch",
-                  dab_level="none", notes="RTR writes a PI whose area digit varies as A4v3FF; both codes (A4FF and A3FF) are listed, as the broadcasters "
-                  "register them at RadioDNS. "
-                  "Its DAB multiplexes have programme names but no service ids, so DAB is empty.")
+                  dab_level="some", notes="RTR writes a PI whose area digit varies as A4v3FF; both codes (A4FF and A3FF) are listed, as the broadcasters "
+                  "register them at RadioDNS. DAB: at_dab.py")
 
 
 # ---- Switzerland ----
@@ -447,6 +446,10 @@ GB_BBC = {"bbc3cr": "BBC Three Counties Radio", "bbccambspbro": "BBC Radio Cambr
           "bbcsurrey": "BBC Radio Surrey", "bbcsussex": "BBC Radio Sussex", "bbculster": "BBC Radio Ulster"}
 
 
+# Labels of DAB services that are no programme: pages of information, spare slots, tests.
+GB_NO_PROGRAMME = re.compile(r"TEST ?\d*$|^TBA ?\d*$|SSDAB|DAB Info$|^(Information|Ghost Service|Catalti\w* Conv\w*|Catalti\w* Covert|Shared Access|CHDABUK|Rugby\+Daventry|East Lincs DAB|Loughborugh DAB|Weather 24/7)$", re.I)
+
+
 # Names Ofcom's list cuts at 50 characters or shortens.
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "gb_names.txt"), encoding="utf-8") as _f:
     GB_FULL = dict(line.strip().split(" = ") for line in _f if line.strip() and not line.startswith("#"))
@@ -542,9 +545,9 @@ def gb(folder):
                 label = GB_FULL.get(label, label)
                 if re.fullmatch(r"[0-9ABD-F][0-9A-F]{3}", sid):
                     t.drop("DAB: a service id that is not a British one (a slip in the list)")
-                elif re.search(r"TEST ?\d*$", label):
-                    t.drop("DAB: a test service")
-                elif label and label != "TBA" and re.fullmatch(r"[0-9A-F]{4}", sid):
+                elif GB_NO_PROGRAMME.search(label):
+                    t.drop("DAB: a test, a spare slot or a page of information, no programme")
+                elif label and re.fullmatch(r"[0-9A-F]{4}", sid):
                     services.setdefault((sid, eid), collections.Counter())[label] += 1
         for (eid, name, area), blocks in muxes.items():
             t.ensembles.append({"ecc": "E1", "eid": eid, "label": name[:40].strip(), "block": " ".join(sorted(b for b in blocks if b)),

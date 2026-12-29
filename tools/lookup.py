@@ -48,6 +48,35 @@ def pi_to_callsign(pi, special):
     return first + "".join(chr(65 + n // d % 26) for d in (676, 26, 1))
 
 
+CANADA = ("CF", "CH", "CI", "CJ", "CK")
+CANADA_SPECIAL = {"CEC4": "VOAR", "CEC5": "VOCM"}
+
+
+def pi_to_canadian(pi):
+    """The Canadian regulator's rule: the calls CFA, CFAA to CFZZ, CHA to CKZZ in their order from C101 on, no code ending in 00; None when it has none."""
+    n = int(pi, 16)
+    if pi in CANADA_SPECIAL:
+        return CANADA_SPECIAL[pi]
+    if not 0xC101 <= n <= 0xCEC3 or n & 0xFF == 0:
+        return None
+    n = (n - 0xC100 >> 8) * 255 + (n & 0xFF) - 1
+    third, last = n % 702 // 27, n % 27
+    return CANADA[n // 702] + chr(65 + third) + (chr(64 + last) if last else "")
+
+
+def canadian_to_pi(call):
+    """The other way round, for the station and its rebroadcasters (CJRS-FM-1 sends the code of CJRS-FM); None for CBC's calls, whose networks have codes of their own, and VF."""
+    call = re.sub(r"-.*", "", call.upper())
+    for pi, c in CANADA_SPECIAL.items():
+        if c == call:
+            return pi
+    m = re.fullmatch(r"(CF|CH|CI|CJ|CK)([A-Z])([A-Z]?)", call)
+    if not m:
+        return None
+    n = CANADA.index(m[1]) * 702 + (ord(m[2]) - 65) * 27 + (ord(m[3]) - 64 if m[3] else 0)
+    return f"{0xC100 + (n // 255 << 8) + n % 255 + 1:04X}"
+
+
 def callsign_to_pi(call, special):
     """The other way round; None for a call sign without a code (translators)."""
     call = re.sub(r"-(FM|LP|AM|FM\d+)$", "", call.upper())
@@ -104,6 +133,8 @@ class Pack:
         out = {"id": s["id"], "name": s["name"], "certainty": certainty, "conf": conf or s["conf"], "logo": s["logo"]}
         if s["logo"] and s["logo_inherited"]:
             out["logo_from"] = s["network"]  # it has none of its own: this is its parent's
+        if s["name"] == s["callsign"]:
+            out["nameless"] = True  # nobody knows what it calls itself: a call sign, or what its licence says
         return dict(out, text_mismatch=True) if mismatch else out
 
     @staticmethod
@@ -133,18 +164,34 @@ class Pack:
         if not pi or int(pi, 16) == 0:
             return self.by_frequency("fm", khz, country, lat, lon, region)
         pi = pi.upper()
+        found = self.by_code(khz, pi, ecc, country, ps, lat, lon)
+        if found or self.knows(khz, pi, ecc, country):
+            return found
+        # The pack has no station with this code here: many lists come without codes. As if none was heard, but only among rows without a code, for another code is
+        # another station; only in the countries the code can mean; and never surer than "region".
+        found = self.by_frequency("fm", khz, country, lat, lon, region, self.countries(pi[0], ecc, country))
+        return found and dict(found, certainty="region")
+
+    def knows(self, khz, pi, ecc, country):
+        """Does the pack know whose this code is, here? Then no answer by code is the answer."""
+        listed = self.rows("b.system='fm' AND b.code=?", pi)
+        if country in AMERICAS:  # one that stands for a call sign says whose it is
+            return bool(pi_to_callsign(pi, self.special) or pi_to_canadian(pi)) or any(r["country"] in AMERICAS and khz and r["freq_khz"] and abs(r["freq_khz"] - khz) <= 50 for r in listed)
+        where = self.countries(pi[0], ecc, country)
+        return any(r["country"] in where for r in listed) or bool(self.regional(pi, where))
+
+    def by_code(self, khz, pi, ecc, country, ps, lat, lon):
         if country in AMERICAS:
             listed = [r for r in self.rows("b.system='fm' AND b.code=?", pi)
                       if r["country"] in AMERICAS and khz and r["freq_khz"] and abs(r["freq_khz"] - khz) <= 50]
             station, certainty = self.one(listed) if listed else (None, None)
             if listed:
                 return self.answer(station, certainty, max(r["conf"] for r in listed), self.contradicts(listed, ps))
-            call = pi_to_callsign(pi, self.special)
-            return self.call(call, khz, "fm") if call and khz else None
+            return self.by_call(pi, khz, lat, lon) if khz else None
         where = self.countries(pi[0], ecc, country)
         rows = [r for r in self.rows("b.system='fm' AND b.code=?", pi) if r["country"] in where]
-        if khz and any(r["freq_khz"] and abs(r["freq_khz"] - khz) <= 50 for r in rows):
-            rows = [r for r in rows if r["freq_khz"] is None or abs(r["freq_khz"] - khz) <= 50]
+        # A row that has the tuned frequency says more than one without any, which only fits because it says nothing.
+        rows = [r for r in rows if khz and r["freq_khz"] and abs(r["freq_khz"] - khz) <= 50] or rows
         if not rows:
             return self.regional(pi, where)
         station, certainty = self.one(rows)
@@ -161,6 +208,24 @@ class Pack:
             if parent:
                 station, certainty, rows = parent, "network", listed
         return self.answer(station, certainty, max(r["conf"] for r in rows), self.contradicts(rows, ps)) if station else None
+
+    def by_call(self, pi, khz, lat, lon):
+        """North America, a PI nobody has listed: the station on this frequency whose call sign gives it. A first digit 1 may also stand for the call sign's own
+        (NRSC-4-B D.7.4, for traffic data). More than one such station: the place decides, or nothing does."""
+        fits = lambda call: (canadian_to_pi(call) if call[0] in "CV" else callsign_to_pi(call, self.special)) or "none"  # noqa: E731
+        rows = [r for r in self.rows("b.system='fm' AND b.freq_khz BETWEEN ? AND ? AND b.callsign<>''", khz - 50, khz + 50) if r["country"] in ("US", "CA")]
+        own = [r for r in rows if fits(r["callsign"]) == pi]
+        rows = own + ([r for r in rows if pi[0] == "1" and r["callsign"][0] in "KW" and fits(r["callsign"])[1:] == pi[1:] and r not in own])
+        # A translator has another call sign than the station whose code it sends.
+        call = pi_to_callsign(pi, self.special) or pi_to_canadian(pi)
+        parent = self.call(call, khz, "fm") if call else None
+        if parent:                      # a booster (KPCC-FM2) is no rival of its station
+            rows = [r for r in rows if not re.search(r"^[KW].*-FM\d+$", r["callsign"])]
+        stations = {r["station"] for r in rows} | ({parent["id"]} if parent else set())
+        if len(stations) > 1:
+            station = self.nearest(rows, lat, lon) if lat is not None else None
+            return self.answer(station, "exact", max(r["conf"] for r in rows)) if station else None
+        return parent or (self.answer(rows[0]["station"], "exact", max(r["conf"] for r in rows)) if rows else None)
 
     def regional(self, pi, where):
         """A regional variant (second digit 4-F) that no row lists: its network. Known by the network's own code or by the
@@ -196,7 +261,8 @@ class Pack:
             return None
         return ranked[0][2]
 
-    def by_frequency(self, system, khz, country, lat=None, lon=None, region=None):
+    def by_frequency(self, system, khz, country, lat=None, lon=None, region=None, uncoded=None):
+        """[uncoded]: countries; only their rows, and only those without a code."""
         if not khz or not country:
             return None
         # Only the receiver's own list tells what is on a frequency here: a neighbour's station counts where that list is nearly whole.
@@ -204,7 +270,8 @@ class Pack:
         whole = bool(own) and own[0] in NEIGHBOURS_COUNT
         where = self.around(country) if whole else {country}
         rows = [r for r in self.rows("b.system=? AND b.freq_khz BETWEEN ? AND ?", system, khz - (50 if system == "fm" else 1),
-                                     khz + (50 if system == "fm" else 1)) if r["country"] in where]
+                                     khz + (50 if system == "fm" else 1))
+                if r["country"] in where and (uncoded is None or r["country"] in uncoded and not r["code"])]
         if lat is not None:
             station = self.nearest(rows, lat, lon)
             if station and station[:2] != country.lower() and any(r["country"] == country and r["lat"] is None for r in rows):

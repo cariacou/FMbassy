@@ -76,6 +76,7 @@ cnam.ie,2026-12-28,answers programs with 403
 coastfm.org,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
 cocolo.jp,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
 consiliuaudiovizual.md,2026-12-28,robots.txt excludes every program
+crtc.gc.ca,2026-12-29,answers 403 to our name
 crtvg.es,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
 darwinfm.org,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
 datacatalog.nbtc.go.th,2026-12-28,docs/BLOCKED.md
@@ -202,6 +203,7 @@ pbs.gov.ph,2026-12-28,refuses programs or its robots.txt gave no answer: address
 picodes.nrscstandards.org,2026-12-28,docs/BLOCKED.md
 plakiri.com,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
 planetradio.co.uk,2026-12-28,data/_tables/closed_hosts.csv
+publicfiles.fcc.gov,2026-12-29,refuses requests with 403
 q-music.be,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
 query.wikidata.org,2026-12-28,robots.txt excludes every program
 rabe.ch,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
@@ -217,6 +219,7 @@ radiodartagnan.com,2026-12-28,refuses programs or its robots.txt gave no answer:
 radiodns.emfeng.com,2026-12-28,data/_tables/closed_hosts.csv
 radiodns.org,2026-12-28,docs/BLOCKED.md
 radiofr.ch,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
+radiofrance.fr,2026-12-29,its robots.txt forbids scraping and datasets made from its content
 radiofremantle.com.au,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
 radiomaria.org.br,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
 radiomaria.pt,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
@@ -265,6 +268,7 @@ thestreamlive.com,2026-12-28,refuses programs or its robots.txt gave no answer: 
 thywordnetwork.org,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
 times.radio,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
 tjb.co.kr,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
+transition.fcc.gov,2026-12-29,refuses requests with 403
 tripleu.org.au,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
 trufm.co.za,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)
 tsf.pt,2026-12-28,refuses programs or its robots.txt gave no answer: address from a list only (data/_sources/listed-*.yaml)

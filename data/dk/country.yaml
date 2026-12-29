@@ -5,7 +5,9 @@ fm_low_khz: 87500
 fm_high_khz: 108000
 fm_step_khz: 100
 am_step_khz: 9
-fm_level: some
+fm_level: national
+fm_as_of: 2026-12-29
+fm_basis: All transmitters of the six national networks (DR P1, P3, P4, Radio IIII, Nova, Radio 100) with site and power from the agency's permits; Bauer's stations and Radio Alfa from their own pages; local stations from the media board's licences of 2020 and their own pages
 am_level: none
 dab_level: none
-notes: Missing: the frequencies and codes of DR's programmes (no open table found) and all DAB ids. The media board's list of 2017 gives each local network a PI series such as 9v75 with v free (4 to F): not a code, so not imported
+notes: DR P1 gives its network to DR P2 in the evening. Which district DR P4 sends at Hobro, Mariager, Thy, Ølgod, Horsens and Viborg is not known: those stand with DR P4; at the other masts the district follows from the place. Bauer's page of frequencies says at its foot it is of 2019. Missing: Skala FM, Radio VLR, Classic Pop, Radio Viborg, Radio Victoria (no frequencies on their sites), all PI codes, DAB ids. The media board's list of 2017 gives each local network a PI series such as 9v75 with v free (4 to F): not a code, so not imported. The agency's register (frekvensregistret.dk) does not answer programs.

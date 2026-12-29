@@ -11,7 +11,7 @@ fm_low_khz: 87500
 fm_high_khz: 108000
 fm_step_khz: 100
 am_step_khz: 9
-fm_level: national
+fm_level: major
 fm_as_of: 2026-12-28
 fm_basis: the broadcasters' RadioDNS files (NPO, Talpa, Qmusic, BNR, Radio Corp): every national network with PI and frequencies; RadioDNS name records with our own list of names for Simone FM; the regional public broadcasters and about 85 local ones from their own sites (or Dutch Wikipedia), each frequency compared with the regulator's antenna register
 am_level: some

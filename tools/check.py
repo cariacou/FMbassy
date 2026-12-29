@@ -270,6 +270,8 @@ def check_country(cc, rep, sources, rds, unsorted_ok=False):
                     rep.error(r["_at"], f"{k}: without the tracking part: {db.untracked(r[k])}")
             if kind in ("stations", "names") and (r["name"] != " ".join(r["name"].split()) or re.search(r"& &|\ufffd", r["name"])):
                 rep.error(r["_at"], f"spaces or signs in the name {r['name']!r}")
+            if kind in ("fm", "am", "dab", "hd") and not r["until"] and stations.get(r["station"], {}).get("until"):
+                rep.error(r["_at"], f"on the air, though its station is closed or replaced: {r['station']}")
             if r.get("since") and r.get("until") and r["since"] > r["until"]:
                 rep.error(r["_at"], "since is after until")
             if bool(r.get("lat")) != bool(r.get("lon")):
@@ -310,8 +312,8 @@ def check_country(cc, rep, sources, rds, unsorted_ok=False):
             share = db.fm_share(cc)
             if share and share["have"] > share["total"]:
                 rep.error(f"{where}/country.yaml", f"{share['have']} FM {share['unit']} here, more than fm_total={share['total']}: an old total, or one that counts something else")
-            elif share and country["fm_level"] != db.level_of(share["percent"], country["fm_level"]):
-                rep.error(f"{where}/country.yaml", f"fm_level={country['fm_level']} contradicts fm_total: {share['percent']}% is `{db.level_of(share['percent'], country['fm_level'])}`" + (" or `national`" if share["percent"] < 50 else ""))
+            elif share and country["fm_level"] != db.level_of(share["percent"], country["fm_level"], share["whole"]):
+                rep.error(f"{where}/country.yaml", f"fm_level={country['fm_level']} contradicts fm_total: {share['percent']}% is `{db.level_of(share['percent'], country['fm_level'], share['whole'])}`" + (" or `national`" if share["percent"] < 50 else ""))
     for r in data["fm"]:
         if not (r["pi"] or r["freq_khz"]):
             rep.error(r["_at"], "neither pi nor freq_khz")
@@ -339,6 +341,7 @@ def check_country(cc, rep, sources, rds, unsorted_ok=False):
     for r in data["dab"]:
         if r["eid"] and ensembles and r["eid"] not in {e for _, e in ensembles}:  # the ECC is the service's, which may be a neighbour's
             rep.warn(r["_at"], f"ensemble {r['ecc']} {r['eid']} is not in ensembles.csv")
+    check_lost_hosts(data, rep)
     check_labels(data, rep)
     for r in data["dabtx"]:
         if (r["ecc"], r["eid"]) not in ensembles if r["eid"] else (r["ecc"], r["mux"]) not in muxes:
@@ -445,6 +448,26 @@ def check_origins(cc, data, rep):
 def refused_hosts():
     """Hosts no address in origins.csv may point to."""
     return closed_hosts() | {(urlsplit(r["address"]).hostname or "").lower() for r in db.blocked().values() if r["status"] in ("forbidden", "refuses-programs", "asked", "removed")}
+
+
+def check_lost_hosts(data, rep):
+    """A website whose domain belongs to somebody else today (data/_tables/lost_hosts.csv)."""
+    lost = {r["host"] for r in db.table("lost_hosts")}
+    for kind in ("stations", "facts"):
+        for r in data[kind]:
+            host = (urlsplit(r["website"]).hostname or "").lower().removeprefix("www.") if r["website"] else ""
+            if host in lost:
+                rep.error(r["_at"], f"website {host} is not the station's any more, see data/_tables/lost_hosts.csv")
+
+
+def check_lost_logos(rep):
+    """A logo from such a domain is the new owner's."""
+    lost = {r["host"] for r in db.table("lost_hosts")}
+    path = os.path.join(db.ROOT, "logos", "logos.csv")
+    for r in db.read_csv(path)[1] if os.path.exists(path) else ():
+        for u in (r.get("origin_url") or "", r.get("page_url") or ""):
+            if (urlsplit(u).hostname or "").lower().removeprefix("www.") in lost:
+                rep.error("logos/logos.csv", f"{r['station']}: {u} is not the station's any more, see data/_tables/lost_hosts.csv")
 
 
 def check_labels(data, rep):
@@ -657,6 +680,7 @@ def check_sources(rep):
         if host in closed:
             rep.error(f"data/_sources/{name}", f"{host} is in data/_tables/closed_hosts.csv: an address for links.csv, never a source")
         out[v.get("id")] = v
+    check_lost_logos(rep)
     if db.ROOT == db.REPO:
         for problem in refresh.problems(refresh.jobs(), out):
             rep.error("data/_tables/refresh.csv", problem)

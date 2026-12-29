@@ -3,7 +3,7 @@ us-1cvzp,,,,88100,KAYT,18556,US-LA,Jena,tx,31.57,-92.55,70,,,,3,us-fcc-lms,2026-
 us-rjhbk,,,,88100,K201FO,92353,US-LA,Jennings,tx,30.19,-92.62,0.25,,,,3,us-fcc-lms,2026-12-28
 us-55n77,,,,88100,KPAQ,86794,US-LA,Plaquemine,tx,30.26,-91.31,90,,,,3,us-fcc-lms,2026-12-28
 us-7xr82,,,,88300,KJGM,174146,US-LA,Bastrop,tx,32.62,-91.73,63,,,,3,us-fcc-lms,2026-12-28
-us-1khy1,,,,88300,KBYS,172777,US-LA,Lake Charles,tx,30.21,-93.26,1,,,,3,us-fcc-lms,2026-12-28
+us-1khy1,,,,88300,KBYS,172777,US-LA,Lake Charles,tx,30.23,-93.21,15,,,,3,us-fcc-lms,2026-12-28
 us-1zp5j,,,,88300,WRBH,54575,US-LA,New Orleans,tx,29.95,-89.96,51,,,,3,us-fcc-lms,2026-12-28
 us-5wmdv,,,,88300,KAPI,1635,US-LA,Ruston,tx,32.55,-92.66,0.3,,,,3,us-fcc-lms,2026-12-28
 us-84re7,,,,88500,WJFM,31171,US-LA,Baton Rouge,tx,30.39,-91.09,25.5,,,,3,us-fcc-lms,2026-12-28
@@ -13,7 +13,7 @@ us-70p8p,,,,88700,KBMQ,22172,US-LA,Monroe,tx,32.40,-92.04,25,,,,3,us-fcc-lms,202
 us-ns0ja,,,,88700,K204DL,92658,US-LA,Natchitoches,tx,31.76,-93.06,0.17,,,,3,us-fcc-lms,2026-12-28
 us-zf6jf,,,,88700,WOTB,175764,US-LA,Pearl River,tx,30.54,-89.86,100,,,,3,us-fcc-lms,2026-12-28
 us-zbm68,,,,88900,KTER,769007,US-LA,Houma,tx,29.61,-90.70,3.8,,,,3,us-fcc-lms,2026-12-28
-us-q8vcf,,,,89100,KVSE,84100,US-LA,Blanchard,tx,32.31,-93.98,20,,,,3,us-fcc-lms,2026-12-28
+us-q8vcf,,,,89100,KVSE,84100,US-LA,Blanchard,tx,32.31,-93.98,38,,,,3,us-fcc-lms,2026-12-28
 us-1rrhh,,,,89100,KDCI,763518,US-LA,Delhi,tx,32.46,-91.55,1.5,,,,3,us-fcc-lms,2026-12-28
 us-5ewva,,,,89100,KVDP,17609,US-LA,Dry Prong,tx,31.59,-92.52,4.5,,,,3,us-fcc-lms,2026-12-28
 us-0nm63,,,,89100,K206DU,21080,US-LA,Lafayette,tx,30.20,-92.08,0.099,,,,3,us-fcc-lms,2026-12-28
@@ -40,12 +40,12 @@ us-ravgv,,,,90300,KYLC,87832,US-LA,Lake Charles,tx,30.64,-93.04,80,,,,3,us-fcc-l
 us-vjw2y,,,,90300,KEDM,49406,US-LA,Monroe,tx,32.66,-91.99,100,,,,3,us-fcc-lms,2026-12-28
 us-9r5q4,,,,90300,WAMF-LP,195905,US-LA,New Orleans,tx,29.97,-90.06,0.1,,,,3,us-fcc-lms,2026-12-28
 us-1n4xk,,,,90500,KLFT,172397,US-LA,Kaplan,tx,29.87,-92.30,28,,,,3,us-fcc-lms,2026-12-28
-us-wqm0d,,,,90500,KTLN,4219,US-LA,Thibodaux,tx,29.72,-90.78,10,,,,3,us-fcc-lms,2026-12-28
+us-wqm0d,,,,90500,KTLN,4219,US-LA,Thibodaux,tx,29.72,-90.78,0.65,,,,3,us-fcc-lms,2026-12-28
 us-ffwdf,,,,90700,KLSA,4218,US-LA,Alexandria,tx,31.57,-92.55,100,,,,3,us-fcc-lms,2026-12-28
 us-prs5f,,,,90700,K214CE,38612,US-LA,Grambling,tx,32.52,-92.72,0.105,,,,3,us-fcc-lms,2026-12-28
 us-dwd5d,,,,90700,WWOZ,22659,US-LA,New Orleans,tx,29.96,-90.08,100,,,,3,us-fcc-lms,2026-12-28
 us-pk9ee,,,,90700,K214BE,18787,US-LA,"Shreveport, Etc.",tx,32.50,-93.75,0.25,,,,3,us-fcc-lms,2026-12-28
-us-cbhv7,,,,90900,KSLU,61234,US-LA,Hammond,tx,30.51,-90.47,0.5,,,,3,us-fcc-lms,2026-12-28
+us-cbhv7,,,,90900,KSLU,61234,US-LA,Hammond,tx,30.51,-90.47,3,,,,3,us-fcc-lms,2026-12-28
 us-z3ceq,,,,90900,KIKL,36225,US-LA,Lafayette,tx,30.28,-92.07,8.2,,,,3,us-fcc-lms,2026-12-28
 us-pk9ee,,,,90900,KFLO-FM,173617,US-LA,Minden,tx,32.53,-93.27,0.21,,,,3,us-fcc-lms,2026-12-28
 us-16cxe,,,,91100,KLSU,38604,US-LA,Baton Rouge,tx,30.41,-91.18,23,,,,3,us-fcc-lms,2026-12-28
@@ -54,7 +54,7 @@ us-84re7,,,,91100,K216EX,93095,US-LA,Minden,tx,32.62,-93.28,0.038,,,,3,us-fcc-lm
 us-zar25,,,,91100,KXUL,49404,US-LA,Monroe,tx,32.66,-91.99,6.4,,,,3,us-fcc-lms,2026-12-28
 us-z7z9r,,,,91100,WRNV,89686,US-LA,Norco,tx,29.81,-90.42,60,,,,3,us-fcc-lms,2026-12-28
 us-9whre,,,,91300,K217FD,141279,US-LA,Alexandria,tx,31.31,-92.40,0.25,,,,3,us-fcc-lms,2026-12-28
-us-34m7r,,,,91300,WHFG,83878,US-LA,Broussard,tx,29.97,-91.93,12.5,,,,3,us-fcc-lms,2026-12-28
+us-34m7r,,,,91300,WHFG,83878,US-LA,Broussard,tx,29.97,-91.93,6,,,,3,us-fcc-lms,2026-12-28
 us-84re7,,,,91300,K217EC,122017,US-LA,Many,tx,31.54,-93.42,0.019,,,,3,us-fcc-lms,2026-12-28
 us-8c3an,,,,91300,KSCL,9758,US-LA,Shreveport,tx,32.48,-93.73,2.6,,,,3,us-fcc-lms,2026-12-28
 us-8jsj0,,,,91300,WNLS,172708,US-LA,Slidell,tx,30.54,-89.86,15.5,,,,3,us-fcc-lms,2026-12-28
@@ -79,14 +79,14 @@ us-ykgcw,,,,92100,KTSR,71555,US-LA,De Quincy,tx,30.22,-93.31,13.5,,,,3,us-fcc-lm
 us-g10w1,,,,92100,KLIL,8164,US-LA,Moreauville,tx,31.05,-92.00,6,,,,3,us-fcc-lms,2026-12-28
 us-dpgge,,,,92100,K221GT,144594,US-LA,Ruston,tx,32.54,-92.68,0.17,,,,3,us-fcc-lms,2026-12-28
 us-0ng8j,,,,92100,KVCL-FM,26233,US-LA,Winnfield,tx,31.95,-92.63,6,,,,3,us-fcc-lms,2026-12-28
-us-7pcdp,,,,92300,WZRH,117,US-LA,Laplace,tx,30.05,-90.45,24,,,,3,us-fcc-lms,2026-12-28
+us-7pcdp,,,,92300,WZRH,117,US-LA,Laplace,tx,30.05,-90.45,100,,,,3,us-fcc-lms,2026-12-28
 us-844e6,,,,92300,KMYY,34016,US-LA,Rayville,tx,32.47,-91.87,25,,,,3,us-fcc-lms,2026-12-28
 us-wza9z,,,,92500,KHCL,84058,US-LA,Arcadia,tx,32.46,-92.99,6,,,,3,us-fcc-lms,2026-12-28
 us-1cvzp,,,,92500,K223BI,154364,US-LA,Greenwood,tx,32.45,-93.95,0.18,,,,3,us-fcc-lms,2026-12-28
 us-hcbpb,,,,92500,KVPI-FM,70234,US-LA,Ville Platte,tx,30.69,-92.31,25,,,,3,us-fcc-lms,2026-12-28
-us-q12aw,,,,92700,WBKL,27441,US-LA,Clinton,tx,30.62,-91.16,50,,,,3,us-fcc-lms,2026-12-28
-us-p2gzf,,,,92700,KSBU,183340,US-LA,Delta,tx,32.36,-91.05,4.3,,,,3,us-fcc-lms,2026-12-28
-us-c453z,,,,92700,KBYO-FM,68796,US-LA,Farmerville,tx,32.81,-92.37,6,,,,3,us-fcc-lms,2026-12-28
+us-q12aw,,,,92700,WBKL,27441,US-LA,Clinton,tx,30.85,-91.08,32,,,,3,us-fcc-lms,2026-12-28
+us-p2gzf,,,,92700,KSBU,183340,US-LA,Delta,tx,32.37,-91.13,4.3,,,,3,us-fcc-lms,2026-12-28
+us-c453z,,,,92700,KBYO-FM,68796,US-LA,Farmerville,tx,32.68,-92.32,6,,,,3,us-fcc-lms,2026-12-28
 us-z6968,,,,92700,KZJM-LP,123730,US-LA,Lafayette,tx,30.23,-91.99,0.1,,,,3,us-fcc-lms,2026-12-28
 us-66qk9,,,,92700,KBDV,170938,US-LA,Leesville,tx,31.12,-93.19,6,,,,3,us-fcc-lms,2026-12-28
 us-r8dg2,,,,92700,KJVC,26617,US-LA,Mansfield,tx,32.02,-93.74,3,,,,3,us-fcc-lms,2026-12-28
@@ -99,20 +99,20 @@ us-96p1d,,,,92900,WBOX-FM,6316,US-LA,Varnado,tx,30.90,-89.96,3,,,,3,us-fcc-lms,2
 us-65ny4,,,,93100,KQID-FM,9751,US-LA,Alexandria,tx,31.64,-92.21,100,,,,3,us-fcc-lms,2026-12-28
 us-km85y,,,,93100,WMIY-LP,197435,US-LA,Baton Rouge,tx,30.38,-91.16,0.1,,,,3,us-fcc-lms,2026-12-28
 us-b3r0k,,,,93100,KNHS-LP,196007,US-LA,Lafayette,tx,30.22,-92.04,0.029,,,,3,us-fcc-lms,2026-12-28
-us-vm60n,,,,93300,WQUE-FM,11915,US-LA,New Orleans,tx,29.95,-90.07,12.5,,,,3,us-fcc-lms,2026-12-28
 us-sqdx1,,,,93300,K227CY,156362,US-LA,Shreveport,tx,32.54,-93.76,0.25,,,,3,us-fcc-lms,2026-12-28
+us-vm60n,18F4,A0,,93300,WQUE-FM,11915,US-LA,New Orleans,tx,29.92,-90.02,100,,,,3,us-fcc-lms,2026-12-29
 us-qd01f,,,,93500,KLXE,198781,US-LA,Calhoun,tx,32.52,-92.32,4.5,,,,3,us-fcc-lms,2026-12-28
 us-jcsa8,,,,93500,KPPM-LP,197164,US-LA,Lake Charles,tx,30.23,-93.20,0.1,,,,3,us-fcc-lms,2026-12-28
 us-xr7f6,,,,93500,KJAE,52140,US-LA,Leesville,tx,31.14,-93.30,7.5,,,,3,us-fcc-lms,2026-12-28
-us-92ae9,,,,93700,KYFJ,8167,US-LA,New Iberia,tx,30.34,-91.52,95,,,,3,us-fcc-lms,2026-12-28
+us-92ae9,,,,93700,KYFJ,8167,US-LA,New Iberia,tx,30.34,-91.52,100,,,,3,us-fcc-lms,2026-12-28
 us-e3fgx,,,,93700,WXNO-LP,194524,US-LA,New Orleans,tx,29.95,-90.07,0.002,,,,3,us-fcc-lms,2026-12-28
 us-nfys3,,,,93700,KXKS-FM,46982,US-LA,Shreveport,tx,32.68,-93.93,100,,,,3,us-fcc-lms,2026-12-28
-us-wrv6x,,,,93900,KMXH,21854,US-LA,Alexandria,tx,31.30,-92.53,7.3,,,,3,us-fcc-lms,2026-12-28
+us-wrv6x,,,,93900,KMXH,21854,US-LA,Alexandria,tx,31.27,-92.44,7.3,,,,3,us-fcc-lms,2026-12-28
 us-m94zm,,,,93900,KGGM,35646,US-LA,Delhi,tx,32.46,-91.65,12,,,,3,us-fcc-lms,2026-12-28
 us-bxa7e,,,,93900,W230CL,142778,US-LA,Garyville,tx,30.08,-90.62,0.25,,,,3,us-fcc-lms,2026-12-28
 us-kyghs,,,,93900,W230CR,200363,US-LA,Slidell,tx,30.13,-89.87,0.25,,,,3,us-fcc-lms,2026-12-28
 us-v66dv,,,,94100,KRLQ,166024,US-LA,Hodge,tx,32.41,-92.90,47,,,,3,us-fcc-lms,2026-12-28
-us-f2m47,,,,94100,WEMX,58931,US-LA,Kentwood,tx,30.86,-90.67,100,,,,3,us-fcc-lms,2026-12-28
+us-f2m47,,,,94100,WEMX,58931,US-LA,Kentwood,tx,30.86,-90.93,100,,,,3,us-fcc-lms,2026-12-28
 us-r9tq6,,,,94300,WTIX-FM,8382,US-LA,Galliano,tx,29.56,-89.83,100,,,,3,us-fcc-lms,2026-12-28
 us-ppf72,,,,94300,WETH,191529,US-LA,Harrisonburg,tx,31.90,-91.89,11,,,,3,us-fcc-lms,2026-12-28
 us-37ce8,,,,94300,K232FN,140643,US-LA,Many,tx,31.76,-93.06,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -120,7 +120,7 @@ us-qc8ng,,,,94500,KSMB,41057,US-LA,Lafayette,tx,30.36,-92.21,100,,,,3,us-fcc-lms
 us-1ayg8,,,,94500,KRUF,60265,US-LA,Shreveport,tx,32.67,-93.93,100,,,,3,us-fcc-lms,2026-12-28
 us-dkh3a,,,,94700,K234CY,200892,US-LA,Alexandria,tx,31.31,-92.40,0.25,,,,3,us-fcc-lms,2026-12-28
 us-c5t22,,,,94700,W234DH,203215,US-LA,Baton Rouge,tx,30.38,-91.05,0.25,,,,3,us-fcc-lms,2026-12-28
-us-y4t26,,,,94700,WYLK,49247,US-LA,Lacombe,tx,30.39,-89.93,2.3,,,,3,us-fcc-lms,2026-12-28
+us-y4t26,,,,94700,WYLK,49247,US-LA,Lacombe,tx,30.39,-89.93,2.9,,,,3,us-fcc-lms,2026-12-28
 us-wypca,,,,94700,WAKN-LP,783332,US-LA,Monroe,tx,32.48,-92.08,0.1,,,,3,us-fcc-lms,2026-12-28
 us-b9bfc,,,,94700,K234AY,144586,US-LA,Ruston,tx,32.54,-92.68,0.14,,,,3,us-fcc-lms,2026-12-28
 us-vb6nn,,,,94900,KECS-LP,195277,US-LA,Lafayette,tx,30.22,-92.00,0.1,,,,3,us-fcc-lms,2026-12-28
@@ -135,43 +135,43 @@ us-tgr3h,,,,95100,WVDL-LP,195089,US-LA,New Orleans,tx,30.03,-89.93,0.1,,,,3,us-f
 us-gkne6,,,,95300,KQKI-FM,64675,US-LA,Bayou Vista,tx,29.66,-91.29,16.5,,,,3,us-fcc-lms,2026-12-28
 us-trkbr,,,,95300,WNOZ-LP,195769,US-LA,New Orleans,tx,29.99,-90.07,0.063,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,95300,K237EW,150763,US-LA,Port Allen,tx,30.49,-91.24,0.25,,,,3,us-fcc-lms,2026-12-28
-us-ra8qq,,,,95300,KEWZ-LP,193459,US-LA,West Monroe,tx,32.52,-92.19,0.076,,,,3,us-fcc-lms,2026-12-28
+us-ra8qq,,,,95300,KEWZ-LP,193459,US-LA,West Monroe,tx,32.52,-92.19,0.085,,,,3,us-fcc-lms,2026-12-28
 us-k4vp1,,,,95500,KQWJ-LP,124254,US-LA,Jonesboro,tx,32.24,-92.71,0.1,,,,3,us-fcc-lms,2026-12-28
 us-f5pzm,,,,95500,KRRQ,36227,US-LA,Lafayette,tx,30.35,-92.18,50,,,,3,us-fcc-lms,2026-12-28
 us-cxfq8,,,,95500,KZLC-LP,123498,US-LA,Pineville,tx,31.32,-92.43,0.037,,,,3,us-fcc-lms,2026-12-28
 us-ghqek,,,,95700,KURC-LP,124101,US-LA,Bastrop,tx,32.76,-91.95,0.089,,,,3,us-fcc-lms,2026-12-28
-us-qrabn,,,,95700,KLKL,13802,US-LA,Minden,tx,32.65,-93.37,50,,,,3,us-fcc-lms,2026-12-28
+us-qrabn,,,,95700,KLKL,13802,US-LA,Minden,tx,32.55,-93.53,50,,,,3,us-fcc-lms,2026-12-28
 us-jw8xa,,,,95700,WKBU,52434,US-LA,New Orleans,tx,29.92,-90.02,100,,,,3,us-fcc-lms,2026-12-28
 us-9hcn9,,,,95700,K239CX,202739,US-LA,Port Allen,tx,30.37,-91.21,0.14,,,,3,us-fcc-lms,2026-12-28
 us-fpcp7,,,,95700,KROK,77184,US-LA,South Fort Polk,tx,31.05,-93.28,25,,,,3,us-fcc-lms,2026-12-28
 us-f3kse,,,,95700,KBFA-LP,197255,US-LA,West Monroe,tx,32.51,-92.23,0.073,,,,3,us-fcc-lms,2026-12-28
 us-k7tre,,,,95900,KZLG,88808,US-LA,Mansura,tx,31.05,-91.99,12.5,,,,3,us-fcc-lms,2026-12-28
-us-creqf,,,,95900,KMAR-FM,4762,US-LA,Winnsboro,tx,32.19,-91.76,6,,,,3,us-fcc-lms,2026-12-28
-us-d63m2,,,,96100,KRVE,40866,US-LA,Brusly,tx,30.49,-91.01,50,,,,3,us-fcc-lms,2026-12-28
+us-creqf,,,,95900,KMAR-FM,4762,US-LA,Winnsboro,tx,32.18,-91.75,6,,,,3,us-fcc-lms,2026-12-28
 us-dzvfw,,,,96100,KYKZ,38601,US-LA,Lake Charles,tx,30.24,-93.34,100,,,,3,us-fcc-lms,2026-12-28
+us-d63m2,1F0A,A0,,96100,KRVE,40866,US-LA,Brusly,tx,30.49,-91.01,50,,,,3,us-fcc-lms,2026-12-29
 us-2rzxa,,,,96300,K242CE,146875,US-LA,Meraux,tx,29.95,-90.07,0.25,,,,3,us-fcc-lms,2026-12-28
 us-q5g4e,,,,96300,KOUS-LP,124733,US-LA,Monroe,tx,32.43,-92.10,0.093,,,,3,us-fcc-lms,2026-12-28
 us-rb493,,,,96300,K242DA,200152,US-LA,Ruston,tx,32.51,-92.67,0.25,,,,3,us-fcc-lms,2026-12-28
-us-mbyq4,,,,96500,WTGG,41571,US-LA,Amite,tx,30.73,-90.50,6,,,,3,us-fcc-lms,2026-12-28
+us-mbyq4,,,,96500,WTGG,41571,US-LA,Amite,tx,30.62,-90.41,6,,,,3,us-fcc-lms,2026-12-28
 us-fg4zc,,,,96500,KAJD-LP,196871,US-LA,Baton Rouge,tx,30.43,-91.06,0.094,,,,3,us-fcc-lms,2026-12-28
-us-z12cp,,,,96500,KPEL-FM,59288,US-LA,Breaux Bridge,tx,30.16,-92.09,42,,,,3,us-fcc-lms,2026-12-28
+us-z12cp,,,,96500,KPEL-FM,59288,US-LA,Breaux Bridge,tx,30.10,-91.99,42,,,,3,us-fcc-lms,2026-12-28
 us-add53,,,,96500,KYEA-LP,787860,US-LA,Ridgecrest,tx,31.62,-91.55,0.1,,,,3,us-fcc-lms,2026-12-28
 us-pcv31,,,,96500,KVKI-FM,19560,US-LA,Shreveport,tx,32.59,-93.86,100,,,,3,us-fcc-lms,2026-12-28
-us-13kpp,,,,96700,KCIL,67677,US-LA,Gray,tx,29.51,-90.81,50,,,,3,us-fcc-lms,2026-12-28
+us-13kpp,,,,96700,KCIL,67677,US-LA,Gray,tx,29.61,-90.90,50,,,,3,us-fcc-lms,2026-12-28
 us-h4x69,,,,96700,K244GA,147252,US-LA,Lake Charles,tx,30.22,-93.31,0.115,,,,3,us-fcc-lms,2026-12-28
 us-z97yf,,,,96700,K244FX,202121,US-LA,New Orleans,tx,29.95,-90.07,0.045,,,,3,us-fcc-lms,2026-12-28
 us-c4h8a,,,,96700,KWCL-FM,35878,US-LA,Oak Grove,tx,32.86,-91.36,40,,,,3,us-fcc-lms,2026-12-28
-us-6rdty,,,,96900,KZMZ,63199,US-LA,Alexandria,tx,31.04,-92.50,100,,,,3,us-fcc-lms,2026-12-28
+us-6rdty,,,,96900,KZMZ,63199,US-LA,Alexandria,tx,31.03,-92.50,100,,,,3,us-fcc-lms,2026-12-28
 us-ejtdz,,,,96900,WHYR-LP,123985,US-LA,Baton Rouge,tx,30.45,-91.13,0.025,,,,3,us-fcc-lms,2026-12-28
 us-svzr4,,,,96900,K245BA,140158,US-LA,Shreveport,tx,32.47,-93.77,0.17,,,,3,us-fcc-lms,2026-12-28
 us-g9p8b,,,,97100,K246CK,140459,US-LA,Lake Charles,tx,30.28,-93.25,0.17,,,,3,us-fcc-lms,2026-12-28
-us-6qyhy,,,,97100,WEZB,20346,US-LA,New Orleans,tx,29.92,-90.02,62,,,,3,us-fcc-lms,2026-12-28
+us-6qyhy,,,,97100,WEZB,20346,US-LA,New Orleans,tx,29.92,-90.02,100,,,,3,us-fcc-lms,2026-12-28
 us-3regk,,,,97300,K247BJ,147948,US-LA,Amite,tx,30.71,-90.53,0.25,,,,3,us-fcc-lms,2026-12-28
-us-gephb,,,,97300,KJMG,15095,US-LA,Bastrop,tx,32.66,-91.99,0.85,,,,3,us-fcc-lms,2026-12-28
-us-btdg4,,,,97300,KMDL,59289,US-LA,Kaplan,tx,30.00,-92.05,38,,,,3,us-fcc-lms,2026-12-28
-us-v1snn,,,,97500,KDBH-FM,8519,US-LA,Natchitoches,tx,31.59,-93.14,6,,,,3,us-fcc-lms,2026-12-28
+us-gephb,,,,97300,KJMG,15095,US-LA,Bastrop,tx,32.66,-91.99,6,,,,3,us-fcc-lms,2026-12-28
+us-btdg4,,,,97300,KMDL,59289,US-LA,Kaplan,tx,30.05,-92.00,38,,,,3,us-fcc-lms,2026-12-28
+us-v1snn,,,,97500,KDBH-FM,8519,US-LA,Natchitoches,tx,31.80,-93.02,6,,,,3,us-fcc-lms,2026-12-28
 us-g9gb8,,,,97500,K248BB,147937,US-LA,New Orleans,tx,29.95,-90.07,0.25,,,,3,us-fcc-lms,2026-12-28
-us-8fhej,,,,97500,KTJZ,164218,US-LA,Tallulah,tx,32.42,-91.20,6,,,,3,us-fcc-lms,2026-12-28
+us-8fhej,,,,97500,KTJZ,164218,US-LA,Tallulah,tx,32.41,-91.19,6,,,,3,us-fcc-lms,2026-12-28
 us-rwysv,,,,97700,K249DV,141228,US-LA,Baton Rouge,tx,30.43,-91.19,0.25,,,,3,us-fcc-lms,2026-12-28
 us-dzewd,,,,97700,KNBB,72765,US-LA,Dubach,tx,32.67,-92.63,50,,,,3,us-fcc-lms,2026-12-28
 us-bs8zr,,,,97700,KDLC,189558,US-LA,Dulac,tx,29.35,-90.83,100,,,,3,us-fcc-lms,2026-12-28
@@ -184,134 +184,134 @@ us-5vc0w,,,,97900,K250BA,147981,US-LA,New Orleans,tx,29.95,-90.07,0.25,,,,3,us-f
 us-s0et2,,,,98100,WDGL,25518,US-LA,Baton Rouge,tx,30.37,-91.21,100,,,,3,us-fcc-lms,2026-12-28
 us-awk0s,,,,98300,W252AQ,20858,US-LA,Lake Charles,tx,30.20,-93.22,0.18,,,,3,us-fcc-lms,2026-12-28
 us-0s8f4,,,,98300,KDLA,190449,US-LA,New Llano,tx,31.14,-93.30,7,,,,3,us-fcc-lms,2026-12-28
-us-v884b,,,,98300,KZRZ,52510,US-LA,West Monroe,tx,32.20,-91.83,50,,,,3,us-fcc-lms,2026-12-28
+us-v884b,,,,98300,KZRZ,52510,US-LA,West Monroe,tx,32.66,-91.99,50,,,,3,us-fcc-lms,2026-12-28
 us-f32f0,,,,98500,K253CO,202534,US-LA,Lafayette,tx,30.34,-91.96,0.25,,,,3,us-fcc-lms,2026-12-28
-us-q6x8k,,,,98500,WYLD-FM,11972,US-LA,New Orleans,tx,29.92,-90.02,12.5,,,,3,us-fcc-lms,2026-12-28
 us-nmb47,,,,98500,KRGL,184850,US-LA,Ringgold,tx,32.27,-93.14,25,,,,3,us-fcc-lms,2026-12-28
+us-q6x8k,1529,A0,,98500,WYLD-FM,11972,US-LA,New Orleans,tx,29.92,-90.02,100,,,,3,us-fcc-lms,2026-12-29
 us-5q22k,,,,98700,K254DM,202555,US-LA,Baton Rouge,tx,30.43,-91.19,0.25,,,,3,us-fcc-lms,2026-12-28
-us-vbca3,,,,98700,KKST,3423,US-LA,Oakdale,tx,30.96,-92.58,49,,,,3,us-fcc-lms,2026-12-28
-us-nt005,,,,98900,WUUU,22992,US-LA,Franklinton,tx,30.93,-90.14,25,,,,3,us-fcc-lms,2026-12-28
+us-vbca3,,,,98700,KKST,3423,US-LA,Oakdale,tx,31.03,-92.50,49,,,,3,us-fcc-lms,2026-12-28
+us-nt005,,,,98900,WUUU,22992,US-LA,Franklinton,tx,30.74,-90.20,25,,,,3,us-fcc-lms,2026-12-28
 us-1cvzp,,,,98900,K255BT,155420,US-LA,Monroe,tx,32.50,-92.11,0.25,,,,3,us-fcc-lms,2026-12-28
 us-fvt0z,,,,98900,KOGQ-LP,194190,US-LA,Oak Grove,tx,32.86,-91.38,0.1,,,,3,us-fcc-lms,2026-12-28
 us-cznpz,,,,99100,KXKC,6350,US-LA,New Iberia,tx,30.20,-91.78,100,,,,3,us-fcc-lms,2026-12-28
 us-f267g,,,,99100,WHLU-LP,191878,US-LA,New Orleans,tx,29.99,-90.10,0.064,,,,3,us-fcc-lms,2026-12-28
-us-trdj2,,,,99300,KPCH,5065,US-LA,Ruston,tx,32.54,-92.82,24.5,,,,3,us-fcc-lms,2026-12-28
+us-trdj2,,,,99300,KPCH,5065,US-LA,Ruston,tx,32.48,-92.68,24.5,,,,3,us-fcc-lms,2026-12-28
 us-90jht,,,,99300,KQJO,189489,US-LA,St. Joseph,tx,31.67,-91.33,14.5,,,,3,us-fcc-lms,2026-12-28
 us-47d9r,,,,99500,K258DQ,201208,US-LA,Lafayette,tx,30.34,-91.96,0.25,,,,3,us-fcc-lms,2026-12-28
-us-r6act,,,,99500,KNGT,53643,US-LA,Lake Charles,tx,30.40,-93.00,100,,,,3,us-fcc-lms,2026-12-28
-us-pg5na,,,,99500,WRNO-FM,54890,US-LA,New Orleans,tx,29.98,-89.95,9.9,,,,3,us-fcc-lms,2026-12-28
+us-r6act,,,,99500,KNGT,53643,US-LA,Lake Charles,tx,30.29,-93.58,100,,,,3,us-fcc-lms,2026-12-28
+us-pg5na,12EC,A0,,99500,WRNO-FM,54890,US-LA,New Orleans,tx,29.98,-89.95,100,,,,3,us-fcc-lms,2026-12-29
 us-kphnb,,,,99700,K259CX,156126,US-LA,Ball,tx,31.38,-92.47,0.25,,,,3,us-fcc-lms,2026-12-28
 us-ew42c,,,,99700,K259CU,93098,US-LA,Monroe,tx,32.53,-92.10,0.25,,,,3,us-fcc-lms,2026-12-28
-us-bry3e,,,,99700,KMJJ-FM,63929,US-LA,Shreveport,tx,32.54,-93.80,23.5,,,,3,us-fcc-lms,2026-12-28
+us-bry3e,,,,99700,KMJJ-FM,63929,US-LA,Shreveport,tx,32.49,-93.77,23.5,,,,3,us-fcc-lms,2026-12-28
 us-swqwv,,,,99900,KTDY,12674,US-LA,Lafayette,tx,30.20,-91.78,100,,,,3,us-fcc-lms,2026-12-28
 us-z18wz,,,,99900,WLCE-LP,788521,US-LA,New Orleans,tx,30.04,-89.99,0.1,,,,3,us-fcc-lms,2026-12-28
 us-7g8n6,,,,99900,K260DI,201327,US-LA,Port Sulphur,tx,29.64,-89.97,0.25,,,,3,us-fcc-lms,2026-12-28
 us-are8v,,,,99900,KTEZ,86142,US-LA,Zwolle,tx,31.65,-93.48,6,,,,3,us-fcc-lms,2026-12-28
-us-bac2v,,,,100100,KRVV,27468,US-LA,Bastrop,tx,32.66,-91.99,3.7,,,,3,us-fcc-lms,2026-12-28
+us-bac2v,,,,100100,KRVV,27468,US-LA,Bastrop,tx,32.67,-91.92,50,,,,3,us-fcc-lms,2026-12-28
 us-3b5zp,,,,100100,WHFF-LP,193327,US-LA,Hammond,tx,30.47,-90.42,0.1,,,,3,us-fcc-lms,2026-12-28
 us-1cvzp,,,,100100,K261EB,156145,US-LA,Lake Charles,tx,30.23,-93.22,0.25,,,,3,us-fcc-lms,2026-12-28
 us-7d2ya,,,,100300,KRRV-FM,33768,US-LA,Alexandria,tx,31.03,-92.50,100,,,,3,us-fcc-lms,2026-12-28
-us-3x83g,,,,100300,KLRZ,19212,US-LA,Larose,tx,29.91,-90.04,0.7,,,,3,us-fcc-lms,2026-12-28
-us-gkmxc,,,,100300,KLRZ-FM1,791584,US-LA,New Orleans,tx,29.91,-90.04,0.7,,,,3,us-fcc-lms,2026-12-28
+us-3x83g,,,,100300,KLRZ,19212,US-LA,Larose,tx,29.55,-90.35,89,,,,3,us-fcc-lms,2026-12-28
+us-3x83g,,,,100300,KLRZ-FM1,791584,US-LA,New Orleans,tx,29.91,-90.04,0.7,,,,3,us-fcc-lms,2026-12-28
 us-8jyk7,,,,100500,KELB-LP,123546,US-LA,Lake Charles,tx,30.24,-93.25,0.1,,,,3,us-fcc-lms,2026-12-28
-us-cnkms,,,,100700,WTGE,70022,US-LA,Baton Rouge,tx,30.33,-91.28,100,,,,3,us-fcc-lms,2026-12-28
+us-cnkms,,,,100700,WTGE,70022,US-LA,Baton Rouge,tx,30.37,-91.21,100,,,,3,us-fcc-lms,2026-12-28
 us-g2tte,,,,100700,K264AS,141176,US-LA,Mooringsport,tx,32.49,-93.77,0.25,,,,3,us-fcc-lms,2026-12-28
-us-cjeep,,,,100700,KZBL,7824,US-LA,Natchitoches,tx,31.85,-93.05,25,,,,3,us-fcc-lms,2026-12-28
+us-cjeep,,,,100700,KZBL,7824,US-LA,Natchitoches,tx,31.80,-93.02,25,,,,3,us-fcc-lms,2026-12-28
 us-65ny4,,,,100900,K265FB,138963,US-LA,Alexandria,tx,31.31,-92.40,0.25,,,,3,us-fcc-lms,2026-12-28
-us-rhgwq,,,,100900,KHLL,15349,US-LA,Richwood,tx,32.48,-92.19,25,,,,3,us-fcc-lms,2026-12-28
+us-rhgwq,,,,100900,KHLL,15349,US-LA,Richwood,tx,32.41,-92.07,25,,,,3,us-fcc-lms,2026-12-28
 us-qxw6j,,,,101100,W266CD,141224,US-LA,Baton Rouge,tx,30.43,-91.08,0.099,,,,3,us-fcc-lms,2026-12-28
 us-abjfn,,,,101100,KBON,60867,US-LA,Mamou,tx,30.50,-92.27,25,,,,3,us-fcc-lms,2026-12-28
-us-6yccg,,,,101100,WNOE-FM,58394,US-LA,New Orleans,tx,29.98,-89.95,10,,,,3,us-fcc-lms,2026-12-28
-us-aes07,,,,101100,KRMD-FM,1304,US-LA,Oil City,tx,32.49,-93.77,0.58,,,,3,us-fcc-lms,2026-12-28
+us-aes07,,,,101100,KRMD-FM,1304,US-LA,Oil City,tx,32.69,-93.93,100,,,,3,us-fcc-lms,2026-12-28
+us-6yccg,186C,A0,,101100,WNOE-FM,58394,US-LA,New Orleans,tx,29.98,-89.95,100,,,,3,us-fcc-lms,2026-12-29
 us-ka8bx,,,,101300,KBNF-LP,193182,US-LA,Ruston,tx,32.53,-92.65,0.035,,,,3,us-fcc-lms,2026-12-28
-us-0zj9k,,,,101300,KKGB,106,US-LA,Sulphur,tx,30.35,-93.48,12,,,,3,us-fcc-lms,2026-12-28
-us-4pwmz,,,,101500,WYNK-FM,47402,US-LA,Baton Rouge,tx,30.33,-91.28,100,,,,3,us-fcc-lms,2026-12-28
+us-0zj9k,,,,101300,KKGB,106,US-LA,Sulphur,tx,30.24,-93.34,12,,,,3,us-fcc-lms,2026-12-28
 us-7vvmz,,,,101500,K268DR,202726,US-LA,New Orleans,tx,29.98,-89.95,0.099,,,,3,us-fcc-lms,2026-12-28
+us-4pwmz,1564,A0,,101500,WYNK-FM,47402,US-LA,Baton Rouge,tx,30.33,-91.28,100,,,,3,us-fcc-lms,2026-12-29
 us-6bs4m,,,,101700,K269GO,156933,US-LA,Shreveport,tx,32.59,-93.86,0.25,,,,3,us-fcc-lms,2026-12-28
 us-zscmz,,,,101900,KMVX,48976,US-LA,Monroe,tx,32.20,-92.07,100,,,,3,us-fcc-lms,2026-12-28
-us-73jgb,,,,101900,WLMG,34376,US-LA,New Orleans,tx,29.91,-90.04,100,,,,3,us-fcc-lms,2026-12-28
+us-73jgb,,,,101900,WLMG,34376,US-LA,New Orleans,tx,29.92,-90.02,100,,,,3,us-fcc-lms,2026-12-28
 us-xdpwc,,,,102100,KYBG,66791,US-LA,Basile,tx,30.09,-92.38,100,,,,3,us-fcc-lms,2026-12-28
 us-ry05c,,,,102100,K271DG,147048,US-LA,Baton Rouge,tx,30.38,-91.05,0.25,,,,3,us-fcc-lms,2026-12-28
 us-1sm4q,,,,102100,KDKS-FM,16436,US-LA,Blanchard,tx,32.60,-93.90,20,,,,3,us-fcc-lms,2026-12-28
-us-028fp,,,,102300,KBCE,67947,US-LA,Boyce,tx,31.37,-92.61,21,,,,3,us-fcc-lms,2026-12-28
+us-028fp,,,,102300,KBCE,67947,US-LA,Boyce,tx,31.37,-92.64,21,,,,3,us-fcc-lms,2026-12-28
 us-xvxq0,,,,102300,WHIV-LP,193392,US-LA,New Orleans,tx,29.96,-90.09,0.036,,,,3,us-fcc-lms,2026-12-28
 us-ksxeh,,,,102300,KWXM,190441,US-LA,Simsboro,tx,32.66,-92.95,3,,,,3,us-fcc-lms,2026-12-28
 us-g9p8b,,,,102300,K272EI,145322,US-LA,Sulphur,tx,30.22,-93.46,0.205,,,,3,us-fcc-lms,2026-12-28
-us-334ts,,,,102500,WFMF,4053,US-LA,Baton Rouge,tx,30.33,-91.28,100,,,,3,us-fcc-lms,2026-12-28
 us-k15xb,,,,102500,KLPM-LP,194197,US-LA,Lake Providence,tx,32.80,-91.17,0.1,,,,3,us-fcc-lms,2026-12-28
 us-q2ax6,,,,102500,KCXB-LP,195068,US-LA,West Monroe,tx,32.46,-92.16,0.1,,,,3,us-fcc-lms,2026-12-28
+us-334ts,1319,A0,,102500,WFMF,4053,US-LA,Baton Rouge,tx,30.33,-91.28,100,,,,3,us-fcc-lms,2026-12-29
 us-z8xaw,,,,102700,K274CW,143207,US-LA,Franklinton,tx,30.74,-90.20,0.04,,,,3,us-fcc-lms,2026-12-28
 us-z96x9,,,,102700,K274DE,202316,US-LA,Golden Meadow,tx,29.55,-90.35,0.25,,,,3,us-fcc-lms,2026-12-28
 us-hsvyz,,,,102700,KJNA-FM,37785,US-LA,Jena,tx,31.70,-92.10,6,,,,3,us-fcc-lms,2026-12-28
 us-8xqm5,,,,102900,KMEZ,12157,US-LA,Belle Chasse,tx,29.95,-89.95,4.7,,,,3,us-fcc-lms,2026-12-28
-us-ft77f,,,,102900,KAJN-FM,56098,US-LA,Crowley,tx,30.32,-92.29,16,,,,3,us-fcc-lms,2026-12-28
+us-ft77f,,,,102900,KAJN-FM,56098,US-LA,Crowley,tx,30.04,-92.37,100,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,102900,K275AL,150758,US-LA,Denham Springs,tx,30.46,-90.95,0.038,,,,3,us-fcc-lms,2026-12-28
 us-zpx5t,,,,102900,KVMA-FM,53030,US-LA,Shreveport,tx,32.49,-93.77,42,,,,3,us-fcc-lms,2026-12-28
 us-6st4k,,,,103100,KWLA,191486,US-LA,Anacoco,tx,31.34,-93.43,25,,,,3,us-fcc-lms,2026-12-28
 us-9pfyr,,,,103100,KXRR,67283,US-LA,Columbia,tx,32.20,-92.16,25,,,,3,us-fcc-lms,2026-12-28
 us-1s8pz,,,,103300,WRQQ,61271,US-LA,Hammond,tx,30.40,-90.85,100,,,,3,us-fcc-lms,2026-12-28
 us-0ckbg,,,,103300,K277DQ,202286,US-LA,Lafayette,tx,30.22,-92.06,0.25,,,,3,us-fcc-lms,2026-12-28
-us-xrpvv,,,,103300,KBIU,17019,US-LA,Lake Charles,tx,30.17,-93.45,50,,,,3,us-fcc-lms,2026-12-28
+us-xrpvv,,,,103300,KBIU,17019,US-LA,Lake Charles,tx,30.24,-93.34,50,,,,3,us-fcc-lms,2026-12-28
 us-egjx6,,,,103300,K277DO,202287,US-LA,Shreveport,tx,32.45,-93.87,0.25,,,,3,us-fcc-lms,2026-12-28
-us-bmzm2,,,,103500,KLAA-FM,8166,US-LA,Tioga,tx,31.47,-92.37,50,,,,3,us-fcc-lms,2026-12-28
+us-bmzm2,,,,103500,KLAA-FM,8166,US-LA,Tioga,tx,31.43,-92.41,50,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,103700,K279AL,150752,US-LA,Baton Rouge,tx,30.43,-91.08,0.019,,,,3,us-fcc-lms,2026-12-28
 us-na458,,,,103700,KLWB-FM,183335,US-LA,Carencro,tx,30.34,-91.96,10,,,,3,us-fcc-lms,2026-12-28
-us-pzh6a,,,,103700,KBTT,9221,US-LA,Haughton,tx,32.53,-93.50,6,,,,3,us-fcc-lms,2026-12-28
+us-pzh6a,,,,103700,KBTT,9221,US-LA,Haughton,tx,32.55,-93.58,6,,,,3,us-fcc-lms,2026-12-28
 us-0eg98,,,,103700,WFFX,54611,US-LA,Marrero,tx,29.98,-89.95,12,,,,3,us-fcc-lms,2026-12-28
-us-5vc0w,,,,104100,KVDU,34528,US-LA,Gonzales,tx,30.37,-91.10,17.5,,,,3,us-fcc-lms,2026-12-28
 us-kaxg1,,,,104100,KQFA-LP,194805,US-LA,Lafayette,tx,30.23,-92.02,0.05,,,,3,us-fcc-lms,2026-12-28
-us-zye5d,,,,104100,KJLO-FM,48632,US-LA,Monroe,tx,32.66,-92.09,6.8,,,,3,us-fcc-lms,2026-12-28
+us-zye5d,,,,104100,KJLO-FM,48632,US-LA,Monroe,tx,32.66,-92.09,100,,,,3,us-fcc-lms,2026-12-28
 us-pqz77,,,,104100,KLCJ,183334,US-LA,Oak Grove,tx,30.00,-93.08,6,,,,3,us-fcc-lms,2026-12-28
 us-q78je,,,,104100,KQXP-LP,787923,US-LA,Rayne,tx,30.26,-92.16,0.023,,,,3,us-fcc-lms,2026-12-28
 us-bm7dn,,,,104100,KLXN,198723,US-LA,Rosepine,tx,31.00,-93.28,2.7,,,,3,us-fcc-lms,2026-12-28
 us-qw9n5,,,,104100,K281CY,201623,US-LA,Vivian,tx,32.90,-93.98,0.25,,,,3,us-fcc-lms,2026-12-28
-us-abtqd,,,,104300,KEZP,51078,US-LA,Bunkie,tx,31.05,-92.14,19.2,,,,3,us-fcc-lms,2026-12-28
+us-5vc0w,17D6,A0,,104100,KVDU,34528,US-LA,Gonzales,tx,30.37,-91.10,17.5,,,,3,us-fcc-lms,2026-12-29
+us-abtqd,,,,104300,KEZP,51078,US-LA,Bunkie,tx,31.09,-92.36,19.2,,,,3,us-fcc-lms,2026-12-28
 us-snrx9,,,,104300,WGON-LP,124637,US-LA,Slidell,tx,30.28,-89.76,0.082,,,,3,us-fcc-lms,2026-12-28
 us-wxek4,,,,104500,KWMZ-FM,89100,US-LA,Empire,tx,29.56,-89.83,11.5,,,,3,us-fcc-lms,2026-12-28
-us-865vs,,,,104500,KBEF,82842,US-LA,Gibsland,tx,32.54,-93.09,6,,,,3,us-fcc-lms,2026-12-28
+us-865vs,,,,104500,KBEF,82842,US-LA,Gibsland,tx,32.53,-93.19,6,,,,3,us-fcc-lms,2026-12-28
 us-7498e,,,,104500,WNXX,52882,US-LA,Jackson,tx,30.75,-91.13,3,,,,3,us-fcc-lms,2026-12-28
 us-7xr82,,,,104500,K284DE,151590,US-LA,Monroe,tx,32.49,-92.19,0.25,,,,3,us-fcc-lms,2026-12-28
 us-brkm7,,,,104500,KLSM,60001,US-LA,Tallulah,tx,32.37,-91.13,25,,,,3,us-fcc-lms,2026-12-28
-us-tktfr,,,,104700,WJSH,19616,US-LA,Folsom,tx,30.71,-90.26,6,,,,3,us-fcc-lms,2026-12-28
+us-tktfr,,,,104700,WJSH,19616,US-LA,Folsom,tx,30.67,-90.08,6,,,,3,us-fcc-lms,2026-12-28
 us-tq77t,,,,104700,K284CU,201229,US-LA,Houma,tx,29.73,-90.73,0.25,,,,3,us-fcc-lms,2026-12-28
 us-ns0ja,,,,104700,KHMD,17811,US-LA,Mansfield,tx,31.96,-93.90,25,,,,3,us-fcc-lms,2026-12-28
 us-w1n3v,,,,104700,KWTG,70355,US-LA,Vidalia,tx,31.58,-91.39,3,,,,3,us-fcc-lms,2026-12-28
-us-gx50s,,,,104700,KNEK-FM,16370,US-LA,Washington,tx,30.45,-92.16,25,,,,3,us-fcc-lms,2026-12-28
+us-gx50s,,,,104700,KNEK-FM,16370,US-LA,Washington,tx,30.42,-92.11,25,,,,3,us-fcc-lms,2026-12-28
 us-wb664,,,,104900,K285HF,202252,US-LA,Alexandria,tx,31.31,-92.40,0.25,,,,3,us-fcc-lms,2026-12-28
-us-4cxbk,,,,104900,KNXX,36160,US-LA,Donaldsonville,tx,30.10,-91.00,3.8,,,,3,us-fcc-lms,2026-12-28
-us-37ce8,,,,104900,KTOC-FM,15064,US-LA,Jonesboro,tx,32.11,-92.85,25,,,,3,us-fcc-lms,2026-12-28
+us-4cxbk,,,,104900,KNXX,36160,US-LA,Donaldsonville,tx,30.10,-91.02,3.8,,,,3,us-fcc-lms,2026-12-28
+us-37ce8,,,,104900,KTOC-FM,15064,US-LA,Jonesboro,tx,32.22,-92.72,25,,,,3,us-fcc-lms,2026-12-28
 us-w1zvs,,,,104900,K285FF,150611,US-LA,Metairie,tx,29.92,-90.02,0.25,,,,3,us-fcc-lms,2026-12-28
 us-m8rem,,,,104900,KZWA,3422,US-LA,Moss Bluff,tx,30.45,-93.14,25,,,,3,us-fcc-lms,2026-12-28
 us-1cvzp,,,,104900,K290CW,154447,US-LA,Shreveport,tx,32.53,-93.78,0.25,,,,3,us-fcc-lms,2026-12-28
 us-f86r7,,,,105100,KFTE,276,US-LA,Abbeville,tx,30.01,-92.12,25,,,,3,us-fcc-lms,2026-12-28
 us-na7sb,,,,105100,K286CS,200834,US-LA,Baton Rouge,tx,30.46,-91.22,0.25,,,,3,us-fcc-lms,2026-12-28
-us-cngm2,,,,105100,KZKR,82888,US-LA,Jonesville,tx,31.59,-91.76,0.9,,,,3,us-fcc-lms,2026-12-28
-us-20re2,,,,105300,WWL-FM,52435,US-LA,Kenner,tx,29.98,-89.95,8.2,,,,3,us-fcc-lms,2026-12-28
-us-qkgn2,,,,105300,KLIP,10865,US-LA,Monroe,tx,32.66,-91.99,13,,,,3,us-fcc-lms,2026-12-28
-us-8p6sy,,,,105300,KSLO-FM,164163,US-LA,Simmesport,tx,30.89,-91.78,3,,,,3,us-fcc-lms,2026-12-28
+us-cngm2,,,,105100,KZKR,82888,US-LA,Jonesville,tx,31.67,-91.69,0.9,,,,3,us-fcc-lms,2026-12-28
+us-20re2,,,,105300,WWL-FM,52435,US-LA,Kenner,tx,29.98,-89.95,96,,,,3,us-fcc-lms,2026-12-28
+us-qkgn2,,,,105300,KLIP,10865,US-LA,Monroe,tx,32.55,-92.14,50,,,,3,us-fcc-lms,2026-12-28
+us-8p6sy,,,,105300,KSLO-FM,164163,US-LA,Simmesport,tx,30.90,-91.94,3,,,,3,us-fcc-lms,2026-12-28
 us-xc8tr,,,,105300,KNCB-FM,49155,US-LA,Vivian,tx,32.93,-93.91,3.2,,,,3,us-fcc-lms,2026-12-28
 us-xyt3q,,,,105500,KDDK,22310,US-LA,Addis,tx,30.32,-91.28,6,,,,3,us-fcc-lms,2026-12-28
-us-nj1j6,,,,105500,KBKK,86913,US-LA,Ball,tx,31.47,-92.41,6,,,,3,us-fcc-lms,2026-12-28
-us-fbbqj,,,,105500,KEUN-FM,67747,US-LA,Eunice,tx,30.47,-92.41,3,,,,3,us-fcc-lms,2026-12-28
+us-nj1j6,,,,105500,KBKK,86913,US-LA,Ball,tx,31.43,-92.41,6,,,,3,us-fcc-lms,2026-12-28
+us-fbbqj,,,,105500,KEUN-FM,67747,US-LA,Eunice,tx,30.44,-92.45,1,,,,3,us-fcc-lms,2026-12-28
 us-k534n,,,,105500,KIMW,191575,US-LA,Heflin,tx,32.52,-93.30,6,,,,3,us-fcc-lms,2026-12-28
 us-27r8p,,,,105500,KEBL-LP,192483,US-LA,Sulphur,tx,30.22,-93.39,0.1,,,,3,us-fcc-lms,2026-12-28
 us-dve81,,,,105700,K289CG,142407,US-LA,Houma,tx,32.53,-92.10,0.25,,,,3,us-fcc-lms,2026-12-28
-us-46pae,,,,105700,KVVP,62277,US-LA,Leesville,tx,30.99,-93.22,13.5,,,,3,us-fcc-lms,2026-12-28
+us-46pae,,,,105700,KVVP,62277,US-LA,Leesville,tx,31.01,-93.28,13.5,,,,3,us-fcc-lms,2026-12-28
 us-b2sm9,,,,105700,KNIO-LP,778200,US-LA,New Iberia,tx,29.99,-91.82,0.1,,,,3,us-fcc-lms,2026-12-28
 us-c5t22,,,,105700,K289AM,152263,US-LA,Timberlane,tx,29.92,-90.02,0.25,,,,3,us-fcc-lms,2026-12-28
 us-mp72z,,,,105900,WPYR-LP,194439,US-LA,Baton Rouge,tx,30.42,-91.00,0.1,,,,3,us-fcc-lms,2026-12-28
-us-h335b,,,,105900,KBZE,40580,US-LA,Berwick,tx,29.67,-91.21,4,,,,3,us-fcc-lms,2026-12-28
+us-h335b,,,,105900,KBZE,40580,US-LA,Berwick,tx,29.76,-91.17,4,,,,3,us-fcc-lms,2026-12-28
 us-zjr54,,,,105900,K290AL,141286,US-LA,Minden,tx,32.67,-93.25,0.25,,,,3,us-fcc-lms,2026-12-28
 us-fhfb4,,,,105900,KFXZ-FM,9416,US-LA,Opelousas,tx,30.47,-92.08,3.8,,,,3,us-fcc-lms,2026-12-28
 us-0ppgf,,,,106100,WSUB-LP,124366,US-LA,Baton Rouge,tx,30.44,-91.16,0.071,,,,3,us-fcc-lms,2026-12-28
 us-b9ypj,,,,106100,KMJZ,50405,US-LA,Monroe,tx,32.66,-92.09,100,,,,3,us-fcc-lms,2026-12-28
 us-e8pnt,,,,106300,K292GE,141721,US-LA,Bunkie,tx,31.16,-92.09,0.045,,,,3,us-fcc-lms,2026-12-28
 us-3q59a,,,,106300,KWRJ-LP,193372,US-LA,Elton,tx,30.52,-92.72,0.095,,,,3,us-fcc-lms,2026-12-28
-us-n9qh0,,,,106300,KYMK-FM,11605,US-LA,Maurice,tx,30.07,-92.20,2.1,,,,3,us-fcc-lms,2026-12-28
+us-n9qh0,,,,106300,KYMK-FM,11605,US-LA,Maurice,tx,30.16,-92.11,2.1,,,,3,us-fcc-lms,2026-12-28
 us-75bxb,,,,106300,KBLK-LP,124735,US-LA,Shreveport,tx,32.44,-93.80,0.053,,,,3,us-fcc-lms,2026-12-28
-us-mxa11,,,,106300,KLXH,35989,US-LA,Thibodaux,tx,29.63,-90.75,25,,,,3,us-fcc-lms,2026-12-28
-us-p4qka,,,,106500,KLNQ,88686,US-LA,Atlanta,tx,31.82,-92.73,25,,,,3,us-fcc-lms,2026-12-28
-us-ng6dg,,,,106500,KQXL-FM,11607,US-LA,New Roads,tx,30.62,-91.16,4,,,,3,us-fcc-lms,2026-12-28
+us-mxa11,,,,106300,KLXH,35989,US-LA,Thibodaux,tx,29.65,-90.69,25,,,,3,us-fcc-lms,2026-12-28
+us-p4qka,,,,106500,KLNQ,88686,US-LA,Atlanta,tx,31.81,-92.81,25,,,,3,us-fcc-lms,2026-12-28
+us-ng6dg,,,,106500,KQXL-FM,11607,US-LA,New Roads,tx,30.62,-91.16,50,,,,3,us-fcc-lms,2026-12-28
 us-ccpdk,,,,106700,KYXA,49880,US-LA,Homer,tx,32.74,-93.38,50,,,,3,us-fcc-lms,2026-12-28
 us-psqz8,,,,106700,KIEZ-LP,196969,US-LA,Monroe,tx,32.52,-92.10,0.1,,,,3,us-fcc-lms,2026-12-28
 us-rnse5,,,,106700,KUMX,57668,US-LA,North Fort Polk,tx,31.05,-93.28,6,,,,3,us-fcc-lms,2026-12-28
@@ -320,19 +320,19 @@ us-wb6se,,,,106700,KWLL-FM,7054,US-LA,Rayne,tx,30.32,-92.38,1.5,,,,3,us-fcc-lms,
 us-qey9s,,,,106900,KEDG,86925,US-LA,Alexandria,tx,31.31,-92.40,6,,,,3,us-fcc-lms,2026-12-28
 us-nth2j,,,,106900,KBRS,190402,US-LA,Belle Rose,tx,30.13,-91.22,6,,,,3,us-fcc-lms,2026-12-28
 us-4k7n4,,,,106900,KHPP-LP,196166,US-LA,Sterlington,tx,32.64,-92.00,0.068,,,,3,us-fcc-lms,2026-12-28
-us-2cfrn,,,,107100,KFNV-FM,67289,US-LA,Ferriday,tx,31.67,-91.43,18.5,,,,3,us-fcc-lms,2026-12-28
+us-2cfrn,,,,107100,KFNV-FM,67289,US-LA,Ferriday,tx,31.60,-91.54,18.5,,,,3,us-fcc-lms,2026-12-28
 us-gw6tc,,,,107100,K296HM,202701,US-LA,Gretna,tx,29.95,-90.07,0.175,,,,3,us-fcc-lms,2026-12-28
-us-20a3n,,,,107100,WHMD,680,US-LA,Hammond,tx,30.51,-90.51,6,,,,3,us-fcc-lms,2026-12-28
+us-20a3n,,,,107100,WHMD,680,US-LA,Hammond,tx,30.43,-90.28,6,,,,3,us-fcc-lms,2026-12-28
 us-gphb7,,,,107100,KWLV,73236,US-LA,Many,tx,31.61,-93.40,25,,,,3,us-fcc-lms,2026-12-28
-us-tc49c,,,,107100,KOGM,33220,US-LA,Opelousas,tx,30.34,-91.96,2.7,,,,3,us-fcc-lms,2026-12-28
+us-tc49c,,,,107100,KOGM,33220,US-LA,Opelousas,tx,30.34,-91.96,0.99,,,,3,us-fcc-lms,2026-12-28
 us-tt4tx,,,,107300,WBRP,4490,US-LA,Baker,tx,30.47,-91.06,4.27,,,,3,us-fcc-lms,2026-12-28
 us-g6cyv,,,,107300,K297CD,200910,US-LA,Ville Platte,tx,30.69,-92.31,0.25,,,,3,us-fcc-lms,2026-12-28
-us-k50fw,,,,107500,KNOL,25520,US-LA,Jean Lafitte,tx,29.81,-89.76,15,,,,3,us-fcc-lms,2026-12-28
+us-k50fw,,,,107500,KNOL,25520,US-LA,Jean Lafitte,tx,29.95,-89.95,15,,,,3,us-fcc-lms,2026-12-28
 us-75ny6,,,,107500,KJMH,22962,US-LA,Lake Arthur,tx,30.20,-92.95,50,,,,3,us-fcc-lms,2026-12-28
 us-z80p8,,,,107500,K298CQ,200899,US-LA,New Iberia,tx,30.02,-91.84,0.25,,,,3,us-fcc-lms,2026-12-28
 us-6bqmr,,,,107500,KXKZ,58273,US-LA,Ruston,tx,32.44,-92.71,100,,,,3,us-fcc-lms,2026-12-28
 us-egshw,,,,107900,KIVD-LP,195812,US-LA,Bossier City,tx,32.51,-93.70,0.1,,,,3,us-fcc-lms,2026-12-28
-us-sbhh8,,,,107900,KHXT,54650,US-LA,Erath,tx,29.83,-91.66,97,,,,3,us-fcc-lms,2026-12-28
+us-sbhh8,,,,107900,KHXT,54650,US-LA,Erath,tx,30.20,-91.78,97,,,,3,us-fcc-lms,2026-12-28
 us-7a2ha,,,,107900,WZEN-LP,123633,US-LA,Hammond,tx,30.50,-90.46,0.036,,,,3,us-fcc-lms,2026-12-28
 us-507gh,,,,107900,WGUP-LP,193455,US-LA,Laplace,tx,30.08,-90.51,0.088,,,,3,us-fcc-lms,2026-12-28
 us-age0t,,,,107900,W300DP,201414,US-LA,New Orleans,tx,29.95,-90.07,0.09,,,,3,us-fcc-lms,2026-12-28

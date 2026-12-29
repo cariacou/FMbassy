@@ -50,6 +50,7 @@ def db():
             CREATE TABLE IF NOT EXISTS original(url TEXT PRIMARY KEY, hash TEXT, file TEXT, exact INT, why TEXT, fetched TEXT);
             CREATE TABLE IF NOT EXISTS larger(url TEXT PRIMARY KEY, bigger TEXT);
             CREATE TABLE IF NOT EXISTS page(url TEXT PRIMARY KEY, status INT, final TEXT, facts TEXT, fetched TEXT);
+            CREATE TABLE IF NOT EXISTS doubt(hash TEXT PRIMARY KEY, kinds TEXT);
             CREATE TABLE IF NOT EXISTS dns(name TEXT PRIMARY KEY, hosts TEXT, fetched TEXT);""")
     return _db
 

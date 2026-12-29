@@ -70,6 +70,8 @@ def leads(cc):
         x = out.setdefault(key, {"url": url.split("#")[0], "told": told, "names": []})
         if x["url"] != url.split("#")[0] and (kept(x["url"]) or {}).get("status") != 200 and (kept(url.split("#")[0]) or {}).get("status") == 200:
             x["url"] = url.split("#")[0]  # another spelling of the address answered already
+        if x["told"] == "guess":
+            x["told"] = told  # a list that names it says more than a guess
         if name and name not in x["names"]:
             x["names"].append(name)
     mine = os.path.join(CACHE, f"leads-{cc}.txt")
@@ -102,7 +104,7 @@ def barred(url):
     global _barred
     if _barred is None:
         _barred = {net.host_of(r["address"]) for r in db.blocked().values() if r["status"] in ("forbidden", "refuses-programs", "asked", "removed")}
-    return net.polite.closed(url) or net.host_of(url) in _barred
+    return db.closed(url) or net.host_of(url) in _barred or net.host_of(url).removeprefix("www.") in {r["host"] for r in db.table("lost_hosts")}
 
 
 _barred = None
@@ -201,6 +203,11 @@ def fetch(cc, part=None):
         mine, of = map(int, part.split("/"))
         groups = {d: u for d, u in groups.items() if int(hashlib.sha1(d.encode()).hexdigest(), 16) % of == mine - 1}
     print(cc, sum(map(len, groups.values())), "pages of", len(groups), "sites to ask;", left, "addresses in the lists are no station still wanted", flush=True)
+    ask_all(cc, groups)
+
+
+def ask_all(cc, groups):
+    """[groups]: domain -> its addresses, asked one after the other; twelve domains at a time. A page that once answered stays when the site does not answer now."""
     count = collections.Counter()
 
     def one(urls, job):
@@ -214,8 +221,9 @@ def fetch(cc, part=None):
             r = {"url": url, "final": a.url or url, "status": a.status, "why": a.why, "seen": DAY, "rule": "own name and *"}
             if a.status == 200:
                 r.update(digest(text_of(a), a.url or url))
-            with gzip.open(page_file(url), "wt", encoding="utf-8") as f:
-                json.dump(r, f, ensure_ascii=False)
+            if a.status == 200 or (kept(url) or {}).get("status") != 200:
+                with gzip.open(page_file(url), "wt", encoding="utf-8") as f:
+                    json.dump(r, f, ensure_ascii=False)
             count[a.status if a.status > 0 else a.why] += 1
     os.makedirs(os.path.join(CACHE, "pages"), exist_ok=True)
     todo, busy, begun = sorted(groups.values(), key=len), [], 0
@@ -451,7 +459,7 @@ def spelled(name):
     return out - {""}
 
 
-TAKEN = re.compile(r"(?i)casino|situs (online|resmi|slot)|link alternatif|strawberry farm|liability insurance|has moved!|decisiones diarias|informasi berita harian|melodi kehidupan|dispon[ií]vel para aquisi|checking your browser|captcha|just a moment|\btogel\b|\btoto\b|totomenang|\bslots?\b|\bpoker\b|bookmaker|sportsbook|apuestas|paris sportif|sportwetten|\bbetting\b|popular online games|"
+TAKEN = re.compile(r"(?i)casino|เย็ด|โป๊|สล็อต|บาคาร่า|官网|官方网站|situs (online|resmi|slot)|link alternatif|strawberry farm|liability insurance|has moved!|decisiones diarias|informasi berita harian|melodi kehidupan|dispon[ií]vel para aquisi|checking your browser|captcha|just a moment|\btogel\b|\btoto\b|totomenang|\bslots?\b|\bpoker\b|bookmaker|sportsbook|apuestas|paris sportif|sportwetten|\bbetting\b|popular online games|"
                    r"\bescort|porn|viagra|payday loan|domainmarket|4l.com|expireddomains|domain (owner|is )?for|account suspended|suspendedpage|cuenta suspendida|conta suspensa|namebright|domain name [a-z0-9]+.com|spaceship.com|bluehost[.]com|^index of /|welcome to nginx|"
                    r"(is|est|esta|está) (for sale|a vendre|à vendre|a venda|à venda|en venta)|domaine? .{0,20}(a vendre|à vendre|zu verkaufen|te koop)|na sprzeda[zż]|buy this domain|domain welcome page")
 
@@ -676,11 +684,14 @@ def second_look(cc, every, found, unsure):
     """Adds to [found] what tools/website_leads.py can prove for the stations still without a page, and writes listed-<cc>.json."""
     with open(os.path.join(db.REPO, "data", "_tables", "website_decisions.txt"), encoding="utf-8") as f:
         no = {line.split()[0] for line in f if line.split()[1:2] == ["no"]}
-    done, used, pages, refusing = {h["station"] for h in found} | no, {h["url"] for h in found}, {}, set()
-    answers = set()
+    done, pages, refusing = {h["station"] for h in found} | no, {}, set()
+    used = {h["url"] for h in found if h["level"] < 4}  # a page a person gave to one station can be its sister's as well
+    answers, closed = set(), set()
     for x in leads(cc).values():
         p = kept(x["url"])
-        if p and (p["status"] in (403, 401, 429) or p["status"] == -1 and p["why"] in ("robots.txt", "refused before")):
+        if db.closed(x["url"]):
+            closed.add(net.host_of(x["url"]).removeprefix("www."))
+        elif p and (p["status"] in (403, 401, 429) or p["status"] == -1 and p["why"] in ("robots.txt", "refused before")):
             refusing.add(net.host_of(x["url"]).removeprefix("www."))
         elif p and p["status"] == 200:
             answers.add(net.host_of(x["url"]).removeprefix("www."))
@@ -730,7 +741,7 @@ def second_look(cc, every, found, unsure):
                 unsure.append(dict(why="several pages by name", stations=[i], khz=0, site="", url=" ".join(sorted({p["final"] for p, _ in them}))[:400], title=them[0][0]["title"]))
             else:
                 take(i, *them[0])
-    save_listed(cc, refusing - answers, done)
+    save_listed(cc, refusing - answers | closed, done)
 
 
 def network_page(p, s):
@@ -748,7 +759,9 @@ def save_listed(cc, refusing, done):
     rows = [r for r in website_leads.listed(cc, lambda url: net.host_of(url).removeprefix("www.") in refusing | {"kbs.co.kr"}, one_form, extra) if r["station"] not in done]
     def opened(url):
         bare = re.sub(r"^https?://(www\.)?", "", url)
-        return any((kept(h + w + bare + e) or {}).get("status") == 200 for h in ("http://", "https://") for w in ("", "www.") for e in ("", "/"))
+        return not db.closed(url) and any((kept(h + w + bare + e) or {}).get("status") == 200 for h in ("http://", "https://") for w in ("", "www.") for e in ("", "/"))
+    lost = {r["host"] for r in db.table("lost_hosts")}
+    rows = [r for r in rows if net.host_of(r["website"]).removeprefix("www.") not in lost]
     rows = [r for r in rows if not opened(r["website"].rstrip("/"))]  # it answered under another spelling: no refusal
     with open(os.path.join(CACHE, f"listed-{cc}.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(rows, f, ensure_ascii=False, indent=1)
@@ -821,7 +834,7 @@ def judge_cjk(cc):
     print(cc, dict(count), "| found", len(found), "unsure", len(unsure))
 
 
-DAY = "2026-12-28"
+DAY = "2026-12-29"
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")

@@ -1,4 +1,187 @@
 table,station,key,field,src,url,conf,seen
+dab,at-0a9c9,AA54 E0 A303,label,onair-channels,,1,2026-12-29
+dab,at-0a9c9,AA54 E0 A303,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/A9EABFA028590375C1258DE200244526_2026-0.171.496-2-A.pdf,3,2026-12-29
+dab,at-0a9c9,AA54 E0 A305,label,onair-channels,,1,2026-12-29
+dab,at-0a9c9,AA54 E0 A305,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/DD914C238342280DC1258D81002F6EC7_2025-1.022.421-2-A.pdf,3,2026-12-29
+dab,at-0exgw,AD57 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-0exgw,AD57 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,3,2026-12-29
+dab,at-0g5vw,AD75 E0 A302,label,onair-channels,,1,2026-12-29
+dab,at-0g5vw,AD75 E0 A302,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/61C8558B03270766C1258D94002B0969_2025-1.022.513-3-A.pdf,3,2026-12-29
+dab,at-0n4kk,AD2A E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-0n4kk,AD2A E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,2,2026-12-29
+dab,at-0r8q3,AC60 E0,label,onair-channels,,1,2026-12-29
+dab,at-0r8q3,AC60 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-1009p,A840 E0 A303,label,onair-channels,,1,2026-12-29
+dab,at-1009p,A840 E0 A303,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/A9EABFA028590375C1258DE200244526_2026-0.171.496-2-A.pdf,3,2026-12-29
+dab,at-2dnn4,AD58 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-2dnn4,AD58 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,3,2026-12-29
+dab,at-36j8h,AD28 E0,label,onair-channels,,1,2026-12-29
+dab,at-36j8h,AD28 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-3snkr,AD55 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-3snkr,AD55 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,3,2026-12-29
+dab,at-461cj,AD68 E0,label,onair-channels,,1,2026-12-29
+dab,at-461cj,AD68 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,2,2026-12-29
+dab,at-46vt5,AC47 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-46vt5,AC47 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,3,2026-12-29
+dab,at-48zdn,AD77 E0 A302,label,onair-channels,,1,2026-12-29
+dab,at-48zdn,AD77 E0 A302,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/61C8558B03270766C1258D94002B0969_2025-1.022.513-3-A.pdf,3,2026-12-29
+dab,at-48zdn,AD83 E0 A303,label,onair-channels,,1,2026-12-29
+dab,at-48zdn,AD83 E0 A303,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/A9EABFA028590375C1258DE200244526_2026-0.171.496-2-A.pdf,3,2026-12-29
+dab,at-48zdn,ADA2 E0 A305,label,onair-channels,,1,2026-12-29
+dab,at-48zdn,ADA2 E0 A305,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/DD914C238342280DC1258D81002F6EC7_2025-1.022.421-2-A.pdf,3,2026-12-29
+dab,at-48zdn,ADB4 E0 A306,label,onair-channels,,1,2026-12-29
+dab,at-48zdn,ADB4 E0 A306,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/61305D5C13998B6AC1258D81002DD37A_2025-1.022.388-2-A.pdf,3,2026-12-29
+dab,at-4j4hr,AD92 E0 A304,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/002CCA6B75070D07C1258D80004A823B_2025-1.022.494-2-A.pdf,3,2026-12-29
+dab,at-4x9es,AD25 E0,label,onair-channels,,1,2026-12-29
+dab,at-4x9es,AD25 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-5sv4c,ADB3 E0 A306,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/61305D5C13998B6AC1258D81002DD37A_2025-1.022.388-2-A.pdf,3,2026-12-29
+dab,at-6yn47,AD24 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-6yn47,AD24 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,2,2026-12-29
+dab,at-6ypnt,AC61 E0,label,onair-channels,,1,2026-12-29
+dab,at-6ypnt,AC61 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-760ck,A3E0 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-760ck,A3E0 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,1,2026-12-29
+dab,at-78f5n,AD65 E0,label,onair-channels,,1,2026-12-29
+dab,at-78f5n,AD65 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-7cxka,AB40 E0 A306,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/61305D5C13998B6AC1258D81002DD37A_2025-1.022.388-2-A.pdf,3,2026-12-29
+dab,at-937db,AD72 E0 A302,label,onair-channels,,1,2026-12-29
+dab,at-937db,AD72 E0 A302,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/61C8558B03270766C1258D94002B0969_2025-1.022.513-3-A.pdf,3,2026-12-29
+dab,at-93jee,AD2B E0,label,onair-channels,,1,2026-12-29
+dab,at-93jee,AD2B E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-9hfsr,AD69 E0,label,onair-channels,,1,2026-12-29
+dab,at-9hfsr,AD69 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-9j46h,AD3F E0,label,onair-channels,,1,2026-12-29
+dab,at-9j46h,AD3F E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-9qejv,AD59 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-9qejv,AD59 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,3,2026-12-29
+dab,at-a0f78,AD53 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-a0f78,AD53 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,3,2026-12-29
+dab,at-ap6p6,AC51 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-ap6p6,AC51 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,3,2026-12-29
+dab,at-awkbv,AD54 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-awkbv,AD54 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,2,2026-12-29
+dab,at-b69ac,AD5A E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-b69ac,AD5A E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,3,2026-12-29
+dab,at-bsyzq,ADCF E0,label,onair-channels,,1,2026-12-29
+dab,at-bsyzq,ADCF E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-bsyzq,ADD0 E0,label,onair-channels,,1,2026-12-29
+dab,at-bsyzq,ADD0 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-bsyzq,ADD1 E0,label,onair-channels,,1,2026-12-29
+dab,at-bsyzq,ADD1 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-bsyzq,ADD2 E0,label,onair-channels,,1,2026-12-29
+dab,at-bsyzq,ADD2 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-bsyzq,ADD3 E0,label,onair-channels,,1,2026-12-29
+dab,at-bsyzq,ADD3 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-c6f19,ADCA E0,label,onair-channels,,1,2026-12-29
+dab,at-c6f19,ADCA E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-c6f19,ADCB E0,label,onair-channels,,1,2026-12-29
+dab,at-c6f19,ADCB E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-c6f19,ADCC E0,label,onair-channels,,1,2026-12-29
+dab,at-c6f19,ADCC E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-c6f19,ADCD E0,label,onair-channels,,1,2026-12-29
+dab,at-c6f19,ADCD E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-c6f19,ADCE E0,label,onair-channels,,1,2026-12-29
+dab,at-c6f19,ADCE E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-ce5zw,AC41 E0,label,onair-channels,,1,2026-12-29
+dab,at-ce5zw,AC41 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-ctq43,A3DD E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-ctq43,A3DD E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,3,2026-12-29
+dab,at-cwymx,ADB2 E0 A306,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/61305D5C13998B6AC1258D81002DD37A_2025-1.022.388-2-A.pdf,3,2026-12-29
+dab,at-cyt1g,AD3B E0,label,onair-channels,,1,2026-12-29
+dab,at-cyt1g,AD3B E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-dqn0p,A943 E0 A304,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/002CCA6B75070D07C1258D80004A823B_2025-1.022.494-2-A.pdf,3,2026-12-29
+dab,at-e2s3k,ADC0 E0,label,onair-channels,,1,2026-12-29
+dab,at-e2s3k,ADC0 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-e2s3k,ADC1 E0,label,onair-channels,,1,2026-12-29
+dab,at-e2s3k,ADC1 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-e2s3k,ADC2 E0,label,onair-channels,,1,2026-12-29
+dab,at-e2s3k,ADC2 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-e2s3k,ADC3 E0,label,onair-channels,,1,2026-12-29
+dab,at-e2s3k,ADC3 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-e2s3k,ADC4 E0,label,onair-channels,,1,2026-12-29
+dab,at-e2s3k,ADC4 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-fbhmj,A203 E0 A302,label,onair-channels,,1,2026-12-29
+dab,at-fbhmj,A203 E0 A302,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/61C8558B03270766C1258D94002B0969_2025-1.022.513-3-A.pdf,3,2026-12-29
+dab,at-fbhmj,A203 E0 A303,label,onair-channels,,1,2026-12-29
+dab,at-fbhmj,A203 E0 A303,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/A9EABFA028590375C1258DE200244526_2026-0.171.496-2-A.pdf,3,2026-12-29
+dab,at-fbhmj,A203 E0 A304,label,onair-channels,,1,2026-12-29
+dab,at-fbhmj,A203 E0 A304,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/002CCA6B75070D07C1258D80004A823B_2025-1.022.494-2-A.pdf,3,2026-12-29
+dab,at-fbhmj,A203 E0 A305,label,onair-channels,,1,2026-12-29
+dab,at-fbhmj,A203 E0 A305,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/DD914C238342280DC1258D81002F6EC7_2025-1.022.421-2-A.pdf,3,2026-12-29
+dab,at-fbhmj,A203 E0 A306,label,onair-channels,,1,2026-12-29
+dab,at-fbhmj,A203 E0 A306,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/61305D5C13998B6AC1258D81002DD37A_2025-1.022.388-2-A.pdf,3,2026-12-29
+dab,at-fpchb,AA40 E0 A305,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/DD914C238342280DC1258D81002F6EC7_2025-1.022.421-2-A.pdf,3,2026-12-29
+dab,at-g8g3c,A540 E0 A304,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/002CCA6B75070D07C1258D80004A823B_2025-1.022.494-2-A.pdf,3,2026-12-29
+dab,at-gqcgc,AD6B E0,label,onair-channels,,1,2026-12-29
+dab,at-gqcgc,AD6B E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-gwz4k,AD73 E0 A302,label,onair-channels,,1,2026-12-29
+dab,at-gwz4k,AD73 E0 A302,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/61C8558B03270766C1258D94002B0969_2025-1.022.513-3-A.pdf,3,2026-12-29
+dab,at-hwnh1,AD76 E0,label,onair-channels,,1,2026-12-29
+dab,at-hwnh1,AD76 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-jx5mt,AD74 E0 A302,label,onair-channels,,1,2026-12-29
+dab,at-jx5mt,AD74 E0 A302,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/61C8558B03270766C1258D94002B0969_2025-1.022.513-3-A.pdf,3,2026-12-29
+dab,at-jx5mt,AD82 E0 A303,label,onair-channels,,1,2026-12-29
+dab,at-jx5mt,AD82 E0 A303,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/A9EABFA028590375C1258DE200244526_2026-0.171.496-2-A.pdf,3,2026-12-29
+dab,at-k7r1m,AD23 E0,label,onair-channels,,1,2026-12-29
+dab,at-k7r1m,AD23 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-kf0c0,AD3C E0,label,onair-channels,,1,2026-12-29
+dab,at-kf0c0,AD3C E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-kr5rb,AD3D E0,label,onair-channels,,1,2026-12-29
+dab,at-kr5rb,AD3D E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-kvr1e,AD26 E0,label,onair-channels,,1,2026-12-29
+dab,at-kvr1e,AD26 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-mymts,AD56 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-mymts,AD56 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,2,2026-12-29
+dab,at-n0p4k,AD22 E0,label,onair-channels,,1,2026-12-29
+dab,at-n0p4k,AD22 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-n93wd,AD2C E0,label,onair-channels,,1,2026-12-29
+dab,at-n93wd,AD2C E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-nzbhx,AD2E E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
+dab,at-ptcym,A746 E0 A303,label,onair-channels,,1,2026-12-29
+dab,at-ptcym,A746 E0 A303,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/A9EABFA028590375C1258DE200244526_2026-0.171.496-2-A.pdf,3,2026-12-29
+dab,at-qsyfh,AD27 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-qsyfh,AD27 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,3,2026-12-29
+dab,at-qvxc3,AC52 E0 A101,label,onair-channels,,1,2026-12-29
+dab,at-qvxc3,AC52 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,3,2026-12-29
+dab,at-qzg2d,ADD9 E0,label,onair-channels,,1,2026-12-29
+dab,at-qzg2d,ADD9 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-qzg2d,ADDA E0,label,onair-channels,,1,2026-12-29
+dab,at-qzg2d,ADDA E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-qzg2d,ADDB E0,label,onair-channels,,1,2026-12-29
+dab,at-qzg2d,ADDB E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-qzg2d,ADDC E0,label,onair-channels,,1,2026-12-29
+dab,at-qzg2d,ADDC E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-qzg2d,ADDD E0,label,onair-channels,,1,2026-12-29
+dab,at-qzg2d,ADDD E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-t3ksk,ADD4 E0,label,onair-channels,,1,2026-12-29
+dab,at-t3ksk,ADD4 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-t3ksk,ADD5 E0,label,onair-channels,,1,2026-12-29
+dab,at-t3ksk,ADD5 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-t3ksk,ADD6 E0,label,onair-channels,,1,2026-12-29
+dab,at-t3ksk,ADD6 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-t3ksk,ADD7 E0,label,onair-channels,,1,2026-12-29
+dab,at-t3ksk,ADD7 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-t3ksk,ADD8 E0,label,onair-channels,,1,2026-12-29
+dab,at-t3ksk,ADD8 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-tnsmy,AD63 E0,label,onair-channels,,1,2026-12-29
+dab,at-tnsmy,AD63 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-v0w5p,AD64 E0,label,onair-channels,,1,2026-12-29
+dab,at-v0w5p,AD64 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-w27rb,A952 E0 A304,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/002CCA6B75070D07C1258D80004A823B_2025-1.022.494-2-A.pdf,3,2026-12-29
+dab,at-ya0q1,ADC5 E0,label,onair-channels,,1,2026-12-29
+dab,at-ya0q1,ADC5 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-ya0q1,ADC6 E0,label,onair-channels,,1,2026-12-29
+dab,at-ya0q1,ADC6 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-ya0q1,ADC7 E0,label,onair-channels,,1,2026-12-29
+dab,at-ya0q1,ADC7 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-ya0q1,ADC8 E0,label,onair-channels,,1,2026-12-29
+dab,at-ya0q1,ADC8 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-ya0q1,ADC9 E0,label,onair-channels,,1,2026-12-29
+dab,at-ya0q1,ADC9 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-ze8ft,AD78 E0 A302,label,onair-channels,,1,2026-12-29
+dab,at-ze8ft,AD78 E0 A302,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/61C8558B03270766C1258D94002B0969_2025-1.022.513-3-A.pdf,3,2026-12-29
+dab,at-ze8ft,AD84 E0 A303,label,onair-channels,,1,2026-12-29
+dab,at-ze8ft,AD84 E0 A303,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/A9EABFA028590375C1258DE200244526_2026-0.171.496-2-A.pdf,3,2026-12-29
 facts,at-05aq5,3,website,own-websites,https://radiofabrik.at/,3,2026-12-28
 facts,at-0a9c9,3,website,own-websites,https://u1-radio.at/,3,2026-12-28
 facts,at-0r8q3,3,website,own-websites,https://www.lounge.fm/,3,2026-12-28
@@ -59,3 +242,8 @@ facts,at-xppzz,3,website,own-websites,https://fm4.orf.at/,3,2026-12-28
 facts,at-yesvw,3,website,own-websites,https://radioproton.at/,3,2026-12-28
 facts,at-z0pky,2,website,own-websites,https://radio-osttirol.at/,2,2026-12-28
 facts,at-zp5r7,3,website,own-websites,https://ooe.orf.at/,3,2026-12-28
+fm,at-2dnn4,"102100 48.21,16.38 Wien Innere Stadt AC62",ps,world-fm-receivers,,2,2026-12-29
+fm,at-5jacz,"89900 48.28,16.33 Wien 1 AC0C",ps,world-fm-receivers,,2,2026-12-29
+fm,at-h3kk7,"105300 48.33,15.34 S Poelten A3FF",ps,world-fm-receivers,,2,2026-12-29
+fm,at-h3kk7,"97700 47.09,14.70 Obdach A3FF",ps,world-fm-receivers,,2,2026-12-29
+fm,at-xppzz,"103800 48.28,16.33 Wien 1 A213",ps,world-fm-receivers,,2,2026-12-29

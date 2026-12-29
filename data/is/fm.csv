@@ -1,30 +1,265 @@
 station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+is-w035a,,,,87700,,,,Bolungarvík,town,66.15,-23.24,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,87700,,,,Gagnheiði,tx,65.22,-14.26,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,87700,,,,Kvíafell,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-ha4yn,,,,87700,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
+is-k2crp,,,,87700,,,,"Skollahnjúkur, Fljótsheiði",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,87900,,,,"Holt, Önundarfirði",town,66.05,-23.51,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,88000,,,,"Borgarland, Stykkishólmi",town,65.07,-22.72,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,88000,,,,"Hátún, Landbroti",town,63.77,-17.96,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,88000,,,,"Sléttahlíð, Glæsibær",town,66.01,-19.39,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,88100,,,,"Klif, Vestmannaeyjum",town,63.44,-20.27,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-gj1f3,,,,88100,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
+is-k2crp,,,,88100,,,,"Viðarfjall, Melrakkasléttu",tx,66.25,-15.77,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,88300,,,,Súðavík,town,66.03,-22.98,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,88300,,,,"Þjóðólfsholt, Borgarfirði",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,88400,,,,"Þrándarhlíðarfjall, Skagafirði",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,88500,,,,Hvammshlíðarfjall Þverárleið,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,88500,,,,"Háls, Eyjafjarðardalir",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,88500,,,,"Tjaldanes, Saurbæ",town,65.38,-21.95,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,88700,,,,Krókur Norðurárdal,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,88700,,,,Siglufjörður,town,66.15,-18.90,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,88700,,,,Snartastaðanúpur við Kópasker,town,66.30,-16.44,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,88700,,,,"Urðarhjalli, Látrabjarg",town,65.50,-24.53,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,88900,,,,"Bægisá, Öxnadal",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-wkwg1,,,,88900,,,IS-8,Vestmannaeyjar,town,63.44,-20.27,,,,,3,is-station-pages,2026-12-29
+is-k2crp,,,,89000,,,,Arnarnes við Ísafjörð,tx,66.09,-23.03,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,89000,,,,"Haganesvík, Neðra-Haganes",town,66.08,-19.15,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,89100,,,,"Borgarfell, Reyðarfirði",town,65.03,-14.21,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,89100,,,,Fremra Húsafell,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,89100,,,,Geitafellshnjúkur,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,89100,,,,Hnjúkar við Blönduós,town,65.64,-20.22,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,89200,,,,Höfn í Hornafirði,town,64.25,-15.21,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,89300,,,,"Hreimsstaðir, Norðurárdal",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,89300,,,,Ásgarðsfjall,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,89500,,,,"Hlíðarendi, Ölfusi",town,63.90,-21.45,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,89500,,,,Patreksfjörður,town,65.59,-23.99,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,89500,,,,Skógarhlíð við Námaskarð,town,65.64,-16.82,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-gj1f3,,,,89700,,,,Kirkjubæjarklaustur,town,63.79,-18.05,,,,,1,is-wikipedia-list,2026-12-28
+is-k2crp,,,,89700,,,,Snjóalda,tx,64.06,-18.85,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-gj1f3,,,,89700,,,,Vík,town,63.42,-19.01,,,,,1,is-wikipedia-list,2026-12-28
+is-k2crp,,,,89800,,,,Skáneyjarbunga,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,89900,,,,"Kambsnes, Búðardal",town,65.08,-21.80,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,90100,,,,Fremri-Kot,town,65.45,-18.97,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,90100,,,,Úlfarsfell,tx,64.14,-21.71,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,90300,,,,"Hvítabjarnarhóll, Hrútafjarðarhálsi",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,90300,,,,"Hóll, Dalvík",town,65.97,-18.52,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,90400,,,,Hrútey við Goðafoss,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,90400,,,,"Hólmaháls, Eskifirði",tx,65.04,-14.02,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,90400,,,,"Sandfell, Dýrafirði",town,65.87,-23.49,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,90400,,,,"Öxnhóll, Hörgárdal",town,65.68,-18.46,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,90500,,,,Borgarnes,town,64.53,-21.92,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,90500,,,,"Burstabrekkueyri, Ólafsfirði",town,66.06,-18.64,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,90500,,,,"Hamar, Borgarfirði eystra",town,65.52,-13.80,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,90500,,,,"Háurð, Jökuldal",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,90500,,,,"Vallnaholt, Ólafsvík",town,64.89,-23.70,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,90600,,,,"Hegranes, Skagafirði",tx,65.71,-19.50,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,90700,,,,"Auðbjargarstaðir, Öxarfirði",town,66.09,-16.95,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,90900,,,,"Kleif, Súgandafirði",town,66.13,-23.52,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-fdn50,,,,90900,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
+is-w035a,,,,91000,,,,Gvendarstaðir,town,65.80,-17.58,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,91000,,,,"Skuggahlíð, Neskaupstað",town,65.11,-13.81,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,91100,,,,Brekkumúli,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,91100,,,,Byggðarholt Lóni,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,91100,,,,Raufarhöfn,town,66.45,-15.95,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,91200,,,,"Surtarkollur, Jökuldal",tx,65.39,-14.77,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,91200,,,,Vík í Mýrdal,town,63.41,-19.00,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,91500,,,,"Akurtraðir, Grundarfirði",town,65.00,-23.21,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,91500,,,,Bakkafjörður,town,66.03,-14.79,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,91500,,,,"Bæir, Snæfjallaströnd",town,66.08,-22.55,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,91500,,,,Fjórðungsalda,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,91500,,,,"Grænnípa, Hafnarnesi",tx,64.86,-13.76,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,91600,,,,"Holt, Önundarfirði",town,66.05,-23.51,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,91600,,,,Vaðlaheiði,town,65.68,-18.08,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,91700,,,,Litla-Ávík Trékyllisvík,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,91900,,,,Borgarhafnarfjall,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,91900,,,,"Fell, Straumnes",town,66.07,-19.35,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,91900,,,,"Laugabólfsfjall, Arnarfjörður",town,65.68,-23.59,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-t591r,,,,91900,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
-is-k2crp,,,,92400,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
-is-k2crp,,,,93500,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
+is-w035a,,,,92000,,,,"Hjarðarból, Fljótsdal",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,92100,,,,Hólmavík,town,65.70,-21.67,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,92100,,,,Vegaskarð,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,92300,,,,"Borgarfell, Reyðarfirði",town,65.03,-14.21,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,92400,,,,Hjaltadalur,town,65.73,-19.12,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,92400,,,,"Hátún, Landbroti",town,63.77,-17.96,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,92400,,,,Skálafell við Esju,town,64.14,-21.90,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,92500,,,,"Kambsnes, Búðardal",town,65.08,-21.80,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,92500,,,,"Tungunesmúli, Blöndudal",tx,65.54,-19.98,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,92700,,,,Fremri-Kot,town,65.45,-18.97,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,92700,,,,Stöðvarfjörður,town,64.83,-13.87,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,92700,,,,"Urðarhjalli, Látrabjarg",town,65.50,-24.53,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,92900,,,IS-8,Borg,town,64.08,-20.76,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,92900,,,,Ögurnes,tx,66.05,-22.76,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,92900,,,,"Þjóðólfsholt, Borgarfirði",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,93000,,,,Grenjadalsfell,tx,65.38,-20.78,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,93100,,,,Höfn í Hornafirði,town,64.25,-15.21,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,93200,,,,"Bólstaðarhlíð, Svartárdal",town,65.52,-19.81,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,93200,,,,Reykhólar,town,65.44,-22.18,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,93500,,,,Bolungarvík,town,66.15,-23.24,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,93500,,,,"Bóndavarða, Djúpavogi",town,64.65,-14.28,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,93500,,,,"Halldórsstaðir, Bárðardal",town,65.44,-17.41,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,93500,,,,"Hraunalína, Vopnafirði",town,65.75,-14.82,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,93500,,,,Skriða Vatnsdal,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,93500,,,,Úlfarsfell,tx,64.14,-21.71,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,93600,,,,"Auðbjargarstaðir, Öxarfirði",town,66.09,-16.95,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,93600,,,,"Staðarborg, Breiðdal",town,64.79,-14.00,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,93600,,,,"Þinghóll, Tálknafirði",town,65.62,-23.82,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,93700,,,,"Auðnir, Laxárdalur",town,65.72,-17.23,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,93700,,,,Enigmýri,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,93800,,,,"Háfell, austan Víkur í Mýrdal",town,63.41,-19.00,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-gj1f3,,,,93900,,,,Akureyri,town,65.68,-18.09,,,,,1,is-wikipedia-list,2026-12-28
-is-wh0g8,,,,95700,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
+is-k2crp,,,,93900,,,,"Strútur, Húsafelli",tx,64.74,-20.68,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,94000,,,,"Háurð, Jökuldal",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,94100,,,,"Langholt, Hreppum",town,64.13,-20.32,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,94200,,,,"Þverfjall, Breiðadalsheiði",tx,66.05,-23.32,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,94300,,,,"Öxnhóll, Hörgárdal",town,65.68,-18.46,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,94500,,,,"Burstabrekkueyri, Ólafsfirði",town,66.06,-18.64,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,94500,,,,"Fell, Straumnes",town,66.07,-19.35,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,94500,,,,Holtavörðuheiði,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,94500,,,,"Naustahverfi, Akureyri",town,65.68,-18.08,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,94600,,,,Húsavíkurfjall,tx,66.04,-17.30,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,94700,,,,Súðavík,town,66.03,-22.98,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,94800,,,,Rauðamelskúla,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,94900,,,,Enigmýri,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,95000,,,,"Háls, Eyjafjarðardalir",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,95000,,,,Hópsnes við Grindavík,town,63.83,-22.43,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,95000,,,,Sandgerði,town,64.03,-22.70,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,95000,,,,Seyðisfjörður,town,65.26,-14.00,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,95100,,,,Fjórðungsalda,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,95100,,,,"Hvítabjarnarhóll, Hrútafjarðarhálsi",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,95100,,,,"Merkigil, Fáskrúðsfirði",town,64.93,-14.01,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,95200,,,,"Ósnes, Álftafirði",tx,64.58,-14.44,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,95300,,,,Fróðárheiði,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,95300,,,,Nauteyri,town,65.91,-22.37,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,95300,,,,Skáneyjarbunga,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,95500,,,,"Hjarðarból, Fljótsdal",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,95500,,,,Hnjúkar við Blönduós,town,65.64,-20.22,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,95500,,,,"Skollahnjúkur, Fljótsheiði",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,95600,,,,Vík í Mýrdal,town,63.41,-19.00,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-wh0g8,,,,95700,,,IS-1,Reykjavík,town,64.14,-21.90,,,,,2,is-wikipedia-list,2026-12-29
+is-w035a,,,,95800,,,,"Sandfell, Dýrafirði",town,65.87,-23.49,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,95800,,,,"Sléttahlíð, Glæsibær",town,66.01,-19.39,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,95900,,,,Hátungur,tx,65.73,-22.13,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,95900,,,,Skaftafell,town,64.01,-16.98,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,95900,,,,Vegaskarð,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,95900,,,,Ásgarðsfjall,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,96000,,,,"Kleif, Súgandafirði",town,66.13,-23.52,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,96000,,,,Stöðvarfjörður,town,64.83,-13.87,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,96100,,,,"Viðarfjall, Melrakkasléttu",tx,66.25,-15.77,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,96300,,,,"Borgarland, Stykkishólmi",town,65.07,-22.72,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-5rs21,,,,96300,,,,Selfoss,town,63.93,-21.00,,,,,3,is-station-pages,2026-12-28
-is-8bjx1,,,,97700,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
+is-w035a,,,,96500,,,,Arnarnes við Ísafjörð,tx,66.09,-23.03,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,96500,,,,"Hólmaháls, Eskifirði",tx,65.04,-14.02,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,96500,,,,Vaðlaheiði,town,65.68,-18.08,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,96700,,,,Vatnsskarð,town,65.51,-19.58,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,96800,,,,"Strútur, Húsafelli",tx,64.74,-20.68,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,96900,,,,"Halldórsstaðir, Bárðardal",town,65.44,-17.41,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,96900,,,,Steinnýjarstaðafjall,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-wkwg1,,,,96900,,,IS-3,Stykkishólmur,town,65.08,-22.73,,,,,3,is-station-pages,2026-12-29
+is-k2crp,,,,97100,,,,"Klif, Vestmannaeyjum",town,63.44,-20.27,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,97200,,,,Borgarnes,town,64.53,-21.92,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,97200,,,,"Bægisá, Öxnadal",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,97200,,,,"Staðarborg, Breiðdal",town,64.79,-14.00,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,97200,,,,"Surtarkollur, Jökuldal",tx,65.39,-14.77,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,97300,,,,Borgarhafnarfjall,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,97300,,,,Húsavíkurfjall,tx,66.04,-17.30,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,97300,,,,Skriða Vatnsdal,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,97400,,,,"Bólstaðarhlíð, Svartárdal",town,65.52,-19.81,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,97400,,,,"Hraunalína, Vopnafirði",town,65.75,-14.82,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,97400,,,,Reykhólar,town,65.44,-22.18,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,97400,,,,"Skuggahlíð, Neskaupstað",town,65.11,-13.81,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,97500,,,,Byggðarholt Lóni,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,97500,,,,"Haganesvík, Neðra-Haganes",town,66.08,-19.15,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,97700,,,,"Hamar, Borgarfirði eystra",town,65.52,-13.80,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-8bjx1,,,,97700,,,IS-1,Reykjavík,town,64.14,-21.90,,,,,2,is-wikipedia-list,2026-12-29
+is-w035a,,,,97800,,,,Seyðisfjörður,town,65.26,-14.00,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,98000,,,,"Bóndavarða, Djúpavogi",town,64.65,-14.28,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,98000,,,,Grenjadalsfell,tx,65.38,-20.78,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,98200,,,,Hólmavík,town,65.70,-21.67,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,98200,,,,Hópsnes við Grindavík,town,63.83,-22.43,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,98200,,,,"Merkigil, Fáskrúðsfirði",town,64.93,-14.01,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,98200,,,,Sandgerði,town,64.03,-22.70,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,98300,,,,"Gestriðastaðaháls, Axlarkollur",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,98300,,,,"Hreimsstaðir, Norðurárdal",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,98300,,,,Snjóalda,tx,64.06,-18.85,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,98400,,,,Gvendarstaðir,town,65.80,-17.58,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,98400,,,,Hvammshlíðarfjall Þverárleið,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,98500,,,,Patreksfjörður,town,65.59,-23.99,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,98600,,,,"Vallnaholt, Ólafsvík",town,64.89,-23.70,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,98700,,,,"Háfell, austan Víkur í Mýrdal",town,63.41,-19.00,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,98700,,,,"Langholt, Hreppum",town,64.13,-20.32,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,98800,,,,"Hegranes, Skagafirði",tx,65.71,-19.50,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,98900,,,,"Laugabólfsfjall, Arnarfjörður",town,65.68,-23.59,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-nghf3,,,,98900,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
-is-w035a,,,,99900,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
+is-k2crp,,,,99000,,,,"Bæir, Snæfjallaströnd",town,66.08,-22.55,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,99000,,,,Siglufjörður,town,66.15,-18.90,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,99000,,,,Skógarhlíð við Námaskarð,town,65.64,-16.82,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,99100,,,,Raufarhöfn,town,66.45,-15.95,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-8z0m3,,,,99100,,,IS-8,Selfoss,town,63.93,-21.00,,,,,3,is-station-pages,2026-12-29
+is-k2crp,,,,99200,,,,Brekkumúli,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,99400,,,,"Akurtraðir, Grundarfirði",town,65.00,-23.21,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-8z0m3,,,,99400,,,IS-1,Reykjavík,town,64.14,-21.90,,,,,3,is-station-pages,2026-12-29
+is-w035a,,,,99500,,,,"Naustahverfi, Akureyri",town,65.68,-18.08,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,99500,,,,"Ósnes, Álftafirði",tx,64.58,-14.44,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,99500,,,,Ögurnes,tx,66.05,-22.76,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,99500,,,,"Þinghóll, Tálknafirði",town,65.62,-23.82,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,99700,,,,"Tungunesmúli, Blöndudal",tx,65.54,-19.98,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,99800,,,,Gagnheiði,tx,65.22,-14.26,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,99800,,,,Hrútey við Goðafoss,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,99900,,,,Hjaltadalur,town,65.73,-19.12,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,99900,,,,Skálafell við Esju,town,64.14,-21.90,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,99900,,,,"Þverfjall, Breiðadalsheiði",tx,66.05,-23.32,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,100100,,,,Kvíafell,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,100300,,,,Fnjóskadalur Háls,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,100300,,,,"Grundarfjörður, Klakkur",tx,64.87,-23.07,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-gj1f3,,,,100500,,,,Bolungarvík,town,66.16,-23.25,,,,,1,is-wikipedia-list,2026-12-28
 is-gj1f3,,,,100500,,,,Egilsstaðir,town,65.27,-14.39,,,,,1,is-wikipedia-list,2026-12-28
 is-gj1f3,,,,100500,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
+is-w035a,,,,100900,,,,"Hóll, Dalvík",town,65.97,-18.52,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,100900,,,,Steinnýjarstaðafjall,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-8z0m3,,,,101300,,,IS-6,Akureyri,town,65.68,-18.09,,,,,3,is-station-pages,2026-12-29
+is-k2crp,,,,101300,,,,Snartastaðanúpur við Kópasker,town,66.30,-16.44,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,101500,,,,Bakkafjörður,town,66.03,-14.79,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,101500,,,,Litla-Ávík Trékyllisvík,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,101500,,,,Merki,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-j8edn,,,,101500,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
+is-w035a,,,,101500,,,,Skaftafell,town,64.01,-16.98,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-gj1f3,,,,101500,,,,Ísafjörður,town,66.07,-23.13,,,,,1,is-wikipedia-list,2026-12-28
 is-gj1f3,,,,101700,,,,Blönduós,town,65.66,-20.28,,,,,1,is-wikipedia-list,2026-12-28
+is-k2crp,,,,101700,,,IS-8,Borg,town,64.08,-20.76,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-gj1f3,,,,101700,,,,Sauðárkrókur,town,65.75,-19.64,,,,,1,is-wikipedia-list,2026-12-28
-is-8z0m3,,,,102100,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
+is-w035a,,,,102000,,,,Búrfell,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-8z0m3,,,,102100,,,IS-1,Reykjavík,town,64.14,-21.90,,,,,3,is-station-pages,2026-12-29
+is-w035a,,,,102100,,,,Vatnsskarð,town,65.51,-19.58,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,102400,,,,"Grundarfjörður, Klakkur",tx,64.87,-23.07,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,102700,,,,Fremra Húsafell,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-gj1f3,,,,102700,,,,Vestmannaeyjar,town,63.44,-20.27,,,,,1,is-wikipedia-list,2026-12-28
-is-wkwg1,,,,102900,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
+is-k2crp,,,,102700,,,,"Þrándarhlíðarfjall, Skagafirði",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-wkwg1,,,,102900,,,IS-7,Höfn,town,64.25,-15.21,,,,,3,is-station-pages,2026-12-29
+is-wkwg1,,,,102900,,,IS-1,Reykjavík,town,64.14,-21.90,,,,,3,is-station-pages,2026-12-29
+is-w035a,,,,102900,,,,"Tjaldanes, Saurbæ",town,65.38,-21.95,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-wkwg1,,,,102900,,,IS-4,Ísafjörður,town,66.07,-23.13,,,,,3,is-station-pages,2026-12-29
+is-8z0m3,,,,103000,,,IS-6,Húsavík,town,66.04,-17.34,,,,,3,is-station-pages,2026-12-29
+is-wkwg1,,,,103100,,,IS-6,Akureyri,town,65.68,-18.09,,,,,3,is-station-pages,2026-12-29
+is-w035a,,,,103500,,,,"Gestriðastaðaháls, Axlarkollur",,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,103500,,,,"Grænnípa, Hafnarnesi",tx,64.86,-13.76,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,103600,,,,Fnjóskadalur Háls,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,103600,,,,"Jórvík, Selfossi",town,63.91,-21.00,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,104000,,,,"Hlíðarendi, Ölfusi",town,63.90,-21.45,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,104100,,,,Rauðamelskúla,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,104500,,,,Merki,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-610yb,,,,104500,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
 is-gj1f3,,,,104900,,,,Blönduós,town,65.66,-20.28,,,,,1,is-wikipedia-list,2026-12-28
 is-gj1f3,,,,104900,,,,Borgarnes,town,64.54,-21.92,,,,,1,is-wikipedia-list,2026-12-28
 is-gj1f3,,,,104900,,,,Hvammstangi,town,65.40,-20.94,,,,,1,is-wikipedia-list,2026-12-28
+is-wkwg1,,,,105100,,,IS-7,Egilsstaðir,town,65.27,-14.39,,,,,3,is-station-pages,2026-12-29
+is-w035a,,,,105100,,,,Nauteyri,town,65.91,-22.37,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-wkwg1,,,,105100,,,IS-8,Selfoss,town,63.93,-21.00,,,,,3,is-station-pages,2026-12-29
+is-w035a,,,,105300,,,,Krókur Norðurárdal,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-w035a,,,,105500,,,,Hátungur,tx,65.73,-22.13,,,,,3,is-ruv-dreifikerfi,2026-12-29
 is-gj7h1,,,,105500,,,,Reykjavík,town,64.14,-21.90,,,,,1,is-wikipedia-list,2026-12-28
+is-k2crp,,,,105700,,,,Búrfell,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-k2crp,,,,105700,,,,Holtavörðuheiði,,,,,,,,3,is-ruv-dreifikerfi,2026-12-29
+is-wkwg1,,,,106500,,,IS-6,Siglufjörður,town,66.15,-18.91,,,,,3,is-station-pages,2026-12-29
+is-wkwg1,,,,106500,,,IS-6,Ólafsfjörður,town,66.07,-18.64,,,,,3,is-station-pages,2026-12-29
+is-w035a,,,,106600,,,,"Jórvík, Selfossi",town,63.91,-21.00,,,,,3,is-ruv-dreifikerfi,2026-12-29

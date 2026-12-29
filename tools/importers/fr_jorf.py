@@ -174,8 +174,20 @@ def put(now, cur, d, public, no):
     p = re.search(r"([\d ]+(?:,\d+)?) ?(k?W)", cur.get("p", ""))
     kw = float(p[1].replace(" ", "").replace(",", ".") or 0) / (1 if p[2] == "kW" else 1000) if p and p[1].strip() else 0
     k = (re.sub(r"\s*\(\w{2,3}\)$", "", cur["z"]).casefold(), khz)
-    if 87500 <= khz <= 108000 and khz % 100 == 0 and (k not in now or now[k]["d"] <= d):
-        now[k] = {"n": cur["n"], "a": cur.get("a", ""), "kw": kw, "d": d, "public": public, "no": no, "z": re.sub(r"\s*\(\w{2,3}\)$", "", cur["z"])}
+    if not (87500 <= khz <= 108000 and khz % 100 == 0):
+        return
+    # A town can have the main transmitter and small ones in a tunnel or a valley on one frequency, each with a decision of its own: the strongest speaks.
+    was, name = now.get(k), cur["n"].casefold()
+    sites = dict(was["sites"]) if was and was["n"].casefold() == name else {}
+    at = cell(cur.get("a", "")).casefold()
+    if at not in sites or sites[at][0] <= d:
+        sites[at] = (d, kw, cur.get("a", ""))
+    if was and was["d"] > d:
+        if was["n"].casefold() != name:
+            return
+        d, public, no = was["d"], was["public"], was["no"]
+    _, kw, a = max((s for s in sites.values() if s[0] >= f"{int(d[:4]) - 5}{d[4:]}"), key=lambda s: (s[1], s[0]))  # a licence runs five years
+    now[k] = {"n": cur["n"], "a": a, "kw": kw, "d": d, "public": public, "no": no, "z": re.sub(r"\s*\(\w{2,3}\)$", "", cur["z"]), "sites": sites}
 
 
 if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[1] == "extract":

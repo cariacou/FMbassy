@@ -17,5 +17,7 @@ fm_basis: Every FM transmitter of CTU's overview, with its PI
 am_level: complete
 am_as_of: 2026-12-28
 am_basis: CTU's overview
-dab_level: none
-notes: CTU states two PIs where the regional and the national variant are both in use; both are listed. It has the DAB ensembles (ensembles.csv, network names as CTU writes them) but no services.
+dab_level: most
+dab_as_of: 2026-06-08
+dab_basis: CTU's table of service ids: every programme with an id of its own for DAB+; the others by the rule that the PI code is the service id
+notes: CTU states two PIs where the regional and the national variant are both in use; both are listed. DAB: CTU's table has the programmes with an id of their own for DAB+. Programmes on air with their FM code have confidence 2; Country Radio, Kiss, Signál, Spin and Rock Zone confidence 1: only Wikipedia has their id.

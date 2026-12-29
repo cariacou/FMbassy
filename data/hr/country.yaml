@@ -11,9 +11,9 @@ fm_low_khz: 87500
 fm_high_khz: 108000
 fm_step_khz: 50
 am_step_khz: 9
-fm_level: national
-fm_as_of: 2026-12-28
-fm_basis: All frequencies of the public national and regional programmes, Otvoreni radio and Hrvatski katolički radio from their own pages; local stations only from Wikipedia (confidence 1)
+fm_level: major
+fm_as_of: 2026-12-29
+fm_basis: All frequencies of the public national and regional programmes, Otvoreni radio and Hrvatski katolički radio from their own pages; local stations from the media regulator's concession notices where they agree with Wikipedia's list, the others from that list only (confidence 1)
 am_level: none
 dab_level: major
 dab_as_of: 2026-12-28

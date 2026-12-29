@@ -17,5 +17,7 @@ fm_basis: ACMA's list of licensed broadcasting transmitters, whole. A licence do
 am_level: complete
 am_as_of: 2026-10-15
 am_basis: ACMA's list of licensed broadcasting transmitters, whole
-dab_level: none
-notes: RDS is used by many stations, but nobody allocates or registers the PI codes, some stations send FFFF or change them, and no open list exists: pi is empty, use frequency and site. DAB+ is on air in the capitals, Canberra, Darwin, Hobart and some regional areas; ensembles.csv and dabtx.csv hold ACMA's 23 multiplexes and 63 transmitters (July 2026) by licence number; no source that may be used gives ensemble or service ids. Names: conf 2 where Wikipedia's list and ACMA agree on call sign or place and frequency; elsewhere the call sign stands as the name; relays with a licence number as name are narrowcast services ACMA lists without a call sign.
+dab_level: major
+dab_as_of: 2026-12-29
+dab_basis: The commercial services, ABC and SBS of the mainland capitals, Canberra, Darwin, Hobart, Gold Coast and Mandurah in the broadcasters' own service file; community radio is missing
+notes: RDS is used by many stations, but nobody allocates or registers the PI codes, some stations send FFFF or change them, and no open list exists: pi is empty, use frequency and site. DAB+: ensembles.csv and dabtx.csv hold ACMA's 23 multiplexes and 63 transmitters (July 2026) by licence number, with the ensemble id where scans show which it is. Names: conf 2 where Wikipedia's list and ACMA agree on call sign or place and frequency; elsewhere the call sign stands as the name; relays with a licence number as name are narrowcast services ACMA lists without a call sign.

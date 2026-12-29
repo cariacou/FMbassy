@@ -26,6 +26,9 @@ T = {
         ("de-0000c", "D613", "E0", "", "94000", "", "Ost", "tx", "52.50", "14.00", "100", "", ""),
         ("de-00004", "D011", "E0", "LOKAL A", "95000", "", "A-Stadt", "tx", "50.00", "8.00", "1", "", ""),
         ("de-00005", "D011", "E0", "LOKAL B", "101000", "", "B-Stadt", "tx", "52.00", "13.00", "1", "", ""),
+        ("de-00004", "D012", "E0", "", "96000", "", "A-Stadt", "tx", "50.00", "8.00", "1", "", ""),
+        ("de-00005", "D012", "E0", "", "", "", "", "", "", "", "", "", ""),
+        ("de-0000c", "", "", "", "97000", "", "C-Dorf", "tx", "51.05", "9.10", "1", "", ""),
         ("de-00006", "D299", "E0", "", "99000", "", "Alt", "tx", "50.00", "9.00", "1", "", "2020-01-01"),
         ("de-00007", "D022", "E0", "DOPPEL", "97000", "", "C", "tx", "51.00", "9.00", "1", "1", ""),
         ("de-00008", "D022", "E0", "DOPPEL", "97000", "", "C", "tx", "51.00", "9.00", "1", "1", "")]),
@@ -61,11 +64,20 @@ T = {
         ("jp-00003", "82000", "JP-13", "Tokyo", "town", "35.69", "139.69", "1")]),
     "jp/regions": ("code name name_latin neighbours anchors", [("JP-13", "東京都", "Tokyo", "JP-14", "35.69,139.69 35.75,139.10"),
                                                                ("JP-14", "神奈川県", "Kanagawa", "JP-13", "35.44,139.64"), ("JP-25", "滋賀県", "Shiga", "", "35.00,135.87"), ("JP-27", "大阪府", "Osaka", "", "34.69,135.50")]),
-    "us/stations": ("id kind name lang", [("us-00001", "station", "KABC", "zxx"), ("us-00002", "station", "KFI", "zxx"), ("us-00003", "station", "KABD", "zxx")]),
+    "us/stations": ("id kind name lang", [("us-00001", "station", "KABC", "zxx"), ("us-00002", "station", "KFI", "zxx"), ("us-00003", "station", "KABD", "zxx"),
+                                          ("us-00004", "station", "KBYU", "zxx"), ("us-00005", "station", "WMIA", "zxx")]),
     "us/fm": ("station freq_khz callsign facility region site site_kind lat lon erp_kw", [
         ("us-00001", "95500", "KABC", "101", "US-CA", "Los Angeles", "tx", "34.10", "-118.30", "50"),
         ("us-00001", "101500", "K268AA", "102", "US-CA", "Oxnard", "tx", "34.20", "-119.20", "0.25"),
-        ("us-00003", "95500", "KABD", "103", "US-CA", "Fresno", "tx", "36.70", "-119.80", "50")]),
+        ("us-00003", "95500", "KABD", "103", "US-CA", "Fresno", "tx", "36.70", "-119.80", "50"),
+        ("us-00004", "96500", "KBYU", "105", "US-CA", "Fresno", "tx", "36.70", "-119.80", "50"),
+        ("us-00005", "96500", "WMIA-FM", "106", "US-FL", "Miami", "tx", "25.80", "-80.20", "50"),
+        ("us-00005", "97500", "WMIA-FM", "107", "US-FL", "Naples", "tx", "26.10", "-81.70", "50")]),
+    "ca/stations": ("id kind name lang", [("ca-00001", "station", "CJXY-FM", "zxx"), ("ca-00002", "station", "CKZZ-FM", "zxx")]),
+    "ca/fm": ("station freq_khz callsign facility region site site_kind lat lon erp_kw", [
+        ("ca-00001", "107900", "CJXY-FM", "201", "CA-ON", "Hamilton", "tx", "43.20", "-79.80", "50"),
+        ("ca-00002", "107900", "CKZZ-FM", "202", "CA-BC", "Vancouver", "tx", "49.30", "-122.90", "50"),
+        ("ca-00001", "99100", "CJXY-FM-1", "203", "CA-ON", "Barrie", "tx", "44.40", "-79.70", "5")]),
     "us/am": ("station freq_khz callsign facility region site site_kind lat lon kw_day kw_night", [
         ("us-00002", "640", "KFI", "104", "US-CA", "Los Angeles", "tx", "33.88", "-118.01", "50", "50")]),
 }
@@ -74,7 +86,8 @@ LINKS = [("gb-00001", "schedule", "https://example.org/one", "text/html", "x-tes
 COUNTRY = {"de": ("Germany", "yes", 87500, "major", "none", "none"), "be": ("Belgium", "no", 87500, "complete", "none", "none"),
            "fr": ("France", "no", 87500, "most", "none", "none"), "lu": ("Luxembourg", "no", 87500, "major", "none", "none"),
            "gb": ("United Kingdom", "yes", 87500, "national", "none", "national"),
-           "jp": ("Japan", "no", 76000, "complete", "none", "n/a"), "us": ("United States", "yes", 87500, "complete", "complete", "n/a")}
+           "jp": ("Japan", "no", 76000, "complete", "none", "n/a"), "us": ("United States", "yes", 87500, "complete", "complete", "n/a"),
+           "ca": ("Canada", "yes", 87500, "complete", "none", "n/a")}
 # 256x256, transparent, lossless
 WEBP = "UklGRiIAAABXRUJQVlA4TBUAAAAv/8A/EAcQEREAUKT//ymi/6n//QcA"
 

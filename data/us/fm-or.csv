@@ -2,9 +2,9 @@ station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_k
 us-j8gee,,,,88100,KDJC,121839,US-OR,Baker,tx,45.12,-117.78,0.775,,,,3,us-fcc-lms,2026-12-28
 us-0t32k,,,,88100,KVZN,766729,US-OR,Bandon,tx,43.12,-124.40,0.12,,,,3,us-fcc-lms,2026-12-28
 us-7dw03,,,,88100,KLBR,89855,US-OR,Bend,tx,44.05,-121.53,5,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,88100,K201DV,77718,US-OR,Brookings,tx,41.97,-124.19,0.023,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,88100,K201DV,77718,US-OR,Brookings,tx,41.96,-124.18,0.023,,,,3,us-fcc-lms,2026-12-28
 us-sv00y,,,,88100,K201BK,62952,US-OR,Coquille,tx,43.18,-124.19,0.005,,,,3,us-fcc-lms,2026-12-28
-us-y8gr6,,,,88100,KWVA,3025,US-OR,Eugene,tx,44.00,-123.11,0.2,,,,3,us-fcc-lms,2026-12-28
+us-y8gr6,,,,88100,KWVA,3025,US-OR,Eugene,tx,44.08,-123.11,1,,,,3,us-fcc-lms,2026-12-28
 us-mm3xs,,,,88100,KLFO,88117,US-OR,Florence,tx,43.96,-124.08,0.25,,,,3,us-fcc-lms,2026-12-28
 us-vjh8g,,,,88100,KQOC,91191,US-OR,Gleneden Beach,tx,44.76,-124.05,6.5,,,,3,us-fcc-lms,2026-12-28
 us-kh12b,,,,88100,K201DI,81579,US-OR,Grants Pass,tx,42.45,-123.30,0.023,,,,3,us-fcc-lms,2026-12-28
@@ -67,7 +67,7 @@ us-a4g6j,,,,89300,KOGL,91095,US-OR,Gleneden Beach,tx,44.88,-124.02,0.21,,,,3,us-
 us-j68f2,,,,89300,K207FN,36517,US-OR,Oakridge,tx,43.78,-122.41,0.22,,,,3,us-fcc-lms,2026-12-28
 us-gnv63,,,,89300,K207BQ,63023,US-OR,Port Orford,tx,42.74,-124.50,0.009,,,,3,us-fcc-lms,2026-12-28
 us-dwwt9,,,,89300,KVRA,88436,US-OR,Sisters,tx,44.08,-121.33,5,,,,3,us-fcc-lms,2026-12-28
-us-zpxfy,,,,89300,KLOV,79246,US-OR,Winchester,tx,43.19,-123.39,0.1,,,,3,us-fcc-lms,2026-12-28
+us-zpxfy,,,,89300,KLOV,79246,US-OR,Winchester,tx,43.24,-123.32,3.5,,,,3,us-fcc-lms,2026-12-28
 us-rq91x,,,,89500,KSKQ,173192,US-OR,Ashland,tx,42.20,-122.49,0.56,,,,3,us-fcc-lms,2026-12-28
 us-8cwq2,,,,89500,K208FN,93781,US-OR,Burns,tx,43.56,-119.16,0.023,,,,3,us-fcc-lms,2026-12-28
 us-sv00y,,,,89500,K208CC,50626,US-OR,Cave Junction,tx,42.26,-123.63,0.083,,,,3,us-fcc-lms,2026-12-28
@@ -79,21 +79,21 @@ us-949hr,,,,89500,KEFS,122934,US-OR,North Powder,tx,45.12,-117.78,0.165,,,,3,us-
 us-0xkry,,,,89500,KPFR,85834,US-OR,Pine Grove,tx,45.33,-121.71,2.9,,,,3,us-fcc-lms,2026-12-28
 us-htswc,,,,89500,KVBE-LP,196425,US-OR,Portland,tx,45.46,-122.87,0.005,,,,3,us-fcc-lms,2026-12-28
 us-8cwq2,,,,89500,K208EC,121809,US-OR,Silver Lake,tx,42.98,-120.83,0.01,,,,3,us-fcc-lms,2026-12-28
-us-dfyy3,,,,89500,KTCB,93286,US-OR,Tillamook,tx,45.47,-123.92,1.6,,,,3,us-fcc-lms,2026-12-28
+us-dfyy3,,,,89500,KTCB,93286,US-OR,Tillamook,tx,45.47,-123.92,0.38,,,,3,us-fcc-lms,2026-12-28
 us-jw3yj,,,,89700,KOAC-FM,81807,US-OR,Astoria,tx,46.26,-123.89,0.185,,,,3,us-fcc-lms,2026-12-28
-us-j68f2,,,,89700,KLCC,36522,US-OR,Eugene,tx,44.00,-123.11,2.8,,,,3,us-fcc-lms,2026-12-28
+us-j68f2,,,,89700,KLCC,36522,US-OR,Eugene,tx,44.00,-123.11,81,,,,3,us-fcc-lms,2026-12-28
 us-05ja1,,,,89700,KOJD,174221,US-OR,John Day,tx,44.43,-118.96,0.9,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,89700,K209GJ,77106,US-OR,Roseburg,tx,43.23,-123.32,0.034,,,,3,us-fcc-lms,2026-12-28
 us-zpxfy,,,,89700,K209CP,88015,US-OR,Talent,tx,42.30,-122.75,0.01,,,,3,us-fcc-lms,2026-12-28
 us-aafee,,,,89700,KOTD,173179,US-OR,The Dalles,tx,45.71,-121.12,0.05,,,,3,us-fcc-lms,2026-12-28
 us-a3cv2,,,,89900,KHYK,766403,US-OR,Altamont,tx,42.27,-121.75,0.1,,,,3,us-fcc-lms,2026-12-28
 us-9pbgs,,,,89900,KBZR,765135,US-OR,Baker City,tx,44.78,-117.85,0.49,,,,3,us-fcc-lms,2026-12-28
-us-3d3m7,,,,89900,K210DS,92634,US-OR,Brookings,tx,41.97,-124.19,0.023,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,89900,K210DS,92634,US-OR,Brookings,tx,41.96,-124.18,0.023,,,,3,us-fcc-lms,2026-12-28
 us-3d3m7,,,,89900,K210DP,79206,US-OR,Coos Bay,tx,43.35,-124.24,0.062,,,,3,us-fcc-lms,2026-12-28
 us-2fv37,,,,89900,K210BY,85688,US-OR,Klamath Falls,tx,42.10,-121.63,0.01,,,,3,us-fcc-lms,2026-12-28
 us-3gbgm,,,,89900,K210AV,50596,US-OR,La Grande,tx,45.31,-117.74,0.061,,,,3,us-fcc-lms,2026-12-28
 us-zpxfy,,,,89900,K210CW,93817,US-OR,Newport,tx,44.68,-124.04,0.05,,,,3,us-fcc-lms,2026-12-28
-us-wdpxw,,,,89900,KQAC,59343,US-OR,Portland,tx,45.52,-122.75,3.2,,,,3,us-fcc-lms,2026-12-28
+us-wdpxw,,,,89900,KQAC,59343,US-OR,Portland,tx,45.52,-122.73,5.9,,,,3,us-fcc-lms,2026-12-28
 us-547gy,,,,89900,KKJA,92285,US-OR,Redmond,tx,44.44,-120.96,1.5,,,,3,us-fcc-lms,2026-12-28
 us-sv00y,,,,90100,KSOR,50622,US-OR,Ashland,tx,42.69,-123.23,38,,,,3,us-fcc-lms,2026-12-28
 us-2q4n6,,,,90100,KOBN,174446,US-OR,Burns,tx,43.57,-119.13,0.6,,,,3,us-fcc-lms,2026-12-28
@@ -122,12 +122,12 @@ us-3d3m7,,,,90500,K213DX,92774,US-OR,Hines,tx,43.57,-119.13,0.019,,,,3,us-fcc-lm
 us-sv00y,,,,90500,K213AI,63008,US-OR,Klamath Falls,tx,42.24,-121.77,0.015,,,,3,us-fcc-lms,2026-12-28
 us-8kjgt,,,,90500,KLCO,36516,US-OR,Newport,tx,44.76,-124.05,3,,,,3,us-fcc-lms,2026-12-28
 us-sv00y,,,,90500,K213BU,62988,US-OR,Port Orford,tx,42.74,-124.51,0.077,,,,3,us-fcc-lms,2026-12-28
-us-f7e1z,,,,90700,K214BO,21021,US-OR,Ashland,tx,42.30,-122.75,0.01,,,,3,us-fcc-lms,2026-12-28
+us-f7e1z,,,,90700,K214BO,21021,US-OR,Ashland,tx,42.30,-122.75,0.007,,,,3,us-fcc-lms,2026-12-28
 us-6krd8,,,,90700,KANL,92531,US-OR,Baker,tx,44.77,-117.88,0.25,,,,3,us-fcc-lms,2026-12-28
 us-3a76h,,,,90700,KMWR,93386,US-OR,Brookings,tx,42.12,-124.30,0.1,,,,3,us-fcc-lms,2026-12-28
 us-8hpb6,,,,90700,K214CI,60146,US-OR,Eugene,tx,44.20,-122.99,0.019,,,,3,us-fcc-lms,2026-12-28
 us-mgfbj,,,,90700,KXCR,172479,US-OR,Florence,tx,43.96,-124.08,0.9,,,,3,us-fcc-lms,2026-12-28
-us-3d3m7,,,,90700,K214FR,92615,US-OR,Island City,tx,45.30,-118.09,0.14,,,,3,us-fcc-lms,2026-12-28
+us-3d3m7,,,,90700,K214FR,92615,US-OR,Island City,tx,45.30,-118.09,0.115,,,,3,us-fcc-lms,2026-12-28
 us-f5xrg,,,,90700,K214AQ,50603,US-OR,Mount Vernon,tx,44.29,-119.04,0.025,,,,3,us-fcc-lms,2026-12-28
 us-n1pnd,,,,90700,KBOO,65755,US-OR,Portland,tx,45.49,-122.70,26.5,,,,3,us-fcc-lms,2026-12-28
 us-gkcgb,,,,90700,KRFR,765507,US-OR,Vale,tx,44.03,-117.09,3.4,,,,3,us-fcc-lms,2026-12-28
@@ -144,21 +144,21 @@ us-vtjyd,,,,91100,KVRN-FM,766272,US-OR,Brightwood,tx,45.33,-121.71,0.24,,,,3,us-
 us-vbv56,,,,91100,K216DR,88012,US-OR,Central Point,tx,42.35,-122.79,0.01,,,,3,us-fcc-lms,2026-12-28
 us-3d3m7,,,,91100,K216EH,91971,US-OR,Colton,tx,45.13,-122.29,0.01,,,,3,us-fcc-lms,2026-12-28
 us-87qq9,,,,91100,KLPL,763201,US-OR,Cove,tx,45.31,-117.73,0.018,,,,3,us-fcc-lms,2026-12-28
-us-4wajw,,,,91100,KWAX,62413,US-OR,Eugene,tx,44.00,-123.11,1.11,,,,3,us-fcc-lms,2026-12-28
+us-4wajw,,,,91100,KWAX,62413,US-OR,Eugene,tx,44.00,-123.11,21.5,,,,3,us-fcc-lms,2026-12-28
 us-dpkc6,,,,91100,KLXG,1698,US-OR,Grants Pass,tx,42.46,-123.31,0.5,,,,3,us-fcc-lms,2026-12-28
 us-zpxfy,,,,91100,K216EB,90504,US-OR,Hood River,tx,45.70,-121.54,0.01,,,,3,us-fcc-lms,2026-12-28
 us-kryjv,,,,91100,KRSO,763433,US-OR,Huntington,tx,44.43,-117.25,0.45,,,,3,us-fcc-lms,2026-12-28
 us-d1x1d,,,,91100,KXRY,66303,US-OR,Portland,tx,45.52,-122.66,0.09,,,,3,us-fcc-lms,2026-12-28
-us-mfhgf,,,,91100,KMCQ-LP,196133,US-OR,Salem,tx,44.92,-123.05,0.007,,,,3,us-fcc-lms,2026-12-28
+us-mfhgf,,,,91100,KMCQ-LP,196133,US-OR,Salem,tx,44.90,-123.09,0.007,,,,3,us-fcc-lms,2026-12-28
 us-yn9vw,,,,91100,KTMK,91082,US-OR,Tillamook,tx,45.47,-123.92,0.14,,,,3,us-fcc-lms,2026-12-28
 us-f5xrg,,,,91100,K216BI,50602,US-OR,"Valley Falls, Etc.",tx,42.39,-120.37,0.047,,,,3,us-fcc-lms,2026-12-28
 us-1z0rm,,,,91300,KOAB-FM,50609,US-OR,Bend,tx,44.08,-121.33,75,,,,3,us-fcc-lms,2026-12-28
 us-mzncp,,,,91300,KMHS-FM,91353,US-OR,Coos Bay,tx,43.37,-124.20,10,,,,3,us-fcc-lms,2026-12-28
-us-j1ts7,,,,91300,KDXA,176394,US-OR,Glendale,tx,42.77,-123.31,0.001,,,,3,us-fcc-lms,2026-12-28
+us-j1ts7,,,,91300,KDXA,176394,US-OR,Glendale,tx,42.73,-123.38,0.006,,,,3,us-fcc-lms,2026-12-28
 us-yqdfe,,,,91300,K217BO,50595,US-OR,Halfway,tx,44.88,-117.03,0.048,,,,3,us-fcc-lms,2026-12-28
 us-sv00y,,,,91300,K217AF,63006,US-OR,Langlois,tx,42.86,-124.45,0.087,,,,3,us-fcc-lms,2026-12-28
 us-4wajw,,,,91300,K217FZ,50618,US-OR,Newport,tx,44.64,-124.02,0.14,,,,3,us-fcc-lms,2026-12-28
-us-e9x4d,,,,91300,K217FG,67111,US-OR,South Astoria,tx,46.15,-123.84,0.25,,,,3,us-fcc-lms,2026-12-28
+us-e9x4d,,,,91300,K217FG,67111,US-OR,South Astoria,tx,46.15,-123.84,0.05,,,,3,us-fcc-lms,2026-12-28
 us-q917k,,,,91500,KDOB,172931,US-OR,Brookings,tx,42.12,-124.30,0.43,,,,3,us-fcc-lms,2026-12-28
 us-t3msn,,,,91500,KBSR,768351,US-OR,Burns,tx,43.58,-119.06,0.1,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,91500,K218DP,90439,US-OR,Cave Junction,tx,42.26,-123.66,0.01,,,,3,us-fcc-lms,2026-12-28
@@ -168,7 +168,7 @@ us-sv00y,,,,91500,K218AH,62995,US-OR,Gold Beach,tx,42.43,-124.42,0.047,,,,3,us-f
 us-v6ve2,,,,91500,K218BA,50604,US-OR,John Day,tx,44.43,-118.95,0.053,,,,3,us-fcc-lms,2026-12-28
 us-y42b9,,,,91500,K218EX,18853,US-OR,Klamath Falls,tx,42.22,-121.80,0.14,,,,3,us-fcc-lms,2026-12-28
 us-v5bw0,,,,91500,KOCR,768591,US-OR,Oakridge,tx,43.77,-122.41,0.03,,,,3,us-fcc-lms,2026-12-28
-us-f5xrg,,,,91500,KOPB-FM,50607,US-OR,Portland,tx,45.52,-122.75,41.25,,,,3,us-fcc-lms,2026-12-28
+us-f5xrg,,,,91500,KOPB-FM,50607,US-OR,Portland,tx,45.52,-122.75,73,,,,3,us-fcc-lms,2026-12-28
 us-9qy0k,,,,91500,KSRS,62158,US-OR,Roseburg,tx,43.21,-123.36,2,,,,3,us-fcc-lms,2026-12-28
 us-42xv6,,,,91500,K218AZ,50599,US-OR,The Dalles,tx,45.68,-120.91,0.01,,,,3,us-fcc-lms,2026-12-28
 us-qzctw,,,,91700,K219MD,93023,US-OR,Albany,tx,44.61,-123.07,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -193,29 +193,29 @@ us-rjhbk,,,,91900,K220IN,121763,US-OR,Portland,tx,45.52,-122.75,0.011,,,,3,us-fc
 us-3gbgm,,,,91900,K220DA,50594,US-OR,Richland,tx,44.86,-117.16,0.01,,,,3,us-fcc-lms,2026-12-28
 us-h2prm,,,,91900,K220AC,62955,US-OR,"Riddle, Etc.",tx,42.90,-123.29,0.14,,,,3,us-fcc-lms,2026-12-28
 us-sv00y,,,,91900,K220DQ,62969,US-OR,Roseburg,tx,43.21,-123.36,0.05,,,,3,us-fcc-lms,2026-12-28
-us-q7tk7,,,,91900,KWSO,13582,US-OR,Warm Springs,tx,44.84,-121.23,5.6,,,,3,us-fcc-lms,2026-12-28
+us-q7tk7,,,,91900,KWSO,13582,US-OR,Warm Springs,tx,44.84,-121.23,4.1,,,,3,us-fcc-lms,2026-12-28
 us-y6htw,,,,92100,KWVR-FM,70756,US-OR,Enterprise,tx,45.40,-117.39,0.032,,,,3,us-fcc-lms,2026-12-28
 us-hkg2r,,,,92100,K221CP,60310,US-OR,Grants Pass,tx,42.49,-123.31,0.2,,,,3,us-fcc-lms,2026-12-28
 us-4v70h,,,,92100,KGNY-LP,780098,US-OR,La Pine,tx,43.75,-121.49,0.018,,,,3,us-fcc-lms,2026-12-28
 us-d9nts,,,,92100,K221ED,142073,US-OR,Medford And Central,tx,42.36,-122.98,0.065,,,,3,us-fcc-lms,2026-12-28
 us-zzd49,,,,92100,KUMA-FM,166045,US-OR,Pilot Rock,tx,45.59,-119.00,6.9,,,,3,us-fcc-lms,2026-12-28
-us-pq2e6,,,,92100,KSYD,59341,US-OR,Reedsport,tx,43.70,-124.10,0.6,,,,3,us-fcc-lms,2026-12-28
+us-pq2e6,,,,92100,KSYD,59341,US-OR,Reedsport,tx,43.66,-124.19,0.6,,,,3,us-fcc-lms,2026-12-28
 us-j3xbz,,,,92300,KWRZ,59346,US-OR,Canyonville,tx,43.00,-123.36,0.85,,,,3,us-fcc-lms,2026-12-28
 us-4hmpe,,,,92300,KHRB-LP,134838,US-OR,Harrisburg,tx,44.27,-123.17,0.1,,,,3,us-fcc-lms,2026-12-28
-us-qe51d,,,,92300,KGON,2432,US-OR,Portland,tx,45.49,-122.70,42,,,,3,us-fcc-lms,2026-12-28
+us-qe51d,,,,92300,KGON,2432,US-OR,Portland,tx,45.49,-122.70,100,,,,3,us-fcc-lms,2026-12-28
 us-7nmwp,,,,92500,K223CS,82428,US-OR,Cave Junction,tx,42.26,-123.66,0.01,,,,3,us-fcc-lms,2026-12-28
 us-5hhpn,,,,92500,K223AO,36515,US-OR,Florence,tx,43.96,-124.08,0.05,,,,3,us-fcc-lms,2026-12-28
 us-3snkm,,,,92500,KGEL-LP,196167,US-OR,Jasper,tx,44.03,-123.01,0.004,,,,3,us-fcc-lms,2026-12-28
 us-jhfyz,,,,92500,KLAD-FM,3409,US-OR,Klamath Falls,tx,42.10,-121.63,63,,,,3,us-fcc-lms,2026-12-28
 us-rkx56,,,,92500,K223DJ,151166,US-OR,Prineville,tx,44.08,-121.33,0.25,,,,3,us-fcc-lms,2026-12-28
-us-bnf48,,,,92700,K224FY,141709,US-OR,Aumsville,tx,44.76,-122.75,0.188,,,,3,us-fcc-lms,2026-12-28
+us-bnf48,,,,92700,K224FY,141709,US-OR,Aumsville,tx,44.76,-122.75,0.14,,,,3,us-fcc-lms,2026-12-28
 us-mj3g5,,,,92700,KZHC-FM,62264,US-OR,Burns,tx,43.57,-119.13,0.47,,,,3,us-fcc-lms,2026-12-28
-us-k9sja,,,,92700,KGBR,62150,US-OR,Gold Beach,tx,42.40,-124.37,0.265,,,,3,us-fcc-lms,2026-12-28
+us-k9sja,,,,92700,KGBR,62150,US-OR,Gold Beach,tx,42.40,-124.36,0.265,,,,3,us-fcc-lms,2026-12-28
 us-psy6r,,,,92700,KGHV-LP,788120,US-OR,Long Creek,tx,44.71,-119.10,0.1,,,,3,us-fcc-lms,2026-12-28
 us-81jqy,,,,92700,KNCU,81725,US-OR,Newport,tx,44.76,-124.05,3.8,,,,3,us-fcc-lms,2026-12-28
 us-pfm91,,,,92700,K224DL,60136,US-OR,Portland,tx,45.52,-122.73,0.099,,,,3,us-fcc-lms,2026-12-28
 us-tc1vw,,,,92700,K224CN,84109,US-OR,Roseburg-Green,tx,43.20,-123.38,0.082,,,,3,us-fcc-lms,2026-12-28
-us-3pze8,,,,92700,KMSW,12439,US-OR,The Dalles,tx,45.59,-121.17,3.4,,,,3,us-fcc-lms,2026-12-28
+us-3pze8,,,,92700,KMSW,12439,US-OR,The Dalles,tx,45.65,-121.27,3.4,,,,3,us-fcc-lms,2026-12-28
 us-ypfnw,,,,92700,KOCF-LP,192870,US-OR,Veneta,tx,44.04,-123.37,0.06,,,,3,us-fcc-lms,2026-12-28
 us-dgtxz,,,,92900,KAYN-LP,195077,US-OR,Bay City,tx,45.53,-123.89,0.1,,,,3,us-fcc-lms,2026-12-28
 us-qhrdx,,,,92900,KRXF,49913,US-OR,Bend,tx,44.05,-121.53,100,,,,3,us-fcc-lms,2026-12-28
@@ -236,27 +236,27 @@ us-d2r1z,,,,93300,K227DC,27170,US-OR,Prineville,tx,44.44,-120.95,0.25,,,,3,us-fc
 us-x8x15,,,,93300,K227DU,156679,US-OR,Salem,tx,44.85,-123.12,0.25,,,,3,us-fcc-lms,2026-12-28
 us-tc1vw,,,,93300,KKNU,40887,US-OR,Springfield-Eugene,tx,44.00,-123.11,100,,,,3,us-fcc-lms,2026-12-28
 us-f5xrg,,,,93500,K228DT,50614,US-OR,Happy Hollow,tx,45.21,-123.76,0.01,,,,3,us-fcc-lms,2026-12-28
-us-nx1qd,,,,93500,KORV,48649,US-OR,Lakeview,tx,42.21,-120.33,1,,,,3,us-fcc-lms,2026-12-28
+us-nx1qd,,,,93500,KORV,48649,US-OR,Lakeview,tx,42.20,-120.33,1,,,,3,us-fcc-lms,2026-12-28
 us-j1nce,,,,93500,K228EU,87066,US-OR,Portland,tx,45.52,-122.75,0.099,,,,3,us-fcc-lms,2026-12-28
-us-3qdda,,,,93500,KACI-FM,49856,US-OR,The Dalles,tx,45.65,-121.27,2.2,,,,3,us-fcc-lms,2026-12-28
+us-3qdda,,,,93500,KACI-FM,49856,US-OR,The Dalles,tx,45.71,-121.11,2.2,,,,3,us-fcc-lms,2026-12-28
 us-8x9yb,,,,93700,K229AY,138127,US-OR,Baker City,tx,44.77,-117.88,0.013,,,,3,us-fcc-lms,2026-12-28
-us-38nzn,,,,93700,K229DI,202636,US-OR,Corvallis,tx,44.59,-123.23,0.12,,,,3,us-fcc-lms,2026-12-28
+us-38nzn,,,,93700,K229DI,202636,US-OR,Corvallis,tx,44.59,-123.23,0.014,,,,3,us-fcc-lms,2026-12-28
 us-1ky8q,,,,93700,K229DC,155834,US-OR,Eugene,tx,44.00,-123.11,0.25,,,,3,us-fcc-lms,2026-12-28
 us-aay81,,,,93700,KQFM,27076,US-OR,Hermiston,tx,45.49,-119.43,2,,,,3,us-fcc-lms,2026-12-28
 us-fh3wa,,,,93700,K229AX,141813,US-OR,John Day,tx,44.43,-118.96,0.22,,,,3,us-fcc-lms,2026-12-28
 us-et333,,,,93700,K229BN,156779,US-OR,La Grande,tx,45.44,-117.90,0.01,,,,3,us-fcc-lms,2026-12-28
-us-hkg2r,,,,93700,KTMT-FM,60313,US-OR,Medford,tx,42.30,-122.75,0.6,,,,3,us-fcc-lms,2026-12-28
+us-hkg2r,,,,93700,KTMT-FM,60313,US-OR,Medford,tx,42.08,-122.72,31,,,,3,us-fcc-lms,2026-12-28
 us-qa52h,,,,93700,KURT,198808,US-OR,Prineville,tx,44.44,-120.95,1,,,,3,us-fcc-lms,2026-12-28
 us-y2pav,,,,93700,KRLZ,198786,US-OR,Waldport,tx,44.64,-124.02,9,,,,3,us-fcc-lms,2026-12-28
 us-bgvd7,,,,93900,K230AD,40891,US-OR,Cottage Grove,tx,43.78,-123.04,0.25,,,,3,us-fcc-lms,2026-12-28
-us-wzntf,,,,93900,KPDQ-FM,58629,US-OR,Portland,tx,45.49,-122.70,20,,,,3,us-fcc-lms,2026-12-28
+us-wzntf,,,,93900,KPDQ-FM,58629,US-OR,Portland,tx,45.49,-122.70,52,,,,3,us-fcc-lms,2026-12-28
 us-kbhbm,,,,93900,K230CG,201526,US-OR,Roseburg,tx,43.21,-123.36,0.25,,,,3,us-fcc-lms,2026-12-28
 us-3cvbr,,,,94100,KYJJ,762174,US-OR,Boardman,tx,45.88,-119.80,3,,,,3,us-fcc-lms,2026-12-28
 us-11785,,,,94100,K231CY,148055,US-OR,Lebanon,tx,44.51,-122.96,0.25,,,,3,us-fcc-lms,2026-12-28
 us-pvmt8,,,,94100,K231CW,156664,US-OR,Medford,tx,42.35,-122.79,0.11,,,,3,us-fcc-lms,2026-12-28
 us-xhaxg,,,,94100,KOOZ,33248,US-OR,Myrtle Point,tx,42.96,-124.27,9,,,,3,us-fcc-lms,2026-12-28
 us-xgky6,,,,94100,KXIX,165965,US-OR,Sunriver,tx,44.05,-121.53,18.5,,,,3,us-fcc-lms,2026-12-28
-us-9rwhf,,,,94300,KZZR,82538,US-OR,Government Camp,tx,45.33,-121.71,6.5,,,,3,us-fcc-lms,2026-12-28
+us-9rwhf,,,,94300,KZZR,82538,US-OR,Government Camp,tx,45.33,-121.71,3.4,,,,3,us-fcc-lms,2026-12-28
 us-825w5,,,,94300,K232CK,50600,US-OR,Hood River,tx,45.74,-121.58,0.04,,,,3,us-fcc-lms,2026-12-28
 us-fbr5j,,,,94300,KFYL-LP,135215,US-OR,La Grande,tx,45.31,-118.07,0.1,,,,3,us-fcc-lms,2026-12-28
 us-kh12b,,,,94300,K232DB,79262,US-OR,Myrtle Creek,tx,42.90,-123.29,0.01,,,,3,us-fcc-lms,2026-12-28
@@ -265,7 +265,7 @@ us-nqbkh,,,,94300,KRRC-LP,192843,US-OR,Rogue River,tx,42.44,-123.16,0.1,,,,3,us-
 us-0y9mw,,,,94300,KSHD-LP,134026,US-OR,Shady Cove,tx,42.62,-122.81,0.1,,,,3,us-fcc-lms,2026-12-28
 us-fyb5d,,,,94300,K232FW,202038,US-OR,Tillamook,tx,45.46,-123.87,0.25,,,,3,us-fcc-lms,2026-12-28
 us-0ftzy,,,,94500,KJDY-FM,5907,US-OR,Canyon City,tx,44.30,-119.04,45,,,,3,us-fcc-lms,2026-12-28
-us-1p1nx,,,,94500,KMGE,40885,US-OR,Eugene,tx,44.00,-123.12,6,,,,3,us-fcc-lms,2026-12-28
+us-1p1nx,,,,94500,KMGE,40885,US-OR,Eugene,tx,44.00,-123.11,100,,,,3,us-fcc-lms,2026-12-28
 us-nmsxn,,,,94700,K234AD,70757,US-OR,Enterprise,tx,45.40,-117.39,0.01,,,,3,us-fcc-lms,2026-12-28
 us-67xa1,,,,94700,KRRM,60215,US-OR,Rogue River,tx,42.45,-123.22,0.13,,,,3,us-fcc-lms,2026-12-28
 us-0ehwn,,,,94900,KAGO-FM,198620,US-OR,Altamont,tx,42.10,-121.63,1.8,,,,3,us-fcc-lms,2026-12-28
@@ -273,7 +273,7 @@ us-hvapf,,,,94900,KBGE-FM1,165006,US-OR,Astoria,tx,46.19,-123.83,0.13,,,,3,us-fc
 us-hvapf,,,,94900,KBGE,8540,US-OR,Cannon Beach,tx,45.95,-123.94,7,,,,3,us-fcc-lms,2026-12-28
 us-kq15s,,,,94900,K235BF,152399,US-OR,Eugene,tx,44.00,-123.11,0.099,,,,3,us-fcc-lms,2026-12-28
 us-03vyy,,,,94900,KRAD-LP,135784,US-OR,Millersburg,tx,44.65,-123.02,0.014,,,,3,us-fcc-lms,2026-12-28
-us-0eayx,,,,94900,KTEE,4080,US-OR,North Bend,tx,43.39,-124.13,89,,,,3,us-fcc-lms,2026-12-28
+us-0eayx,,,,94900,KTEE,4080,US-OR,North Bend,tx,43.20,-124.30,89,,,,3,us-fcc-lms,2026-12-28
 us-b6dt4,,,,94900,KDJA,190435,US-OR,Terrebonne,tx,44.20,-120.98,2.4,,,,3,us-fcc-lms,2026-12-28
 us-7kqka,,,,95100,KZUN-LP,788308,US-OR,Helvetia,tx,45.61,-122.92,0.017,,,,3,us-fcc-lms,2026-12-28
 us-axny7,,,,95100,K236CI,138950,US-OR,Medford,tx,42.30,-122.75,0.115,,,,3,us-fcc-lms,2026-12-28
@@ -282,10 +282,10 @@ us-yj2db,,,,95100,KRHR,762181,US-OR,Odell,tx,45.66,-121.47,2.1,,,,3,us-fcc-lms,2
 us-687t2,,,,95100,KISN-LP,195134,US-OR,Portland,tx,45.45,-122.55,0.002,,,,3,us-fcc-lms,2026-12-28
 us-tgnr8,,,,95300,KBKR-FM,24795,US-OR,Baker,tx,44.79,-117.81,6,,,,3,us-fcc-lms,2026-12-28
 us-wb0h3,,,,95300,KURY-FM,35798,US-OR,Brookings,tx,42.12,-124.30,8.7,,,,3,us-fcc-lms,2026-12-28
-us-fa4de,,,,95300,KUJZ,30650,US-OR,Creswell,tx,43.92,-123.02,1.75,,,,3,us-fcc-lms,2026-12-28
+us-fa4de,,,,95300,KUJZ,30650,US-OR,Creswell,tx,44.00,-123.11,1.75,,,,3,us-fcc-lms,2026-12-28
 us-cwmtw,,,,95300,K237EC,51214,US-OR,"Florence, Etc.",tx,43.96,-124.08,0.25,,,,3,us-fcc-lms,2026-12-28
-us-1arfa,,,,95300,KLCR,82295,US-OR,Lakeview,tx,42.21,-120.33,0.78,,,,3,us-fcc-lms,2026-12-28
-us-32r1j,,,,95500,KBFF,949,US-OR,Portland,tx,45.49,-122.70,40,,,,3,us-fcc-lms,2026-12-28
+us-1arfa,,,,95300,KLCR,82295,US-OR,Lakeview,tx,42.20,-120.33,0.78,,,,3,us-fcc-lms,2026-12-28
+us-32r1j,,,,95500,KBFF,949,US-OR,Portland,tx,45.49,-122.70,100,,,,3,us-fcc-lms,2026-12-28
 us-1nv3b,,,,95500,K238AL,139540,US-OR,Reedsport,tx,43.68,-124.11,0.075,,,,3,us-fcc-lms,2026-12-28
 us-4evvd,,,,95700,KQAK,31175,US-OR,Bend,tx,44.08,-121.33,40,,,,3,us-fcc-lms,2026-12-28
 us-cmcvc,,,,95700,K239AL,147689,US-OR,Coos Bay,tx,43.35,-124.24,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -298,18 +298,18 @@ us-bksgq,,,,95900,K240BX,60400,US-OR,Christmas Valley,tx,43.16,-120.88,0.25,,,,3
 us-cq9ng,,,,95900,K240CZ,141196,US-OR,Tigard,tx,45.52,-122.73,0.08,,,,3,us-fcc-lms,2026-12-28
 us-z93vf,,,,96100,K241CA,138438,US-OR,Ashland,tx,42.30,-122.75,0.1,,,,3,us-fcc-lms,2026-12-28
 us-dwjb0,,,,96100,K241CW,200154,US-OR,Enterprise,tx,45.40,-117.39,0.098,,,,3,us-fcc-lms,2026-12-28
-us-qfhps,,,,96100,KZEL-FM,49822,US-OR,Eugene,tx,43.91,-123.03,100,,,,3,us-fcc-lms,2026-12-28
+us-qfhps,,,,96100,KZEL-FM,49822,US-OR,Eugene,tx,44.00,-123.11,100,,,,3,us-fcc-lms,2026-12-28
 us-mvg0s,,,,96100,K241AG,17571,US-OR,Grants Pass,tx,42.41,-123.28,0.1,,,,3,us-fcc-lms,2026-12-28
-us-94ksw,,,,96100,KSRV-FM,35638,US-OR,Ontario,tx,43.75,-116.10,6.5,,,,3,us-fcc-lms,2026-12-28
+us-94ksw,,,,96100,KSRV-FM,35638,US-OR,Ontario,tx,43.75,-116.10,49,,,,3,us-fcc-lms,2026-12-28
 us-1y775,,,,96100,KLKY,164091,US-OR,Stanfield,tx,45.49,-119.43,8.5,,,,3,us-fcc-lms,2026-12-28
 us-0mmm1,,,,96300,KKJC-LP,135679,US-OR,Mcminnville,tx,45.16,-123.16,0.1,,,,3,us-fcc-lms,2026-12-28
 us-jrb4y,,,,96300,K242DD,203199,US-OR,Roseburg,tx,43.21,-123.37,0.19,,,,3,us-fcc-lms,2026-12-28
 us-wgy7e,,,,96300,K242AX,147659,US-OR,The Dalles,tx,45.71,-121.12,0.25,,,,3,us-fcc-lms,2026-12-28
 us-2y7z3,,,,96300,KKWA,13581,US-OR,West Linn,tx,45.49,-122.70,1.4,,,,3,us-fcc-lms,2026-12-28
-us-wwxj1,,,,96500,KCYS-FM1,776450,US-OR,Astoria,tx,46.19,-123.84,0.099,,,,3,us-fcc-lms,2026-12-28
-us-my1j7,,,,96500,KBDN,13875,US-OR,Bandon,tx,43.01,-124.43,1.05,,,,3,us-fcc-lms,2026-12-28
-us-zmfd5,,,,96500,KJIV-FM2,790154,US-OR,Bend,tx,44.06,-121.31,0.005,,,,3,us-fcc-lms,2026-12-28
-us-tk77t,,,,96500,K243CW,202638,US-OR,Corvallis,tx,44.59,-123.23,0.08,,,,3,us-fcc-lms,2026-12-28
+us-tvm9g,,,,96500,KCYS-FM1,776450,US-OR,Astoria,tx,46.19,-123.84,0.099,,,,3,us-fcc-lms,2026-12-28
+us-my1j7,,,,96500,KBDN,13875,US-OR,Bandon,tx,42.96,-124.27,1.05,,,,3,us-fcc-lms,2026-12-28
+us-t6kc7,,,,96500,KJIV-FM2,790154,US-OR,Bend,tx,44.06,-121.31,0.005,,,,3,us-fcc-lms,2026-12-28
+us-tk77t,,,,96500,K243CW,202638,US-OR,Corvallis,tx,44.59,-123.23,0.01,,,,3,us-fcc-lms,2026-12-28
 us-emjde,,,,96500,KDGW-LP,196907,US-OR,Grants Pass,tx,42.43,-123.29,0.1,,,,3,us-fcc-lms,2026-12-28
 us-4jefn,,,,96500,K243AF,19556,US-OR,Jacksonville,tx,42.35,-122.79,0.25,,,,3,us-fcc-lms,2026-12-28
 us-t6kc7,,,,96500,KJIV,185102,US-OR,Madras,tx,44.44,-120.95,1,,,,3,us-fcc-lms,2026-12-28
@@ -318,9 +318,9 @@ us-tvm9g,,,,96500,KCYS,78427,US-OR,Seaside,tx,45.95,-123.94,6,,,,3,us-fcc-lms,20
 us-bheft,,,,96500,KPIK-LP,133093,US-OR,Stayton,tx,44.76,-122.75,0.1,,,,3,us-fcc-lms,2026-12-28
 us-nmsxn,,,,96500,K243AA,24799,US-OR,"Union, Etc.",tx,45.31,-117.74,0.089,,,,3,us-fcc-lms,2026-12-28
 us-cmxq7,,,,96700,K244DL,49820,US-OR,Cottage Grove,tx,43.78,-123.04,0.25,,,,3,us-fcc-lms,2026-12-28
-us-96rb4,,,,96700,KCRF-FM,50003,US-OR,Lincoln City,tx,44.76,-124.05,6.3,,,,3,us-fcc-lms,2026-12-28
+us-96rb4,,,,96700,KCRF-FM,50003,US-OR,Lincoln City,tx,44.76,-124.05,19.5,,,,3,us-fcc-lms,2026-12-28
 us-pjc58,,,,96700,KICN-LP,196547,US-OR,Portland,tx,45.45,-122.86,0.004,,,,3,us-fcc-lms,2026-12-28
-us-wjjr5,,,,96700,KNUM-LP,196097,US-OR,Portland,tx,45.51,-122.60,0.011,,,,3,us-fcc-lms,2026-12-28
+us-wjjr5,,,,96700,KNUM-LP,196097,US-OR,Portland,tx,45.54,-122.57,0.011,,,,3,us-fcc-lms,2026-12-28
 us-cprfp,,,,96700,K244FG,39482,US-OR,Salem,tx,44.85,-123.12,0.13,,,,3,us-fcc-lms,2026-12-28
 us-28gq1,,,,96900,K245DI,202171,US-OR,Albany,tx,44.65,-123.02,0.25,,,,3,us-fcc-lms,2026-12-28
 us-mpjw3,,,,96900,K245AA,839,US-OR,Eugene,tx,44.00,-123.11,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -329,7 +329,7 @@ us-kmt34,,,,96900,KROG-FM1,160191,US-OR,Medford,tx,42.36,-122.98,2,,,,3,us-fcc-l
 us-91rcb,,,,96900,K245AF,149243,US-OR,The Dalles,tx,45.62,-121.09,0.099,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,97100,K246BB,139146,US-OR,Keno,tx,42.15,-121.77,0.115,,,,3,us-fcc-lms,2026-12-28
 us-6pn7e,,,,97100,KYCH-FM,35034,US-OR,Portland,tx,45.49,-122.70,100,,,,3,us-fcc-lms,2026-12-28
-us-06n99,,,,97300,K247CR,201360,US-OR,Albany,tx,44.65,-123.27,0.099,,,,3,us-fcc-lms,2026-12-28
+us-06n99,,,,97300,K247CR,201360,US-OR,Albany,tx,44.61,-123.10,0.001,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,97300,K247AQ,139138,US-OR,Ashland,tx,42.08,-122.70,0.01,,,,3,us-fcc-lms,2026-12-28
 us-mrbqw,,,,97300,KSHR-FM,13872,US-OR,Coquille,tx,43.25,-124.11,30,,,,3,us-fcc-lms,2026-12-28
 us-mk5qx,,,,97300,KEPW-LP,196953,US-OR,Eugene,tx,44.05,-123.11,0.1,,,,3,us-fcc-lms,2026-12-28
@@ -340,14 +340,14 @@ us-4hrn8,,,,97500,KZAS-LP,133172,US-OR,Hood River,tx,45.70,-121.52,0.1,,,,3,us-f
 us-hs7ed,,,,97500,KSHL,198769,US-OR,Lincoln Beach,tx,44.76,-124.05,7,,,,3,us-fcc-lms,2026-12-28
 us-rch35,,,,97500,K248BS,84930,US-OR,Newberg,tx,45.35,-122.99,0.065,,,,3,us-fcc-lms,2026-12-28
 us-162y0,,,,97500,K248DD,156809,US-OR,Portland,tx,45.45,-122.55,0.175,,,,3,us-fcc-lms,2026-12-28
-us-55rgh,,,,97700,KKWL,189493,US-OR,Butte Falls,tx,42.51,-122.58,1.8,,,,3,us-fcc-lms,2026-12-28
-us-1g99b,,,,97700,KEQB,63205,US-OR,Coburg,tx,44.10,-123.16,3.2,,,,3,us-fcc-lms,2026-12-28
-us-p2f7d,,,,97700,KRWL-LP,195028,US-OR,Coquille,tx,43.19,-124.18,0.1,,,,3,us-fcc-lms,2026-12-28
+us-55rgh,,,,97700,KKWL,189493,US-OR,Butte Falls,tx,42.53,-122.64,1.8,,,,3,us-fcc-lms,2026-12-28
+us-1g99b,,,,97700,KEQB,63205,US-OR,Coburg,tx,44.00,-123.11,3.2,,,,3,us-fcc-lms,2026-12-28
+us-p2f7d,,,,97700,KRWL-LP,195028,US-OR,Coquille,tx,43.15,-124.17,0.1,,,,3,us-fcc-lms,2026-12-28
 us-55rgh,,,,97700,KKWL-FM1,201878,US-OR,Medford,tx,42.36,-122.98,0.3,,,,3,us-fcc-lms,2026-12-28
 us-0gs17,,,,97900,KLVP,12501,US-OR,Aloha,tx,45.49,-122.70,54,,,,3,us-fcc-lms,2026-12-28
 us-zg7sz,,,,97900,KBOG-LP,197186,US-OR,Bandon,tx,43.12,-124.40,0.1,,,,3,us-fcc-lms,2026-12-28
 us-qvjtm,,,,97900,K250BZ,203196,US-OR,Grants Pass,tx,42.47,-123.31,0.25,,,,3,us-fcc-lms,2026-12-28
-us-06yre,,,,97900,KZTB,953,US-OR,Milton-Freewater,tx,45.79,-118.27,100,,,,3,us-fcc-lms,2026-12-28
+us-06yre,,,,97900,KZTB,953,US-OR,Milton-Freewater,tx,45.79,-118.17,100,,,,3,us-fcc-lms,2026-12-28
 us-4wajw,,,,97900,K250BK,17414,US-OR,Roseburg,tx,43.20,-123.38,0.19,,,,3,us-fcc-lms,2026-12-28
 us-8p57f,,,,98100,KBWR-LP,135517,US-OR,Burns,tx,43.59,-119.06,0.051,,,,3,us-fcc-lms,2026-12-28
 us-cv274,,,,98100,KJAJ-LP,196932,US-OR,Coos Bay,tx,43.39,-124.28,0.1,,,,3,us-fcc-lms,2026-12-28
@@ -356,22 +356,23 @@ us-3hanf,,,,98100,K251AX,24825,US-OR,Medford,tx,42.35,-122.79,0.041,,,,3,us-fcc-
 us-xpsma,,,,98100,K251CD,157036,US-OR,Seaside,tx,45.98,-123.92,0.25,,,,3,us-fcc-lms,2026-12-28
 us-1ffnk,,,,98100,K251CY,30652,US-OR,Springfield,tx,44.00,-123.11,0.195,,,,3,us-fcc-lms,2026-12-28
 us-yaeaj,,,,98300,KFFD-LP,196609,US-OR,Beaverton,tx,45.52,-122.66,0.1,,,,3,us-fcc-lms,2026-12-28
-us-hvd0a,,,,98300,KTWS,13579,US-OR,Bend,tx,44.03,-121.21,23,,,,3,us-fcc-lms,2026-12-28
+us-hvd0a,,,,98300,KTWS,13579,US-OR,Bend,tx,44.08,-121.33,23,,,,3,us-fcc-lms,2026-12-28
 us-wt950,,,,98300,KTUP,184143,US-OR,Dallas,tx,44.85,-123.12,2.6,,,,3,us-fcc-lms,2026-12-28
 us-3hanf,,,,98300,KLDR,24821,US-OR,Harbeck-Fruitdale,tx,42.38,-123.28,1.85,,,,3,us-fcc-lms,2026-12-28
-us-0gpmw,,,,98300,KPPK,164098,US-OR,Rainier,tx,46.17,-122.96,1.6,,,,3,us-fcc-lms,2026-12-28
+us-0gpmw,,,,98300,KPPK,164098,US-OR,Rainier,tx,46.18,-122.96,1.6,,,,3,us-fcc-lms,2026-12-28
 us-t1ndv,,,,98300,K252EN,155822,US-OR,Rockford,tx,45.70,-121.54,0.25,,,,3,us-fcc-lms,2026-12-28
 us-qb6t5,,,,98300,K252CP,32955,US-OR,Roseburg,tx,43.20,-123.38,0.019,,,,3,us-fcc-lms,2026-12-28
 us-f5xrg,,,,98300,K252DL,92367,US-OR,Walton,tx,44.07,-123.63,0.008,,,,3,us-fcc-lms,2026-12-28
-us-4nshf,,,,98500,K253CF,12502,US-OR,Cottage Grove,tx,43.78,-123.04,0.25,,,,3,us-fcc-lms,2026-12-28
+us-4nshf,,,,98500,K253CF,12502,US-OR,Cottage Grove,tx,43.78,-123.04,0.25,,,2026-12-28,3,us-fcc-lms,2026-12-28
+us-tn2yc,,,,98500,K253CF,12502,US-OR,Cottage Grove,tx,43.78,-123.04,0.25,,,,3,us-fcc-lms,2026-12-28
 us-p385f,,,,98500,KHIC,190240,US-OR,Keno,tx,42.22,-121.80,20,,,,3,us-fcc-lms,2026-12-28
 us-28q5a,,,,98700,K254BT,27231,US-OR,Cave Junction,tx,42.26,-123.66,0.071,,,,3,us-fcc-lms,2026-12-28
-us-s2p65,,,,98700,KYTT-FM,29596,US-OR,Coos Bay,tx,43.39,-124.13,13,,,,3,us-fcc-lms,2026-12-28
+us-s2p65,,,,98700,KYTT-FM,29596,US-OR,Coos Bay,tx,43.46,-124.10,13,,,,3,us-fcc-lms,2026-12-28
 us-vgjbc,,,,98700,K254DN,202478,US-OR,Eugene,tx,44.00,-123.12,0.099,,,,3,us-fcc-lms,2026-12-28
 us-dwecf,,,,98700,K254BS,27230,US-OR,Grants Pass,tx,42.41,-123.28,0.099,,,,3,us-fcc-lms,2026-12-28
 us-mck4d,,,,98700,KUBQ,24796,US-OR,Lostine,tx,45.40,-117.39,0.155,,,,3,us-fcc-lms,2026-12-28
 us-g30ep,,,,98700,KWPB-LP,133784,US-OR,Newport,tx,44.65,-124.05,0.1,,,,3,us-fcc-lms,2026-12-28
-us-x5rm6,,,,98700,KARO,57066,US-OR,Nyssa,tx,43.75,-116.10,1.1,,,,3,us-fcc-lms,2026-12-28
+us-x5rm6,,,,98700,KARO,57066,US-OR,Nyssa,tx,43.75,-116.10,11.5,,,,3,us-fcc-lms,2026-12-28
 us-b74aq,,,,98700,KUPL,4114,US-OR,Portland,tx,45.52,-122.73,25,,,,3,us-fcc-lms,2026-12-28
 us-4wajw,,,,98900,K255CA,36520,US-OR,Bend,tx,44.08,-121.33,0.092,,,,3,us-fcc-lms,2026-12-28
 us-qb6t5,,,,98900,K255AJ,83034,US-OR,Myrtle Creek,tx,42.90,-123.29,0.01,,,,3,us-fcc-lms,2026-12-28
@@ -386,13 +387,13 @@ us-qfhps,,,,99300,K257EB,156832,US-OR,Riddle/Days Creek,tx,42.90,-123.29,0.01,,,
 us-8cwq2,,,,99300,K257DT,93694,US-OR,Sunriver,tx,43.83,-121.35,0.019,,,,3,us-fcc-lms,2026-12-28
 us-v82gf,,,,99500,K258AR,139549,US-OR,Cloverdale,tx,44.12,-123.00,0.01,,,,3,us-fcc-lms,2026-12-28
 us-tvs4w,,,,99500,KFSL-LP,134334,US-OR,Fossil,tx,45.01,-120.21,0.1,,,,3,us-fcc-lms,2026-12-28
-us-6n5zb,,,,99500,KZLY,191488,US-OR,Ione,tx,45.50,-119.83,1.8,,,,3,us-fcc-lms,2026-12-28
+us-6n5zb,,,,99500,KZLY,191488,US-OR,Ione,tx,45.49,-119.43,1.8,,,,3,us-fcc-lms,2026-12-28
 us-mq50b,,,,99500,KFXX-FM,23246,US-OR,Klamath Falls,tx,42.22,-121.80,60,,,,3,us-fcc-lms,2026-12-28
 us-hnswb,,,,99500,K258BM,79170,US-OR,La Grande,tx,45.35,-118.12,0.099,,,,3,us-fcc-lms,2026-12-28
 us-t5yrp,,,,99500,K258DB,60309,US-OR,Phoenix,tx,42.30,-122.75,0.011,,,,3,us-fcc-lms,2026-12-28
-us-ynv05,,,,99500,KWJJ-FM,13738,US-OR,Portland,tx,45.49,-122.70,23,,,,3,us-fcc-lms,2026-12-28
+us-ynv05,,,,99500,KWJJ-FM,13738,US-OR,Portland,tx,45.49,-122.70,52,,,,3,us-fcc-lms,2026-12-28
 us-tyk4p,,,,99500,KJMX,20434,US-OR,Reedsport,tx,43.68,-124.11,11,,,,3,us-fcc-lms,2026-12-28
-us-emb9r,,,,99700,KMTK,88428,US-OR,Bend,tx,44.02,-121.23,26,,,,3,us-fcc-lms,2026-12-28
+us-emb9r,,,,99700,KMTK,88428,US-OR,Bend,tx,44.08,-121.33,26,,,,3,us-fcc-lms,2026-12-28
 us-tr1yw,,,,99700,K259DE,202475,US-OR,Cottage Grove,tx,43.78,-123.04,0.2,,,,3,us-fcc-lms,2026-12-28
 us-mh6q6,,,,99700,K259CR,18716,US-OR,Milton-Freewater,tx,45.99,-118.18,0.17,,,,3,us-fcc-lms,2026-12-28
 us-q89fq,,,,99700,KQUA-LP,196467,US-OR,Roseburg,tx,43.21,-123.34,0.1,,,,3,us-fcc-lms,2026-12-28
@@ -407,11 +408,11 @@ us-m57dy,,,,100100,K261DO,88016,US-OR,Bend,tx,44.08,-121.33,0.099,,,,3,us-fcc-lm
 us-0ayvf,,,,100100,K261BH,52138,US-OR,Heppner,tx,45.39,-119.51,0.048,,,,3,us-fcc-lms,2026-12-28
 us-rr9sh,,,,100300,KLAH-LP,784583,US-OR,Enterprise,tx,45.43,-117.27,0.1,,,,3,us-fcc-lms,2026-12-28
 us-28q5a,,,,100300,KRWQ,27229,US-OR,Gold Hill,tx,42.45,-123.06,30,,,,3,us-fcc-lms,2026-12-28
-us-2y47n,,,,100300,KKRZ,11280,US-OR,Portland,tx,45.52,-122.75,100,,,,3,us-fcc-lms,2026-12-28
-us-crke2,,,,100500,KMME,66971,US-OR,Cottage Grove,tx,43.74,-123.09,10.5,,,,3,us-fcc-lms,2026-12-28
+us-2y47n,1C3B,A0,,100300,KKRZ,11280,US-OR,Portland,tx,45.52,-122.75,100,,,,3,us-fcc-lms,2026-12-29
+us-crke2,,,,100500,KMME,66971,US-OR,Cottage Grove,tx,43.76,-123.04,10.5,,,,3,us-fcc-lms,2026-12-28
 us-86t9n,,,,100500,K263AF,77274,US-OR,Sweet Home,tx,44.40,-122.86,0.25,,,,3,us-fcc-lms,2026-12-28
 us-zx4qg,,,,100500,K263BT,155791,US-OR,The Dalles,tx,45.71,-121.12,0.25,,,,3,us-fcc-lms,2026-12-28
-us-8w1rj,,,,100700,KHSS,34540,US-OR,Athena,tx,45.99,-118.18,1.3,,,,3,us-fcc-lms,2026-12-28
+us-8w1rj,,,,100700,KHSS,34540,US-OR,Athena,tx,45.99,-118.18,6.3,,,,3,us-fcc-lms,2026-12-28
 us-xa0a5,,,,100700,KMGX,59691,US-OR,Bend,tx,44.08,-121.33,50,,,,3,us-fcc-lms,2026-12-28
 us-kxfzz,,,,100700,KCIW-LP,195257,US-OR,"Brookings, Or",tx,42.05,-124.28,0.1,,,,3,us-fcc-lms,2026-12-28
 us-qf862,,,,100700,KLYF-LP,134965,US-OR,Coquille,tx,43.18,-124.22,0.1,,,,3,us-fcc-lms,2026-12-28
@@ -429,32 +430,32 @@ us-1p1nx,,,,100900,K265CZ,40888,US-OR,Oakridge,tx,43.78,-122.40,0.12,,,,3,us-fcc
 us-4n50c,,,,100900,KSKR-FM,69657,US-OR,Sutherlin,tx,43.37,-123.36,3.6,,,,3,us-fcc-lms,2026-12-28
 us-5r4r7,,,,101100,K266CD,155850,US-OR,Coos Bay,tx,43.35,-124.24,0.25,,,,3,us-fcc-lms,2026-12-28
 us-0jpqs,,,,101100,KTJN-LP,134580,US-OR,Gold Beach,tx,42.41,-124.42,0.1,,,,3,us-fcc-lms,2026-12-28
-us-shafy,,,,101100,KXL-FM,26932,US-OR,Portland,tx,45.52,-122.73,22.5,,,,3,us-fcc-lms,2026-12-28
-us-gvx12,,,,101100,KLMD,166023,US-OR,Talent,tx,42.36,-122.81,5.5,,,,3,us-fcc-lms,2026-12-28
+us-shafy,,,,101100,KXL-FM,26932,US-OR,Portland,tx,45.52,-122.73,100,,,,3,us-fcc-lms,2026-12-28
+us-gvx12,,,,101100,KLMD,166023,US-OR,Talent,tx,42.30,-122.75,5.5,,,,3,us-fcc-lms,2026-12-28
 us-yvkct,,,,101300,K267AD,76887,US-OR,"Cave Junction, Etc.",tx,42.26,-123.66,0.01,,,,3,us-fcc-lms,2026-12-28
 us-kh12b,,,,101300,K267CF,157118,US-OR,Klamath Falls,tx,42.07,-121.97,0.01,,,,3,us-fcc-lms,2026-12-28
 us-v6hqc,,,,101300,K267CE,155405,US-OR,La Grande,tx,45.31,-117.73,0.135,,,,3,us-fcc-lms,2026-12-28
 us-3d3m7,,,,101300,K267BM,90378,US-OR,Langlois,tx,42.96,-124.27,0.01,,,,3,us-fcc-lms,2026-12-28
 us-q737w,,,,101500,K268GF,86453,US-OR,Ashland,tx,42.30,-122.75,0.053,,,,3,us-fcc-lms,2026-12-28
-us-hhwph,,,,101500,KFLY,39574,US-OR,Corvallis,tx,44.64,-123.27,28,,,,3,us-fcc-lms,2026-12-28
+us-hhwph,,,,101500,KFLY,39574,US-OR,Corvallis,tx,44.29,-123.54,28,,,,3,us-fcc-lms,2026-12-28
 us-9fcpk,,,,101500,K268BZ,62983,US-OR,"Grants Pass, Etc.",tx,42.47,-123.30,0.047,,,,3,us-fcc-lms,2026-12-28
-us-4664z,,,,101500,KVRN-LP,196380,US-OR,Portland,tx,45.54,-122.57,0.013,,,,3,us-fcc-lms,2026-12-28
+us-4664z,,,,101500,KVRN-LP,196380,US-OR,Portland,tx,45.49,-122.51,0.05,,,,3,us-fcc-lms,2026-12-28
 us-4qjzb,,,,101500,KYQT-LP,195722,US-OR,Portland,tx,45.46,-122.87,0.01,,,,3,us-fcc-lms,2026-12-28
 us-6xx9n,,,,101500,KDLZ,185138,US-OR,The Dalles,tx,45.71,-121.11,0.57,,,,3,us-fcc-lms,2026-12-28
 us-y4snb,,,,101700,K269GM,62998,US-OR,Brookings,tx,42.05,-124.23,0.25,,,,3,us-fcc-lms,2026-12-28
 us-yp02c,,,,101700,KLRR,12510,US-OR,Redmond,tx,44.08,-121.33,23,,,,3,us-fcc-lms,2026-12-28
 us-4j4v3,,,,101900,KCMX-FM,57434,US-OR,Ashland,tx,42.30,-122.75,42,,,,3,us-fcc-lms,2026-12-28
 us-eg69d,,,,101900,K270BJ,36521,US-OR,Cottage Grove,tx,43.78,-123.04,0.25,,,,3,us-fcc-lms,2026-12-28
-us-5kcsd,,,,101900,KINK,53068,US-OR,Portland,tx,45.52,-122.75,40,,,,3,us-fcc-lms,2026-12-28
-us-stvmw,,,,101900,KNHK-FM,78697,US-OR,Weston,tx,45.79,-118.17,0.6,,,,3,us-fcc-lms,2026-12-28
+us-5kcsd,,,,101900,KINK,53068,US-OR,Portland,tx,45.52,-122.73,100,,,,3,us-fcc-lms,2026-12-28
+us-stvmw,,,,101900,KNHK-FM,78697,US-OR,Weston,tx,45.79,-118.17,13.5,,,,3,us-fcc-lms,2026-12-28
 us-h4fqe,,,,102100,KEGB-LP,193068,US-OR,Bend,tx,44.08,-121.33,0.002,,,,3,us-fcc-lms,2026-12-28
 us-1nv3b,,,,102100,K271AR,143727,US-OR,Coos Bay,tx,43.35,-124.24,0.062,,,,3,us-fcc-lms,2026-12-28
 us-qfhps,,,,102100,K271BL,57282,US-OR,Roseburg,tx,43.20,-123.38,0.062,,,,3,us-fcc-lms,2026-12-28
 us-kh12b,,,,102300,K272FM,28318,US-OR,Azalea,tx,42.70,-123.23,0.01,,,,3,us-fcc-lms,2026-12-28
-us-5h0vt,,,,102300,KEHK,7989,US-OR,Brownsville,tx,44.44,-122.99,100,,,,3,us-fcc-lms,2026-12-28
+us-5h0vt,,,,102300,KEHK,7989,US-OR,Brownsville,tx,44.00,-123.12,100,,,,3,us-fcc-lms,2026-12-28
 us-vvwhe,,,,102300,KWRL,24797,US-OR,La Grande,tx,45.12,-117.78,25,,,,3,us-fcc-lms,2026-12-28
 us-68dbg,,,,102300,K272EL,149924,US-OR,Portland,tx,45.52,-122.75,0.099,,,,3,us-fcc-lms,2026-12-28
-us-y5ys0,,,,102300,KCRX-FM,33946,US-OR,Seaside,tx,45.91,-123.94,10.5,,,,3,us-fcc-lms,2026-12-28
+us-y5ys0,,,,102300,KCRX-FM,33946,US-OR,Seaside,tx,45.95,-123.94,10.5,,,,3,us-fcc-lms,2026-12-28
 us-sv00y,,,,102300,K272FC,156569,US-OR,Voorhies,tx,42.30,-122.75,0.099,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,102500,K273AJ,91973,US-OR,Elwood,tx,45.13,-122.29,0.01,,,,3,us-fcc-lms,2026-12-28
 us-r0xn8,,,,102500,K273DF,201511,US-OR,Klamath Falls,tx,42.22,-121.82,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -466,24 +467,24 @@ us-k10qv,,,,102900,K275CX,156576,US-OR,Eugene,tx,44.00,-123.11,0.25,,,,3,us-fcc-
 us-3tsn7,,,,102900,K275CH,60147,US-OR,Gresham,tx,45.52,-122.75,0.099,,,,3,us-fcc-lms,2026-12-28
 us-aryys,,,,102900,K275AI,148080,US-OR,Oak Grove,tx,45.70,-121.54,0.067,,,,3,us-fcc-lms,2026-12-28
 us-7d151,,,,102900,KHKO,191545,US-OR,Prairie City,tx,44.38,-118.97,1.1,,,,3,us-fcc-lms,2026-12-28
-us-zqb68,,,,102900,KSJJ,63433,US-OR,Redmond,tx,44.08,-121.33,5.4,,,,3,us-fcc-lms,2026-12-28
+us-zqb68,,,,102900,KSJJ,63433,US-OR,Redmond,tx,44.05,-121.53,100,,,,3,us-fcc-lms,2026-12-28
 us-f5xrg,,,,103100,K276BU,50601,US-OR,Corvallis,tx,44.64,-123.27,0.015,,,,3,us-fcc-lms,2026-12-28
 us-ye0pb,,,,103100,K276FP,27227,US-OR,Jacksonville,tx,42.29,-123.01,0.25,,,,3,us-fcc-lms,2026-12-28
 us-7vctm,,,,103100,K276IH,57283,US-OR,Mapleton,tx,44.05,-123.84,0.14,,,,3,us-fcc-lms,2026-12-28
 us-rjhbk,,,,103100,K276EO,139145,US-OR,Merlin,tx,42.49,-123.31,0.01,,,,3,us-fcc-lms,2026-12-28
 us-jrrwf,,,,103100,KPAI-LP,133953,US-OR,"Paisley,Or",tx,42.69,-120.54,0.08,,,,3,us-fcc-lms,2026-12-28
 us-z49jz,,,,103100,K276GF,149204,US-OR,Pendleton,tx,45.59,-118.58,0.19,,,,3,us-fcc-lms,2026-12-28
-us-rzn99,,,,103100,KRSB-FM,7119,US-OR,Roseburg,tx,43.25,-123.64,2.75,,,,3,us-fcc-lms,2026-12-28
+us-rzn99,,,,103100,KRSB-FM,7119,US-OR,Roseburg,tx,43.21,-123.36,2.75,,,,3,us-fcc-lms,2026-12-28
 us-2pe7x,,,,103100,K276EE,81601,US-OR,The Dalles,tx,45.51,-121.19,0.25,,,,3,us-fcc-lms,2026-12-28
 us-amj8v,,,,103100,KVBL,189562,US-OR,Union,tx,45.31,-117.73,0.95,,,,3,us-fcc-lms,2026-12-28
-us-1wxbz,,,,103300,KKCW,68210,US-OR,Beaverton,tx,45.52,-122.75,100,,,,3,us-fcc-lms,2026-12-28
 us-zvacs,,,,103300,K277CT,156660,US-OR,Cottage Grove,tx,43.78,-123.04,0.25,,,,3,us-fcc-lms,2026-12-28
-us-nm180,,,,103300,KKFO-LP,788222,US-OR,Klamath Falls,tx,42.24,-121.77,0.051,,,,3,us-fcc-lms,2026-12-28
+us-nm180,,,,103300,KKFO-LP,788222,US-OR,Klamath Falls,tx,42.22,-121.75,0.1,,,,3,us-fcc-lms,2026-12-28
 us-bksgq,,,,103300,K277BH,24672,US-OR,Madras,tx,44.58,-121.15,0.25,,,,3,us-fcc-lms,2026-12-28
+us-1wxbz,1AB2,A0,,103300,KKCW,68210,US-OR,Beaverton,tx,45.52,-122.75,100,,,,3,us-fcc-lms,2026-12-29
 us-wf1pp,,,,103500,K278CW,203229,US-OR,Astoria,tx,46.18,-123.80,0.25,,,,3,us-fcc-lms,2026-12-28
 us-sqexf,,,,103500,KLDZ,40983,US-OR,Medford,tx,42.29,-123.01,100,,,,3,us-fcc-lms,2026-12-28
 us-w5vhx,,,,103500,KWHT,644,US-OR,Pendleton,tx,45.80,-118.38,100,,,,3,us-fcc-lms,2026-12-28
-us-4nshf,,,,103700,KNRQ,61987,US-OR,Harrisburg,tx,44.60,-123.05,100,,,,3,us-fcc-lms,2026-12-28
+us-4nshf,,,,103700,KNRQ,61987,US-OR,Harrisburg,tx,44.00,-123.12,100,,,,3,us-fcc-lms,2026-12-28
 us-8h4ch,,,,103700,K279BO,60141,US-OR,Portland,tx,45.52,-122.75,0.099,,,,3,us-fcc-lms,2026-12-28
 us-kmt34,,,,103700,K279AJ,13709,US-OR,Roseburg,tx,43.20,-123.38,0.075,,,,3,us-fcc-lms,2026-12-28
 us-t8hty,,,,103900,K280GM,140552,US-OR,Central Point,tx,42.42,-122.86,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -495,15 +496,15 @@ us-ad53y,,,,103900,K280BJ,7117,US-OR,Sutherlin,tx,43.37,-123.36,0.004,,,,3,us-fc
 us-dned0,,,,103900,K280FJ,88557,US-OR,The Dalles,tx,45.65,-121.27,0.24,,,,3,us-fcc-lms,2026-12-28
 us-7vctm,,,,104100,K281AH,81842,US-OR,Florence,tx,43.96,-124.08,0.25,,,,3,us-fcc-lms,2026-12-28
 us-tc1vw,,,,104100,K281AF,40892,US-OR,Oakridge,tx,43.78,-122.40,0.14,,,,3,us-fcc-lms,2026-12-28
-us-q43yv,,,,104100,KPOZ,50553,US-OR,Scappoose,tx,45.52,-122.73,7.4,,,,3,us-fcc-lms,2026-12-28
-us-4hev3,,,,104100,KWPK-FM,59365,US-OR,Sisters,tx,44.07,-121.32,34,,,,3,us-fcc-lms,2026-12-28
+us-q43yv,,,,104100,KPOZ,50553,US-OR,Scappoose,tx,45.49,-122.70,7,,,,3,us-fcc-lms,2026-12-28
+us-4hev3,,,,104100,KWPK-FM,59365,US-OR,Sisters,tx,44.08,-121.33,34,,,,3,us-fcc-lms,2026-12-28
 us-9bp10,,,,104300,K225DE,40987,US-OR,Ashland,tx,42.30,-122.75,0.099,,,,3,us-fcc-lms,2026-12-28
 us-dp5ef,,,,104300,K282CA,200049,US-OR,Eugene,tx,44.00,-123.11,0.105,,,,3,us-fcc-lms,2026-12-28
 us-s5f9z,,,,104300,K282CB,202145,US-OR,Klamath Falls,tx,42.22,-121.80,0.25,,,,3,us-fcc-lms,2026-12-28
 us-v0s63,,,,104300,KCUW-LP,134558,US-OR,Pendleton,tx,45.65,-118.68,0.1,,,,3,us-fcc-lms,2026-12-28
 us-n1pnd,,,,104300,K282BH,149626,US-OR,Philomath,tx,44.64,-123.27,0.0155,,,,3,us-fcc-lms,2026-12-28
 us-4a3fp,,,,104300,K282BY,201439,US-OR,Salem,tx,45.00,-123.15,0.18,,,,3,us-fcc-lms,2026-12-28
-us-gm2sa,,,,104300,KKMX,67650,US-OR,Tri City,tx,42.98,-123.32,5.6,,,,3,us-fcc-lms,2026-12-28
+us-gm2sa,,,,104300,KKMX,67650,US-OR,Tri City,tx,43.00,-123.36,5.6,,,,3,us-fcc-lms,2026-12-28
 us-7gc78,,,,104300,K282BV,67109,US-OR,"Wheeler, Etc.",tx,45.69,-123.88,0.023,,,,3,us-fcc-lms,2026-12-28
 us-f5xrg,,,,104500,K283BT,142734,US-OR,Astoria,tx,46.18,-123.85,0.07,,,,3,us-fcc-lms,2026-12-28
 us-4zxq4,,,,104500,K283BH,27169,US-OR,Bend,tx,44.08,-121.33,0.145,,,,3,us-fcc-lms,2026-12-28
@@ -512,9 +513,9 @@ us-vj6d2,,,,104500,K283BL,140415,US-OR,Portland,tx,45.52,-122.75,0.099,,,,3,us-f
 us-qyh4d,,,,104500,K283AD,67651,US-OR,Roseburg,tx,43.21,-123.36,0.043,,,,3,us-fcc-lms,2026-12-28
 us-maxad,,,,104700,K284AE,17572,US-OR,Ashland,tx,42.30,-122.75,0.08,,,,3,us-fcc-lms,2026-12-28
 us-j80np,,,,104700,KCMB,50635,US-OR,Baker,tx,45.12,-117.78,100,,,,3,us-fcc-lms,2026-12-28
-us-bmkca,,,,104700,KDUK-FM,54010,US-OR,Florence,tx,44.07,-123.63,24,,,,3,us-fcc-lms,2026-12-28
+us-bmkca,,,,104700,KDUK-FM,54010,US-OR,Florence,tx,44.29,-123.54,68,,,,3,us-fcc-lms,2026-12-28
 us-tn8n1,,,,104700,K284AF,17570,US-OR,Grants Pass,tx,42.41,-123.28,0.1,,,,3,us-fcc-lms,2026-12-28
-us-36h49,,,,104700,KFEG,77829,US-OR,Klamath Falls,tx,42.22,-121.80,51,,,,3,us-fcc-lms,2026-12-28
+us-36h49,,,,104700,KFEG,77829,US-OR,Klamath Falls,tx,42.22,-121.82,51,,,,3,us-fcc-lms,2026-12-28
 us-qb6t5,,,,104900,K285FH,156748,US-OR,Glide,tx,43.20,-123.12,0.01,,,,3,us-fcc-lms,2026-12-28
 us-khps2,,,,104900,KNLX,164309,US-OR,Prineville,tx,44.44,-120.95,0.86,,,,3,us-fcc-lms,2026-12-28
 us-1kspj,,,,105100,K286CR,200163,US-OR,Coos Bay,tx,43.37,-124.20,0.25,,,,3,us-fcc-lms,2026-12-28
@@ -526,21 +527,21 @@ us-w3rjv,,,,105300,K287CF,202482,US-OR,Brookings,tx,41.97,-124.19,0.25,,,,3,us-f
 us-4wajw,,,,105300,K287BF,17417,US-OR,Roseburg,tx,43.37,-123.06,0.01,,,,3,us-fcc-lms,2026-12-28
 us-mgftt,,,,105500,K288CP,27228,US-OR,Ashland,tx,42.30,-122.75,0.23,,,,3,us-fcc-lms,2026-12-28
 us-y078z,,,,105500,KYTE,78488,US-OR,Garibaldi,tx,45.47,-123.92,0.32,,,,3,us-fcc-lms,2026-12-28
-us-z8872,,,,105500,KCGB-FM,12434,US-OR,Hood River,tx,45.70,-121.54,1,,,,3,us-fcc-lms,2026-12-28
+us-z8872,,,,105500,KCGB-FM,12434,US-OR,Hood River,tx,45.66,-121.47,1,,,,3,us-fcc-lms,2026-12-28
 us-8cwq2,,,,105500,K288DF,51182,US-OR,"Lakeview, Etc.",tx,42.21,-120.33,0.046,,,,3,us-fcc-lms,2026-12-28
 us-210r6,,,,105500,KKKJ,78319,US-OR,Merrill,tx,42.22,-121.82,18,,,,3,us-fcc-lms,2026-12-28
 us-0az90,,,,105500,KUPO-LP,192107,US-OR,Port Orford,tx,42.76,-124.49,0.1,,,,3,us-fcc-lms,2026-12-28
 us-c3znh,,,,105500,KXRU-LP,193303,US-OR,Portland,tx,45.53,-122.58,0.1,,,,3,us-fcc-lms,2026-12-28
-us-rjhbk,,,,105500,K288FT,138942,US-OR,Portland,tx,45.53,-122.93,0.25,,,,3,us-fcc-lms,2026-12-28
+us-rjhbk,,,,105500,K288FT,138942,US-OR,Portland,tx,45.65,-123.10,0.05,,,,3,us-fcc-lms,2026-12-28
 us-a6k2w,,,,105500,KSXM-LP,196439,US-OR,Salem,tx,44.91,-123.04,0.1,,,,3,us-fcc-lms,2026-12-28
 us-25r15,,,,105500,K288FO,148235,US-OR,Union,tx,45.31,-117.73,0.01,,,,3,us-fcc-lms,2026-12-28
 us-0wdy0,,,,105500,KEUG,60358,US-OR,Veneta,tx,44.00,-123.11,2.8,,,,3,us-fcc-lms,2026-12-28
 us-25r15,,,,105700,K289BJ,138052,US-OR,Arlington,tx,45.71,-120.23,0.115,,,,3,us-fcc-lms,2026-12-28
 us-pr6r4,,,,105700,KXCJ-LP,195357,US-OR,Cave Junction,tx,42.17,-123.65,0.1,,,,3,us-fcc-lms,2026-12-28
-us-d2r1z,,,,105700,KRCO-FM,27168,US-OR,Prineville,tx,44.08,-121.33,80,,,,3,us-fcc-lms,2026-12-28
+us-d2r1z,,,,105700,KRCO-FM,27168,US-OR,Prineville,tx,44.08,-121.33,100,,,,3,us-fcc-lms,2026-12-28
 us-z3bx2,,,,105900,KLJN,35087,US-OR,Coos Bay,tx,43.46,-124.10,15,,,,3,us-fcc-lms,2026-12-28
 us-ac773,,,,105900,KORC-LP,197044,US-OR,Corvallis,tx,44.56,-123.26,0.1,,,,3,us-fcc-lms,2026-12-28
-us-gcg1c,,,,105900,KRJT,164224,US-OR,Elgin,tx,45.56,-117.92,0.115,,,,3,us-fcc-lms,2026-12-28
+us-gcg1c,,,,105900,KRJT,164224,US-OR,Elgin,tx,45.44,-117.89,0.115,,,,3,us-fcc-lms,2026-12-28
 us-g7g89,,,,105900,KOLH-LP,192847,US-OR,Hermiston,tx,45.84,-119.25,0.1,,,,3,us-fcc-lms,2026-12-28
 us-5zr3p,,,,105900,KUIR-LP,778326,US-OR,Pendleton,tx,45.67,-118.78,0.1,,,,3,us-fcc-lms,2026-12-28
 us-ayqmt,,,,105900,K290BX,146043,US-OR,Pinehurst,tx,42.06,-122.48,0.01,,,,3,us-fcc-lms,2026-12-28
@@ -559,8 +560,8 @@ us-rz63d,,,,106700,K294AS,77759,US-OR,Ashland,tx,42.30,-122.75,0.07,,,,3,us-fcc-
 us-cqv2h,,,,106700,KSOW-LP,135431,US-OR,Cottage Grove,tx,43.75,-123.08,0.1,,,,3,us-fcc-lms,2026-12-28
 us-jv4r4,,,,106700,KGPZ-LP,133956,US-OR,Grants Pass,tx,42.39,-123.36,0.07,,,,3,us-fcc-lms,2026-12-28
 us-25r15,,,,106700,K294BJ,148318,US-OR,La Grande,tx,45.31,-118.07,0.16,,,,3,us-fcc-lms,2026-12-28
-us-xnrx6,,,,106700,KLTH,4115,US-OR,Lake Oswego,tx,45.45,-122.55,100,,,,3,us-fcc-lms,2026-12-28
 us-00pyy,,,,106700,KLLF-LP,135480,US-OR,Roseburg,tx,43.21,-123.36,0.018,,,,3,us-fcc-lms,2026-12-28
+us-xnrx6,1F01,A0,,106700,KLTH,4115,US-OR,Lake Oswego,tx,45.52,-122.73,100,,,,3,us-fcc-lms,2026-12-29
 us-nveg5,,,,106900,K295DB,89202,US-OR,Bend,tx,44.20,-120.98,0.25,,,,3,us-fcc-lms,2026-12-28
 us-fp58z,,,,106900,KCST-FM,12139,US-OR,Florence,tx,43.96,-124.07,1.65,,,,3,us-fcc-lms,2026-12-28
 us-dkwet,,,,106900,KKRB,74251,US-OR,Klamath Falls,tx,42.22,-121.82,51,,,,3,us-fcc-lms,2026-12-28
@@ -574,15 +575,15 @@ us-8hpb6,,,,107100,KLVU,23030,US-OR,Sweet Home,tx,44.48,-122.58,10,,,,3,us-fcc-l
 us-g9t7c,,,,107100,K296FT,158590,US-OR,West Haven,tx,45.49,-122.70,0.034,,,,3,us-fcc-lms,2026-12-28
 us-8hpb6,,,,107300,K297AJ,156460,US-OR,Coburg,tx,44.20,-122.99,0.135,,,,3,us-fcc-lms,2026-12-28
 us-h9sks,,,,107300,KNCP-LP,193645,US-OR,Lapine,tx,43.65,-121.43,0.018,,,,3,us-fcc-lms,2026-12-28
-us-hjyva,,,,107300,KOOS,5210,US-OR,North Bend,tx,43.40,-124.23,51,,,,3,us-fcc-lms,2026-12-28
+us-hjyva,,,,107300,KOOS,5210,US-OR,North Bend,tx,43.20,-124.30,51,,,,3,us-fcc-lms,2026-12-28
 us-y7qny,,,,107500,KIFS,42657,US-OR,Ashland,tx,42.30,-122.75,5.8,,,,3,us-fcc-lms,2026-12-28
-us-147mv,,,,107500,KXJM,12551,US-OR,Banks,tx,45.52,-122.73,11,,,,3,us-fcc-lms,2026-12-28
 us-f5xrg,,,,107500,K298AC,50611,US-OR,Ontario,tx,44.03,-117.09,0.062,,,,3,us-fcc-lms,2026-12-28
+us-147mv,1DB2,A0,,107500,KXJM,12551,US-OR,Banks,tx,45.52,-122.73,71,,,,3,us-fcc-lms,2026-12-29
 us-jxvw0,,,,107700,K299AA,5211,US-OR,North Bend,tx,43.35,-124.24,0.25,,,,3,us-fcc-lms,2026-12-28
 us-0ayvf,,,,107700,KWVN-FM,57757,US-OR,Pendleton,tx,45.59,-118.58,75,,,,3,us-fcc-lms,2026-12-28
-us-v9b8a,,,,107700,KWXS,189513,US-OR,Prineville,tx,44.32,-120.81,2.5,,,,3,us-fcc-lms,2026-12-28
+us-v9b8a,,,,107700,KWXS,189513,US-OR,Prineville,tx,44.20,-120.98,2.5,,,,3,us-fcc-lms,2026-12-28
 us-tsmtz,,,,107700,KOTU-LP,195833,US-OR,Riddle,tx,42.93,-123.37,0.1,,,,3,us-fcc-lms,2026-12-28
 us-brk4w,,,,107700,K299BB,149165,US-OR,The Dalles,tx,45.59,-121.16,0.125,,,,3,us-fcc-lms,2026-12-28
 us-mpjw3,,,,107900,KHPE,838,US-OR,Albany,tx,44.65,-123.27,100,,,,3,us-fcc-lms,2026-12-28
-us-rye92,,,,107900,K300BE,140454,US-OR,Ashland,tx,42.30,-122.75,0.07,,,,3,us-fcc-lms,2026-12-28
+us-rye92,,,,107900,K300BE,140454,US-OR,Ashland,tx,42.30,-122.75,0.06,,,,3,us-fcc-lms,2026-12-28
 us-wgs3t,,,,107900,KJCR-LP,135682,US-OR,Grants Pass,tx,42.40,-123.36,0.1,,,,3,us-fcc-lms,2026-12-28

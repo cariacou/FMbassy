@@ -1,5 +1,6 @@
 table,station,key,field,src,url,conf,seen
 facts,be-00d10,3,website,own-websites,https://radioairlibre.net/,3,2026-12-28
+facts,be-0hc8d,3,website,own-websites,https://www.vrt.be/vrtnws/nl/,3,2026-12-29
 facts,be-0y30a,3,website,own-websites,https://www.fr-eghezee.be/,3,2026-12-28
 facts,be-14kfa,3,website,own-websites,http://rcf.be/category/bruxelles,3,2026-12-28
 facts,be-1yz4v,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q3542586,1,2026-12-28
@@ -7,10 +8,12 @@ facts,be-2df4f,3,website,own-websites,https://www.ramdammusique.be/,3,2026-12-28
 facts,be-2f6f2,3,website,own-websites,https://www.radiopanik.org/,3,2026-12-28
 facts,be-2w00g,3,website,own-websites,https://www.radioemotion.be/,3,2026-12-28
 facts,be-3e6mg,3,website,own-websites,https://radio-plus.be/,3,2026-12-28
+facts,be-3pwj4,3,website,own-websites,https://www.vrt.be/vrtmax/kanalen/radio2/,3,2026-12-28
 facts,be-415zv,3,website,own-websites,http://www.ultrason.be/,3,2026-12-28
 facts,be-4k4np,2,website,own-websites,https://www.radiohitalia.be/,2,2026-12-28
 facts,be-528y9,3,website,own-websites,https://www.radiosud.be/,3,2026-12-28
 facts,be-53gwh,2,website,own-websites,https://www.radiocontact.be/,2,2026-12-28
+facts,be-56253,3,website,own-websites,https://www.vrt.be/vrtmax/kanalen/mnm/,3,2026-12-28
 facts,be-68kdt,3,website,own-websites,https://www.vrt.be/vrtmax/kanalen/mnm/,3,2026-12-28
 facts,be-6949h,3,website,own-websites,http://radiostars.be/,3,2026-12-28
 facts,be-6tssh,2,website,own-websites,https://www.melodiefm.be/,2,2026-12-28
@@ -20,8 +23,11 @@ facts,be-7b80b,3,website,own-websites,https://mixxfm.be/,3,2026-12-28
 facts,be-7xw1t,3,website,own-websites,http://metropoleradio.be/,3,2026-12-28
 facts,be-9k8rk,3,website,own-websites,https://www.vrt.be/vrtmax/kanalen/radio2/,3,2026-12-28
 facts,be-9rteg,3,website,own-websites,https://48fm.com/,3,2026-12-28
+facts,be-9z9p9,3,website,own-websites,https://www.vrt.be/vrtmax/kanalen/radio2/,3,2026-12-28
 facts,be-anxdw,3,website,own-websites,https://www.equinoxenamur.be/,3,2026-12-28
+facts,be-b760q,3,website,own-websites,https://www.vrt.be/vrtmax/kanalen/radio2/,3,2026-12-28
 facts,be-bx4bn,2,website,own-websites,https://www.rtbf.be/musiq3,2,2026-12-28
+facts,be-bxz83,3,website,own-websites,https://www.vrt.be/vrtmax/kanalen/radio2/,3,2026-12-28
 facts,be-bzw8p,3,website,own-websites,https://vivantefm.be/,3,2026-12-28
 facts,be-c1h5e,3,website,own-websites,https://www.radiocampus.be/,3,2026-12-28
 facts,be-ca7jv,2,website,own-websites,https://www.rtl.be/belrtl/index-bel-rtl.htm,2,2026-12-28
@@ -31,6 +37,7 @@ facts,be-d002z,3,website,own-websites,https://www.nrj.be/,3,2026-12-28
 facts,be-d8q3s,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q3055906,1,2026-12-28
 facts,be-ddcfm,3,website,own-websites,https://www.vrt.be/vrtmax/kanalen/studio-brussel/,3,2026-12-28
 facts,be-djcfy,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q2600631,1,2026-12-28
+facts,be-dn2sk,3,website,own-websites,https://www.vrt.be/vrtmax/kanalen/radio2/,3,2026-12-28
 facts,be-dvqvs,3,website,own-websites,https://www.arabel.fm/,3,2026-12-28
 facts,be-ecyhs,2,website,own-websites,https://www.radioprima.be/,2,2026-12-28
 facts,be-ex0zg,3,website,own-websites,https://www.radiolibellule.be/,3,2026-12-28
@@ -59,4 +66,1400 @@ facts,be-yrkvj,2,website,own-websites,https://www.neoradio.be/,2,2026-12-28
 facts,be-ytqrj,3,website,own-websites,https://1.brf.be/,3,2026-12-28
 facts,be-z1vek,3,website,own-websites,https://vibration.fm/,3,2026-12-28
 facts,be-z4cd9,2,website,own-websites,https://www.radio-horizon.be/,2,2026-12-28
+facts,be-zbnxy,3,website,own-websites,https://www.vrt.be/vrtmax/kanalen/klara/,3,2026-12-28
+fm,be-00d10,"87700 50.85,4.35 Bruxelles",lat,geonames,,2,2026-12-29
+fm,be-00vds,"104900 51.06,4.36 Willebroek",lat,geonames,,2,2026-12-29
+fm,be-00vds,"107600 51.10,4.24 Bornem",lat,geonames,,2,2026-12-29
+fm,be-09w38,"105100 50.98,3.53 Deinze",lat,geonames,,2,2026-12-29
+fm,be-09w38,"107500 50.99,3.75 Merelbeke-Melle",lat,geonames,,2,2026-12-29
+fm,be-09w38,"107900 50.93,3.66 Gavere",lat,geonames,,2,2026-12-29
+fm,be-0e0an,"101100 50.72,4.60 Wavre",lat,geonames,,1,2026-12-29
+fm,be-0e0an,"87800 50.70,5.26 Waremme",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-0e0an,"87800 50.70,5.26 Waremme",lat,geonames,,2,2026-12-29
+fm,be-0e0an,"87900 50.59,5.86 Verviers",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-0e0an,"87900 50.59,5.86 Verviers",lat,geonames,,2,2026-12-29
+fm,be-0e0an,"88800 50.85,4.35 Brussels",lat,geonames,,1,2026-12-29
+fm,be-0e0an,"89800 50.47,4.87 Namur",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-0e0an,"89800 50.47,4.87 Namur",lat,geonames,,2,2026-12-29
+fm,be-0e0an,"89900 49.80,5.54 Léglise",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-0e0an,"89900 49.80,5.54 Léglise",lat,geonames,,2,2026-12-29
+fm,be-0e0an,"90600 50.61,3.39 Tournai",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-0e0an,"90600 50.61,3.39 Tournai",lat,geonames,,2,2026-12-29
+fm,be-0e0an,"91400 50.52,5.23 Huy",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-0e0an,"91400 50.52,5.23 Huy",lat,geonames,,2,2026-12-29
+fm,be-0e0an,"92500 50.63,5.57 Liège",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-0e0an,"92500 50.63,5.57 Liège",lat,geonames,,2,2026-12-29
+fm,be-0e0an,"94100 50.48,5.87 Spa",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-0e0an,"94100 50.48,5.87 Spa",lat,geonames,,2,2026-12-29
+fm,be-0e0an,"96600 50.41,4.44 Charleroi",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-0e0an,"96600 50.41,4.44 Charleroi",lat,geonames,,2,2026-12-29
+fm,be-0e0an,"97800 50.23,5.34 Marche-en-Famenne",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-0e0an,"97800 50.23,5.34 Marche-en-Famenne",lat,geonames,,2,2026-12-29
+fm,be-0e0an,"98400 49.68,5.82 Arlon",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-0e0an,"98400 49.68,5.82 Arlon",lat,geonames,,2,2026-12-29
+fm,be-0sqam,"106900 50.99,4.84 Aarschot",lat,geonames,,2,2026-12-29
+fm,be-0sqam,"107900 51.02,4.78 Begijnendijk",lat,geonames,,2,2026-12-29
+fm,be-0y30a,"104900 50.59,4.91 Eghezee",lat,geonames,,2,2026-12-29
+fm,be-14kfa,"107600 50.85,4.35 Bruxelles",lat,geonames,,2,2026-12-29
+fm,be-1xfa0,"105600 50.77,4.30 Beersel",lat,geonames,,2,2026-12-29
+fm,be-1y8b9,"105500 50.83,4.08 Roosdaal",lat,geonames,,2,2026-12-29
+fm,be-1y8b9,"107100 50.91,4.11 Affligem",lat,geonames,,2,2026-12-29
+fm,be-1y8b9,"107500 50.91,4.20 Asse",lat,geonames,,2,2026-12-29
+fm,be-1yz4v,"101000 49.68,5.82 Arlon 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"101000 49.68,5.82 Arlon 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"101000 49.68,5.82 Arlon 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"101400 50.41,4.44 Charleroi 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"101400 50.41,4.44 Charleroi 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"101400 50.41,4.44 Charleroi 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"101400 50.85,4.35 Brussels 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"101400 50.85,4.35 Brussels 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"101400 50.85,4.35 Brussels 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"103200 50.63,5.57 Liège 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"103200 50.63,5.57 Liège 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"103200 50.63,5.57 Liège 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"105500 50.03,5.37 Saint-Hubert 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"105500 50.03,5.37 Saint-Hubert 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"105500 50.03,5.37 Saint-Hubert 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"105500 50.23,5.34 Marche-en-Famenne 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"105500 50.23,5.34 Marche-en-Famenne 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"105500 50.23,5.34 Marche-en-Famenne 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"105600 50.52,5.23 Huy 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"105600 50.52,5.23 Huy 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"105600 50.52,5.23 Huy 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"106400 50.35,5.46 Durbuy 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"106400 50.35,5.46 Durbuy 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"106400 50.35,5.46 Durbuy 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"106500 50.61,3.39 Tournai 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"106500 50.61,3.39 Tournai 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"106500 50.61,3.39 Tournai 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"106900 50.71,4.40 Waterloo 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"106900 50.71,4.40 Waterloo 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"106900 50.71,4.40 Waterloo 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"107100 50.60,4.33 Nivelles 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"107100 50.60,4.33 Nivelles 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"107100 50.60,4.33 Nivelles 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"107200 50.26,4.91 Dinant 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"107200 50.26,4.91 Dinant 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"107200 50.26,4.91 Dinant 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"107200 50.45,3.95 Mons 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"107200 50.45,3.95 Mons 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"107200 50.45,3.95 Mons 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"107600 50.59,5.86 Verviers 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"107600 50.59,5.86 Verviers 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"107600 50.59,5.86 Verviers 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"107900 50.48,5.87 Spa 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"107900 50.48,5.87 Spa 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"107900 50.48,5.87 Spa 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"107900 50.72,4.87 Jodoigne 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"107900 50.72,4.87 Jodoigne 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"107900 50.72,4.87 Jodoigne 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"90100 50.62,4.81 Perwez 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"90100 50.62,4.81 Perwez 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"90100 50.62,4.81 Perwez 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"95400 50.71,4.59 Bierges 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"95400 50.71,4.59 Bierges 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"95400 50.71,4.59 Bierges 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"95600 50.49,4.18 Houdeng-Gœgnies 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"95600 50.49,4.18 Houdeng-Gœgnies 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"95600 50.49,4.18 Houdeng-Gœgnies 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"97400 50.48,5.30 Vierset-Barse 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"97400 50.48,5.30 Vierset-Barse 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"97400 50.48,5.30 Vierset-Barse 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1yz4v,"99700 50.47,4.87 Namur 6482",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-1yz4v,"99700 50.47,4.87 Namur 6482",lat,geonames,,3,2026-12-29
+fm,be-1yz4v,"99700 50.47,4.87 Namur 6482",pi,be-radiodns-names,,2,2026-12-29
+fm,be-1zmrb,"106200 50.98,3.53 Deinze",lat,geonames,,2,2026-12-29
+fm,be-1zmrb,"107800 51.09,3.45 Aalter",lat,geonames,,2,2026-12-29
+fm,be-1zvpv,"105100 51.15,5.74 Kinrooi",lat,geonames,,2,2026-12-29
+fm,be-1zvpv,"105900 51.14,5.60 Bree",lat,geonames,,2,2026-12-29
+fm,be-1zvpv,"107600 51.10,5.78 Maaseik",lat,geonames,,2,2026-12-29
+fm,be-267hn,"105200 51.00,4.63 Keerbergen",lat,geonames,,2,2026-12-29
+fm,be-267hn,"107000 50.94,4.55 Kampenhout",lat,geonames,,2,2026-12-29
+fm,be-2a011,"92900 50.53,5.81 Theux",lat,geonames,,2,2026-12-29
+fm,be-2azta,"89900 50.80,3.12 Menen",lat,geonames,,2,2026-12-29
+fm,be-2csje,"105400 50.92,3.86 Sint-Lievens-Houtem",lat,geonames,,2,2026-12-29
+fm,be-2csje,"106500 50.89,3.89 Herzele",lat,geonames,,2,2026-12-29
+fm,be-2df4f,"105600 50.41,4.44 Charleroi",lat,geonames,,2,2026-12-29
+fm,be-2f6f2,"105400 50.85,4.35 Bruxelles",lat,geonames,,2,2026-12-29
+fm,be-2qk55,"88100 50.47,4.87 Namur Cp",lat,geonames,,2,2026-12-29
+fm,be-2r2fb,"106500 51.00,3.33 Tielt",lat,geonames,,2,2026-12-29
+fm,be-2r2fb,"107300 50.90,3.37 Wielsbeke",lat,geonames,,2,2026-12-29
+fm,be-2raht,"101900 50.72,4.60 Wavre",lat,geonames,,2,2026-12-29
+fm,be-2rr98,"105100 50.94,4.04 Aalst",lat,geonames,,2,2026-12-29
+fm,be-2w00g,"104900 50.68,4.37 Braine-L'Alleud 60EA",lat,geonames,,2,2026-12-29
+fm,be-2w00g,"104900 50.68,4.37 Braine-L'Alleud 60EA",pi,be-radioemotionbe-radiodns,https://spi.radioemotion.be/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,be-2yb8c,"105000 51.09,3.45 Aalter",lat,geonames,,2,2026-12-29
+fm,be-2yb8c,"105800 51.00,3.33 Tielt",lat,geonames,,2,2026-12-29
+fm,be-31g9j,"105600 49.96,4.37 Riezes",lat,geonames,,2,2026-12-29
+fm,be-3bhtj,"102600 51.19,3.56 Eeklo",lat,geonames,,2,2026-12-29
+fm,be-3bhtj,"107200 51.22,3.62 Kaprijke",lat,geonames,,2,2026-12-29
+fm,be-3cjxr,"107400 51.14,4.76 Herenthout",lat,geonames,,2,2026-12-29
+fm,be-3cjxr,"107700 51.18,4.83 Herentals",lat,geonames,,2,2026-12-29
+fm,be-3dcxm,"102600 51.17,4.14 Sint-Niklaas",lat,geonames,,2,2026-12-29
+fm,be-3e6mg,"106100 50.60,5.44 Flemalle",lat,geonames,,2,2026-12-29
+fm,be-3hpnc,"106000 51.21,3.22 Brugge",lat,geonames,,2,2026-12-29
+fm,be-3pwj4,"97900 50.97,5.50 Genk 6602",lat,geonames,,2,2026-12-29
+fm,be-415zv,"105800 50.60,4.33 Nivelles",lat,geonames,,2,2026-12-29
+fm,be-41enw,"107300 50.35,5.46 Durbuy",lat,geonames,,2,2026-12-29
+fm,be-42sya,"96500 50.81,4.94 Souvenir Tienen",lat,geonames,,2,2026-12-29
+fm,be-488v6,"105000 50.79,3.51 Kluisbergen",lat,geonames,,2,2026-12-29
+fm,be-488v6,"106300 50.85,3.61 Oudenaarde",lat,geonames,,2,2026-12-29
+fm,be-4hy4p,"105600 50.91,3.21 Izegem",lat,geonames,,2,2026-12-29
+fm,be-4hy4p,"106900 51.00,3.33 Tielt",lat,geonames,,2,2026-12-29
+fm,be-4k4np,"106700 50.63,5.57 Liege",lat,geonames,,2,2026-12-29
+fm,be-4tct2,"106300 50.41,4.27 Anderlues",lat,geonames,,2,2026-12-29
+fm,be-528y9,"105000 49.69,5.37 Izel",lat,geonames,,2,2026-12-29
+fm,be-53gwh,"100700 50.70,5.26 Waremme 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"100700 50.70,5.26 Waremme 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"100700 50.70,5.26 Waremme 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"101000 50.61,3.39 Tournai 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"101000 50.61,3.39 Tournai 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"101000 50.61,3.39 Tournai 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"101600 50.59,5.86 Verviers 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"101600 50.59,5.86 Verviers 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"101600 50.59,5.86 Verviers 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"101800 49.62,5.72 Meix-le-Tige 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"101800 49.62,5.72 Meix-le-Tige 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"101800 49.62,5.72 Meix-le-Tige 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"102200 50.41,4.44 Charleroi 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"102200 50.41,4.44 Charleroi 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"102200 50.41,4.44 Charleroi 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"102200 50.63,5.57 Liège 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"102200 50.63,5.57 Liège 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"102200 50.63,5.57 Liège 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"102200 50.85,4.35 Brussels 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"102200 50.85,4.35 Brussels 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"102200 50.85,4.35 Brussels 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"102300 50.47,4.01 Obourg 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"102300 50.47,4.01 Obourg 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"102300 50.47,4.01 Obourg 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"102500 50.13,5.79 Houffalize 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"102500 50.13,5.79 Houffalize 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"102500 50.13,5.79 Houffalize 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"104500 50.67,4.61 Louvain-la-Neuve 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"104500 50.67,4.61 Louvain-la-Neuve 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"104500 50.67,4.61 Louvain-la-Neuve 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"104600 50.00,5.72 Bastogne 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"104600 50.00,5.72 Bastogne 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"104600 50.00,5.72 Bastogne 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"104600 50.23,5.34 Marche-en-Famenne 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"104600 50.23,5.34 Marche-en-Famenne 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"104600 50.23,5.34 Marche-en-Famenne 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"104700 50.43,4.61 Oignies 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"104700 50.43,4.61 Oignies 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"104700 50.43,4.61 Oignies 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"104700 50.43,6.03 Malmedy 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"104700 50.43,6.03 Malmedy 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"104700 50.43,6.03 Malmedy 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"104700 50.47,4.87 Namur 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"104700 50.47,4.87 Namur 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"104700 50.47,4.87 Namur 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"104900 50.66,5.97 Welkenraedt 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"104900 50.66,5.97 Welkenraedt 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"104900 50.66,5.97 Welkenraedt 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"105000 50.31,4.15 Solre-sur-Sambre 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"105000 50.31,4.15 Solre-sur-Sambre 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"105000 50.31,4.15 Solre-sur-Sambre 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"105100 50.49,4.19 La Louvière 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"105100 50.49,4.19 La Louvière 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"105100 50.49,4.19 La Louvière 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"105100 50.63,3.78 Ath 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"105100 50.63,3.78 Ath 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"105100 50.63,3.78 Ath 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"105200 50.26,4.91 Dinant 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"105200 50.26,4.91 Dinant 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"105200 50.26,4.91 Dinant 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"105300 50.35,5.46 Durbuy 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"105300 50.35,5.46 Durbuy 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"105300 50.35,5.46 Durbuy 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"106400 50.25,4.44 Walcourt 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"106400 50.25,4.44 Walcourt 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"106400 50.25,4.44 Walcourt 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"106400 50.71,3.84 Lessines 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"106400 50.71,3.84 Lessines 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"106400 50.71,3.84 Lessines 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"106500 50.18,5.58 La Roche-en-Ardenne 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"106500 50.18,5.58 La Roche-en-Ardenne 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"106500 50.18,5.58 La Roche-en-Ardenne 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"106600 49.86,5.26 Bertrix 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"106600 49.86,5.26 Bertrix 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"106600 49.86,5.26 Bertrix 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"106600 50.05,4.32 Chimay 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"106600 50.05,4.32 Chimay 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"106600 50.05,4.32 Chimay 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"106600 50.16,5.22 Rochefort 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"106600 50.16,5.22 Rochefort 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"106600 50.16,5.22 Rochefort 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"106700 50.11,4.96 Beauraing 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"106700 50.11,4.96 Beauraing 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"106700 50.11,4.96 Beauraing 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"106700 50.56,4.70 Gembloux 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"106700 50.56,4.70 Gembloux 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"106700 50.56,4.70 Gembloux 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"106800 50.72,4.87 Jodoigne 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"106800 50.72,4.87 Jodoigne 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"106800 50.72,4.87 Jodoigne 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"106800 50.74,3.21 Mouscron 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"106800 50.74,3.21 Mouscron 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"106800 50.74,3.21 Mouscron 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"107300 50.34,4.61 Biesme 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"107300 50.34,4.61 Biesme 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"107300 50.34,4.61 Biesme 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"107800 49.92,5.37 Libramont 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"107800 49.92,5.37 Libramont 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"107800 49.92,5.37 Libramont 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"107800 50.28,5.92 Vielsalm 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"107800 50.28,5.92 Vielsalm 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"107800 50.28,5.92 Vielsalm 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"107800 50.45,4.63 Auvelais 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"107800 50.45,4.63 Auvelais 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"107800 50.45,4.63 Auvelais 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"107800 50.61,4.15 Braine-le-Comte 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"107800 50.61,4.15 Braine-le-Comte 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"107800 50.61,4.15 Braine-le-Comte 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"89900 50.60,4.33 Nivelles 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"89900 50.60,4.33 Nivelles 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"89900 50.60,4.33 Nivelles 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"94000 50.69,5.08 Avernas-le-Bauduin 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"94000 50.69,5.08 Avernas-le-Bauduin 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"94000 50.69,5.08 Avernas-le-Bauduin 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"96900 50.52,5.23 Huy 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"96900 50.52,5.23 Huy 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"96900 50.52,5.23 Huy 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"97700 50.48,5.87 Spa 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"97700 50.48,5.87 Spa 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"97700 50.48,5.87 Spa 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-53gwh,"98800 50.16,5.22 Rochefort 6315",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-53gwh,"98800 50.16,5.22 Rochefort 6315",lat,geonames,,3,2026-12-29
+fm,be-53gwh,"98800 50.16,5.22 Rochefort 6315",pi,be-radiodns-names,,2,2026-12-29
+fm,be-5aaqb,"105600 51.15,3.60 Lievegem",lat,geonames,,2,2026-12-29
+fm,be-5aaqb,"106900 51.11,3.71 Evergem",lat,geonames,,2,2026-12-29
+fm,be-5j45s,"103900 50.99,5.05 Diest",lat,geonames,,2,2026-12-29
+fm,be-61nx9,"89300 50.41,3.85 Paturages",lat,geonames,,2,2026-12-29
+fm,be-663rd,"106300 51.04,5.58 Oudsbergen",lat,geonames,,2,2026-12-29
+fm,be-663rd,"106600 51.13,5.46 Peer",lat,geonames,,2,2026-12-29
+fm,be-663rd,"107300 51.14,5.38 Hechtel-Eksel",lat,geonames,,2,2026-12-29
+fm,be-665hd,"106600 50.78,5.46 Limburg Tongeren-Borgloon",lat,geonames,,2,2026-12-29
+fm,be-68kdt,"101500 51.02,3.26 Egem 6305",lat,geonames,,2,2026-12-29
+fm,be-68kdt,"102000 50.97,5.50 Genk 6305",lat,geonames,,2,2026-12-29
+fm,be-68kdt,"88300 50.85,4.35 Brussel",lat,geonames,,2,2026-12-29
+fm,be-68kdt,"89000 51.25,4.50 Schoten 6305",lat,geonames,,2,2026-12-29
+fm,be-68kdt,"93000 50.97,5.50 Genk 6305",lat,geonames,,2,2026-12-29
+fm,be-68kdt,"94800 50.91,4.62 Veltem 6305",lat,geonames,,2,2026-12-29
+fm,be-68kdt,"97000 50.78,4.24 Sint-Pieters-Leeuw 6305",lat,geonames,,2,2026-12-29
+fm,be-6903b,"106800 51.08,4.73 Heist-op-den-Berg",lat,geonames,,2,2026-12-29
+fm,be-6903b,"107100 51.12,4.66 Berlaar",lat,geonames,,2,2026-12-29
+fm,be-6903b,"107600 51.02,4.78 Begijnendijk",lat,geonames,,2,2026-12-29
+fm,be-6949h,"98500 50.46,4.05 Havre",lat,geonames,,2,2026-12-29
+fm,be-6dkbt,"106000 51.37,4.99 Ravels",lat,geonames,,2,2026-12-29
+fm,be-6far5,"106500 50.71,4.84 Jodoigne- Souveraine 6CC6",lat,geonames,,2,2026-12-29
+fm,be-6far5,"106500 50.71,4.84 Jodoigne- Souveraine 6CC6",pi,be-upradiobe-radiodns,http://upradio.be/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,be-6kgnw,"106600 50.49,5.10 Andenne",lat,geonames,,2,2026-12-29
+fm,be-6tssh,"101600 50.58,4.07 Soignies",lat,geonames,,2,2026-12-29
+fm,be-6xvfh,"104100 50.28,6.13 Sankt Vith",lat,geonames,,3,2026-12-29
+fm,be-6xvfh,"105900 50.67,6.12 Raeren",lat,geonames,,3,2026-12-29
+fm,be-6xvfh,"91000 50.63,5.57 Liège",lat,geonames,,3,2026-12-29
+fm,be-6xvfh,"93200 50.67,6.12 Raeren",lat,geonames,,3,2026-12-29
+fm,be-6xvfh,"97600 50.43,6.03 Malmedy",lat,geonames,,3,2026-12-29
+fm,be-6xvfh,"98400 50.63,6.04 Eupen",lat,geonames,,3,2026-12-29
+fm,be-6y43s,"106100 50.44,4.44 Jumet",lat,geonames,,2,2026-12-29
+fm,be-6ztfx,"100400 51.19,5.12 Mol",lat,geonames,,2,2026-12-29
+fm,be-7391d,"106800 50.99,3.75 Merelbeke-Melle",lat,geonames,,2,2026-12-29
+fm,be-7391d,"107700 51.05,3.72 Gent",lat,geonames,,2,2026-12-29
+fm,be-75k50,"101900 50.85,4.35 Bruxelles",lat,geonames,,2,2026-12-29
+fm,be-75tck,"107000 50.78,3.45 Avelgem",lat,geonames,,2,2026-12-29
+fm,be-78mce,"105400 51.22,4.40 Antwerpen",lat,geonames,,2,2026-12-29
+fm,be-7b80b,"107600 50.39,4.44 Marcinelle",lat,geonames,,2,2026-12-29
+fm,be-7qytr,"105400 51.09,4.92 Westerlo",lat,geonames,,2,2026-12-29
+fm,be-7qytr,"105700 51.18,4.83 Herentals",lat,geonames,,2,2026-12-29
+fm,be-7xw1t,"104500 49.68,5.82 Arlon",lat,geonames,,2,2026-12-29
+fm,be-7zxxd,"102700 51.21,3.22 Ommeland Brugge",lat,geonames,,2,2026-12-29
+fm,be-80j1q,"96200 50.22,6.00 Beho",lat,geonames,,2,2026-12-29
+fm,be-856xd,"105700 51.17,4.31 Beveren-Kruibeke- Zwijndrecht",lat,geonames,,2,2026-12-29
+fm,be-8gk4g,"106400 51.21,3.22 Brugge",lat,geonames,,2,2026-12-29
+fm,be-8gk4g,"107900 51.07,3.10 Torhout",lat,geonames,,2,2026-12-29
+fm,be-8st74,"102000 50.45,3.95 Mons",lat,geonames,,3,2026-12-29
+fm,be-8st74,"105500 50.74,3.21 Mouscron",lat,geonames,,3,2026-12-29
+fm,be-8st74,"87600 50.63,3.78 Ath",lat,geonames,,3,2026-12-29
+fm,be-8st74,"87600 50.75,2.95 Warneton",lat,geonames,,3,2026-12-29
+fm,be-8st74,"88200 50.41,4.44 Charleroi",lat,geonames,,3,2026-12-29
+fm,be-8st74,"89000 50.05,4.32 Chimay",lat,geonames,,3,2026-12-29
+fm,be-8st74,"89600 50.24,4.24 Beaumont",lat,geonames,,3,2026-12-29
+fm,be-8st74,"90000 50.61,3.39 Tournai",lat,geonames,,3,2026-12-29
+fm,be-8st74,"90300 50.46,4.33 Trazegnies",lat,geonames,,3,2026-12-29
+fm,be-8st74,"94200 50.47,3.81 Tertre",lat,geonames,,3,2026-12-29
+fm,be-8st74,"94400 50.69,4.04 Enghien",lat,geonames,,3,2026-12-29
+fm,be-8st74,"94500 50.49,4.19 La Louvière",lat,geonames,,3,2026-12-29
+fm,be-8st74,"94900 50.41,3.90 Frameries",lat,geonames,,3,2026-12-29
+fm,be-8st74,"97500 50.41,4.36 Goutroux",lat,geonames,,3,2026-12-29
+fm,be-8st74,"97600 50.61,4.15 Braine-le-Comte",lat,geonames,,3,2026-12-29
+fm,be-8wv4v,"106100 50.85,4.35 Bruxelles",lat,geonames,,2,2026-12-29
+fm,be-904a5,"105000 51.18,4.83 Herentals",lat,geonames,,2,2026-12-29
+fm,be-904a5,"105900 51.24,4.97 Kasterlee",lat,geonames,,2,2026-12-29
+fm,be-904a5,"107300 51.24,4.82 Lille",lat,geonames,,2,2026-12-29
+fm,be-9fbf4,"105000 50.81,4.94 Tienen",lat,geonames,,2,2026-12-29
+fm,be-9fbf4,"106600 50.87,4.96 Glabbeek",lat,geonames,,2,2026-12-29
+fm,be-9fbf4,"107000 50.84,5.04 Linter",lat,geonames,,2,2026-12-29
+fm,be-9j3hy,"105800 50.43,4.64 Arsimont",lat,geonames,,2,2026-12-29
+fm,be-9rteg,"100100 50.63,5.57 Liege",lat,geonames,,2,2026-12-29
+fm,be-9z9p9,"89800 51.19,4.18 Nieuwkerken-Waas 6C02",lat,geonames,,2,2026-12-29
+fm,be-9z9p9,"90700 50.93,4.27 Brussegem 6C02",lat,geonames,,2,2026-12-29
+fm,be-9z9p9,"98600 51.02,3.26 Egem 6C02",lat,geonames,,2,2026-12-29
+fm,be-a38v8,"105900 51.10,3.99 Waas Lokeren",lat,geonames,,2,2026-12-29
+fm,be-a38v8,"107900 51.17,4.14 Waas Sint-Niklaas",lat,geonames,,2,2026-12-29
+fm,be-af5pa,"95000 50.72,3.22 Herseaux",lat,geonames,,2,2026-12-29
+fm,be-afj0e,"104700 51.09,3.45 Aalter",lat,geonames,,2,2026-12-29
+fm,be-afj0e,"105900 51.21,3.45 Maldegem",lat,geonames,,2,2026-12-29
+fm,be-afj0e,"106300 51.19,3.56 Eeklo",lat,geonames,,2,2026-12-29
+fm,be-agq64,"105700 50.93,4.43 Vilvoorde",lat,geonames,,2,2026-12-29
+fm,be-agq64,"107400 50.94,4.55 Kampenhout",lat,geonames,,2,2026-12-29
+fm,be-anxdw,"106000 50.46,4.87 Jambes",lat,geonames,,2,2026-12-29
+fm,be-b1ewq,"106100 51.08,4.73 Heist-op-den-Berg",lat,geonames,,2,2026-12-29
+fm,be-b1ewq,"106500 51.07,4.79 Hulshout",lat,geonames,,2,2026-12-29
+fm,be-b1ewq,"106900 50.99,4.84 Aarschot",lat,geonames,,2,2026-12-29
+fm,be-b6y5s,"105300 50.83,3.26 West-Vlaanderen Kortrijk",lat,geonames,,2,2026-12-29
+fm,be-b6y5s,"107100 50.80,3.12 West-Vlaanderen Menen",lat,geonames,,2,2026-12-29
+fm,be-b760q,"100100 51.02,3.26 Egem 6B02",lat,geonames,,2,2026-12-29
+fm,be-bdksh,"107000 51.17,4.99 Geel",lat,geonames,,2,2026-12-29
+fm,be-bdksh,"107800 51.08,5.01 Laakdal",lat,geonames,,2,2026-12-29
+fm,be-bfsdb,"106800 51.17,4.14 Sint-Niklaas",lat,geonames,,2,2026-12-29
+fm,be-bfsdb,"107500 51.21,4.04 Stekene",lat,geonames,,2,2026-12-29
+fm,be-bjqey,"106000 51.07,5.09 Tessenderlo-Ham",lat,geonames,,2,2026-12-29
+fm,be-bjqey,"106400 51.05,5.23 Beringen",lat,geonames,,2,2026-12-29
+fm,be-bjqey,"107000 51.03,5.38 Houthalen-Helchteren",lat,geonames,,2,2026-12-29
+fm,be-bkhj5,"105800 51.09,2.98 Koekelare",lat,geonames,,2,2026-12-29
+fm,be-bkhj5,"106300 51.22,2.93 Oostende",lat,geonames,,2,2026-12-29
+fm,be-bnddz,"107200 50.93,5.34 Hasselt",lat,geonames,,2,2026-12-29
+fm,be-bnddz,"107600 50.93,5.34 Hasselt",lat,geonames,,2,2026-12-29
+fm,be-bx4bn,"102600 50.61,3.39 Tournai 6353",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-bx4bn,"102600 50.61,3.39 Tournai 6353",lat,geonames,,2,2026-12-29
+fm,be-bx4bn,"102600 50.61,3.39 Tournai 6353",site,be-rtbf-dico,,2,2026-12-29
+fm,be-bx4bn,"88500 50.45,3.95 Mons 6353",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-bx4bn,"88500 50.45,3.95 Mons 6353",lat,geonames,,2,2026-12-29
+fm,be-bx4bn,"88500 50.45,3.95 Mons 6353",site,be-rtbf-dico,,2,2026-12-29
+fm,be-bx4bn,"91200 50.72,4.60 Wavre 6353",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-bx4bn,"91200 50.72,4.60 Wavre 6353",lat,geonames,,2,2026-12-29
+fm,be-bx4bn,"91200 50.72,4.60 Wavre 6353",site,be-rtbf-dico,,2,2026-12-29
+fm,be-bx4bn,"91600 50.05,4.32 Chimay 6353",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-bx4bn,"91600 50.05,4.32 Chimay 6353",lat,geonames,,2,2026-12-29
+fm,be-bx4bn,"91600 50.05,4.32 Chimay 6353",site,be-rtbf-dico,,2,2026-12-29
+fm,be-bx4bn,"92800 50.47,4.87 Namur 6353",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-bx4bn,"92800 50.47,4.87 Namur 6353",lat,geonames,,2,2026-12-29
+fm,be-bx4bn,"92800 50.47,4.87 Namur 6353",site,be-rtbf-dico,,2,2026-12-29
+fm,be-bx4bn,"94000 50.69,4.20 Tubize 6353",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-bx4bn,"94000 50.69,4.20 Tubize 6353",lat,geonames,,2,2026-12-29
+fm,be-bx4bn,"94000 50.69,4.20 Tubize 6353",site,be-rtbf-dico,,2,2026-12-29
+fm,be-bx4bn,"94100 49.80,5.54 Léglise 6353",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-bx4bn,"94100 49.80,5.54 Léglise 6353",lat,geonames,,2,2026-12-29
+fm,be-bx4bn,"94100 49.80,5.54 Léglise 6353",site,be-rtbf-dico,,2,2026-12-29
+fm,be-bx4bn,"97100 50.41,4.44 Charleroi 6353",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-bx4bn,"97100 50.41,4.44 Charleroi 6353",lat,geonames,,2,2026-12-29
+fm,be-bx4bn,"97100 50.41,4.44 Charleroi 6353",site,be-rtbf-dico,,2,2026-12-29
+fm,be-bx4bn,"97600 50.18,5.58 La Roche-en-Ardenne 6353",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-bx4bn,"97600 50.18,5.58 La Roche-en-Ardenne 6353",lat,geonames,,2,2026-12-29
+fm,be-bx4bn,"97600 50.18,5.58 La Roche-en-Ardenne 6353",site,be-rtbf-dico,,2,2026-12-29
+fm,be-bx4bn,"97900 50.49,4.19 La Louvière 6353",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-bx4bn,"97900 50.49,4.19 La Louvière 6353",lat,geonames,,2,2026-12-29
+fm,be-bx4bn,"97900 50.49,4.19 La Louvière 6353",site,be-rtbf-dico,,2,2026-12-29
+fm,be-bx4bn,"99500 50.63,5.57 Liège 6353",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-bx4bn,"99500 50.63,5.57 Liège 6353",lat,geonames,,2,2026-12-29
+fm,be-bx4bn,"99500 50.63,5.57 Liège 6353",site,be-rtbf-dico,,2,2026-12-29
+fm,be-bxz83,"97500 51.25,4.50 Schoten 6502",lat,geonames,,2,2026-12-29
+fm,be-bzh56,"105200 51.19,5.12 Mol",lat,geonames,,2,2026-12-29
+fm,be-bzh56,"107600 51.17,5.17 Balen",lat,geonames,,2,2026-12-29
+fm,be-bzw8p,"91000 50.45,3.95 Mons",lat,geonames,,2,2026-12-29
+fm,be-c1h5e,"92100 50.85,4.35 Bruxelles",lat,geonames,,2,2026-12-29
+fm,be-ca7jv,"100000 49.68,5.82 Arlon 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"100000 49.68,5.82 Arlon 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"100000 49.68,5.82 Arlon 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"100200 50.72,4.60 Wavre 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"100200 50.72,4.60 Wavre 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"100200 50.72,4.60 Wavre 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"101400 50.10,4.89 Winenne 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"101400 50.10,4.89 Winenne 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"101400 50.10,4.89 Winenne 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"101600 50.23,5.34 Marche-en-Famenne 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"101600 50.23,5.34 Marche-en-Famenne 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"101600 50.23,5.34 Marche-en-Famenne 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"101600 50.47,4.87 Namur 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"101600 50.47,4.87 Namur 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"101600 50.47,4.87 Namur 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"101700 50.05,4.49 Couvin 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"101700 50.05,4.49 Couvin 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"101700 50.05,4.49 Couvin 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"101900 50.28,4.97 Lisogne 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"101900 50.28,4.97 Lisogne 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"101900 50.28,4.97 Lisogne 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"103400 50.45,3.95 Mons 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"103400 50.45,3.95 Mons 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"103400 50.45,3.95 Mons 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"103600 50.63,3.78 Ath 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"103600 50.63,3.78 Ath 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"103600 50.63,3.78 Ath 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"103600 50.63,5.57 Liège 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"103600 50.63,5.57 Liège 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"103600 50.63,5.57 Liège 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"104000 50.41,4.44 Charleroi 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"104000 50.41,4.44 Charleroi 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"104000 50.41,4.44 Charleroi 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"104000 50.85,4.35 Brussels 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"104000 50.85,4.35 Brussels 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"104000 50.85,4.35 Brussels 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"104800 49.57,5.53 Virton 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"104800 49.57,5.53 Virton 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"104800 49.57,5.53 Virton 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"105200 49.84,5.44 Neufchâteau 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"105200 49.84,5.44 Neufchâteau 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"105200 49.84,5.44 Neufchâteau 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"106100 49.59,5.82 Messancy 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"106100 49.59,5.82 Messancy 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"106100 49.59,5.82 Messancy 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"106100 50.00,5.72 Bastogne 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"106100 50.00,5.72 Bastogne 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"106100 50.00,5.72 Bastogne 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"106100 50.20,4.54 Philippeville 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"106100 50.20,4.54 Philippeville 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"106100 50.20,4.54 Philippeville 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"106100 50.55,4.10 Naast 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"106100 50.55,4.10 Naast 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"106100 50.55,4.10 Naast 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"106200 49.92,5.37 Libramont 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"106200 49.92,5.37 Libramont 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"106200 49.92,5.37 Libramont 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"106700 50.61,4.15 Braine-le-Comte 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"106700 50.61,4.15 Braine-le-Comte 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"106700 50.61,4.15 Braine-le-Comte 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"106800 50.57,5.87 Heusy 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"106800 50.57,5.87 Heusy 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"106800 50.57,5.87 Heusy 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"107000 50.69,4.04 Enghien 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"107000 50.69,4.04 Enghien 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"107000 50.69,4.04 Enghien 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"88000 50.52,5.23 Huy 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"88000 50.52,5.23 Huy 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"88000 50.52,5.23 Huy 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"88900 50.61,4.22 Ronquieres 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"88900 50.61,4.22 Ronquieres 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"88900 50.61,4.22 Ronquieres 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"89800 50.43,6.03 Malmedy 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"89800 50.43,6.03 Malmedy 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"89800 50.43,6.03 Malmedy 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"90800 50.78,3.00 Comines 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"90800 50.78,3.00 Comines 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"90800 50.78,3.00 Comines 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"93600 50.61,3.39 Tournai 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"93600 50.61,3.39 Tournai 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"93600 50.61,3.39 Tournai 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-ca7jv,"95300 50.49,4.19 La Louvière 6370",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-ca7jv,"95300 50.49,4.19 La Louvière 6370",lat,geonames,,3,2026-12-29
+fm,be-ca7jv,"95300 50.49,4.19 La Louvière 6370",pi,be-radiodns-names,,2,2026-12-29
+fm,be-cbamy,"103900 51.03,4.10 Dendermonde",lat,geonames,,2,2026-12-29
+fm,be-cbamy,"107000 51.07,4.04 Zele",lat,geonames,,2,2026-12-29
+fm,be-cbamy,"107400 51.03,4.00 Berlare",lat,geonames,,2,2026-12-29
+fm,be-cmxcf,"101800 50.58,5.50 Seraing",lat,geonames,,2,2026-12-29
+fm,be-cnyrk,"89500 50.78,4.24 Sint-Pieters-Leeuw 6303",lat,geonames,,2,2026-12-29
+fm,be-cnyrk,"89900 50.97,5.50 Genk 6303",lat,geonames,,2,2026-12-29
+fm,be-cnyrk,"90400 51.02,3.26 Egem 6303",lat,geonames,,2,2026-12-29
+fm,be-cnyrk,"92000 51.22,4.40 Antwerpen 6303",lat,geonames,,2,2026-12-29
+fm,be-cnyrk,"96400 51.25,4.50 Schoten 6303",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"101000 50.93,2.74 Oostvleteren 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"102900 51.25,4.50 Schoten 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"103000 51.14,5.60 Bree 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"103300 50.75,3.60 Ronse 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"103500 51.05,3.72 Gent 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"103700 51.17,4.14 Sint-Niklaas 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"103800 50.88,4.70 Leuven 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"104200 51.21,5.42 Overpelt 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"104400 50.99,4.84 Aarschot 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"104500 51.32,4.94 Turnhout 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"104600 51.17,4.99 Geel 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"104800 50.85,3.61 Oudenaarde 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"87600 51.22,2.93 Oostende 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"88000 50.83,3.26 Kortrijk 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"88100 51.21,3.22 Brugge 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"92800 51.05,5.23 Beringen 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"94700 50.97,5.50 Genk 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"94800 50.78,5.46 Tongeren 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"95900 51.23,5.31 Lommel 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"96500 51.25,5.51 Hamont-Achel 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"96800 50.93,5.34 Hasselt 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"96900 50.82,5.19 Sint-Truiden 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"98100 50.85,4.35 Brussel 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"98200 51.02,3.26 Egem 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"98400 50.93,4.43 Vilvoorde 6508",lat,geonames,,2,2026-12-29
+fm,be-cr5jv,"99000 50.99,5.05 Diest 6508",lat,geonames,,2,2026-12-29
+fm,be-d002z,"100300 50.70,5.26 Waremme 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"100300 50.70,5.26 Waremme 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"100300 50.70,5.26 Waremme 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"100500 50.41,4.16 Binche 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"100500 50.41,4.16 Binche 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"103200 49.80,5.54 Léglise 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"103200 49.80,5.54 Léglise 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"103200 49.80,5.54 Léglise 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"103700 50.85,4.35 Brussels 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"103700 50.85,4.35 Brussels 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"103700 50.85,4.35 Brussels 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"104300 50.47,4.89 Bouge 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"104300 50.47,4.89 Bouge 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"104300 50.47,4.89 Bouge 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"104400 50.05,4.49 Couvin 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"104400 50.05,4.49 Couvin 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"104400 50.05,4.49 Couvin 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"104500 50.63,5.57 Liège 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"104500 50.63,5.57 Liège 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"104500 50.63,5.57 Liège 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"104800 50.47,4.28 Chapelle-lez-Herlaimont 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"104800 50.47,4.28 Chapelle-lez-Herlaimont 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"104800 50.47,4.28 Chapelle-lez-Herlaimont 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"104800 50.56,5.23 Vinalmont 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"104800 50.56,5.23 Vinalmont 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"104800 50.56,5.23 Vinalmont 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"104900 50.35,5.46 Durbuy 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"104900 50.35,5.46 Durbuy 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"104900 50.35,5.46 Durbuy 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"104900 50.46,4.05 Havré 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"104900 50.46,4.05 Havré 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"104900 50.46,4.05 Havré 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"105000 50.69,4.04 Enghien 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"105000 50.69,4.04 Enghien 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"105000 50.69,4.04 Enghien 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"105300 50.60,4.33 Nivelles 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"105300 50.60,4.33 Nivelles 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"105300 50.60,4.33 Nivelles 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"105400 50.58,4.07 Soignies 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"105400 50.58,4.07 Soignies 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"105400 50.58,4.07 Soignies 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"105500 50.49,4.19 La Louvière 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"105500 50.49,4.19 La Louvière 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"105500 50.49,4.19 La Louvière 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"105500 50.63,3.78 Ath 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"105500 50.63,3.78 Ath 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"105500 50.63,3.78 Ath 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"105600 50.41,3.90 Frameries 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"105600 50.41,3.90 Frameries 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"105600 50.41,3.90 Frameries 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"105800 50.29,5.10 Ciney 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"105800 50.29,5.10 Ciney 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"105800 50.29,5.10 Ciney 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"106000 50.22,5.20 Buissonville 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"106000 50.22,5.20 Buissonville 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"106000 50.22,5.20 Buissonville 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"106100 50.72,4.87 Jodoigne 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"106100 50.72,4.87 Jodoigne 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"106100 50.72,4.87 Jodoigne 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"106200 50.72,4.60 Wavre 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"106200 50.72,4.60 Wavre 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"106200 50.72,4.60 Wavre 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"106700 50.00,5.72 Bastogne 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"106700 50.00,5.72 Bastogne 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"106700 50.00,5.72 Bastogne 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"106700 50.03,5.37 Saint-Hubert 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"106700 50.03,5.37 Saint-Hubert 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"106700 50.03,5.37 Saint-Hubert 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"106700 50.74,3.68 Ellezelles 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"106700 50.74,3.68 Ellezelles 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"106700 50.74,3.68 Ellezelles 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"107300 49.86,5.26 Bertrix 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"107300 49.86,5.26 Bertrix 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"107300 49.86,5.26 Bertrix 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"107400 50.49,5.10 Andenne 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"107400 50.49,5.10 Andenne 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"107400 50.49,5.10 Andenne 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"107500 50.74,3.21 Mouscron 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"107500 50.74,3.21 Mouscron 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"107500 50.74,3.21 Mouscron 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"107500 50.74,4.70 Grez-Doiceau 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"107500 50.74,4.70 Grez-Doiceau 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"107500 50.74,4.70 Grez-Doiceau 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"107600 50.61,3.39 Tournai 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"107600 50.61,3.39 Tournai 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"107600 50.61,3.39 Tournai 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"87900 50.26,4.91 Dinant 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"87900 50.26,4.91 Dinant 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"87900 50.26,4.91 Dinant 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"88600 50.69,4.20 Tubize 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"88600 50.69,4.20 Tubize 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"88600 50.69,4.20 Tubize 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"88700 50.43,4.64 Arsimont 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"88700 50.43,4.64 Arsimont 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"88700 50.43,4.64 Arsimont 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"89500 49.68,5.82 Arlon 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"89500 49.68,5.82 Arlon 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"89500 49.68,5.82 Arlon 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"90000 50.25,4.61 Florennes 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"90000 50.25,4.61 Florennes 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"90000 50.25,4.61 Florennes 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"91900 50.41,4.44 Charleroi 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"91900 50.41,4.44 Charleroi 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"91900 50.41,4.44 Charleroi 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"92700 50.43,6.03 Malmedy 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"92700 50.43,6.03 Malmedy 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"92700 50.43,6.03 Malmedy 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"93600 49.57,5.53 Virton 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"93600 49.57,5.53 Virton 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"93600 49.57,5.53 Virton 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"93800 50.05,4.32 Chimay 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"93800 50.05,4.32 Chimay 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"93800 50.05,4.32 Chimay 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"95200 50.75,2.95 Warneton 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"95200 50.75,2.95 Warneton 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"95200 50.75,2.95 Warneton 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"96200 50.23,5.34 Marche-en-Famenne 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"96200 50.23,5.34 Marche-en-Famenne 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"96200 50.23,5.34 Marche-en-Famenne 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"99000 49.79,5.07 Bouillon 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"99000 49.79,5.07 Bouillon 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"99000 49.79,5.07 Bouillon 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d002z,"99800 50.68,4.37 Braine-l'Alleud 6381",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-d002z,"99800 50.68,4.37 Braine-l'Alleud 6381",lat,geonames,,3,2026-12-29
+fm,be-d002z,"99800 50.68,4.37 Braine-l'Alleud 6381",pi,be-radiodns-names,,2,2026-12-29
+fm,be-d8q3s,"105000 50.63,5.57 Liege",lat,geonames,,2,2026-12-29
+fm,be-dakpv,"102900 50.63,4.57 Court-St-Etienne",lat,geonames,,2,2026-12-29
+fm,be-ddcfm,"100600 50.78,4.24 Sint-Pieters-Leeuw 6304",lat,geonames,,2,2026-12-29
+fm,be-ddcfm,"100900 51.25,4.50 Schoten 6304",lat,geonames,,2,2026-12-29
+fm,be-ddcfm,"100900 51.25,4.50 Schoten 6304",ps,world-fm-receivers,,1,2026-12-29
+fm,be-ddcfm,"101400 50.97,5.50 Genk 6304",lat,geonames,,2,2026-12-29
+fm,be-ddcfm,"102100 51.02,3.26 Egem 6304",lat,geonames,,2,2026-12-29
+fm,be-ddcfm,"88000 50.88,4.70 Leuven 6304",lat,geonames,,2,2026-12-29
+fm,be-ddcfm,"94500 51.05,3.72 Gent 6304",lat,geonames,,2,2026-12-29
+fm,be-ddw3k,"107900 50.74,3.21 Mouscron",lat,geonames,,2,2026-12-29
+fm,be-df4rm,"105200 50.41,4.36 Goutroux",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"100000 51.39,4.60 Wuustwezel 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"102500 50.97,5.50 Genk 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"103000 51.02,3.26 Egem 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"103100 50.78,4.24 Sint-Pieters-Leeuw 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"103300 51.21,3.22 Brugge 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"104200 51.32,4.94 Turnhout 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"104800 51.19,3.56 Eeklo 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"88300 50.93,2.74 Oostvleteren 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"88600 51.05,3.72 Gent 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"92200 51.18,4.83 Herentals 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"92700 51.12,4.66 Berlaar 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"92900 51.22,4.40 Antwerpen 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"93200 50.78,2.82 Heuvelland 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"95800 50.91,4.62 Veltem 6306",lat,geonames,,2,2026-12-29
+fm,be-djcfy,"99200 51.22,4.40 Antwerpen 6306",lat,geonames,,2,2026-12-29
+fm,be-dn2sk,"88700 50.91,4.62 Veltem 6402",lat,geonames,,2,2026-12-29
+fm,be-dn2sk,"92400 50.99,5.05 Diest 6402",lat,geonames,,2,2026-12-29
+fm,be-dn2sk,"93700 50.78,4.24 Sint-Pieters-Leeuw 6402",lat,geonames,,2,2026-12-29
+fm,be-ds401,"106800 50.42,4.93 Naninne",lat,geonames,,2,2026-12-29
+fm,be-dvqvs,"106800 50.85,4.35 Bruxelles",lat,geonames,,2,2026-12-29
+fm,be-dwj7b,"105500 51.32,4.94 Turnhout",lat,geonames,,2,2026-12-29
+fm,be-dwj7b,"106600 51.24,4.97 Kasterlee",lat,geonames,,2,2026-12-29
+fm,be-dwj7b,"107100 51.37,4.99 Ravels",lat,geonames,,2,2026-12-29
+fm,be-e5ve3,"104800 51.12,2.64 Koksijde",lat,geonames,,2,2026-12-29
+fm,be-e8ryk,"105200 51.19,3.56 Eeklo",lat,geonames,,2,2026-12-29
+fm,be-e8ryk,"107600 51.23,3.75 Assenede",lat,geonames,,2,2026-12-29
+fm,be-e8ryk,"107900 51.24,3.52 Sint-Laureins",lat,geonames,,2,2026-12-29
+fm,be-ecyhs,"107400 50.66,5.62 Herstal",lat,geonames,,2,2026-12-29
+fm,be-ednx5,"105300 51.00,4.30 Enjoy FM Londerzeel",lat,geonames,,2,2026-12-29
+fm,be-ednx5,"87800 50.97,4.18 Enjoy FM Opwijk",lat,geonames,,2,2026-12-29
+fm,be-ek12k,"106400 51.05,3.72 Gent",lat,geonames,,2,2026-12-29
+fm,be-ek12k,"106600 51.07,4.04 Zele",lat,geonames,,2,2026-12-29
+fm,be-em4mg,"104900 51.15,3.23 Oostkamp",lat,geonames,,2,2026-12-29
+fm,be-ex0zg,"107800 50.78,3.00 Comines",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"100200 51.22,4.40 Antwerpen",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"103800 51.05,3.72 Gent",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"104300 50.97,5.50 Genk",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"104400 50.83,3.26 Kortrijk",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"104500 51.22,2.93 Oostende",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"104700 50.93,5.34 Hasselt",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"104900 50.83,3.26 Kortrijk",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"105000 50.85,4.35 Brussel",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"105300 50.88,4.70 Leuven",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"105500 51.03,4.48 Mechelen",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"105600 50.88,4.70 Leuven",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"106200 50.85,5.49 Hoeselt",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"106400 50.83,2.92 Ieper (Zillebeke)",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"106700 50.94,4.04 Aalst",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"106700 51.13,5.08 Meerhout",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"106900 51.32,4.85 Beerse",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"107200 51.17,4.31 Kruibeke",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"107400 51.22,4.40 Antwerpen",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"107500 50.85,2.73 Poperinge",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"107900 50.85,4.35 Brussel",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"89600 51.21,3.22 Brugge",lat,geonames,,2,2026-12-29
+fm,be-ezrkz,"93600 51.03,3.15 Lichtervelde",lat,geonames,,2,2026-12-29
+fm,be-f6fpp,"91700 50.78,4.24 Sint-Pieters-Leeuw 6301",lat,geonames,,2,2026-12-29
+fm,be-f6fpp,"94200 51.25,4.50 Schoten 6301",lat,geonames,,2,2026-12-29
+fm,be-f6fpp,"95700 51.02,3.26 Egem 6301",lat,geonames,,2,2026-12-29
+fm,be-f6fpp,"98500 50.88,4.70 Leuven 6301",lat,geonames,,2,2026-12-29
+fm,be-f6fpp,"99900 50.97,5.50 Genk 6301",lat,geonames,,2,2026-12-29
+fm,be-fc96r,"107700 51.15,3.23 Oostkamp",lat,geonames,,2,2026-12-29
+fm,be-fhyxd,"104900 51.07,5.09 Tessenderlo-Ham",lat,geonames,,2,2026-12-29
+fm,be-fqkh0,"95500 49.86,5.26 Bertrix",lat,geonames,,2,2026-12-29
+fm,be-frpf7,"106900 50.45,3.95 Mons",lat,geonames,,2,2026-12-29
+fm,be-ftkkj,"107700 50.81,4.94 Vlaams-Brabant Tienen",lat,geonames,,2,2026-12-29
+fm,be-fw55n,"105600 51.17,5.17 Balen",lat,geonames,,2,2026-12-29
+fm,be-g8818,"105200 50.73,4.23 Halle",lat,geonames,,2,2026-12-29
+fm,be-gbhhx,"93600 50.59,5.86 Verviers",lat,geonames,,2,2026-12-29
+fm,be-gg4er,"104200 50.63,5.57 Liege",lat,geonames,,2,2026-12-29
+fm,be-gkczh,"106000 50.89,5.65 Lanaken",lat,geonames,,2,2026-12-29
+fm,be-gs22t,"105000 51.22,2.93 Oostende",lat,geonames,,2,2026-12-29
+fm,be-gt1yc,"106200 51.19,3.81 Zelzate",lat,geonames,,2,2026-12-29
+fm,be-gt1yc,"107300 51.05,3.72 Gent",lat,geonames,,2,2026-12-29
+fm,be-gta2s,"105700 50.81,4.94 Vlaams-Brabant Tienen",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"102600 50.88,4.70 Leuven 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"102700 50.94,4.04 Aalst 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"102800 50.87,4.38 Schaarbeek (Brussel) 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"103800 50.93,5.34 Hasselt",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"103900 51.32,4.98 Oud-Turnhout",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"104200 51.22,4.40 Antwerpen 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"104800 51.03,4.48 Mechelen 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"105100 51.32,4.98 Oud-Turnhout 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"105300 51.19,4.18 Nieuwkerken-Waas 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"105400 51.22,2.93 Oostende 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"105500 50.97,3.01 Staden 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"105700 50.83,2.92 Ieper (Zillebeke) 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"106300 51.14,4.90 Westerlo (Oevel) 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"106700 50.95,3.12 Roeselare",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"90000 50.92,4.05 Erembodegem",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"92700 50.83,3.26 Kortrijk 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"94000 51.02,3.26 Egem (Pittem) 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"96300 51.05,3.72 Gent 630B",lat,geonames,,2,2026-12-29
+fm,be-gyjd4,"96300 51.05,3.72 Gent 630B",pi,world-fm-receivers,,2,2026-12-29
+fm,be-gyjd4,"96300 51.05,3.72 Gent 630B",ps,world-fm-receivers,,2,2026-12-29
+fm,be-gyjd4,"99200 50.93,5.34 Hasselt 630B",lat,geonames,,2,2026-12-29
+fm,be-h8asz,"105200 51.29,4.49 Antigoon Brasschaat",lat,geonames,,2,2026-12-29
+fm,be-h8asz,"105900 51.31,4.44 Antigoon Kapellen",lat,geonames,,2,2026-12-29
+fm,be-h8asz,"107300 51.34,4.31 Antigoon Berendrecht-Zandvliet-Lillo",lat,geonames,,2,2026-12-29
+fm,be-h8xzx,"107400 50.00,5.72 Bastogne",lat,geonames,,2,2026-12-29
+fm,be-haggx,"101800 50.61,3.39 Tournai 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"101800 50.61,3.39 Tournai 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"101800 50.61,3.39 Tournai 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"103000 50.59,5.86 Verviers 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"103000 50.59,5.86 Verviers 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"103000 50.59,5.86 Verviers 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"88200 50.18,5.58 La Roche-en-Ardenne 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"88200 50.18,5.58 La Roche-en-Ardenne 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"88200 50.18,5.58 La Roche-en-Ardenne 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"89100 50.47,4.87 Namur 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"89100 50.47,4.87 Namur 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"89100 50.47,4.87 Namur 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"89400 50.66,5.97 Welkenraedt 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"89400 50.66,5.97 Welkenraedt 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"89400 50.66,5.97 Welkenraedt 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"90500 50.63,5.57 Liège 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"90500 50.63,5.57 Liège 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"90500 50.63,5.57 Liège 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"91500 49.80,5.54 Léglise 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"91500 49.80,5.54 Léglise 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"91500 49.80,5.54 Léglise 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"91600 50.43,6.03 Malmedy 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"91600 50.43,6.03 Malmedy 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"91600 50.43,6.03 Malmedy 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"91800 50.13,5.79 Houffalize 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"91800 50.13,5.79 Houffalize 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"91800 50.13,5.79 Houffalize 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"94600 50.48,5.87 Spa 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"94600 50.48,5.87 Spa 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"94600 50.48,5.87 Spa 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"95200 50.23,5.34 Marche-en-Famenne 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"95200 50.23,5.34 Marche-en-Famenne 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"95200 50.23,5.34 Marche-en-Famenne 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"97100 50.45,3.95 Mons 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"97100 50.45,3.95 Mons 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"97100 50.45,3.95 Mons 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"97300 50.72,4.60 Wavre 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"97300 50.72,4.60 Wavre 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"97300 50.72,4.60 Wavre 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"98300 50.47,4.87 Namur 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"98300 50.47,4.87 Namur 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"98300 50.47,4.87 Namur 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"99300 50.85,4.35 Brussels 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"99300 50.85,4.35 Brussels 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"99300 50.85,4.35 Brussels 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-haggx,"99500 50.49,4.19 La Louvière 6352",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-haggx,"99500 50.49,4.19 La Louvière 6352",lat,geonames,,2,2026-12-29
+fm,be-haggx,"99500 50.49,4.19 La Louvière 6352",site,be-rtbf-dico,,2,2026-12-29
+fm,be-hb53c,"106500 50.85,4.35 Brussel",lat,geonames,,2,2026-12-29
+fm,be-heyp6,"88900 50.52,3.68 Quevaucamps",lat,geonames,,2,2026-12-29
+fm,be-hv9ey,"106800 51.07,3.10 Torhout",lat,geonames,,2,2026-12-29
+fm,be-hvqbd,"103300 50.62,4.81 Perwez",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-hvqbd,"103300 50.62,4.81 Perwez",lat,geonames,,3,2026-12-29
+fm,be-hvqbd,"106300 50.69,4.22 Clabecq",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-hvqbd,"106300 50.69,4.22 Clabecq",lat,geonames,,3,2026-12-29
+fm,be-hvqbd,"106400 50.78,4.77 Beauvechain",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-hvqbd,"106400 50.78,4.77 Beauvechain",lat,geonames,,3,2026-12-29
+fm,be-hvqbd,"107200 50.72,4.87 Jodoigne",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-hvqbd,"107200 50.72,4.87 Jodoigne",lat,geonames,,3,2026-12-29
+fm,be-hvqbd,"107300 50.72,4.49 Genval",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-hvqbd,"107300 50.72,4.49 Genval",lat,geonames,,3,2026-12-29
+fm,be-hvqbd,"94100 50.65,4.66 Corbais",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-hvqbd,"94100 50.65,4.66 Corbais",lat,geonames,,3,2026-12-29
+fm,be-hvqbd,"94200 50.60,4.33 Nivelles",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-hvqbd,"94200 50.60,4.33 Nivelles",lat,geonames,,3,2026-12-29
+fm,be-hvqbd,"94900 50.68,4.37 Braine-l'Alleud",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-hvqbd,"94900 50.68,4.37 Braine-l'Alleud",lat,geonames,,3,2026-12-29
+fm,be-j7496,"104900 51.27,4.71 Zoersel",lat,geonames,,2,2026-12-29
+fm,be-j7496,"107600 51.35,4.64 Brecht",lat,geonames,,2,2026-12-29
+fm,be-jc077,"88800 50.80,3.76 Brakel",lat,geonames,,2,2026-12-29
+fm,be-jkdk4,"105100 51.15,4.47 Hove",lat,geonames,,2,2026-12-29
+fm,be-jkdk4,"106500 51.13,4.39 Aartselaar",lat,geonames,,2,2026-12-29
+fm,be-jpyy2,"105300 51.05,3.72 Gent",lat,geonames,,2,2026-12-29
+fm,be-jrgx9,"106800 51.32,5.08 Arendonk",lat,geonames,,2,2026-12-29
+fm,be-jrgx9,"107500 51.32,4.98 Oud-Turnhout",lat,geonames,,2,2026-12-29
+fm,be-jzp8c,"98700 50.62,4.81 Perwez 6CC4",lat,geonames,,2,2026-12-29
+fm,be-jzp8c,"98700 50.62,4.81 Perwez 6CC4",pi,be-upradiobe-radiodns,http://upradio.be/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,be-k8n63,"102700 50.47,4.87 Namur 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"102700 50.47,4.87 Namur 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"102700 50.47,4.87 Namur 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"102800 50.28,5.92 Vielsalm 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"102800 50.28,5.92 Vielsalm 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"102800 50.28,5.92 Vielsalm 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"106000 50.61,3.39 Tournai 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"106000 50.61,3.39 Tournai 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"106000 50.61,3.39 Tournai 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"87600 50.05,4.32 Chimay 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"87600 50.05,4.32 Chimay 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"87600 50.05,4.32 Chimay 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"87900 50.28,6.13 Sankt Vith 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"87900 50.28,6.13 Sankt Vith 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"87900 50.28,6.13 Sankt Vith 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"89200 50.43,6.03 Malmedy 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"89200 50.43,6.03 Malmedy 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"89200 50.43,6.03 Malmedy 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"90200 50.13,5.79 Houffalize 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"90200 50.13,5.79 Houffalize 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"90200 50.13,5.79 Houffalize 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"91300 50.59,5.86 Verviers 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"91300 50.59,5.86 Verviers 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"91300 50.59,5.86 Verviers 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"91500 50.45,3.95 Mons 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"91500 50.45,3.95 Mons 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"91500 50.45,3.95 Mons 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"92500 50.85,4.35 Brussels 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"92500 50.85,4.35 Brussels 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"92500 50.85,4.35 Brussels 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"93300 50.23,5.34 Marche-en-Famenne 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"93300 50.23,5.34 Marche-en-Famenne 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"93300 50.23,5.34 Marche-en-Famenne 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"93400 50.34,4.29 Thuin 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"93400 50.34,4.29 Thuin 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"93400 50.34,4.29 Thuin 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"94100 50.78,3.00 Comines 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"94100 50.78,3.00 Comines 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"94100 50.78,3.00 Comines 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"94300 50.52,5.23 Huy 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"94300 50.52,5.23 Huy 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"94300 50.52,5.23 Huy 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"94600 50.70,5.26 Waremme 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"94600 50.70,5.26 Waremme 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"94600 50.70,5.26 Waremme 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"94800 50.41,4.44 Charleroi 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"94800 50.41,4.44 Charleroi 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"94800 50.41,4.44 Charleroi 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"96000 50.18,5.58 La Roche-en-Ardenne 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"96000 50.18,5.58 La Roche-en-Ardenne 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"96000 50.18,5.58 La Roche-en-Ardenne 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"96100 50.49,4.19 La Louvière 6351",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-k8n63,"96100 50.49,4.19 La Louvière 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"96100 50.49,4.19 La Louvière 6351",pi,be-radiodns-names,,2,2026-12-29
+fm,be-k8n63,"96100 50.72,4.60 Wavre 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"96100 50.72,4.60 Wavre 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"96100 50.72,4.60 Wavre 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"96400 49.80,5.54 Léglise 6351",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-k8n63,"96400 49.80,5.54 Léglise 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"96400 49.80,5.54 Léglise 6351",pi,be-radiodns-names,,2,2026-12-29
+fm,be-k8n63,"96400 50.63,5.57 Liège 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"96400 50.63,5.57 Liège 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"96400 50.63,5.57 Liège 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"97300 50.48,5.87 Spa 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"97300 50.48,5.87 Spa 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"97300 50.48,5.87 Spa 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-k8n63,"97900 50.63,3.78 Ath 6351",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-k8n63,"97900 50.63,3.78 Ath 6351",lat,geonames,,2,2026-12-29
+fm,be-k8n63,"97900 50.63,3.78 Ath 6351",site,be-rtbf-dico,,2,2026-12-29
+fm,be-kgnem,"100000 50.41,4.44 Charleroi 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"100000 50.41,4.44 Charleroi 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"100000 50.41,4.44 Charleroi 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"100000 50.85,4.35 Brussels 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"100000 50.85,4.35 Brussels 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"100000 50.85,4.35 Brussels 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"100200 50.03,5.37 Saint-Hubert 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"100200 50.03,5.37 Saint-Hubert 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"100200 50.03,5.37 Saint-Hubert 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"100400 50.45,4.91 Erpent 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"100400 50.45,4.91 Erpent 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"100400 50.45,4.91 Erpent 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"100500 50.05,4.49 Couvin 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"100500 50.05,4.49 Couvin 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"100500 50.05,4.49 Couvin 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"100600 49.79,5.07 Bouillon 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"100600 49.79,5.07 Bouillon 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"100600 49.79,5.07 Bouillon 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"100700 50.26,4.91 Dinant 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"100700 50.26,4.91 Dinant 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"100700 50.26,4.91 Dinant 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"100700 50.78,3.00 Comines 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"100700 50.78,3.00 Comines 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"100700 50.78,3.00 Comines 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"102400 49.68,5.82 Arlon 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"102400 49.68,5.82 Arlon 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"102400 49.68,5.82 Arlon 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"104100 50.52,5.23 Huy 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"104100 50.52,5.23 Huy 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"104100 50.52,5.23 Huy 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"104200 50.51,4.01 Casteau 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"104200 50.51,4.01 Casteau 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"104200 50.51,4.01 Casteau 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"105100 50.71,4.59 Bierges 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"105100 50.71,4.59 Bierges 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"105100 50.71,4.59 Bierges 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"105800 50.63,5.03 Ambresin 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"105800 50.63,5.03 Ambresin 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"105800 50.63,5.03 Ambresin 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"105900 50.76,5.61 Bassenge 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"105900 50.76,5.61 Bassenge 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"105900 50.76,5.61 Bassenge 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"106400 50.00,5.72 Bastogne 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"106400 50.00,5.72 Bastogne 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"106400 50.00,5.72 Bastogne 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"106700 50.41,4.16 Binche 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"106700 50.41,4.16 Binche 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"106700 50.41,4.16 Binche 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"106900 50.22,5.20 Buissonville 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"106900 50.22,5.20 Buissonville 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"106900 50.22,5.20 Buissonville 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107000 49.84,5.44 Neufchâteau 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107000 49.84,5.44 Neufchâteau 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107000 49.84,5.44 Neufchâteau 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107000 50.35,4.27 Lobbes 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107000 50.35,4.27 Lobbes 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107000 50.35,4.27 Lobbes 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107100 50.11,4.96 Beauraing 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107100 50.11,4.96 Beauraing 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107100 50.11,4.96 Beauraing 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107100 50.63,3.78 Ath 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107100 50.63,3.78 Ath 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107100 50.63,3.78 Ath 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107100 50.70,5.26 Waremme 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107100 50.70,5.26 Waremme 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107100 50.70,5.26 Waremme 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107200 50.65,3.40 Mont-Saint-Aubert 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107200 50.65,3.40 Mont-Saint-Aubert 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107200 50.65,3.40 Mont-Saint-Aubert 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107300 50.51,3.59 Péruwelz 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107300 50.51,3.59 Péruwelz 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107300 50.51,3.59 Péruwelz 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107400 50.56,4.70 Gembloux 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107400 50.56,4.70 Gembloux 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107400 50.56,4.70 Gembloux 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107400 50.69,4.04 Enghien 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107400 50.69,4.04 Enghien 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107400 50.69,4.04 Enghien 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107500 50.48,5.87 Spa 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107500 50.48,5.87 Spa 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107500 50.48,5.87 Spa 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107500 50.49,4.19 La Louvière 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107500 50.49,4.19 La Louvière 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107500 50.49,4.19 La Louvière 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107500 50.66,5.26 Faimes 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107500 50.66,5.26 Faimes 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107500 50.66,5.26 Faimes 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107600 50.62,4.81 Perwez 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107600 50.62,4.81 Perwez 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107600 50.62,4.81 Perwez 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107700 50.05,4.32 Chimay 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107700 50.05,4.32 Chimay 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107700 50.05,4.32 Chimay 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107700 50.49,5.10 Andenne 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107700 50.49,5.10 Andenne 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107700 50.49,5.10 Andenne 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107700 50.61,4.45 Genappe 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107700 50.61,4.45 Genappe 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107700 50.61,4.45 Genappe 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107900 49.57,5.53 Virton 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107900 49.57,5.53 Virton 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107900 49.57,5.53 Virton 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"107900 50.23,5.34 Marche-en-Famenne 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"107900 50.23,5.34 Marche-en-Famenne 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"107900 50.23,5.34 Marche-en-Famenne 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"87800 50.43,4.64 Arsimont 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"87800 50.43,4.64 Arsimont 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"87800 50.43,4.64 Arsimont 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"87900 50.60,4.33 Nivelles 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"87900 50.60,4.33 Nivelles 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"87900 50.60,4.33 Nivelles 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"89200 50.49,4.19 La Louvière 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"89200 50.49,4.19 La Louvière 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"89200 50.49,4.19 La Louvière 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"89600 50.29,5.10 Ciney 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"89600 50.29,5.10 Ciney 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"89600 50.29,5.10 Ciney 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"89700 50.62,5.68 Fléron 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"89700 50.62,5.68 Fléron 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"89700 50.62,5.68 Fléron 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"90900 50.43,6.03 Malmedy 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"90900 50.43,6.03 Malmedy 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"90900 50.43,6.03 Malmedy 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"92100 50.35,5.46 Durbuy 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"92100 50.35,5.46 Durbuy 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"92100 50.35,5.46 Durbuy 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"92300 50.58,5.82 Wegnez 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"92300 50.58,5.82 Wegnez 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"92300 50.58,5.82 Wegnez 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"95000 50.63,5.57 Liège 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"95000 50.63,5.57 Liège 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"95000 50.63,5.57 Liège 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"95100 50.72,4.87 Jodoigne 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"95100 50.72,4.87 Jodoigne 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"95100 50.72,4.87 Jodoigne 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"95900 50.25,4.61 Florennes 6380",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-kgnem,"95900 50.25,4.61 Florennes 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"95900 50.25,4.61 Florennes 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-kgnem,"99800 50.68,4.37 Braine-l'Alleud 6380",lat,geonames,,3,2026-12-29
+fm,be-kgnem,"99800 50.68,4.37 Braine-l'Alleud 6380",pi,be-radiodns-names,,2,2026-12-29
+fm,be-knhc3,"106200 51.03,4.48 Mechelen",lat,geonames,,2,2026-12-29
+fm,be-knhc3,"106900 51.09,4.37 Boom",lat,geonames,,2,2026-12-29
+fm,be-knxed,"107300 51.21,3.22 Brugge",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"103300 50.99,5.05 Diest 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"103400 50.97,5.50 Genk 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"103700 51.39,4.60 Wuustwezel 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"104100 51.02,3.26 Egem 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"104200 50.94,4.04 Aalst 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"88800 51.04,5.30 Heusden-Zolder 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"89100 50.78,5.46 Tongeren 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"89200 50.82,5.19 Sint-Truiden 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"90300 50.92,4.76 Holsbeek 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"90600 51.32,4.94 Turnhout 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"90900 50.89,3.89 Herzele 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"91400 51.24,4.97 Kasterlee 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"92200 51.03,4.10 Dendermonde 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"92800 51.05,3.72 Gent 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"93500 51.17,4.14 Sint-Niklaas 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"95500 50.78,4.24 Sint-Pieters-Leeuw 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"95600 50.93,4.27 Brussegem 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"96700 51.03,4.48 Mechelen 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"97400 50.75,5.78 Voeren",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"98400 51.05,5.23 Beringen 63FF",lat,geonames,,2,2026-12-29
+fm,be-m5xat,"99700 50.83,4.03 Ninove 63FF",lat,geonames,,2,2026-12-29
+fm,be-m92t6,"105200 51.10,4.14 Hamme 6C29",lat,geonames,,2,2026-12-29
+fm,be-m92t6,"105200 51.10,4.14 Hamme 6C29",pi,be-trosfmbe-radiodns,https://trosfm.be/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,be-m92t6,"106300 51.03,4.10 Dendermonde 6C29",lat,geonames,,2,2026-12-29
+fm,be-m92t6,"106300 51.03,4.10 Dendermonde 6C29",pi,be-trosfmbe-radiodns,https://trosfm.be/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,be-m96jt,"106200 51.32,4.98 Noorderkempen Oud-Turnhout",lat,geonames,,2,2026-12-29
+fm,be-m96jt,"107800 51.32,4.85 Noorderkempen Beerse",lat,geonames,,2,2026-12-29
+fm,be-m99mb,"104600 50.61,3.39 Tournai 6354",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-m99mb,"104600 50.61,3.39 Tournai 6354",lat,geonames,,2,2026-12-29
+fm,be-m99mb,"104600 50.61,3.39 Tournai 6354",site,be-rtbf-dico,,2,2026-12-29
+fm,be-m99mb,"87600 49.80,5.54 Léglise 6354",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-m99mb,"87600 49.80,5.54 Léglise 6354",lat,geonames,,2,2026-12-29
+fm,be-m99mb,"87600 49.80,5.54 Léglise 6354",site,be-rtbf-dico,,2,2026-12-29
+fm,be-m99mb,"89400 50.18,5.58 La Roche-en-Ardenne 6354",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-m99mb,"89400 50.18,5.58 La Roche-en-Ardenne 6354",lat,geonames,,2,2026-12-29
+fm,be-m99mb,"89400 50.18,5.58 La Roche-en-Ardenne 6354",site,be-rtbf-dico,,2,2026-12-29
+fm,be-m99mb,"90000 50.23,5.34 Marche-en-Famenne 6354",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-m99mb,"90000 50.23,5.34 Marche-en-Famenne 6354",lat,geonames,,2,2026-12-29
+fm,be-m99mb,"90000 50.23,5.34 Marche-en-Famenne 6354",site,be-rtbf-dico,,2,2026-12-29
+fm,be-m99mb,"90800 50.47,4.87 Namur 6354",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-m99mb,"90800 50.47,4.87 Namur 6354",lat,geonames,,2,2026-12-29
+fm,be-m99mb,"90800 50.47,4.87 Namur 6354",site,be-rtbf-dico,,2,2026-12-29
+fm,be-m99mb,"99100 50.41,4.44 Charleroi 6354",freq_khz,be-rtbf-dico,,1,2026-12-29
+fm,be-m99mb,"99100 50.41,4.44 Charleroi 6354",lat,geonames,,2,2026-12-29
+fm,be-m99mb,"99100 50.41,4.44 Charleroi 6354",site,be-rtbf-dico,,2,2026-12-29
+fm,be-mhbc2,"106200 50.54,5.74 Banneux- Louvegnee",lat,geonames,,2,2026-12-29
+fm,be-mk8wf,"103300 50.20,4.54 Philippeville 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"103300 50.20,4.54 Philippeville 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"103300 50.20,4.54 Philippeville 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"104400 49.92,5.37 Libramont 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"104400 49.92,5.37 Libramont 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"104400 49.92,5.37 Libramont 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"105100 50.16,5.22 Rochefort 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"105100 50.16,5.22 Rochefort 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"105100 50.16,5.22 Rochefort 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"105100 50.28,5.92 Vielsalm 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"105100 50.28,5.92 Vielsalm 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"105100 50.28,5.92 Vielsalm 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"105100 50.43,4.64 Arsimont 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"105100 50.43,4.64 Arsimont 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"105100 50.43,4.64 Arsimont 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"105300 49.68,5.82 Arlon 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"105300 49.68,5.82 Arlon 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"105300 49.68,5.82 Arlon 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"105400 50.18,5.58 La Roche-en-Ardenne 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"105400 50.18,5.58 La Roche-en-Ardenne 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"105400 50.18,5.58 La Roche-en-Ardenne 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"105700 49.57,5.80 Aubange 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"105700 49.57,5.80 Aubange 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"105700 49.57,5.80 Aubange 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"105700 50.00,5.72 Bastogne 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"105700 50.00,5.72 Bastogne 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"105700 50.00,5.72 Bastogne 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"106000 49.73,5.65 Habay-la-Neuve 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"106000 49.73,5.65 Habay-la-Neuve 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"106000 49.73,5.65 Habay-la-Neuve 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"106300 50.26,4.91 Dinant 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"106300 50.26,4.91 Dinant 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"106300 50.26,4.91 Dinant 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"106300 50.56,4.70 Gembloux 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"106300 50.56,4.70 Gembloux 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"106300 50.56,4.70 Gembloux 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"106400 50.47,4.83 Belgrade 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"106400 50.47,4.83 Belgrade 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"106400 50.47,4.83 Belgrade 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"107000 50.49,5.10 Andenne 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"107000 50.49,5.10 Andenne 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"107000 50.49,5.10 Andenne 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"107200 50.05,4.49 Couvin 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"107200 50.05,4.49 Couvin 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"107200 50.05,4.49 Couvin 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"107500 50.11,4.96 Beauraing 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"107500 50.11,4.96 Beauraing 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"107500 50.11,4.96 Beauraing 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"107600 49.94,5.02 Bièvre 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"107600 49.94,5.02 Bièvre 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"107600 49.94,5.02 Bièvre 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"107700 50.35,5.46 Durbuy 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"107700 50.35,5.46 Durbuy 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"107700 50.35,5.46 Durbuy 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"87600 50.47,4.87 Namur 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"87600 50.47,4.87 Namur 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"87600 50.47,4.87 Namur 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"94500 50.23,5.34 Marche-en-Famenne 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"94500 50.23,5.34 Marche-en-Famenne 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"94500 50.23,5.34 Marche-en-Famenne 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"94700 49.79,5.07 Bouillon 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"94700 49.79,5.07 Bouillon 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"94700 49.79,5.07 Bouillon 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"94700 49.84,5.48 Offaing 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"94700 49.84,5.48 Offaing 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"94700 49.84,5.48 Offaing 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"94700 50.26,4.91 Dinant 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"94700 50.26,4.91 Dinant 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"94700 50.26,4.91 Dinant 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"94700 50.29,5.10 Ciney 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"94700 50.29,5.10 Ciney 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"94700 50.29,5.10 Ciney 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"98600 50.13,5.79 Houffalize 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"98600 50.13,5.79 Houffalize 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"98600 50.13,5.79 Houffalize 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mk8wf,"99800 49.84,5.44 Neufchâteau 6300",freq_khz,be-radiodns-names,,1,2026-12-29
+fm,be-mk8wf,"99800 49.84,5.44 Neufchâteau 6300",lat,geonames,,3,2026-12-29
+fm,be-mk8wf,"99800 49.84,5.44 Neufchâteau 6300",pi,be-radiodns-names,,2,2026-12-29
+fm,be-mp4pe,"98000 51.22,4.40 Antwerpen",lat,geonames,,2,2026-12-29
+fm,be-mrwjb,"87700 50.49,4.29 Godarville",lat,geonames,,2,2026-12-29
+fm,be-msfpv,"104900 50.84,5.34 Wellen",lat,geonames,,2,2026-12-29
+fm,be-msfpv,"106300 50.82,5.19 Sint-Truiden",lat,geonames,,2,2026-12-29
+fm,be-nc0p9,"105700 50.81,3.34 Zwevegem",lat,geonames,,2,2026-12-29
+fm,be-nc0p9,"106400 50.83,3.26 Kortrijk",lat,geonames,,2,2026-12-29
+fm,be-nfxh1,"105100 50.87,5.52 Bilzen-Hoeselt",lat,geonames,,2,2026-12-29
+fm,be-nfxh1,"107100 50.89,5.65 Lanaken",lat,geonames,,2,2026-12-29
+fm,be-nfxh1,"107300 50.78,5.46 Tongeren-Borgloon",lat,geonames,,2,2026-12-29
+fm,be-nkg05,"95000 51.10,5.78 Maaseik",lat,geonames,,2,2026-12-29
+fm,be-nzjm8,"106900 50.87,5.52 Bilzen-Hoeselt",lat,geonames,,2,2026-12-29
+fm,be-nzjm8,"107700 50.78,5.46 Tongeren-Borgloon",lat,geonames,,2,2026-12-29
+fm,be-p5j1f,"105900 50.90,3.53 Kruisem",lat,geonames,,2,2026-12-29
+fm,be-p5j1f,"106600 50.85,3.61 Oudenaarde",lat,geonames,,2,2026-12-29
+fm,be-p5j1f,"107400 50.79,3.51 Kluisbergen",lat,geonames,,2,2026-12-29
+fm,be-phjsd,"100900 50.63,5.57 Liège",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-phjsd,"100900 50.63,5.57 Liège",lat,geonames,,3,2026-12-29
+fm,be-phjsd,"105100 50.63,5.08 Moxhe",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-phjsd,"105100 50.63,5.08 Moxhe",lat,geonames,,3,2026-12-29
+fm,be-phjsd,"105200 50.54,5.33 Ombret-Rawsa",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-phjsd,"105200 50.54,5.33 Ombret-Rawsa",lat,geonames,,3,2026-12-29
+fm,be-phjsd,"105400 50.71,5.04 Lincent",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-phjsd,"105400 50.71,5.04 Lincent",lat,geonames,,3,2026-12-29
+fm,be-phjsd,"105800 50.43,6.03 Malmedy",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-phjsd,"105800 50.43,6.03 Malmedy",lat,geonames,,3,2026-12-29
+fm,be-phjsd,"105900 50.52,5.23 Huy",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-phjsd,"105900 50.52,5.23 Huy",lat,geonames,,3,2026-12-29
+fm,be-phjsd,"106000 50.56,5.97 Jalhay",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-phjsd,"106000 50.56,5.97 Jalhay",lat,geonames,,3,2026-12-29
+fm,be-phjsd,"107200 50.48,5.87 Spa",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-phjsd,"107200 50.48,5.87 Spa",lat,geonames,,3,2026-12-29
+fm,be-phjsd,"107300 50.66,5.97 Welkenraedt",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-phjsd,"107300 50.66,5.97 Welkenraedt",lat,geonames,,3,2026-12-29
+fm,be-phjsd,"91900 50.70,5.26 Waremme",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-phjsd,"91900 50.70,5.26 Waremme",lat,geonames,,3,2026-12-29
+fm,be-phjsd,"97100 50.70,5.41 Kemexhe",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-phjsd,"97100 50.70,5.41 Kemexhe",lat,geonames,,3,2026-12-29
+fm,be-phjsd,"98600 50.54,5.57 Esneux",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-phjsd,"98600 50.54,5.57 Esneux",lat,geonames,,3,2026-12-29
+fm,be-ptwn0,"106600 51.03,4.48 Mechelen",lat,geonames,,2,2026-12-29
+fm,be-ptwn0,"107500 51.10,4.51 Duffel",lat,geonames,,2,2026-12-29
+fm,be-q9fha,"90200 50.85,4.35 Bruxelles",lat,geonames,,2,2026-12-29
+fm,be-qhabe,"105300 51.21,3.22 Brugge",lat,geonames,,2,2026-12-29
+fm,be-qhabe,"105800 51.35,3.27 Knokke-Heist",lat,geonames,,2,2026-12-29
+fm,be-r7yw5,"105200 50.82,5.19 Sint-Truiden",lat,geonames,,2,2026-12-29
+fm,be-r7yw5,"105600 50.78,5.46 Tongeren-Borgloon",lat,geonames,,2,2026-12-29
+fm,be-rcjc0,"94900 50.47,4.87 Namur Cp",lat,geonames,,2,2026-12-29
+fm,be-rda17,"92900 50.60,3.85 Brugelette",lat,geonames,,2,2026-12-29
+fm,be-rdydc,"94300 50.41,4.44 Charleroi",lat,geonames,,2,2026-12-29
+fm,be-rj6cp,"106500 51.23,5.31 Lommel",lat,geonames,,2,2026-12-29
+fm,be-rj6cp,"107700 51.14,5.38 Hechtel-Eksel",lat,geonames,,2,2026-12-29
+fm,be-ry0sg,"93800 50.63,5.57 Liege",lat,geonames,,2,2026-12-29
+fm,be-s8tj5,"105100 50.99,5.05 Diest",lat,geonames,,2,2026-12-29
+fm,be-s8tj5,"105800 51.01,4.97 Scherpenheuvel-Zichem",lat,geonames,,2,2026-12-29
+fm,be-s8tj5,"107900 50.94,5.17 Herk-De-Stad",lat,geonames,,2,2026-12-29
+fm,be-se0j4,"106700 51.22,4.40 Antwerpen",lat,geonames,,2,2026-12-29
+fm,be-sq5x2,"104900 50.77,3.88 Geraardsbergen",lat,geonames,,2,2026-12-29
+fm,be-sq5x2,"105200 50.87,3.81 Zottegem",lat,geonames,,2,2026-12-29
+fm,be-sq5x2,"106200 50.83,4.03 Ninove",lat,geonames,,2,2026-12-29
+fm,be-sz45q,"107200 50.95,3.12 Roeselare",lat,geonames,,2,2026-12-29
+fm,be-sz45q,"107600 50.91,3.21 Izegem",lat,geonames,,2,2026-12-29
+fm,be-t04fq,"106700 50.91,4.67 Herent",lat,geonames,,2,2026-12-29
+fm,be-t04fq,"107100 50.88,4.70 Leuven",lat,geonames,,2,2026-12-29
+fm,be-t04fq,"107300 50.88,4.84 Lubbeek",lat,geonames,,2,2026-12-29
+fm,be-t44wd,"106100 51.13,2.75 Nieuwpoort",lat,geonames,,2,2026-12-29
+fm,be-t44wd,"107600 51.10,2.59 De Panne",lat,geonames,,2,2026-12-29
+fm,be-t4db3,"93500 50.58,5.36 Stockay-St- Georges",lat,geonames,,2,2026-12-29
+fm,be-t4zbz,"105100 51.35,3.27 Knokke-Heist",lat,geonames,,2,2026-12-29
+fm,be-t4zbz,"107600 51.31,3.13 Blankenberge",lat,geonames,,2,2026-12-29
+fm,be-tc52r,"104900 50.88,4.70 Leuven",lat,geonames,,2,2026-12-29
+fm,be-thdag,"105700 51.15,3.23 Oostkamp",lat,geonames,,2,2026-12-29
+fm,be-thdag,"107500 51.07,3.10 Torhout",lat,geonames,,2,2026-12-29
+fm,be-tq9bs,"106100 51.17,4.31 Beveren-Kruibeke- Zwijndrecht",lat,geonames,,2,2026-12-29
+fm,be-tqgc0,"97400 50.95,3.12 Roeselare",lat,geonames,,2,2026-12-29
+fm,be-v1qva,"107800 51.22,4.40 Antwerpen",lat,geonames,,2,2026-12-29
+fm,be-v2573,"107200 51.13,2.75 Nieuwpoort 6B8D",lat,geonames,,2,2026-12-29
+fm,be-v2573,"107200 51.13,2.75 Nieuwpoort 6B8D",pi,be-rdnsmelindafmbe-radiodns,https://rdns.melindafm.be/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,be-v2573,"107800 51.19,2.82 Middelkerke 6B8D",lat,geonames,,2,2026-12-29
+fm,be-v2573,"107800 51.19,2.82 Middelkerke 6B8D",pi,be-rdnsmelindafmbe-radiodns,https://rdns.melindafm.be/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,be-v3amb,"105800 50.91,4.00 Haaltert",lat,geonames,,2,2026-12-29
+fm,be-v3amb,"107800 50.94,4.04 Aalst",lat,geonames,,2,2026-12-29
+fm,be-v57fr,"105500 50.38,4.78 Lesves",lat,geonames,,2,2026-12-29
+fm,be-v845s,"107200 51.27,5.08 Retie",lat,geonames,,2,2026-12-29
+fm,be-v845s,"107900 51.32,5.08 Arendonk",lat,geonames,,2,2026-12-29
+fm,be-vcy31,"107900 50.59,5.28 Fize-Fontaine",lat,geonames,,2,2026-12-29
+fm,be-vdftx,"106600 51.03,3.04 Kortemark",lat,geonames,,2,2026-12-29
+fm,be-vdftx,"107300 51.03,2.86 Diksmuide",lat,geonames,,2,2026-12-29
+fm,be-vka9h,"107800 50.24,4.24 Beaumont",lat,geonames,,2,2026-12-29
+fm,be-vkwa7,"99900 50.52,3.68 Quevaucamps",lat,geonames,,2,2026-12-29
+fm,be-vy3b6,"105000 50.87,2.99 Zonnebeke",lat,geonames,,2,2026-12-29
+fm,be-vy3b6,"106300 50.95,3.12 Roeselare",lat,geonames,,2,2026-12-29
+fm,be-vy7a6,"106900 50.43,4.57 Roselies",lat,geonames,,2,2026-12-29
+fm,be-w0rcm,"103900 50.72,4.03 Pajottegem",lat,geonames,,2,2026-12-29
+fm,be-w0rcm,"105900 50.85,4.26 Dilbeek",lat,geonames,,2,2026-12-29
+fm,be-w0rcm,"106400 50.91,4.20 Asse",lat,geonames,,2,2026-12-29
+fm,be-w40gs,"107000 50.05,4.32 Chimay",lat,geonames,,2,2026-12-29
+fm,be-wbrbg,"106100 50.93,5.34 Hasselt",lat,geonames,,2,2026-12-29
+fm,be-wbrbg,"106500 50.91,5.42 Diepenbeek",lat,geonames,,2,2026-12-29
+fm,be-wbyt9,"92200 50.81,4.94 Tienen",lat,geonames,,2,2026-12-29
+fm,be-wcyss,"90100 50.71,3.84 Lessines",lat,geonames,,2,2026-12-29
+fm,be-wgrbz,"101200 50.23,5.34 Marche-en-Famenne 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"101200 50.23,5.34 Marche-en-Famenne 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"101200 50.23,5.34 Marche-en-Famenne 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"103500 50.41,4.44 Charleroi 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"103500 50.41,4.44 Charleroi 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"103500 50.41,4.44 Charleroi 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"104700 50.85,4.35 Brussels 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"104700 50.85,4.35 Brussels 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"104700 50.85,4.35 Brussels 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"105500 50.67,4.61 Louvain-la-Neuve 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"105500 50.67,4.61 Louvain-la-Neuve 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"105500 50.67,4.61 Louvain-la-Neuve 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"105700 50.56,5.97 Jalhay 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"105700 50.56,5.97 Jalhay 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"105700 50.56,5.97 Jalhay 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"105700 50.56,5.97 Jalhay 6217",ps,world-fm-receivers,,2,2026-12-29
+fm,be-wgrbz,"106400 50.68,5.33 Remicourt 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"106400 50.68,5.33 Remicourt 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"106400 50.68,5.33 Remicourt 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"106600 50.26,4.91 Dinant 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"106600 50.26,4.91 Dinant 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"106600 50.26,4.91 Dinant 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"107200 50.48,4.55 Fleurus 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"107200 50.48,4.55 Fleurus 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"107200 50.48,4.55 Fleurus 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"107300 50.43,4.23 Mont-Sainte-Aldegonde 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"107300 50.43,4.23 Mont-Sainte-Aldegonde 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"107300 50.43,4.23 Mont-Sainte-Aldegonde 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"107500 49.68,5.82 Arlon 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"107500 49.68,5.82 Arlon 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"107500 49.68,5.82 Arlon 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"107500 50.44,4.80 Malonne 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"107500 50.44,4.80 Malonne 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"107500 50.44,4.80 Malonne 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"89200 50.56,4.70 Gembloux 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"89200 50.56,4.70 Gembloux 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"89200 50.56,4.70 Gembloux 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"90600 50.60,4.33 Nivelles 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"90600 50.60,4.33 Nivelles 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"90600 50.60,4.33 Nivelles 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"92900 50.00,5.72 Bastogne 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"92900 50.00,5.72 Bastogne 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"92900 50.00,5.72 Bastogne 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"93900 50.41,3.90 Frameries 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"93900 50.41,3.90 Frameries 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"93900 50.41,3.90 Frameries 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"95400 50.63,3.78 Ath 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"95400 50.63,3.78 Ath 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"95400 50.63,3.78 Ath 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"97400 50.61,3.39 Tournai 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"97400 50.61,3.39 Tournai 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"97400 50.61,3.39 Tournai 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"98800 50.52,5.23 Huy 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"98800 50.52,5.23 Huy 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"98800 50.52,5.23 Huy 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"99000 50.63,5.57 Liège 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"99000 50.63,5.57 Liège 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"99000 50.63,5.57 Liège 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wgrbz,"99700 50.58,4.07 Soignies 6217",freq_khz,be-network-pages,,1,2026-12-29
+fm,be-wgrbz,"99700 50.58,4.07 Soignies 6217",lat,geonames,,3,2026-12-29
+fm,be-wgrbz,"99700 50.58,4.07 Soignies 6217",pi,be-radiodns-names,,2,2026-12-29
+fm,be-wsa8a,"95000 50.83,4.03 Ninove",lat,geonames,,2,2026-12-29
+fm,be-wvgr9,"106000 50.88,4.70 Leuven",lat,geonames,,2,2026-12-29
+fm,be-wypvw,"104900 51.05,3.72 Gent",lat,geonames,,2,2026-12-29
+fm,be-wypvw,"106100 51.01,3.88 Wetteren",lat,geonames,,2,2026-12-29
+fm,be-x083h,"105600 50.80,3.76 Brakel",lat,geonames,,2,2026-12-29
+fm,be-x083h,"107200 50.92,3.86 Sint-Lievens-Houtem",lat,geonames,,2,2026-12-29
+fm,be-x083h,"107600 50.87,3.81 Zottegem",lat,geonames,,2,2026-12-29
+fm,be-x4tap,"105700 51.05,3.72 Gent",lat,geonames,,2,2026-12-29
+fm,be-x4tap,"107100 50.98,3.53 Deinze",lat,geonames,,2,2026-12-29
+fm,be-x53m1,"105600 51.10,5.78 Maaseik",lat,geonames,,2,2026-12-29
+fm,be-x53m1,"106500 51.15,5.74 Kinrooi",lat,geonames,,2,2026-12-29
+fm,be-x5qnt,"106900 50.43,6.03 Malmedy",lat,geonames,,2,2026-12-29
+fm,be-xfz0v,"105800 50.97,5.50 Genk",lat,geonames,,2,2026-12-29
+fm,be-xg7ak,"105300 51.16,4.67 Nijlen",lat,geonames,,2,2026-12-29
+fm,be-xg7ak,"106400 51.13,4.57 Lier",lat,geonames,,2,2026-12-29
+fm,be-xgn3b,"105600 51.29,4.49 Brasschaat",lat,geonames,,2,2026-12-29
+fm,be-xgn3b,"106300 51.25,4.50 Schoten",lat,geonames,,2,2026-12-29
+fm,be-xjgs3,"106500 50.41,4.52 Chatelineau",lat,geonames,,2,2026-12-29
+fm,be-xrg0h,"98800 50.85,4.35 Brussel",lat,geonames,,2,2026-12-29
+fm,be-xw62g,"105600 51.27,3.03 De Haan",lat,geonames,,2,2026-12-29
+fm,be-xw62g,"107400 51.22,2.93 Oostende",lat,geonames,,2,2026-12-29
+fm,be-y0sxq,"93900 50.51,4.58 Ligny",lat,geonames,,2,2026-12-29
+fm,be-y42y9,"107400 50.97,5.50 Genk",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"103600 51.22,2.93 Oostende",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"103800 51.14,4.90 Westerlo (Oevel)",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"104100 50.93,5.34 Hasselt",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"104200 50.88,4.70 Leuven",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"104500 50.85,2.82 Vlamertinge (Poperinge)",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"104600 51.22,4.40 Antwerpen",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"105500 51.21,4.04 Stekene",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"105900 51.03,4.48 Mechelen",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"106400 51.17,4.14 Sint-Niklaas",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"107100 51.22,2.93 Oostende",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"88000 50.97,5.50 Genk",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"88400 50.83,3.26 Kortrijk",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"88900 51.03,2.86 Diksmuide",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"91300 51.21,3.22 Brugge",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"93000 50.92,4.05 Erembodegem (Aalst)",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"94600 50.85,4.35 Brussel",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"95100 51.32,4.98 Oud-Turnhout",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"96200 50.95,3.12 Roeselare",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"99000 51.03,4.48 Mechelen",lat,geonames,,2,2026-12-29
+fm,be-yaya3,"99400 51.05,3.72 Gent",lat,geonames,,2,2026-12-29
+fm,be-ye0vt,"105000 51.40,4.76 Hoogstraten",lat,geonames,,2,2026-12-29
+fm,be-ye0vt,"105800 51.40,4.76 Hoogstraten",lat,geonames,,2,2026-12-29
+fm,be-ymth8,"106300 50.52,5.23 Huy",lat,geonames,,2,2026-12-29
+fm,be-yrkvj,"107800 50.69,3.64 Frasnes-Lez- Anvaing",lat,geonames,,2,2026-12-29
+fm,be-ytqrj,"88500 50.63,5.57 Liège",lat,geonames,,3,2026-12-29
+fm,be-ytqrj,"88800 50.43,6.03 Malmedy",lat,geonames,,3,2026-12-29
+fm,be-ytqrj,"89000 50.66,5.97 Welkenraedt",lat,geonames,,3,2026-12-29
+fm,be-ytqrj,"92200 50.20,6.13 Burg-Reuland",lat,geonames,,3,2026-12-29
+fm,be-ytqrj,"93400 50.34,6.05 Recht",lat,geonames,,3,2026-12-29
+fm,be-ytqrj,"94900 50.28,6.13 Sankt Vith",lat,geonames,,3,2026-12-29
+fm,be-ytqrj,"94900 50.63,6.04 Eupen",lat,geonames,,3,2026-12-29
+fm,be-ytqrj,"97700 50.47,4.87 Namur",lat,geonames,,3,2026-12-29
+fm,be-yyks1,"105000 51.04,5.30 Heusden-Zolder",lat,geonames,,2,2026-12-29
+fm,be-yyks1,"105500 50.95,5.11 Halen",lat,geonames,,2,2026-12-29
+fm,be-yyks1,"107500 50.99,5.19 Lummen",lat,geonames,,2,2026-12-29
+fm,be-z1vek,"107200 50.85,4.35 Bruxelles",lat,geonames,,2,2026-12-29
+fm,be-z4cd9,"93000 50.43,3.74 Thulin",lat,geonames,,2,2026-12-29
+fm,be-zn2ya,"106200 51.35,3.27 Knokke-Heist",lat,geonames,,2,2026-12-29
+fm,be-znm5k,"105400 50.89,3.43 Waregem",lat,geonames,,2,2026-12-29
+fm,be-znm5k,"107700 50.85,3.35 Deerlijk",lat,geonames,,2,2026-12-29
+fm,be-zss27,"97800 50.85,4.35 Bruxelles",lat,geonames,,2,2026-12-29
 stations,be-kgnem,,name,be-radiodns-names,,2,2026-12-28

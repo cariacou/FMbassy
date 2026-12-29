@@ -1,0 +1,47 @@
+ecc,eid,mux,block,region,site,site_kind,lat,lon,erp_kw,tii,since,until,conf,src,seen
+E0,,4530,11C,AT-9,Wien 9,tx,48.23,16.41,12.59,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,5B,AT-8,Bregenz 1,tx,47.51,9.78,10,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,5B,AT-7,Innsbruck 1,tx,47.21,11.46,10,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,5B,AT-5,Salzburg,tx,47.81,13.11,4.467,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,5D,AT-6,Bruck Mur 1,tx,47.37,15.18,10,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,5D,AT-3,S Poelten,tx,48.33,15.34,5.012,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,5D,AT-6,Schladming 1,tx,47.38,13.77,5.012,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,5D,AT-3,Semmering,tx,47.63,15.86,3.548,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,5D,AT-9,Wien 1,tx,48.28,16.33,8.912,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,5D,AT-9,Wien 8,tx,48.14,16.30,10,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,5D,AT-9,Wien 9,tx,48.23,16.41,7.08,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,6A,AT-2,Klagenfurt 1,tx,46.60,13.67,3.981,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,6A,AT-2,Wolfsberg 1,tx,46.79,14.96,2.512,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,6D,AT-4,Linz 1,tx,48.38,14.25,10,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,8A,AT-6,Graz 1,tx,47.20,15.47,7.943,,,,3,at-rtr-dab,2026-12-29
+E0,A101,,8A,AT-1,Rechnitz,tx,47.35,16.38,4.467,,,,3,at-rtr-dab,2026-12-29
+E0,A201,,5C,AT-3,S Poelten,tx,48.33,15.34,5.012,,,,3,at-rtr-dab,2026-12-29
+E0,A201,,5C,AT-3,Semmering,tx,47.63,15.86,3.548,,,,3,at-rtr-dab,2026-12-29
+E0,A201,,5C,AT-9,Wien 1,tx,48.28,16.33,8.912,,,,3,at-rtr-dab,2026-12-29
+E0,A201,,5C,AT-9,Wien 8,tx,48.14,16.30,10,,,,3,at-rtr-dab,2026-12-29
+E0,A201,,5C,AT-9,Wien 9,tx,48.23,16.41,7.08,,,,3,at-rtr-dab,2026-12-29
+E0,A202,,6B,AT-2,Klagenfurt 1,tx,46.60,13.67,3.981,,,,3,at-rtr-dab,2026-12-29
+E0,A202,,6B,AT-2,Wolfsberg 1,tx,46.79,14.96,2.512,,,,3,at-rtr-dab,2026-12-29
+E0,A202,,8B,AT-6,Bruck Mur 1,tx,47.37,15.18,10,,,,3,at-rtr-dab,2026-12-29
+E0,A202,,8B,AT-6,Graz 1,tx,47.20,15.47,7.943,,,,3,at-rtr-dab,2026-12-29
+E0,A202,,8B,AT-1,Rechnitz,tx,47.35,16.38,4.467,,,,3,at-rtr-dab,2026-12-29
+E0,A202,,8B,AT-6,Schladming 1,tx,47.38,13.77,5.012,,,,3,at-rtr-dab,2026-12-29
+E0,A203,,8B,AT-4,Linz 1,tx,48.38,14.25,10,,,,3,at-rtr-dab,2026-12-29
+E0,A203,,9A,AT-5,Salzburg,tx,47.81,13.11,4.467,,,,3,at-rtr-dab,2026-12-29
+E0,A204,,8B,AT-7,Innsbruck 1,tx,47.21,11.46,10,,,,3,at-rtr-dab,2026-12-29
+E0,A205,,6A,AT-8,Bregenz 1,tx,47.51,9.78,10,,,,3,at-rtr-dab,2026-12-29
+E0,A302,,10B,AT-3,S Poelten,tx,48.33,15.34,5.012,,,,3,at-rtr-dab,2026-12-29
+E0,A302,,10B,AT-3,Semmering,tx,47.63,15.86,3.548,,,,3,at-rtr-dab,2026-12-29
+E0,A302,,10B,AT-9,Wien 1,tx,48.28,16.33,8.912,,,,3,at-rtr-dab,2026-12-29
+E0,A302,,10B,AT-9,Wien 8,tx,48.14,16.30,10,,,,3,at-rtr-dab,2026-12-29
+E0,A302,,10B,AT-9,Wien 9,tx,48.23,16.41,7.08,,,,3,at-rtr-dab,2026-12-29
+E0,A303,,12A,AT-4,Linz 1,tx,48.38,14.25,10,,,,3,at-rtr-dab,2026-12-29
+E0,A303,,12B,AT-5,Salzburg,tx,47.81,13.11,4.467,,,,3,at-rtr-dab,2026-12-29
+E0,A304,,6D,AT-2,Klagenfurt 1,tx,46.60,13.67,3.981,,,,3,at-rtr-dab,2026-12-29
+E0,A304,,6D,AT-2,Wolfsberg 1,tx,46.79,14.96,2.512,,,,3,at-rtr-dab,2026-12-29
+E0,A304,,7A,AT-6,Bruck Mur 1,tx,47.37,15.18,10,,,,3,at-rtr-dab,2026-12-29
+E0,A304,,7A,AT-6,Schladming 1,tx,47.38,13.77,5.012,,,,3,at-rtr-dab,2026-12-29
+E0,A304,,8D,AT-6,Graz 1,tx,47.20,15.47,7.943,,,,3,at-rtr-dab,2026-12-29
+E0,A304,,8D,AT-1,Rechnitz,tx,47.35,16.38,4.467,,,,3,at-rtr-dab,2026-12-29
+E0,A305,,8D,AT-7,Innsbruck 1,tx,47.21,11.46,10,,,,3,at-rtr-dab,2026-12-29
+E0,A306,,6C,AT-8,Bregenz 1,tx,47.51,9.78,10,,,,3,at-rtr-dab,2026-12-29

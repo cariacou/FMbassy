@@ -1,0 +1,4 @@
+station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
+ca-00001,,,,99100,CJXY-FM-1,203,CA-ON,Barrie,tx,44.40,-79.70,5,,,,3,x-test,2026-12-01
+ca-00001,,,,107900,CJXY-FM,201,CA-ON,Hamilton,tx,43.20,-79.80,50,,,,3,x-test,2026-12-01
+ca-00002,,,,107900,CKZZ-FM,202,CA-BC,Vancouver,tx,49.30,-122.90,50,,,,3,x-test,2026-12-01

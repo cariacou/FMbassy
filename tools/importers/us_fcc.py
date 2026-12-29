@@ -22,6 +22,7 @@ LICENSED = {"LICEN", "LICSL", "LICRP"}  # licensed; and silent; and on reduced p
 STATE = {"72111": "GA"}  # WAFS Atlanta: the file says CA
 INSIDE_KM = 40
 FULL, FILL = {"AM", "FM", "FL"}, {"FX", "FB"}
+AUXILIARY = {"FS", "AX"}  # the reserve transmitter: often another site, with a fraction of the power
 
 
 def rows(folder, table, *columns):
@@ -72,13 +73,14 @@ def main(folder):
     by_lid = {f["lid"]: i for i, f in fac.items()}
 
     versions = {}
-    for lid, active, ts, app in rows(folder, "license_filing_version", "license_filing_id", "active_ind", "create_ts", "filing_version_id"):
+    for lid, active, ts, app, service, auth in rows(folder, "license_filing_version", "license_filing_id", "active_ind", "create_ts", "filing_version_id",
+                                                    "service_code", "auth_type_code"):
         if lid in by_lid:
-            versions.setdefault(by_lid[lid], []).append((active == "Y", ts, app))
-    # application -> [(rank, facility)]: the licence's current version first, then the newest.
+            versions.setdefault(by_lid[lid], []).append((service not in AUXILIARY, auth == "L", active == "Y", ts, app))
+    # application -> [(rank, facility)]: the main transmitter before an auxiliary one, a licence before a permit, the current version, then the newest.
     wanted = {}
     for fid, vs in versions.items():
-        for rank, (_, _, app) in enumerate(sorted(vs, reverse=True)):
+        for rank, (*_, app) in enumerate(sorted(vs, reverse=True)):
             wanted.setdefault(app, []).append((rank, fid))
 
     loc, recs = {}, {}
@@ -91,7 +93,7 @@ def main(folder):
         if la is None or lo is None:
             continue
         for rank, fid in wanted[app]:
-            if db.outside("US-" + fac[fid]["state"], la, lo) > 1.5:  # a slip in one filing: another version may have it right
+            if db.outside("US-" + fac[fid]["state"], la, lo) > 1:  # a slip in one filing: another version may have it right
                 t.drop("coordinates far outside the state")
                 continue
             recs.setdefault(rec, []).append((rank, fid))
@@ -126,6 +128,10 @@ def main(folder):
             if rank == am[fid]["rank"]:
                 am[fid].setdefault(mode, (number(power), la, lo))
 
+    # A booster without a primary in the file names it: WXBK-FM1 is WXBK's.
+    full = {f["call"].split("-")[0]: i for i, f in fac.items() if f["service"] == "FM"}
+    booster_of = {i: full.get(f["call"].split("-")[0]) for i, f in fac.items() if f["service"] == "FB"}
+
     def primary(fid):
         """The licensed full station a translator or booster repeats, through chains; None when there is none."""
         met = set()
@@ -133,7 +139,7 @@ def main(folder):
             if fac[fid]["service"] in FULL:
                 return fid
             met.add(fid)
-            fid = fac[fid]["primary"]
+            fid = fac[fid]["primary"] or booster_of.get(fid)
         return None
 
     for fid, f in fac.items():

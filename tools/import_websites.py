@@ -20,6 +20,7 @@ from find_websites import CACHE, HOLDER, plain, tokens  # noqa: E402
 
 SRC = "own-websites"
 LISTED = "listed-"  # sources that name the address of a site which refuses programs; the site itself was not opened
+MEMBER_LISTS = ("br-amirt", "br-agert", "br-acaert")  # names of tools/importers/br_associations.py: the station's own page overrules them
 EMPTY = re.compile(r"(?i)^(home( ?page)?|in[ií]cio|inicio|p[aá]gina (inicial|principal)|welcome.*|bem[- ]vindo.*|bienvenid.*|ao vivo|en vivo|live|listen.*|ou[cç]a.*|escuch.*|principal|index|"
                    r"site oficial|sitio oficial|official (web)?site|untitled.*|news|not[ií]cias|radio|r[aá]dio|a r[aá]dio.*|la radio.*|the .*(best|home) .*|.*(melhor|mejor|m[uú]sica|playlist|c[aâ]mara municipal|prefeitura|podcast|jornal|grupo|bem estar).*|.*\.(com|net|org|br|ph|in|pe).*|https?:.*)$")
 
@@ -44,7 +45,7 @@ def brand(h):
             p = re.sub(r"(?i)\b(official (web)?site|site oficial|s[ií]tio oficial|web oficial|home ?page)\b", " ", p)
             p = re.sub(r"(?i)[ ,:!-]*(ao vivo|en vivo|ou[cç]a( online| ao vivo)?|online|live stream(ing)?|streaming live.*|listen live)[ !]*$", "", p)
             p = re.sub(r"\s+", " ", p).strip(" \"“”':.,-–|")
-            if 3 <= len(p) <= 45 and tokens(p) and not EMPTY.match(p) and not HOLDER.search(p) and p not in pieces:
+            if 3 <= len(p) <= 45 and tokens(p) and not EMPTY.match(p) and not HOLDER.search(p) and not db.slogan(p) and p not in pieces:
                 pieces.append(p)
     firm = set(tokens(h["owner"]))
     pieces = [p for p in pieces if not set(tokens(p)) <= firm or re.search(r"(?i)\d|\br[aá]d[iy]o\b|\b[fa]m\b", p)]
@@ -62,12 +63,14 @@ def main(cc, dry):
     with open(path, encoding="utf-8") as f:
         found = json.load(f)
     said, count = decided(), collections.Counter()
-    rows = {k: [dict(r) for r in db.read(cc, k) if r["src"] != SRC and not r["src"].startswith(LISTED)] for k in ("facts", "names", "links")}
+    ids = any(r["src"] == "wikidata-ids" for r in db.read(cc, "facts"))  # rows with nothing but the item's number: no website, and written again at the end
+    rows = {k: [dict(r) for r in db.read(cc, k) if r["src"] not in (SRC, "wikidata-ids") and not r["src"].startswith(LISTED)] for k in ("facts", "names", "links")}
     every = {s["id"]: s for s in db.read(cc, "stations")}
     have = {i for i, s in every.items() if s["website"]} | {r["station"] for r in rows["facts"] if r["website"]}
     sure = {r["station"] for r in rows["facts"] if r["conf"] == "3"}
+    others = rows["facts"][:]  # one row per station and confidence
     weak = {r["station"] for r in rows["facts"] if r["conf"] == "1"}  # one row per station and confidence: it is there already, from another source
-    named = {r["station"] for r in rows["names"] if r["kind"] == "brand"}
+    named = {r["station"] for r in rows["names"] if r["kind"] == "brand" and r["src"] not in MEMBER_LISTS}
     linked = {(r["station"], r["kind"]) for r in rows["links"]}
     lang = collections.Counter(s["lang"] for s in every.values() if s["lang"] not in ("", "zxx")).most_common(1)[0][0]
     for h in found:
@@ -96,6 +99,7 @@ def main(cc, dry):
         count["website"] += 1
         name = what["name"] if "name" in what else "" if "noname" in what or network or not h["weak"] else brand(h)
         if name and i not in named and plain(name) != plain(every[i]["name"]):
+            rows["names"] = [r for r in rows["names"] if not (r["station"] == i and r["src"] in MEMBER_LISTS)]
             rows["names"].append(dict(station=i, kind="brand", lang=lang, name=name, conf=conf, src=SRC, src2="radio-browser" if conf == "2" else "", seen=seen))
             count["name"] += 1
         for kind in ("schedule", "stream"):
@@ -109,11 +113,12 @@ def main(cc, dry):
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
             for r in json.load(f):
-                if r["station"] in weak:
+                if (r["station"], r.get("conf", "1")) in {(x["station"], x["conf"]) for x in others}:
                     count["listed, but has a row of confidence 1"] += 1
                     continue
                 if r["station"] in every and r["station"] not in done | sure and not every[r["station"]]["until"] and "no" not in said.get(r["station"], {}):
-                    rows["facts"].append(dict(station=r["station"], website=r["website"], conf="1", src=r["src"], src2="", seen="2026-12-28", origin={"website": [(r["src"], "1", "2026-12-28", r["page"])]}))
+                    conf = r.get("conf", "1")
+                    rows["facts"].append(dict(station=r["station"], website=r["website"], conf=conf, src=r["src"], src2=r.get("src2", ""), seen="2026-12-28", origin={"website": [(r["src"], conf, "2026-12-28", r["page"])]}))
                     count["from a list, site not opened"] += 1
                     if dry:
                         print(r["station"], "|", every[r["station"]]["name"], "| list ->", r["website"], r["page"], r["how"])
@@ -128,6 +133,9 @@ def main(cc, dry):
         for kind in rows:
             if rows[kind] or db.files(cc, kind):
                 db.write(cc, kind, rows[kind], (lambda r: region.get(r["station"], "")[3:].lower() or "xx") if kind == "facts" else None)
+        if ids:
+            import wikidata_ids
+            wikidata_ids.main()
 
 
 if __name__ == "__main__":

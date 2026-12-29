@@ -1,0 +1,11 @@
+id: listed-radio-browser
+title: Websites of stations, from Radio-Browser's daily station file
+publisher: Radio-Browser community
+url: https://backups.radio-browser.info/
+kind: open-data
+licence: LicenseRef-public-domain
+attribution: Radio-Browser
+terms: The project places its data in the public domain (www.radio-browser.info, FAQ). Read from the published daily file, not the API. Only the address of the website, for stations whose own site or its terms refuse programs. Those sites were not opened, nothing else was taken from them
+redistribute: yes
+fetched: 2026-12-28
+obtained: program

@@ -55,7 +55,7 @@ sk-gt5q0,,,,90000,,,,Medzilaborce – TVP Medzilaborce,tx,49.29,21.91,0.1995,,,,
 sk-ky8k2,,,,90000,,,,Rožňava – Dievčenská skala,tx,48.62,20.55,1,,,,3,sk-teleoff-fm,2026-12-28
 sk-v37yb,,,,90100,,,,Banská Bystrica – Suchá hora,tx,48.74,19.00,100,,,,3,sk-teleoff-fm,2026-12-28
 sk-9ntgz,,,,90100,,,,Bratislava – Reding Tower,tx,48.19,17.14,0.1,,,,3,sk-teleoff-fm,2026-12-28
-sk-zgf54,,,,90200,,,,Piešťany,tx,48.62,17.69,0.3,,,,3,sk-teleoff-fm,2026-12-28
+sk-zgf54,5587,E2,,90200,,,,Piešťany,tx,48.62,17.69,0.3,,,,3,sk-teleoff-fm,2026-12-29
 sk-sqtsz,,,,90300,,,,Poprad – vodojem,tx,49.07,20.29,0.2,,,,3,sk-teleoff-fm,2026-12-28
 sk-jj78q,,,,90400,,,,Bánovce Nad Bebravou – Hollého,tx,48.72,18.27,0.5,,,,3,sk-teleoff-fm,2026-12-28
 sk-gt5q0,,,,90400,,,,Kotešová – TVP Bytča - Kotešová,tx,49.25,18.61,0.2,,,,3,sk-teleoff-fm,2026-12-28
@@ -138,7 +138,7 @@ sk-jj78q,,,,93500,,,,Lučenec – Blatný Vrch,tx,48.26,19.72,0.5,,,,3,sk-teleof
 sk-ybnmt,,,,93500,,,,Martin – Krásna,tx,49.07,18.87,0.5,,,,3,sk-teleoff-fm,2026-12-28
 sk-p3fax,,,,93500,,,,Štúrovo – Jesenského č.68,tx,47.79,18.72,0.5,,,,3,sk-teleoff-fm,2026-12-28
 sk-d5yce,,,,93600,,,,Donovaly – Chata Záhradište,tx,48.87,19.22,0.1,,,,3,sk-teleoff-fm,2026-12-28
-sk-zgf54,,,,93600,,,,Nitra – Hollého 6,tx,48.31,18.08,0.1,,,,3,sk-teleoff-fm,2026-12-28
+sk-zgf54,5587,E2,,93600,,,,Nitra – Hollého 6,tx,48.31,18.08,0.1,,,,3,sk-teleoff-fm,2026-12-29
 sk-p3fax,,,,93700,,,,Nové Mesto Nad Váhom – záhradkárska osada Čachtice,tx,48.73,17.81,0.25,,,,3,sk-teleoff-fm,2026-12-28
 sk-d5yce,,,,93700,,,,Spišská Nová Ves – Dom,tx,48.91,20.58,0.5,,,,3,sk-teleoff-fm,2026-12-28
 sk-p3fax,,,,93800,,,,Bratislava – Kamzík,tx,48.18,17.09,5.6,,,,3,sk-teleoff-fm,2026-12-28
@@ -152,7 +152,7 @@ sk-ky8k2,,,,94200,,,,Poprad – Kráľova hoľa,tx,48.88,20.14,30,,,,3,sk-teleof
 sk-e56wm,,,,94300,,,,Bratislava – Kamzík,tx,48.18,17.09,100,,,,3,sk-teleoff-fm,2026-12-28
 sk-p3fax,,,,94400,,,,Košice – Heringeš,tx,48.72,21.28,0.25,,,,3,sk-teleoff-fm,2026-12-28
 sk-p05nd,,,,94400,,,,Svidník – TVP Nižný Orlík,tx,49.32,21.56,0.251,,,,3,sk-teleoff-fm,2026-12-28
-sk-1rjr3,,,,94500,,,,Žilina – Krížava,tx,49.10,18.82,20,,,,3,sk-teleoff-fm,2026-12-28
+sk-1rjr3,5202,E2,RADIO_FM,94500,,,,Žilina – Krížava,tx,49.10,18.82,20,,,,3,sk-teleoff-fm,2026-12-29
 sk-4yvb8,,,,94600,,,,Nové Zámky – komín spoločnosti Elektrosvit Nové,tx,47.98,18.18,0.5,,,,3,sk-teleoff-fm,2026-12-28
 sk-kej15,,,,94700,,,,Banská Bystrica – stožiar spoločnosti SATRO s.r.o.,tx,48.70,19.07,1,,,,3,sk-teleoff-fm,2026-12-28
 sk-n93tq,,,,94700,,,,Piešťany – Vážska 3560/1,tx,48.59,17.83,0.125,,,,3,sk-teleoff-fm,2026-12-28
@@ -326,7 +326,7 @@ sk-682vn,,,,101500,,,,Senica – Robotnícka 57,tx,48.68,17.37,0.065,,,,3,sk-tel
 sk-p05nd,,,,101500,,,,Veľká Franková – OÚ Veľká Franková,tx,49.34,20.30,0.0501,,,,3,sk-teleoff-fm,2026-12-28
 sk-p05nd,,,,101500,,,,Ždiar – TVP Ždiar II.,tx,49.27,20.29,0.0501,,,,3,sk-teleoff-fm,2026-12-28
 sk-1rjr3,,,,101700,,,,Bardejov – Stebnícka Magura,tx,49.36,21.25,10,,,,3,sk-teleoff-fm,2026-12-28
-sk-gt5q0,,,,101800,,,,Bratislava – Kamzík,tx,48.18,17.09,100,,,,3,sk-teleoff-fm,2026-12-28
+sk-gt5q0,5218,E2,VLNA,101800,,,,Bratislava – Kamzík,tx,48.18,17.09,100,,,,3,sk-teleoff-fm,2026-12-29
 sk-p05nd,,,,101900,,,,Spišská Nová Ves – TVP Spišská Nová Ves,tx,48.96,20.58,0.05,,,,3,sk-teleoff-fm,2026-12-28
 sk-248dv,,,,101900,,,,Žilina – Považský,tx,49.25,18.73,0.5,,,,3,sk-teleoff-fm,2026-12-28
 sk-ky8k2,,,,102000,,,,Banská Bystrica – Laskomer,tx,48.76,19.12,1,,,,3,sk-teleoff-fm,2026-12-28
@@ -350,9 +350,9 @@ sk-9ntgz,,,,102700,,,,Michalovce – silo,tx,48.74,21.90,0.5,,,,3,sk-teleoff-fm,
 sk-xez59,,,,102700,,,,Prešov – Šarišské,tx,48.86,21.31,0.25,,,,3,sk-teleoff-fm,2026-12-28
 sk-e56wm,,,,102800,,,,Bardejov – TVP Bardejov,tx,49.28,21.24,0.5,,,,3,sk-teleoff-fm,2026-12-28
 sk-1rjr3,,,,102800,,,,Borský Mikuláš – Dubník,tx,48.59,17.23,1,,,,3,sk-teleoff-fm,2026-12-28
-sk-1rjr3,,,,102800,,,,Nové Zámky – TO Nové Zámky,tx,47.98,18.11,1,,,,3,sk-teleoff-fm,2026-12-28
 sk-e56wm,,,,102800,,,,Rožňava – Dievčenská skala,tx,48.62,20.55,0.2,,,,3,sk-teleoff-fm,2026-12-28
 sk-ybnmt,,,,102800,,,,Žilina - Dubeň – Dubeň,tx,49.23,18.77,0.3,,,,3,sk-teleoff-fm,2026-12-28
+sk-1rjr3,5202,E2,,102800,,,,Nové Zámky – TO Nové Zámky,tx,47.98,18.11,1,,,,3,sk-teleoff-fm,2026-12-29
 sk-p3fax,,,,102900,,,,Banská Bystrica – Panský diel,tx,48.80,19.15,0.1,,,,3,sk-teleoff-fm,2026-12-28
 sk-e56wm,,,,102900,,,,Košice - Mesto – Werferova 1,tx,48.71,21.24,1,,,,3,sk-teleoff-fm,2026-12-28
 sk-5z61e,,,,102900,,,,Topoľčany – Pílska 7,tx,48.57,18.17,0.25,,,,3,sk-teleoff-fm,2026-12-28
@@ -408,8 +408,8 @@ sk-p3fax,,,,105800,,,,Čadca – Čadca - Drahošanka,tx,49.46,18.82,0.25,,,,3,s
 sk-n93tq,,,,105900,,,,Nitra – Na Hôrke 33,tx,48.30,18.05,0.1995,,,,3,sk-teleoff-fm,2026-12-28
 sk-1rjr3,,,,105900,,,,Rožňava – Dievčenská skala,tx,48.62,20.55,1,1,,,3,sk-teleoff-fm,2026-12-28
 sk-9vrjk,,,,105900,,,,Rožňava – Dievčenská skala,tx,48.62,20.55,1,1,,,3,sk-teleoff-fm,2026-12-28
-sk-3d39c,,,,106000,,,,Banská Bystrica – Suchá Hora,tx,48.74,19.00,50,,,,3,sk-teleoff-fm,2026-12-28
 sk-rbtnv,,,,106000,,,,Holíč – hasičská,tx,48.81,17.17,0.5,,,,3,sk-teleoff-fm,2026-12-28
+sk-3d39c,5354,E2,,106000,,,,Banská Bystrica – Suchá Hora,tx,48.74,19.00,50,,,,3,sk-teleoff-fm,2026-12-29
 sk-jzcjj,,,,106100,,,,Bratislava,tx,48.18,17.04,0.05,,,,3,sk-teleoff-fm,2026-12-28
 sk-d5yce,,,,106200,,,,Košice - Makovica – Makovica,tx,48.85,21.49,20,,,,3,sk-teleoff-fm,2026-12-28
 sk-rbtnv,,,,106200,,,,Trnava – komín spoločnosti Trnavská,tx,48.36,17.57,0.3,,,,3,sk-teleoff-fm,2026-12-28

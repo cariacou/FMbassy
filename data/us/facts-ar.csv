@@ -1,6 +1,6 @@
 station,website,wikidata,genre,languages,owner,conf,src,src2,seen
-us-031zg,,Q6338200,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-031zg,https://kssn.iheart.com/,Q6338200,country,,,3,station-websites,en-wikipedia,2026-12-28
+us-031zg,https://kssn.iheart.com/,Q6338200,country,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-031zg,,Q6338200,,,,3,wikidata-ids,,2026-12-28
 us-0dcbw,,Q6325460,rnb,,,1,en-wikipedia,,2026-12-28
 us-0dcbw,https://www.deltaradio.net/stations/star101/,Q6325460,,,,3,station-websites,en-wikipedia,2026-12-28
 us-0f2be,https://glory.fm/,,,,,3,station-websites,radio-browser,2026-12-28
@@ -33,9 +33,8 @@ us-2rzzj,,Q14681118,rock,,,1,en-wikipedia,,2026-12-28
 us-2rzzj,,Q14681118,,,,3,wikidata-ids,,2026-12-28
 us-2wr2s,,Q25002062,oldies,,Red River Radio,1,en-wikipedia,,2026-12-28
 us-2wr2s,https://1019thelake.com,Q25002062,,,,3,station-websites,en-wikipedia,2026-12-28
-us-2x02n,,Q6328803,soft-rock,,iHeartMedia,1,en-wikipedia,,2026-12-28
-us-2x02n,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-2x02n,https://magic1079.iheart.com/,Q6328803,,,,3,station-websites,en-wikipedia,2026-12-28
+us-2x02n,https://magic1079.iheart.com/,Q6328803,soft-rock,en,iHeartMedia,1,en-wikipedia,,2026-12-28
+us-2x02n,,Q6328803,,,,3,wikidata-ids,,2026-12-28
 us-2x0n7,,Q14710794,talk,,,1,en-wikipedia,,2026-12-28
 us-2x0n7,https://www.ktfsradio.com,Q14710794,,,,3,station-websites,en-wikipedia,2026-12-28
 us-2zns6,,Q6330336,,,,3,wikidata-ids,,2026-12-28
@@ -46,8 +45,8 @@ us-327wa,http://irocknea.weebly.com/,Q6328057,rock,,,3,station-websites,en-wikip
 us-3as2f,,Q14704337,,,"E-Communications, LLC",1,en-wikipedia,,2026-12-28
 us-3as2f,,,country,,,2,en-wikipedia,radio-browser,2026-12-28
 us-3as2f,https://www.ecommnewsnetwork.com/k-kountry95,Q14704337,,,,3,station-websites,en-wikipedia,2026-12-28
-us-3bgxz,,Q6324707,religion,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-3bgxz,https://www.1090kaay.com/,Q6324707,,,,3,station-websites,en-wikipedia,2026-12-28
+us-3bgxz,http://www.1090kaay.com,Q6324707,religion,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-3bgxz,,Q6324707,,,,3,wikidata-ids,,2026-12-28
 us-3fgcm,https://hitthatline.com/,,,,,2,own-websites,listed-wikidata,2026-12-28
 us-3fgcm,,Q6331112,,,,3,wikidata-ids,,2026-12-28
 us-3s1d1,https://radioly.app/radio/kwcp-lp/,,,,,3,station-websites,radio-browser,2026-12-28
@@ -66,6 +65,7 @@ us-4821b,,Q6331228,country,,Noalmark Broadcasting Corporation,1,en-wikipedia,,20
 us-4821b,,Q6331228,,,,3,wikidata-ids,,2026-12-28
 us-4aa5e,,Q1719338,oldies,,"US Stations, LLC",1,en-wikipedia,,2026-12-28
 us-4aa5e,https://www.myhotsprings.com/oldiesradiokzng/,Q1719338,,,,3,station-websites,en-wikipedia,2026-12-28
+us-4j2cy,https://thesoundofthelam.org/,,,,,1,listed-radio-browser,,2026-12-28
 us-4nmny,,Q65086525,,,,1,en-wikipedia,,2026-12-28
 us-4nmny,https://www.deltaplexnews.com/oldies-1013/,Q6335435,oldies,,,3,station-websites,en-wikipedia,2026-12-28
 us-4q4t3,,Q6340387,oldies,,"Arkansas County Broadcasters, Inc.",1,en-wikipedia,,2026-12-28
@@ -76,6 +76,7 @@ us-52rz0,https://www.nwabull.com,Q6327557,country,,,1,en-wikipedia,,2026-12-28
 us-52rz0,,Q6327557,,,,3,wikidata-ids,,2026-12-28
 us-55dmw,http://thundercountry963.com,Q6330198,country,,,1,en-wikipedia,,2026-12-28
 us-55dmw,,Q6330198,,,,3,wikidata-ids,,2026-12-28
+us-59ybn,https://familyhoperadio.com/,,,,,1,listed-radio-browser,,2026-12-28
 us-5z4te,https://www.whiterivernow.com/,Q6326277,soft-rock,,WRD Entertainment,1,en-wikipedia,,2026-12-28
 us-5z4te,,Q6326277,,,,3,wikidata-ids,,2026-12-28
 us-64yjs,,Q14681128,classic-rock,,"Broadcast Industry Group, LLC",1,en-wikipedia,,2026-12-28
@@ -108,13 +109,13 @@ us-83ydb,https://mix1063.com,Q6331338,,,,3,station-websites,en-wikipedia,2026-12
 us-856sm,,Q6341230,,,,3,wikidata-ids,,2026-12-28
 us-88kjq,http://infozark.net/khpq/index.htm,Q6330294,country,,King-Sullivan Radio,1,en-wikipedia,,2026-12-28
 us-88kjq,,Q6330294,,,,3,wikidata-ids,,2026-12-28
-us-8bnch,,Q6333627,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-8bnch,https://mymajic933.com/,Q6333627,rnb,,,3,station-websites,en-wikipedia,2026-12-28
+us-8bnch,http://mymajic933.com,Q6333627,rnb,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-8bnch,,Q6333627,,,,3,wikidata-ids,,2026-12-28
 us-8bzpp,https://www.kpsq.org/,,,,,3,station-websites,radio-browser,2026-12-28
 us-8hr4k,https://www.hpr.network/radio-station-portfolio,Q6328943,soft-rock,,,1,en-wikipedia,,2026-12-28
 us-8hr4k,,Q6328943,,,,3,wikidata-ids,,2026-12-28
-us-8pcr4,,Q6334020,top-40,,iHeartMedia,1,en-wikipedia,,2026-12-28
-us-8pcr4,https://hot1019nwa.iheart.com/,Q6334020,,,,3,station-websites,en-wikipedia,2026-12-28
+us-8pcr4,https://hot1019nwa.iheart.com/,Q6334020,top-40,,iHeartMedia,1,en-wikipedia,,2026-12-28
+us-8pcr4,,Q6334020,,,,3,wikidata-ids,,2026-12-28
 us-8qtf9,http://sonlifetv.com,Q14693270,religion,,"Family Worship Center Church, Inc.",1,en-wikipedia,,2026-12-28
 us-8qtf9,,Q14693270,,,,3,wikidata-ids,,2026-12-28
 us-8t6pc,,Q6334254,,,"East Arkansas Broadcasters of Jonesboro, LLC",1,en-wikipedia,,2026-12-28
@@ -126,8 +127,8 @@ us-8xq3m,https://karvradio.com/,Q6325286,,,,3,station-websites,en-wikipedia,2026
 us-8z0mq,http://www.ktcs.com/,Q6338562,country,,Big Chief Broadcasting Co.,1,en-wikipedia,,2026-12-28
 us-8zbtm,,Q14681000,,,Crossett Radio,1,en-wikipedia,,2026-12-28
 us-8zbtm,https://www.crossettradio.com/todayscountry1049/index.htm,Q14681000,country,,,3,station-websites,en-wikipedia,2026-12-28
-us-9d6zm,,Q14681038,talk,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-9d6zm,https://www.newstalk1030.com/,Q14681038,,,,3,station-websites,en-wikipedia,2026-12-28
+us-9d6zm,https://www.newstalk1030.com/,Q14681038,talk,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-9d6zm,,Q14681038,,,,3,wikidata-ids,,2026-12-28
 us-9pmbp,,Q104860947,country,,"High Plains Radio Network, LLC",1,en-wikipedia,,2026-12-28
 us-9pmbp,,Q104860947,,,,3,wikidata-ids,,2026-12-28
 us-9qvkh,https://www.reddirtnwa.com,Q6328954,country,,,1,en-wikipedia,,2026-12-28
@@ -142,8 +143,8 @@ us-a371w,,Q6339172,sport,,Pearson Broadcasting of Mena,1,en-wikipedia,,2026-12-2
 us-a371w,https://hitthatline.com,Q6339172,,,,3,station-websites,en-wikipedia,2026-12-28
 us-a6wzr,,Q6326279,oldies,,White River Now/WRD Entertainment,1,en-wikipedia,,2026-12-28
 us-a6wzr,,Q6326279,,,,3,wikidata-ids,,2026-12-28
-us-acnh4,,Q6339710,soft-rock,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-acnh4,https://www.b98.com/,Q6339710,,,,3,station-websites,en-wikipedia,2026-12-28
+us-acnh4,https://www.b98.com/,Q6339710,soft-rock,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-acnh4,,Q6339710,,,,3,wikidata-ids,,2026-12-28
 us-agc90,,Q130457663,,,Voice Of Diversity,1,en-wikipedia,,2026-12-28
 us-agc90,https://voiceofdiversity.org/radio/,,hip-hop,,,2,en-wikipedia,radio-browser,2026-12-28
 us-ah58s,https://www.arkansasrocks.com,Q135003934,classic-rock,,"Broadcast Industry Group, LLC",1,en-wikipedia,,2026-12-28
@@ -161,8 +162,8 @@ us-axsp2,,Q6326077,soft-rock,,Pollack Broadcasting Co.,1,en-wikipedia,,2026-12-2
 us-axsp2,https://kboaradio.com/magic-105.html,Q6326077,,,,3,station-websites,en-wikipedia,2026-12-28
 us-b0ctk,,Q6337608,,,La Zeta 95.7 Inc.,1,en-wikipedia,,2026-12-28
 us-b0ctk,http://www.ezspanishmedia.com,Q6337608,spanish-music,,,3,station-websites,en-wikipedia,2026-12-28
-us-b8f24,,Q6341837,,,Townsquare Media,1,en-wikipedia,,2026-12-28
-us-b8f24,https://kygl.com/,Q6341837,classic-rock,,,3,station-websites,en-wikipedia,2026-12-28
+us-b8f24,http://www.kygl.com,Q6341837,classic-rock,,Townsquare Media,1,en-wikipedia,,2026-12-28
+us-b8f24,,Q6341837,,,,3,wikidata-ids,,2026-12-28
 us-bafek,,Q6335754,religious-music,,Combined Media Group,1,en-wikipedia,,2026-12-28
 us-bafek,,Q6335754,,,,3,wikidata-ids,,2026-12-28
 us-bmpvn,,Q6333689,religious-music,,Noalmark Broadcasting Corporation,1,en-wikipedia,,2026-12-28
@@ -182,11 +183,11 @@ us-cf9mm,,Q6331334,religious-music,,Joshua Ministries & Community Development Co
 us-cf9mm,https://kjbnam1050.com/,Q6331334,,,,3,station-websites,en-wikipedia,2026-12-28
 us-cz5a7,,Q6334316,religion,,Fellowship Christian Church,1,en-wikipedia,,2026-12-28
 us-cz5a7,http://knfr.org,Q6334316,,,,3,station-websites,en-wikipedia,2026-12-28
-us-d0sz9,,Q6341939,sport,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-d0sz9,https://www.theticket1590.com/,Q6341939,,,,3,station-websites,en-wikipedia,2026-12-28
+us-d0sz9,http://www.theticket1590.com/,Q6341939,sport,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-d0sz9,,Q6341939,,,,3,wikidata-ids,,2026-12-28
 us-d3x8w,,Q14681086,,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-d3x8w,,,sport,,,2,en-wikipedia,radio-browser,2026-12-28
-us-d3x8w,https://www.921theticket.com/,Q14681086,,,,3,station-websites,en-wikipedia,2026-12-28
+us-d3x8w,https://921theticket.com,,sport,,,2,en-wikipedia,radio-browser,2026-12-28
+us-d3x8w,,Q14681086,,,,3,wikidata-ids,,2026-12-28
 us-d6be6,,Q14681126,classic-rock,,,1,en-wikipedia,,2026-12-28
 us-d6be6,https://www.kvom.com/993theeagle/,Q14681126,,,,3,station-websites,en-wikipedia,2026-12-28
 us-dadcc,,Q6326862,country,,,1,en-wikipedia,,2026-12-28
@@ -207,15 +208,15 @@ us-e24kw,,Q6339968,,,,1,en-wikipedia,,2026-12-28
 us-e24kw,https://www.victoryfmradio.com/index.html,Q6339968,talk,,,3,station-websites,en-wikipedia,2026-12-28
 us-e2k2n,,Q6330369,classic-rock,,"US Stations, LLC",1,en-wikipedia,,2026-12-28
 us-e2k2n,https://www.myhotsprings.com/96-7-the-rocket/,Q6330369,,,,3,station-websites,en-wikipedia,2026-12-28
-us-e6qhm,,Q6340752,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-e6qhm,https://rock102memphis.iheart.com/,Q6340752,classic-rock,,,3,station-websites,en-wikipedia,2026-12-28
+us-e6qhm,https://rock102memphis.iheart.com/,Q6340752,classic-rock,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-e6qhm,,Q6340752,,,,3,wikidata-ids,,2026-12-28
 us-e6rfv,,Q10313532,,,Salem Media Group,1,en-wikipedia,,2026-12-28
 us-e6rfv,https://faithtalk995.com,Q10313532,talk,,,3,station-websites,en-wikipedia,2026-12-28
 us-e7wfh,,Q16998840,,,"East Arkansas Broadcasters, Inc.",1,en-wikipedia,,2026-12-28
 us-e7wfh,https://kwyn.com/,Q16998840,country,,,3,station-websites,en-wikipedia,2026-12-28
 us-ea6q4,https://qrockfm.com/,,,,,3,station-websites,radio-browser,2026-12-28
-us-eawdb,,Q6331822,oldies,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-eawdb,https://www.983kkeg.com/,Q6331822,,,,3,station-websites,en-wikipedia,2026-12-28
+us-eawdb,https://www.983kkeg.com/,Q6331822,oldies,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-eawdb,,Q6331822,,,,3,wikidata-ids,,2026-12-28
 us-edw0w,,Q14681009,oldies,,East Arkansas Broadcasters,1,en-wikipedia,,2026-12-28
 us-edw0w,https://www.triarkradio.com/big927,Q14681009,,,,3,station-websites,en-wikipedia,2026-12-28
 us-eepge,,Q6342416,,,"Family Communications, Inc.",1,en-wikipedia,,2026-12-28
@@ -239,13 +240,13 @@ us-fe8k1,,Q6328735,rnb,,,1,en-wikipedia,,2026-12-28
 us-fe8k1,https://www.kcatradio.com/,Q6328735,,,,3,station-websites,en-wikipedia,2026-12-28
 us-fh1rg,,Q6325491,news,,"Crain Media Group, LLC",1,en-wikipedia,,2026-12-28
 us-fh1rg,,Q6325491,,,,3,wikidata-ids,,2026-12-28
-us-fh4a5,,Q6325645,top-40,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-fh4a5,https://www.1027thevibe.com,Q6325645,,,,3,station-websites,en-wikipedia,2026-12-28
+us-fh4a5,https://www.1027thevibe.com,Q6325645,top-40,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-fh4a5,,Q6325645,,,,3,wikidata-ids,,2026-12-28
 us-fkb92,,Q6325021,,,,1,en-wikipedia,,2026-12-28
 us-fkb92,,,sport,,,2,en-wikipedia,radio-browser,2026-12-28
 us-fkb92,https://hitthatline.com,Q6325021,,,,3,station-websites,en-wikipedia,2026-12-28
-us-fmjyn,,Q6325257,talk,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-fmjyn,https://www.newsradio1029.com/,Q6325257,,,,3,station-websites,en-wikipedia,2026-12-28
+us-fmjyn,http://www.newsradio1029.com/,Q6325257,talk,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-fmjyn,,Q6325257,,,,3,wikidata-ids,,2026-12-28
 us-fngax,,Q6338207,,,,3,wikidata-ids,,2026-12-28
 us-g7e0n,,Q15051898,,,Flinn Broadcasting Corporation,1,en-wikipedia,,2026-12-28
 us-g7e0n,https://www.hot1071.com/,Q15051898,hip-hop,,,3,station-websites,en-wikipedia,2026-12-28
@@ -268,12 +269,12 @@ us-gvpbf,,Q14681016,,,,3,wikidata-ids,,2026-12-28
 us-gyj65,,Q6328998,country,,East Arkansas Broadcasters,1,en-wikipedia,,2026-12-28
 us-gyj65,https://kfin.com/,Q6328998,,,,3,station-websites,en-wikipedia,2026-12-28
 us-h1p6x,http://mykmlk.com,Q6332432,hip-hop,,Noalmark Broadcasting Corporation,1,en-wikipedia,,2026-12-28
-us-haac7,,Q6336894,rock,,Cumulus Media Inc.,1,en-wikipedia,,2026-12-28
-us-haac7,https://www.949radiojondeek.com,Q6336894,,,,3,station-websites,en-wikipedia,2026-12-28
+us-haac7,https://www.949radiojondeek.com,Q6336894,rock,,Cumulus Media Inc.,1,en-wikipedia,,2026-12-28
+us-haac7,,Q6336894,,,,3,wikidata-ids,,2026-12-28
 us-hdsxf,,Q6333523,rnb,,"Radio Works, Inc.",1,en-wikipedia,,2026-12-28
 us-hdsxf,http://yesradioworks.com/magic-104-5,Q6333523,,,,3,station-websites,en-wikipedia,2026-12-28
-us-hh5f7,,Q6333644,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-hh5f7,https://1051thewolf.iheart.com/,Q6333644,country,,,3,station-websites,en-wikipedia,2026-12-28
+us-hh5f7,https://1051thewolf.iheart.com/,Q6333644,country,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-hh5f7,,Q6333644,,,,3,wikidata-ids,,2026-12-28
 us-hj7rn,,Q6335752,soft-rock,,Combined Media Group,1,en-wikipedia,,2026-12-28
 us-hj7rn,,Q6335752,,,,3,wikidata-ids,,2026-12-28
 us-hm8w4,,Q16998740,country,,"Carroll County Broadcasting, Inc.",1,en-wikipedia,,2026-12-28
@@ -319,9 +320,8 @@ us-m2w5r,,Q6328466,,,,3,wikidata-ids,,2026-12-28
 us-m4pv0,https://www.ualrpublicradio.org/klre-classical-music-news,,,,,3,own-websites,,2026-12-28
 us-m5cd4,,Q6330362,,,,1,en-wikipedia,,2026-12-28
 us-m5cd4,https://965thebox.com/,Q6330362,hip-hop,,,3,station-websites,en-wikipedia,2026-12-28
-us-m5we3,,Q6333412,top-40,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-m5we3,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
-us-m5we3,https://www.power1057.com/,Q6333412,,,,3,station-websites,en-wikipedia,2026-12-28
+us-m5we3,https://www.power1057.com/,Q6333412,top-40,en,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-m5we3,,Q6333412,,,,3,wikidata-ids,,2026-12-28
 us-m6zvc,,Q6329190,talk,,"Pharis Broadcasting, Inc.",1,en-wikipedia,,2026-12-28
 us-m6zvc,https://themarshal1035fm.com/,Q6329190,,,,3,station-websites,en-wikipedia,2026-12-28
 us-m9pmp,,Q6324721,varied,,Arkansas Broadcasting Foundation,1,en-wikipedia,,2026-12-28
@@ -343,8 +343,8 @@ us-mg4xt,,Q6337932,,,,3,wikidata-ids,,2026-12-28
 us-mk3jh,https://www.kcwdradio.com/,Q6327498,oldies,,Harrison Radio Stations,1,en-wikipedia,,2026-12-28
 us-mk3jh,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
 us-mk3jh,,Q6327498,,,,3,wikidata-ids,,2026-12-28
-us-mmmcb,,Q6331028,hip-hop,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-mmmcb,https://www.power923.com/,Q6331028,,,,3,station-websites,en-wikipedia,2026-12-28
+us-mmmcb,https://www.power923.com/,Q6331028,hip-hop,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-mmmcb,,Q6331028,,,,3,wikidata-ids,,2026-12-28
 us-mn25h,,Q6325343,,,Arkansas State University,1,en-wikipedia,,2026-12-28
 us-mn25h,https://www.kasu.org,Q6325343,public,,,3,station-websites,en-wikipedia,2026-12-28
 us-mnmc5,,Q1718910,,,"Mountain Home Radio Station, Inc.",1,en-wikipedia,,2026-12-28
@@ -355,8 +355,7 @@ us-n07kx,,Q16998800,top-40,,Noalmark Broadcasting Corporation,1,en-wikipedia,,20
 us-n07kx,,Q16998800,,,,3,wikidata-ids,,2026-12-28
 us-n1ej4,,Q6327965,religious-music,,Noalmark Broadcasting Corporation,1,en-wikipedia,,2026-12-28
 us-n1ej4,,Q6327965,,,,3,wikidata-ids,,2026-12-28
-us-n22w7,,Q6340574,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-n22w7,https://kwhn.iheart.com/,,news,,,3,station-websites,en-wikipedia,2026-12-28
+us-n22w7,https://kwhn.iheart.com/,Q6340574,news,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
 us-n308a,,Q6327538,,,"Bunyard Broadcasting, Inc.",1,en-wikipedia,,2026-12-28
 us-n308a,http://www.yesradioworks.com/y95,Q6327538,country,,,3,station-websites,en-wikipedia,2026-12-28
 us-n53cr,https://afr.net/,Q6325184,,,,3,own-websites,,2026-12-28
@@ -368,8 +367,8 @@ us-n9kqx,,Q16989533,religion,,John Brown University,1,en-wikipedia,,2026-12-28
 us-n9kqx,https://real.fm/,Q16989533,,,,3,station-websites,en-wikipedia,2026-12-28
 us-n9ksp,,Q14681120,college,,Arkansas Tech University,1,en-wikipedia,,2026-12-28
 us-n9ksp,https://www.atu.edu/humanities/cj/broadcast/radio.php,Q14681120,,,,3,station-websites,en-wikipedia,2026-12-28
-us-ndq36,,Q6334758,,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
-us-ndq36,https://www.air1.com,Q6334758,religious-music,,,3,station-websites,en-wikipedia,2026-12-28
+us-ndq36,https://www.air1.com,Q6334758,religious-music,,Educational Media Foundation,1,en-wikipedia,,2026-12-28
+us-ndq36,,Q6334758,,,,3,wikidata-ids,,2026-12-28
 us-nrcfh,,Q16998842,,,"East Arkansas Broadcasters, Inc.",1,en-wikipedia,,2026-12-28
 us-nrcfh,https://kwyn.com,Q16998842,country,,,3,station-websites,en-wikipedia,2026-12-28
 us-p8jj8,https://whiterivernow.com/kkik/,Q6324676,country,,"WRD Entertainment, Inc.",1,en-wikipedia,,2026-12-28
@@ -381,11 +380,12 @@ us-pazcz,http://www.yesradioworks.com/yesradioworks-com/kbeu,Q85772775,news,,,3,
 us-phf7j,https://sonlifetv.com/,Q104861245,religion,,"Family Worship Center Church, Inc.",1,en-wikipedia,,2026-12-28
 us-pp6bh,,Q6339036,rnb,,,1,en-wikipedia,,2026-12-28
 us-pp6bh,https://www.ktoyfm.com/,Q6339036,,,,3,station-websites,en-wikipedia,2026-12-28
-us-py4bt,,Q6332370,top-40,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-py4bt,https://www.alice1077.com/,Q6332370,,,,3,station-websites,en-wikipedia,2026-12-28
+us-py4bt,http://www.alice1077.com/,Q6332370,top-40,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-py4bt,,Q6332370,,,,3,wikidata-ids,,2026-12-28
 us-pydzd,,Q16893761,adult-hits,,"Arkansas County Broadcasters, Inc.",1,en-wikipedia,,2026-12-28
 us-pydzd,,Q16893761,,,,3,wikidata-ids,,2026-12-28
-us-q1j6g,https://www.klove.com/,Q6332999,,,,3,own-websites,,2026-12-28
+us-q1j6g,http://www.klove.com,,,,,1,listed-wikidata,,2026-12-28
+us-q1j6g,,Q6332999,,,,3,wikidata-ids,,2026-12-28
 us-q3qa5,,Q14681028,adult-hits,,Caldwell Media LLC,1,en-wikipedia,,2026-12-28
 us-q3qa5,,Q14681028,,,,3,wikidata-ids,,2026-12-28
 us-q5y85,,Q16975933,oldies,,"High Plains Radio Network, LLC",1,en-wikipedia,,2026-12-28
@@ -394,8 +394,8 @@ us-qcdp3,,Q6341245,sport,,Forrest City Broadcasting Co.,1,en-wikipedia,,2026-12-
 us-qcdp3,https://www.kxjkkbfc.com/,Q6341245,,,,3,station-websites,en-wikipedia,2026-12-28
 us-qfjg6,,Q16893763,classic-rock,,,1,en-wikipedia,,2026-12-28
 us-qfjg6,https://www.kvom.com/993theeagle/,Q16893763,,,,3,station-websites,en-wikipedia,2026-12-28
-us-qhxww,,Q14681063,country,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-qhxww,https://www.nashfm1007.com/,Q14681063,,,,3,station-websites,en-wikipedia,2026-12-28
+us-qhxww,http://nashfm1007.com/,Q14681063,country,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-qhxww,,Q14681063,,,,3,wikidata-ids,,2026-12-28
 us-qxstq,,Q6330197,sport,,Signal Media,1,en-wikipedia,,2026-12-28
 us-qxstq,,Q6330197,,,,3,wikidata-ids,,2026-12-28
 us-r0nv1,,Q6328524,country,,,1,en-wikipedia,,2026-12-28
@@ -443,8 +443,8 @@ us-trv5g,http://www.thefort945fm.com/,,,,,1,own-websites,,2026-12-28
 us-trv5g,,Q2743973,,,,3,wikidata-ids,,2026-12-28
 us-tseas,,Q6340679,,,"Southark Broadcasters, Inc.",1,en-wikipedia,,2026-12-28
 us-tseas,https://crossettradio.com/therock1027/index.html,Q6340679,rock,,,3,station-websites,en-wikipedia,2026-12-28
-us-tsp4w,,Q6330176,top-40,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-tsp4w,https://hot949fm.iheart.com/,Q6330176,,,,3,station-websites,en-wikipedia,2026-12-28
+us-tsp4w,https://hot949allthehits.iheart.com,Q6330176,top-40,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-tsp4w,,Q6330176,,,,3,wikidata-ids,,2026-12-28
 us-tvm7k,https://www.accessarkla.com,Q6333856,oldies,,Noalmark Broadcasting Corporation,1,en-wikipedia,,2026-12-28
 us-tvm7k,,,,en,,2,en-wikipedia,radio-browser,2026-12-28
 us-tvm7k,,Q6333856,,,,3,wikidata-ids,,2026-12-28
@@ -456,8 +456,8 @@ us-vagb2,https://southwestarkansasradio.com/105-5-fm-knas/,Q6334146,country,,Ark
 us-vagb2,,Q6334146,,,,3,wikidata-ids,,2026-12-28
 us-vets1,,Q6329983,country,,"Crain Media Group, LLC",1,en-wikipedia,,2026-12-28
 us-vets1,,Q6329983,,,,3,wikidata-ids,,2026-12-28
-us-vm2yv,,Q6333267,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-vm2yv,https://kmag991.iheart.com,Q6333267,country,,,3,station-websites,en-wikipedia,2026-12-28
+us-vm2yv,https://kmag991.iheart.com,Q6333267,country,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
+us-vm2yv,,Q6333267,,,,3,wikidata-ids,,2026-12-28
 us-vpr1q,,Q6326939,rnb,,West Helena Broadcasters Inc.,1,en-wikipedia,,2026-12-28
 us-vpr1q,https://live365.com/station/Force-3-Radio-a90756,Q6326939,,,,3,station-websites,en-wikipedia,2026-12-28
 us-vpzqv,,Q6326097,rnb,,"High Plains Radio Network, LLC",1,en-wikipedia,,2026-12-28
@@ -471,7 +471,8 @@ us-vwqe8,http://www.kwemradio.com,,,,,3,station-websites,en-wikipedia,2026-12-28
 us-w062g,,Q85773172,soft-rock,,MOR Media Inc,1,en-wikipedia,,2026-12-28
 us-w062g,https://www.neajillradio.com,Q85773172,,,,3,station-websites,en-wikipedia,2026-12-28
 us-w8efj,,Q6327859,,,"iHeartMedia, Inc.",1,en-wikipedia,,2026-12-28
-us-w8efj,https://edgelittlerock.iheart.com/,Q6327859,rock,,,3,station-websites,en-wikipedia,2026-12-28
+us-w8efj,https://edgelittlerock.iheart.com/,,rock,,,2,en-wikipedia,radio-browser,2026-12-28
+us-w8efj,,Q6327859,,,,3,wikidata-ids,,2026-12-28
 us-wj3s1,,Q6325095,,,"Bunyard Broadcasting, Inc.",1,en-wikipedia,,2026-12-28
 us-wj3s1,http://www.yesradioworks.com/fox-sports-97-1,Q6325095,sport,,,3,station-websites,en-wikipedia,2026-12-28
 us-wjznh,http://cedarridge.gabbartllc.com/130461_3,Q85773007,,,Cedar Ridge School District,1,en-wikipedia,,2026-12-28
@@ -490,8 +491,8 @@ us-xc5g7,,Q1718445,talk,,"East Arkansas Broadcasters of Jonesboro, LLC",1,en-wik
 us-xc5g7,https://1013kbtm.com/,Q1718445,,,,3,own-websites,,2026-12-28
 us-xd7g0,,Q6339106,,,East Arkansas Broadcasters,1,en-wikipedia,,2026-12-28
 us-xd7g0,https://ktrq.com/,Q6339106,oldies,,,3,station-websites,en-wikipedia,2026-12-28
-us-xh4j9,,Q6331903,,,iHeartMedia,1,en-wikipedia,,2026-12-28
-us-xh4j9,https://kix104.iheart.com/,Q6331903,country,,,3,station-websites,en-wikipedia,2026-12-28
+us-xh4j9,https://kix104.iheart.com/,Q6331903,country,,iHeartMedia,1,en-wikipedia,,2026-12-28
+us-xh4j9,,Q6331903,,,,3,wikidata-ids,,2026-12-28
 us-xj7yq,https://afr.net/,Q6326068,,,,3,own-websites,,2026-12-28
 us-xkhjr,https://www.kbapfm.org/,Q16995306,,,,3,own-websites,,2026-12-28
 us-xmn1a,,Q6326513,adult-hits,,,1,en-wikipedia,,2026-12-28
@@ -504,8 +505,8 @@ us-xv36z,https://www.kuaf.com/,Q6339425,public,,,3,station-websites,en-wikipedia
 us-yc3xt,,Q14681106,oldies,,,1,en-wikipedia,,2026-12-28
 us-yc3xt,,Q14681106,,,,3,wikidata-ids,,2026-12-28
 us-ycjaq,,Q6332110,,,,3,wikidata-ids,,2026-12-28
-us-ye71x,,Q6325112,country,,Cumulus Media,1,en-wikipedia,,2026-12-28
-us-ye71x,https://www.nashfm943.com,Q6325112,,,,3,station-websites,en-wikipedia,2026-12-28
+us-ye71x,https://www.nashfm943.com,Q6325112,country,,Cumulus Media,1,en-wikipedia,,2026-12-28
+us-ye71x,,Q6325112,,,,3,wikidata-ids,,2026-12-28
 us-yeh0y,,Q14681071,rnb,,"The Last Bastion Station Trust, LLC",1,en-wikipedia,,2026-12-28
 us-yeh0y,https://www.1021koky.com/,Q14681071,,,,3,station-websites,en-wikipedia,2026-12-28
 us-yfyfv,,Q6325923,,,"KBJT, Inc.",1,en-wikipedia,,2026-12-28

@@ -9,6 +9,7 @@ they miss: [requirements.txt](requirements.txt). `sh tools/prepush.sh [cc ...]` 
 |---|---|
 | `build.py` | Builds the packs apps read, from data/ and logos/ |
 | `check.py` | Checks the source files |
+| `gate.py` | before every push: check.py against main and the unit tests, with their own exit code; `sh tools/prepush.sh` calls it |
 | `lookup.py` | The reference lookup |
 | `newid.py` | Mints station ids that no station of the country uses |
 | `report.py` | Counts per country: stations and rows per system, confidence, places, codes, conflicts |
@@ -23,6 +24,7 @@ they miss: [requirements.txt](requirements.txt). `sh tools/prepush.sh [cc ...]` 
 | `polite.py` | May a program read this address? The one answer for every tool here that fetches something |
 | `check_links.py` | The monthly check of links.csv and of the stations' websites |
 | `find_websites.py` | Finds the stations' own websites |
+| `lost_websites.py` | Stored websites whose domain went to somebody else: gambling, parked, for sale. At each refresh |
 | `import_websites.py` | The stations' own websites and the names they use on air |
 | `website_leads.py` | Second look at the stations find_websites.py left without a page |
 | `remove_source.py` | Takes every row of a blocked source out of data/ and retires the ids of stations only it had |
@@ -54,6 +56,10 @@ One program for each regulator, broadcaster or list, all written through `statio
 | `gulf_` | The Gulf states and Egypt |
 | `na_` | Names and HD Radio of the United States, Canada and Mexico; their licences are in `us_`, `ca_`, `mx_` |
 | `world2_` | The countries without a program of their own |
+| `pi_codes` | RDS codes for the rows of all countries: run it after any other importer of a country |
+| `dab_` | DAB services: from the broadcasters' open files (`dab_si`), from short published lists (`dab_lists`, `dab_lists.txt`); `dab_services` is shared. Austria: `at_dab` |
+| `station_names` | Names, closures and doubles a person looked up (`data/_tables/name_decisions.csv`), laid over a country after its import |
+| `fm_tables` | Any country: transmitters people read out of pages (`fm_tables/<cc>.txt`), and town centres for rows that name a town and have no place |
 | `common`, `areas`, `regions`, `region_boxes`, `neighbours` | Shared by all |
 
 The first lines of each say what it reads and where the file comes from. `data/_tables/refresh.csv` says which programs belong to which source, and in what order.

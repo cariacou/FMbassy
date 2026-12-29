@@ -163,11 +163,20 @@ def main():
     print("%d larger pictures to compare" % len(todo), flush=True)
     form = dict(store.rows("SELECT hash, ext FROM master"))
     with futures.ProcessPoolExecutor(alike.WORKERS) as pool:
-        said = []
-        for d in pool.map(judge, [(r["hash"], h, r["station"] in kin, form[h]) for r, u, h, side in todo], chunksize=10):
-            said.append(d)
-            if len(said) % 250 == 0:
-                print("  %d compared" % len(said), flush=True)
+        jobs = [(r["hash"], h, r["station"] in kin, form[h]) for r, u, h, side in todo]
+        f, known = store.path("work", "sharper-said.jsonl"), {}  # what was compared before, by a run that did not end
+        if os.path.exists(f):
+            with open(f, encoding="utf-8") as x:
+                known = {tuple(k): d for k, d in map(json.loads, x)}
+        new = list(dict.fromkeys(j for j in jobs if j[:3] not in known))
+        with open(f, "a", encoding="utf-8") as x:
+            for n, (j, d) in enumerate(zip(new, pool.map(judge, new, chunksize=10)), 1):
+                known[j[:3]] = d
+                x.write(json.dumps([j[:3], d and [int(v) for v in d]]) + "\n")
+                if n % 250 == 0:
+                    x.flush()
+                    print("  %d of %d compared" % (n, len(new)), flush=True)
+        said = [known[j[:3]] for j in jobs]
     best = {}
     for (r, u, h, side), d in zip(todo, said):
         k = d and (d[1], size[h][1] == "svg" if h in size else False, side)

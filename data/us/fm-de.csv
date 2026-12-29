@@ -2,7 +2,7 @@ station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_k
 us-778bv,,,,88100,WMHS,90384,US-DE,Pike Creek,tx,39.76,-75.67,0.088,,,,3,us-fcc-lms,2026-12-28
 us-c0k4r,,,,88700,WKNZ,90270,US-DE,Harrington,tx,38.89,-75.58,25,,,,3,us-fcc-lms,2026-12-28
 us-3zhgs,,,,89100,WXHL-FM,73763,US-DE,Christiana,tx,39.68,-75.66,2.5,,,,3,us-fcc-lms,2026-12-28
-us-q7x13,,,,91100,WDDE,175387,US-DE,Dover,tx,38.98,-75.55,6,,,,3,us-fcc-lms,2026-12-28
+us-q7x13,,,,91100,WDDE,175387,US-DE,Dover,tx,39.01,-75.51,2.1,,,,3,us-fcc-lms,2026-12-28
 us-j8e47,,,,91300,WVUD,69439,US-DE,Newark,tx,39.69,-75.76,6.1,,,,3,us-fcc-lms,2026-12-28
 us-hpjwm,,,,91700,WRTX,65181,US-DE,Dover,tx,39.20,-75.56,0.58,,,,3,us-fcc-lms,2026-12-28
 us-9whre,,,,91700,W219BZ,89007,US-DE,Lewes,tx,38.73,-75.18,0.17,,,,3,us-fcc-lms,2026-12-28
@@ -10,31 +10,31 @@ us-8bznf,,,,91700,WMPH,6650,US-DE,Wilmington,tx,39.77,-75.51,0.1,,,,3,us-fcc-lms
 us-g4z09,,,,91900,WXHM,172314,US-DE,Middletown,tx,39.44,-75.72,0.28,,,,3,us-fcc-lms,2026-12-28
 us-hg3kw,,,,92100,WLBW,28170,US-DE,Fenwick Island,tx,38.42,-75.14,3,,,,3,us-fcc-lms,2026-12-28
 us-g09e2,,,,92700,WGMD,55906,US-DE,Rehoboth Beach,tx,38.70,-75.20,2.6,,,,3,us-fcc-lms,2026-12-28
-us-kbr6g,,,,92900,WRDX,4676,US-DE,Smyrna,tx,39.30,-75.54,1.7,,,,3,us-fcc-lms,2026-12-28
+us-kbr6g,11F1,A0,,92900,WRDX,4676,US-DE,Smyrna,tx,39.20,-75.56,1.7,,,,3,us-fcc-lms,2026-12-29
 us-gpkta,,,,93100,W226CW,151579,US-DE,Georgetown,tx,38.63,-75.23,0.13,,,,3,us-fcc-lms,2026-12-28
-us-7c29m,,,,93500,WZBH,25003,US-DE,Millsboro,tx,38.52,-75.30,11.5,,,,3,us-fcc-lms,2026-12-28
+us-7c29m,,,,93500,WZBH,25003,US-DE,Millsboro,tx,38.52,-75.30,50,,,,3,us-fcc-lms,2026-12-28
 us-yt40f,,,,93700,WSTW,16459,US-DE,Wilmington,tx,39.82,-75.53,47.1,,,,3,us-fcc-lms,2026-12-28
 us-ec7ty,,,,93900,W230CO,146617,US-DE,Seaford,tx,38.61,-75.59,0.25,,,,3,us-fcc-lms,2026-12-28
-us-cy67p,,,,94700,WDSD,4669,US-DE,Dover,tx,39.20,-75.56,4.6,,,,3,us-fcc-lms,2026-12-28
+us-cy67p,,,,94700,WDSD,4669,US-DE,Dover,tx,39.20,-75.56,50,,,,3,us-fcc-lms,2026-12-28
 us-19gr1,,,,95100,W236EA,151086,US-DE,Wilmington,tx,39.70,-75.30,0.017,,,,3,us-fcc-lms,2026-12-28
-us-dptdx,,,,95300,WKDB,16661,US-DE,Laurel,tx,38.56,-75.57,6,,,,3,us-fcc-lms,2026-12-28
+us-dptdx,,,,95300,WKDB,16661,US-DE,Laurel,tx,38.50,-75.66,6,,,,3,us-fcc-lms,2026-12-28
 us-nwsds,,,,95300,WHGE-LP,196732,US-DE,Wilmington,tx,39.74,-75.54,0.05,,,,3,us-fcc-lms,2026-12-28
 us-7qnn3,,,,96100,WIHW-LP,132040,US-DE,Dover,tx,39.14,-75.54,0.1,,,,3,us-fcc-lms,2026-12-28
 us-k347n,,,,96300,W242DL,151295,US-DE,Milford,tx,38.93,-75.49,0.21,,,,3,us-fcc-lms,2026-12-28
 us-z1fw0,,,,96900,W245CJ,139424,US-DE,Wilmington,tx,39.82,-75.53,0.25,,,,3,us-fcc-lms,2026-12-28
 us-skg8z,,,,97100,W246BI,156585,US-DE,Middletown,tx,39.53,-75.71,0.08,,,,3,us-fcc-lms,2026-12-28
 us-36cys,,,,97700,WAFL,53482,US-DE,Milford,tx,38.93,-75.49,3,,,,3,us-fcc-lms,2026-12-28
-us-md6f4,,,,98100,WOCM,2200,US-DE,Selbyville,tx,38.42,-75.13,3,,,,3,us-fcc-lms,2026-12-28
+us-md6f4,,,,98100,WOCM,2200,US-DE,Selbyville,tx,38.42,-75.14,3,,,,3,us-fcc-lms,2026-12-28
 us-tq7mh,,,,98500,WUSX,4340,US-DE,Seaford,tx,38.61,-75.59,6,,,,3,us-fcc-lms,2026-12-28
 us-rm5ay,,,,98500,W253CQ,201388,US-DE,Wilmington,tx,39.71,-75.57,0.1,,,,3,us-fcc-lms,2026-12-28
 us-dfsxh,,,,99100,WWSX-LP,192939,US-DE,Rehoboth Beach,tx,38.72,-75.12,0.071,,,,3,us-fcc-lms,2026-12-28
 us-4yz47,,,,99500,WVCW,14374,US-DE,Wilmington,tx,39.83,-75.52,50,,,,3,us-fcc-lms,2026-12-28
 us-vk31t,,,,99900,WIZU-LP,193728,US-DE,Newark,tx,39.66,-75.76,0.085,,,,3,us-fcc-lms,2026-12-28
-us-w5bv9,,,,101300,WCHK-FM,58763,US-DE,Milford,tx,38.86,-75.49,6,,,,3,us-fcc-lms,2026-12-28
-us-jhvcf,,,,101700,WZEB,53993,US-DE,Ocean View,tx,38.49,-75.20,3.3,,,,3,us-fcc-lms,2026-12-28
+us-w5bv9,,,,101300,WCHK-FM,58763,US-DE,Milford,tx,38.86,-75.48,6,,,,3,us-fcc-lms,2026-12-28
+us-jhvcf,,,,101700,WZEB,53993,US-DE,Ocean View,tx,38.52,-75.30,3.3,,,,3,us-fcc-lms,2026-12-28
 us-6nj1p,,,,102300,WNJD,37475,US-DE,Hartly,tx,39.09,-75.67,1.4,,,,3,us-fcc-lms,2026-12-28
 us-svphv,,,,103300,W277AH,21076,US-DE,Dover,tx,39.16,-75.54,0.08,,,,3,us-fcc-lms,2026-12-28
-us-7r10j,,,,103500,WJKI-FM,30858,US-DE,Bethany Beach,tx,38.63,-75.23,3.2,,,,3,us-fcc-lms,2026-12-28
+us-7r10j,,,,103500,WJKI-FM,30858,US-DE,Bethany Beach,tx,38.57,-75.12,1.45,,,,3,us-fcc-lms,2026-12-28
 us-xp3px,,,,104900,W286BS,150268,US-DE,Milford,tx,39.19,-75.54,0.25,,,,3,us-fcc-lms,2026-12-28
 us-82269,,,,105900,WXDE,53487,US-DE,Lewes,tx,38.64,-75.22,6,,,,3,us-fcc-lms,2026-12-28
 us-gvkd6,,,,106500,WRBG-LP,131943,US-DE,Millsboro,tx,38.57,-75.30,0.1,,,,3,us-fcc-lms,2026-12-28
