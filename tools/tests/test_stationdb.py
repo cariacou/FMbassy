@@ -699,9 +699,9 @@ class CheckTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root:
             os.mkdir(os.path.join(root, "docs"))
             with open(os.path.join(root, "docs", "a.md"), "w", encoding="utf-8", newline="\n") as f:
-                f.write(f"see https://example.org/home/page and http://x.org\nin {drive}\nin {home}\nthe Zebra app, zebras are fine\nhttps://github.com/zebra/FMbassy/releases\n")
+                f.write(f"see https://example.org/home/page and http://x.org\nin {drive}\nin {home}\nthe Zebra app, zebras are fine\nhttps://github.com/zebra/FMbassy/releases\nhttps://zebra.github.io/FMbassy/\nhttps://zebra.github.io/other\n")
             check.check_private(rep, root, ["zebra"])
-        self.assertEqual(rep.errors, ["docs/a.md:2: a path of a computer", "docs/a.md:3: a path of a computer", "docs/a.md:4: a private word"])
+        self.assertEqual(rep.errors, ["docs/a.md:2: a path of a computer", "docs/a.md:3: a path of a computer", "docs/a.md:4: a private word", "docs/a.md:7: a private word"])
 
     def test_labels(self):
         for a, b, same in (("LGR", "LondonGreekRadio", True), ("Naion 80s", "Nation 80s", True), ("Radio Pembs", "Radio Pembrokeshire", True), ("IW Radio", "Isle of Wight Ra", True),
@@ -965,6 +965,7 @@ class PoliteTest(unittest.TestCase):
         def get(url):
             raise AssertionError("asked " + url)
         self.assertIn("no_program", polite.why_not("https://www.ofcom.org.uk/x", get))
+        self.assertTrue(polite.closed("https://kbmr.iheart.com/"))  # its owner's terms: closed_hosts.csv counts too
         self.assertFalse(polite.closed("https://notofcom.org.uk/"))
 
     def test_no_robots_file(self):

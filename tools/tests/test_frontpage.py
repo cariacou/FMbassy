@@ -179,5 +179,21 @@ class FrontPageTest(unittest.TestCase):
         self.assertIn('fill="none"', frontpage.world_map([]))
 
 
+class WebMapTest(unittest.TestCase):
+    def test_what_the_page_reads(self):
+        """Places come sorted by x, as differences; every transmitter keeps its station, country and frequency; one that ended or has no place is out."""
+        import sqlite3
+        import webmap
+        con = sqlite3.connect(":memory:")
+        con.executescript("""CREATE TABLE station(id TEXT, name TEXT, name_latin TEXT, country TEXT);
+            CREATE TABLE bearer(station TEXT, freq_khz INT, lat REAL, lon REAL, site_kind TEXT, until TEXT);
+            INSERT INTO station VALUES('a','Alpha',NULL,'FR'),('b','Бета','Beta','RU'),('c','Gone',NULL,'DE');
+            INSERT INTO bearer VALUES('b',101000,55.7,37.6,'town',NULL),('a',88000,48.8,2.3,'tx',NULL),('b',90000,48.8,2.3,'tx',NULL),('c',99000,50,8,'tx','2020'),('a',91000,NULL,NULL,NULL,NULL);""")
+        t = webmap.transmitters(con)
+        self.assertEqual([t["names"], t["cc"], t["n"], t["town"], t["station"], t["khz"]], [["Alpha", "Beta"], "FRRU", [2, 1], [1], [0, 1, 1], [88000, 90000, 101000]])
+        self.assertEqual((t["xy"][0], t["xy"][1]), webmap.at(2.3, 48.8))
+        self.assertEqual((t["xy"][0] + t["xy"][2], t["xy"][1] + t["xy"][3]), webmap.at(37.6, 55.7))
+
+
 if __name__ == "__main__":
     unittest.main()

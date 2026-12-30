@@ -110,6 +110,13 @@ def barred(url):
 _barred = None
 
 
+def kept_in_any_form(url):
+    """The page as it was asked for: with or without www, as http or https; one that answered first."""
+    rest = re.sub(r"^https?://(www\.)?", "", url)
+    pages = [kept(url)] + [kept(way + rest) for way in ("https://www.", "https://", "http://www.", "http://")]
+    return next((p for p in pages if p and p["status"] == 200), pages[0])
+
+
 def told_by_hand():
     """station: page, of the lines "station is <address>" in data/_tables/website_decisions.txt: a person read the page and knows it to be this station's; the page still has to answer."""
     with open(os.path.join(db.REPO, "data", "_tables", "website_decisions.txt"), encoding="utf-8") as f:
@@ -638,7 +645,7 @@ def judge(cc):
         count["a station found" if any(f[0] > 0 for f in fits.values()) else "no proof"] += 1
     found = []
     for i, url in told_by_hand().items():
-        p = kept(url) if i in every else None
+        p = kept_in_any_form(url) if i in every else None
         if p and p["status"] == 200 and not barred(p["final"]) and not TAKEN.search(p["title"]):
             hits[i] = [dict(station=i, name=every[i]["name"], owner=every[i]["owner"], weak=every[i]["weak"], has=every[i]["has"], level=4, khz=0, site="", near=by_eye(p), many=1, proof="", url=p["final"],
                             told="known", names=[], title=p["title"], says=p["says"], schedule=p["schedule"], stream=p["stream"], seen=p["seen"])]
@@ -761,7 +768,7 @@ def save_listed(cc, refusing, done):
         bare = re.sub(r"^https?://(www\.)?", "", url)
         return not db.closed(url) and any((kept(h + w + bare + e) or {}).get("status") == 200 for h in ("http://", "https://") for w in ("", "www.") for e in ("", "/"))
     lost = {r["host"] for r in db.table("lost_hosts")}
-    rows = [r for r in rows if net.host_of(r["website"]).removeprefix("www.") not in lost]
+    rows = [r for r in rows if net.host_of(r["website"]).removeprefix("www.") not in lost and not STREAM_HOST.search(net.host_of(r["website"]))]
     rows = [r for r in rows if not opened(r["website"].rstrip("/"))]  # it answered under another spelling: no refusal
     with open(os.path.join(CACHE, f"listed-{cc}.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(rows, f, ensure_ascii=False, indent=1)
@@ -774,6 +781,8 @@ def flat(t):
     return re.sub(r"[\W_]+", "", t)
 
 
+# A machine that sends out the sound, not a page: s03.svrdedicado.org, 9322.brasilstream.com.br, vps1contabo.sensem.com.co.
+STREAM_HOST = re.compile(r"(?i)^(\d{3,5}|s\d+|vps\w*|server\w*|servidor\w*|srv\d*|stream\w*|audio|radios|webradio|player|cast\w*)\.|fluidstream|brasilstream|brlogic|svrdedicado|citrus3|radio-browser")
 FIRM = re.compile("株式会社|有限会社|特定非営利活動法人|一般社団法人|財團法人|股份有限公司|廣播事業基金會|廣播事業|調頻廣播|廣播電台|廣播|電台")
 
 

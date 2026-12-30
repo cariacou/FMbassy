@@ -52,4 +52,5 @@ python tools/release.py build <folder of originals> --previous <last index.json>
 python tools/release_notes.py build --previous <last index.json> --news <what is new, a text file>
 ```
 The files of `build/` then go into a release with the tag `v<version>`. The newest release is the one devices find ([UPDATES.md](UPDATES.md)), so a trial is never published as a normal release.
+The map at https://cariacou.github.io/FMbassy/ is made anew from it by itself (`.github/workflows/map.yml`; `tools/webmap.py <pack> <folder>` makes it on a computer).
 After a take-down build without `--earlier-pictures`.

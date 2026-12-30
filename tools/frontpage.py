@@ -26,7 +26,7 @@ import lookup
 import stationdb as db
 
 IMAGES = "docs/images"
-SITE = ""  # the address of the search site once it is public: then its button appears on the page. Empty: no button, nothing that leads nowhere.
+SITE = "https://cariacou.github.io/FMbassy/"  # the address of docs/map.html; empty: no button on the page, and the map leads nowhere
 TAGLINE = "The world's radio stations, open and offline"
 TOP = 20
 LEVELS = ["some", "national", "major", "most", "complete"]  # the levels of docs/CONTRACT.md that mean stations, least first; a country without FM has none
@@ -452,7 +452,7 @@ def head(n, all_rows):
     return ['<p align="center">', *search,
             f'<a href="../../releases/latest"><img src="{IMAGES}/button-release.svg" width="248" height="52" alt="Download the latest release"></a>', "</p>", "",
             '<p align="center">', picture("stats", said(n), 960, True), "</p>", "", '<p align="center">',
-            picture("map", f"World map of FM coverage: {sum(place(r) is not None for r in all_rows)} countries and territories coloured from yellow, a few stations, to blue, all of them", 960, both=True),
+            (f'<a href="{SITE}">' if SITE else "") + picture("map", f"World map of FM coverage: {sum(place(r) is not None for r in all_rows)} countries and territories coloured from yellow, a few stations, to blue, all of them", 960, both=True) + ("</a>" if SITE else ""),
             "<br>", picture("legend", "Colours of the map: from yellow, few stations, to blue, all; an empty outline: none yet", 560, True, both=True), "</p>", "",
             f"**Complete or nearly complete for {count['complete'] + count['most']} countries; for {count['some']} others only a few stations so far.** The table below says which.",
             "On the map, blue is every FM station on the regulator's list and yellow only a few so far; an empty outline has none yet."]

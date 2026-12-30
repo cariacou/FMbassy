@@ -3,14 +3,14 @@
 How a device keeps its data current. Three rules: the data is one small file, always downloaded whole; pictures are separate, named by their hash and never sent twice; one
 small file, `index.json`, has the size and SHA-256 of everything.
 
-Release <!--n:version-->2026.12.3<!--/n-->, with <!--n:stations-->53,246<!--/n--> stations and relays in <!--n:countries-->150<!--/n--> countries and territories (written by `tools/readme.py`):
+Release <!--n:version-->2026.12.4<!--/n-->, with <!--n:stations-->53,246<!--/n--> stations and relays in <!--n:countries-->150<!--/n--> countries and territories (written by `tools/readme.py`):
 
 | | Size | Changes |
 |---|--:|---|
-| Data, all countries, no pictures | <!--n:updates.data-->33.6MB<!--/n-->, <!--n:updates.data_gz-->9.5MB<!--/n--> with gzip | a little, every release |
-| Pictures: <!--n:updates.pictures-->3,554<!--/n--> different ones | <!--n:updates.pictures_file-->51.9MB<!--/n--> (half of them under <!--n:updates.picture-->10KB<!--/n-->) | mostly additions |
+| Data, all countries, no pictures | <!--n:updates.data-->33.9MB<!--/n-->, <!--n:updates.data_gz-->9.6MB<!--/n--> with gzip | a little, every release |
+| Pictures: <!--n:updates.pictures-->1,698<!--/n--> different ones | <!--n:updates.pictures_file-->26.4MB<!--/n--> (half of them under <!--n:updates.picture-->11KB<!--/n-->) | mostly additions |
 
-A delta would save at most those <!--n:updates.data_gz-->9.5MB<!--/n--> a release and costs a second way to reach every state, with its own errors. The pictures are where the bytes are, and they need no
+A delta would save at most those <!--n:updates.data_gz-->9.6MB<!--/n--> a release and costs a second way to reach every state, with its own errors. The pictures are where the bytes are, and they need no
 delta: a picture with a given hash never changes. Fetching single pictures by hash would tell the server which stations a device wants.
 
 ## Where
@@ -29,7 +29,7 @@ Only pictures files of earlier releases have one, because each lies in its own r
 `index.json` lists every pictures file that is current, oldest first. The first one holds all pictures. About once a year a new one starts from everything in use, and the older ones go.
 Unpacked, the data file is `fmbassy-world-nologo.sqlite`, which is in the release as well.
 
-`fmbassy-world.sqlite`, with the pictures inside (<!--n:updates.pack-->183.2MB<!--/n-->), is for desktops and for an app to ship with. It is no way to update.
+`fmbassy-world.sqlite`, with the pictures inside (<!--n:updates.pack-->208.3MB<!--/n-->), is for desktops and for an app to ship with. It is no way to update.
 
 ## What a device does
 1. Once a week at most, and only when it may use the connection: fetch `index.json`. The same version: stop.

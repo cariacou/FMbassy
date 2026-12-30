@@ -740,7 +740,7 @@ def check_control_characters(rep, root):
                         rep.error(f"{os.path.relpath(path, root).replace(os.sep, '/')}:{n}", "control character " + ", ".join(f"0x{b:02x}" for b in sorted(bad)))
 
 
-OWN_ADDRESS = re.compile(rb"https://github\.com/[\w-]+/FMbassy\b")  # the account is in the address of this repository, and nowhere else
+OWN_ADDRESS = re.compile(rb"https://(?:github\.com/[\w-]+|[\w-]+\.github\.io)/FMbassy\b")  # the account is in the addresses of this repository and its page, and nowhere else
 PRIVATE_PATH = re.compile(rb"(?<![A-Za-z/\\])[A-Za-z]:[/\\]{1,2}(?=[A-Za-z])(?!Windows)|(?<![\w./-])/(?:Users|home)/(?=\w)")
 
 

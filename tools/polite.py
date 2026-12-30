@@ -21,10 +21,10 @@ def host_of(url):
 
 
 def closed(url):
-    """The host, or a domain above it, is in data/_tables/no_program.csv."""
+    """The host, or a domain above it, refuses programs (data/_tables/no_program.csv) or its terms forbid reading it (closed_hosts.csv)."""
     global _closed
     if _closed is None:
-        _closed = {r["host"] for r in db.table("no_program")}
+        _closed = {r["host"] for name in ("no_program", "closed_hosts") for r in db.table(name)}
     parts = host_of(url).split(".")
     return any(".".join(parts[i:]) in _closed for i in range(len(parts)))
 

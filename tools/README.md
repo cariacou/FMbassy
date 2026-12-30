@@ -26,6 +26,7 @@ they miss: [requirements.txt](requirements.txt). `sh tools/prepush.sh [cc ...]` 
 | `find_websites.py` | Finds the stations' own websites |
 | `lost_websites.py` | Stored websites whose domain went to somebody else: gambling, parked, for sale. At each refresh |
 | `import_websites.py` | The stations' own websites and the names they use on air |
+| `webmap.py` | The map to zoom into: the page docs/map.html with its two data files, from a pack; its outlines from Natural Earth |
 | `website_leads.py` | Second look at the stations find_websites.py left without a page |
 | `remove_source.py` | Takes every row of a blocked source out of data/ and retires the ids of stations only it had |
 | `blocked.py` | Writes docs/BLOCKED.md from data/_tables/blocked.csv |
