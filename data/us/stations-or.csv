@@ -23,7 +23,7 @@ us-0rva9,station,KBPS,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-0t32k,station,KVZN,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-0wdy0,station,KEUG,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-0xhff,station,KKNX,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-0xkry,station,KPFR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-0xkry,station,KPFR,zxx,,us-ph1jp,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-0y9mw,station,KSHD-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-11785,station,KSHO,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-147mv,station,KXJM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -35,7 +35,7 @@ us-1g99b,station,KEQB,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-1kspj,station,KMHS,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-1ky8q,station,KPNW,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-1m3s1,station,106.9 The Oasis,en,,,,,,,,,rock,,,,1,en-wikipedia,2026-12-28
-us-1nv3b,station,KJCH,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-1nv3b,station,KJCH,zxx,,us-4tm79,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-1p1nx,station,KMGE,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-1pma4,relay,K227CU,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-1qs0r,station,KGCL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -60,7 +60,7 @@ us-2q4n6,station,KOBN,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-2s0b5,station,KVLQ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-2xdnx,station,KBVM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-2y47n,station,KKRZ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-2y7z3,station,KKWA,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-2y7z3,station,KKWA,zxx,,us-v1s72,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-2yz4z,relay,K283AE,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-31rtk,station,KZBY,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-32r1j,station,KBFF,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -95,15 +95,15 @@ us-4p30x,station,KITC-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-4qjzb,station,KYQT-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-4v70h,station,KGNY-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-4wajw,station,KWAX,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-4z20v,station,KQDL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-4z20v,station,KQDL,zxx,,us-4tm79,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-4zxq4,station,KBNW,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-547gy,station,KKJA,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-547gy,station,KKJA,zxx,,us-4tm79,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-55rgh,station,KKWL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-56487,relay,K264BR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-56wn2,station,KSLC,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-59c7f,station,KWRX,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-5h0vt,station,KEHK,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-5hhpn,station,KQFE,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-5hhpn,station,KQFE,zxx,,us-ph1jp,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-5kcsd,station,KINK,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-5r4r7,station,KWRO,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-5sf2q,station,Boost Radio,en,,,,,,,,,religious-music,,,,1,en-wikipedia,2026-12-28
@@ -116,7 +116,7 @@ us-68dbg,relay,K272EL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-6cqk1,station,KAJO,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-6gmr4,station,KMAB-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-6kjsp,station,ICAN Children's Arts Network,en,,,,,,,,,children,,,,1,en-wikipedia,2026-12-28
-us-6krd8,station,KANL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-6krd8,station,KANL,zxx,,us-atfaw,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-6kwea,station,KDCB,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-6n5zb,station,KZLY,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-6pn7e,station,KYCH-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -197,7 +197,7 @@ us-ccqca,station,KAGO,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-cdaya,station,KKOR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-ce7wt,station,KOHU,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-cex6p,relay,K264CA,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-cfa6z,station,WayFM Network,en,,,,,,,,,,,,,1,en-wikipedia,2026-12-28
+us-cfa6z,station,WayFM Network,en,,us-v1s72,,,,,,,,,,,1,en-wikipedia,2026-12-28
 us-cmcvc,relay,K239AL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-cmxq7,relay,K244DL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-cn58w,station,KYKN,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -237,7 +237,7 @@ us-emb9r,station,KMTK,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-emjde,station,KDGW-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-et333,station,KOLU,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-etstn,station,KTEC,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-ev3we,station,KYOR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-ev3we,station,KYOR,zxx,,us-ph1jp,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-ewa4z,station,KDCQ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-eybs9,station,Pride Radio,en,,,,,,,,,top-40,,,,1,en-wikipedia,2026-12-28
 us-f1wp1,station,KQHR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -288,7 +288,7 @@ us-j3540,station,KHRV,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-j3xbz,station,KWRZ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-j68f2,station,KLCC,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-j80np,station,KCMB,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-j8gee,station,KDJC,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-j8gee,station,KDJC,zxx,,us-4tm79,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-jdtte,station,La Luz Radio,es,,,,,,,,,religion,,,,1,en-wikipedia,2026-12-28
 us-jhfyz,station,KLAD-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-jm4ra,station,KIPC-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -377,7 +377,7 @@ us-rz63d,relay,K294AS,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-rzn99,station,KRSB-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-s2p65,station,KYTT-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-s5f9z,station,KLAD,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-sctmx,station,KCUP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-sctmx,station,KCUP,zxx,,us-57c9g,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-sgd5a,station,KHKF,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-sge6w,station,ICAN International Children's Arts Network,en,,,,,,,,,children,,,,1,en-wikipedia,2026-12-28
 us-shafy,station,KXL-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -411,7 +411,7 @@ us-v21bf,station,KTIL-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-v5bw0,station,KOCR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-v6hqc,relay,K267CE,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-v6ve2,station,KMHD,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-v82gf,station,KPIJ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-v82gf,station,KPIJ,zxx,,us-4tm79,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-v8szc,station,KLKF,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-v9b8a,station,KWXS,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-vbv56,relay,K216DR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28

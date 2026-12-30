@@ -15,6 +15,8 @@ data/_tables/name_decisions.csv has one decision a line, with the page that prov
   move    only the rows with the code `code` (PI, service id, or kHz with or without a place) are the programme of the station in `name`.
   place   its transmitter on `code` ("95500 Mirano") stands at `name`: "45.49,12.11 IT-VE", the region and a better name of the site ("49.60,14.67 - Votice-Mezivrata")
           being optional; "none" where nobody can tell which town of that name is meant.
+  network the station belongs to the network whose id stands in `name` (a row with kind=network, or a brand's main station): same owner, the network's own
+          list, or a name only that network has. It shows the network's logo where it has none of its own.
   off     the transmitters on `code` kHz, or only the one at a place ("1062 下呂"), are off the air since `until`.
 Done twice it changes nothing more."""
 import os
@@ -25,7 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import stationdb as db  # noqa: E402
 
 SRC = "station-names"
-ACTIONS, OLD = ("merge", "move", "name", "noname", "site", "place", "off", "close"), ("", "former", "other", "false")
+ACTIONS, OLD = ("merge", "move", "name", "noname", "site", "place", "network", "off", "close"), ("", "former", "other", "false")
 KINDS = ("fm", "am", "dab", "hd", "drm")
 
 
@@ -48,7 +50,7 @@ def problems(rows):
         seen.add(at)
         if not (r["url"] or r["note"]) or r["conf"] not in ("2", "3") or not r["seen"] or r["conf"] == "2" and r["action"] == "name" and not r["src2"]:
             yield f"{at}: needs url or note, seen, and conf 3 or 2, which needs src2"
-        if r["action"] != "site" and (r["action"] in ("name", "merge", "move", "place")) != bool(r["name"]) or r["action"] in ("close", "off") and not r["until"] or (r["action"] in ("move", "off", "place")) != bool(r["code"]):
+        if r["action"] != "site" and (r["action"] in ("name", "merge", "move", "place", "network")) != bool(r["name"]) or r["action"] in ("close", "off") and not r["until"] or (r["action"] in ("move", "off", "place")) != bool(r["code"]):
             yield f"{at}: name, until or code is missing, or one too many"
         if r["action"] in ("merge", "move") and r["name"] in merged:
             yield f"{at}: into {r['name']}, which is merged itself"
@@ -111,6 +113,8 @@ def lay(data, rows):
             lat, lon = ("", "") if at == "none" else at.split(",")
             for b in [b for b in data["fm"] if b["station"] == i and there(b, d["code"])]:
                 b.update(lat=lat, lon=lon, site_kind=lat and (b["site_kind"] or "town"), region="" if at == "none" else b["region"] if region in ("", "-") else region, site=site or b["site"])
+        elif d["action"] == "network":
+            s["network"] = d["name"]
         elif d["action"] == "site":
             s["website"] = d["name"]
         elif d["action"] == "close":

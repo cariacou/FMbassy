@@ -34,7 +34,7 @@ us-54d34,station,KUQU,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-56z6c,station,KWSA,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-5g9h6,relay,K209CJ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-5gj7p,station,KCPX,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-5vj2a,station,KIHU,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-5vj2a,station,KIHU,zxx,,us-bs9tp,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-6dn3f,station,KUDD,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-6k7d7,station,KOAL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-6k838,station,KCUT-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -49,7 +49,7 @@ us-79r0n,station,KKUT,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-7a0c3,station,KBMG,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-7eg4k,station,KUUB,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-7gyan,station,KZNS-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-7hvw4,station,KANN,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-7hvw4,station,KANN,zxx,,us-0541a,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-7tyh4,station,KGNT,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-806sv,station,KCHG,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-81kw3,relay,K242BV,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -91,7 +91,7 @@ us-cv4sw,station,Bloomberg Radio,en,,,,,,,,,,,,,1,en-wikipedia,2026-12-28
 us-cx5vg,relay,K285GC,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-db765,relay,K283AO,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-dbazw,station,KBEE,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-dcbeg,station,KBJF,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-dcbeg,station,KBJF,zxx,,us-4tm79,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-ddn17,station,KMAE,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-ddnjb,station,KCIN,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-ddpsw,station,KSVN,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -215,4 +215,4 @@ us-zaqtp,station,KDYL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-zc0nm,station,KCAY,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-zne11,station,KNIV,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-znnzx,station,KNKL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-zyhwt,station,KYFO-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-zyhwt,station,KYFO-FM,zxx,,us-vwtcf,,,,,,,,,,,3,us-fcc-lms,2026-12-28

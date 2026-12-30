@@ -50,6 +50,11 @@ class StationNamesTest(unittest.TestCase):
         self.assertEqual(sorted((n["station"], n["kind"], n["name"], n["src"]) for n in self.data["names"]),
                          [("xx-00001", "brand", "One", "station-names"), ("xx-00001", "other", "First FM", "own-websites"), ("xx-00001", "other", "ONE FM (licence)", "xx-list")])
 
+    def test_network(self):
+        s = self.lay(line("xx-00002", "network", name="xx-00001"))
+        self.assertEqual(s["xx-00002"]["network"], "xx-00001")
+        self.assertTrue(list(station_names.problems([line("xx-00002", "network")])))  # which one?
+
     def test_close(self):
         s = self.lay(line("xx-00003", "close", until="2026-09-01"))
         self.assertEqual({s["xx-00003"]["until"]} | {b["until"] for b in self.data["fm"] if b["station"] == "xx-00003"}, {"2026-09-01"})

@@ -97,12 +97,12 @@ br-kxkv0,station,Organizacao Nao Governamental de Ol,pt,,,,,,,,,,pt,Organizacao 
 br-kyhy0,relay,ZYH258,zxx,,,,,,,,,,,Alagoas Comunicacao Ltda,,3,br-mcom,2026-12-28
 br-m19h3,station,Messias FM,pt,,,,,,,,,,pt,Associacao dos Pequenos Industrias e Comerciantes de Messias,,2,br-mcom,2026-12-28
 br-mdj32,relay,ZYH248,zxx,,,,,,,,,,,Rádio Correio do Sertao Ltda,,3,br-mcom,2026-12-28
-br-msm43,relay,ZYC235,zxx,,,,,,,,,,,Empresa Nova Arapiraca de Radiodifusao Ltda,,3,br-mcom,2026-12-28
+br-msm43,relay,ZYC235,zxx,,br-cnbya,,,,,,,,,Empresa Nova Arapiraca de Radiodifusao Ltda,,3,br-mcom,2026-12-28
 br-myhr8,relay,ZYS302,zxx,,,,,,,,,,,Associacao Comunitaria de Comunicacao e Assistencia Social,,3,br-mcom,2026-12-28
 br-ngvcf,relay,ZYS315,zxx,,,,,,,,,,,Econnol Empresa de Comunicacao Novo Nordeste Ltda,,3,br-mcom,2026-12-28
 br-nyxzn,relay,ZYS323,zxx,,,,,,,,,,,Sistema Costa Dourada de Radiodifusao Ltda,,3,br-mcom,2026-12-28
 br-p4zpq,relay,ZYS257,zxx,,,,,,,,,,,Fundacao Quilombo,,3,br-mcom,2026-12-28
-br-p5q03,relay,ZYS325,zxx,,,,,,,,,,,Senado Federal,,3,br-mcom,2026-12-28
+br-p5q03,relay,ZYS325,zxx,,br-x6fz9,,,,,,,,,Senado Federal,,3,br-mcom,2026-12-28
 br-pkkzz,relay,ZYS314,zxx,,,,,,,,,,,Associação de Desenvolvimento Cultural de Dois Riachos,,3,br-mcom,2026-12-28
 br-pvw2d,station,Rádio Comunitária FM Talismã,pt,,,,,,,,,,pt,Associacao Palmeirense de Defesa da Comunidade,,2,br-mcom,2026-12-28
 br-pw698,relay,ZYS286,zxx,,,,,,,,,,,Associacao dos Educadores de Paulo Jacinto,,3,br-mcom,2026-12-28
@@ -113,7 +113,7 @@ br-reytw,relay,ZYH250,zxx,,,,,,,,,,,Rádio Cultura de Arapiraca Ltda - Me,,3,br-
 br-rk0w3,relay,ZYC237,zxx,,,,,,,,,,,Sistema Imperial de Comunicacao Ltda,,3,br-mcom,2026-12-28
 br-rtre4,relay,ZYS290,zxx,,,,,,,,,,,Assoc. Comunitaria Alternativa FM,,3,br-mcom,2026-12-28
 br-ryd4g,relay,ZYC233,zxx,,,,,,,,,,,Rádio FM Ag Ltda,,3,br-mcom,2026-12-28
-br-s0y6q,station,Rede aleluia Maceió,pt,,,,https://redealeluia.com.br/,,,,,,pt,Alagoas Rádio e Televisao Ltda,,2,br-radio-browser,2026-12-28
+br-s0y6q,station,Rede aleluia Maceió,pt,,br-wtpmv,,https://redealeluia.com.br/,,,,,,pt,Alagoas Rádio e Televisao Ltda,,2,br-radio-browser,2026-12-28
 br-sj6r2,station,Rádio Serrania FM,pt,,,,,,,,,,pt,Associação do Loteamento Jardim Santa-ana,,2,br-mcom,2026-12-28
 br-tabda,relay,ZYS313,zxx,,,,,,,,,,,Alagoas Comunicacao Ltda,,3,br-mcom,2026-12-28
 br-tk570,station,Rádio Comunitária Maribondo FM,pt,,,,,,,,,,pt,Associacao Comunitaria de Radiodifusao e Integracao Cultural de Maribondo,,2,br-mcom,2026-12-28

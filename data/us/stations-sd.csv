@@ -36,7 +36,7 @@ us-7evgm,station,KZZE-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-7k0xd,station,KFND-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-81x0r,relay,K284BA,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-85ac6,station,KZMX,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-88vsk,station,KVCH,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-88vsk,station,KVCH,zxx,,us-zwc0a,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-8c35k,station,KLUV,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-8dhps,station,KFCA,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-8hkmc,station,KESD,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -98,12 +98,12 @@ us-mp624,station,KSQY,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-mqccy,station,KGFX-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-msbw3,station,KTEQ-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-mt12q,station,KILI,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-mxrn9,station,KWRC,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-mxrn9,station,KWRC,zxx,,us-4tm79,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-nb2t0,station,KSOO-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-ngy96,station,KDSJ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-nr9bt,station,Pure Country 107.1,en,,,,,,,,,country,,,,1,en-wikipedia,2026-12-28
 us-p9w7a,station,KOTA,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-pcdkb,station,KVCF,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-pcdkb,station,KVCF,zxx,,us-zwc0a,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-pw4nq,station,KAOR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-pwf68,station,KCSD,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-pysfn,station,KWAT,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -114,7 +114,7 @@ us-q4p94,station,KOKK,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qdscf,station,KJSD,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qh5rg,station,KGRL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qz5x5,station,KOLY-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-r3sns,station,KVFL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-r3sns,station,KVFL,zxx,,us-zwc0a,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-r80px,station,KSDJ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-rbvnc,station,KEEA,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-rbyap,station,KPGN-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -137,9 +137,9 @@ us-v83gb,station,KGWD,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-v9rn6,station,KJBI,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-vdsc6,station,KGIM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-vr76m,station,KFCR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-vsyvm,station,KCVP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-vsyvm,station,KCVP,zxx,,us-q8t3h,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-vvvx4,station,99.9 & 104.5 The Outlaw,en,,,,,,,,,,,,,1,en-wikipedia,2026-12-28
-us-vw43v,station,KTOQ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-vw43v,station,KTOQ,zxx,,us-57c9g,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-vwwec,station,KOUT,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-w04bd,station,KRWH-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-w2738,station,KWYR-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28

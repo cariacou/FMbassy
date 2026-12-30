@@ -3,10 +3,10 @@ br-039ha,relay,ZYN865,zxx,,,,,,,,,,,Sistema Jovem de Comunicacao Ltda,,3,br-mcom
 br-0bn7m,relay,RTRFM 83491,zxx,,,,,,,,,,,Rádio Fronteira Ltda,,3,br-mcom,2026-12-28
 br-0g0hn,station,Rádio Alternativa FM Comunitaria,pt,,,,,,,,,,pt,Associacao dos Comunicadores em Educação Ambiental de R,,2,br-mcom,2026-12-28
 br-0yrhj,relay,ZYN450,zxx,,,,,,,,,,,Rede Brasileira de Rádio e Televisao Ltda,,3,br-mcom,2026-12-28
-br-10awb,station,Rádio Meridional FM,pt,,,,,,,,,,pt,Rádio Amazonia de Colorado do Oeste Ltda,,2,br-mcom,2026-12-28
+br-10awb,station,Rádio Meridional FM,pt,,br-m3s85,,,,,,,,pt,Rádio Amazonia de Colorado do Oeste Ltda,,2,br-mcom,2026-12-28
 br-13xpv,station,Rádio Interativa FM,pt,,,,,,,,,,pt,Associacao de Comunicacao Comunitaria de Buritis - Asccob,,2,br-mcom,2026-12-28
 br-15tjw,relay,ZYN458,zxx,,,,,,,,,,,Empresa Brasil de Comunicacao S.a. - Ebc,,3,br-mcom,2026-12-28
-br-1n3pk,station,Rádio Ji-parana,pt,,,,,,,,,,pt,Santos & Lucena Ltda,,2,br-mcom,2026-12-28
+br-1n3pk,station,Rádio Ji-parana,pt,,br-m3s85,,,,,,,,pt,Santos & Lucena Ltda,,2,br-mcom,2026-12-28
 br-1p1mv,station,Rádio Progresso FM,pt,,,,,,,,,,pt,Associacao Comunitaria de Santa Luzia,,2,br-mcom,2026-12-28
 br-255ta,relay,ZYW335,zxx,,,,,,,,,,,Rádio Serviços e Radiofusão Ariquemes Ltda,,3,br-mcom,2026-12-28
 br-2c993,relay,ZYL970,zxx,,,,,,,,,,,Rádio Clube de Rolim de Moura Ltda,,3,br-mcom,2026-12-28
@@ -17,7 +17,7 @@ br-339ag,relay,RTRFM 75535,zxx,,,,,,,,,,,Rede Sanmori de Rádio e Televisao Ltda
 br-3626t,relay,RTRFM 80586,zxx,,,,,,,,,,,Sociedade de Cultura Rádio Parecis Ltda,,3,br-mcom,2026-12-28
 br-3pat0,relay,ZYN452,zxx,,,,,,,,,,,Comunicacoes Gemelli Ltda,,3,br-mcom,2026-12-28
 br-40kz4,relay,RTRFM 75479,zxx,,,,,,,,,,,Rede Sanmori de Rádio e Televisao Ltda,,3,br-mcom,2026-12-28
-br-55xpa,relay,ZYD546,zxx,,,,,,,,,,,Rádio Clube de Pimenta Bueno Ltda,,3,br-mcom,2026-12-28
+br-55xpa,relay,ZYD546,zxx,,br-m3s85,,,,,,,,,Rádio Clube de Pimenta Bueno Ltda,,3,br-mcom,2026-12-28
 br-5afyp,relay,RTRFM 75820,zxx,,,,,,,,,,,Rádio Fronteira Ltda,,3,br-mcom,2026-12-28
 br-5b0ya,station,Alvo FM,pt,,,,,,,,,,pt,Organizacao de Radiodifusao Alvo FM,,2,br-mcom,2026-12-28
 br-5q5yy,station,Estúdio A FM,pt,,,,,,,,,,pt,Associacao Comunitaria de Rádio Difusao Estudio A FM,,2,br-mcom,2026-12-28
@@ -34,12 +34,12 @@ br-7j136,relay,ZYN867,zxx,,,,,,,,,,,Rádio Sociedade Rondonia Ltda,,3,br-mcom,20
 br-82bcd,relay,ZYU317,zxx,,,,,,,,,,,Rádio Candelaria FM Ltda,,3,br-mcom,2026-12-28
 br-83h2z,relay,ZYW302,zxx,,,,,,,,,,,Sociedade Comunitaria de Radiodifusao FM,,3,br-mcom,2026-12-28
 br-864s9,relay,ZYL981,zxx,,,,,,,,,,,Associacao Comunitaria Esperanca e Paz - Ascepaz,,3,br-mcom,2026-12-28
-br-8aqnz,relay,ZYL999,zxx,,,,,,,,,,,Rádio Clube Cidade de Vilhena Ltda,,3,br-mcom,2026-12-28
+br-8aqnz,relay,ZYL999,zxx,,br-m3s85,,,,,,,,,Rádio Clube Cidade de Vilhena Ltda,,3,br-mcom,2026-12-28
 br-8p6cb,station,FM Canaã,pt,,,,,,,,,,pt,Asociacao Cultural de Difusao Comunitaria Canaa,,2,br-mcom,2026-12-28
 br-8wbvw,station,Rádio FM Pimenta Bueno,pt,,,,,,,,,,pt,Associacao Comunitaria de Rádio FM de Pimenta Bueno,,2,br-mcom,2026-12-28
 br-9jyt9,station,Nova Mamore FM,pt,,,,,,,,,,pt,Ascodecanom,,2,br-mcom,2026-12-28
 br-9qyrg,relay,FM 33719,zxx,,,,,,,,,,,Aquidauana Radiodifusao Ltda,,3,br-mcom,2026-12-28
-br-9y952,relay,ZYW303,zxx,,,,,,,,,,,Gemelli Radiodifusao Ltda,,3,br-mcom,2026-12-28
+br-9y952,relay,ZYW303,zxx,,br-vhh7k,,,,,,,,,Gemelli Radiodifusao Ltda,,3,br-mcom,2026-12-28
 br-ageeg,relay,ZYW336,zxx,,,,,,,,,,,Bispo & Fernandes Ltda,,3,br-mcom,2026-12-28
 br-anxw5,station,Rádio Comunitaria Cultural,pt,,,,,,,,,,pt,Associacao de Difusao Comunitaria Cidade FM,,2,br-mcom,2026-12-28
 br-atk6q,relay,RTRFM 83498,zxx,,,,,,,,,,,Rádio Fronteira Ltda,,3,br-mcom,2026-12-28
@@ -50,7 +50,7 @@ br-b9626,station,Comunidade FM,pt,,,,,,,,,,pt,Associacao Comunitaria Nova Uniao,
 br-bpnaj,relay,ZYJ680,zxx,,,,,,,,,,,Rádio Educadora de Rolim de Moura Ltda,,3,br-mcom,2026-12-28
 br-bx5z3,station,Rádio Rondonia,pt,,,,,,,,,,pt,Rádio Planalto de Ouro Preto Ltda,,2,br-mcom,2026-12-28
 br-cdek5,relay,RTRFM 83490,zxx,,,,,,,,,,,Rede Sanmori de Rádio e Televisao Ltda,,3,br-mcom,2026-12-28
-br-cdr75,relay,ZYL996,zxx,,,,,,,,,,,Rádio Nequem Ltda,,3,br-mcom,2026-12-28
+br-cdr75,relay,ZYL996,zxx,,br-m3s85,,,,,,,,,Rádio Nequem Ltda,,3,br-mcom,2026-12-28
 br-cj9rh,relay,ZYW325,zxx,,,,,,,,,,,Dfm Comunicações Ltda,,3,br-mcom,2026-12-28
 br-cn49b,relay,ZYL998,zxx,,,,,,,,,,,Fundacao Educativa Padre Ezequiel Ramim,,3,br-mcom,2026-12-28
 br-cs845,station,Educadora FM,pt,,,,,,,,,,pt,Associacao Educadora e Cultural de Extrema,,2,br-mcom,2026-12-28
@@ -59,7 +59,7 @@ br-d1jt0,relay,RTRFM 80312,zxx,,,,,,,,,,,Sociedade de Cultura Rádio Parecis Ltd
 br-d3ez4,station,Robi Rádio,pt,,,,,,,,,,pt,Robi Rádio e Comunicacoes Ltda Me,,2,br-mcom,2026-12-28
 br-df23w,station,Asbenap,pt,,,,,,,,,,pt,Associacao Beneficiente Anjos da Paz,,2,br-mcom,2026-12-28
 br-df4kz,station,Destaque FM,pt,,,,,,,,,,pt,Organizacao de Radiodifusao Destaque de Brasilandia,,2,br-mcom,2026-12-28
-br-dfb8q,station,Rádio Clube FM 92,pt,,,,,,,,,,pt,Rádio Planicie de Ariquemes Ltda,,2,br-mcom,2026-12-28
+br-dfb8q,station,Rádio Clube FM 92,pt,,br-vhh7k,,,,,,,,pt,Rádio Planicie de Ariquemes Ltda,,2,br-mcom,2026-12-28
 br-dkq67,station,Rádio Rondonia,pt,,,,,,,,,,pt,Empresa de Radiodifusao Guapore Ltda,,2,br-mcom,2026-12-28
 br-e239f,relay,FM 33767,zxx,,,,,,,,,,,Aquidauana Radiodifusao Ltda,,3,br-mcom,2026-12-28
 br-ejwrr,relay,ZYL975,zxx,,,,,,,,,,,Rádio Sociedade Rondonia Ltda,,3,br-mcom,2026-12-28
@@ -81,7 +81,7 @@ br-gh0t8,relay,ZYT303,zxx,,,,,,,,,,,Associacao Comunitaria Educativa Cidade FM d
 br-gyecb,relay,ZYD542,zxx,,,,,,,,,,,Sociedade Mineira de Radiodifusao Ltda,,3,br-mcom,2026-12-28
 br-h3sa7,relay,ZYW317,zxx,,,,,,,,,,,Rádio Planalto de Vilhena Ltda,,3,br-mcom,2026-12-28
 br-h8wcx,relay,ZYL989,zxx,,,,,,,,,,,Associacao Rádio Comunitaria Educativa Verde Amazonia - FM,,3,br-mcom,2026-12-28
-br-hdtax,station,Rádio Boas Novas,pt,,,,,,,,,,pt,Rádio e Televisao Eldorado do Brasil Ltda,,2,br-wikipedia,2026-12-28
+br-hdtax,station,Rádio Boas Novas,pt,,br-8dbk7,,,,,,,,pt,Rádio e Televisao Eldorado do Brasil Ltda,,2,br-wikipedia,2026-12-28
 br-j32fd,relay,ZYU303,zxx,,,,,,,,,,,Assoc.de Radios Comunit. de Migrantes de Sao Felipe-arcomisf,,3,br-mcom,2026-12-28
 br-jgzyh,relay,ZYN868,zxx,,,,,,,,,,,Sistema Jovem de Comunicacao Ltda,,3,br-mcom,2026-12-28
 br-jmgrd,relay,ZYJ690,zxx,,,,,,,,,,,Comunicacoes Cone Sul Ltda,,3,br-mcom,2026-12-28
@@ -90,13 +90,13 @@ br-jq0y5,station,Capital do Jirico,pt,,,,,,,,,,pt,Associacao Comunitaria dos Ami
 br-jtrej,relay,RTRFM 80588,zxx,,,,,,,,,,,Sociedade de Cultura Rádio Caiari Ltda,,3,br-mcom,2026-12-28
 br-jvmme,relay,ZYJ688,zxx,,,,,,,,,,,Rede Brasileira de Rádio e Televisao Ltda,,3,br-mcom,2026-12-28
 br-jzy9t,station,Rádio Rio Madeira FM,pt,,,,,,,,,,pt,Educandario Batista de Porto Velho - E.b.p.v,,2,br-mcom,2026-12-28
-br-k5z9b,relay,ZYD547,zxx,,,,,,,,,,,Rádio Clube de Cacoal Ltda,,3,br-mcom,2026-12-28
+br-k5z9b,relay,ZYD547,zxx,,br-m3s85,,,,,,,,,Rádio Clube de Cacoal Ltda,,3,br-mcom,2026-12-28
 br-ka8zd,relay,ZYL987,zxx,,,,,,,,,,,Ascocol - Associacao Comunitaria de Colorado do Oeste-ro,,3,br-mcom,2026-12-28
 br-kavf1,relay,ZYL990,zxx,,,,,,,,,,,Associacao Comunitaria Uniao de Radiofusao (ascur),,3,br-mcom,2026-12-28
 br-kvzda,relay,ZYN866,zxx,,,,,,,,,,,Sistema Jovem de Comunicacao Ltda,,3,br-mcom,2026-12-28
 br-kzc5p,relay,ZYW313,zxx,,,,,,,,,,,Fundacao Toledo Prado,,3,br-mcom,2026-12-28
 br-m0f3t,relay,ZYU319,zxx,,,,,,,,,,,Cardoso & Fernandes Ltda,,3,br-mcom,2026-12-28
-br-m1qfg,relay,ZYW321,zxx,,,,,,,,,,,Sistema Terra de Comunicacao Ltda,,3,br-mcom,2026-12-28
+br-m1qfg,relay,ZYW321,zxx,,br-vhh7k,,,,,,,,,Sistema Terra de Comunicacao Ltda,,3,br-mcom,2026-12-28
 br-mer8a,station,Ativa FM,pt,,,,,,,,,,pt,Associacao de Radiodifusao Comunitaria Ativa de Vale do Anari,,2,br-mcom,2026-12-28
 br-mh6wj,relay,ZYW314,zxx,,,,,,,,,,,Rádio Candelaria FM Ltda,,3,br-mcom,2026-12-28
 br-mh7tw,relay,ZYU318,zxx,,,,,,,,,,,Sistema Zanon de Telecomunicacoes Ltda,,3,br-mcom,2026-12-28
@@ -123,10 +123,10 @@ br-t2zxy,relay,ZYL988,zxx,,,,,,,,,,,Associacao da Rádio Comunitaria Educativa C
 br-t8msf,relay,ZYU302,zxx,,,,,,,,,,,(ascom) Associacao Comunitaria Mirantense,,3,br-mcom,2026-12-28
 br-t9g75,relay,RTRFM 75478,zxx,,,,,,,,,,,Rádio Fronteira Ltda,,3,br-mcom,2026-12-28
 br-tcfx1,station,Geração FM,pt,,,,,,,,,,pt,"Associacao dos Comunicadores em Rádio Comunitaria, Geracao FM",,2,br-mcom,2026-12-28
-br-tksry,station,Rádio Senado,pt,,,,,,,,,,pt,Senado Federal,,2,br-wikipedia,2026-12-28
+br-tksry,station,Rádio Senado,pt,,br-x6fz9,,,,,,,,pt,Senado Federal,,2,br-wikipedia,2026-12-28
 br-tzx1e,relay,ZYL992,zxx,,,,,,,,,,,Rede Vitoria Regia de Rádio Ltda,,3,br-mcom,2026-12-28
 br-v1dsh,station,Ascomdhucs,pt,,,,,,,,,,pt,Associacao Comunitaria em Defesa dos Direitos Humanos e Comunicacao Social,,2,br-mcom,2026-12-28
-br-vk050,relay,ZYW326,zxx,,,,,,,,,,,Rádio Educadora de Rolim de Moura Ltda,,3,br-mcom,2026-12-28
+br-vk050,relay,ZYW326,zxx,,br-m3s85,,,,,,,,,Rádio Educadora de Rolim de Moura Ltda,,3,br-mcom,2026-12-28
 br-vncn1,relay,RTRFM 75819,zxx,,,,,,,,,,,Rádio Fronteira Ltda,,3,br-mcom,2026-12-28
 br-vrz9b,station,Ondas Verdes FM de Cerejeiras,pt,,,,,,,,,,pt,"Associacao Comunitaria de Desenvolvimento Cultural, Artistico e Social de Cerejeiras",,2,br-mcom,2026-12-28
 br-w1f09,station,Rolim FM,pt,,,,,,,,,,pt,"Associacao Com.regional da Mata P/o Desenv.social,cutl.e Art",,2,br-mcom,2026-12-28
@@ -139,7 +139,7 @@ br-xa64z,relay,RTRFM 75814,zxx,,,,,,,,,,,Rede Sanmori de Rádio e Televisao Ltda
 br-xhh81,relay,ZYW329,zxx,,,,,,,,,,,Sistema Norte Brasil de Comunicacao Ltda,,3,br-mcom,2026-12-28
 br-xt8by,relay,ZYW324,zxx,,,,,,,,,,,Gemelli Radiodifusao Ltda,,3,br-mcom,2026-12-28
 br-y5gww,relay,ZYN864,zxx,,,,,,,,,,,Empresa de Radiodifusao Morimoto Ltda,,3,br-mcom,2026-12-28
-br-y7y3r,relay,ZYW328,zxx,,,,,,,,,,,Cardoso & Fernandes Ltda,,3,br-mcom,2026-12-28
+br-y7y3r,relay,ZYW328,zxx,,br-vhh7k,,,,,,,,,Cardoso & Fernandes Ltda,,3,br-mcom,2026-12-28
 br-yhjkm,relay,ZYW300,zxx,,,,,,,,,,,Rádio Candelaria FM Ltda,,3,br-mcom,2026-12-28
 br-ymzxe,relay,ZYJ689,zxx,,,,,,,,,,,Rede Brasileira de Rádio e Televisao Ltda,,3,br-mcom,2026-12-28
 br-yrx77,station,Rádio Alvorada FM,pt,,,,,,,,,,pt,Rádio Alvorada de Rondonia Ltda,,2,br-mcom,2026-12-28

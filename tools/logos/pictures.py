@@ -314,6 +314,15 @@ def webp(im):
     return best
 
 
+def smaller(data, side):
+    """-> (WebP, width, height) of a published picture at no more than [side]; as it is when it is that small already."""
+    im = Image.open(io.BytesIO(data))
+    if max(im.size) <= side:
+        return data, *im.size
+    im = square(im.convert("RGBA"), side)
+    return webp(im), *im.size
+
+
 def master(data):
     """(master's bytes, its extension, the picture, the longest side the source really had)."""
     if looks_svg(data):

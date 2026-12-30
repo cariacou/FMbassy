@@ -173,13 +173,14 @@ SQLite 3, `application_id` 0x464D4259 ("FMBY"), readable by SQLite 3.19 (Android
 |---|---|
 | `fmbassy-world.sqlite` | **Full pack.** Everything, with the pictures. Some of its sources allow non-commercial use only, some state no licence, and of a few the site's terms forbid copying: `source.use` says it for each. |
 | `fmbassy-open.sqlite` | **Open pack.** Only sources under open licences. Every row may be used commercially, with the attribution. |
+| `fmbassy-world-128px.sqlite`, `fmbassy-open-128px.sqlite` | The same two with pictures of at most 128px instead of 512px. `logo.hash` is the large picture's, so a logo has one name in every pack |
 | `fmbassy-world-nologo.sqlite`, `fmbassy-open-nologo.sqlite` | The same two with the pictures' hashes only (`logo.webp` is NULL) |
 | the same `.gz` | What devices download for an update ([UPDATES.md](UPDATES.md)) |
 | `logos-<version>.sqlite` | `picture(hash, webp)`: the pictures that are new in that release. Never changes afterwards |
 | `json/<CC>.json`, `json/<CC>-open.json` | One country as JSON (`schema`, `version`, `date`, `country`, `licence`, `attribution`, `stations`), each station with its transmitters. A release has them only inside `fmbassy-json-<version>.zip` |
 | `fmbassy-logo-originals-<version>.zip` | What the stations' servers gave, PNG and ICO as lossless WebP: the published logos can be made from it again (`tools/logos/rebuild.py`) |
 | `ATTRIBUTION.txt`, `ATTRIBUTION-open.txt` | The credits; also in `meta.attribution`, to be shown to users |
-| `index.json` | Version, and for each file above its `kind` (`world`, `world-nologo`, `world-data` for the `.gz`; the same with `open`; `pictures`, `json-archive`, `originals`), licence, size and SHA-256; the countries with their levels and numbers |
+| `index.json` | Version, and for each file above its `kind` (`world`, `world-128px`, `world-nologo`, `world-data` for the `.gz`; the same with `open`; `pictures`, `json-archive`, `originals`), licence, size and SHA-256; the countries with their levels and numbers |
 | `SHA256SUMS` | The checksum of every file of the release, for `sha256sum -c` |
 
 `tools/build.py` makes the packs, `tools/release.py` then the two archives and `SHA256SUMS`. `--country-packs` also writes `fmbassy-<CC>.sqlite`. They are for whoever needs one, and in no release.

@@ -49,9 +49,9 @@ def known(path):
     each = sorted(n for n, in con.execute("SELECT LENGTH(webp) FROM picture"))
     con.close()
     updates = {"pack": size["world"], "data": size["world-nologo"], "data_gz": size["world-data"], "pictures": len(each), "pictures_file": size["pictures"], "picture": f"{round(each[len(each) // 2] / 1000)}KB"}
-    out["open"] |= {"size": size["open"], "size_data": size["open-data"]}
+    out["open"] |= {"size": size["open"], "size_128": size["open-128px"], "size_data": size["open-data"]}
     levels = {w: sum(1 for cc in per if index["countries"][cc]["fm"]["level"] == w) for w in ("complete", "most", "major", "national", "some")}
-    return {"version": index["version"], "date": index["date"], **out, "size": size["world"], "size_data": size["world-data"], "levels": levels, "updates": updates, "fm_percent": fm_percent(),
+    return {"version": index["version"], "date": index["date"], **out, "size": size["world"], "size_128": size["world-128px"], "size_data": size["world-data"], "levels": levels, "updates": updates, "fm_percent": fm_percent(),
             "only_in_csv": sorted(c["name"] for cc, c in index["countries"].items() if cc not in per)}, index
 
 

@@ -23,7 +23,7 @@ br-3ex21,station,Cidade FM,pt,,,,,,,,,,pt,Assoc.comun.cultural e Beneficente - C
 br-3jeps,relay,ZYX634,zxx,,,,,,,,,,,Rádio Cultura de Campo Grande Ltda,,3,br-mcom,2026-12-28
 br-3nmm4,station,A Voz da Pequena Cativante,pt,,,,,,,,,,pt,Rádio Difusora Rio Brilhante Ltda Me,,2,br-mcom,2026-12-28
 br-43j3j,relay,ZYC941,zxx,,,,,,,,,,,Associacao Com.de Desenv.art.cult.e Social Miranda-acodami,,3,br-mcom,2026-12-28
-br-4gp7n,relay,ZYN619,zxx,,,,,,,,,,,Rede Ms Integracao de Rádio e Televisao Ltda,,3,br-mcom,2026-12-28
+br-4gp7n,relay,ZYN619,zxx,,br-0e16y,,,,,,,,,Rede Ms Integracao de Rádio e Televisao Ltda,,3,br-mcom,2026-12-28
 br-4jngf,relay,ZYX616,zxx,,,,,,,,,,,Empresa de Radiodifusao Pantaneira Ltda,,3,br-mcom,2026-12-28
 br-4pbry,station,Rádio Atalaia,pt,,,,,,,,,,pt,Associacao Comunitaria Atalaia da Ultima Hora,,2,br-mcom,2026-12-28
 br-4x0h4,relay,ZYX602,zxx,,,,,,,,,,,Rádio FM D. A. Ltda,,3,br-mcom,2026-12-28
@@ -52,7 +52,7 @@ br-aa48e,station,FM Cidade,pt,,,,,,,,,,pt,Associacao Comunit.de Desenv.art.e Cul
 br-ags7q,relay,ZYL725,zxx,,,,,,,,,,,Associacao Movimento Comunitario Rádio Comunitaria FM,,3,br-mcom,2026-12-28
 br-amwsy,station,Rádio FM Cidade,pt,,,,,,,,,,pt,Associacao Comunit.de Desenv.artistico e Cultural de Caracol,,2,br-mcom,2026-12-28
 br-atg9b,relay,ZYX622,zxx,,,,,,,,,,,Rádio Difusora de Ivinhema Ltda,,3,br-mcom,2026-12-28
-br-b8cad,station,Band FM,pt,,,,,,,,,,pt,Rádio FM Corumba Ltda,,2,br-mcom,2026-12-28
+br-b8cad,station,Band FM,pt,,br-3fjtg,,,,,,,,pt,Rádio FM Corumba Ltda,,2,br-mcom,2026-12-28
 br-be3ew,relay,ZYX639,zxx,,,,,,,,,,,Empresa de Radiodifusao FM Tuiuiu Ltda,,3,br-mcom,2026-12-28
 br-bfn0z,station,Nova FM,pt,,,,,,,,,,pt,Rádio Nova FM Ltda,,2,br-mcom,2026-12-28
 br-bgz77,relay,ZYN644,zxx,,,,,,,,,,,Associacao Ebenezer de Inegracao Comunitaria,,3,br-mcom,2026-12-28
@@ -88,7 +88,7 @@ br-ftwnn,relay,ZYI394,zxx,,,,,,,,,,,Rádio Difusora de Tres Lagoas Ltda,,3,br-mc
 br-fxkje,relay,ZYN646,zxx,,,,,,,,,,,Sistema de Rádio e Televisao Vale do Sucuriu Ltda,,3,br-mcom,2026-12-28
 br-fzv79,relay,ZYL681,zxx,,,,,,,,,,,Associacao Comunitaria Esperanca de Iguatemi - Acei,,3,br-mcom,2026-12-28
 br-g1nae,relay,ZYN631,zxx,,,,,,,,,,,Rádio Regional de Fatima do Sul Ltda,,3,br-mcom,2026-12-28
-br-g945a,station,Massa FM Dourados,pt,,,,,,,,,,pt,Empresa de Radiodifusao Tupinambas Ltda,,2,br-mcom,2026-12-28
+br-g945a,station,Massa FM Dourados,pt,,br-m3s85,,,,,,,,pt,Empresa de Radiodifusao Tupinambas Ltda,,2,br-mcom,2026-12-28
 br-gbpxj,station,Rádio Difusora Pantanal,pt,,,,https://difusorapantanal.com.br/,,,,,,pt,Sociedade Rádio Difusora Campo Grande Ltda Epp,,2,br-radio-browser,2026-12-28
 br-gcx00,station,Auxiliadora FM,pt,,,,,,,,,,pt,Associacao Comunitaria Nossa Senhora Auxiliadora,,2,br-mcom,2026-12-28
 br-gdp74,relay,ZYX629,zxx,,,,,,,,,,,Rádio Campo Alegre Ltda,,3,br-mcom,2026-12-28
@@ -106,14 +106,14 @@ br-hk3gb,station,Rádio FM Cidade Esperanca,pt,,,,,,,,,,pt,Associacao de Integra
 br-hmppf,relay,ZYO181,zxx,,,,,,,,,,,Sistema de Rádio e Televisao Vale do Sucuriu Ltda,,3,br-mcom,2026-12-28
 br-hyhhk,relay,ZYT626,zxx,,,,,,,,,,,Associacao Educativa Cultural e Beneficente Gideoes do Canaa,,3,br-mcom,2026-12-28
 br-j5hw1,relay,ZYC953,zxx,,,,,,,,,,,"Associacao Comunit,ecologica,educativa e Cult.de Alcinopolis",,3,br-mcom,2026-12-28
-br-jajz0,relay,ZYL708,zxx,,,,,,,,,,,Rádio FM S. L. Ltda,,3,br-mcom,2026-12-28
+br-jajz0,relay,ZYL708,zxx,,br-m3s85,,,,,,,,,Rádio FM S. L. Ltda,,3,br-mcom,2026-12-28
 br-jc026,relay,ZYX620,zxx,,,,,,,,,,,Sistema de Radiodifusao Ribas do Rio Pardo Ltda,,3,br-mcom,2026-12-28
 br-jfhy9,station,Rádio Cidade Maracaju,pt,,,,https://radiocidademaracaju.com.br/,,,,,,pt,Rádio Cidade de Maracaju Ltda,,2,br-radio-browser,2026-12-28
 br-jp1g4,station,Rádio Laguna,pt,,,,,,,,,,pt,Rede Independente de Rádio Ltda,,2,br-mcom,2026-12-28
 br-jz3k2,relay,ZYL720,zxx,,,,,,,,,,,Associacao Comunitaria Integracao FM,,3,br-mcom,2026-12-28
 br-k31xx,station,Rádio Definitiva,pt,,,,,,,,,,pt,Associacao Comunitaria Rádio Gaucha FM de Bataguassu-ms,,2,br-mcom,2026-12-28
 br-k4xmw,relay,ZYN630,zxx,,,,,,,,,,,Prisma Engenharia em Telecomunicacoes Ltda,,3,br-mcom,2026-12-28
-br-k5s5b,relay,ZYL674,zxx,,,,,,,,,,,Rádio FM Concordia Ltda,,3,br-mcom,2026-12-28
+br-k5s5b,relay,ZYL674,zxx,,br-m3s85,,,,,,,,,Rádio FM Concordia Ltda,,3,br-mcom,2026-12-28
 br-kaehe,relay,ZYL673,zxx,,,,,,,,,,,Rádio Central de Cassilandia Ltda,,3,br-mcom,2026-12-28
 br-m26f7,station,FM Educativa Ucdb,pt,,,,,,,,,,pt,Fundacao Dom Bosco,,2,br-mcom,2026-12-28
 br-m50ar,relay,ZYL698,zxx,,,,,,,,,,,Associacao de Integracao e Difusao Comunit. das Moreninhas,,3,br-mcom,2026-12-28
@@ -172,7 +172,7 @@ br-tqa82,station,FM Vitoria,pt,,,,,,,,,,pt,Associacao de Amigos e Colaboradores 
 br-tqwzz,station,Rádio Pedra Bonita,pt,,,,,,,,,,pt,Fundacao Pedra Bonita,,2,br-mcom,2026-12-28
 br-tsama,station,Rádio Pantanal FM,pt,,,,,,,,,,pt,Associacao Beneficente Renascer Aquidauanense,,2,br-mcom,2026-12-28
 br-v7xr2,relay,ZYX632,zxx,,,,,,,,,,,Rádio Nova FM Anastacio Ltda,,3,br-mcom,2026-12-28
-br-vdrnx,relay,ZYX635,zxx,,,,,,,,,,,Empresa de Radiodifusao Campograndense Ltda,,3,br-mcom,2026-12-28
+br-vdrnx,relay,ZYX635,zxx,,br-m3s85,,,,,,,,,Empresa de Radiodifusao Campograndense Ltda,,3,br-mcom,2026-12-28
 br-veb0a,relay,ZYB924,zxx,,,,,,,,,,,Rede Sul Matogrossense de Emissoras Ltda,,3,br-mcom,2026-12-28
 br-vjbkb,station,Fronteira FM,pt,,,,,,,,,,pt,Associacao Cultural Comunitaria Selviriense,,2,br-mcom,2026-12-28
 br-vykgq,relay,ZYL723,zxx,,,,,,,,,,,"Ass. de Desenvolv. Artist., Intelectual e Social de Paranaib",,3,br-mcom,2026-12-28
@@ -189,7 +189,7 @@ br-xjs0j,relay,ZYT600,zxx,,,,,,,,,,,Associação Comunitária de Desenvolvimento
 br-xkgsp,relay,ZYC962,zxx,,,,,,,,,,,Associacao Comunit.cult.e Beneficent.'bacia do Rio Paraguai',,3,br-mcom,2026-12-28
 br-xq72m,station,Rádio Comunitária FM Kadiwens,pt,,,,,,,,,,pt,Associacao Comunitaria Cult.e Beneficente'herois da Retirada,,2,br-mcom,2026-12-28
 br-xv620,station,FM Comunitária Serra da Bodoquena,pt,,,,,,,,,,pt,Acb-associacao Comunitaria de Bodoquena,,2,br-mcom,2026-12-28
-br-y3x9m,relay,ZYN625,zxx,,,,,,,,,,,Senado Federal,,3,br-mcom,2026-12-28
+br-y3x9m,relay,ZYN625,zxx,,br-x6fz9,,,,,,,,,Senado Federal,,3,br-mcom,2026-12-28
 br-y7csc,relay,ZYL726,zxx,,,,,,,,,,,Emissoras Integradas M. F. Limitada,,3,br-mcom,2026-12-28
 br-y8qv7,relay,ZYX605,zxx,,,,,,,,,,,Empresa de Radiodifusao Pantaneira Ltda,,3,br-mcom,2026-12-28
 br-yc2b0,relay,ZYI382,zxx,,,,,,,,,,,Sociedade Rádio Clube de Corumba Ltda,,3,br-mcom,2026-12-28
@@ -198,8 +198,8 @@ br-ysjy0,relay,ZYT613,zxx,,,,,,,,,,,Rádio Comunitaria Pantanal FM,,3,br-mcom,20
 br-yxg02,relay,ZYT624,zxx,,,,,,,,,,,Rádio FM D. A. Ltda,,3,br-mcom,2026-12-28
 br-z68bf,relay,ZYC958,zxx,,,,,,,,,,,Associacao Comunitaria Cativa,,3,br-mcom,2026-12-28
 br-z8em8,relay,ZYI390,zxx,,,,,,,,,,,Rádio Clube de Dourados Ltda,,3,br-mcom,2026-12-28
-br-za6ks,station,Rádio Cacique,pt,,,,,,,,,,pt,Rádio Difusora Cacique Ltda,,2,br-mcom,2026-12-28
-br-ze56g,relay,ZYX638,zxx,,,,,,,,,,,Rádio Difusora de Tres Lagoas Ltda,,3,br-mcom,2026-12-28
+br-za6ks,station,Rádio Cacique,pt,,br-m3s85,,,,,,,,pt,Rádio Difusora Cacique Ltda,,2,br-mcom,2026-12-28
+br-ze56g,relay,ZYX638,zxx,,br-8dbk7,,,,,,,,,Rádio Difusora de Tres Lagoas Ltda,,3,br-mcom,2026-12-28
 br-zgt4m,relay,ZYT611,zxx,,,,,,,,,,,Fundacao Artistica e Cultural Imaculada Conceicao,,3,br-mcom,2026-12-28
 br-zjnke,relay,ZYL678,zxx,,,,,,,,,,,Rádio Cidade de Costa Rica Ltda,,3,br-mcom,2026-12-28
 br-zshxn,station,Band FMParanhos,pt,,,,https://acritica.net/radios/band-fm-88-5/,,,,,,pt,Empresa de Radiodifusao Pantaneira Ltda,,2,br-radio-browser,2026-12-28

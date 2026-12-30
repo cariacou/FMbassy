@@ -21,11 +21,11 @@ br-7kvzb,relay,ZYC485,zxx,,,,,,,,,,,Rádio Atividade FM Ltda,,3,br-mcom,2026-12-
 br-7t6je,relay,ZYL402,zxx,,,,,,,,,,,Sociedade Sol e Vida - Lago Sul,,3,br-mcom,2026-12-28
 br-83k8y,station,Paranoá FM,pt,,,,,,,,,,pt,Associacao Comunitaria do Paranoa,,2,br-mcom,2026-12-28
 br-87eqh,relay,FM 26410,zxx,,,,,,,,,,,Fundacao Universitaria de Brasilia - Fubra,,3,br-mcom,2026-12-28
-br-93674,relay,ZYC487,zxx,,,,,,,,,,,Senado Federal,,3,br-mcom,2026-12-28
+br-93674,relay,ZYC487,zxx,,br-x6fz9,,,,,,,,,Senado Federal,,3,br-mcom,2026-12-28
 br-a8brs,relay,ZYV783,zxx,,,,,,,,,,,Empresa Brasil de Comunicacao S.a. - Ebc,,3,br-mcom,2026-12-28
 br-ad1p2,relay,ZYC497,zxx,,,,,,,,,,,Fundacao Sao Jose Operario,,3,br-mcom,2026-12-28
 br-agtne,relay,ZYV782,zxx,,,,,,,,,,,Rádio Brasilia Ltda,,3,br-mcom,2026-12-28
-br-bvm35,station,Band News FM,pt,,,,,,,,,,pt,Asa Branca Radiodifusao S.a,,2,br-mcom,2026-12-28
+br-bvm35,station,Band News FM,pt,,br-9z9rf,,,,,,,,pt,Asa Branca Radiodifusao S.a,,2,br-mcom,2026-12-28
 br-bw58c,relay,ZYS904,zxx,,,,,,,,,,,Associacao Comunitaria Agrovila Sao Sebastiao - Acas,,3,br-mcom,2026-12-28
 br-bwh3b,station,Voz do Povo FM,pt,,,,,,,,,,pt,Associacao Comunitaria Radiodifusora Voz do Povo FM,,2,br-mcom,2026-12-28
 br-cb6n8,station,Rádio Clube FM Ceilandia,pt,,,,,,,,,,pt,Associacao Comunitaria Rádio Clube de Ceilandia,,2,br-mcom,2026-12-28
@@ -42,7 +42,7 @@ br-hammx,station,Rádio Cidade de Brasilia,pt,,,,,,,,,,pt,Rádio Antena Nove Ltd
 br-j4gmp,station,Rádio Verde Oliva,pt,,,,https://www.eb.mil.br/web/central-de-conteudos/radio-verde-oliva,,,,,,pt,Fundacao Cultural Exercito Brasileiro,,2,br-radio-browser,2026-12-28
 br-j6yfc,relay,ZYS896,zxx,,,,,,,,,,,Associacao Comunitaria Rancho Uirapuru,,3,br-mcom,2026-12-28
 br-jn9qg,station,Rádio Metropoles FM,pt,,,,,,,,,,pt,Brasilia Comunicacao Ltda,,2,br-mcom,2026-12-28
-br-m1bs1,relay,ZYH713,zxx,,,,,,,,,,,Senado Federal,,3,br-mcom,2026-12-28
+br-m1bs1,relay,ZYH713,zxx,,br-x6fz9,,,,,,,,,Senado Federal,,3,br-mcom,2026-12-28
 br-m4zm0,relay,ZYC489,zxx,,,,,,,,,,,Associacao Comunitaria Pro Vida de Sobradinho,,3,br-mcom,2026-12-28
 br-mgyfk,relay,ZYS889,zxx,,,,,,,,,,,Asssociacao de Rad. Comunitaria de Santa Maria- Samaria FM,,3,br-mcom,2026-12-28
 br-mh62a,relay,ZYV786,zxx,,,,,,,,,,,Rádio e Televisao Capital Ltda,,3,br-mcom,2026-12-28
@@ -51,9 +51,9 @@ br-q9qe1,relay,ZYL401,zxx,,,,,,,,,,,Fundacao Calmerinda Lanzillotti,,3,br-mcom,2
 br-qb0mb,station,Recanto FM,pt,,,,,,,,,,pt,Associacao de Moradores do Recanto das Emas - Aremas,,2,br-mcom,2026-12-28
 br-qv46c,station,Rádio Justiça,pt,,,,https://www.radiojustica.jus.br/,,,,,,pt,Supremo Tribunal Federal,,2,br-radio-browser,2026-12-28
 br-r9vq0,relay,ZYS885,zxx,,,,,,,,,,,Associacao de Radiofusao Comunitaria Thesaleia,,3,br-mcom,2026-12-28
-br-s9ptp,relay,ZYC484,zxx,,,,,,,,,,,Sa Correio Braziliense,,3,br-mcom,2026-12-28
+br-s9ptp,relay,ZYC484,zxx,,br-vhh7k,,,,,,,,,Sa Correio Braziliense,,3,br-mcom,2026-12-28
 br-samff,station,Rádio Península FM,pt,,,,,,,,,,pt,Associação Rádio Comunitária Península Norte,,2,br-mcom,2026-12-28
-br-sg8sq,relay,ZYC486,zxx,,,,,,,,,,,Sigma Radiodifusao Ltda,,3,br-mcom,2026-12-28
+br-sg8sq,relay,ZYC486,zxx,,br-8dbk7,,,,,,,,,Sigma Radiodifusao Ltda,,3,br-mcom,2026-12-28
 br-sse94,station,Sec-df,pt,,,,,,,,,,pt,Secretaria de Estado de Cultura do Distrito Federal,,2,br-mcom,2026-12-28
 br-ta4qz,station,Rádio Guará FM,pt,,,,,,,,,,pt,Acpvdfe -associacao Cultural Projecao e Vida Df e Entorno,,2,br-mcom,2026-12-28
 br-te5y4,station,Livre FM,pt,,,,,,,,,,pt,Associacao Cultural de Difusao Comunitaria Livre FM,,2,br-mcom,2026-12-28

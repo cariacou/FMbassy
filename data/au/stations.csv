@@ -1,5 +1,5 @@
 id,kind,name,lang,name_latin,network,regional,website,wikidata,since,until,replaced_by,genre,languages,owner,area,conf,src,seen
-au-01gb2,relay,ABC Local Radio 5ABCRR,en,,,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
+au-01gb2,relay,ABC Local Radio 5ABCRR,en,,au-3pwnp,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
 au-02prf,station,2YOU FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-05zsc,station,4KZ,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-07rck,relay,HPON 1171022,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
@@ -36,7 +36,7 @@ au-1t1wq,station,KIIS Perth,en,,,,,,,,,,,,,3,au-radiodnsradioapiio-radiodns,2026
 au-1tf8x,station,Binjang 91.5,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-1twde,station,2PK,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-1vghm,station,ABC Northern Tasmania,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
-au-1x500,station,ABC Central Wheatbelt,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
+au-1x500,station,ABC Central Wheatbelt,en,,au-3pwnp,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
 au-1yw33,station,4OUR FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-20yf5,station,4EL,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-22sa2,station,6TAB,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
@@ -79,7 +79,7 @@ au-39z7g,station,3MGB,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-3c3d0,station,Flow FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-3caz1,station,2COW,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-3cq6e,station,Kool FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
-au-3d1b9,station,ABC Western Qld,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
+au-3d1b9,station,ABC Western Qld,en,,au-3pwnp,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
 au-3ehps,station,Mix 94.5,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-3es26,relay,HPON 1153487,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-3ethr,station,hit106.9 Newcastle,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
@@ -135,7 +135,7 @@ au-5hp4q,station,93.1 Bundaberg,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-5kc4q,station,Nova 100,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-5kecg,station,Heritage FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-5p9a2,station,2NBC Radio,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
-au-5qdc4,station,ABC South Coast,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
+au-5qdc4,station,ABC South Coast,en,,au-3pwnp,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
 au-5qhn3,relay,HPON 1155136,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-5ramc,station,4GC,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-5tapw,station,VL2NI,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
@@ -151,7 +151,7 @@ au-63dpc,station,Triple M,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-66me0,station,2BY,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-66ns7,station,Nambucca 2NVR,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-67451,station,Mixx FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
-au-67n5c,station,ABC Carnarvon,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
+au-67n5c,station,ABC Carnarvon,en,,au-3pwnp,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
 au-6929w,station,4AA,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-6991x,station,Smart FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-69n8b,station,5UMA,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
@@ -172,7 +172,7 @@ au-6s3z6,station,CoastFM963,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-6swqd,station,Magic 1278,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-6wh8s,station,Power FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-6y252,station,3CR,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
-au-6ytbk,station,ABC Radio Melbourne,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
+au-6ytbk,station,ABC Radio Melbourne,en,,au-3pwnp,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
 au-6z2b6,station,SEN Track,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-6zh84,station,CAAMA,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-70w1m,station,Smooth Relax,en,,,,,,,,,,,,,3,au-radiodnsradioapiio-radiodns,2026-12-29
@@ -201,7 +201,7 @@ au-7nft6,station,RSN,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-7s6xp,station,FM107.5,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-7sfr7,station,2LIV,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-7t83p,station,ABC Midwest & Wheatbelt,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
-au-7w5bn,relay,ABC Local Radio 2ABCRR,en,,,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
+au-7w5bn,relay,ABC Local Radio 2ABCRR,en,,au-3pwnp,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
 au-7xq65,station,Valley FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-7xzar,station,1206 2CC,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-7yyz4,station,Sun FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
@@ -258,7 +258,7 @@ au-9k7y2,station,1WAY FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-9nc27,station,Red FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-9pkec,station,RPH Print Radio,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-9pr3z,relay,HPON 1170836,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
-au-9pwwy,station,ABC Mildura Swan Hill,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
+au-9pwwy,station,ABC Mildura Swan Hill,en,,au-3pwnp,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
 au-9s7g3,station,Nova 106.9,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-9tmm9,station,iHeartCountry,en,,,,,,,,,,,,,3,au-radiodnsradioapiio-radiodns,2026-12-29
 au-9x83k,station,ABC Goldfields,en,,,,,,,2026-12-28,au-k309n,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
@@ -342,7 +342,7 @@ au-csh3p,station,6KA,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-ct6km,station,Darwin FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-cvf50,station,6PH,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-cwr1f,station,3RPP,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
-au-cwscm,relay,ABC Local Radio 8ABCRR,en,,,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
+au-cwscm,relay,ABC Local Radio 8ABCRR,en,,au-3pwnp,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
 au-czjyz,station,4K1G,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-czqn8,relay,HPON 1154766,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-d0nqm,station,2BH,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
@@ -367,7 +367,7 @@ au-dpnrd,relay,HPON 1153484,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-dqjd5,station,Hit 104.7,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-drqak,station,Real FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-dsmx6,station,Gem FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
-au-dvdhd,relay,ABC Local Radio 6ABCRR,en,,,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
+au-dvdhd,relay,ABC Local Radio 6ABCRR,en,,au-3pwnp,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
 au-dzqx9,station,2EC,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-e0nm6,station,Phoenix FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-e34je,relay,HPON 1170761,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
@@ -376,7 +376,7 @@ au-e6dws,station,91.7 THE WAVE FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-e7s9q,station,hit100.3 Mackay,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-e7vas,station,2BXS,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-e90aw,station,Nova Nation,en,,,,,,,,,,,,,3,au-radiodnsradioapiio-radiodns,2026-12-29
-au-ea6zd,station,ABC Local Radio Great Southern,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
+au-ea6zd,station,ABC Local Radio Great Southern,en,,au-3pwnp,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
 au-edsy7,station,C91.3,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-ef73f,station,2 Oceans FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-efmx3,station,North West FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
@@ -414,7 +414,7 @@ au-g3ndx,station,Noongar Radio 100.9FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-g4qrs,station,ABC Southern Queensland,en,,,,,,,2026-12-28,au-gq215,,,,,2,au-wikipedia,2026-12-28
 au-g5pvk,station,Power FM 103.1,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-g6dk1,station,2NUR FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
-au-g7csw,station,ABC Radio Sydney,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
+au-g7csw,station,ABC Radio Sydney,en,,au-3pwnp,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
 au-g841f,station,ABC NewsRadio,en,,,,https://www.abc.net.au/listen/newsradio,,,,,news,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
 au-g8n55,station,ABC Country,en,,,,,,,,,,,,,3,au-radiodnsradioapiio-radiodns,2026-12-29
 au-gbm7r,station,Radio Fremantle,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
@@ -454,7 +454,7 @@ au-hs3hm,station,4LG,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-hswqx,relay,HPON 1170207,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-hsxfd,station,First Nations Radio,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-hvdcv,relay,HPON 1171026,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
-au-hxxp2,station,ABC West Qld,en,,,,,,,,,,en,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
+au-hxxp2,station,ABC West Qld,en,,au-3pwnp,,,,,,,,en,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
 au-hyge7,relay,HPON 1171019,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-hysjq,station,2CUZ,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-j0hch,station,Star FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
@@ -470,7 +470,7 @@ au-j9vep,station,Rebel FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-jb4z1,station,KIIS 97.3,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-jbj4e,station,3MCR,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-jcpzx,station,Eagle FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
-au-jhcp5,station,ABC Radio Dalwallinu,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
+au-jhcp5,station,ABC Radio Dalwallinu,en,,au-3pwnp,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
 au-jhvhg,station,3RRR,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-jjnh9,station,Highland FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-jjp6k,station,ABC Sunshine Coast,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
@@ -520,7 +520,7 @@ au-m14hm,station,Sky Sports Radio,en,,,,,,,2026-12-29,au-v7nc1,,,,,2,au-wikipedi
 au-m1e7f,station,PBS 106.7FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-m2fve,station,2LM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-m3gb4,station,Triple M Mackay & The Whitsundays,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
-au-m67az,station,ABC South Qld,en,,,,,,,,,,en,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
+au-m67az,station,ABC South Qld,en,,au-3pwnp,,,,,,,,en,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
 au-m6pnc,station,Happy FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-m7bks,station,Rhema FM Wide Bay,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-m7k7e,relay,HPON 1152332,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
@@ -592,7 +592,7 @@ au-pj7fp,relay,HPON 1152322,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-pkhtt,relay,HPON 1170242,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-pmr00,station,Triple M Mid North Coast,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-pncbc,station,2EAR,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
-au-pp695,relay,ABC Local Radio 7ABCRR,en,,,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
+au-pp695,relay,ABC Local Radio 7ABCRR,en,,au-3pwnp,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
 au-pqpvk,relay,HPON 1170206,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-pqsd3,station,6DB,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-prx8n,station,The Spirit Network,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
@@ -809,7 +809,7 @@ au-y6a39,station,2AD,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-y70ac,station,Goldfields FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-y8cgt,station,4RPH,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-y94sw,station,8EAR,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
-au-yc9e7,relay,ABC Local Radio 4ABCRR,en,,,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
+au-yc9e7,relay,ABC Local Radio 4ABCRR,en,,au-3pwnp,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
 au-ycve1,station,Hit105.5 Coffs Coast,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-ydqqp,station,SBS South Asian,en,,,,,,,,,,,,,3,au-radiodnsradioapiio-radiodns,2026-12-29
 au-yejst,station,4BH,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
@@ -817,7 +817,7 @@ au-yfpvt,station,3GPH,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-yjabc,station,Juice107.3,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-ymbrm,station,2GCR,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-ymksw,relay,HPON 1152324,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
-au-ymzdh,station,ABC Central West,en,,,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
+au-ymzdh,station,ABC Central West,en,,au-3pwnp,,,,,,,,,Australian Broadcasting Corporation,,2,au-wikipedia,2026-12-28
 au-yn5yn,station,SAFM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-ynq0z,station,4SB,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-ynxmj,relay,HPON 11332365,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
@@ -845,7 +845,7 @@ au-zdzcf,station,8GO,zxx,,,,,,,,,,,,,3,au-acma,2026-12-28
 au-zf573,station,BLU FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-zfnb0,station,Star 106.3,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-zfr9a,station,Keppel FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
-au-zg2zm,relay,ABC Local Radio 3ABCRR,en,,,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
+au-zg2zm,relay,ABC Local Radio 3ABCRR,en,,au-3pwnp,,,,,,,,en,Australian Broadcasting Corporation,,3,au-acma,2026-12-28
 au-zq6n3,station,Power FM,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-ztfdj,station,Smooth FM 95.3,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28
 au-zv0yk,station,4US,en,,,,,,,,,,,,,2,au-wikipedia,2026-12-28

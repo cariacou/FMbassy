@@ -40,6 +40,7 @@ How complete each country is: docs/COVERAGE.md.
 |---|--:|---|
 | `fmbassy-open.sqlite` | {mb('fmbassy-open.sqlite')} | **Commercial use, with the credits.** Only sources under open licences: {o[0]:,} stations and relays, {o[2]:,} with a logo |
 | `fmbassy-world.sqlite` | {mb('fmbassy-world.sqlite')} | Everything. Not for commercial use as it is: `source.use` says what each source allows |
+| `fmbassy-open-128px.sqlite`, `fmbassy-world-128px.sqlite` | {mb('fmbassy-open-128px.sqlite')}, {mb('fmbassy-world-128px.sqlite')} | The same with small logos, at most 128px instead of 512px |
 | `fmbassy-open-nologo.sqlite`, `fmbassy-world-nologo.sqlite` | {mb('fmbassy-open-nologo.sqlite')}, {mb('fmbassy-world-nologo.sqlite')} | The same without the pictures; as `.gz` {mb('fmbassy-open-nologo.sqlite.gz')} and {mb('fmbassy-world-nologo.sqlite.gz')} |
 | `logos-{v}.sqlite` | {mb(f'logos-{v}.sqlite')} | {f'The pictures new since {previous}, by their hash; the others are in the files of the releases before (`index.json` has their addresses)' if earlier else 'The pictures alone, by their hash'} |
 | `fmbassy-json-{v}.zip` | {mb(f'fmbassy-json-{v}.zip')} | One JSON file per country, full and open |

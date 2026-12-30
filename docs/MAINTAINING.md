@@ -25,7 +25,7 @@ Every importer writes through `stationdb.save` (tools/stationdb.py); `common.Tab
    (it writes `docs/BLOCKED.md`). Importers refuse such a source, the next import drops its rows, and the check fails on it. Look there
    first when you find a new source. Never add rows copied from a blocked source, not even marked as such.
 
-**Names, closures and doubles a person looked up** are in `data/_tables/name_decisions.csv`, one line each with the page that proves it: `name`, `noname`, `close`, `merge`, `move`. After every import
+**Names, closures and doubles a person looked up** are in `data/_tables/name_decisions.csv`, one line each with the page that proves it: `name`, `noname`, `close`, `merge`, `move`, `network`. After every import
 `python tools/importers/station_names.py [cc ...]` lays them over the country again (the `run` column of `refresh.csv` does it). A name goes into `names.csv` as the brand, source `station-names`; the
 regulator's stays in `stations.csv`. A test fails when an import has undone a line. A wrong name you find: add a line, never edit `names.csv` by hand.
 

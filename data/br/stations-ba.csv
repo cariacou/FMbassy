@@ -4,7 +4,7 @@ br-02yem,station,Rádio Cidade Sol,pt,,,,,,,,,,pt,Rádio Cidade Sol Ltda,,2,br-m
 br-03nt7,relay,ZYS623,zxx,,,,,,,,,,,Rádio Comunitaria Zabele FM,,3,br-mcom,2026-12-28
 br-03twk,relay,ZYS515,zxx,,,,,,,,,,,Associacao dos Moradores de Lajedo do Tabocal,,3,br-mcom,2026-12-28
 br-04cdv,relay,ZYS684,zxx,,,,,,,,,,,Grupo Broto Dagua,,3,br-mcom,2026-12-28
-br-04wcb,station,Band FM,pt,,,,,,,,,,pt,Rádio Regiao Industrial Ltda,,2,br-wikipedia,2026-12-28
+br-04wcb,station,Band FM,pt,,br-3fjtg,,,,,,,,pt,Rádio Regiao Industrial Ltda,,2,br-wikipedia,2026-12-28
 br-059a4,relay,ZYS569,zxx,,,,,,,,,,,Rádio Boa FM Ltda,,3,br-mcom,2026-12-28
 br-06j6p,relay,ZYM167,zxx,,,,,,,,,,,Associacao Comunitaria Cultural e Educacional de Bom Jesus da Serra,,3,br-mcom,2026-12-28
 br-08n9h,relay,ZYS636,zxx,,,,,,,,,,,Associacao Beneficente Aquimino Machado,,3,br-mcom,2026-12-28
@@ -77,7 +77,7 @@ br-2szet,relay,ZYS658,zxx,,,,,,,,,,,Associacao de Difusao Comunitaria de Baianop
 br-2w15c,station,Rádio Amargosa FM,pt,,,,,,,,,,pt,Associacao Comunitaria Amargosa,,2,br-mcom,2026-12-28
 br-2zfnj,station,Barra FM,pt,,,,,,,,,,pt,Associacao Cultural Amigos da Peninsula,,2,br-mcom,2026-12-28
 br-30s3z,station,Baiana FM,pt,,,,,,,,,,pt,Rádio Acao Candeias FM Ltda,,2,br-wikipedia,2026-12-28
-br-31cp7,station,Band FM Feira de Santana,pt,,,,,,,,,,pt,A L Comunicacao Ltda,,2,br-wikipedia,2026-12-28
+br-31cp7,station,Band FM Feira de Santana,pt,,br-3fjtg,,,,,,,,pt,A L Comunicacao Ltda,,2,br-wikipedia,2026-12-28
 br-3687h,station,Princesa FM Stereo,pt,,,,,,,,,,pt,Rádio M F Ltda,,2,br-mcom,2026-12-28
 br-36hqw,station,Tudo FM 103,pt,,,,,,,,,,pt,Rádio FM Patrocinio Ltda,,2,br-mcom,2026-12-28
 br-38j2w,relay,ZYV638,zxx,,,,,,,,,,,Associação Comunitária dos Amantes de Rádio de Urandi - Acaru,,3,br-mcom,2026-12-28
@@ -108,7 +108,7 @@ br-4a6xe,station,Rádio Estacao FM,pt,,,,,,,,,,pt,Rádio Estacao FM Ltda,,2,br-m
 br-4dj32,station,Rádio Comunitária de Saúde 104,pt,,,,,,,,,,pt,Associacao Comunitaria de Saude,,2,br-mcom,2026-12-28
 br-4dkxn,station,Rádio Chapada FM,pt,,,,,,,,,,pt,Rádio Seabra FM Ltda,,2,br-mcom,2026-12-28
 br-4e3zp,relay,ZYS535,zxx,,,,,,,,,,,Associacao Comunitaria Sao Francisco,,3,br-mcom,2026-12-28
-br-4egvj,relay,ZYV663,zxx,,,,,,,,,,,Fund Cultural de Radiodifusao Jose Jeremias de Oliveira,,3,br-mcom,2026-12-28
+br-4egvj,relay,ZYV663,zxx,,br-0e16y,,,,,,,,,Fund Cultural de Radiodifusao Jose Jeremias de Oliveira,,3,br-mcom,2026-12-28
 br-4fatw,relay,ZYS692,zxx,,,,,,,,,,,Assoc.cultural Artistica de Radiodifusao Comunitaria Candeal,,3,br-mcom,2026-12-28
 br-4g240,relay,ZYC381,zxx,,,,,,,,,,,Aciec-associacao Comunit.ibicuiense Padre Eugenio Cizmasia,,3,br-mcom,2026-12-28
 br-4ht2f,relay,ZYV615,zxx,,,,,,,,,,,Rádio Gaivota FM de Barra do Mendes Ltda,,3,br-mcom,2026-12-28
@@ -197,7 +197,7 @@ br-8nhry,relay,ZYS491,zxx,,,,,,,,,,,Rádio Comunitaria Wagner FM,,3,br-mcom,2026
 br-8r5jg,relay,ZYS722,zxx,,,,,,,,,,,Associação Cultural Comunitária Rômulo Almeida,,3,br-mcom,2026-12-28
 br-8vwke,station,Rádio Brilhante FM,pt,,,,,,,,,,pt,Rádio Oceanica FM Ltda,,2,br-mcom,2026-12-28
 br-9080w,relay,ZYS536,zxx,,,,,,,,,,,Fundacao R S Silva,,3,br-mcom,2026-12-28
-br-92svp,relay,ZYC307,zxx,,,,,,,,,,,Rádio Feira de Santana FM Ltda,,3,br-mcom,2026-12-28
+br-92svp,relay,ZYC307,zxx,,br-8dbk7,,,,,,,,,Rádio Feira de Santana FM Ltda,,3,br-mcom,2026-12-28
 br-9655a,station,Barra FM,pt,,,,,,,,,,pt,Associacao Comunitaria Recreativa e Cultural de Barra da Estiva - Acrcbe,,2,br-mcom,2026-12-28
 br-99wf6,station,Conde FM,pt,,,,,,,,,,pt,Associacao de Difusao Comunitaria Conde FM,,2,br-mcom,2026-12-28
 br-9a6re,station,São Domingos FM,pt,,,,,,,,,,pt,Associacao Comunitaria de Comunicacao Sao Domingos,,2,br-mcom,2026-12-28
@@ -216,7 +216,7 @@ br-a21nc,station,Rádio Comunitaria FM Terra do Sol,pt,,,,,,,,,,pt,Associacao Be
 br-a22v5,station,Itiriçu FM,pt,,,,,,,,,,pt,Associacao Beneficente de Itirucu,,2,br-mcom,2026-12-28
 br-a29rb,station,Rádio Tropical de Ipiau,pt,,,,,,,,,,pt,Rádio Rural de Ipiau Ltda,,2,br-mcom,2026-12-28
 br-a5hft,relay,ZYV563,zxx,,,,,,,,,,,Fundacao Antena Azul,,3,br-mcom,2026-12-28
-br-a5mwy,relay,ZYV587,zxx,,,,,,,,,,,Rádio Barreiras Ltda,,3,br-mcom,2026-12-28
+br-a5mwy,relay,ZYV587,zxx,,br-8dbk7,,,,,,,,,Rádio Barreiras Ltda,,3,br-mcom,2026-12-28
 br-a715b,relay,ZYV568,zxx,,,,,,,,,,,Rádio Carioca Ltda,,3,br-mcom,2026-12-28
 br-a7eqe,relay,ZYS555,zxx,,,,,,,,,,,Associacao Beneficente e Cultural Padre Bernardo,,3,br-mcom,2026-12-28
 br-a7n90,station,Várzea do Curral FM,pt,,,,,,,,,,pt,Associacao de Difusao Comunitaria de Varzea do Curral,,2,br-mcom,2026-12-28
@@ -235,7 +235,7 @@ br-ar8ft,station,Rádio Star FM,pt,,,,,,,,,,pt,Associacao Comunitaria do Periper
 br-ase7v,relay,ZYV589,zxx,,,,,,,,,,,Rádio Tribuna do Vale do Sao Francisco Ltda,,3,br-mcom,2026-12-28
 br-av620,station,Voz do Sertão,pt,,,,,,,,,,pt,Associação Comunitária Novo Amanhecer,,2,br-mcom,2026-12-28
 br-avx68,relay,ZYS695,zxx,,,,,,,,,,,Associacao Proeves Promocoes em Eventos Sociais,,3,br-mcom,2026-12-28
-br-awpa5,station,Antena 1,pt,,,,,,,,,,pt,Rádio Mar FM Ltda,,2,br-wikipedia,2026-12-28
+br-awpa5,station,Antena 1,pt,,br-w2xqs,,,,,,,,pt,Rádio Mar FM Ltda,,2,br-wikipedia,2026-12-28
 br-b0921,relay,ZYS646,zxx,,,,,,,,,,,Assoc Comun Betel de Acao Social e Radiodifusao,,3,br-mcom,2026-12-28
 br-b1rbz,station,Mortugaba FM,pt,,,,,,,,,,pt,Associacao Comunitaria da Mortugaba,,2,br-mcom,2026-12-28
 br-b3615,station,Rádio Nova Cidade FM,pt,,,,,,,,,,pt,Sistema Mineiro de Radiodifusao Ltda,,2,br-mcom,2026-12-28
@@ -251,7 +251,7 @@ br-bqkxr,station,Bem Bom FM,pt,,,,,,,,,,pt,Associação Comunitária e Cultural 
 br-bvsn9,relay,ZYV582,zxx,,,,,,,,,,,Rádio Vale do Rio Grande Ltda,,3,br-mcom,2026-12-28
 br-bvz58,relay,ZYS644,zxx,,,,,,,,,,,Associacao Comunitaria Cultural Vale do Rio do Pires,,3,br-mcom,2026-12-28
 br-bz2ks,station,Lapa FM,pt,,,,,,,,,,pt,Associacao Comunitaria Lapa - Acla,,2,br-mcom,2026-12-28
-br-c28k6,station,CBN,pt,,,,,,,,,,pt,Rádio Cultura da Bahia S A,,2,br-wikipedia,2026-12-28
+br-c28k6,station,CBN,pt,,br-njsfq,,,,,,,,pt,Rádio Cultura da Bahia S A,,2,br-wikipedia,2026-12-28
 br-c2czg,station,Rádio Comunitária Eldorado FM,pt,,,,,,,,,,pt,"Associacao Comun.eldorado P/o Des.soc,cult.e Artist.de C.alv",,2,br-mcom,2026-12-28
 br-c50ad,station,Rádio Povo de Jequie,pt,,,,,,,,,,pt,Rádio AM de Jequie Ltda,,2,br-mcom,2026-12-28
 br-c8apa,station,Rádio Comunitaria Novo Amanhecer,pt,,,,,,,,,,pt,Associacao Comunitaria Novo Amanhecer - A.c.n.a,,2,br-mcom,2026-12-28
@@ -504,7 +504,7 @@ br-rs7wt,station,Rádio Comunitária Amarantes,pt,,,,,,,,,,pt,Associação de Pr
 br-rw683,relay,ZYS577,zxx,,,,,,,,,,,Associacao Comunitaria Iguaiense Novo Milenio,,3,br-mcom,2026-12-28
 br-rwh6p,station,Rádio Melodia FM,pt,,,,,,,,,,pt,Ass.com Sinai de Rad.para O Desenv. Cultural e Artistico,,2,br-mcom,2026-12-28
 br-ry3hn,station,Rádio Difusao Sertaneja de Brumado,pt,,,,,,,,,,pt,Brumado Radiodifusao Sertaneja Ltda,,2,br-mcom,2026-12-28
-br-rybkw,station,Jovem Pan,pt,,,,,,,,,,pt,Rádio Panorama FM de Cruz da Almas Ltda,,2,br-mcom,2026-12-28
+br-rybkw,station,Jovem Pan,pt,,br-8dbk7,,,,,,,,pt,Rádio Panorama FM de Cruz da Almas Ltda,,2,br-mcom,2026-12-28
 br-s15bw,station,Rádio Chapada,pt,,,,,,,,,,pt,Chapada Radiodifusao Ltda,,2,br-mcom,2026-12-28
 br-s1b6b,station,Dalva FM,pt,,,,,,,,,,pt,Associacao de Comunicacao Estrela Dalva,,2,br-mcom,2026-12-28
 br-s1yn0,station,Rádio Comunitária São Francisco FM,pt,,,,,,,,,,pt,Associacao de Comunicacao Comunitaria de Sobradinho,,2,br-mcom,2026-12-28
@@ -524,7 +524,7 @@ br-sjqym,station,Rádio FM Comunitária de Jitaúna,pt,,,,,,,,,,pt,Ass.com.de Ji
 br-sjyf2,station,Comunitária FM Itacaré,pt,,,,,,,,,,pt,Apai-associacao de Protecao Ao Adolescente de Itacare,,2,br-mcom,2026-12-28
 br-sntj1,station,FM Sertaneja,pt,,,,,,,,,,pt,FM Sertaneja de Abare Ltda,,2,br-mcom,2026-12-28
 br-sq69j,station,Rádio Vila Feliz FM,pt,,,,,,,,,,pt,Associacao Comunitaria de Comunicacao do Bairro Vila Feliz Ascfeliz,,2,br-mcom,2026-12-28
-br-srnkd,station,Jovem Pan FM,pt,,,,,,,,,,pt,Rádio 91 FM Ltda,,2,br-wikipedia,2026-12-28
+br-srnkd,station,Jovem Pan FM,pt,,br-8dbk7,,,,,,,,pt,Rádio 91 FM Ltda,,2,br-wikipedia,2026-12-28
 br-srz20,relay,ZYV570,zxx,,,,,,,,,,,Rádio 88 FM Ltda,,3,br-mcom,2026-12-28
 br-sstm4,relay,ZYS668,zxx,,,,,,,,,,,Assoc.com.nova Dimensao de Radiodifusao,,3,br-mcom,2026-12-28
 br-swnp0,relay,ZYS522,zxx,,,,,,,,,,,Associacao da Rádio Comunitaria Liberdade FM,,3,br-mcom,2026-12-28

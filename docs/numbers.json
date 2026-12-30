@@ -1,10 +1,10 @@
 {
- "version": "2026.12.4",
+ "version": "2026.12.5",
  "date": "2026-12-30",
- "stations": 53246,
+ "stations": 53305,
  "countries": 150,
- "logos": 14295,
- "websites": 16936,
+ "logos": 16421,
+ "websites": 16990,
  "fm": 102193,
  "am": 7373,
  "dab": 4361,
@@ -12,7 +12,7 @@
  "open": {
   "stations": 39866,
   "countries": 25,
-  "logos": 10287,
+  "logos": 10168,
   "websites": 196,
   "fm": 56590,
   "am": 5769,
@@ -30,10 +30,12 @@
    "Spain",
    "France"
   ],
-  "size": "153.2MB",
+  "size": "152.9MB",
+  "size_128": "63.6MB",
   "size_data": "5.7MB"
  },
- "size": "208.3MB",
+ "size": "208.9MB",
+ "size_128": "93.4MB",
  "size_data": "9.6MB",
  "levels": {
   "complete": 35,
@@ -43,11 +45,11 @@
   "some": 60
  },
  "updates": {
-  "pack": "208.3MB",
+  "pack": "208.9MB",
   "data": "33.9MB",
   "data_gz": "9.6MB",
-  "pictures": 1698,
-  "pictures_file": "26.4MB",
+  "pictures": 47,
+  "pictures_file": "0.7MB",
   "picture": "11KB"
  },
  "fm_percent": {

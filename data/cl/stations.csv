@@ -1,6 +1,6 @@
 id,kind,name,lang,name_latin,network,regional,website,wikidata,since,until,replaced_by,genre,languages,owner,area,conf,src,seen
 cl-009nn,station,Nuestra Señora de Fatima,es,,,,,,,,,,,Parroquia Nuestra Señora de Fatima,,3,cl-subtel,2026-12-28
-cl-00h48,relay,XQC-289,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-00h48,relay,XQC-289,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-00hcc,relay,XQD-833,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-01245,relay,XQA-779,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-01h56,relay,XQC-577,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
@@ -114,6 +114,7 @@ cl-1v9ve,relay,XQC-508,zxx,,,,,,,,,,,Comunicaciones y Publicidad Radial Ltda,,3,
 cl-1w6s4,relay,XQI-070,zxx,,,,,,,,,,,Fundacion Crear,,3,cl-subtel,2026-12-28
 cl-1wqxp,relay,XQB-387,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-1wxmw,station,Don Matias,es,,,,,,,,,,,Empresa de Comunicaciones la Otra Verdad del Bio Bio S.A. Hoy Empresa de Comunicaciones la Otra Verdad del Bio Bio Ltda,,3,cl-subtel,2026-12-28
+cl-1xrkr,network,Radio Bío-Bío,es,,,,https://www.biobio.cl/,,,,,,,,,3,station-names,2026-12-30
 cl-1yj05,relay,XQK-290,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-1ym8f,relay,XQC-670,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-1zfdr,station,Proclamacion,es,,,,,,,,,,,Kerigma Sociedad de Responsabilidad Ltda,,3,cl-subtel,2026-12-28
@@ -246,7 +247,7 @@ cl-3rzy6,station,Rio Baker,es,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-3svjz,relay,XQD-565,zxx,,,,,,,,,,,Corporacion de Radio Valparaiso Ltda,,3,cl-subtel,2026-12-28
 cl-3sx3f,station,Montecarlo,es,,,,,,,,,,,Soc. Radiodifusora Montecarlo Ltda. Hoy Soc. Radiodifusora Montecarlo SPA,,3,cl-subtel,2026-12-28
 cl-3t124,station,La Ciudad,es,,,,,,,,,,,Soc. Radiodifusora Alborada Ltda,,3,cl-subtel,2026-12-28
-cl-3t7nk,relay,XQC-598,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-3t7nk,relay,XQC-598,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-3trxg,station,Autentica,es,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-3ttg8,relay,XQC-749,zxx,,,,,,,,,,,Jose Tomas Comunicaciones SPA,,3,cl-subtel,2026-12-28
 cl-3v15a,relay,XQC-677,zxx,,,,,,,,,,,Pentagono Arquitectura y Construccion Ltda,,3,cl-subtel,2026-12-28
@@ -515,7 +516,7 @@ cl-7ptwq,relay,XQA-619,zxx,,,,,,,,,,,Soc. Nacional de Comunicacion y Difusion Es
 cl-7qf9j,relay,XQD-843,zxx,,,,,,,,,,,Soc. Radiodifusora Morales y Devaud Ltda,,3,cl-subtel,2026-12-28
 cl-7qrj4,relay,XQL-092,zxx,,,,,,,,,,,Distrito Nueva Imperial de la Mision Sur Austral de la Iglesia Adventista del Septimo Dia,,3,cl-subtel,2026-12-28
 cl-7qvjj,relay,XQD-704,zxx,,,,,,,,,,,Fundacion Armonia,,3,cl-subtel,2026-12-28
-cl-7qwv0,relay,XQB-162,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-7qwv0,relay,XQB-162,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-7rg0x,relay,XQD-507,zxx,,,,,,,,,,,Sociedad Agüero y Agüero Ltda,,3,cl-subtel,2026-12-28
 cl-7rge0,station,Zumbale,es,,,,,,,,,,,Broadcasting y Telecomunicaciones Ltda,,3,cl-subtel,2026-12-28
 cl-7rx1b,relay,XQA-552,zxx,,,,,,,,,,,Soc. Radiodifusora Montecarlo Ltda. Hoy Soc. Radiodifusora Montecarlo SPA,,3,cl-subtel,2026-12-28
@@ -529,12 +530,12 @@ cl-7tx3j,station,Niebla,es,,,,,,,,,,,Soc. de Radiodifusuon Arenas y Compañia Lt
 cl-7vgap,station,Valentina,es,,,,,,,,,,,Soc. Radiodifusora Monterrey Ltda,,3,cl-subtel,2026-12-28
 cl-7vnjp,relay,XQK-143,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-7wfqh,relay,XQI-094,zxx,,,,,,,,,,,En Busca de Su Presencia Iglesia Betel,,3,cl-subtel,2026-12-28
-cl-7xnv3,relay,XQC-292,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-7xnv3,relay,XQC-292,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-7yk2t,relay,XQC-650,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-7ymrd,relay,XQA-287,zxx,,,,,,,,,,,Prisa Media Chile S.A,,3,cl-subtel,2026-12-28
 cl-7z7xa,relay,XQC-636,zxx,,,,,,,,,,,Soc. de Radio y Television Carivision Ltda,,3,cl-subtel,2026-12-28
 cl-7zcbf,relay,XQJ-067,zxx,,,,,,,,,,,Centro Cultural y Comunicaciones Ser,,3,cl-subtel,2026-12-28
-cl-7zfz0,relay,XQC-296,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-7zfz0,relay,XQC-296,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-7zv54,relay,XQK-321,zxx,,,,,,,,,,,Centro Cultural Favoritos,,3,cl-subtel,2026-12-28
 cl-7zvpr,relay,XQD-868,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-7zvqz,relay,XQJ-295,zxx,,,,,,,,,,,Iglesia Cristiana Beula,,3,cl-subtel,2026-12-28
@@ -868,7 +869,7 @@ cl-ctbzg,station,Radio 97UNO,es,,,,,,,,,,,Jose Manriquez Contreras y Cia. Ltda. 
 cl-ctv5m,relay,XQD-277,zxx,,,,,,,,,,,Blaya y Vega S.A. Hoy Prisa Media Corp SPA,,3,cl-subtel,2026-12-28
 cl-cv9r6,relay,XQD-269,zxx,,,,,,,,,,,Soc. Radio Emisora Hualaihue Ltda,,3,cl-subtel,2026-12-28
 cl-cvpan,station,Lautaro,es,,,,,,,,,,,Soc. Comunicaciones del Centro Pcca SPA,,3,cl-subtel,2026-12-28
-cl-cvqf5,relay,XQC-476,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-cvqf5,relay,XQC-476,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-cwnvc,station,Radio Concierto,es,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-cxj50,relay,XQJ-291,zxx,,,,,,,,,,,Distrito Maipu de la Asociacion Metropolitana de la Iglesia Adventista del Septimo Dia,,3,cl-subtel,2026-12-28
 cl-cxv3b,relay,XQA-086,zxx,,,,,,,,,,,Corporacion Radio Maria,,3,cl-subtel,2026-12-28
@@ -993,7 +994,7 @@ cl-eqgze,relay,XQD-716,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-erav8,relay,XQL-188,zxx,,,,,,,,,,,Fundacion Espacios Cultura y Arte,,3,cl-subtel,2026-12-28
 cl-ers0v,relay,XQK-189,zxx,,,,,,,,,,,Centro Cultural Comunitario Vientos del Sur,,3,cl-subtel,2026-12-28
 cl-ertfk,relay,XQL-192,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
-cl-esawh,relay,XQC-475,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-esawh,relay,XQC-475,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-estff,station,Austral,es,,,,,,,,,,,Soc. Radio Austral Ltda,,3,cl-subtel,2026-12-28
 cl-et0se,relay,XQI-092,zxx,,,,,,,,,,,Centro Social-Cultural Amigos de la Musica Tarapaqueña,,3,cl-subtel,2026-12-28
 cl-ett04,station,San Francisco,es,,,,,,,,,,,,,3,cl-subtel,2026-12-28
@@ -1003,7 +1004,7 @@ cl-evrht,station,Karibeña,es,,,,,,,,,,,Inversiones Rapel Ltda,,3,cl-subtel,2026
 cl-ew58x,relay,XQA-757,zxx,,,,,,,,,,,Soc. Comercial y Servicios Peñachica Ltda,,3,cl-subtel,2026-12-28
 cl-ewewg,relay,XQA-540,zxx,,,,,,,,,,,Corporacion de Radio Valparaiso Ltda,,3,cl-subtel,2026-12-28
 cl-ewpfe,relay,CB-106,zxx,,,,,,,,,,,Comunicaciones San Gabriel SPA,,3,cl-subtel,2026-12-28
-cl-ewteg,relay,XQC-248,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-ewteg,relay,XQC-248,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-eyh4f,station,Nahuel,es,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-ez63k,station,Cristalina,es,,,,,,,,,,,Soc. Fernandez e Hijo Ltda,,3,cl-subtel,2026-12-28
 cl-ezykk,station,Estuario,es,,,,,,,,,,,,,3,cl-subtel,2026-12-28
@@ -1106,7 +1107,7 @@ cl-ggjgh,relay,XQL-165,zxx,,,,,,,,,,,Agrupacion Social Premium de el Esfuerzo,,3
 cl-ggyk1,station,Digital FM2,es,,,,,,,,,,,Corporacion de Radio Valparaiso Ltda,,3,cl-subtel,2026-12-28
 cl-ghbwv,station,Chiloe,es,,,,,,,,,,,Velasquez Hermanos y Compañia Ltda,,3,cl-subtel,2026-12-28
 cl-ghda6,relay,XQC-757,zxx,,,,,,,,,,,Consorcio Radial del Sur SPA,,3,cl-subtel,2026-12-28
-cl-ghxsk,relay,XQD-607,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-ghxsk,relay,XQD-607,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-gj3h7,relay,XQA-629,zxx,,,,,,,,,,,Servicios Integrales de Insumos y Maquinarias Ltda,,3,cl-subtel,2026-12-28
 cl-gmfjh,station,40 Principales,es,,,,,,,,,,,Cia. de Radios S.A,,3,cl-subtel,2026-12-28
 cl-gmt9k,station,Familia del Maule,es,,,,,,,,,,,Soc. de Comunicaciones San Agustin S.A,,3,cl-subtel,2026-12-28
@@ -1208,7 +1209,7 @@ cl-j190b,relay,XQJ-052,zxx,,,,,,,,,,,Fundacion de Estudios Teologicos de Cartage
 cl-j1e74,relay,XQK-248,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-j2h8n,relay,XQK-241,zxx,,,,,,,,,,,Club Deportivo Chacay,,3,cl-subtel,2026-12-28
 cl-j2zhr,station,Nueva Onda,es,,,,,,,,,,,Soc. Difusora de Radio y Television San Antonio Ltda,,3,cl-subtel,2026-12-28
-cl-j324m,relay,XQD-249,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-j324m,relay,XQD-249,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-j36qd,station,La Voz de Paine,es,,,,,,,,,,,Agrupacion Social y Cultural Aguila Sur,,3,cl-subtel,2026-12-28
 cl-j3gbv,station,COOPERATIVA2,es,,,,,,,,,,,"Public. e Inversiones, Admin. y Serv. de Radio, Telec. e Informatica Pentagrama Ltda",,3,cl-subtel,2026-12-28
 cl-j3xzw,relay,XQJ-296,zxx,,,,,,,,,,,Agrupacion Cultural y Social Nueva Era 2000,,3,cl-subtel,2026-12-28
@@ -1265,7 +1266,7 @@ cl-jyr2c,relay,XQC-054,zxx,,,,,,,,,,,Producciones Megavision Ltda. Luego Producc
 cl-jyrrq,station,Via 7,es,,,,,,,,,,,Rayse Comunicaciones SPA,,3,cl-subtel,2026-12-28
 cl-jz5a8,relay,XQC-747,zxx,,,,,,,,,,,Marfon Comunicaciones SPA,,3,cl-subtel,2026-12-28
 cl-jz7pe,relay,XQA-329,zxx,,,,,,,,,,,Parerga Ltda,,3,cl-subtel,2026-12-28
-cl-jzws0,relay,XQB-397,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-jzws0,relay,XQB-397,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-k06xf,relay,CD-101,zxx,,,,,,,,,,,Radiodifusora Castel SPA,,3,cl-subtel,2026-12-28
 cl-k1489,relay,CD-132,zxx,,,,,,,,,,,Pedro Amigo e Hijos Ltda,,3,cl-subtel,2026-12-28
 cl-k1c0a,station,Magiztral,es,,,,,,,,,,,Perez y Perez Carvajal Ltda,,3,cl-subtel,2026-12-28
@@ -1441,7 +1442,7 @@ cl-p0h0t,relay,XQL-121,zxx,,,,,,,,,,,"Agrupacion Social, Cultural, Deportiva, Ar
 cl-p0qwx,relay,XQA-617,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-p0z30,station,Mesias,es,,,,,,,,,,,Centro Cultural Radio Mesias de la Florida,,3,cl-subtel,2026-12-28
 cl-p2m7v,station,Tierra de Amigos,es,,,,,,,,,,,,,3,cl-subtel,2026-12-28
-cl-p3ceq,relay,XQA-253,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-p3ceq,relay,XQA-253,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-p3fyr,station,Mirador,es,,,,,,,,,,,Soc. Comercial de Comunicacion Social Devaud y Morales Ltda,,3,cl-subtel,2026-12-28
 cl-p42fs,station,Norte Atacama,es,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-p486m,station,Impacto,es,,,,,,,,,,,Soc. Impacto Ltda,,3,cl-subtel,2026-12-28
@@ -1582,7 +1583,7 @@ cl-r4tt9,relay,XQB-440,zxx,,,,,,,,,,,Icg Chile SPA,,3,cl-subtel,2026-12-28
 cl-r51f5,station,Alegria del Transporte,es,,,,,,,,,,,Soc. Radiodifusora Montecarlo SPA,,3,cl-subtel,2026-12-28
 cl-r53gh,relay,XQC-558,zxx,,,,,,,,,,,Soc. Radiodifusion y Publicidad Gemaris Ltda,,3,cl-subtel,2026-12-28
 cl-r6snw,relay,XQD-830,zxx,,,,,,,,,,,Soc. Comercial de Comunicacion Social Devaud y Morales Ltda,,3,cl-subtel,2026-12-28
-cl-r6xx3,relay,XQC-264,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-r6xx3,relay,XQC-264,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-r6yz4,relay,XQI-077,zxx,,,,,,,,,,,Centro Social Cultural y de Comunicaciones Meryt de Antofagasta,,3,cl-subtel,2026-12-28
 cl-r7bjc,station,FM Dos,es,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-r8a3a,station,Combarbala,es,,,,,,,,,,,,,3,cl-subtel,2026-12-28
@@ -1590,7 +1591,7 @@ cl-r8qgy,relay,XQA-723,zxx,,,,,,,,,,,Jm Comunicaciones SPA,,3,cl-subtel,2026-12-
 cl-r8va1,relay,XQA-655,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-r8x6t,station,Buena Onda FM,es,,,,,,,,,,,Soc. Radiodifusora y Television Crystal Ltda,,3,cl-subtel,2026-12-28
 cl-r923f,relay,XQL-178,zxx,,,,,,,,,,,Centro de Restauracion Mi Viña,,3,cl-subtel,2026-12-28
-cl-r9f1e,relay,XQD-255,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-r9f1e,relay,XQD-255,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-ra27v,relay,XQA-615,zxx,,,,,,,,,,,Servicios Tecnicos Telmar Ltda,,3,cl-subtel,2026-12-28
 cl-rave9,relay,XQC-704,zxx,,,,,,,,,,,Soc. de Radio y Television Carivision Ltda,,3,cl-subtel,2026-12-28
 cl-rb0b0,relay,XQA-603,zxx,,,,,,,,,,,,,3,cl-subtel,2026-12-28
@@ -1807,7 +1808,7 @@ cl-vnzaf,relay,XQC-548,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,202
 cl-vp6sz,station,Alternativa,es,,,,,,,,,,,Centro General de Padres y Apoderados Liceo C-88,,3,cl-subtel,2026-12-28
 cl-vq50w,relay,XQD-466,zxx,,,,,,,,,,,Soc. de Comunicaciones Alvarez y Muñoz Ltda,,3,cl-subtel,2026-12-28
 cl-vqq8d,relay,XQL-134,zxx,,,,,,,,,,,Iglesia Misionera Adonay,,3,cl-subtel,2026-12-28
-cl-vr04e,station,Bio Bio,es,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-vr04e,station,Bio Bio,es,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-vrn5m,relay,XQC-736,zxx,,,,,,,,,,,Facom SPA,,3,cl-subtel,2026-12-28
 cl-vswkg,relay,XQD-620,zxx,,,,,,,,,,,Soc. Comercial y Comunicacional Malalhue Ltda,,3,cl-subtel,2026-12-28
 cl-vt819,relay,XQA-417,zxx,,,,,,,,,,,Corp. Familia Mundial de Radio Maria Hoy Corporacion Radio Maria,,3,cl-subtel,2026-12-28
@@ -2024,7 +2025,7 @@ cl-ysk02,station,Punto 9,es,,,,,,,,,,,Delgado y Delgado Comunicaciones Ltda,,3,c
 cl-yv5t5,station,Arenas,es,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-yvjcp,station,Doña Javiera,es,,,,,,,,,,,,,3,cl-subtel,2026-12-28
 cl-yvk69,station,Universal,es,,,,,,,,,,,Comunicaciones e Inversiones Ltda,,3,cl-subtel,2026-12-28
-cl-yvqft,relay,XQC-284,zxx,,,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
+cl-yvqft,relay,XQC-284,zxx,,cl-1xrkr,,,,,,,,,Bio-Bio Comunicaciones S.A,,3,cl-subtel,2026-12-28
 cl-ywdrs,station,Univ. de la Frontera,es,,,,,,,,,,,Universidad de la Frontera,,3,cl-subtel,2026-12-28
 cl-ywpt1,station,Viva Cochamo,es,,,,,,,,,,,Soc. Nueva Vida Medios Ltda,,3,cl-subtel,2026-12-28
 cl-yx59e,relay,XQA-060,zxx,,,,,,,,,,,Producciones Megavision Ltda. Luego Producciones Megavision S.A. Hoy Megamedia Radio S.A,,3,cl-subtel,2026-12-28

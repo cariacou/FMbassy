@@ -702,10 +702,13 @@ def check_pack(path):
         listed = {i: {"licence": l, "url": u} for i, l, u in con.execute("SELECT id, licence, url FROM source")}
         nobody = [h for h, in con.execute("SELECT hash FROM logo WHERE holder IS NOT NULL AND basis NOT IN ('free', 'pd-text') AND holder NOT IN (SELECT owner FROM station WHERE owner IS NOT NULL)")]
         uncredited = [h for h, in con.execute("SELECT hash FROM logo WHERE licence LIKE 'CC BY%' AND credit IS NULL")]
+        lost = [i for i, in con.execute("SELECT id FROM station WHERE network IS NOT NULL AND network NOT IN (SELECT id FROM station)")]
         used = {r[0] for t in ("station", "bearer", "origin") for r in con.execute(f"SELECT DISTINCT source FROM {t}")}
     finally:
         con.close()
     out = [f"licence {licence!r} is neither CC-BY-4.0 nor mixed"] if licence not in ("CC-BY-4.0", "mixed") else []
+    if lost:
+        out.append(f"{len(lost)} stations name a network that is not in the pack, the first is {lost[0]}")
     out += [f"source {i} is used but not listed" for i in sorted(used - set(listed))]
     if licence == "CC-BY-4.0" and nobody:
         out.append(f"{len(nobody)} logos have a holder that no open source names, the first is {nobody[0]}")

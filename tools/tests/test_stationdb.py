@@ -107,7 +107,7 @@ class PackTest(unittest.TestCase):
                     with open(os.path.join(root, "b", "index.json"), encoding="utf-8") as f:
                         index = json.load(f)
                         listed, countries = {f["name"]: f for f in index["files"]}, index["countries"]
-                    self.assertEqual({listed[n]["kind"] for n in listed}, {"world", "world-nologo", "world-data", "open", "open-nologo", "open-data", "pictures"})
+                    self.assertEqual({listed[n]["kind"] for n in listed}, {"world", "world-128px", "world-nologo", "world-data", "open", "open-128px", "open-nologo", "open-data", "pictures"})
                     self.assertEqual([listed[os.path.basename(p)]["licence"] for p in (full, plain)], ["mixed", "CC-BY-4.0"])
                     for p in (full, plain):
                         con = sqlite3.connect(p)
@@ -228,6 +228,29 @@ class PackTest(unittest.TestCase):
         pictures.close()
         self.assertEqual([r[0] for r in con.execute("SELECT url FROM link")], ["https://example.org/one"])
         con.close()
+
+    def test_the_small_pack_has_the_same_logos_under_the_same_names(self):
+        def logos(name):
+            con = sqlite3.connect(os.path.join(self.dir, name))
+            try:
+                return {h: (w, t, im) for h, w, t, im in con.execute("SELECT hash, width, height, webp FROM logo")}
+            finally:
+                con.close()
+        for pack in ("world", "open"):
+            large, small = logos(f"fmbassy-{pack}.sqlite"), logos(f"fmbassy-{pack}-128px.sqlite")
+            self.assertEqual(set(large), set(small))
+            for h, (w, t, im) in small.items():
+                self.assertEqual((w, t), build.webp_size(im))
+                self.assertLessEqual(max(w, t), 128)
+
+    def test_small_pictures(self):
+        sys.path.insert(0, os.path.join(db.REPO, "tools", "logos"))
+        import pictures
+        from PIL import Image
+        large = pictures.webp(Image.new("RGBA", (512, 512), (200, 30, 40, 255)))
+        data, w, t = pictures.smaller(large, 128)
+        self.assertEqual((w, t, build.webp_size(data)), (128, 128, (128, 128)))
+        self.assertEqual(pictures.smaller(data, 128), (data, 128, 128))
 
     def test_gzip_and_kinds(self):
         with open(os.path.join(self.dir, "fmbassy-world-nologo.sqlite"), "rb") as f, gzip.open(os.path.join(self.dir, "fmbassy-world-nologo.sqlite.gz")) as g:
@@ -941,7 +964,7 @@ class BlockedTest(unittest.TestCase):
                                env={**os.environ, "FMBASSY_ROOT": root}, capture_output=True, check=True)
                 found = {}
                 for name in sorted(os.listdir(out)):
-                    if name.endswith(".sqlite") and name.startswith(("fmbassy-world", "fmbassy-open")) and "nologo" not in name:
+                    if name.endswith(".sqlite") and name.startswith(("fmbassy-world", "fmbassy-open")) and "nologo" not in name and "128px" not in name:
                         con = sqlite3.connect(os.path.join(out, name))
                         credit = con.execute("SELECT value FROM meta WHERE key='attribution'").fetchone()[0]
                         found[name[8:-7]] = ({r[0] for r in con.execute("SELECT DISTINCT source FROM bearer")} & {"x-none", "x-nc", "x-tf"}, "usage commercial exclu" in credit)

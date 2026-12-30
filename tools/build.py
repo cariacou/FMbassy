@@ -10,11 +10,12 @@ CC-BY-SA, none-stated, non-commercial, terms-forbid). The other one, fmbassy-ope
 For commercial use of the full one: --without-licence non-commercial,terms-forbid builds it without those groups (any groups, comma separated).
 
 Files (docs/CONTRACT.md): fmbassy-world.sqlite with the pictures, fmbassy-world-nologo.sqlite (and .gz) with only their hashes, json/<CC>.json,
-ATTRIBUTION.txt, each also for the open pack (fmbassy-open..., json/<CC>-open.json, ATTRIBUTION-open.txt); logos-<version>.sqlite with the pictures no earlier one has; index.json. A pack of
+fmbassy-world-128px.sqlite with small pictures, ATTRIBUTION.txt, each also for the open pack (fmbassy-open..., json/<CC>-open.json, ATTRIBUTION-open.txt); logos-<version>.sqlite with the pictures no earlier one has; index.json. A pack of
 one country, fmbassy-<CC>.sqlite, only with --country-packs. The same input gives the same bytes with the same SQLite version. Nothing here
 needs a key: tools/sign.py signs index.json afterwards."""
 import argparse
 import collections
+import concurrent.futures
 import datetime
 import glob
 import gzip
@@ -386,6 +387,10 @@ def load(ccs, systems, min_conf, today, without=()):
         d["region"] += [dict(r, country=code) for r in read(cc, "regions")]
         d["ensemble"] += [dict(r, country=code) for r in read(cc, "ensembles")]
         d["ensemble_site"] += [dict(r, country=code) for r in read(cc, "dabtx") if not r["until"]]
+    # A network that only a source left out of this pack names: its stations stand on their own here.
+    here = {s["id"] for s in d["station"]}
+    for s in d["station"]:
+        s["network"] = s["network"] if s["network"] in here else ""
     d["bearer"].sort(key=lambda b: (b["system"], b["country"], b["freq_khz"] or 0, b["code"] or "", b["scope"] or "", b["station"], b["facility"] or "",
                                     b["lat"] or 0, b["lon"] or 0, b["site"] or ""))
     beside_unproven(d["bearer"], unproven, lambda i: kin.get(i, {i}))
@@ -707,8 +712,21 @@ def picture_file(path, n):
     return {"name": os.path.basename(path), "kind": "pictures", "licence": None, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(), "logos": n}
 
 
+SMALL = 128  # px: the pictures of the small pack
+
+
+def small_pictures(pictures):
+    """The same rows with pictures of at most SMALL px. The hash stays the large one's: it is the picture's name in every pack."""
+    sys.path.insert(0, os.path.join(db.REPO, "tools", "logos"))
+    import pictures as drawing  # Pillow is needed for this alone
+    one = {p["hash"]: p for p in pictures.values()}
+    with concurrent.futures.ThreadPoolExecutor() as pool:
+        made = dict(zip(one, pool.map(lambda p: drawing.smaller(p["webp"], SMALL), one.values())))
+    return {k: dict(p, webp=made[p["hash"]][0], width=made[p["hash"]][1], height=made[p["hash"]][2]) for k, p in pictures.items()}
+
+
 def pack_name(what, end):
-    """world, world-nologo or a country's code -> the file's name; the open pack is fmbassy-open, fmbassy-open-nologo, fmbassy-AT-open."""
+    """world, world-nologo or a country's code -> the file's name; the open pack is fmbassy-open, fmbassy-open-128px, fmbassy-AT-open."""
     if end == "-open" and what.startswith("world"):
         return f"fmbassy-open{what[5:]}.sqlite"
     return f"fmbassy-{what}{end}.sqlite"
@@ -730,6 +748,7 @@ def build(out, version, date, ccs=None, systems=("fm", "am", "dab", "hd", "drm")
         report_lost(full, editions[1], set(db.LIMITED))
     pictures = logos(which, logo_folder)
     hashes_only = {k: dict(p, webp=None) for k, p in pictures.items()}
+    small = small_pictures(pictures)
     os.makedirs(out, exist_ok=True)
     for old in glob.glob(os.path.join(out, "logos-*.sqlite")) + [os.path.join(out, "index.json.sig")]:
         if os.path.exists(old) and not (earlier and os.path.samefile(os.path.dirname(old), earlier)):
@@ -765,6 +784,7 @@ def build(out, version, date, ccs=None, systems=("fm", "am", "dab", "hd", "drm")
             add(name, kind, n, **({"country": only} if only else {}))
 
         add_pack("world", edition, None, pictures)
+        add_pack(f"world-{SMALL}px", f"{edition}-{SMALL}px", None, small)
         add_pack("world-nologo", edition + "-nologo", None, hashes_only)
         name = pack_name("world-nologo", d["end"])
         with open(os.path.join(out, name), "rb") as f, open(os.path.join(out, name + ".gz"), "wb") as g:

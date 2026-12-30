@@ -51,7 +51,7 @@ br-4zp2t,relay,RTRFM 75588,zxx,,,,,,,,,,,Rádio Cidade Morena FM Ltda,,3,br-mcom
 br-5g4tn,station,Comvida,pt,,,,,,,,,,pt,Associação Cultural Caminho da Vida - Comvida,,2,br-mcom,2026-12-28
 br-5g5js,station,Afuá FM,pt,,,,,,,,,,pt,Associacao Comunitaria de Desenvolvimento Artistico e Cultural de Afua,,2,br-mcom,2026-12-28
 br-66cx9,relay,ZYD231,zxx,,,,,,,,,,,Rádio Xinguara Ltda,,3,br-mcom,2026-12-28
-br-692ae,relay,ZYR580,zxx,,,,,,,,,,,Rádio e Televisao Belo Monte Ltda,,3,br-mcom,2026-12-28
+br-692ae,relay,ZYR580,zxx,,br-vhh7k,,,,,,,,,Rádio e Televisao Belo Monte Ltda,,3,br-mcom,2026-12-28
 br-6bb5d,relay,RTRFM 81674,zxx,,,,,,,,,,,R C Radiodifusao Ltda,,3,br-mcom,2026-12-28
 br-6cs8h,relay,ZYX779,zxx,,,,,,,,,,,W. A. C. Rabelo & Cia Ltda,,3,br-mcom,2026-12-28
 br-6ct2f,relay,ZYR518,zxx,,,,,,,,,,,Sistema Rádio Carajas da Amazonia Ltda,,3,br-mcom,2026-12-28
@@ -85,7 +85,7 @@ br-8da5y,relay,ZYL800,zxx,,,,,,,,,,,Associacao Comunitaria Cultural e Recreativa
 br-8hjtn,relay,ZYX761,zxx,,,,,,,,,,,Associação dos Fãs Clubes do Para,,3,br-mcom,2026-12-28
 br-8m60v,relay,RTRFM 83194,zxx,,,,,,,,,,,Rádio Guajara Ltda,,3,br-mcom,2026-12-28
 br-8n9nd,relay,ZYR509,zxx,,,,,,,,,,,Rede Norte de Comunicacao Ltda. - Me,,3,br-mcom,2026-12-28
-br-8pakr,station,Rádio Novo Tempo,pt,,,,,,,,,,pt,Fundacao Aldo Carvalho de Comunicacao Social,,2,br-wikipedia,2026-12-28
+br-8pakr,station,Rádio Novo Tempo,pt,,br-0e16y,,,,,,,,pt,Fundacao Aldo Carvalho de Comunicacao Social,,2,br-wikipedia,2026-12-28
 br-8qmmf,relay,RTRFM 28478,zxx,,,,,,,,,,,R C Radiodifusao Ltda,,3,br-mcom,2026-12-28
 br-8xexp,relay,ZYD204,zxx,,,,,,,,,,,Rádio Guajara Ltda,,3,br-mcom,2026-12-28
 br-8zwc2,relay,ZYX773,zxx,,,,,,,,,,,Associacao de Cultura e Comunicacao de Salinopolis,,3,br-mcom,2026-12-28
@@ -156,7 +156,7 @@ br-f166t,relay,ZYR528,zxx,,,,,,,,,,,Associação Timboteuense de Radiodifusão C
 br-f2kkk,station,Rádio Berokan FM,pt,,,,,,,,,,pt,Associacao Comunitaria de Comunicacao de Rio Maria,,2,br-mcom,2026-12-28
 br-f2qw8,station,FM Cidade,pt,,,,,,,,,,pt,Assoc. Comunt. Desenv. Artistico Cultural de Altamira,,2,br-mcom,2026-12-28
 br-fbr2t,relay,ZYT768,zxx,,,,,,,,,,,Associacao Cultural Comunitaria de Salinopolis,,3,br-mcom,2026-12-28
-br-fh1xr,station,Rádio Senado,pt,,,,,,,,,,pt,Senado Federal,,2,br-wikipedia,2026-12-28
+br-fh1xr,station,Rádio Senado,pt,,br-x6fz9,,,,,,,,pt,Senado Federal,,2,br-wikipedia,2026-12-28
 br-fj4at,station,Rádio Tropical FM,pt,,,,,,,,,,pt,Associação Comunitaria da Vila de Marudanópolis - Ascovima,,2,br-mcom,2026-12-28
 br-fktme,relay,ZYL783,zxx,,,,,,,,,,,Fundacao Rádio FM Educadora Itaguary N. S. da Conceicao,,3,br-mcom,2026-12-28
 br-fv6vn,station,Resistencia FM,pt,,,,,,,,,,pt,Associacao de Desenvolvimento Sustentavel de Bonito,,2,br-mcom,2026-12-28
@@ -212,7 +212,7 @@ br-kycjz,relay,ZYR564,zxx,,,,,,,,,,,Snc - Sistema Norte de Comunicacao Ltda,,3,b
 br-m1r0w,relay,RTRFM 81664,zxx,,,,,,,,,,,Rede Norte de Comunicacao Ltda. - Me,,3,br-mcom,2026-12-28
 br-m6y7q,relay,RTRFM 81686,zxx,,,,,,,,,,,R C Radiodifusao Ltda,,3,br-mcom,2026-12-28
 br-m7cej,relay,ZYL792,zxx,,,,,,,,,,,Rádio Comunitaria Sociedade FM de Medicilandia,,3,br-mcom,2026-12-28
-br-m8dpb,relay,ZYR562,zxx,,,,,,,,,,,Fundacao Boas Novas,,3,br-mcom,2026-12-28
+br-m8dpb,relay,ZYR562,zxx,,br-b7f0x,,,,,,,,,Fundacao Boas Novas,,3,br-mcom,2026-12-28
 br-m9eds,relay,ZYL795,zxx,,,,,,,,,,,Associacao Comunitaria de Comunicacao e Cultura de Sapucaia,,3,br-mcom,2026-12-28
 br-mgww8,station,Rádio Comunitaria de Salvaterra,pt,,,,,,,,,,pt,Associacao Cultural Nely Andrade,,2,br-mcom,2026-12-28
 br-mjra0,relay,ZYR570,zxx,,,,,,,,,,,Rede Uniao de Rádio e Televisao do Para Ltda,,3,br-mcom,2026-12-28
@@ -221,7 +221,7 @@ br-mqc08,relay,ZYD209,zxx,,,,,,,,,,,Snc - Sistema Norte de Comunicacao Ltda,,3,b
 br-msm91,station,Rádio Comunitária Terra FM,pt,,,,,,,,,,pt,Associacao Comunitaria de Comunicacoes - Ecocap-fm,,2,br-mcom,2026-12-28
 br-mx6vt,relay,RTRFM 81692,zxx,,,,,,,,,,,Rádio Cidade Morena FM Ltda,,3,br-mcom,2026-12-28
 br-n11n7,relay,ZYR516,zxx,,,,,,,,,,,Sistema Lageado de Comunicacao Ltda,,3,br-mcom,2026-12-28
-br-n3qpe,station,Mix FM,pt,,,,,,,,,,pt,Emissoras Rádio Marajoara Ltda,,2,br-wikipedia,2026-12-28
+br-n3qpe,station,Mix FM,pt,,br-cnbya,,,,,,,,pt,Emissoras Rádio Marajoara Ltda,,2,br-wikipedia,2026-12-28
 br-n5xhz,relay,RTRFM 83213,zxx,,,,,,,,,,,R C Radiodifusao Ltda,,3,br-mcom,2026-12-28
 br-n7ykp,relay,RTRFM 81647,zxx,,,,,,,,,,,R C Radiodifusao Ltda,,3,br-mcom,2026-12-28
 br-n81gz,relay,ZYR579,zxx,,,,,,,,,,,Rádio Rural de Altamira Ltda,,3,br-mcom,2026-12-28
@@ -319,14 +319,14 @@ br-xgm7x,station,Accbjt,pt,,,,,,,,,,pt,Associacao Comunitaria e Cultural de Bom 
 br-xmt46,station,Rádio Rio Vermelho,pt,,,,,,,,,,pt,Associacao Cultural e Comunitaria de Eldorado dos Carajas,,2,br-mcom,2026-12-28
 br-xpv49,relay,ZYX789,zxx,,,,,,,,,,,Spc - Sistema Paraense de Comunicacoes Ltda,,3,br-mcom,2026-12-28
 br-xr9ja,relay,ZYR522,zxx,,,,,,,,,,,W. A. C. Rabelo & Cia Ltda,,3,br-mcom,2026-12-28
-br-xw832,station,Rádio Antena 1,pt,,,,,,,,,,pt,Carajas FM Ltda,,2,br-mcom,2026-12-28
+br-xw832,station,Rádio Antena 1,pt,,br-w2xqs,,,,,,,,pt,Carajas FM Ltda,,2,br-mcom,2026-12-28
 br-xwqcf,station,Veneza FM do Marajo,pt,,,,,,,,,,pt,Associacao de Radiodifusao Comunitaria Boa Vista FM de Sao Sebastiao da Boa Vista do Marajo-acbvfm,,2,br-mcom,2026-12-28
 br-xx5ty,relay,ZYD214,zxx,,,,,,,,,,,Rádio Tropical Ltda,,3,br-mcom,2026-12-28
 br-y6rvc,relay,ZYX784,zxx,,,,,,,,,,,Associacao Comunitaria de Comunicacao Cultural de Salwanopolis,,3,br-mcom,2026-12-28
 br-yd5vc,relay,ZYL784,zxx,,,,,,,,,,,Fundacao Rádio FM Educadora Itaguary N. S. da Conceicao,,3,br-mcom,2026-12-28
 br-ymv7r,relay,ZYR529,zxx,,,,,,,,,,,Associação Umarajó de Radiodifusão Comunitária,,3,br-mcom,2026-12-28
 br-yv5rj,relay,RTRFM 81687,zxx,,,,,,,,,,,Belem Radiodifusao Ltda,,3,br-mcom,2026-12-28
-br-yvxnh,station,Jovem pan Belém,pt,,,,https://jovempan.com.br/afiliada/belem-fm#,,,,,,pt,Sistema Lageado de Comunicacao Ltda,,2,br-radio-browser,2026-12-28
+br-yvxnh,station,Jovem pan Belém,pt,,br-8dbk7,,https://jovempan.com.br/afiliada/belem-fm#,,,,,,pt,Sistema Lageado de Comunicacao Ltda,,2,br-radio-browser,2026-12-28
 br-ywh7z,station,Praia FM,pt,,,,,,,,,,pt,Sociedade Viva Mosqueiro,,2,br-mcom,2026-12-28
 br-yxk2k,relay,ZYD219,zxx,,,,,,,,,,,Sistema Arizona de Comunicacao Ltda,,3,br-mcom,2026-12-28
 br-z40ym,relay,ZYL802,zxx,,,,,,,,,,,Fundacao Cultural de Radiodifusao Educativa Costa Dourada,,3,br-mcom,2026-12-28

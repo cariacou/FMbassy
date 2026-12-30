@@ -6,7 +6,7 @@ fi,fi,fi-traficom,europe.py fi && station_names.py fi,90,program,https://opendat
 pl,pl,pl-uke,europe.py pl && station_names.py pl,90,find,core/pl/,"The file has a new address with every state: find it on the source's page, save it as named"
 gb,gb,gb-ofcom-tx,europe.py gb && networks.py gb && station_names.py gb,60,hand,core/ofcom/,"Ofcom refuses programs: save the VHF, MF and DAB tables (CSV)"
 ca,ca,ca-ised-tafl,ca_ised.py && networks.py ca && station_names.py ca,60,program,https://www.ic.gc.ca/engineering/SMS_TAFL_Files/TAFL_Broadcast-LTAF_RadioDiff.zip core/ca/,The names of the stations: job na-names
-mx,mx,mx-crt,mx_crt.py,90,hand,byhand/mx/01_infraestructura_estaciones_AM_FM_marzo.csv,The host refuses programs: save the CSV of the newest state
+mx,mx,mx-crt,mx_crt.py && station_names.py mx,90,hand,byhand/mx/01_infraestructura_estaciones_AM_FM_marzo.csv,The host refuses programs: save the CSV of the newest state
 us,us,us-fcc-lms,us_fcc.py && station_names.py us,60,hand,core/lms/,"Current_LMS_Dump.zip, unpacked. The host's robots.txt keeps programs off: one download per state, by a person"
 na-hd,us ca mx,us-fcc-lms ca-ised-tafl en-wikipedia,,180,pages,,"After us, ca and na-names, from the same files: python tools/importers/na_hd.py <LMS folder> <TAFL csv> <infoboxes.json> <Radio-Browser file>"
 na-names,us ca mx,en-wikipedia radio-browser station-websites,,180,pages,,"docs/REFRESH.md, ""Names in North America"": 18,000 article pages at one a second (5 hours), then the home pages"
@@ -24,7 +24,7 @@ si,si,si-*,si_rtvslo.py && fm_tables.py si,180,pages,,"Broadcasters' own pages: 
 ua,ua,ua-nrada,ua_nrada.py,90,find,north-east/ua/per.xlsx,"The file has a new address with every state: find it on the source's page, save it as named"
 mk,mk,mk-avmu-register,nordeast_balkans.py macedonia,180,find,north-east/mk/reg.xlsx,"The file has a new address with every state: find it on the source's page, save it as named"
 balkans,rs me ba al,rs-* me-* ba-* al-*,nordeast_balkans.py serbia montenegro bosnia albania,180,pages,,"Broadcasters' own pages: look whether they moved, read the new state. Wikipedia list: save the article pages (/wiki/ only, one a second)"
-gr,gr,gr-*,gr_ert.py && gr_esr.py,180,pages,,"The regulator's register: https://www.esr.gr/wp-content/uploads/bnl.xlsx to gaps/gr/. Broadcasters' own pages: look whether they moved, read the new state. Wikipedia list: save the article pages (/wiki/ only, one a second)"
+gr,gr,gr-*,gr_ert.py && gr_esr.py && station_names.py gr,180,pages,,"The regulator's register: https://www.esr.gr/wp-content/uploads/bnl.xlsx to gaps/gr/. Broadcasters' own pages: look whether they moved, read the new state. Wikipedia list: save the article pages (/wiki/ only, one a second)"
 hr,hr,hr-*,hr_hrt.py && hr_aem.py,180,pages,,"The regulator's posts: https://aem.hr/wp-json/wp/v2/posts?search=koncesij&per_page=100 to gaps/hr/. Broadcasters' own pages: look whether they moved, read the new state. Wikipedia list: save the article pages (/wiki/ only, one a second)"
 se,se,se-*,se_teracom.py && fm_tables.py se && station_names.py se,180,pages,,Teracom's tables and two RadioDNS files
 no,no,no-*,no_nkom.py && fm_tables.py no,180,hand,north-east/no/,"The registers of Nkom and Medietilsynet, saved by a person; NRK's sheet at WorldDAB"
@@ -36,21 +36,21 @@ fr,fr,fr-*,fr_codes.py && fr_radiofrance.py && station_names.py fr,90,pages,,"Jo
 ar,ar,ar-enacom-dine,ar_enacom.py,365,find,apac/ar/,A list per election: 24 PDFs
 au,au,au-acma au-wikipedia,au_acma.py && station_names.py au,180,hand,byhand/au/excel/BroadcastTransmitterExcel.xlsx,ACMA does not answer programs: save the transmitter list (Excel) by browser
 au-dab,au,au-acma-dab,au_acma_dab.py && station_names.py au,365,hand,byhand/au/acma-digital-radio-by-area.pdf,ACMA does not answer programs
-br,br,br-*,br_mcom.py,90,find,apac/br/,"Two CSV files of the ministry, the Radio-Browser file of the day, call signs of Wikipedia"
+br,br,br-*,br_mcom.py && station_names.py br,90,find,apac/br/,"Two CSV files of the ministry, the Radio-Browser file of the day, call signs of Wikipedia"
 br-associations,br,br-amirt br-agert br-acaert,br_associations.py,180,pages,core/br/assoc/,"After br. Save AMIRT's member pages, one per region, as amirt-<region>.html, https://www.agert.org.br/gestao/lista_associados.php as agert.html, ACAERT's radio list as acaert.html"
 cl,cl,cl-subtel,cl_subtel.py,90,find,apac/cl/nov2026.xlsx,"The file has a new address with every state: find it on the source's page, save it as named"
 cn,cn,cn-*,cn_cnr.py,365,hand,byhand/cn/,"The regulator's list: by browser. City lists of the broadcaster, Wikipedia articles"
 co,co,co-mintic,co_mintic.py,90,hand,apac/co/rds.xlsx,The host refuses programs: save the Excel list of stations from https://mintic.gov.co/portal/maparadio/842/w3-channel.html
 gulf,ae sa qa kw eg,ae-* sa-* kw-* eg-*,gulf_broadcasters.py && gulf_own.py,365,pages,,"Broadcasters' own pages: look whether they moved, read the new state"
 hk,hk,hk-ofca,hk_ofca.py,180,program,https://www.ofca.gov.hk/filemanager/ofca/common/datagovhk/analogue_sound_broadcasting_frequency_en.csv apac/hk/am.csv | https://www.ofca.gov.hk/filemanager/ofca/common/Industry/broadcasting/freq_table_sound_tc.pdf apac/hk.pdf,
-id,id,id-wikipedia,id_wikipedia.py,365,pages,,"Wikipedia list: save the article pages (/wiki/ only, one a second)"
-in,in,in-*,in_mib.py,180,find,apac/in/,"The file has a new address with every state: find it on the source's page, save it as named (three PDFs)"
+id,id,id-wikipedia,id_wikipedia.py && station_names.py id,365,pages,,"Wikipedia list: save the article pages (/wiki/ only, one a second)"
+in,in,in-*,in_mib.py && station_names.py in,180,find,apac/in/,"The file has a new address with every state: find it on the source's page, save it as named (three PDFs)"
 jp,jp,jp-*,jp_soumu.py && station_names.py jp,180,hand,byhand/jp/,The licence register refuses programs: saved from the licence search by a person
 kr,kr,kr-*,kr_kca.py && fm_places.py kr && station_names.py kr,365,find,apac/kr/radio.csv apac/kr/sites.csv,"The file has a new address with every state: find it on the source's page, save it as named"
 ma,ma,ma-haca,ma_haca.py,365,find,apac/ma/,"The file has a new address with every state: find it on the source's page, save it as named"
 my-sg-il,my sg il,my-* sg-* il-*,my_sg_il_wikipedia.py && sg_names.py,365,pages,,"Wikipedia list: save the article pages (/wiki/ only, one a second)"
 nz,nz,nz-*,nz_wikipedia.py && fm_tables.py nz,180,pages,,"Wikipedia list: save the article pages (/wiki/ only, one a second). Frequency pages of the two networks"
-ph,ph,ph-*,ph_ntc.py,180,hand,byhand/ph/,The host refuses programs
+ph,ph,ph-*,ph_ntc.py && station_names.py ph,180,hand,byhand/ph/,The host refuses programs
 th,th,th-*,th_association.py,365,pages,,The association's page of member stations
 tw,tw,tw-*,tw_ncc.py && station_names.py tw,180,find,apac/tw/spectrum.csv,"The file has a new address with every state: find it on the source's page, save it as named"
 za,za,za-icasa-plan,za_icasa.py,730,find,apac/za/,A new frequency plan in the Government Gazette

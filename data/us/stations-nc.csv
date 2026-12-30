@@ -137,7 +137,7 @@ us-60x7r,station,Sunny 94.3,en,,,,,,,,,soft-rock,,,,1,en-wikipedia,2026-12-28
 us-611k6,station,WRGC,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-62z0c,station,WGHB,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-65y6r,relay,W244DH,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-6bqcg,station,WRAE,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-6bqcg,station,WRAE,zxx,,us-atfaw,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-6btpd,station,WQUT,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-6cg5r,station,WXRI,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-6dxwc,station,WRNS-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -156,7 +156,7 @@ us-712mn,station,WPEG,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-726bf,station,WFQS,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-72hjn,station,WCGC,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-73vgr,relay,W262CZ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-796vt,station,WQDK,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-796vt,station,WQDK,zxx,,us-ym74e,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-79c2d,station,WHPY,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-7e50v,relay,W261BZ,zxx,,,,,,,2026-12-28,us-602mh,,,,,3,us-fcc-lms,2026-12-28
 us-7gxd7,station,WSMU-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -202,7 +202,7 @@ us-9kwtb,station,WYTR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-9pcqj,station,WYBJ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-9sbs0,station,WFDD,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-9tkpk,station,WPJL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-a0jq4,station,WYFL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-a0jq4,station,WYFL,zxx,,us-vwtcf,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-a470m,station,The Bet,en,,,,,,,,,sport,,,,1,en-wikipedia,2026-12-28
 us-a49v7,station,WBSY-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-a593h,station,WNBU,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -210,7 +210,7 @@ us-a63gk,station,WSIF,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-a8kwz,station,WBKZ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-ae10s,station,WCNG,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-arj0y,station,WZUP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-arqrr,station,WJKA,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-arqrr,station,WJKA,zxx,,us-atfaw,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-astx9,station,NuTune Country,en,,,,,,,,,country,,,,1,en-wikipedia,2026-12-28
 us-av56a,relay,W274BO,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-av97x,station,WLPJ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -265,14 +265,14 @@ us-d7gsr,station,WQNQ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-d9q0b,station,WNCT-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-dajhs,station,WEAL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-db2yd,station,WKDH,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-dc4xf,station,WXBE,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-dc4xf,station,WXBE,zxx,,us-atfaw,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-devzw,station,WWIL-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-dfh0a,station,WRCQ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-dgfk8,relay,W280EP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-dhqk9,station,WKVK,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-dhssb,station,WMNC,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-dhva9,relay,W298AY,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-dhz6a,station,WHPE-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-dhz6a,station,WHPE-FM,zxx,,us-vwtcf,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-dntgp,station,WKRR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-dp142,station,WABZ-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-dqc7y,station,WRKB,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -301,7 +301,7 @@ us-f1hcd,station,Throwbacks 101.1,en,,,,,,,,,hip-hop,,,,1,en-wikipedia,2026-12-2
 us-f3yce,relay,W234BY,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-f8fb3,station,WCLW,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-f93pw,station,WMFR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-f972s,station,WRYN,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-f972s,station,WRYN,zxx,,us-atfaw,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-fat91,station,WZGO,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-fckdb,station,WDBP-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-fdcka,station,WOVV,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -403,7 +403,7 @@ us-m752m,station,WKOO,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-m75tz,relay,W271CB,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-m9erx,station,"96.5 , Chaos",en,,,,,,,,,,,,,1,en-wikipedia,2026-12-28
 us-mcyx5,station,WSSG,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-mdzn4,station,WYHW,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-mdzn4,station,WYHW,zxx,,us-vwtcf,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-me375,station,WCOG,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-mfbph,station,WIOZ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-mgkr7,station,WNOS,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -449,18 +449,18 @@ us-pzhay,station,WPZS,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-q2pcg,station,WLXK,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-q659x,station,K-Love Eras,en,,,,,,,,,,,,,1,en-wikipedia,2026-12-28
 us-q79ce,station,WUAW,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-q7xdn,station,WBKU,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-q7xdn,station,WBKU,zxx,,us-atfaw,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-q8sez,relay,W249BX,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qa567,station,WKNS,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qbw5p,station,WOXL-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-qd286,station,WLGP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-qd286,station,WLGP,zxx,,us-ym74e,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qgvd4,station,WDLX,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qgvna,station,WSFL-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qj1j6,station,WKIX-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qjcn5,station,WUBN-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qkb07,relay,W254AZ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qkv3g,station,WXYC,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-qpf1x,station,WGHJ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-qpf1x,station,WGHJ,zxx,,us-ym74e,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qtppk,station,WBJD,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qwb4z,station,WSJS,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-qxda0,station,WYAL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -527,7 +527,7 @@ us-tev62,station,WCIS,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-tf3pt,relay,W252DI,zxx,,,,,,,2026-12-28,us-602mh,,,,,3,us-fcc-lms,2026-12-28
 us-tg5xk,station,WCGI,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-tgs7m,station,WZKT,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-thsg2,station,WJSG,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-thsg2,station,WJSG,zxx,,us-ym74e,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-tkkmc,station,WJFT-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-tn7mb,station,WDCG,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-tsgj8,station,WBNK,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -535,7 +535,7 @@ us-tsh92,station,WQZL,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-tvayf,station,WMXF,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-tx84r,station,WRSV,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-v1hc7,station,WMJV,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-v1j4r,station,WYFQ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-v1j4r,station,WYFQ,zxx,,us-vwtcf,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-v4w41,station,WFOZ-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-vaqbd,station,WGCR,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-vas2b,station,WBAC-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -552,7 +552,7 @@ us-w0ga4,station,WRES-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-w0ptn,station,WMGU,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-w3ynb,station,WCRU,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-w4jyf,station,BBC World Service,en,,,,,,,,,,,,,1,en-wikipedia,2026-12-28
-us-w5vz1,station,WYBH,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-w5vz1,station,WYBH,zxx,,us-vwtcf,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-w69ad,station,WVFV-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-w6kb1,station,WLLQ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-w7p2t,station,WLHC,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
@@ -620,7 +620,7 @@ us-zjks2,station,WJYJ,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-zn8fq,station,WLJF-LP,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-znvv9,station,WWCU,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-zryk3,station,WYAY,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
-us-ztqjs,station,WAAE,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
+us-ztqjs,station,WAAE,zxx,,us-atfaw,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-zx3j7,station,His Radio Z,en,,,,,,,,,,,,,1,en-wikipedia,2026-12-28
 us-zy565,station,WUNW-FM,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
 us-zyanr,station,WHBK,zxx,,,,,,,,,,,,,3,us-fcc-lms,2026-12-28
