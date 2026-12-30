@@ -257,7 +257,7 @@ class PackTest(unittest.TestCase):
     def test_every_program_is_in_the_list(self):
         with open(os.path.join(REPO, "tools", "README.md"), encoding="utf-8") as f:
             listed = set(re.findall(r"^\| `(\w+\.py)`", f.read(), re.M))
-        there = {n for n in os.listdir(os.path.join(REPO, "tools")) if n.endswith(".py") and n not in ("export_public.py", "public_commit.py")}  # those stay private
+        there = {n for n in os.listdir(os.path.join(REPO, "tools")) if n.endswith(".py") and n not in ("export_public.py", "public_commit.py", "branding_check.py")}  # those stay private
         self.assertEqual(listed, there)
 
     def test_the_tables_in_the_contract(self):

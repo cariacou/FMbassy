@@ -17,8 +17,10 @@ Open sources:
 - Czech Republic (Sbírka zákonů) (LicenseRef-public-domain) https://www.epravo.cz/top/zakony/sbirka-zakonu/vyhlaska-ze-dne-31-kvetna-2018-kterou-se-meni-vyhlaska-c-1552005-sb-o-zpusobu-tvorby-volacich-znacek-identifikacnich-cisel-a-kodu-jejich-pouzivani-a-o-druzich-radiokomunikacnich-sluzeb-pro-ktere-jsou-vyzadovany-22141.html
 - Wikidata (CC0-1.0) https://www.wikidata.org/wiki/Property:P7576
 - Junta de Andalucía (CC-BY-4.0) https://www.juntadeandalucia.es/datosabiertos/portal/dataset/db069ed9-7d73-4cdc-8981-1badc6d5911c
+- Agencia Estatal Boletín Oficial del Estado, 2025-10-03 (LicenseRef-ES-BOE-reutilizacion) https://www.boe.es/boe/dias/2025/10/03/pdfs/BOE-A-2025-19663.pdf
 - Junta de Castilla y León (CC-BY-4.0) https://datosabiertos.jcyl.es/web/jcyl/risp/es/ciencia-tecnologia/emisoras-fm-titularidad-privada/1284843864772.csv
 - Origen de los datos: Ministerio para la Transformación Digital y de la Función Pública (LicenseRef-ES-MTDFP-reuse) https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/areas-interes/espectro-radioelectrico/servicio-radiodifusion-sonora-tv/estaciones-radiodifusion-fm
+- Origen de los datos: Ministerio para la Transformación Digital y de la Función Pública (LicenseRef-ES-MTDFP-reuse) https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/areas-interes/espectro-radioelectrico/servicio-radiodifusion-sonora-tv
 - radio-browser.info (LicenseRef-public-domain) https://backups.radio-browser.info/
 - Data: Traficom, CC BY 4.0, processed. (CC-BY-4.0) https://opendata.traficom.fi/api/v13/Radioasematiedot
 - Agence nationale des fréquences, données de novembre 2026 (etalab-2.0) https://www.data.gouv.fr/datasets/donnees-sur-les-installations-radioelectriques-de-plus-de-5-watts-1/
@@ -72,7 +74,10 @@ From Wikipedia, under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4
 - Wikipedia contributors (CC-BY-SA-4.0) Radio Soft https://da.wikipedia.org/wiki/Radio_Soft
 - Wikipedia contributors (CC-BY-SA-4.0) The Voice https://da.wikipedia.org/wiki/The_Voice
 - Wikipedia contributors (single facts) (CC-BY-SA-4.0) Infoboxes of the radio station articles, English Wikipedia https://en.wikipedia.org/wiki/Category:Radio_stations_in_the_United_States
+- Wikipedia contributors (CC-BY-SA-4.0) Lists in articles that name the networks' owner as their source https://ca.wikipedia.org/wiki/Los_40
 - Wikipedia contributors (CC-BY-SA-4.0) List of radio stations in Spain (FM band in Madrid) https://en.wikipedia.org/wiki/List_of_radio_stations_in_Spain
+- Wikipedia contributors (CC-BY-SA-4.0) Articles on the local stations of Cadena SER and on towns, in Spanish, Galician and Catalan https://es.wikipedia.org/wiki/Radio_Valladolid
+- Wikipedia contributors (CC-BY-SA-4.0) Articles on Cadena Dial, LOS40, LOS40 Classic and LOS40 Dance https://es.wikipedia.org/wiki/Cadena_Dial
 - Wikipedia contributors (CC-BY-SA-4.0) Articles about mountains and towers with transmitters https://es.wikipedia.org/wiki/Torre_de_Collserola
 - Wikipedia contributors (CC-BY-SA-4.0) Articles about French transmitting sites (category Émetteur de radiofréquences en France) https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:%C3%89metteur_de_radiofr%C3%A9quences_en_France
 - Wikipedia contributors (CC-BY-SA-4.0) List of radio stations in Georgia (country) https://en.wikipedia.org/wiki/List_of_radio_stations_in_Georgia_%28country%29
@@ -228,7 +233,6 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Energistyrelsen, published by Slots- og Kulturstyrelsen (none-stated) Frequency permit of the sixth FM network, annex https://slks.dk/fileadmin/user_upload/0_SLKS/Dokumenter/Medier/Radio/2017/FM6/Bilag_2_Udkast_til_frekvenstilladelse_til_FM6_inkl_teknisk_bilag.pdf
 - Radio- og tv-nævnet (Slots- og Kulturstyrelsen) (none-stated) Oversigt over tilladelser til ikkekommerciel lokalradio (6 April 2020), with Bilag 3b (frequencies of the networks) https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Medier/Radio/Lokalradio/Ikkekommerciel_lokalradio/Oversigt_tilladelser_ikkekommerciel_lokalradio_6.04.2020.pdf
 - The stations themselves (address in stations.csv) (none-stated) Frequencies on the stations' own sites https://radioabc.dk/
-- The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - Radio Canela (none-stated) web.canelaradio.com: the station's own page with its frequencies https://web.canelaradio.com/
@@ -425,6 +429,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Image FM (none-stated) imagekhabar.com: the station's own page with its frequencies https://imagekhabar.com/page/about-us
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - MediaWorks (none-stated) Station pages with frequencies on rova https://www.rova.nz/radio/more-fm
+- Rhema Media (none-stated) Frequency pages of Rhema and Life FM https://www.rhema.co.nz/frequencies
 - RNZ (none-stated) AM and FM Frequencies https://www.rnz.co.nz/listen
 - The stations (none-stated) Frequencies on the stations' own sites (address in stations.csv or in tools/importers/fm_tables/nz.txt) https://brianfm.com/listen-live/
 - Te Māngai Pāho (none-stated) Māori radio https://www.tmp.govt.nz/en/funding/m%C4%81ori-radio/
@@ -573,40 +578,104 @@ The general terms of these websites forbid copying their contents. Only single f
 Logos from Wikimedia Commons under a Creative Commons licence, which is that of the picture alone:
 
 - 963KHEYCountry, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KBQI_LOGO_TN.png, scaled
+- ARL, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Logo_ARL.png, scaled
+- ASB902, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CFTA_FM_LOGO.png, scaled
+- Agencia Pública Empresarial de la Radio Televisión de Andalucía, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:RadioAndalucíaInformación.png, scaled
 - Alexlight93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:URY_Social_Logo.png, scaled
 - Alpha Radio 98.9, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Alpha_Radio_98.9_2021_logo.webp, scaled
+- Antenne Kärnten, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Antenne_Kärnten_logo_(2024).svg, scaled
+- Antenne Steiermark, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Antenne_Steiermark_logo_(2024).svg, scaled
+- Armandod18j, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Latino-Mix-Phoenix.png, scaled
 - Brasqueychutter, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kzsuheartlogo.svg, scaled
+- Brdavis12, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:WOSH_-_full_color.png, scaled
+- Brdavis12, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:WVBO2022.png, scaled
+- Brdavis12, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:WWWX2020.png, scaled
+- BrutallySour, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bounce_104.1_logo.jpg, scaled
+- CR45MN, CC BY 4.0, https://commons.wikimedia.org/wiki/File:KFNL-FM.png, scaled
+- Cooliew, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:965-inner-fm-logo.jpg, scaled
+- DH radio, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:DH-radio.png, scaled
+- DWWW, CC BY 2.5, https://commons.wikimedia.org/wiki/File:DWWW_774_logo.png, scaled
 - Davidroman201005, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WIOD_610.webp, scaled
+- Davidroman201005, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WOLL_Kool_105.5_logo.webp, scaled
+- DemoreaSimpson203, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KIKNfm-logo.png, scaled
+- DemoreaSimpson203, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KYBB.png, scaled
 - DemoreaSimpson99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Y969New.webp, scaled
 - Demoreasimpson2020, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:NewMix1007.png, scaled
+- Dorada Stereo 89.1 F.M, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dorada_Stereo_89.1_F.M_-_Logo.png, scaled
+- DynamicSupport, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:DZUP_1602.png, scaled
+- EHR Media, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Super_FM.png, scaled
+- Editsound, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Logo_radio_concepto.jpg, scaled
+- Eloimayano, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:LOGO_CISM.jpg, scaled
+- Energy Schweiz AG, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Energy_Basel_Logo.png, scaled
+- Groupe 1981, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Logo_Latina.png, scaled
 - Grupo ACIR, CC BY 4.0, https://commons.wikimedia.org/wiki/File:XHDFM-FM.png, scaled
 - Grupo ACIR, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:XHSH-FM.png, scaled
 - IHeartMedia, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KUCDlogo2023.png, scaled
+- IN3982, CC BY 4.0, https://commons.wikimedia.org/wiki/File:KGVE_logo.png, scaled
+- Jeremy Shipe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KBBN_Thunderbird.png, scaled
 - Jeremy Shipe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KCNI_Hat_logo.png, scaled
 - JuanE0906, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KNOR_LOGO.jpg, scaled
 - KSLM Radio, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KSLM_LOGO.png, scaled
+- KevinCopeteSantos130507, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Logo_XHFU.jpg, scaled
+- Kronehit Presse, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Radio_Rot_Weiss_Rot_Logo_2024.jpg, scaled
+- La Kalle, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:LaKalle.png, scaled
+- Lucas10531, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:R%C3%A1dio_Farroupilha.jpg, scaled
+- Mathieu25, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:FAJET_LOGO.png, scaled
 - Maxico2010, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2sm.png, scaled
 - Mdc0791, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Canal_B.png, scaled
 - Media Bohemia, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hitrádio_FM_Plus_(2026-.png, scaled
 - Media Bohemia, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hitrádio_Orion_(2026-.png, scaled
 - Meer Radio GmbH, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Meer_Radio_Logo.png, scaled
 - MichellelynchiHeart, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:983try2015.png, scaled
+- Monday1974, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Logo_Radio_Zachód.png, scaled
+- Muzo FM, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Muzo_FM_logo_(2024).svg, scaled
+- Naghera, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sabras_Radio_Logo.jpg, scaled
 - ONAIR9214, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Europe1_FLAT.png, scaled
+- OSAKA BROADCASTING CORPORATION, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Radio_osaka_logo.png, scaled
+- Ollie-rogers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chelmsford_Community_Radio_logo_2021.jpg, scaled
 - Omarmochtar40558, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Logo_Urban_Radio_Bandung_%28NEW%29.jpg, scaled
+- Ookmich, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Logo_Studio040.png, scaled
+- PGAKP, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Canal_Fiesta_Radio.jpg, scaled
+- Pollock08, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:3AW-2.png, scaled
 - Prgi907, CC BY 4.0, https://commons.wikimedia.org/wiki/File:KBAYLogo.png, scaled
+- Primediaplus, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Kfm_logo_2025.png, scaled
+- Protoimitus, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:RADIOPORI-LOGO.jpg, scaled
 - RC GRUPĖ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:ROCK_FM.png, scaled
+- RadfordMedia, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KDKD_Logo_2026.jpg, scaled
+- Radio 10, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Logo-radio10.svg, scaled
+- Radio Cooperativa, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Radio_cooperativa.jpg, scaled
+- Radio Radicale, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Radioradicale_logo.png, scaled
+- Radio station, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KDCZ_Sasquatch_107.7_Rochester_2021.png, scaled
+- RadioCityFR, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Radio_Zinzine.png, scaled
 - Radiodifusora Del Plata S.A., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Radio_Del_Plata_%28Logo_2020%29.jpg, scaled
 - Radiofabrik - Verein Freier Rundfunk Salzburg, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Rf_logo2008badge.svg, scaled
+- Radiowestfife, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Radio_West_Fife_logo.jpg, scaled
 - Reeves12, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KGOU_logo.png, scaled
+- Regions, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Radio_Identidad.jpg, scaled
+- Rich5674, CC BY 3.0, https://commons.wikimedia.org/wiki/File:WAYX-Wikipedia-image.png, scaled
+- Rockland Radio, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rockland_Radio_Logo.jpg, scaled
 - SJConsulting, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Logo_Champagne_FM.png, scaled
 - Socialist Distancing, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hits_Radio.png, scaled
+- StevenGomez, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Radio_Libertaire_logo.png, scaled
 - TMETSJETSYT, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:98.7_The_Gator_Logo.webp, scaled
+- TMETSJETSYT, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:WPDH_Logo.jpg, scaled
+- TMETSJETSYT, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:WRRV_Logo.jpg, scaled
 - TaiTietäväinen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Radio-helsinki.png, scaled
+- Tonedebone, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lofty_88.9_logo.png, scaled
+- Unknown author Unknown author, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Logotipo_R%C3%A1dio_Iracema.jpg, scaled
+- Urijkomarov2023, CC BY 4.0, https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BB%D1%8F%D0%B3%D0%B5%D1%80_FM.png, scaled
+- Urijkomarov2023, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Radio_Nostalgie.png, scaled
 - Víctor244, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Logo_Radio_Tele-Taxi.jpg, scaled
-- WCDB Albany, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wcdbsmalllogo.png, scaled
+- WAQX - Cumulus Media Syracuse, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:95X_Syracuse_Rock_Alternative.png, scaled
+- Wesmora, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KBEE-FM_2020_300dpi.png, scaled
+- Z3rg1017s4, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:ITSARadio.png, scaled
+- Zespół oprawy graficznej Radia Wnet (?), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Radio_Wnet.png, scaled
+- cjay92.com, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CJAY92.png, scaled
 - https://felicidad.com.pe/, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Radio_Felicidad_2024.jpg, scaled
 - iHeartMedia, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KSSKHawaii-MAIN.png, scaled
 - iHeartMedia, Inc., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:MIX_102.9_LOGO.webp, scaled
+- ООО «Радио-Дача», CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Logo_Radio_Dacha.jpg, scaled
+- Юрій Комаров 2024, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Magic_Radio_%282026%29.png, scaled
 
 For commercial use take the open pack, or build one without the last two groups: python tools/build.py --without-licence non-commercial,terms-forbid
 A publisher who objects can have its data removed: see docs/REMOVAL.md.

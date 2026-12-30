@@ -1,20 +1,20 @@
 {
- "version": "2026.12.2",
+ "version": "2026.12.3",
  "date": "2026-12-29",
- "stations": 53251,
- "countries": 151,
- "logos": 7653,
- "websites": 16295,
- "fm": 102077,
- "am": 7337,
+ "stations": 53246,
+ "countries": 150,
+ "logos": 12040,
+ "websites": 16394,
+ "fm": 102193,
+ "am": 7373,
  "dab": 4361,
  "hd": 2590,
  "open": {
-  "stations": 39871,
+  "stations": 39866,
   "countries": 25,
-  "logos": 5875,
-  "websites": 195,
-  "fm": 56599,
+  "logos": 9117,
+  "websites": 196,
+  "fm": 56590,
   "am": 5769,
   "dab": 2337,
   "hd": 2508,
@@ -30,24 +30,24 @@
    "Spain",
    "France"
   ],
-  "size": "103.7MB",
-  "size_data": "5.5MB"
+  "size": "137.4MB",
+  "size_data": "5.6MB"
  },
- "size": "138.5MB",
- "size_data": "9.2MB",
+ "size": "183.2MB",
+ "size_data": "9.5MB",
  "levels": {
   "complete": 35,
   "most": 10,
   "major": 17,
   "national": 28,
-  "some": 61
+  "some": 60
  },
  "updates": {
-  "pack": "138.5MB",
-  "data": "32.9MB",
-  "data_gz": "9.2MB",
-  "pictures": 7611,
-  "pictures_file": "115.1MB",
+  "pack": "183.2MB",
+  "data": "33.6MB",
+  "data_gz": "9.5MB",
+  "pictures": 3554,
+  "pictures_file": "51.9MB",
   "picture": "10KB"
  },
  "fm_percent": {
@@ -192,8 +192,8 @@
    "source": "https://ttja.ee/sites/default/files/documents/2025-07/FMraadio_2025.07.04.pdf"
   },
   "ES": {
-   "percent": 86.5,
-   "have": 3913,
+   "percent": 87.7,
+   "have": 3971,
    "total": 4523,
    "unit": "transmitters",
    "whole": true,
@@ -212,8 +212,8 @@
    "source": "https://opendata.traficom.fi/api/v13/Radioasematiedot"
   },
   "FR": {
-   "percent": 85.2,
-   "have": 6821,
+   "percent": 85.1,
+   "have": 6812,
    "total": 8000,
    "unit": "transmitters",
    "whole": false,
@@ -604,6 +604,7 @@
  },
  "only_in_csv": [
   "Belize",
+  "Dominica",
   "Kuwait",
   "Liberia",
   "Malaysia",

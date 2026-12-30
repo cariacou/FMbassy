@@ -1,16 +1,20 @@
 table,station,key,field,src,url,conf,seen
 dab,nl-cgb9w,8349 E3 807C,label,onair-channels,,1,2026-12-29
 dab,nl-cgb9w,8349 E3 812B,label,onair-channels,,1,2026-12-29
-facts,nl-017ph,2,website,own-websites,https://www.bnr.nl/,2,2026-12-28
+facts,nl-017ph,3,website,own-websites,https://www.bnr.nl/,3,2026-12-28
+facts,nl-033p7,3,website,own-websites,https://www.skyradio.nl/zenders/kerst,3,2026-12-28
+facts,nl-0wre2,1,website,listed-radio-browser,https://backups.radio-browser.info/,1,2026-12-28
 facts,nl-0yar1,3,website,own-websites,https://zfmzoetermeer.nl/,3,2026-12-28
 facts,nl-13nna,2,website,own-websites,https://www.skyradio.nl/,2,2026-12-28
 facts,nl-1avxh,3,website,own-websites,https://npo.nl/,3,2026-12-29
 facts,nl-1hb17,3,website,own-websites,https://www.skyradio.nl/,3,2026-12-28
+facts,nl-1yw4h,3,website,own-websites,https://www.radio10.nl/,3,2026-12-28
 facts,nl-31m8d,3,website,own-websites,https://omroepzilt.nl/,3,2026-12-28
 facts,nl-3d8xy,3,website,own-websites,https://www.nhnieuws.nl/media/radio,3,2026-12-28
 facts,nl-3fjgw,3,website,own-websites,https://www.rn7.nl/,3,2026-12-28
 facts,nl-4d2k3,3,website,own-websites,https://www.radioveronica.nl/,3,2026-12-28
 facts,nl-4pf1m,2,website,own-websites,https://www.100p.nl/,2,2026-12-28
+facts,nl-4sph5,3,website,own-websites,https://amorfm.eu/,3,2026-12-29
 facts,nl-4yxfz,2,website,own-websites,https://www.sublime.nl/,2,2026-12-28
 facts,nl-5ppxm,3,website,own-websites,https://www.regio8.nl/,3,2026-12-28
 facts,nl-5zdnf,3,website,own-websites,https://www.538.nl/,3,2026-12-28
@@ -19,31 +23,37 @@ facts,nl-6w3vn,3,website,own-websites,https://studio040.nl/,3,2026-12-28
 facts,nl-74qhj,3,website,own-websites,https://www.radio10.nl/,3,2026-12-28
 facts,nl-7j8zs,2,website,own-websites,https://www.nporadio5.nl/,2,2026-12-28
 facts,nl-7pb9y,2,website,own-websites,https://www.nporadio2.nl/,2,2026-12-28
+facts,nl-828d4,3,website,own-websites,https://www.rtvdrenthe.nl/radio,3,2026-12-29
 facts,nl-84a6b,3,website,own-websites,https://omroepvenlo.nl/radio,3,2026-12-28
-facts,nl-9yeqw,3,website,own-websites,https://npo.nl/campus,3,2026-12-29
 facts,nl-akyzq,2,website,own-websites,https://www.nporadio1.nl/,2,2026-12-28
 facts,nl-aq31q,3,website,own-websites,https://www.radioveronica.nl/,3,2026-12-28
+facts,nl-cgb9w,2,website,own-websites,https://radiojnd.nl/,2,2026-12-29
+facts,nl-ck2g4,2,website,own-websites,https://yoursaferadio.nl/nl/index.html,2,2026-12-28
 facts,nl-esg64,2,website,own-websites,https://radiocontinu.nl/,2,2026-12-28
 facts,nl-f07qc,2,website,own-websites,https://kink.nl/,2,2026-12-28
+facts,nl-f25cj,1,website,listed-radio-browser,https://backups.radio-browser.info/,1,2026-12-28
 facts,nl-f6yqj,3,website,own-websites,https://www.omroeplvc.nl/,3,2026-12-28
 facts,nl-f8ajf,3,website,own-websites,https://www.omropfryslan.nl/fy/radio,3,2026-12-28
+facts,nl-fejry,2,website,own-websites,https://radiobnt.nl/,2,2026-12-29
 facts,nl-ffgaa,2,website,own-websites,https://radionl.fm/,2,2026-12-28
 facts,nl-j58za,3,website,own-websites,https://www.simone.nl/,3,2026-12-28
 facts,nl-kcnqq,3,website,own-websites,https://www.nporadio5.nl/sterrennl,3,2026-12-29
 facts,nl-mjk4v,3,website,own-websites,https://www.radioveronica.nl/,3,2026-12-28
-facts,nl-msp7d,2,website,own-websites,https://www.npo3fm.nl/,2,2026-12-28
+facts,nl-msp7d,3,website,own-websites,https://www.npo3fm.nl/,3,2026-12-28
 facts,nl-mw3xz,3,website,own-websites,https://1achterhoek.nl/,3,2026-12-28
+facts,nl-nzckd,3,website,own-websites,https://www.radio10.nl/zenders/radio-10-soul-jazz,3,2026-12-28
 facts,nl-r68ke,2,website,own-websites,https://freezfm.nl/,2,2026-12-28
 facts,nl-rh2x0,2,website,own-websites,https://www.twentefm.nl/,2,2026-12-28
 facts,nl-rrwv3,3,website,own-websites,https://www.538.nl/,3,2026-12-28
-facts,nl-sgfvg,3,website,own-websites,https://www.npoblend.nl/soul-jazz,3,2026-12-29
+facts,nl-t7trs,3,website,own-websites,https://www.radio10.nl/,3,2026-12-28
 facts,nl-ted0w,3,website,own-websites,https://haarlem105.nl/,3,2026-12-28
 facts,nl-tqjn7,2,website,own-websites,https://www.npoblend.nl/,2,2026-12-28
 facts,nl-v9mv3,3,website,own-websites,https://www.gld.nl/radio,3,2026-12-28
+facts,nl-vhvb9,1,website,listed-radio-browser,https://backups.radio-browser.info/,1,2026-12-28
 facts,nl-w2cb2,3,website,own-websites,https://www.l1.nl/radio,3,2026-12-28
 facts,nl-w635x,3,website,own-websites,https://www.radio10.nl/,3,2026-12-28
 facts,nl-wsrs5,3,website,own-websites,https://www.bnr.nl/businessbeats,3,2026-12-29
-facts,nl-xckhc,2,website,own-websites,https://www.npoklassiek.nl/,2,2026-12-28
+facts,nl-xckhc,3,website,own-websites,https://www.npoklassiek.nl/,3,2026-12-28
 facts,nl-yahs2,2,website,own-websites,https://www.slam.nl/,2,2026-12-28
 fm,nl-017ph,"100100 51.81,5.80 Nijmegen 83D1",erp_kw,nl-rdi-kavels,,3,2026-12-29
 fm,nl-017ph,"100100 51.81,5.80 Nijmegen 83D1",lat,nl-rdi-kavels,,3,2026-12-29

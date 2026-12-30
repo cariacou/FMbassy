@@ -133,6 +133,9 @@ def main():
             r["author"] = author(r)
         r.update({k: v for k, v in looks(r["hash"]).items() if k in ("width", "height")})
         put(r["hash"], os.path.join(OUT, *db.logo_file(r["station"]).split("/")))
+    for r in rest:  # one of them may stand for the station in a public tree
+        if r["basis"] == "free" and not r.get("author"):
+            r["author"] = author(r)
     shown, gone = {r["station"] for r in first}, 0
     for cc in lands:
         for folder, _, files in os.walk(os.path.join(OUT, cc)):
