@@ -1,20 +1,26 @@
 station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+nz-3zdvr,540,,,NZ-TKI,Taranaki,town,-39.07,174.08,,,,,3,nz-rhemamedia,2026-12-29
+nz-3zdvr,549,,,NZ-NTL,Kaitaia,town,-35.11,173.26,,,,,3,nz-rhemamedia,2026-12-29
 nz-3p0et,567,,,NZ-WGN,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-wv4r8,594,,,NZ-CAN,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-zt7rf,603,,,NZ-AUK,,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-3zdvr,621,,,NZ-OTA,Dunedin,town,-45.87,170.50,,,,,3,nz-rhemamedia,2026-12-29
+nz-3zdvr,621,,,NZ-NTL,Whangarei,town,-35.73,174.32,,,,,3,nz-rhemamedia,2026-12-29
 nz-8y9w8,657,,,NZ-WGN,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-3p0et,675,,,NZ-CAN,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-6yndy,702,,,NZ-CAN,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-skrvz,729,,,NZ-NTL,,,,,,,,,3,nz-nzme,2026-12-28
 nz-3p0et,756,,,NZ-AUK,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-skrvz,774,,,NZ-TKI,,,,,,,,,3,nz-nzme,2026-12-28
+nz-3zdvr,801,,,NZ-NSN,Nelson,town,-41.27,173.28,,,,,3,nz-rhemamedia,2026-12-29
+nz-3zdvr,855,,,NZ-WKO,Hamilton,town,-37.78,175.28,,,,,3,nz-rhemamedia,2026-12-29
 nz-skrvz,864,,,NZ-STL,,,,,,,,,3,nz-nzme,2026-12-28
 nz-skrvz,873,,,NZ-CAN,,,,,,,,,3,nz-nzme,2026-12-28
 nz-8y9w8,882,,,NZ-AUK,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-3p0et,918,,,NZ-CAN,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-skrvz,945,,,NZ-GIS,,,,,,,,,3,nz-nzme,2026-12-28
 nz-8y9w8,963,,,NZ-CAN,,,,,,,,,1,nz-wikipedia,2026-12-28
-nz-3zdvr,972,,,NZ-WGN,,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-3zdvr,972,,,NZ-WGN,Wellington,town,-41.29,174.78,,,,,3,nz-rhemamedia,2026-12-29
 nz-50nkw,990,,,NZ-AUK,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-skrvz,1008,,,NZ-BOP,,,,,,,,,3,nz-nzme,2026-12-28
 nz-skrvz,1026,,,NZ-NTL,,,,,,,,,3,nz-nzme,2026-12-28
@@ -28,7 +34,7 @@ nz-mj7kf,1161,,,NZ-WGN,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-skrvz,1197,,,NZ-MWT,,,,,,,,,3,nz-nzme,2026-12-28
 nz-1td6n,1233,,,NZ-WGN,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-1td6n,1242,,,NZ-CAN,,,,,,,,,1,nz-wikipedia,2026-12-28
-nz-3zdvr,1251,,,NZ-AUK,,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-3zdvr,1251,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-rhemamedia,2026-12-29
 nz-1td6n,1260,,,NZ-CAN,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-skrvz,1278,,,NZ-HKB,,,,,,,,,3,nz-nzme,2026-12-28
 nz-skrvz,1287,,,NZ-WTC,,,,,,,,,3,nz-nzme,2026-12-28
@@ -37,7 +43,8 @@ nz-2tgz5,1323,,,NZ-TKI,,,,,,,,,3,nz-nzme,2026-12-28
 nz-skrvz,1341,,,NZ-NSN NZ-TAS,,,,,,,,,3,nz-nzme,2026-12-28
 nz-42nwr,1386,,,NZ-AUK,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-skrvz,1395,,,NZ-OTA,,,,,,,,,3,nz-nzme,2026-12-28
+nz-3zdvr,1404,,,NZ-STL,Invercargill,town,-46.40,168.35,,,,,3,nz-rhemamedia,2026-12-29
 nz-86bab,1413,,,NZ-CAN,,,,,,,,,1,nz-wikipedia,2026-12-28
-nz-3zdvr,1503,,,NZ-CAN,,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-6yndy,1503,,,NZ-WGN,,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-3zdvr,1503,,,NZ-CAN,Christchurch,town,-43.53,172.63,,,,,3,nz-rhemamedia,2026-12-29
 nz-trv8t,1593,,,NZ-AUK,,,,,,,,,1,nz-wikipedia,2026-12-28

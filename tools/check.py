@@ -441,13 +441,13 @@ def check_origins(cc, data, rep):
             rep.error(r["_at"], f"{r['field']} is no field of {r['table']} that has a source of its own")
         elif not all(x[r["field"]] for x in found):
             rep.error(r["_at"], f"{r['field']} is empty in {found[0]['_at']}")
-        if r["url"] and (urlsplit(r["url"]).hostname or "").lower() in closed:
+        if r["url"] and ((urlsplit(r["url"]).hostname or "").lower() in closed or r["url"] in closed):
             rep.error(r["_at"], f"{r['url']}: a host that refuses programs or forbids the use (docs/BLOCKED.md)")
 
 
 def refused_hosts():
-    """Hosts no address in origins.csv may point to."""
-    return closed_hosts() | {(urlsplit(r["address"]).hostname or "").lower() for r in db.blocked().values() if r["status"] in ("forbidden", "refuses-programs", "asked", "removed")}
+    """Hosts no address in origins.csv may point to. Of Wikipedia only the article itself: another one is another source."""
+    return closed_hosts() | {r["address"] if db.from_wikipedia({"url": r["address"]}) else (urlsplit(r["address"]).hostname or "").lower() for r in db.blocked().values() if r["status"] in ("forbidden", "refuses-programs", "asked", "removed")}
 
 
 def check_lost_hosts(data, rep):

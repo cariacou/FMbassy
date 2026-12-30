@@ -33,7 +33,7 @@ or mirror of it. `replaced_by` names the sources that did, `missing` what nobody
 | DE | de-br-radiodns (names, FM, DAB, PI, logos)<br>de-hr-radiodns (names, FM, DAB, PI, logos)<br>de-mdr-radiodns (names, FM, DAB, PI, logos)<br>de-ndr-radiodns (names, FM, DAB, PI, logos)<br>de-okerwelle-radiodns (names, FM, DAB, PI, logos)<br>de-rb-radiodns (names, FM, DAB, PI, logos)<br>de-rbb-radiodns (names, FM, DAB, PI, logos)<br>de-sr-radiodns (names, FM, DAB, PI, logos)<br>de-swr-radiodns (names, FM, DAB, PI, logos)<br>de-wdr-radiodns (names, FM, DAB, PI, logos) |
 | DK | car-radio-logo-packs (names, PI, DAB) |
 | EE | car-radio-logo-packs (names, PI, DAB) |
-| ES | cac-map (names, FM)<br>car-radio-logo-packs (names, PI, DAB) |
+| ES | cac-map (names, FM)<br>car-radio-logo-packs (names, PI, DAB)<br>es-los40-emisoras (names, FM): still missing here: the transmitters by town that no other source names<br>es-wikipedia-anexo-los40 (names, FM): still missing here: about 60 towns of LOS40 |
 | FR | arcom-rds (names, PI)<br>car-radio-logo-packs (names, PI, DAB)<br>fr-rds-station-db (names, PI, logos) |
 | GA | rfi-africa-fm (names, FM) |
 | GB | ie-frequency-finder (names, FM): still missing here: most transmitters of the private stations<br>radioplayer (names, PI, DAB, logos) |
@@ -43,7 +43,7 @@ or mirror of it. `replaced_by` names the sources that did, `missing` what nobody
 | GR | car-radio-logo-packs (names, PI, DAB) |
 | GW | rfi-africa-fm (names, FM) |
 | HR | car-radio-logo-packs (names, PI, DAB) |
-| IE | car-radio-logo-packs (names, PI, DAB)<br>ie-bdxc (names, FM): still missing here: most transmitters of the private stations<br>ie-frequency-finder (names, FM): still missing here: most transmitters of the private stations |
+| IE | car-radio-logo-packs (names, PI, DAB)<br>ie-bdxc (names, FM): still missing here: most transmitters of the private stations<br>ie-frequency-finder (names, FM): still missing here: most transmitters of the private stations<br>ie-onic-stations (FM): still missing here: confirmation of their frequencies, which only Wikipedia names |
 | IS | car-radio-logo-packs (names, PI, DAB) |
 | IT | car-radio-logo-packs (names, PI, DAB)<br>it-agcom (FM, DAB): still missing here: official sites and powers; most local stations<br>it-codicepirds (PI)<br>it-fluidstreamorg-radiodns (names, FM, DAB, PI, logos)<br>it-mitologyit-radiodns (names, FM, DAB, PI, logos): still missing here: its DAB service ids<br>it-monitor-radiotv (FM, PI): still missing here: sites of the RAI transmitters<br>it-rdfit-radiodns (names, FM, DAB, PI, logos): still missing here: its DAB service ids |
 | KM | rfi-africa-fm (names, FM) |
@@ -186,6 +186,28 @@ Station list. Connoisseur Media, <https://connoisseurmedia.com/brands/>
 - Still missing here: the names of its stations that no other source gives
 - What would change it: Consent of Connoisseur Media
 
+### es-los40-emisoras
+
+Emisoras y frecuencias, LOS40 and LOS40 Classic. Prisa Radio, <https://los40.com/emisoras/>
+
+- Holds: names, FM; ES
+- Terms: Sociedad Española de Radiodifusión SLU [...] realiza una reserva expresa de las reproducciones y usos de las obras y otras prestaciones accesibles desde este sitio web a medios de lectura mecánica [...] así como frente a cualquier utilización de sus contenidos por tecnologías de inteligencia artificial, sea cual sea su naturaleza y finalidad. (<https://los40.com/los40_classic/>)
+- Checked: 2026-12-29
+- Used instead: Wikipedia's articles tied to the ministry's licences (es_alternatives.py)
+- Still missing here: the transmitters by town that no other source names
+- What would change it: Consent of Prisa Radio
+
+### es-wikipedia-anexo-los40
+
+Anexo:Frecuencias de Los 40 (España). Wikipedia contributors, <https://es.wikipedia.org/wiki/Anexo:Frecuencias_de_Los_40_(Espa%C3%B1a)>
+
+- Holds: names, FM; ES
+- Terms: The article cites FMSCAN (fmscan.org) as a source of its frequencies: its data may not come in. (<https://www.fmlist.org/>)
+- Checked: 2026-12-29
+- Used instead: Articles on the local stations and on towns (es-wikipedia-local)
+- Still missing here: about 60 towns of LOS40
+- What would change it: Another source for each frequency
+
 ### esne-stations
 
 Station list and pages. El Sembrador Ministries, <https://esneradio.com>
@@ -217,6 +239,17 @@ Station lists of WayFM and KSBJ. Hope Media Group, <https://www.wayfm.com/statio
 - Used instead: The regulator's list and, where it has one, a second source
 - Still missing here: the names of its stations that no other source gives
 - What would change it: Consent of Hope Media Group
+
+### ie-onic-stations
+
+Ways to listen: Cork's 96FM, C103, FM104, Q102, Live 95, LMFM. Onic, <https://www.96fm.ie/on-air/ways-to-listen/>
+
+- Holds: FM; about 6 stations; IE
+- Terms: You may not [...] index, catalogue, compile, or create a database or other collection of any portion of the Services or Content [or] extract any data or metadata from any Content or the Service (<https://broadcasting.news/terms-of-use>)
+- Checked: 2026-12-29
+- Used instead: Wikipedia's articles (ie-wikipedia-stations)
+- Still missing here: confirmation of their frequencies, which only Wikipedia names
+- What would change it: Consent of Onic
 
 ### iheart-stations
 

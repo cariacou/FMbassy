@@ -339,7 +339,8 @@ SHARE_ALIKE = "CC-BY-SA"
 # Licence groups whose material may be in a pack under CC BY 4.0. The full pack also takes LIMITED ones; any other licence goes into no pack.
 OPEN_LICENCES = {"CC0", "CC-BY", "CC-BY-AU", "OGL-UK", "OGL-CANADA", "OGDL-TAIWAN", "ETALAB", "LICENSEREF-PUBLIC-DOMAIN", "LICENSEREF-US-PUBLIC-DOMAIN",
                  "LICENSEREF-BR-PUBLIC-DOMAIN", "LICENSEREF-PDL", "LICENSEREF-KOGL", "LICENSEREF-OPENDATA-SWISS-OPEN-USE", "LICENSEREF-ZA-OFFICIAL-TEXT",
-                 "LICENSEREF-PL-PUBLIC-SECTOR-INFORMATION", "LICENSEREF-HK-DATA-GOV-HK", "LICENSEREF-CZ-OPEN-DATA-NO-RIGHTS", "LICENSEREF-ES-MTDFP-REUSE"}
+                 "LICENSEREF-PL-PUBLIC-SECTOR-INFORMATION", "LICENSEREF-HK-DATA-GOV-HK", "LICENSEREF-CZ-OPEN-DATA-NO-RIGHTS", "LICENSEREF-ES-MTDFP-REUSE",
+                 "LICENSEREF-ES-BOE-REUTILIZACION"}
 NONE_STATED = "NONE-STATED"        # no terms found, or only a general copyright notice
 NON_COMMERCIAL = "NON-COMMERCIAL"  # reuse allowed for non-commercial purposes only, on the conditions quoted in `terms`
 TERMS_FORBID = "TERMS-FORBID"      # the site's general terms forbid copying its contents; only single facts were taken, removable on request

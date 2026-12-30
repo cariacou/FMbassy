@@ -17,7 +17,7 @@ nz-kpqgt,9210,F1,,88600,,,NZ-OTA,Dunedin,town,-45.87,170.50,,,,,3,nz-nzme,2026-1
 nz-ac5aw,9246,F1,,88600,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-mediaworks,2026-12-29
 nz-bnt9z,,,,88700,,,NZ-OTA,Central Otago,,,,,,,,3,nz-mediaworks,2026-12-29
 nz-afdc4,,,,88700,,,NZ-HKB,Hawke's Bay,town,-39.49,176.91,,,,,3,nz-mediaworks,2026-12-29
-nz-2ggx8,,,,88700,,,NZ-WGN,Masterton (Pariwhariki Trig),town,-40.96,175.66,,,,,1,nz-wikipedia,2026-12-28
+nz-2ggx8,,,,88700,,,NZ-WGN,Wairarapa,town,-40.96,175.66,,,,,3,nz-rhemamedia,2026-12-29
 nz-kpqgt,,,,88800,,,NZ-OTA,Queenstown,town,-45.03,168.66,,,,,3,nz-nzme,2026-12-29
 nz-bnt9z,,,,88800,,,NZ-WKO,Taupo,town,-38.68,176.08,,,,,3,nz-mediaworks,2026-12-29
 nz-bnt9z,,,,88800,,,NZ-MWT,Whanganui,town,-39.93,175.05,,,,,3,nz-mediaworks,2026-12-29
@@ -27,6 +27,7 @@ nz-xnas0,,,,88900,,,NZ-MBH,Blenheim,town,-41.52,173.95,,,,,3,nz-station-pages,20
 nz-bnt9z,9244,F1,,88900,,,NZ-CAN,Canterbury,town,-43.53,172.63,,,,,3,nz-mediaworks,2026-12-29
 nz-afdc4,9561,F1,,88900,,,NZ-AUK,Rodney,town,-36.40,174.67,,,,,3,nz-mediaworks,2026-12-29
 nz-eqbnq,,,,89000,,,NZ-MWT,Palmerston North,town,-40.36,175.61,,,,,3,nz-rnz-frequencies,2026-12-29
+nz-3zdvr,,,,89000,,,NZ-OTA,Wanaka,town,-44.70,169.15,,,,,3,nz-rhemamedia,2026-12-29
 nz-br3kz,9033,F1,,89000,,,NZ-WKO,Hamilton,town,-37.78,175.28,,,,,3,nz-station-pages,2026-12-29
 nz-afdc4,,,,89100,,,NZ-WKO,Coromandel Peninsula,,,,,,,,3,nz-mediaworks,2026-12-29
 nz-1td6n,,,,89100,,,NZ-WTC,Hokitika,town,-42.72,170.97,,,,,3,nz-station-pages,2026-12-29
@@ -47,6 +48,7 @@ nz-kpqgt,,,,89400,,,NZ-BOP,Bay of Plenty,town,-37.69,176.17,,,,,3,nz-nzme,2026-1
 nz-afdc4,,,,89400,,,NZ-CAN,Twizel,town,-44.26,170.10,,,,,3,nz-mediaworks,2026-12-29
 nz-skrvz,9215,F1,,89400,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-nzme,2026-12-29
 nz-f17cz,9219,F1,,89400,,,NZ-OTA,Dunedin,town,-45.87,170.50,,,,,3,nz-nzme,2026-12-29
+nz-3zdvr,,,,89500,,,NZ-OTA,Cromwell,town,-45.04,169.20,,,,,3,nz-rhemamedia,2026-12-29
 nz-f17cz,,,,89500,,,NZ-HKB,Hawke's Bay,town,-39.49,176.91,,,,,3,nz-nzme,2026-12-29
 nz-skrvz,,,,89500,,,NZ-WGN,Kāpiti,town,-40.92,175.02,,,,,3,nz-nzme,2026-12-29
 nz-ene1v,,,,89500,,,NZ-BOP,Rotorua,town,-38.14,176.25,,,,,3,nz-nzme,2026-12-29
@@ -114,6 +116,7 @@ nz-feawt,,,,91000,,,NZ-CAN,Mackenzie Country,,,,,,,,3,nz-mediaworks,2026-12-29
 nz-jx86p,,,,91000,,,NZ-BOP,Tauranga,town,-37.69,176.17,,,,,3,nz-nzme,2026-12-29
 nz-kpqgt,9210,F1,,91000,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-nzme,2026-12-29
 nz-8n652,93EE,F1,,91000,,,NZ-TAS,Takaka,town,-40.85,172.80,,,,,3,nz-station-pages,2026-12-29
+nz-2ggx8,,,,91100,,,NZ-OTA,Cromwell,town,-45.04,169.20,,,,,3,nz-rhemamedia,2026-12-29
 nz-kpqgt,,,,91100,,,NZ-WGN,Kāpiti,town,-40.92,175.02,,,,,3,nz-nzme,2026-12-29
 nz-1td6n,,,,91100,,,NZ-WGN,Masterton,town,-40.96,175.66,,,,,3,nz-station-pages,2026-12-29
 nz-eqbnq,,,,91100,,,NZ-HKB,Napier,town,-39.49,176.91,,,,,3,nz-rnz-frequencies,2026-12-29
@@ -122,25 +125,27 @@ nz-eqbnq,,,,91200,,,NZ-NSN,Nelson,town,-41.27,173.28,,,,,3,nz-rnz-frequencies,20
 nz-56jyd,,,,91200,,,NZ-OTA,Queenstown,town,-45.03,168.66,,,,,3,nz-mediaworks,2026-12-29
 nz-f17cz,,,,91200,,,NZ-TKI,South Taranaki,town,-39.59,174.28,,,,,3,nz-nzme,2026-12-29
 nz-1td6n,,,,91200,,,NZ-WKO,Taupo,town,-38.68,176.08,,,,,3,nz-station-pages,2026-12-29
+nz-2ggx8,,,,91200,,,NZ-STL,Te Anau,town,-45.42,167.72,,,,,3,nz-rhemamedia,2026-12-29
 nz-8n652,,,,91200,,,NZ-MWT,Whanganui,town,-39.93,175.05,,,,,3,nz-station-pages,2026-12-29
 nz-60t6z,,,,91300,,,NZ-OTA,Balclutha,town,-46.23,169.75,,,,,3,nz-nzme,2026-12-29
 nz-feawt,,,,91300,,,NZ-MBH,Marlborough,town,-41.52,173.95,,,,,3,nz-mediaworks,2026-12-29
 nz-kpqgt,9210,F1,,91300,,,NZ-CAN,Christchurch,town,-43.53,172.63,,,,,3,nz-nzme,2026-12-29
+nz-3zdvr,,,,91400,,,NZ-MWT,Manawatū,town,-40.36,175.61,,,,,3,nz-rhemamedia,2026-12-29
 nz-8n652,,,,91400,,,NZ-OTA,Wanaka,town,-44.70,169.15,,,,,3,nz-station-pages,2026-12-29
 nz-eqbnq,9203,F1,,91400,,,NZ-WKO,Hamilton,town,-37.78,175.28,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-eqbnq,9203,F1,,91400,,,NZ-BOP,Tauranga,town,-37.69,176.17,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-6yndy,,,,91500,,,NZ-WTC,Greymouth,town,-42.47,171.20,,,,,3,nz-nzme,2026-12-29
 nz-f17cz,,,,91500,,,NZ-CAN,Kaikoura,town,-42.42,173.68,,,,,3,nz-nzme,2026-12-29
-nz-2ggx8,,,,91500,,,NZ-MBH,Picton (Mt Freeth),town,-41.29,174.01,,,,,1,nz-wikipedia,2026-12-29
+nz-2ggx8,,,,91500,,,NZ-MBH,Picton,town,-41.29,174.01,,,,,3,nz-rhemamedia,2026-12-29
 nz-feawt,,,,91500,,,NZ-CAN,Timaru,town,-44.4,171.25,,,,,3,nz-mediaworks,2026-12-29
 nz-t8fdc,,,,91600,,,NZ-STL,Southland,town,-46.40,168.35,,,,,3,nz-mediaworks,2026-12-29
 nz-eqbnq,9203,F1,,91600,,,NZ-TKI,New Plymouth,town,-39.07,174.08,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-afdc4,9563,F1,,91600,,,NZ-NTL,Northland,,,,,,,,3,nz-mediaworks,2026-12-29
-nz-2ggx8,,,,91700,,,NZ-CAN,Ashburton,town,-43.9,171.73,,,,,1,nz-wikipedia,2026-12-28
+nz-2ggx8,,,,91700,,,NZ-CAN,Ashburton,town,-43.9,171.73,,,,,3,nz-rhemamedia,2026-12-29
 nz-6yndy,,,,91700,,,NZ-CAN,Christchurch,town,-43.53,172.63,,,,,3,nz-nzme,2026-12-29
 nz-bnt9z,,,,91700,,,NZ-WGN,Wellington,town,-41.29,174.78,,,,,3,nz-mediaworks,2026-12-29
 nz-kpqgt,,,,91700,,,NZ-WTC,Westport,town,-41.75,171.60,,,,,3,nz-nzme,2026-12-29
-nz-3zdvr,,,,91800,,,NZ-CAN,Twizel (ECNZ),town,-44.26,170.10,,,,,1,nz-wikipedia,2026-12-29
+nz-3zdvr,,,,91800,,,NZ-CAN,Twizel,town,-44.26,170.10,,,,,3,nz-rhemamedia,2026-12-29
 nz-bnt9z,9244,F1,,91800,,,NZ-OTA,Otago,town,-45.87,170.50,,,,,3,nz-mediaworks,2026-12-29
 nz-afdc4,9562,F1,,91800,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-mediaworks,2026-12-29
 nz-9znqs,,,,91900,,,NZ-HKB,Hawke's Bay,town,-39.49,176.91,,,,,3,nz-mediaworks,2026-12-29
@@ -151,12 +156,14 @@ nz-afdc4,,,,92000,,,NZ-NTL,Kerikeri,town,-35.23,173.95,,,,,3,nz-mediaworks,2026-
 nz-3p0et,,,,92000,,,NZ-STL,Milford Sound,town,-44.67,167.92,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-afdc4,9562,F1,,92000,,,NZ-OTA,Queenstown,town,-45.03,168.66,,,,,3,nz-mediaworks,2026-12-29
 nz-afdc4,9562,F1,,92000,,,NZ-TAS,Takaka,town,-40.85,172.80,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,92100,,,NZ-OTA,Balclutha,town,-46.23,169.75,,,,,3,nz-rhemamedia,2026-12-29
 nz-skrvz,,,,92100,,,NZ-MBH,Blenheim,town,-41.52,173.95,,,,,3,nz-nzme,2026-12-29
 nz-afdc4,9562,F1,,92100,,,NZ-CAN,Canterbury,town,-43.53,172.63,,,,,3,nz-mediaworks,2026-12-29
 nz-hjdge,,,,92200,,,NZ-WKO,Coromandel,town,-36.76,175.50,,,,,3,nz-station-pages,2026-12-29
 nz-afdc4,,,,92200,,,NZ-MWT,Manawatū,town,-40.36,175.61,,,,,3,nz-mediaworks,2026-12-29
 nz-w84y7,,,,92200,,,NZ-OTA,Wanaka,town,-44.70,169.15,,,,,3,nz-nzme,2026-12-29
 nz-afdc4,9562,F1,,92200,,,NZ-WKO,Waikato,town,-37.78,175.28,,,,,3,nz-mediaworks,2026-12-29
+nz-3zdvr,,,,92300,,,NZ-WTC,Greymouth,town,-42.47,171.20,,,,,3,nz-rhemamedia,2026-12-29
 nz-feawt,,,,92300,,,NZ-MBH,Picton,town,-41.29,174.01,,,,,3,nz-mediaworks,2026-12-29
 nz-t8fdc,,,,92300,,,NZ-CAN,Timaru,town,-44.4,171.25,,,,,3,nz-mediaworks,2026-12-29
 nz-2tgz5,,,,92400,,,NZ-STL,Southland,town,-46.40,168.35,,,,,3,nz-nzme,2026-12-29
@@ -165,11 +172,13 @@ nz-hjdge,96F5,F1,,92400,,,NZ-WKO,Huntly,town,-37.56,175.16,,,,,3,nz-station-page
 nz-hjdge,96F5,F1,,92400,,,NZ-WKO,Te Aroha,town,-37.53,175.71,,,,,3,nz-station-pages,2026-12-29
 nz-hjdge,96F5,F1,,92400,,,NZ-WKO,Thames,town,-37.14,175.54,,,,,3,nz-station-pages,2026-12-29
 nz-60t6z,,,,92500,,,NZ-CAN,Ashburton,town,-43.9,171.73,,,,,3,nz-nzme,2026-12-29
+nz-3zdvr,,,,92500,,,NZ-HKB,Wairoa,town,-39.04,177.42,,,,,3,nz-rhemamedia,2026-12-29
 nz-eqbnq,,,,92500,,,NZ-WGN,Wellington,town,-41.29,174.78,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-6yndy,,,,92500,,,NZ-WTC,Westport,town,-41.75,171.60,,,,,3,nz-nzme,2026-12-29
 nz-eqbnq,,,,92600,,,NZ-OTA,Dunedin,town,-45.87,170.50,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-9znqs,,,,92600,,,NZ-BOP,Tauranga,town,-37.69,176.17,,,,,3,nz-mediaworks,2026-12-29
 nz-eqbnq,9203,F1,,92600,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-rnz-frequencies,2026-12-29
+nz-3zdvr,,,,92700,,,NZ-OTA,Alexandra,town,-45.25,169.37,,,,,3,nz-rhemamedia,2026-12-29
 nz-f17cz,,,,92700,,,NZ-WGN,"Kāpiti, Horowhenua",town,-40.92,175.02,,,,,3,nz-nzme,2026-12-29
 nz-xe2wp,,,,92700,,,NZ-WGN,Masterton,town,-40.96,175.66,,,,,3,nz-station-pages,2026-12-29
 nz-feawt,,,,92700,,,NZ-BOP,Rotorua,town,-38.14,176.25,,,,,3,nz-mediaworks,2026-12-29
@@ -200,19 +209,23 @@ nz-bnt9z,,,,93300,,,NZ-CAN,Ashburton,town,-43.9,171.73,,,,,3,nz-mediaworks,2026-
 nz-jx86p,,,,93300,,,NZ-WGN,Wellington,town,-41.29,174.78,,,,,3,nz-nzme,2026-12-29
 nz-1td6n,,,,93300,,,NZ-WTC,Westport,town,-41.75,171.60,,,,,3,nz-station-pages,2026-12-29
 nz-ene1v,9216,F1,,93300,,,NZ-CAN,Christchurch,town,-43.53,172.63,,,,,3,nz-nzme,2026-12-29
+nz-2ggx8,,,,93400,,,NZ-TAS,Golden Bay,town,-40.85,172.80,,,,,3,nz-rhemamedia,2026-12-29
 nz-3p0et,,,,93400,,,NZ-CAN,Lake Tekapo,town,-44.01,170.48,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-afdc4,,,,93400,,,NZ-BOP,Tauranga,town,-37.69,176.17,,,,,3,nz-mediaworks,2026-12-29
 nz-feawt,9213,F1,,93400,,,NZ-OTA,Dunedin,town,-45.87,170.50,,,,,3,nz-mediaworks,2026-12-29
 nz-t8fdc,9572,F1,,93400,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-mediaworks,2026-12-29
 nz-9znqs,,,,93500,,,NZ-OTA,Central Otago,,,,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,93500,,,NZ-HKB,Hawke's Bay,town,-39.49,176.91,,,,,3,nz-rhemamedia,2026-12-29
 nz-1td6n,,,,93500,,,NZ-WGN,Paraparaumu,town,-40.92,175.02,,,,,3,nz-station-pages,2026-12-29
+nz-3zdvr,,,,93500,,,NZ-BOP,Rotorua,town,-38.14,176.25,,,,,3,nz-rhemamedia,2026-12-29
 nz-108cr,,,,93500,,,NZ-MWT,Taumarunui,town,-38.88,175.26,,,,,3,nz-station-pages,2026-12-29
 nz-9znqs,,,,93500,,,NZ-WGN,Wairarapa,town,-40.96,175.66,,,,,3,nz-mediaworks,2026-12-29
 nz-afdc4,,,,93600,,,NZ-NTL,Mangawhai,town,-36.12,174.57,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,93600,,,NZ-NSN,Nelson,town,-41.27,173.28,,,,,3,nz-rhemamedia,2026-12-29
 nz-1td6n,,,,93600,,,NZ-OTA,Queenstown,town,-45.03,168.66,,,,,3,nz-station-pages,2026-12-29
 nz-afdc4,,,,93600,,,NZ-WKO,Taupo,town,-38.68,176.08,,,,,3,nz-mediaworks,2026-12-29
 nz-afdc4,,,,93700,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
-nz-2ggx8,,,,93700,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28
+nz-2ggx8,,,,93700,,,NZ-MBH,Blenheim,town,-41.52,173.95,,,,,3,nz-rhemamedia,2026-12-29
 nz-ene1v,,,,93700,,,NZ-WGN,Wellington,town,-41.29,174.78,,,,,3,nz-nzme,2026-12-29
 nz-feawt,9213,F1,,93700,,,NZ-CAN,Canterbury,town,-43.53,172.63,,,,,3,nz-mediaworks,2026-12-29
 nz-9znqs,,,,93800,,,NZ-OTA,Wanaka,town,-44.70,169.15,,,,,3,nz-mediaworks,2026-12-29
@@ -227,12 +240,14 @@ nz-bnt9z,,,,94000,,,NZ-NTL,Northland,,,,,,,,3,nz-mediaworks,2026-12-29
 nz-56jyd,,,,94000,,,NZ-STL,Southland,town,-46.40,168.35,,,,,3,nz-mediaworks,2026-12-29
 nz-bnt9z,,,,94000,,,NZ-TKI,Taranaki,town,-39.07,174.08,,,,,3,nz-mediaworks,2026-12-29
 nz-3p0et,,,,94000,,,NZ-WKO,Te Kuiti,town,-38.34,175.17,,,,,3,nz-rnz-frequencies,2026-12-29
+nz-2ggx8,,,,94100,,,NZ-CAN,Christchurch,town,-43.53,172.63,,,,,3,nz-rhemamedia,2026-12-29
 nz-feawt,,,,94100,,,NZ-GIS,Gisborne,town,-38.65,178.00,,,,,3,nz-mediaworks,2026-12-29
 nz-7xdb2,,,,94100,,,NZ-CAN,Mt Hutt Ski Field,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-afdc4,,,,94100,,,NZ-TAS,Murchison,town,-41.80,172.33,,,,,3,nz-mediaworks,2026-12-29
-nz-2ggx8,,,,94100,,,NZ-CAN,Sumner (Tuawera Tce),town,-43.57,172.76,,,,,1,nz-wikipedia,2026-12-29
+nz-2ggx8,,,,94100,,,NZ-CAN,Rangiora,town,-43.30,172.58,,,,,3,nz-rhemamedia,2026-12-29
 nz-feawt,,,,94100,,,NZ-HKB,Wairoa,town,-39.04,177.42,,,,,3,nz-mediaworks,2026-12-29
 nz-t8fdc,,,,94100,,,NZ-WGN,Wellington,town,-41.29,174.78,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,94200,,,NZ-OTA,Dunedin,town,-45.87,170.50,,,,,3,nz-rhemamedia,2026-12-29
 nz-afdc4,,,,94200,,,NZ-CAN,Lake Tekapo,town,-44.01,170.48,,,,,3,nz-mediaworks,2026-12-29
 nz-feawt,,,,94200,,,NZ-BOP,Tauranga,town,-37.69,176.17,,,,,3,nz-mediaworks,2026-12-29
 nz-bnt9z,9244,F1,,94200,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-mediaworks,2026-12-29
@@ -240,8 +255,10 @@ nz-afdc4,,,,94300,,,NZ-OTA,Cromwell,town,-45.04,169.20,,,,,3,nz-mediaworks,2026-
 nz-9znqs,,,,94300,,,NZ-WGN,Kāpiti,town,-40.92,175.02,,,,,3,nz-mediaworks,2026-12-29
 nz-skrvz,,,,94300,,,NZ-BOP,Rotorua,town,-38.14,176.25,,,,,3,nz-nzme,2026-12-29
 nz-kpqgt,,,,94300,,,NZ-WGN,Wairarapa,town,-40.96,175.66,,,,,3,nz-nzme,2026-12-29
+nz-3zdvr,,,,94400,,,NZ-OTA,Queenstown,town,-45.03,168.66,,,,,3,nz-rhemamedia,2026-12-29
 nz-1td6n,,,,94400,,,NZ-NTL,Russell,town,-35.26,174.12,,,,,3,nz-station-pages,2026-12-29
 nz-feawt,,,,94400,,,NZ-WKO,Taupo,town,-38.68,176.08,,,,,3,nz-mediaworks,2026-12-29
+nz-3zdvr,,,,94400,,,NZ-STL,Te Anau,town,-45.42,167.72,,,,,3,nz-rhemamedia,2026-12-29
 nz-afdc4,,,,94400,,,NZ-NTL,Tutukaka,town,-35.60,174.53,,,,,3,nz-mediaworks,2026-12-29
 nz-9znqs,,,,94400,,,NZ-MWT,Whanganui,town,-39.93,175.05,,,,,3,nz-mediaworks,2026-12-29
 nz-feawt,9213,F1,,94400,,,NZ-NSN,Nelson,town,-41.27,173.28,,,,,3,nz-mediaworks,2026-12-29
@@ -249,7 +266,10 @@ nz-2tgz5,,,,94500,,,NZ-MBH,Marlborough,town,-41.52,173.95,,,,,3,nz-nzme,2026-12-
 nz-t8fdc,9572,F1,,94500,,,NZ-CAN,Christchurch,town,-43.53,172.63,,,,,3,nz-mediaworks,2026-12-29
 nz-n29ns,,,,94600,,,NZ-AUK,Great Barrier Island Station Rock,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-56jyd,,,,94600,,,NZ-MWT,Manawatū,town,-40.36,175.61,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,94600,,,NZ-BOP,Tauranga,town,-37.69,176.17,,,,,3,nz-rhemamedia,2026-12-29
+nz-2ggx8,,,,94600,,,NZ-WKO,Waikato,town,-37.78,175.28,,,,,3,nz-rhemamedia,2026-12-29
 nz-2tgz5,,,,94600,,,NZ-OTA,Wanaka,town,-44.70,169.15,,,,,3,nz-nzme,2026-12-29
+nz-2ggx8,,,,94700,,,NZ-WTC,Greymouth,town,-42.47,171.20,,,,,3,nz-rhemamedia,2026-12-29
 nz-afdc4,,,,94700,,,NZ-MBH,Picton,town,-41.29,174.01,,,,,3,nz-mediaworks,2026-12-29
 nz-f17cz,,,,94700,,,NZ-CAN,Timaru,town,-44.4,171.25,,,,,3,nz-nzme,2026-12-29
 nz-60t6z,,,,94800,,,NZ-STL,Gore,town,-46.10,168.94,,,,,3,nz-nzme,2026-12-29
@@ -258,11 +278,13 @@ nz-kpqgt,,,,94800,,,NZ-NTL,Whangarei,town,-35.73,174.32,,,,,3,nz-nzme,2026-12-29
 nz-3y7sr,9248,F1,,94800,,,NZ-TKI,New Plymouth,town,-39.07,174.08,,,,,3,nz-station-pages,2026-12-29
 nz-t8fdc,,,,94900,,,NZ-GIS,Gisborne,town,-38.65,178.00,,,,,3,nz-mediaworks,2026-12-29
 nz-hdg2c,,,,94900,,,NZ-WGN,Kaukau,town,-41.29,174.78,,,,,1,nz-wikipedia,2026-12-29
+nz-3zdvr,,,,94900,,,NZ-WTC,Westport,town,-41.75,171.60,,,,,3,nz-rhemamedia,2026-12-29
 nz-afdc4,9561,F1,,94900,,,NZ-CAN,Ashburton,town,-43.9,171.73,,,,,3,nz-mediaworks,2026-12-29
 nz-afdc4,9561,F1,,94900,,,NZ-CAN,Sumner,town,-43.57,172.76,,,,,3,nz-mediaworks,2026-12-29
 nz-2tcag,,,,95000,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-station-pages,2026-12-29
 nz-f17cz,,,,95000,,,NZ-BOP,Bay of Plenty,town,-37.69,176.17,,,,,3,nz-nzme,2026-12-29
 nz-afdc4,,,,95000,,,NZ-CAN,Fairlie,town,-44.10,170.83,,,,,3,nz-mediaworks,2026-12-29
+nz-3zdvr,,,,95000,,,NZ-MWT,Raetihi,town,-39.43,175.28,,,,,3,nz-rhemamedia,2026-12-29
 nz-xnas0,,,,95000,,,NZ-TAS,Takaka,town,-40.85,172.80,,,,,3,nz-station-pages,2026-12-29
 nz-eqbnq,,,,95100,,,NZ-CAN,Akaroa,town,-43.80,172.97,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-skrvz,,,,95100,,,NZ-OTA,Alexandra,town,-45.25,169.37,,,,,3,nz-nzme,2026-12-29
@@ -270,9 +292,11 @@ nz-c49qh,,,,95100,,,NZ-WGN,Forest Heights,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-feawt,,,,95100,,,NZ-HKB,Hawke's Bay,town,-39.49,176.91,,,,,3,nz-mediaworks,2026-12-29
 nz-56jyd,,,,95100,,,NZ-BOP,Rotorua,town,-38.14,176.25,,,,,3,nz-mediaworks,2026-12-29
 nz-feawt,,,,95100,,,NZ-WGN,Wairarapa,town,-40.96,175.66,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,95200,,,NZ-OTA,Oamaru,town,-45.10,170.97,,,,,3,nz-rhemamedia,2026-12-29
 nz-afdc4,,,,95200,,,NZ-NTL,Paihia,town,-35.28,174.09,,,,,3,nz-mediaworks,2026-12-29
 nz-bnt9z,,,,95200,,,NZ-OTA,Queenstown,town,-45.03,168.66,,,,,3,nz-mediaworks,2026-12-29
 nz-60t6z,,,,95200,,,NZ-OTA,Tapanui,town,-45.94,169.26,,,,,3,nz-nzme,2026-12-29
+nz-3zdvr,,,,95200,,,NZ-WKO,Taupo,town,-38.68,176.08,,,,,3,nz-rhemamedia,2026-12-29
 nz-feawt,,,,95200,,,NZ-MWT,Whanganui,town,-39.93,175.05,,,,,3,nz-mediaworks,2026-12-29
 nz-b48f8,9541,F1,,95200,,,NZ-NSN,Nelson,town,-41.27,173.28,,,,,3,nz-mediaworks,2026-12-29
 nz-56jyd,,,,95300,,,NZ-MBH,Blenheim,town,-41.52,173.95,,,,,3,nz-mediaworks,2026-12-29
@@ -296,6 +320,7 @@ nz-ene1v,9216,F1,,95800,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-nzme,2026-
 nz-jx86p,9217,F1,,95800,,,NZ-OTA,Dunedin,town,-45.87,170.50,,,,,3,nz-nzme,2026-12-29
 nz-kpqgt,,,,95900,,,NZ-HKB,Hawke's Bay,town,-39.49,176.91,,,,,3,nz-nzme,2026-12-29
 nz-2tgz5,,,,95900,,,NZ-WGN,"Kāpiti, Horowhenua",town,-40.92,175.02,,,,,3,nz-nzme,2026-12-29
+nz-3zdvr,,,,95900,,,NZ-WTC,Reefton,town,-42.12,171.87,,,,,3,nz-rhemamedia,2026-12-29
 nz-afdc4,,,,95900,,,NZ-BOP,Rotorua,town,-38.14,176.25,,,,,3,nz-mediaworks,2026-12-29
 nz-bnt9z,,,,95900,,,NZ-WGN,Wairarapa,town,-40.96,175.66,,,,,3,nz-mediaworks,2026-12-29
 nz-bnt9z,,,,96000,,,NZ-OTA,Oamaru,town,-45.10,170.97,,,,,3,nz-mediaworks,2026-12-29
@@ -304,10 +329,12 @@ nz-afdc4,,,,96000,,,NZ-STL,Te Anau,town,-45.42,167.72,,,,,3,nz-mediaworks,2026-1
 nz-ac5aw,,,,96000,,,NZ-MWT,Whanganui,town,-39.93,175.05,,,,,3,nz-mediaworks,2026-12-29
 nz-56jyd,9240,F1,,96000,,,NZ-NSN,Nelson,town,-41.27,173.28,,,,,3,nz-mediaworks,2026-12-29
 nz-8n652,93EE,F1,,96000,,,NZ-OTA,Queenstown,town,-45.03,168.66,,,,,3,nz-station-pages,2026-12-29
+nz-3zdvr,,,,96100,,,NZ-OTA,Balclutha,town,-46.23,169.75,,,,,3,nz-rhemamedia,2026-12-29
 nz-eqbnq,,,,96100,,,NZ-WGN,Lower Hutt,town,-41.22,174.92,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-9znqs,,,,96100,,,NZ-MBH,Marlborough,town,-41.52,173.95,,,,,3,nz-mediaworks,2026-12-29
 nz-cyfy9,,,,96100,,,NZ-CAN,Sugarloaf,tx,-43.60,172.65,,,,,1,nz-wikipedia,2026-12-29
 nz-1td6n,,,,96100,,,NZ-BOP,Whakatane,town,-37.96,176.99,,,,,3,nz-station-pages,2026-12-29
+nz-2ggx8,,,,96200,,,NZ-MWT,Palmerston North,town,-40.36,175.61,,,,,3,nz-rhemamedia,2026-12-29
 nz-f17cz,,,,96200,,,NZ-OTA,Wanaka,town,-44.70,169.15,,,,,3,nz-nzme,2026-12-29
 nz-jx86p,9217,F1,,96200,,,NZ-WKO,Waikato,town,-37.78,175.28,,,,,3,nz-nzme,2026-12-29
 nz-kpqgt,,,,96300,,,NZ-CAN,South Canterbury,,,,,,,,3,nz-nzme,2026-12-29
@@ -323,10 +350,11 @@ nz-f17cz,9219,F1,,96500,,,NZ-CAN,Sumner,town,-43.57,172.76,,,,,3,nz-nzme,2026-12
 nz-ac5aw,,,,96600,,,NZ-BOP,Tauranga,town,-37.69,176.17,,,,,3,nz-mediaworks,2026-12-29
 nz-b48f8,9541,F1,,96600,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-mediaworks,2026-12-29
 nz-b48f8,9541,F1,,96600,,,NZ-OTA,Dunedin,town,-45.87,170.50,,,,,3,nz-mediaworks,2026-12-29
-nz-2ggx8,,,,96700,,,NZ-WGN,Forest Heights,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-jx86p,,,,96700,,,NZ-HKB,Hawke's Bay,town,-39.49,176.91,,,,,3,nz-nzme,2026-12-29
+nz-2ggx8,,,,96700,,,NZ-WGN,Kāpiti,town,-40.92,175.02,,,,,3,nz-rhemamedia,2026-12-29
 nz-t8fdc,,,,96700,,,NZ-WKO,Mercury Bay,town,-36.83,175.70,,,,,3,nz-mediaworks,2026-12-29
 nz-2tgz5,,,,96700,,,NZ-BOP,Rotorua,town,-38.14,176.25,,,,,3,nz-nzme,2026-12-29
+nz-2ggx8,,,,96700,,,NZ-MWT,Taumarunui,town,-38.88,175.26,,,,,3,nz-rhemamedia,2026-12-29
 nz-t8fdc,9572,F1,,96700,,,NZ-OTA,Central Otago,,,,,,,,3,nz-mediaworks,2026-12-29
 nz-afdc4,,,,96800,,,NZ-OTA,,,,,,,,,3,nz-mediaworks,2026-12-28
 nz-afdc4,,,,96800,,,NZ-TKI,Oakura,town,-39.12,173.95,,,,,3,nz-mediaworks,2026-12-29
@@ -354,6 +382,7 @@ nz-k2eze,,,,97200,,,NZ-WKO,Turangi,town,-38.99,175.81,,,,,2,nz-tmp,2026-12-29
 nz-bnt9z,9244,F1,,97200,,,NZ-STL,Southland,town,-46.40,168.35,,,,,3,nz-mediaworks,2026-12-29
 nz-feawt,,,,97300,,,NZ-CAN,Ashburton,town,-43.9,171.73,,,,,3,nz-mediaworks,2026-12-29
 nz-eqbnq,,,,97300,,,NZ-GIS,Gisborne,town,-38.65,178.00,,,,,3,nz-rnz-frequencies,2026-12-29
+nz-3zdvr,,,,97300,,,NZ-TAS,Murchison,town,-41.80,172.33,,,,,3,nz-rhemamedia,2026-12-29
 nz-3p0et,,,,97300,,,NZ-CAN,Omarama,town,-44.49,169.97,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-eqbnq,,,,97300,,,NZ-NTL,Russell,town,-35.26,174.12,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-f17cz,,,,97300,,,NZ-WKO,Tokoroa,town,-38.23,175.87,,,,,3,nz-nzme,2026-12-29
@@ -365,9 +394,10 @@ nz-afdc4,9562,F1,,97400,,,NZ-OTA,Dunedin,town,-45.87,170.50,,,,,3,nz-mediaworks,
 nz-eqbnq,,,,97500,,,NZ-OTA,Alexandra,town,-45.25,169.37,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-t8fdc,,,,97500,,,NZ-HKB,Hawke's Bay,town,-39.49,176.91,,,,,3,nz-mediaworks,2026-12-29
 nz-bnt9z,,,,97500,,,NZ-WGN,Kāpiti,town,-40.92,175.02,,,,,3,nz-mediaworks,2026-12-29
-nz-3zdvr,,,,97500,,,NZ-WGN,Masterton (Pariwhariki Trig),town,-40.96,175.66,,,,,1,nz-wikipedia,2026-12-28
+nz-3zdvr,,,,97500,,,NZ-WGN,Masterton,town,-40.96,175.66,,,,,3,nz-rhemamedia,2026-12-29
 nz-f17cz,,,,97500,,,NZ-WTC,Reefton,town,-42.12,171.87,,,,,3,nz-nzme,2026-12-29
 nz-f17cz,,,,97500,,,NZ-BOP,Rotorua,town,-38.14,176.25,,,,,3,nz-nzme,2026-12-29
+nz-3zdvr,,,,97500,,,NZ-MWT,Taumarunui,town,-38.88,175.26,,,,,3,nz-rhemamedia,2026-12-29
 nz-t8fdc,,,,97600,,,NZ-NSN,Nelson,town,-41.27,173.28,,,,,3,nz-mediaworks,2026-12-29
 nz-t8fdc,,,,97600,,,NZ-OTA,Oamaru,town,-45.10,170.97,,,,,3,nz-mediaworks,2026-12-29
 nz-9znqs,,,,97600,,,NZ-OTA,Queenstown,town,-45.03,168.66,,,,,3,nz-mediaworks,2026-12-29
@@ -384,8 +414,9 @@ nz-9znqs,,,,98000,,,NZ-TKI,Taranaki,town,-39.07,174.08,,,,,3,nz-mediaworks,2026-
 nz-9znqs,,,,98000,,,NZ-NTL,Whangarei,town,-35.73,174.32,,,,,3,nz-mediaworks,2026-12-29
 nz-9znqs,9245,F1,,98000,,,NZ-STL,Southland,town,-46.40,168.35,,,,,3,nz-mediaworks,2026-12-29
 nz-skrvz,,,,98100,,,NZ-CAN,Ashburton,town,-43.9,171.73,,,,,3,nz-nzme,2026-12-29
-nz-2ggx8,,,,98100,,,NZ-WGN,Kaukau,town,-41.29,174.78,,,,,1,nz-wikipedia,2026-12-29
 nz-afdc4,,,,98100,,,NZ-OTA,Otematata,town,-44.61,170.19,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,98100,,,NZ-WGN,Wellington,town,-41.29,174.78,,,,,3,nz-rhemamedia,2026-12-29
+nz-2ggx8,,,,98200,,,NZ-MWT,Raetihi,town,-39.43,175.28,,,,,3,nz-rhemamedia,2026-12-29
 nz-3p0et,,,,98200,,,NZ-TAS,Takaka,town,-40.85,172.80,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-e6apa,90F5,F1,,98200,,,NZ-BOP,Tauranga,town,-37.69,176.17,,,,,3,nz-station-pages,2026-12-29
 nz-2tgz5,9520,F1,,98200,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-nzme,2026-12-29
@@ -411,6 +442,7 @@ nz-f17cz,9221,F1,,98600,,,NZ-WKO,Waikato,town,-37.78,175.28,,,,,3,nz-nzme,2026-1
 nz-t8fdc,,,,98700,,,NZ-MBH,Picton,town,-41.29,174.01,,,,,3,nz-mediaworks,2026-12-29
 nz-f17cz,,,,98700,,,NZ-CAN,South Canterbury,,,,,,,,3,nz-nzme,2026-12-29
 nz-f17cz,,,,98800,,,NZ-STL,Southland,town,-46.40,168.35,,,,,3,nz-nzme,2026-12-29
+nz-2ggx8,,,,98800,,,NZ-NTL,Whangarei,town,-35.73,174.32,,,,,3,nz-rhemamedia,2026-12-29
 nz-kpqgt,9210,F1,,98800,,,NZ-TKI,Taranaki,town,-39.07,174.08,,,,,3,nz-nzme,2026-12-29
 nz-afdc4,,,,98900,,,NZ-GIS,,,,,,,,,3,nz-mediaworks,2026-12-28
 nz-afdc4,,,,98900,,,NZ-CAN,Ashburton (Electricity Ashburton),town,-43.9,171.73,,,,,3,nz-mediaworks,2026-12-28
@@ -423,9 +455,11 @@ nz-jx86p,9217,F1,,99000,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-nzme,2026-
 nz-afdc4,,,,99100,,,NZ-CAN,Akaroa,town,-43.80,172.97,,,,,3,nz-mediaworks,2026-12-29
 nz-kpqgt,,,,99100,,,NZ-WKO,Coromandel Peninsula,,,,,,,,3,nz-nzme,2026-12-29
 nz-w84y7,,,,99100,,,NZ-OTA,Cromwell,town,-45.04,169.20,,,,,3,nz-nzme,2026-12-29
+nz-3zdvr,,,,99100,,,NZ-HKB,Hawke's Bay,town,-39.49,176.91,,,,,3,nz-rhemamedia,2026-12-29
 nz-1jy2q,,,,99100,,,NZ-NTL,Kawakawa,town,-35.38,174.07,,,,,3,nz-station-pages,2026-12-29
 nz-56jyd,,,,99100,,,NZ-WGN,Kāpiti,town,-40.92,175.02,,,,,3,nz-mediaworks,2026-12-29
 nz-eqbnq,,,,99100,,,NZ-WGN,Masterton,town,-40.96,175.66,,,,,3,nz-rnz-frequencies,2026-12-29
+nz-3zdvr,,,,99200,,,NZ-STL,Gore,town,-46.10,168.94,,,,,3,nz-rhemamedia,2026-12-29
 nz-9znqs,,,,99200,,,NZ-OTA,Oamaru,town,-45.10,170.97,,,,,3,nz-mediaworks,2026-12-29
 nz-t8fdc,,,,99200,,,NZ-OTA,Queenstown,town,-45.03,168.66,,,,,3,nz-mediaworks,2026-12-29
 nz-eqbnq,,,,99200,,,NZ-MWT,Whanganui,town,-39.93,175.05,,,,,3,nz-rnz-frequencies,2026-12-29
@@ -441,19 +475,23 @@ nz-eqbnq,,,,99500,,,NZ-CAN,Timaru,town,-44.4,171.25,,,,,3,nz-rnz-frequencies,202
 nz-t8fdc,,,,99500,,,NZ-WKO,Whangamata,town,-37.20,175.87,,,,,3,nz-mediaworks,2026-12-29
 nz-2d4sz,,,,99600,,,NZ-STL,Invercargill,town,-46.40,168.35,,,,,3,nz-station-pages,2026-12-29
 nz-hjdge,,,,99600,,,NZ-WKO,Paeroa,town,-37.37,175.67,,,,,3,nz-station-pages,2026-12-29
+nz-2ggx8,,,,99600,,,NZ-TKI,Taranaki,town,-39.07,174.08,,,,,3,nz-rhemamedia,2026-12-29
 nz-1jy2q,,,,99600,,,NZ-NTL,Whangarei,town,-35.73,174.32,,,,,3,nz-station-pages,2026-12-29
 nz-bnt9z,,,,99700,,,NZ-GIS,Gisborne,town,-38.65,178.00,,,,,3,nz-mediaworks,2026-12-29
 nz-eqbnq,,,,99700,,,NZ-CAN,Sumner,town,-43.57,172.76,,,,,3,nz-rnz-frequencies,2026-12-29
+nz-3zdvr,,,,99700,,,NZ-WKO,Tokoroa,town,-38.23,175.87,,,,,3,nz-rhemamedia,2026-12-29
 nz-f17cz,,,,99700,,,NZ-HKB,Wairoa,town,-39.04,177.42,,,,,3,nz-nzme,2026-12-29
 nz-afdc4,,,,99700,,,NZ-WGN,Wellington,town,-41.29,174.78,,,,,3,nz-mediaworks,2026-12-29
 nz-8n652,93EE,F1,,99700,,,NZ-CAN,Ashburton,town,-43.9,171.73,,,,,3,nz-station-pages,2026-12-29
-nz-2ggx8,,,,99800,,,NZ-AUK,Sky Tower,town,-36.85,174.76,,,,,1,nz-wikipedia,2026-12-29
+nz-2ggx8,,,,99800,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-rhemamedia,2026-12-29
 nz-t8fdc,,,,99800,,,NZ-CAN,Twizel,town,-44.26,170.10,,,,,3,nz-mediaworks,2026-12-29
 nz-f17cz,,,,99900,,,NZ-OTA,Alexandra,town,-45.25,169.37,,,,,3,nz-nzme,2026-12-29
 nz-2tgz5,,,,99900,,,NZ-HKB,Hawke's Bay,town,-39.49,176.91,,,,,3,nz-nzme,2026-12-29
+nz-3zdvr,,,,99900,,,NZ-NTL,Kaikohe,town,-35.40,173.80,,,,,3,nz-rhemamedia,2026-12-29
 nz-6yndy,,,,99900,,,NZ-WTC,Reefton,town,-42.12,171.87,,,,,3,nz-nzme,2026-12-29
 nz-bnt9z,,,,99900,,,NZ-BOP,Rotorua,town,-38.14,176.25,,,,,3,nz-mediaworks,2026-12-29
 nz-t8fdc,,,,99900,,,NZ-WGN,Wairarapa,town,-40.96,175.66,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,100000,,,NZ-STL,Invercargill,town,-46.40,168.35,,,,,3,nz-rhemamedia,2026-12-29
 nz-afdc4,,,,100000,,,NZ-OTA,Oamaru,town,-45.10,170.97,,,,,3,nz-mediaworks,2026-12-29
 nz-afdc4,,,,100000,,,NZ-TKI,Okato,town,-39.20,173.88,,,,,3,nz-mediaworks,2026-12-29
 nz-feawt,,,,100000,,,NZ-OTA,Queenstown,town,-45.03,168.66,,,,,3,nz-mediaworks,2026-12-29
@@ -470,6 +508,7 @@ nz-f17cz,,,,100300,,,NZ-WKO,"Pauanui, Tairua, Whangamatā",,,,,,,,3,nz-nzme,2026
 nz-wawn2,,,,100300,,,NZ-CAN,Timaru (Cave Hill),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
 nz-eqbnq,,,,100400,,,NZ-NTL,Whangarei,town,-35.73,174.32,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-8n652,,,,100500,,,NZ-CAN,Christchurch,town,-43.53,172.63,,,,,3,nz-station-pages,2026-12-29
+nz-2ggx8,,,,100500,,,NZ-GIS,Gisborne,town,-38.65,178.00,,,,,3,nz-rhemamedia,2026-12-29
 nz-t8fdc,,,,100500,,,NZ-CAN,Lyttelton,town,-43.60,172.72,,,,,3,nz-mediaworks,2026-12-29
 nz-ac5aw,,,,100500,,,NZ-WGN,Wellington,town,-41.29,174.78,,,,,3,nz-mediaworks,2026-12-29
 nz-c49qh,,,,100600,,,NZ-AUK,Sky Tower,town,-36.85,174.76,,,,,1,nz-wikipedia,2026-12-29
@@ -481,6 +520,7 @@ nz-t8fdc,,,,100700,,,NZ-NTL,Mid North,,,,,,,,3,nz-mediaworks,2026-12-29
 nz-9znqs,,,,100700,,,NZ-NTL,Northland,,,,,,,,3,nz-mediaworks,2026-12-29
 nz-56jyd,,,,100800,,,NZ-OTA,Oamaru,town,-45.10,170.97,,,,,3,nz-mediaworks,2026-12-29
 nz-t8fdc,,,,100800,,,NZ-WKO,Taupo,town,-38.68,176.08,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,100800,,,NZ-MWT,Whanganui,town,-39.93,175.05,,,,,3,nz-rhemamedia,2026-12-29
 nz-2tgz5,9220,F1,,100800,,,NZ-NSN,Nelson,town,-41.27,173.28,,,,,3,nz-nzme,2026-12-29
 nz-8n652,,,,100900,,,NZ-MBH,Blenheim,town,-41.52,173.95,,,,,3,nz-station-pages,2026-12-29
 nz-hdg2c,,,,100900,,,NZ-WGN,Fitzherbert,,,,,,,,1,nz-wikipedia,2026-12-28
@@ -518,33 +558,39 @@ nz-3p0et,9202,F1,,101700,,,NZ-MBH,Blenheim,town,-41.52,173.95,,,,,3,nz-rnz-frequ
 nz-3p0et,9202,F1,,101700,,,NZ-CAN,Christchurch,town,-43.53,172.63,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-1x2my,,,,102200,,,NZ-AUK,Skytower,town,-36.85,174.76,,,,,1,nz-wikipedia,2026-12-29
 nz-skrvz,,,,103500,,,NZ-WTC,Greymouth,town,-42.47,171.20,,,,,3,nz-nzme,2026-12-29
-nz-3zdvr,,,,103500,,,NZ-MBH,Picton (Mt Freeth),town,-41.29,174.01,,,,,1,nz-wikipedia,2026-12-29
+nz-2ggx8,,,,103500,,,NZ-NTL,Kaitaia,town,-35.11,173.26,,,,,3,nz-rhemamedia,2026-12-29
+nz-3zdvr,,,,103500,,,NZ-MBH,Picton,town,-41.29,174.01,,,,,3,nz-rhemamedia,2026-12-29
 nz-c49qh,,,,103500,,,NZ-CAN,Timaru (Mt Horrible),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
 nz-c49qh,,,,103700,,,NZ-CAN,Ashburton (Electricity Ashburton),town,-43.9,171.73,,,,,1,nz-wikipedia,2026-12-28
 nz-4bnp7,,,,103700,,,NZ-CAN,Cheviot (Beltana),,,,,,,,1,nz-wikipedia,2026-12-28
+nz-3zdvr,,,,103700,,,NZ-GIS,Gisborne,town,-38.65,178.00,,,,,3,nz-rhemamedia,2026-12-29
 nz-4bnp7,,,,103700,,,NZ-CAN,Hanmer (Wallace Peak),,,,,,,,1,nz-wikipedia,2026-12-28
 nz-1x2my,,,,103700,,,NZ-WGN,Kaukau,town,-41.29,174.78,,,,,1,nz-wikipedia,2026-12-29
 nz-e715y,,,,103800,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-station-pages,2026-12-29
-nz-3zdvr,,,,103900,,,NZ-WGN,Forest Heights,,,,,,,,1,nz-wikipedia,2026-12-28
+nz-2ggx8,,,,103900,,,NZ-OTA,Alexandra,town,-45.25,169.37,,,,,3,nz-rhemamedia,2026-12-29
+nz-3zdvr,,,,103900,,,NZ-WGN,Kāpiti,town,-40.92,175.02,,,,,3,nz-rhemamedia,2026-12-29
 nz-skrvz,,,,103900,,,NZ-WGN,Masterton,town,-40.96,175.66,,,,,3,nz-nzme,2026-12-29
 nz-n29ns,,,,104000,,,NZ-AUK,Great Barrier Island Port Fitzroy,town,-36.17,175.35,,,,,1,nz-wikipedia,2026-12-29
 nz-8n652,,,,104000,,,NZ-STL,Southland,town,-46.40,168.35,,,,,3,nz-station-pages,2026-12-29
-nz-3zdvr,,,,104100,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28
+nz-3zdvr,,,,104100,,,NZ-MBH,Blenheim,town,-41.52,173.95,,,,,3,nz-rhemamedia,2026-12-29
 nz-1x2my,,,,104100,,,NZ-WGN,Fitzherbert,,,,,,,,1,nz-wikipedia,2026-12-28
 nz-1x2my,,,,104100,,,NZ-CAN,Sugarloaf,tx,-43.60,172.65,,,,,1,nz-wikipedia,2026-12-29
 nz-bnt9z,,,,104100,,,NZ-BOP,Whakatane,town,-37.96,176.99,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,104200,,,NZ-NTL,Dargaville,town,-35.93,173.88,,,,,3,nz-rhemamedia,2026-12-29
 nz-afdc4,,,,104200,,,NZ-BOP,Waihi Beach,town,-37.40,175.93,,,,,3,nz-mediaworks,2026-12-29
 nz-6yndy,,,,104200,,,NZ-OTA,Wanaka,town,-44.70,169.15,,,,,3,nz-nzme,2026-12-29
 nz-39fn1,9459,F1,,104200,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-station-pages,2026-12-29
 nz-bq3x0,,,,104300,,,NZ-NTL,Kaitaia,town,-35.11,173.26,,,,,3,nz-station-pages,2026-12-29
 nz-8n652,,,,104300,,,NZ-MBH,Seddon,town,-41.67,174.08,,,,,3,nz-station-pages,2026-12-29
-nz-3zdvr,,,,104300,,,NZ-CAN,Timaru (Cave Hill),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
+nz-3zdvr,,,,104300,,,NZ-CAN,Timaru,town,-44.4,171.25,,,,,3,nz-rhemamedia,2026-12-29
 nz-53yez,,,,104400,,,NZ-TKI,New Plymouth,town,-39.07,174.08,,,,,3,nz-station-pages,2026-12-29
 nz-3p0et,,,,104400,,,NZ-NTL,Whangarei,town,-35.73,174.32,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-afdc4,,,,104500,,,NZ-CAN,Lyttelton,town,-43.60,172.72,,,,,3,nz-mediaworks,2026-12-29
 nz-8n652,,,,104500,,,NZ-CAN,Omarama,town,-44.49,169.97,,,,,3,nz-station-pages,2026-12-29
 nz-56jyd,,,,104500,,,NZ-WGN,Wellington,town,-41.29,174.78,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,104500,,,NZ-WTC,Westport,town,-41.75,171.60,,,,,3,nz-rhemamedia,2026-12-29
 nz-sm8xr,,,,104600,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-station-pages,2026-12-29
+nz-3zdvr,,,,104600,,,NZ-BOP,Bay of Plenty,town,-37.69,176.17,,,,,3,nz-rhemamedia,2026-12-29
 nz-9znqs,,,,104600,,,NZ-CAN,Fairlie,town,-44.10,170.83,,,,,3,nz-mediaworks,2026-12-29
 nz-2tgz5,9220,F1,,104600,,,NZ-OTA,Dunedin,town,-45.87,170.50,,,,,3,nz-nzme,2026-12-29
 nz-1td6n,,,,104700,,,NZ-OTA,Alexandra,town,-45.25,169.37,,,,,3,nz-station-pages,2026-12-29
@@ -552,16 +598,19 @@ nz-8n652,,,,104700,,,NZ-WGN,Masterton,town,-40.96,175.66,,,,,3,nz-station-pages,
 nz-zgp8h,,,,104700,,,NZ-WGN,Paraparaumu,town,-40.92,175.02,,,,,3,nz-station-pages,2026-12-29
 nz-3p0et,,,,104800,,,NZ-WKO,Acacia Bay,town,-38.70,176.03,,,,,3,nz-rnz-frequencies,2026-12-29
 nz-feawt,,,,104800,,,NZ-OTA,Oamaru,town,-45.10,170.97,,,,,3,nz-mediaworks,2026-12-29
+nz-3zdvr,,,,104800,,,NZ-MWT,Whanganui,town,-39.93,175.05,,,,,3,nz-rhemamedia,2026-12-29
 nz-xnas0,90E5,F1,,104800,,,NZ-NSN,Nelson,town,-41.27,173.28,,,,,3,nz-station-pages,2026-12-29
 nz-8n652,,,,104900,,,NZ-OTA,Balclutha,town,-46.23,169.75,,,,,3,nz-station-pages,2026-12-29
 nz-bnt9z,,,,104900,,,NZ-MBH,Marlborough,town,-41.52,173.95,,,,,3,nz-mediaworks,2026-12-29
 nz-4bnp7,,,,104900,,,NZ-CAN,Rangiora (Mt Grey),town,-43.3,172.58,,,,,1,nz-wikipedia,2026-12-28
+nz-2ggx8,,,,104900,,,NZ-BOP,Whakatane,town,-37.96,176.99,,,,,3,nz-rhemamedia,2026-12-29
 nz-t8fdc,9571,F1,,104900,,,NZ-AUK,Rodney,town,-36.40,174.67,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,105000,,,NZ-OTA,Wanaka,town,-44.70,169.15,,,,,3,nz-rhemamedia,2026-12-29
 nz-2tgz5,9620,F1,,105000,,,NZ-WKO,Waikato,town,-37.78,175.28,,,,,3,nz-nzme,2026-12-29
 nz-jx86p,,,,105100,,,NZ-WTC,Greymouth,town,-42.47,171.20,,,,,3,nz-nzme,2026-12-29
-nz-3zdvr,,,,105100,,,NZ-MBH,Kaikōura (Kaikōura Peninsula),town,-42.42,173.68,,,,,1,nz-wikipedia,2026-12-29
+nz-3zdvr,,,,105100,,,NZ-CAN,Kaikoura,town,-42.42,173.68,,,,,3,nz-rhemamedia,2026-12-29
 nz-skrvz,,,,105100,,,NZ-NTL,Northland,,,,,,,,3,nz-nzme,2026-12-29
-nz-2ggx8,,,,105100,,,NZ-CAN,Timaru (Cave Hill),town,-44.4,171.25,,,,,1,nz-wikipedia,2026-12-28
+nz-2ggx8,,,,105100,,,NZ-CAN,Timaru,town,-44.4,171.25,,,,,3,nz-rhemamedia,2026-12-29
 nz-skrvz,,,,105200,,,NZ-STL,Southland,town,-46.40,168.35,,,,,3,nz-nzme,2026-12-29
 nz-8n652,,,,105200,,,NZ-TKI,Taranaki,town,-39.07,174.08,,,,,3,nz-station-pages,2026-12-29
 nz-eqbnq,,,,105200,,,NZ-AUK,Wellsford,town,-36.28,174.52,,,,,3,nz-rnz-frequencies,2026-12-29
@@ -577,6 +626,8 @@ nz-ac5aw,,,,105500,,,NZ-HKB,Hawke's Bay,town,-39.49,176.91,,,,,3,nz-mediaworks,2
 nz-ac5aw,,,,105500,,,NZ-BOP,Rotorua,town,-38.14,176.25,,,,,3,nz-mediaworks,2026-12-29
 nz-c49qh,,,,105500,,,NZ-WGN,Wairarapa Valley (Popoiti),,,,,,,,1,nz-wikipedia,2026-12-28
 nz-feawt,,,,105500,,,NZ-WKO,Whitianga,town,-36.83,175.70,,,,,3,nz-mediaworks,2026-12-29
+nz-2ggx8,,,,105600,,,NZ-STL,Gore,town,-46.10,168.94,,,,,3,nz-rhemamedia,2026-12-29
+nz-2ggx8,,,,105600,,,NZ-WKO,Taupo,town,-38.68,176.08,,,,,3,nz-rhemamedia,2026-12-29
 nz-9znqs,9245,F1,,105600,,,NZ-CAN,Kurow,town,-44.73,170.47,,,,,3,nz-mediaworks,2026-12-29
 nz-8n652,93EE,F1,,105600,,,NZ-NSN,Nelson,town,-41.27,173.28,,,,,3,nz-station-pages,2026-12-29
 nz-c49qh,,,,105700,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28
@@ -603,6 +654,9 @@ nz-skrvz,9215,F1,,106200,,,NZ-OTA,Dunedin,town,-45.87,170.50,,,,,3,nz-nzme,2026-
 nz-56jyd,9240,F1,,106200,,,NZ-AUK,Auckland,town,-36.85,174.76,,,,,3,nz-mediaworks,2026-12-29
 nz-56jyd,,,,106300,,,NZ-HKB,Hawke's Bay,town,-39.49,176.91,,,,,3,nz-mediaworks,2026-12-29
 nz-7vwab,,,,106300,,,NZ-WGN,Paraparaumu,town,-40.92,175.02,,,,,3,nz-station-pages,2026-12-29
+nz-2ggx8,,,,106300,,,NZ-BOP,Rotorua,town,-38.14,176.25,,,,,3,nz-rhemamedia,2026-12-29
+nz-2ggx8,,,,106300,,,NZ-NTL,Waimamaku,town,-35.56,173.48,,,,,3,nz-rhemamedia,2026-12-29
+nz-3zdvr,,,,106400,,,NZ-OTA,Oamaru,town,-45.10,170.97,,,,,3,nz-rhemamedia,2026-12-29
 nz-8n652,,,,106400,,,NZ-WKO,Taupo,town,-38.68,176.08,,,,,3,nz-station-pages,2026-12-29
 nz-skrvz,9215,F1,,106400,,,NZ-NSN,Nelson,town,-41.27,173.28,,,,,3,nz-nzme,2026-12-29
 nz-7pz8n,,,,106500,,,NZ-MBH,Blenheim (Wither Hills),town,-41.52,173.95,,,,,1,nz-wikipedia,2026-12-28

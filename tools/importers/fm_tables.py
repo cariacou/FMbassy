@@ -13,6 +13,7 @@ Lines of the table, cells separated by a tab; what `src` and `site` say holds fo
   rename <old name> <new name> <source>    the same station under a new name; the old one goes into names.csv
   move <station> <source> <station>        rows of a source that belong to another station of nearly the same name (a new one: +name)
   country <key> <text>                     a line of country.yaml
+  am <station> <kHz site[@region]|...>     its AM transmitters, under the last src; a row with the frequency that is less sure becomes that source's
   close <station or *> <source>            what this source still lists and the table does not is off the air: `until`
 A row that is there already keeps its source when that is as sure; it gets the site, place and power it lacks. A place from elsewhere has its line in origins.csv.
 Then every other row with a town and no place gets the town's centre, when GeoNames has one such town in the row's region."""
@@ -76,7 +77,7 @@ class Places:
 
 
 def read(cc):
-    t = dict(sites={}, rows=[], codes={}, forget=[], close=[], country=[], rename=[], move=[])
+    t = dict(sites={}, rows=[], codes={}, forget=[], close=[], country=[], rename=[], move=[], am=[])
     src = second = conf = None
     with open(os.path.join(HERE, "fm_tables", cc + ".txt"), encoding="utf-8") as f:
         for n, line in enumerate(f, 1):
@@ -93,6 +94,11 @@ def read(cc):
                 t["sites"] = {}
             elif c[0] == "code":
                 t["codes"].setdefault(c[1], []).append(c[2:5])
+            elif c[0] == "am":
+                for part in c[2].split("|"):
+                    m = re.fullmatch(r"(\d{3,4}) ([^@]+)@([\w-]+)", part.strip())
+                    assert m, f"{cc}.txt:{n}: {part}"
+                    t["am"].append(dict(station=c[1], khz=m[1], site=m[2], region=cc.upper() + "-" + m[3], src=src, conf=conf, sites=t["sites"]))
             elif c[0] in ("forget", "close", "country", "rename", "move"):
                 t[c[0]].append(c[1:])
             else:
@@ -204,10 +210,11 @@ def main(cc):
     for r in t["rows"]:
         lat, lon, kind, region, where = r["at"]
         lat, lon = two(lat), two(lon)
-        best, rank = None, 9
+        best, rank, surer = None, 9, False
         codes = {o["pi"] for o in mine[r["id"], r["khz"]] if o["pi"]}  # several: which of them this transmitter sends nobody says
         for o in mine[r["id"], r["khz"]]:
-            if id(o) in used or o["pi"] and len(codes) > 1:
+            here = o["lat"] and lat and km(o, dict(lat=lat, lon=lon)) < 3
+            if id(o) in used or o["pi"] and len(codes) > 1 and not here:
                 continue
             if o["lat"] and lat:
                 d = km(o, dict(lat=lat, lon=lon))
@@ -226,10 +233,13 @@ def main(cc):
             best.update(conf=r["conf"], src=r["src"])
             best["origin"] = {k: [x for x in v if x[0] != r["src"]] for k, v in best["origin"].items()}
             count["surer"] += 1
+            surer = True
         used.add(id(best))
         old_at = best["lat"], best["site_kind"]
         # A place written into the table corrects a namesake elsewhere.
         moved = lat and best["lat"] and plain(r["site"]) in r["sites"] and plain(best["site"]) == plain(r["site"]) and km(best, dict(lat=lat, lon=lon)) > 25
+        # The surer source names another town nearby: its own place counts, not that of the row it takes over.
+        moved = moved or surer and lat and best["lat"] and best["site_kind"] == kind == "town" and km(best, dict(lat=lat, lon=lon)) > 3
         if lat and (moved or not best["lat"] or best["site_kind"] == "town" and kind == "tx" or where != "geonames" and best["src"] == r["src"]):
             best.update(lat=lat, lon=lon, site_kind=kind)
             best["origin"].pop("lat", None)
@@ -297,12 +307,38 @@ def main(cc):
     if t["rename"]:
         db.write(cc, "names", former)
     db.write(cc, "fm", fm)
+    if t["am"]:
+        am_rows(cc, t["am"], places, station)
     if t["country"]:
         db.write_country(cc, db.read_flat(os.path.join(db.ROOT, "data", cc, "country.yaml")) | dict(t["country"]))
     on = [r for r in fm if not r["until"]]
     print(f"{cc}: {dict(count)}, forgotten {len(gone)}; {len(on)} rows on the air, {sum(r['conf'] != '1' for r in on)} sure, {sum(bool(r['lat']) for r in on)} with a place")
     if lost:
         print("  no place:", ", ".join(f"{k} {n}" for k, n in sorted(lost.items())))
+
+
+def am_rows(cc, rows, places, station):
+    """The table's AM transmitters into am.csv. A row of the same station and frequency is the same one when it has no place yet or stands within 25km."""
+    am, count = db.read(cc, "am"), collections.Counter()
+    for r in rows:
+        i = station(r["station"], r)
+        lat, lon, kind, region, _ = place(places, r["sites"], r, ())
+        same = [o for o in am if o["station"] == i and o["freq_khz"] == r["khz"] and not o["until"] and (not o["lat"] or not lat or km(o, dict(lat=lat, lon=lon)) < 25)]
+        if same and same[0]["conf"] >= r["conf"] and same[0]["src"] != r["src"]:
+            continue
+        new = dict(site=r["site"], region=region, lat=two(lat), lon=two(lon), site_kind=kind if lat else "", conf=r["conf"], src=r["src"])
+        if same and same[0]["lat"]:  # has a place already
+            new = {k: new[k] for k in ("conf", "src")}
+        o = same[0] if same else dict.fromkeys(db.schema("am")["x-columns"], "") | dict(station=i, freq_khz=r["khz"])
+        if any(o[k] != v for k, v in new.items()):
+            o.update(new, seen=TODAY)
+        if lat and "lat" in new:
+            o["origin"] = {"lat": [("geonames", r["conf"], o["seen"], "")]}
+        if not same:
+            am.append(o)
+        count["surer or the same" if same else "new"] += 1
+    db.write(cc, "am", am)
+    print(f"{cc}: AM {dict(count)}")
 
 
 def _seen(cc, rows):

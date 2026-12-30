@@ -1,7 +1,45 @@
 station,freq_khz,callsign,facility,region,site,site_kind,lat,lon,kw_day,kw_night,since,until,conf,src,seen
+es-x2rtv,666,,,ES-CT,Barcelona,tx,41.35,2.00,,,,,2,es-wikipedia-local,2026-12-29
 es-01s93,783,,,ES-CT,Barcelona,,,,,,,,3,es-cope-emisoras,2026-12-28
+es-x2rtv,792,,,ES-AN,Sevilla,tx,37.40,-6.07,,,,,2,es-wikipedia-local,2026-12-29
 es-01s93,837,,,ES-AN,Sevilla,,,,,,,,3,es-cope-emisoras,2026-12-28
+es-x2rtv,873,,,ES-GA,Santiago de Compostela,tx,42.92,-8.52,,,,,1,es-boe-onda-media,2026-12-29
 es-z8t2c,900,,,ES-PV,Bilbao,,,,,,,,3,es-radiopopular-frecuencias,2026-12-28
+es-x2rtv,990,,,ES-PV,Bilbao,tx,43.27,-2.92,,,,,1,es-boe-onda-media,2026-12-29
+es-x2rtv,990,,,ES-AN,Cádiz,tx,36.46,-6.22,,,,,2,es-wikipedia-local,2026-12-29
 es-01s93,999,,,ES-MD,Madrid,,,,,,,,3,es-cope-emisoras,2026-12-28
+es-x2rtv,1008,,,ES-VC,Alicante,tx,38.33,-0.54,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1008,,,ES-EX,Badajoz,tx,38.86,-6.93,,,,,1,es-boe-onda-media,2026-12-29
+es-x2rtv,1026,,,ES-AN,Jaén,tx,37.80,-3.71,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1026,,,ES-AN,Jerez de la Frontera,tx,36.67,-6.11,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1026,,,ES-AS,Oviedo,tx,43.34,-5.79,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1026,,,ES-CT,Reus,tx,41.11,1.09,,,,,1,es-boe-onda-media,2026-12-29
+es-x2rtv,1026,,,ES-GA,Vigo,tx,42.24,-8.69,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1044,,,ES-PV,San Sebastián,tx,43.32,-2.01,,,,,1,es-boe-onda-media,2026-12-29
+es-x2rtv,1044,,,ES-CL,Valladolid,tx,41.61,-4.67,,,,,2,es-wikipedia-local,2026-12-29
 es-01s93,1053,,,ES-VC,Castellón - Vila-real,,,,,,,,3,es-cope-emisoras,2026-12-28
+es-x2rtv,1080,,,ES-GA,A Coruña,tx,43.33,-8.40,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1080,,,ES-AN,Granada,tx,37.20,-3.58,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1080,,,ES-IB,Palma,tx,39.63,2.64,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1116,,,ES-CM,Albacete,tx,39.03,-1.84,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1116,,,ES-GA,Pontevedra,tx,42.47,-8.71,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1179,,,ES-RI,Logroño,tx,42.48,-2.51,,,,,1,es-boe-onda-media,2026-12-29
+es-x2rtv,1179,,,ES-CN,Santa Cruz de Tenerife,tx,28.45,-16.28,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1179,,,ES-VC,Valencia,tx,39.41,-0.36,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1260,,,ES-AN,Algeciras,tx,36.09,-5.48,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1260,,,ES-MC,Murcia,tx,38.04,-1.14,,,,,2,es-wikipedia-local,2026-12-29
 es-01s93,1269,,,ES-CL,Zamora,,,,,,,,3,es-cope-emisoras,2026-12-28
+es-x2rtv,1287,,,ES-CL,Burgos,tx,42.33,-3.67,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1287,,,ES-CT,Lleida,tx,41.62,0.67,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1485,,,ES-VC,Alcoy,tx,38.69,-0.46,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1485,,,ES-ML,Melilla,tx,35.28,-2.94,,,,,1,es-boe-onda-media,2026-12-29
+es-x2rtv,1485,,,ES-CL,Zamora,tx,41.51,-5.78,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1521,,,ES-VC,Castellón,tx,40.00,-0.01,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1539,,,ES-VC,Elche,tx,38.25,-0.73,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1539,,,ES-CT,Manresa,tx,41.71,1.86,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1575,,,ES-AN,Córdoba,tx,37.93,-4.83,,,,,2,es-wikipedia-local,2026-12-29
+es-x2rtv,1584,,,ES-CE,Ceuta,tx,35.90,-5.29,,,,,1,es-boe-onda-media,2026-12-29
+es-x2rtv,1584,,,ES-VC,Gandía,tx,38.97,-0.16,,,,,1,es-wikipedia-cites-owner,2026-12-29
+es-x2rtv,1602,,,ES-MC,Cartagena,tx,37.63,-0.96,,,,,1,es-boe-onda-media,2026-12-29
+es-x2rtv,1602,,,ES-AN,Linares,tx,38.10,-3.67,,,,,1,es-boe-onda-media,2026-12-29
+es-x2rtv,1602,,,ES-VC,Ontinyent,tx,38.82,-0.61,,,,,1,es-wikipedia-cites-owner,2026-12-29

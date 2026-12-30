@@ -56,6 +56,7 @@ One program for each regulator, broadcaster or list, all written through `statio
 | `gulf_` | The Gulf states and Egypt |
 | `na_` | Names and HD Radio of the United States, Canada and Mexico; their licences are in `us_`, `ca_`, `mx_` |
 | `world2_` | The countries without a program of their own |
+| `es_alternatives` | Spain's networks whose owner keeps programs off its pages: Wikipedia's lists tied to the ministry's licences, after `es_fm` |
 | `pi_codes` | RDS codes for the rows of all countries: run it after any other importer of a country |
 | `dab_` | DAB services: from the broadcasters' open files (`dab_si`), from short published lists (`dab_lists`, `dab_lists.txt`); `dab_services` is shared. Austria: `at_dab` |
 | `station_names` | Names, closures and doubles a person looked up (`data/_tables/name_decisions.csv`), laid over a country after its import |

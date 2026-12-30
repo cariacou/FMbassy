@@ -1,0 +1,221 @@
+# Spain: stations of networks whose owner keeps programs off its own pages, read in Wikipedia (CC BY-SA). es_alternatives.py ties each line to the ministry's licence.
+# src <id> <article> [old]     where the next lines are from; old: the article uses names from before 2019, so a line counts only where a name record says the same
+# <station> <MHz town@region|...>     ~town: an area, not a town: the only licence of the region on that frequency
+# am <station> <kHz town@region|...>
+src	es-wikipedia-networks	https://es.wikipedia.org/wiki/Cadena_Dial
+Cadena Dial	90.2 Algeciras@AN|96.2 Almería@AN|95.6 Rociana del Condado@AN|88.5 Arcos de la Frontera@AN|91.8 Baza@AN|99.9 ~Bahía de Cádiz@AN|88.4 Córdoba@AN|95.4 Estepa@AN|95.4 Osuna@AN|92.8 Granada@AN|102.1 Íllora@AN|98.9 Jaén@AN|97.3 Lucena@AN|93.1 Marbella@AN|91.8 Mojácar@AN|96.1 Motril@AN|102.6 Porcuna@AN|88.9 Ronda@AN|102.4 Sevilla@AN|90.6 Villacarrillo@AN|88.1 Andorra@AD|95.1 ~Bajo Aragón@AR|101.1 Benabarre@AR|92.3 Binéfar@AR|100.9 Ejea de los Caballeros@AR|95.8 Huesca@AR|93.0 Teruel@AR|97.1 Zaragoza@AR|91.1 Oviedo@AS|98.3 Navia@AS|89.4 Arrecife@CN|103.8 Las Palmas de Gran Canaria@CN|88.9 Los Cristianos@CN|91.6 Los Realejos@CN|87.8 Santa Cruz de Tenerife@CN|100.1 Tazacorte@CN|101.4 Telde@CN|90.3 Santander@CB|98.3 Albacete@CM|99.4 Cuenca@CM|96.2 Ciudad Real@CM|96.2 Guadalajara@CM|103.2 Herencia@CM|89.2 Puertollano@CM|97.8 Socuéllamos@CM|102.9 Talavera de la Reina@CM|105.2 Tarancón@CM|95.4 Toledo@CM|90.3 Valdepeñas@CM|89.4 Aranda de Duero@CL|96.4 Ávila@CL|94.3 Burgos@CL|88.2 ~El Bierzo@CL|94.3 León@CL|90.8 La Bañeza@CL|99.6 Lumbrales@CL|89.6 Palencia@CL|99.3 Salamanca@CL|94.8 Segovia@CL|100.4 Valladolid@CL|100.8 Zamora@CL|99.4 Barcelona@CT|95.1 Gerona@CT|98.4 Lérida@CT|92.6 Tarragona@CT|98.8 Villanueva y Geltrú@CT|102.3 Alcobendas@MD|96.2 Collado Villalba@MD|92.1 Alcorcón@MD|91.7 Madrid@MD|93.2 Alicante@VC|97.1 Castellón@VC|98.4 Valencia@VC|91.4 Benidorm@VC|97.9 Gandía@VC|95.0 Alcoi@VC|93.5 Badajoz@EX|97.0 Cáceres@EX|97.3 Don Benito@EX|95.5 Trujillo@EX|92.7 Zafra@EX|98.5 Ferrol@GA|90.8 Lugo@GA|96.1 Orense@GA|91.4 Pontevedra@GA|97.5 Santiago de Compostela@GA|96.8 ~Rías Baixas@GA|96.9 Vigo@GA|98.4 ~Mallorca@IB|98.2 ~Menorca@IB|100.2 Alfaro@RI|91.4 Haro@RI|101.1 Melilla@ML|96.3 Pamplona@NC|92.7 Bilbao@PV|89.9 Vitoria@PV|95.4 Cartagena@MC|103.9 Murcia@MC|89.4 Yecla@MC
+src	es-wikipedia-networks	https://es.wikipedia.org/wiki/Los_40_Classic
+LOS40 Classic	90.8 Almería@AN|89.8 Cádiz@AN|93.5 Baza@AN|89.3 Granada@AN|95.3 Jaén@AN|88.5 Málaga@AN|98.9 Málaga@AN|94.8 Sevilla@AN|104.3 Úbeda@AN|92.5 ~Bajo Aragón@AR|88.9 Huesca@AR|90.5 Zaragoza@AR|88.9 Oviedo@AS|105.4 Las Palmas de Gran Canaria@CN|100.1 Santa Cruz de Tenerife@CN|101.1 Santander@CB|90.8 Albacete@CM|91.2 Toledo@CM|94.0 Candeleda@CL|89.8 León@CL|104.6 Salamanca@CL|89.9 Segovia@CL|98.1 Valladolid@CL|90.5 Barcelona@CT|100.3 Lérida@CT|100.6 Manresa@CT|96.1 Tarragona@CT|89.0 Madrid@MD|90.0 Alicante@VC|105.8 Castellón de la Plana@VC|95.5 Gandía@VC|96.1 Valencia@VC|103.1 Cáceres@EX|97.6 La Coruña@GA|93.7 Lugo@GA|105.1 Pontevedra@GA|90.2 Santiago de Compostela@GA|101.2 Vigo@GA|99.3 La Mezquita@GA|102.3 Palma de Mallorca@IB|91.4 Pamplona@NC|105.6 Bilbao@PV|105.2 San Sebastián@PV|100.7 Vitoria@PV|91.7 Murcia@MC
+src	es-wikipedia-networks	https://es.wikipedia.org/wiki/Los_40_Dance
+LOS40 Dance	96.0 Barcelona@CT|92.4 Madrid@MD|92.7 Pontevedra@GA
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Barcelona
+Cadena SER	96.9 Barcelona@CT
+LOS40 Classic	90.5 Barcelona@CT
+LOS40	93.9 Barcelona@CT
+Cadena Dial	99.4 Barcelona@CT
+LOS40 Dance	96.0 Barcelona@CT
+LOS40 Urban	104.2 Barcelona@CT
+am	Cadena SER	666 Barcelona@CT
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Club_Tenerife
+Cadena SER	101.1 ~Tenerife@CN|99.8 ~Tenerife@CN|95.9 ~Tenerife@CN|103.0 ~Tenerife@CN|91.1 ~Tenerife@CN|106.3 ~Tenerife@CN
+am	Cadena SER	1179 Santa Cruz de Tenerife@CN
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_C%C3%B3rdoba
+Cadena SER	93.5 Córdoba@AN|90.2 Peñarroya-Pueblonuevo@AN|106.0 Hinojosa del Duque@AN|93.5 Villanueva de Córdoba@AN|91.9 Palma del Río@AN
+SER+	102.0 Córdoba@AN
+LOS40	96.6 Córdoba@AN
+Cadena Dial	88.4 Córdoba@AN
+Radiolé	102.1 Cabra@AN
+am	Cadena SER	1575 Córdoba@AN
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Granada_Cadena_Ser
+Cadena SER	102.5 Granada@AN|89.2 Baza@AN|101.8 Guadix@AN|102.0 Motril@AN|100.4 Alhama de Granada@AN|93.2 Loja@AN
+SER+	103.4 Granada@AN
+LOS40	95.4 Granada@AN|94.6 Baza@AN|90.8 Guadix@AN|97.6 Almuñécar@AN
+Cadena Dial	92.8 Granada@AN|96.1 Motril@AN
+Radiolé	95.8 Granada@AN
+LOS40 Classic	89.3 Granada@AN
+LOS40 Urban	96.8 Granada@AN
+am	Cadena SER	1080 Granada@AN
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Madrid
+LOS40 Classic	89.0 Madrid@MD
+Cadena Dial	91.7 Madrid@MD
+LOS40 Dance	92.4 Madrid@MD
+LOS40	93.9 Madrid@MD
+LOS40 Urban	103.9 Madrid@MD
+SER+	104.3 Madrid@MD
+Cadena SER	105.4 Madrid@MD
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Mallorca
+Cadena SER	103.2 ~Palma@IB
+LOS40 Classic	102.3 ~Palma@IB
+LOS40	94.1 ~Palma@IB
+Cadena Dial	98.4 ~Palma@IB
+SER+	96.1 ~Palma@IB
+am	Cadena SER	1080 Palma@IB
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Murcia
+Cadena SER	100.3 Murcia@MC
+LOS40 Classic	88.0 Murcia@MC
+LOS40	91.3 Murcia@MC
+Cadena Dial	103.9 Murcia@MC
+am	Cadena SER	1260 Murcia@MC
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Sevilla
+Cadena SER	103.2 Sevilla@AN
+LOS40 Dance	94.8 Sevilla@AN
+LOS40	97.1 Sevilla@AN
+Cadena Dial	102.4 Sevilla@AN
+Radiolé	101.5 Sevilla@AN
+SER+	96.5 Sevilla@AN
+am	Cadena SER	792 Sevilla@AN
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Valencia
+Cadena SER	100.4 Valencia@VC
+SER+	95.7 Valencia@VC
+LOS40 Classic	96.1 Valencia@VC
+LOS40	94.2 Valencia@VC
+Cadena Dial	98.4 Valencia@VC
+am	Cadena SER	1179 Valencia@VC
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Valladolid
+Cadena SER	106.7 Valladolid@CL|89.2 Medina del Campo@CL|105.8 Peñafiel@CL
+SER+	101.9 Valladolid@CL
+LOS40	90.9 Valladolid@CL
+Cadena Dial	100.4 Valladolid@CL
+LOS40 Classic	98.1 Valladolid@CL
+am	Cadena SER	1044 Valladolid@CL
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Vigo
+Cadena SER	100.6 Vigo@GA
+SER+	93.7 Vigo@GA
+Cadena Dial	96.8 Vigo@GA
+LOS40	99.4 Vigo@GA
+LOS40 Classic	101.2 Vigo@GA
+am	Cadena SER	1026 Vigo@GA
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_C%C3%A1diz
+Cadena SER	90.8 Cádiz@AN|93.0 Algeciras@AN|106.8 Jerez de la Frontera@AN|92.7 ~La Janda@AN|95.0 ~Sierra de Cádiz@AN
+SER+	93.2 Cádiz@AN
+LOS40 Classic	89.8 Cádiz@AN
+LOS40	89.4 Cádiz@AN|97.8 Jerez de la Frontera@AN|95.7 Algeciras@AN|100.8 Vejer de la Frontera@AN
+Cadena Dial	99.9 Cádiz@AN|88.5 Arcos de la Frontera@AN|90.2 Algeciras@AN|106.0 ~La Janda@AN
+Radiolé	104.1 Cádiz@AN|88.8 ~La Frontera@AN
+am	Cadena SER	990 Cádiz@AN|1260 Algeciras@AN|1026 Jerez de la Frontera@AN
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Ser_El_Condado
+Cadena SER	100.0 Jaén@AN
+Cadena Dial	98.9 Jaén@AN
+Radiolé	90.3 Beas de Segura@AN
+LOS40 Classic	95.3 Jaén@AN
+am	Cadena SER	1026 Jaén@AN
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Ser_Mari%C3%B1a
+Cadena SER	90.2 ~A Mariña@GA
+LOS40	94.8 ~A Mariña@GA
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Elche
+Cadena SER	99.1 Elche@VC
+LOS40	94.8 Elche@VC
+Cadena Dial	107.5 Elche@VC
+am	Cadena SER	1539 Elche@VC
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Alcoy
+Cadena SER	100.8 Alcoy@VC
+LOS40	96.3 Alcoy@VC
+Cadena Dial	95.0 Alcoy@VC
+am	Cadena SER	1485 Alcoy@VC
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Castilla
+Cadena SER	97.1 Burgos@CL
+LOS40	89.1 Burgos@CL
+Cadena Dial	94.3 Burgos@CL
+am	Cadena SER	1287 Burgos@CL
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Plasencia
+Cadena SER	91.4 Plasencia@EX
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Zamora
+Cadena SER	103.1 Zamora@CL|90.5 Benavente@CL
+LOS40	89.8 Zamora@CL|93.7 Benavente@CL
+Cadena Dial	100.8 Zamora@CL
+am	Cadena SER	1485 Zamora@CL
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Grupo_Radio_Asturias
+Cadena SER	100.9 Oviedo@AS|87.6 Laviana@AS|91.5 Llanes@AS
+LOS40 Classic	88.9 Oviedo@AS
+LOS40	97.5 Oviedo@AS|106.4 Taramundi@AS
+Cadena Dial	91.1 Oviedo@AS|98.3 Boal@AS
+LOS40 Urban	94.7 Grado@AS
+am	Cadena SER	1026 Oviedo@AS
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Albacete
+Cadena SER	100.3 Albacete@CM
+LOS40 Classic	90.8 Albacete@CM
+LOS40	89.6 Albacete@CM
+Cadena Dial	98.3 Albacete@CM
+Radiolé	96.4 Albacete@CM
+am	Cadena SER	1116 Albacete@CM
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Castell%C3%B3n
+Cadena SER	91.2 Castellón@VC
+LOS40 Classic	105.8 Castellón@VC
+LOS40	94.8 Castellón@VC
+Cadena Dial	97.1 Castellón@VC
+LOS40 Urban	105.1 Castellón@VC
+am	Cadena SER	1521 Castellón@VC
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Radio_Pontevedra
+Cadena SER	98.7 Pontevedra@GA|99.7 Meis@GA|95.6 Vilagarcía de Arousa@GA
+Cadena Dial	91.4 Pontevedra@GA
+LOS40	89.1 Pontevedra@GA
+LOS40 Classic	105.1 Pontevedra@GA
+LOS40 Dance	92.7 Pontevedra@GA
+am	Cadena SER	1116 Pontevedra@GA
+src	es-wikipedia-local	https://gl.wikipedia.org/wiki/Radio_Coru%C3%B1a
+Cadena SER	93.4 A Coruña@GA|93.0 Ferrol@GA|92.2 ~Nordés@GA|95.7 ~Nordés@GA|97.0 ~Nordés@GA
+LOS40	91.0 A Coruña@GA|95.4 ~Nordés@GA
+Cadena Dial	98.5 Ferrol@GA|88.5 ~Nordés@GA
+LOS40 Classic	97.6 A Coruña@GA
+am	Cadena SER	1080 A Coruña@GA
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Palencia
+Cadena SER	96.2 Palencia@CL
+LOS40	94.7 Palencia@CL
+Cadena Dial	89.6 Palencia@CL
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Alicante
+Cadena SER	91.7 Alicante@VC
+LOS40	91.0 Alicante@VC
+Cadena Dial	93.2 Alicante@VC
+SER+	90.0 Alicante@VC
+am	Cadena SER	1008 Alicante@VC
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Ponferrada
+Cadena SER	90.4 Ponferrada@CL
+Cadena Dial	88.2 Ponferrada@CL
+LOS40	93.6 Ponferrada@CL
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Elda
+Cadena SER	90.2 Elda@VC
+LOS40	100.5 Elda@VC
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Navalmoral_de_la_Mata
+Cadena SER	91.1 Navalmoral de la Mata@EX
+LOS40	104.7 Navalmoral de la Mata@EX
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/C%C3%A1ceres	old
+LOS40	92.6 Cáceres@EX
+Cadena SER	94.4 Cáceres@EX
+Cadena Dial	97.0 Cáceres@EX
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Don_Benito	old
+Cadena SER	100.0 Don Benito@EX
+Radiolé	90.8 Don Benito@EX
+LOS40	98.4 Don Benito@EX
+Cadena Dial	97.3 Don Benito@EX
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Plasencia	old
+LOS40	92.3 Plasencia@EX
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Badajoz	old
+LOS40	96.9 Badajoz@EX
+Cadena Dial	93.5 Badajoz@EX
+src	es-wikipedia-local	https://es.wikipedia.org/wiki/Huelva	old
+Cadena SER	98.1 Huelva@AN
+src	es-wikipedia-local	https://ca.wikipedia.org/wiki/Cadena_SER
+Cadena SER	95.8 Manresa@CT|89.8 ~Cerdanya@CT|101.9 ~Costa Brava@CT|103.1 ~Garraf@CT|95.5 ~Garrotxa@CT|98.5 Girona@CT|93.4 Lleida@CT|87.6 ~Móra d'Ebre@CT|92.3 Vic@CT|89.6 ~Pallars@CT|97.1 Tarragona@CT|95.7 Tortosa@CT|97.2 ~Val d'Aran@CT
+am	Cadena SER	1539 Manresa@CT|1287 Lleida@CT
+src	es-wikipedia-networks	https://ca.wikipedia.org/wiki/Los_40_Classic
+LOS40 Classic	100.3 Lleida@CT|103.7 Sant Feliu de Guíxols@CT|96.1 Tarragona@CT
+src	es-wikipedia-networks	https://ca.wikipedia.org/wiki/Los_40
+LOS40	91.7 Manresa@CT|105.6 Tortosa@CT
+src	es-wikipedia-cites-owner	https://es.wikipedia.org/wiki/Radio_Valencia
+Cadena SER	104.3 Gandía@VC|89.5 Ontinyent@VC|94.6 Xàtiva@VC
+am	Cadena SER	1584 Gandía@VC|1602 Ontinyent@VC
+src	es-wikipedia-cites-owner	https://es.wikipedia.org/wiki/Radio_Elche
+Cadena SER	91.7 Alicante@VC|103.8 Benidorm@VC|92.5 Dénia@VC|90.2 Elda@VC|90.5 Orihuela@VC|87.8 Villena@VC
+src	es-wikipedia-cites-owner	https://es.wikipedia.org/wiki/Radio_Madrid
+Cadena SER	103.1 Alcalá de Henares@MD|89.6 Alcobendas@MD|94.4 Fuenlabrada@MD|102.3 Móstoles@MD|89.3 Aranjuez@MD|95.4 Collado Villalba@MD
+src	es-wikipedia-cites-owner	https://es.wikipedia.org/wiki/Algeciras	old
+Radiolé	92.1 Algeciras@AN
+src	es-wikipedia-cites-owner	https://gl.wikipedia.org/wiki/Radio_Galicia
+LOS40	90.6 Santiago de Compostela@GA
+Cadena Dial	97.5 Santiago de Compostela@GA
+LOS40 Classic	90.2 Santiago de Compostela@GA
+src	es-wikipedia-cites-owner	https://ca.wikipedia.org/wiki/Los_40
+LOS40	93.9 Barcelona@CT|101.4 Tarragona@CT|88.1 Girona@CT|92.3 Blanes@CT|92.6 Lleida@CT|89.6 Vic@CT|96.3 Palamós@CT|99.1 Puigcerdà@CT|94.9 Ripoll@CT|88.2 ~Vall d'Aran@CT
+# over <station> <kHz the owner's name for it|...>: rows that rested on the owner's page and have an article now; es_pages.py must not bring them back as second rows
+over	Cadena Dial	87800 Tenerife|88400 Córdoba|88900 Ronda|89200 Puertollano|89400 Yecla|89600 Palencia|90200 Campo de Gibraltar|90300 Dial Santander|90600 Villacarrillo|90800 Lugo|91100 Asturias|91400 Pontevedra|91400 Ebro (Haro)|91600 Tenerife Norte|91700 Madrid|91800 Andalucía Este|91800 Levante|92100 Madrid Sur|92300 Binéfar|92700 Zafra|92700 Bilbao|92800 Granada|93000 Teruel|93100 Malaga|93200 Alicante|93500 Extremadura|94300 León|94800 Segovia|95100 Girona|95400 Toledo|95400 Litoral|95800 Huesca|96100 Costa Tropical|96100 Ourense|96200 Almería|96200 Ciudad Real|96200 Guadalajara|96300 Navarra|96400 Ávila|96800 Rías Baixas|97000 Cáceres|97100 Zaragoza|97100 Castellón|98200 Menorca|98300 Albacete|98400 Lleida (Miralcamp)|98400 Valencia|98400 Mallorca|98500 Rías Altas|98800 Penedes Garraf|99400 Cuenca|99400 Barcelona|99900 Bahía|100200 Rioja|100400 Valladolid|100800 Zamora|101100 Ribagorza. Radio Benabarre|101100 Melilla|101400 Las Palmas|102600 Campiña|103200 La Mancha|103900 Murcia|105200 Tarancón|88100 Andorra|88200 Cadena Dia Bierzo|88900 Tenerife Sur|95100 Dial Bajo Aragón|95400 Andalucía Centro|95600 Rocío|97500 Dial Santiago|97800 Socuéllamos|98900 Dial Jaén|102400 Sevilla
+over	Radiolé	90300 Segura|95800 Granada|101500 Sevilla|102100 Córdoba|104100 Cádiz|88800 De la Frontera
