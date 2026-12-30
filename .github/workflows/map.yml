@@ -1,11 +1,9 @@
 # The map to zoom into, as a web page: made from the newest release, so nothing of it lies in the repository.
 name: map
+# Not on a push: GitHub publishes one commit only once, so the release of a pushed commit would change nothing.
 on:
   release:
     types: [published]
-  push:
-    branches: [main]
-    paths: [docs/map.html, docs/map-outlines.json, tools/webmap.py]
   workflow_dispatch:
 permissions:
   contents: read
