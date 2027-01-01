@@ -3,8 +3,9 @@
 
     python tools/check_links.py [cc ...] --state <file outside git> [--limit N] [--websites] [--again] [--dry-run]
 
-Asks each address once (conditional: If-None-Match / If-Modified-Since from the state file), at most one request a second per
-site, several sites at a time, robots.txt respected. When an address was asked and how often it failed stays in the state file; links.csv only
+Asks each address once (conditional: If-None-Match / If-Modified-Since from the state file) through logos/net.py: at most one request a second per
+registered domain, at most 16 domains at a time, robots.txt respected. A site that answers 401, 403 or 429 goes into the list of refused hosts that all
+tools share and is not asked again; a 429, or a second 401 or 403, ends the whole domain for this run. When an address was asked and how often it failed stays in the state file; links.csv only
 gets `dead`, at the third failure in a row: the row stays, the pack leaves it out until it answers again. Websites (stations.csv, facts.csv) are only reported.
 A failure is: no such host, no answer, 404, 410 or a 5xx. 401, 403 and 429 mean the site is there and does not want tools.
 A second run in the same month counts nothing twice: addresses asked less than 20 days ago are left out."""
@@ -15,53 +16,67 @@ import datetime
 import json
 import os
 import socket
+import sys
 import time
-import urllib.error
 import urllib.parse
-import urllib.request
-import urllib.robotparser
 
 import stationdb as db
 
-AGENT = "FMbassy/0.1"
+sys.path[:0] = [os.path.join(os.path.dirname(os.path.abspath(__file__)), d) for d in ("logos", "importers")]
+import net  # noqa: E402
+from station_sites import domain  # noqa: E402
+
+SITES_AT_ONCE = 16
 IDS = ("wikidata", "radio_browser")  # ids in other databases, not addresses
 FRESH_DAYS = 20
 
 
-def ask(url, state, timeout=20):
-    """-> True (it answers), False (it does not), None (not to be judged)"""
-    headers = {"User-Agent": AGENT, "Range": "bytes=0-0"}
-    known = state.get(url, {})
-    if known.get("etag"):
-        headers["If-None-Match"] = known["etag"]
-    if known.get("modified"):
-        headers["If-Modified-Since"] = known["modified"]
+def connects(url):
+    p = urllib.parse.urlsplit(url)
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=timeout) as r:
-            state[url] = {**{k: v for k, v in known.items() if k in ("checked", "fails")},
-                          **{k: v for k, v in (("etag", r.headers.get("ETag")), ("modified", r.headers.get("Last-Modified"))) if v}}
-            return True
-    except urllib.error.HTTPError as e:
-        if e.code in (304, 416):
-            return True
-        return False if e.code in (404, 410) or e.code >= 500 else None
-    except (OSError, ValueError):  # URLError, time-outs and refused connections are OSErrors
+        socket.create_connection((p.hostname, p.port or (443 if p.scheme == "https" else 80)), 10).close()
+        return True
+    except OSError:
         return False
 
 
-def check_site(site, urls, state):
-    """All addresses of one site, one after the other, a second apart."""
-    out = {}
-    robots = urllib.robotparser.RobotFileParser()
-    try:
-        with urllib.request.urlopen(urllib.request.Request(site + "/robots.txt", headers={"User-Agent": AGENT}), timeout=20) as r:
-            robots.parse(r.read(500_000).decode("utf-8", "replace").splitlines())
-    except (OSError, ValueError):
-        robots.allow_all = True  # there is none, or the addresses themselves will tell
-    for url in urls:
-        time.sleep(1)
-        out[url] = ask(url, state) if robots.can_fetch(AGENT, url) else None
+def ask(url, state, timeout=20):
+    """-> (True: it answers, False: it does not, None: not to be judged; the HTTP status)"""
+    known = state.get(url, {})
+    a = net.get(url, timeout=timeout, etag=known.get("etag"), modified=known.get("modified"), probe=True)
+    if 200 <= a.status < 300:
+        state[url] = {**{k: v for k, v in known.items() if k in ("checked", "fails")},
+                      **{k: v for k, v in (("etag", a.headers.get("etag")), ("modified", a.headers.get("last-modified"))) if v}}
+    if 200 <= a.status < 300 or a.status in (304, 416):
+        return True, a.status
+    if a.status in (404, 410) or a.status >= 500:
+        return False, a.status
+    if a.status == 0 and a.why not in ("site down", "needs a contact"):  # those two were not asked
+        return (None if a.why == "robots.txt gives no answer" and connects(a.url) else False), 0
+    return None, a.status
+
+
+def check_site(urls, state):
+    """All addresses of one registered domain, one after the other, a second apart. After a 429, or the second 401 or 403, the rest of them is not asked."""
+    out, refusals = dict.fromkeys(urls), 0
+    for n, url in enumerate(urls):
+        if net.refused(url):  # by any tool, in any run
+            continue
+        if n:
+            time.sleep(net.GAP)  # net.py keeps hosts a second apart, this the subdomains too
+        out[url], status = ask(url, state)
+        refusals += status in (401, 403)
+        if status == 429 or refusals > 1:
+            break
     return out
+
+
+def sites(urls):
+    """-> registered domain: its addresses, http and https and every subdomain together"""
+    by = collections.defaultdict(list)
+    for u in urls:
+        by[domain(u)].append(u)
+    return by
 
 
 def judge(known, answer, today):
@@ -112,13 +127,9 @@ def main():
         urls = list(dict.fromkeys(urls + list(sites_of)))
     if args.limit:
         urls = urls[:args.limit]
-    by_site = collections.defaultdict(list)
-    for u in urls:
-        p = urllib.parse.urlsplit(u)
-        by_site[f"{p.scheme}://{p.netloc}"].append(u)
     answers = {}
-    with concurrent.futures.ThreadPoolExecutor(16) as pool:
-        for found in pool.map(lambda kv: check_site(kv[0], kv[1], state), by_site.items()):
+    with concurrent.futures.ThreadPoolExecutor(SITES_AT_ONCE) as pool:
+        for found in pool.map(lambda v: check_site(v, state), sites(urls).values()):
             answers.update(found)
     failed = sum(v is False for v in answers.values())
     if failed > max(20, 0.5 * len(answers)):

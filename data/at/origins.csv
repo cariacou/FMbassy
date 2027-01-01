@@ -15,6 +15,10 @@ dab,at-1009p,A840 E0 A303,label,onair-channels,,1,2026-12-29
 dab,at-1009p,A840 E0 A303,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/A9EABFA028590375C1258DE200244526_2026-0.171.496-2-A.pdf,3,2026-12-29
 dab,at-2dnn4,AD58 E0 A101,label,onair-channels,,1,2026-12-29
 dab,at-2dnn4,AD58 E0 A101,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/6E3A4C94C83221E8C1258AD30053BCB9_KOA_4.520-23-003.pdf,3,2026-12-29
+dab,at-2f5hk,A3E0 E0 A303,sid,at-rtr,,2,2026-12-31
+dab,at-2f5hk,A3E0 E0 A303,sid,dab-car-radios,,2,2026-12-31
+dab,at-2f5hk,A3E0 E0 A304,sid,at-rtr,,2,2026-12-31
+dab,at-2f5hk,A3E0 E0 A304,sid,dab-car-radios,,2,2026-12-31
 dab,at-36j8h,AD28 E0,label,onair-channels,,1,2026-12-29
 dab,at-36j8h,AD28 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/EEF77CAEA4D97114C1258E0D002A0BF6_2026-0.259.513-6-A.pdf,3,2026-12-29
 dab,at-3snkr,AD55 E0 A101,label,onair-channels,,1,2026-12-29
@@ -153,6 +157,8 @@ dab,at-qzg2d,ADDC E0,label,onair-channels,,1,2026-12-29
 dab,at-qzg2d,ADDC E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
 dab,at-qzg2d,ADDD E0,label,onair-channels,,1,2026-12-29
 dab,at-qzg2d,ADDD E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
+dab,at-r7jw3,A959 E0 A304,sid,at-rtr,,2,2026-12-31
+dab,at-r7jw3,A959 E0 A304,sid,dab-car-radios,,2,2026-12-31
 dab,at-t3ksk,ADD4 E0,label,onair-channels,,1,2026-12-29
 dab,at-t3ksk,ADD4 E0,sid,at-kommaustria-dab,https://www.rtr.at/files/staging/m_ent/F16ACC1361E2DAACC1258C1A003473FA_KOA_4.522-24-017.pdf,3,2026-12-29
 dab,at-t3ksk,ADD5 E0,label,onair-channels,,1,2026-12-29
@@ -208,13 +214,16 @@ facts,at-6kg5n,2,website,own-websites,https://helsinki.at/,2,2026-12-28
 facts,at-6yn47,3,website,own-websites,https://www.erfsued.com/,3,2026-12-29
 facts,at-6ypnt,3,website,own-websites,https://superfly.fm/,3,2026-12-28
 facts,at-760ck,2,website,own-websites,https://www.oe24radio.at/,2,2026-12-29
+facts,at-78f5n,2,website,own-websites,https://radiobollerwagen.at/,2,2026-12-31
 facts,at-7cxka,3,website,own-websites,https://www.antennevorarlberg.at/,3,2026-12-28
 facts,at-7ygwr,3,website,own-websites,https://www.frf.at/,3,2026-12-28
 facts,at-937db,3,website,own-websites,https://www.eurodance.at/,3,2026-12-29
 facts,at-93jee,3,website,own-websites,https://www.verkehrsradio.at/,3,2026-12-29
 facts,at-9hfsr,3,website,own-websites,https://www.radiosol.at/,3,2026-12-28
+facts,at-9qejv,2,website,own-websites,https://www.arabella.at/at/,2,2026-12-31
 facts,at-a0f78,3,website,own-websites,https://www.klassikradio.de/,3,2026-12-29
 facts,at-ap6p6,3,website,own-websites,https://energy.at/,3,2026-12-28
+facts,at-awkbv,2,website,own-websites,https://www.arabella.at/at/,2,2026-12-31
 facts,at-b69ac,2,website,own-websites,https://www.radioflamingo.at/,2,2026-12-29
 facts,at-bsyzq,3,website,own-websites,https://www.super80s.at/,3,2026-12-29
 facts,at-bzhac,3,website,own-websites,https://tirol.orf.at/,3,2026-12-28
@@ -244,6 +253,7 @@ facts,at-ma2bd,3,website,own-websites,https://welle1.at/,3,2026-12-28
 facts,at-mke8c,3,website,own-websites,https://www.antennetirol.at/,3,2026-12-28
 facts,at-mv6pw,3,website,own-websites,https://energy.at/,3,2026-12-28
 facts,at-mxhhq,3,website,own-websites,https://www.radio-mora.at/,3,2026-12-28
+facts,at-mymts,2,website,own-websites,https://www.joe-club.at/stream,2,2026-12-31
 facts,at-n0p4k,3,website,own-websites,https://cityjazz.at/,3,2026-12-29
 facts,at-ns3gq,3,website,own-websites,https://vorarlberg.orf.at/,3,2026-12-28
 facts,at-nzbhx,3,website,own-websites,https://radio-radieschen.at/,3,2026-12-28
@@ -265,6 +275,7 @@ facts,at-wp322,3,website,own-websites,https://www.fro.at/,3,2026-12-28
 facts,at-wrt9p,2,website,own-websites,https://radiob138.at/,2,2026-12-28
 facts,at-x586e,3,website,own-websites,https://freiesradio.at/,3,2026-12-28
 facts,at-xppzz,3,website,own-websites,https://fm4.orf.at/,3,2026-12-28
+facts,at-ya0q1,2,website,own-websites,https://www.antennehit.at/,2,2026-12-31
 facts,at-yesvw,3,website,own-websites,https://radioproton.at/,3,2026-12-28
 facts,at-z0pky,2,website,own-websites,https://radio-osttirol.at/,2,2026-12-28
 facts,at-zp5r7,3,website,own-websites,https://ooe.orf.at/,3,2026-12-28

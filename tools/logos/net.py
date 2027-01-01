@@ -135,7 +135,7 @@ def _session():
     return _local.s
 
 
-def _once(url, limit, timeout, headers):
+def _once(url, limit, timeout, headers, body=True):
     began = time.monotonic()
     _session().cookies.clear()
     if wikimedia(host_of(url)):
@@ -143,6 +143,8 @@ def _once(url, limit, timeout, headers):
     with _session().get(url, headers=headers, timeout=(8, timeout), stream=True, allow_redirects=False) as r:
         if 300 <= r.status_code < 400 and r.headers.get("Location"):
             return Answer(r.status_code, b"", dict(r.headers), urllib.parse.urljoin(url, r.headers["Location"]))
+        if not body:
+            return Answer(r.status_code, b"", {k.lower(): v for k, v in r.headers.items()}, url)
         body = bytearray()
         for chunk in r.iter_content(65536):
             body += chunk
@@ -201,9 +203,9 @@ def _refusal(site, host, url):
     return p if isinstance(p, str) else "robots.txt" if polite.excluded(p, url) else ""
 
 
-def get(url, limit=5_000_000, timeout=15, etag=None, modified=None, hops=5):
-    """GET [url]; follows redirects itself, each checked like the first address and against its robots.txt."""
-    headers = {}
+def get(url, limit=5_000_000, timeout=15, etag=None, modified=None, hops=5, probe=False):
+    """GET [url]; follows redirects itself, each checked like the first address and against its robots.txt. probe: asks for one byte and reads none, only whether it answers."""
+    headers = {"Range": "bytes=0-0"} if probe else {}
     if etag:
         headers["If-None-Match"] = etag
     if modified:
@@ -241,7 +243,7 @@ def get(url, limit=5_000_000, timeout=15, etag=None, modified=None, hops=5):
             for attempt in range(3):
                 time.sleep(max(0.0, site.last + gap(host) - time.monotonic()))
                 try:
-                    a = _once(url, limit, timeout, headers)
+                    a = _once(url, limit, timeout, headers, not probe)
                     site.fails = 0
                 except Exception as e:
                     a = Answer(0, url=url, why=type(e).__name__)

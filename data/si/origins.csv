@@ -1,21 +1,31 @@
 table,station,key,field,src,url,conf,seen
 facts,si-11jrv,2,website,own-websites,https://www.radiohit.si/,2,2026-12-28
 facts,si-2ga3n,2,website,own-websites,https://www.gromradio.si/,2,2026-12-28
+facts,si-3f5qg,2,website,own-websites,https://radio80.si/,2,2026-12-31
 facts,si-3w1gn,2,website,own-websites,https://www.radiomuzikant.si/,2,2026-12-28
 facts,si-5fhez,2,website,own-websites,https://radioterminal.live/,2,2026-12-28
 facts,si-6dpav,2,website,own-websites,https://www.radiovalentina.si/,2,2026-12-28
 facts,si-733h0,2,website,own-websites,https://www.stajerskival.si/sl/,2,2026-12-28
+facts,si-7k46x,2,website,own-websites,https://centerx.si/,2,2026-12-31
 facts,si-8wk5c,2,website,own-websites,https://www.radiorogla.si/,2,2026-12-28
 facts,si-aqhr5,2,website,own-websites,https://www.radioluna.si/,2,2026-12-28
 facts,si-cmjc3,2,website,own-websites,https://radiosalomon.svet24.si/,2,2026-12-28
+facts,si-ep6e5,2,website,own-websites,https://radiokoper.rtvslo.si,2,2026-12-31
 facts,si-g6fm7,2,website,own-websites,https://enter.radio/,2,2026-12-28
 facts,si-g6nf5,2,website,own-websites,https://radio-kranj.si/,2,2026-12-28
 facts,si-gk010,2,website,own-websites,https://www.primorskival.si/,2,2026-12-28
 facts,si-gngfr,2,website,own-websites,https://radio1rock.si/,2,2026-12-28
+facts,si-hmb45,2,website,own-websites,https://podcast24.si/,2,2026-12-31
+facts,si-mwbv9,2,website,own-websites,https://mmr.rtvslo.si/,2,2026-12-31
 facts,si-ra5b7,2,website,own-websites,https://radiocapodistria.rtvslo.si/,2,2026-12-28
 facts,si-rb263,2,website,own-websites,https://www.klasikradio.si/,2,2026-12-28
+facts,si-sx5ha,2,website,own-websites,https://radioptuj.svet24.si/,2,2026-12-31
+facts,si-syb3e,2,website,own-websites,https://www.juboks.si/,2,2026-12-31
+facts,si-vy7hr,2,website,own-websites,https://radiocelje.svet24.si/,2,2026-12-31
+facts,si-x2mhw,2,website,own-websites,https://radiomaribor.rtvslo.si/,2,2026-12-31
 facts,si-ywbdn,2,website,own-websites,https://radio-odiseja.si/,2,2026-12-28
 facts,si-yzqev,2,website,own-websites,https://radiofrajer.si/,2,2026-12-28
+facts,si-zvpmp,2,website,own-websites,https://www.radionet.si/,2,2026-12-31
 fm,si-0xwb2,"94600 45.76,15.32 Trdinov vrh",lat,geonames,,3,2026-12-29
 fm,si-ep6e5,"102100 46.34,13.55 Kanin",lat,geonames,,2,2026-12-29
 fm,si-ep6e5,"104100 45.55,13.73 Koper-RTV",lat,geonames,,2,2026-12-29
@@ -58,3 +68,5 @@ fm,si-x1j47,"97600 46.05,14.51 Ljubljana-Center",lat,geonames,,2,2026-12-29
 fm,si-x1j47,"97600 46.24,13.81 Vogel",lat,geonames,,2,2026-12-29
 fm,si-x1j47,"99900 46.10,15.08 Kum",lat,geonames,,2,2026-12-29
 fm,si-x2mhw,"90400 46.28,15.60 Boč",lat,geonames,,2,2026-12-29
+fm,si-zvpmp,100200 Maribor,freq_khz,si-own-frequencies,https://www.radionet.si/,3,2026-12-31
+fm,si-zvpmp,99800 Maribor,freq_khz,si-own-frequencies,https://www.radionet.si/,3,2026-12-31

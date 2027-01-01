@@ -1,0 +1,121 @@
+# Frequencies that a station's own page prints and no register or list here has. Written by hand from the page; own_frequencies.py brings them in.
+# station|page|day it was read|MHz town@region|...        the town is where the page says the frequency is received, not a mast
+al-6gdgc|https://www.radioone.al/|2026-12-28|105.2 Lushnjë|97.2 Fier|101.0 Vlorë|90.0 Selenicë|89.2 Llogara|103.2 Sarandë
+ar-4fq4a|https://radioconvos.com.ar/emisoras/|2026-12-31|89.5 Bariloche@R|100.1 Comodoro Rivadavia@U|88.3 Corrientes@W|97.7 Eldorado@N|91.1 General Roca@R|95.7 Neuquén@Q|102.3 Oberá@N|94.5 Paraná@E|94.1 Posadas@N|90.5 Resistencia@H|89.7 Salta@A|97.1 Santa Rosa@L|89.5 Villa La Angostura@Q
+ar-d799s|https://www.radionihuil.com.ar/|2026-12-31|98.9 Mendoza@M
+ar-pyncq|https://xradio.ar/|2026-12-31|99.3 San Martín de los Andes@Q|98.5 Villa La Angostura@Q|100.5 San Clemente@B|99.3 Santa Teresita@B|99.1 San Bernardo@B
+ar-t47cy|https://www.cadenadelinterior.com/|2026-12-29|105.5 San Luis@D|94.7 Justo Daract@D
+ar-w1rmd|http://www.radionortefm.com/|2026-12-31|103.1 Río Colorado@R|104.5 Neuquén@Q
+ba-1t2s3|https://kalmanradio.ba/|2026-12-31|91.5 Sarajevo|91.2 Sarajevo|91.5 Goražde
+ba-2kbfb|https://www.radiomarija.ba/|2026-12-29|98.9 Banja Luka|89.4 Mostar|101.2 Jajce|97.8 Fojnica|105.7 Žepče|94.6 Livno|94.7 Čapljina|89.4 Stolac
+ba-2x13b|https://www.bir.ba/|2026-12-29|90.7 Travnik|87.7 Zenica|95.4 Tuzla|100.9 Mostar|99.1 Bihać|100.4 Banja Luka|91.6 Kotor Varoš|90.7 Fojnica|90.1 Doboj|98.1 Bužim|101.7 Foča|88.7 Stolac|95.9 Višegrad|95.9 Goražde|100.1 Bugojno|102.2 Sanski Most|99.3 Bratunac|94.2 Konjic|103.8 Zavidovići|95.4 Srebrenik
+ba-79d98|http://www.nesradio.com/|2026-12-31|88.4 Banja Luka|87.7 Sarajevo|89.7 Kotor Varoš|95.5 Tuzla|99.3 Bihać|88.4 Bijeljina|96.3 Brčko|98.3 Zvornik|101.8 Vlasenica
+ba-7jpjz|https://radiom.ba/bs|2026-12-29|98.6 Ljubinje|94.8 Mostar|98.4 Konjic
+be-53gwh|https://www.radiocontact.be/frequences-decoute/|2026-12-31|103.7 Bouillon|101.1 Tournai|105.0 Erquelinnes
+be-ca7jv|https://www.rtl.be/belrtl/informations/frequences|2026-12-31|101.3 Bouillon
+be-jzp8c|https://www.upradio.be/|2026-12-28|105.2 Jodoigne
+bg-0vwfw|https://www.radioenergy.bg/page/radionrj-frequency|2026-12-31|97.3 Сандански
+bg-bnccv|https://www.focus-radio.net/|2026-12-31|101.5 Царево
+by-gjw39|https://radiobrestfm.by/|2026-12-28|107.3 Guta
+ci-99j49|https://www.radiofrequencevie.com/|2026-12-29|94.5 Bouaké@VB|103.1 Yamoussoukro@YM|100.2 Abengourou@CM|99.2 Man@MG
+de-1bakf|https://www.radiohochstift.de/ueber-uns/empfangswege.html|2026-12-31|93.7 Paderborn@NW|104.8 Büren@NW
+de-ex4vt|https://www.rockland.de/empfang.html|2026-12-31|104.6 Landau@RP
+de-gb285|https://www.radioerft.de/ueber-uns/empfang|2026-12-31|91.4 Bergheim@NW
+de-r0kqs|https://radiofrankfurt.de/|2026-12-28|95.1 Frankfurt am Main@HE
+de-rpcnn|https://www.horeb.org/empfang/|2026-12-31|105.2 Balderschwang@BY|89.9 Ursberg@BY
+de-w2gmx|https://www.schlagerradio.de/frequenzen/|2026-12-31|88.7 Wismar@MV|107.7 Güstrow@MV|105.8 Grevesmühlen@MV|98.3 Waren (Müritz)@MV|93.8 Röbel@MV|100.8 Rostock@MV|105.4 Heringsdorf@MV
+de-wshat|https://www.radiobielefeld.de/ueber-uns/empfangswege.html|2026-12-31|97.6 Bielefeld@NW
+de-yd0wm|https://radioosnabrueck.de/empfang/|2026-12-31|93.7 Bad Rothenfelde@NI
+de-yjq85|https://www.metropolfm.de/|2026-12-28|97.1 Frankfurt am Main@HE|102.0 Darmstadt@HE|89.9 Friedberg@HE|96.0 Mainz@RP|88.3 Ludwigshafen@RP|107.8 Koblenz@RP|97.2 Bremen@HB|94.5 Köln@NW
+de-zyd9h|https://www.radiowaf.de/ueber-uns/empfangswege.html|2026-12-31|92.6 Ahlen@NW|94.7 Warendorf@NW|95.7 Beckum@NW
+dk-1ca8y|https://radioglobus.dk/frekvenser/|2026-12-31|91.0 Brørup|91.3 Kolding|91.8 Løgumkloster|98.4 Vamdrup|98.2 Rødekro|93.8 Skærbæk|101.1 Ribe|101.6 Tønder|103.0 Agerskov|103.1 Sankt Darum|103.5 Haderslev|104.4 Rødding|104.9 Vojens|105.1 Felsted|105.5 Gram|106.1 Rømø|106.0 Toftlund|107.2 Lunderskov|107.6 Tinglev|107.7 Højer
+es-87krc|https://www.radioarnedo.com/|2026-12-28|100.1 Santo Domingo de la Calzada@RI|97.0 Calahorra@RI|97.7 Logroño@RI
+es-a5fra|https://www.ondavasca.com/|2026-12-28|106.9 San Sebastián@PV|98.0 Vitoria-Gasteiz@PV|96.0 Pamplona@NC
+es-dyyae|https://www.radioestel.cat/|2026-12-29|91.5 Lleida@CT|100.6 Tarragona@CT
+es-ffhw1|https://www.inselradio.com/home|2026-12-31|96.9 Alcúdia@IB
+es-nccsn|https://www.kissfm.es/emisoras/|2026-12-31|102.4 Las Palmas de Gran Canaria@CN
+es-ng0h4|https://www.mallorcasunshineradio.com/|2026-12-28|93.6 Menorca@IB
+es-paj1x|https://www.esradiocastillayleon.es/soria|2026-12-28|93.2 Ólvega@CL|105.9 El Burgo de Osma@CL
+es-pmtmz|https://www.radiogorbea.com/|2026-12-29|97.0 Rioja Alavesa@PV
+es-r0wy2|https://www.digitalhits.cat/|2026-12-31|101.7 Barcelona@CT|93.5 Girona@CT|95.7 Osona@CT|91.0 Alt Pirineu@CT
+fr-0gnd1|https://www.frequenceplus.fr/|2026-12-28|99.9 Beaune|94.0 Chalon-sur-Saône
+fr-123bt|http://radiodio.org/|2026-12-28|89.5 Saint-Étienne
+fr-30ht3|https://www.radio8fm.com/|2026-12-29|91.2 Charleville-Mézières
+fr-47rp6|https://www.arlradio.fr/frequences|2026-12-31|95.9 Libourne
+fr-4p5d6|https://www.foreverlaradio.fr/frequences|2026-12-31|103.3 Libourne|103.3 Bordeaux
+fr-4sagt|https://www.radiomonpais.fr/|2026-12-28|90.1 Toulouse
+fr-6jrfn|https://www.beurfm.net/frequences|2026-12-31|92.7 Dreux|106.7 Paris|100.5 Mantes-la-Jolie|98.2 Toulon|88.0 Creil
+fr-798cj|https://www.bfmtv.com/economie/canaux-radio-tv/|2026-12-31|100.0 Laval
+fr-9zb8e|https://www.radioshalom.fr/|2026-12-28|94.8 Paris
+fr-agmrk|https://www.radiolovely.fr/|2026-12-28|97.6 Melun|97.6 Dourdan
+fr-cqp6k|https://www.centpourcent.com/frequences|2026-12-31|90.5 Toulouse
+fr-ds92p|https://www.tropiquesfm.com/comment-ecouter-tropiques-fm|2026-12-31|92.6 Paris
+fr-efh4g|https://www.rc.fr/|2026-12-28|100.6 Caen|104.5 Chartres|87.8 Cherbourg-en-Cotentin|101.1 Le Havre|98.8 Le Mans
+fr-ev6x4|https://www.horizonactu.fr/page-nos-frequences-fm-et-dab/|2026-12-31|98.5 Arras
+fr-g8db2|https://seafm.fr/|2026-12-28|101.1 Cherbourg-en-Cotentin|88.2 Saint-Lô
+fr-gdz5t|https://www.meetfm.fr/|2026-12-28|93.3 Dunkerque
+fr-hvzmy|https://www.europe2.fr/page/frequences-1.html|2026-12-31|93.1 Châteaudun|100.9 Alençon
+fr-j5ey1|https://www.radiocampusbordeaux.fr/|2026-12-31|88.1 Bordeaux
+fr-j96vk|https://www.vfmradio.fr/frequences|2026-12-31|97.8 Bayeux|90.1 Vassy|107.3 Vire
+fr-jxwzy|https://www.jazzradio.fr/radio/frequences|2026-12-31|99.2 Alençon|106.8 Argentan|95.9 Bonifacio|94.1 Chartres|104.4 Cherbourg-en-Cotentin|106.7 Lisieux|107.2 Nérac|93.2 Nice|103.3 Pamiers
+fr-kvqz7|http://www.radiocampusamiens.com/|2026-12-31|87.7 Amiens
+fr-mm5wf|https://www.africaradio.com/page-nos-frequences-fm-et-dab/|2026-12-31|107.5 Paris
+fr-nm9yk|https://www.chantefrance.com/frequences|2026-12-31|90.9 Beauvais|90.9 Paris
+fr-nmwva|https://www.rfm.fr/page/frequences-1|2026-12-31|106.6 La Flèche
+fr-p13jf|https://www.toulousefm.fr/frequences|2026-12-31|102.9 Pamiers|88.6 Auch|92.6 Toulouse
+fr-ps3mq|https://mradio.fr/radio/frequences|2026-12-31|96.6 Ghisonaccia|90.3 Nice|99.1 Nogent-le-Rotrou|102.7 Paris|94.6 Porto-Vecchio|102.7 Vernon
+fr-rfjf4|https://www.champagnefm.com/frequences|2026-12-31|102.3 Rethel|87.7 Châlons-en-Champagne|101.4 Épernay|102.1 Reims|101.5 Vitry-le-François|101.4 Saint-Dizier
+fr-stkf8|https://www.blackboxfm.fr/frequences-fm-dab-appli-mobile|2026-12-31|103.7 Bordeaux|103.6 Arcachon
+fr-sxndv|https://radio-fidelite.fr/|2026-12-28|103.8 Nantes|92.5 Pornic
+fr-w4wqv|https://www.sudradio.fr/frequences|2026-12-31|101.8 Toulouse|103.8 Figeac
+fr-wrxxr|https://www.lacledesondes.fr/|2026-12-28|90.1 Bordeaux
+fr-wxdf7|https://hitwest.ouest-france.fr/comment-ecouter-hit-west|2026-12-31|102.3 Laval
+fr-x36rk|https://www.alternantesfm.fr/|2026-12-28|98.1 Nantes
+fr-x6873|https://www.witfm.fr/frequences-fm-dab-appli-mobile|2026-12-31|101.0 Arcachon|100.8 Bordeaux
+fr-xvfpj|http://principeactif.net/|2026-12-31|102.4 Évreux
+fr-znxkp|https://www.frequencegrandslacs.fr/|2026-12-31|90.1 Soustons
+hn-t0gtz|https://hch.tv/|2026-12-28|91.9 Danlí@EP|102.3 Choluteca@CH|89.5 Santa Bárbara@SB|101.5 La Ceiba@AT
+hr-e7kkd|http://laganini.fm/zagreb/|2026-12-28|87.6 Rijeka
+hr-gf1a7|https://radiomarija.hr/|2026-12-28|88.3 Virovitica|96.5 Varaždin|105.8 Našice
+id-nhby4|https://insaniafm.com/|2026-12-28|88.7 Sorong@PD|100.8 Makassar@SN|103.4 Palu@ST|92.5 Luwuk@ST|101.1 Sumbawa@NB
+in-vg2e4|https://gupshupradio.com/|2026-12-28|91.9 Dibrugarh@AS|95.0 Jorhat@AS|91.9 Silchar@AS
+is-5rs21|https://www.sudurlandfm.is/|2026-12-31|93.3 Vestmannaeyjar
+it-4ftg6|https://www.radiogioventu.it/|2026-12-28|93.1 Frosinone@FR|104.1 Amaseno@FR|104.7 Cassino@FR|104.9 Sora@FR
+it-7h8j3|https://www.radionostalgia.fm/ecco-le-frequenze-di-radio-nostalgia-toscana|2026-12-31|96.2 La Spezia@SP
+it-a9jte|https://www.radioholiday.it/holiday-empfangen/|2026-12-31|91.8 Alta Badia@BZ|104.3 Campo Tures@BZ|106.9 San Martino in Badia@BZ|101.7 Bressanone@BZ|100.1 Vipiteno@BZ|96.3 Bolzano@BZ|99.6 Valle Aurina@BZ
+it-zy8a2|https://radiojukebox.info/frequenze/|2026-12-31|94.4 Torino@TO|94.5 Biella@BI|93.1 Cuneo@CN|94.5 Vercelli@VC|94.5 Novara@NO|104.9 Catania@CT
+me-ehny9|https://www.elmag.me/|2026-12-28|99.0 Ulcinj
+me-xvm8x|https://www.radios.rs/radio/22/radio-s1-cg|2026-12-31|96.9 Tivat|102.8 Grahovo
+mm-wxgxh|https://padamyarfm.com.mm/|2026-12-29|88.6 Kantbalu|88.9 Nanmar|90.7 Popa|90.7 Bilin
+na-r8m5m|https://nova.com.na/frequencies/|2026-12-31|94.3 Arandis@ER|95.2 Grootfontein@OD|107.4 Katima Mulilo@CA|97.3 Mariental@HA|97.3 Oranjemund@KA|95.5 Ongwediva@ON|95.1 Swakopmund@ER|95.1 Walvis Bay@ER|95.1 Henties Bay@ER|95.6 Keetmanshoop@KA|95.5 Oshakati@ON|90.9 Otjiwarongo@OD|103.4 Rosh Pinah@KA|92.6 Tsumeb@OT|95.6 Gobabis@OH|94.6 Karibib@ER|93.7 Lüderitz@KA|94.6 Omaruru@ER|95.5 Ondangwa@ON|95.5 Outapi@OS|92.7 Rundu@OK|94.6 Usakos@ER
+nl-j58za|https://www.simone.nl/luisteren/|2026-12-31|93.2 Groningen|99.8 Zwolle|104.7 Emmen
+nl-jzceg|https://www.zuidwestupdate.nl/fm-live/|2026-12-31|105.7 Zundert@NB
+nz-8n652|https://brianfm.com/|2026-12-31|87.7 Greymouth@WTC|107.7 Dunedin@OTA
+pe-fjds2|https://radiotvbendiciondivina.com/|2026-12-28|93.9 Llochegua@AYA|90.3 Paucará@HUV|95.7 Santillana@AYA
+pl-c6y0g|https://weekendfm.pl/|2026-12-31|90.9 Starogard Gdański@22
+pl-te22a|http://www.radiofama.com.pl/|2026-12-31|92.9 Tomaszów Mazowiecki@10
+pt-sey3b|https://radiolinear.pt/|2026-12-31|104.6 Vila do Conde
+ru-0rc29|https://rusradio.ru/|2026-12-28|102.6 Yaroslavl@YAR
+ru-1rx1c|https://radiovera.ru|2026-12-29|96.1 Tyomkino@SMO|89.8 Galyugayevskaya@STA|100.3 Chyornoye@TYU
+ru-a6b86|https://relax-fm.ru|2026-12-29|92.7 Tolyatti@SAM
+ru-h5622|https://radiord.ru|2026-12-29|102.6 Lyuban@LEN|102.6 Uvarovka@MOW
+si-zvpmp|https://www.radionet.si/|2026-12-31|99.8 Maribor|100.2 Maribor
+tr-23xtz|https://www.cnnturk.com/radyo|2026-12-31|97.3 Konya
+tr-5g65m|https://radyo45lik.com/|2026-12-31|107.0 İzmir|90.6 Antalya
+tr-95n32|https://www.radyo7.com/|2026-12-31|101.3 İzmir|92.1 Konya|93.0 Trabzon|104.6 Bursa
+tr-qqcrc|https://www.alemfm.com/|2026-12-31|89.0 Susurluk|94.3 Bolu|101.3 Edirne|102.5 Gaziantep|91.8 Isparta|89.0 Kahramanmaraş|88.7 Kayseri|91.3 Kütahya|97.8 Malatya|89.1 Manisa|90.3 Akhisar|88.2 Mardin|90.3 Mersin|96.7 Fethiye|88.0 Samsun|90.3 Tekirdağ|90.0 Zonguldak|97.5 Van
+tr-vjjhr|https://www.ligradyo.com.tr/|2026-12-31|92.3 Bursa|92.3 Balıkesir|92.3 Çanakkale|96.8 Edirne|93.7 Tekirdağ|93.0 Bandırma|90.2 Ayvalık|95.0 Sakarya
+tr-wgsnf|https://www.slowturk.com.tr/|2026-12-31|94.1 Adana|92.9 Antalya|103.7 Bursa
+za-84hjq|https://www.radio2000.co.za/radio2000/frequency/|2026-12-31|89.0 Calvinia@NC|100.1 Christiana@NW|87.6 Kakamas@NC
+za-evce8|https://malutifm.co.za/|2026-12-28|103.1 Clarens@FS
+za-jpcmj|https://www.radionfm.co.za/|2026-12-28|98.1 Nama-Khoi@NC
+za-ryy3b|https://linkfm.co.za/|2026-12-28|92.1 King William's Town@EC
+za-zth6t|https://www.power987.co.za/|2026-12-28|98.7 Johannesburg@GP|107.2 Ekurhuleni@GP
+fr-p9ccq|https://www.evasionfm.com/frequences|2026-12-31|94.4 Abbeville|97.7 Amiens|103.4 Péronne
+fr-v5nbp|https://www.tendanceouest.com/page-nos-frequences/|2026-12-31|94.4 Argentan|103.3 La Ferté-Macé|97.8 Vimoutiers
+fr-8aw9j|https://www.tendanceouest.com/page-nos-frequences/|2026-12-31|105.1 Dieppe|105.1 Fécamp
+fr-4fx1t|https://www.alta-frequenza.corsica/la-radio/les-frequences|2026-12-31|107.4 Ghisonaccia
+es-5ckgr|https://www.cadena100.es/emisoras|2026-12-31|98.9 Lugo
+de-v6fhq|https://www.swr3.de/empfang/index.html|2026-12-31|99.5 Nagoldtal
+it-95qe8|https://radiolina.it/frequenze/|2026-12-31|89.9 Cagliari
+pt-91dj8|https://observador.pt/radio/|2026-12-31|99.5 Rio Maior

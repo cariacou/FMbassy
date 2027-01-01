@@ -15,6 +15,7 @@ Open sources:
 - Data: Bundesamt für Kommunikation (BAKOM), geo.admin.ch, processed. (LicenseRef-opendata-swiss-open-use) https://data.geo.admin.ch/ch.bakom.radio-fernsehsender/
 - Data: Český telekomunikační úřad, processed. (LicenseRef-CZ-open-data-no-rights) https://data.ctu.gov.cz/dataset/prehled-rozhlasovych-vysilacu
 - Czech Republic (Sbírka zákonů) (LicenseRef-public-domain) https://www.epravo.cz/top/zakony/sbirka-zakonu/vyhlaska-ze-dne-31-kvetna-2018-kterou-se-meni-vyhlaska-c-1552005-sb-o-zpusobu-tvorby-volacich-znacek-identifikacnich-cisel-a-kodu-jejich-pouzivani-a-o-druzich-radiokomunikacnich-sluzeb-pro-ktere-jsou-vyzadovany-22141.html
+- FMbassy (CC0-1.0) https://github.com/cariacou/FMbassy
 - Wikidata (CC0-1.0) https://www.wikidata.org/wiki/Property:P7576
 - Junta de Andalucía (CC-BY-4.0) https://www.juntadeandalucia.es/datosabiertos/portal/dataset/db069ed9-7d73-4cdc-8981-1badc6d5911c
 - Agencia Estatal Boletín Oficial del Estado, 2025-10-03 (LicenseRef-ES-BOE-reutilizacion) https://www.boe.es/boe/dias/2025/10/03/pdfs/BOE-A-2025-19663.pdf
@@ -103,6 +104,7 @@ From Wikipedia, under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4
 - Wikipedia contributors (CC-BY-SA-4.0) List of FM radio stations in Nepal https://en.wikipedia.org/wiki/List_of_FM_radio_stations_in_Nepal
 - Call signs and station names from Wikipedia. (CC-BY-SA-4.0) Pages per FM frequency; List of radio stations in Metro Manila https://en.wikipedia.org/wiki/List_of_radio_stations_in_Metro_Manila
 - Wikipedia contributors (CC-BY-SA-4.0) List of radio stations in Pakistan https://en.wikipedia.org/wiki/List_of_radio_stations_in_Pakistan
+- Wikipedia contributors (CC-BY-SA-4.0) Digital Audio Broadcasting (Polish Wikipedia): service ids of Polskie Radio's programmes https://pl.wikipedia.org/wiki/Digital_Audio_Broadcasting
 - Wikipedia contributors (CC-BY-SA-4.0) List of radio stations in Serbia https://en.wikipedia.org/wiki/List_of_radio_stations_in_Serbia
 - Wikipedia contributors (CC-BY-SA-4.0) List of radio stations in Russia https://en.wikipedia.org/wiki/List_of_radio_stations_in_Russia
 - Wikipedia contributors (CC-BY-SA-4.0) List of radio stations in Turkey https://en.wikipedia.org/wiki/List_of_radio_stations_in_Turkey
@@ -124,12 +126,14 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Observer Radio (none-stated) antiguaobserver.com: the station's own page with its frequencies https://antiguaobserver.com/about-us/
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
+- the stations (none-stated) Frequencies on the stations' own pages, AL https://github.com/cariacou/FMbassy
 - The stations themselves (address in stations.csv) (none-stated) Frequencies on the stations' own sites https://www.wikidata.org/
 - Public Radio of Armenia (none-stated) en.armradio.am: the station's own page with its frequencies https://en.armradio.am/how-to-listen/
 - Radio Van (none-stated) radiovan.fm: the station's own page with its frequencies https://radiovan.fm
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - Rádio Mais (none-stated) radiomais.co.ao: the station's own page with its frequencies https://radiomais.co.ao
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
+- the stations (none-stated) Frequencies on the stations' own pages, AR https://github.com/cariacou/FMbassy
 - Kommunikationsbehörde Austria (KommAustria) (none-stated) Decisions on the programme bouquets of the DAB+ multiplexes, with the service id of each programme https://www.rtr.at/medien/service/verzeichnisse/mux/MUX.de.html
 - Australian Communications and Media Authority (none-stated) Radio and Television Broadcasting Stations, Internet Edition, July 2026, section 6: Digital Radio by Area Served https://www.acma.gov.au/sites/default/files/2026-07/6%20Digital%20Radio%20by%20Area%20Served.pdf
 - Contributors of the Media Spy forum (none-stated) The Australian & New Zealand RDS List https://docs.google.com/spreadsheets/d/1-NH_TcxzZSdOxk-mLy_cszuE2c0x8LlTXdvGi5iCLcA/edit
@@ -138,6 +142,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - ASAN Radio (none-stated) asanradio.az: the station's own page with its frequencies https://asanradio.az
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
+- the stations (none-stated) Frequencies on the stations' own pages, BA https://github.com/cariacou/FMbassy
 - Radio-televizija Federacije BiH (none-stated) Frekvencije Radija Federacije BiH https://www.rtvfbih.ba/frekvencije
 - The stations themselves (address in stations.csv) (none-stated) Frequencies on the stations' own sites https://www.wikidata.org/
 - The One 98.1 (none-stated) cbc.bb: the station's own page with its frequencies https://www.cbc.bb
@@ -148,6 +153,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Belgischer Rundfunk (none-stated) Empfang von BRF1 und BRF2 https://u.brf.be/produkte/empfang
 - Conseil supérieur de l'Audiovisuel (none-stated) Liste des services autorisés dans le cadre du plan de fréquences 2019 en FM et DAB+ https://www.csa.be/
 - The stations (none-stated) Frequencies on the networks' own pages (nrj.be, funradio.be, nostalgie.be, lnradio.be, antipode.be, maximumfm.be) https://www.nrj.be/frequences
+- the stations (none-stated) Frequencies on the stations' own pages, BE https://github.com/cariacou/FMbassy
 - RadioDNS (none-stated) RadioDNS name records of stations in BE https://radiodns.org/
 - radioemotion.be (none-stated) RadioDNS service information of radioemotion.be https://spi.radioemotion.be/radiodns/spi/3.1/SI.xml
 - rdns.melindafm.be (none-stated) RadioDNS service information of rdns.melindafm.be https://rdns.melindafm.be/radiodns/spi/3.1/SI.xml
@@ -162,6 +168,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Conseil supérieur de la communication, Burkina Faso (none-stated) Répertoire des médias audiovisuels https://www.csc.bf/docs/repertoire_med_audiovisuels.pdf
 - Съвет за електронни медии (none-stated) Публичен регистър – линейни услуги, наземно радиоразпръскване https://www.cem.bg/linear_reg.php?cat=2&lang=bg
 - glarusretro.com (none-stated) RadioDNS service information of glarusretro.com http://glarusretro.com/radiodns/spi/3.1/SI.xml
+- the stations (none-stated) Frequencies on the stations' own pages, BG https://github.com/cariacou/FMbassy
 - radio-folk.com (none-stated) RadioDNS service information of radio-folk.com http://radio-folk.com/radiodns/spi/3.1/SI.xml
 - radiomixx.net (none-stated) RadioDNS service information of radiomixx.net http://radiomixx.net/radiodns/spi/3.1/SI.xml
 - rdns.radioplaymedia.bg (none-stated) RadioDNS service information of rdns.radioplaymedia.bg http://rdns.radioplaymedia.bg/radiodns/spi/3.1/SI.xml
@@ -175,6 +182,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Guardian Radio (none-stated) guardiantalkradio.com: the station's own page with its frequencies https://guardiantalkradio.com
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - Yarona FM (none-stated) yaronafm.co.bw: the station's own page with its frequencies https://yaronafm.co.bw/about-us/
+- the stations (none-stated) Frequencies on the stations' own pages, BY https://github.com/cariacou/FMbassy
 - Пилот FM (none-stated) pilotfm.by: the station's own page with its frequencies https://pilotfm.by
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - CBC/Radio-Canada (none-stated) CBC Channels and Frequencies, list by province https://www.cbc.ca/radio/frequency
@@ -187,6 +195,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - the stations (none-stated) The stations' own web sites, CH (one address per station, in its website field) https://audio.20min.ch/
 - SRG SSR, SwissMediaCast, digris, at WorldDAB (none-stated) Factsheet for Swiss DAB+ broadcast networks, v9 (June 2022) https://www.worlddab.org/public_document/file/1507/Swiss_DAB__Broadcast_Networks_v9_.pdf
 - Haute Autorité de la Communication Audiovisuelle, Côte d'Ivoire (none-stated) Répertoire des opérateurs radio https://www.haca.ci/annuaires/repertoire-des-operateurs-radio
+- the stations (none-stated) Frequencies on the stations' own pages, CI https://github.com/cariacou/FMbassy
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - Subtel, Gobierno de Chile (none-stated) Listado de concesiones de radiodifusión sonora, noviembre de 2026 https://www.subtel.gob.cl/wp-content/uploads/2026/12/Actualiza_noviembre_2026_web.xlsx
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
@@ -218,6 +227,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - die medienanstalten (none-stated) Public-Value-Audio, Gesamtdokument V3 (2026-11-27): programmes, PI codes, frequencies, DAB service ids per area https://www.die-medienanstalten.de/public-value
 - NLM (none-stated) UKW-Frequenzen: Radio ffn, Radio 21, Lokaler Hörfunk https://nlm.de/die-nlm/aufgaben/zulassung/zuweisung
 - Funkhaus Ortenau (none-stated) RadioDNS service information of Funkhaus Ortenau http://funkhaus_ortenau64228.radiodns.metadata.radio/radiodns/spi/3.1/SI.xml
+- the stations (none-stated) Frequencies on the stations' own pages, DE https://github.com/cariacou/FMbassy
 - Radio/Tele FFH (none-stated) RadioDNS service information of Radio/Tele FFH https://www.planetradio.de/radiodns/spi/3.1/SI.xml
 - RadioDNS and the broadcasters (none-stated) DNS answers below radiodns.org for codes of German broadcasters https://radiodns.org/
 - Radio Ton (none-stated) RadioDNS service information of Radio Ton https://rdns.radioton.de/radiodns/spi/3.1/SI.xml
@@ -226,6 +236,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - the stations (none-stated) The stations' own pages about reception, DE https://www.die-medienanstalten.de/
 - TLM (none-stated) Frequenzkarte https://www.tlm.de/radio-tv-internet/frequenzkarte
 - Digitaliseringsstyrelsen (none-stated) Annexes of the frequency permits of the six FM networks (H031689, H101975, H100812, H101589) https://digst.dk/tele/frekvenser/radio-tv-og-traadloese-mikrofoner/
+- the stations (none-stated) Frequencies on the stations' own pages, DK https://github.com/cariacou/FMbassy
 - Radio Alfa (none-stated) Frekvenser (map) https://www.radioalfa.dk/frekvenser/
 - RadioDNS (none-stated) RadioDNS name records of stations in DK https://radiodns.org/
 - Bauer Media Danmark (none-stated) Frekvenser: Nova, The Voice, Radio 100, Pop FM, myROCK, Radio Soft https://rayo.dk/frekvenser
@@ -233,6 +244,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Energistyrelsen, published by Slots- og Kulturstyrelsen (none-stated) Frequency permit of the sixth FM network, annex https://slks.dk/fileadmin/user_upload/0_SLKS/Dokumenter/Medier/Radio/2017/FM6/Bilag_2_Udkast_til_frekvenstilladelse_til_FM6_inkl_teknisk_bilag.pdf
 - Radio- og tv-nævnet (Slots- og Kulturstyrelsen) (none-stated) Oversigt over tilladelser til ikkekommerciel lokalradio (6 April 2020), with Bilag 3b (frequencies of the networks) https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Medier/Radio/Lokalradio/Ikkekommerciel_lokalradio/Oversigt_tilladelser_ikkekommerciel_lokalradio_6.04.2020.pdf
 - The stations themselves (address in stations.csv) (none-stated) Frequencies on the stations' own sites https://radioabc.dk/
+- WorldDAB (none-stated) Denmark: multiplexes https://www.worlddab.org/why-dab-plus/countries/denmark/multiplexes
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - Radio Canela (none-stated) web.canelaradio.com: the station's own page with its frequencies https://web.canelaradio.com/
@@ -253,6 +265,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Ministerio para la Transformación Digital y de la Función Pública (none-stated) Emisoras autonómicas en frecuencia modulada https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/areas-interes/espectro-radioelectrico/servicio-radiodifusion-sonora-tv
 - Onda Cero (none-stated) Frecuencias https://www.ondacero.es/frecuencias/
 - Onda Regional de Murcia (none-stated) Emisoras y frecuencias, Onda Regional de Murcia https://www.orm.es/donde-escucharnos/
+- the stations (none-stated) Frequencies on the stations' own pages, ES https://github.com/cariacou/FMbassy
 - RadioDNS (none-stated) RadioDNS name records of stations in ES https://radiodns.org/
 - radiodns.novaradiolloret.org (none-stated) RadioDNS service information of radiodns.novaradiolloret.org http://radiodns.novaradiolloret.org/radiodns/spi/3.1/SI.xml
 - radiodns.radiofalset.fm (none-stated) RadioDNS service information of radiodns.radiofalset.fm http://radiodns.radiofalset.fm/radiodns/spi/3.1/SI.xml
@@ -265,6 +278,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Europe 1 (none-stated) Fréquences Europe 1 https://www.europe1.fr/frequences
 - NRJ Group (none-stated) RadioDNS service information of NRJ Group https://players.nrjaudio.fm/radiodns/spi/3.1/SI.xml
 - Radio Nova (none-stated) Les fréquences https://www.nova.fr/les-frequences?mode=fm
+- the stations (none-stated) Frequencies on the stations' own pages, FR https://github.com/cariacou/FMbassy
 - Fréquence 3 (none-stated) RadioDNS service information of Fréquence 3 http://radiodns.frequence3.com/radiodns/spi/3.1/SI.xml
 - Radio FG (none-stated) Fréquences FM et DAB https://www.radiofg.com/pages/frequences
 - Radio Screen (none-stated) RadioDNS service information of Radio Screen, for its stations https://radiovis.radio-screen.com/radiodns/spi/3.1/SI.xml
@@ -293,9 +307,11 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - Comisión Nacional de Telecomunicaciones, Honduras (none-stated) Licencias vigentes de radiodifusión sonora http://sitae.conatel.gob.hn/SIGERPAC/Radiodifusion/MapaRDS/ListadoLicenciasRDS.aspx
+- the stations (none-stated) Frequencies on the stations' own pages, HN https://github.com/cariacou/FMbassy
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - Agencija za medije (Croatia) (none-stated) Obavijesti o namjeri davanja koncesija and council minutes, with the technical data of the areas https://aem.hr/kategorija/koncesije/
 - Otvoreni radio; Hrvatski katolički radio (none-stated) Frekvencije (Otvoreni radio, Hrvatski katolički radio) https://www.otvoreni.hr/
+- the stations (none-stated) Frequencies on the stations' own pages, HR https://github.com/cariacou/FMbassy
 - rdns.yammat.fm (none-stated) RadioDNS service information of rdns.yammat.fm http://rdns.yammat.fm/radiodns/spi/3.1/SI.xml
 - Radio Métropole (none-stated) metropolehaiti.com: the station's own page with its frequencies https://metropolehaiti.com
 - Scoop FM (none-stated) scoopfmhaiti.com: the station's own page with its frequencies https://scoopfmhaiti.com
@@ -306,6 +322,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Nemzeti Média- és Hírközlési Hatóság (none-stated) URH-FM rádióállomások – országos kereskedelmi hálózat https://nmhh.hu/cikk/196119
 - Nemzeti Média- és Hírközlési Hatóság (none-stated) URH-FM rádióállomások – országos közszolgálati hálózatok https://nmhh.hu/cikk/185578
 - Nemzeti Média- és Hírközlési Hatóság (none-stated) URH-FM rádióállomások – körzeti https://nmhh.hu/cikk/185577
+- the stations (none-stated) Frequencies on the stations' own pages, ID https://github.com/cariacou/FMbassy
 - 2RN, RTÉ Transmission Network (none-stated) FM radio network, November 2023 https://2rn.ie/wp-content/uploads/2023/11/2RN_FM_table_Nov_2023_web.pdf
 - Coimisiún na Meán (none-stated) Broadcasters: licensed radio stations https://www.cnam.ie/general-public/tv-radio-on-demand/broadcasters/
 - Commission for Communications Regulation (ComReg) (none-stated) Amended licence SAB10001/2019 for RTÉ's sound broadcasting services, 4 July 2023 https://www.comreg.ie/media/2023/07/RTE-Amended-Analogue-Sound-Broadcasting-Services-Licence-SAB10001_2019_M.pdf
@@ -320,6 +337,8 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Prasar Bharati (none-stated) List of existing stations and transmitters as on 31.05.2024 https://prasarbharati.gov.in/wp-content/uploads/2025/03/19-LIST-OF-EXISTING-STATIONS-AND-TRANSMITTERS-310524.pdf
 - Ministry of Information and Broadcasting (none-stated) List of commissioned community radio stations in India as on 08.07.2025 (frequencies) and 31.07.2026 (still there) https://www.mib.gov.in/sites/default/files/2026-08/commissioned-crs-as-on-31.07.2026_0.pdf
 - Ministry of Information and Broadcasting (none-stated) List of Operational Private FM channels as on 15/12/2026 https://www.mib.gov.in/sites/default/files/2026-12/details-of-407-pvt-fm-operational-details-as-on-15-12-2026.pdf
+- the stations (none-stated) Frequencies on the stations' own pages, IN https://github.com/cariacou/FMbassy
+- the stations (none-stated) Frequencies on the stations' own pages, IS https://github.com/cariacou/FMbassy
 - RÚV (none-stated) Dreifikerfi RÚV (table of FM transmitters) https://www.ruv.is/um-ruv/dreifikerfi-ruv/
 - The stations themselves (address in stations.csv) (none-stated) Frequencies on the stations' own sites https://www.wikidata.org/
 - 70-80.it (none-stated) RadioDNS service information, www.70-80.it https://www.70-80.it/radiodns/spi/3.1/SI.xml
@@ -334,6 +353,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - m2o (none-stated) Frequenze, m2o https://www.m2o.it/frequenze/
 - Radio Marilù (none-stated) RadioDNS service information of Radio Marilù https://www.marilu.it/radiodns/spi/3.1/SI.xml
 - Mission (none-stated) Articles with the radio networks' frequencies by province https://www.missionline.it/
+- the stations (none-stated) Frequencies on the stations' own pages, IT https://github.com/cariacou/FMbassy
 - Radio Piterpan (none-stated) RadioDNS service information of Radio Piterpan https://www.piterpan.it/radiodns/spi/3.1/SI.xml
 - Quotidiano Motori (none-stated) Articles with the radio networks' frequencies by province https://www.quotidianomotori.com/automobili/frequenze-radio-fm-dab/
 - R101 (none-stated) Frequenze per località https://www.r101.it/come-ascoltarci/
@@ -387,10 +407,12 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - mixfm.lv (none-stated) RadioDNS service information of mixfm.lv https://mixfm.mixmedia.lv/radiodns/spi/3.1/SI.xml
 - radioroks.lv (none-stated) RadioDNS service information of radioroks.lv https://radioroks.mixmedia.lv/radiodns/spi/3.1/SI.xml
 - Consiliul Audiovizualului (none-stated) Registrul furnizorilor de servicii media de radiodifuziune sonoră https://consiliuaudiovizual.md/registers/registrul-furnizorilor-de-servicii-media-de-radiodifuziune-sonora/
+- the stations (none-stated) Frequencies on the stations' own pages, ME https://github.com/cariacou/FMbassy
 - Radio i Televizija Crne Gore (none-stated) Frekvencije Radija Crne Gore https://www.rtcg.me/radio/frekvencije.html
 - The stations themselves (address in stations.csv) (none-stated) Frequencies on the stations' own sites https://www.wikidata.org/
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - Агенција за аудио и аудиовизуелни медиумски услуги (none-stated) Регистар на радија (20.11.2026) https://avmu.mk/wp-content/uploads/2026/11/Registar-na-RA-20.11.2026.xlsx
+- the stations (none-stated) Frequencies on the stations' own pages, MM https://github.com/cariacou/FMbassy
 - Padamyar FM (none-stated) padamyarfm.com: the station's own page with its frequencies https://padamyarfm.com/coverage.html
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - rdns.aiir.net (none-stated) RadioDNS service information of rdns.aiir.net http://epg.aiir.net/radiodns/spi/3.1/SI.xml
@@ -398,6 +420,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Dhivehiraajjeyge Adu (none-stated) psm.mv: the station's own page with its frequencies https://psm.mv
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - 99FM (none-stated) 99fm.com.na: the station's own page with its frequencies https://99fm.com.na/frequency-map/
+- the stations (none-stated) Frequencies on the stations' own pages, NA https://github.com/cariacou/FMbassy
 - Radiowave (none-stated) radiowave.com.na: the station's own page with its frequencies https://radiowave.com.na/frequencies/
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - DigitalBroadcasting.org (none-stated) Monitoring of FM (RDS) and DAB at Vrhnika and Koper https://digitalbroadcasting.org/monitoring/vrhnika
@@ -412,6 +435,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Broadcast Partners, for the stations of the regional multiplex 7C Zuid (none-stated) RadioDNS service information of Broadcast Partners, for the stations of the regional multiplex 7C Zuid https://metadata-rpo-7c-zuid.broadcastpartners.nl/radiodns/spi/3.1/SI.xml
 - NPO (none-stated) Frequenties van NPO Radio 1, NPO Radio 2 en NPO Klassiek https://www.nporadio1.nl/frequenties
 - NPO (none-stated) RadioDNS service information of NPO https://npo.radiodns.metadata.radio/radiodns/spi/3.1/SI.xml
+- the stations (none-stated) Frequencies on the stations' own pages, NL https://github.com/cariacou/FMbassy
 - Qmusic (none-stated) RadioDNS service information of Qmusic https://qmusic.radiodns.metadata.radio/radiodns/spi/3.1/SI.xml
 - Radio 10 (none-stated) Radiofrequenties https://www.radio10.nl/radio/frequenties
 - Radio Corp (none-stated) RadioDNS service information of Radio Corp http://radio_corp.radiodns.metadata.radio/radiodns/spi/3.1/SI.xml
@@ -429,6 +453,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Image FM (none-stated) imagekhabar.com: the station's own page with its frequencies https://imagekhabar.com/page/about-us
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - MediaWorks (none-stated) Station pages with frequencies on rova https://www.rova.nz/radio/more-fm
+- the stations (none-stated) Frequencies on the stations' own pages, NZ https://github.com/cariacou/FMbassy
 - Rhema Media (none-stated) Frequency pages of Rhema and Life FM https://www.rhema.co.nz/frequencies
 - RNZ (none-stated) AM and FM Frequencies https://www.rnz.co.nz/listen
 - The stations (none-stated) Frequencies on the stations' own sites (address in stations.csv or in tools/importers/fm_tables/nz.txt) https://brianfm.com/listen-live/
@@ -439,12 +464,14 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Autoridad Nacional de los Servicios Públicos, Panamá (none-stated) Concesionarios del servicio de radio abierta tipo A en la banda AM y FM (servicio 801), abril 2026 https://asep.gob.pa/wp-content/uploads/radio_tv/estadisticas/2026/801_abril_2026.pdf
 - Autoridad Nacional de los Servicios Públicos, Panamá (none-stated) Concesionarios del servicio de radio abierta tipo B en la banda AM y FM (servicio 901) https://asep.gob.pa/wp-content/uploads/radio_tv/estadisticas/2025/901_mayo_2025.pdf
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
+- the stations (none-stated) Frequencies on the stations' own pages, PE https://github.com/cariacou/FMbassy
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - NBC National Radio (none-stated) nbcpng.com: the station's own page with its frequencies https://nbcpng.com
 - National Telecommunications Commission (AM list: AM_102026.pdf beside it) (none-stated) FM radio stations, AM radio stations, as of October 2026 https://ntc.gov.ph/wp-content/uploads/2026/BSD/FM_102026.pdf
 - National Telecommunications Commission, Region 7 (none-stated) Radio and TV broadcast stations, Region 7 https://region7.ntc.gov.ph/elementor-2962/regional-profile/radio-and-tv-broadcast-station/
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - elka.pl (none-stated) RadioDNS service information of elka.pl http://radiodns.elka.pl/radiodns/spi/3.1/SI.xml
+- the stations (none-stated) Frequencies on the stations' own pages, PL https://github.com/cariacou/FMbassy
 - RadioDNS (none-stated) RadioDNS name records of stations in PL https://radiodns.org/
 - radioradom.pl (none-stated) RadioDNS service information of radioradom.pl https://radioradom.pl/radiodns/spi/3.1/SI.xml
 - radiosud.pl (none-stated) RadioDNS service information of radiosud.pl https://radiodns.radiosud.pl/radiodns/spi/3.1/SI.xml
@@ -463,6 +490,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - bairradafm.pt (none-stated) RadioDNS service information of bairradafm.pt https://bairradafm.pt/radiodns/spi/3.1/SI.xml
 - Entidade Reguladora para a Comunicação Social (none-stated) Listagem de Operadores Radiofónicos e respetivos Serviços de Programas https://www.erc.pt/pt/registo-de-ocs/listagem-de-registos-
 - M80 (none-stated) Frequências M80 https://m80.pt/frequencias
+- the stations (none-stated) Frequencies on the stations' own pages, PT https://github.com/cariacou/FMbassy
 - Rádio Comercial (none-stated) Frequências Rádio Comercial https://radiocomercial.pt/frequencias
 - RadioDNS (none-stated) RadioDNS name records of stations in PT https://radiodns.org/
 - RFM (none-stated) Frequências RFM https://rfm.pt/frequencias
@@ -481,6 +509,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - The stations themselves (address in stations.csv) (none-stated) Frequencies on the stations' own sites https://www.wikidata.org/
 - Авторадио (none-stated) avtoradio.ru: the station's own page with its frequencies https://www.avtoradio.ru
 - Европа Плюс (none-stated) europaplus.ru: the station's own page with its frequencies https://www.europaplus.ru/contacts
+- the stations (none-stated) Frequencies on the stations' own pages, RU https://github.com/cariacou/FMbassy
 - RadioDNS (none-stated) RadioDNS name records of stations in RU https://radiodns.org/
 - Радио Вера (none-stated) radiovera.ru: the station's own page with its frequencies https://radiovera.ru
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
@@ -496,6 +525,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Infocomm Media Development Authority (none-stated) List of current radio stations (annex B of a press release of 2017) https://www.imda.gov.sg/-/media/imda/files/about/media-releases/2017/annex-b---list-of-current-radio-stations.pdf
 - SPH Media (none-stated) Pages of the radio stations of SPH Media https://www.moneyfm893.sg/
 - Radio 1, Radio Ognjišče, Radio Aktual, Radio Capris and others (none-stated) Frequency lists on the stations' own pages https://www.radio1.si/frekvence
+- the stations (none-stated) Frequencies on the stations' own pages, SI https://github.com/cariacou/FMbassy
 - Radiotelevizija Slovenija, Oddajniki in zveze (none-stated) Oddajniki FM / Programi DAB+ https://www.rtvslo.si/oz/oddajniki/fm
 - Úrad pre reguláciu elektronických komunikácií a poštových služieb (none-stated) Zoznam T-DAB vysielačov https://www.teleoff.gov.sk/urad/odbory-oddelenia/odbor-spravy-frekvencneho-spektra/sprava-frekvencii-regulacia/pozemske-digitalne-rozhlasove-vysielanie/zoznam-t-dab-vysielacov/
 - Úrad pre reguláciu elektronických komunikácií a poštových služieb (none-stated) Zoznam FM vysielačov https://www.teleoff.gov.sk/urad/odbory-oddelenia/odbor-spravy-frekvencneho-spektra/sprava-frekvencii-regulacia/rozhlasove-analogove-pozemske-vysielanie/zoznam-fm-vysielacov/
@@ -521,6 +551,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - Kafa Radyo (none-stated) Frequencies by province and district https://www.kafaradyo.com/frekanslar
 - Karnaval (none-stated) Frequencies by province and district https://karnaval.com/frekanslar
 - Kral FM / Kral Pop (none-stated) Frequencies by province and district https://www.kralmuzik.com.tr/frekanslar
+- the stations (none-stated) Frequencies on the stations' own pages, TR https://github.com/cariacou/FMbassy
 - Radyo Spor (none-stated) Frequencies by province and district https://www.radyospor.com/frekanslar
 - Radyo Viva (none-stated) Frequencies by province and district https://www.radyoviva.com.tr/frekanslar
 - Semerkand Radyo (none-stated) Frequencies by province and district https://www.semerkandradyo.com.tr/frekanslar
@@ -545,6 +576,7 @@ These sources state no licence that we could find: no terms of reuse, or only a 
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - Open FM receivers (none-stated) RDS of FM stations as open receivers decoded it https://servers.fmdx.org/
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
+- the stations (none-stated) Frequencies on the stations' own pages, ZA https://github.com/cariacou/FMbassy
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 - The stations themselves (address in facts.csv) (none-stated) Frequencies on the stations' own sites https://backups.radio-browser.info/
 

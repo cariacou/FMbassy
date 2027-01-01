@@ -42,10 +42,10 @@ SOURCES = {
 YAML = {
     "fr": dict(dab_level="national", dab_as_of="2026-12-29",
                dab_basis="18 of the 26 programmes of the national multiplexes M1 and M2, their service ids by the network operator's rule that they are the FM codes; local ones only from two public RadioDNS files"),
-    "pl": dict(dab_level="some", dab_as_of="2026-12-29", dab_basis="RMF24 and Radio Strefa FM from their own files; Polskie Radio's programmes only from Wikipedia (confidence 1)"),
+    "pl": dict(dab_level="some", dab_as_of="2026-12-29", dab_basis="RMF24 and Radio Strefa FM from their own files; Polskie Radio's programmes from Wikipedia, confirmed by car radios (confidence 2; Czwórka and Radio Poland 1)"),
     "cz": dict(dab_level="most", dab_as_of="2026-06-08", dab_basis="CTU's table of service ids: every programme with an id of its own for DAB+; the others by the rule that the PI code is the service id",
                notes="CTU states two PIs where the regional and the national variant are both in use; both are listed. DAB: CTU's table has the programmes with an id of their own for DAB+. Programmes on air "
-                     "with their FM code have confidence 2; Country Radio, Kiss, Signál, Spin and Rock Zone confidence 1: only Wikipedia has their id."),
+                     "with their FM code have confidence 2; Country Radio, Kiss, Signál, Spin and Rock Zone only where the air agrees with Wikipedia (ensemble 2024), elsewhere 1."),
 }
 
 

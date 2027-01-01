@@ -1,0 +1,107 @@
+station,sid,ecc,eid,label,short_label,since,until,conf,src,seen
+dk-sh6wd,9001,E1,9002,DR P1,,,,2,dab-car-radios,2026-12-31
+dk-sh6wd,9001,E1,9003,DR P1,,,,2,dab-car-radios,2026-12-31
+dk-sh6wd,9001,E1,9004,DR P1,,,,2,dab-car-radios,2026-12-31
+dk-rbxzq,9002,E1,9002,DR P2,,,,2,dab-car-radios,2026-12-31
+dk-rbxzq,9002,E1,9003,DR P2,,,,2,dab-car-radios,2026-12-31
+dk-rbxzq,9002,E1,9004,DR P2,,,,2,dab-car-radios,2026-12-31
+dk-3carr,9003,E1,9002,DR P3,,,,2,dab-car-radios,2026-12-31
+dk-3carr,9003,E1,9003,DR P3,,,,2,dab-car-radios,2026-12-31
+dk-3carr,9003,E1,9004,DR P3,,,,2,dab-car-radios,2026-12-31
+dk-21x2x,9005,E1,9002,DR P5 København,,,,2,dab-car-radios,2026-12-31
+dk-21x2x,9005,E1,9003,DR P5 København,,,,2,dab-car-radios,2026-12-31
+dk-21x2x,9005,E1,9004,DR P5 København,,,,2,dab-car-radios,2026-12-31
+dk-pycyx,9006,E1,9002,DR P6 Beat,,,,2,dab-car-radios,2026-12-31
+dk-pycyx,9006,E1,9003,DR P6 Beat,,,,2,dab-car-radios,2026-12-31
+dk-pycyx,9006,E1,9004,DR P6 Beat,,,,2,dab-car-radios,2026-12-31
+dk-1r12w,9008,E1,9002,DR P8 Jazz,,,,2,dab-car-radios,2026-12-31
+dk-1r12w,9008,E1,9003,DR P8 Jazz,,,,2,dab-car-radios,2026-12-31
+dk-1r12w,9008,E1,9004,DR P8 Jazz,,,,2,dab-car-radios,2026-12-31
+dk-7spqk,9091,E1,9001,BBC WorldService,,,,2,dab-car-radios,2026-12-31
+dk-04cdn,9092,E1,9001,r8Dio,,,,1,dab-car-radios,2026-12-31
+dk-np0s1,9094,E1,9001,*The Voice,,,,2,dab-car-radios,2026-12-31
+dk-wgnna,9095,E1,9001,*myROCK,,,,2,dab-car-radios,2026-12-31
+dk-8ttfy,9096,E1,9001,*NOVA,,,,2,dab-car-radios,2026-12-31
+dk-31mn0,9097,E1,9001,*Pop FM,,,,2,dab-car-radios,2026-12-31
+dk-wd0df,9098,E1,9001,*Radio Soft,,,,2,dab-car-radios,2026-12-31
+dk-bs14a,9099,E1,9001,*Radio 100,,,,2,dab-car-radios,2026-12-31
+dk-fzq2a,909B,E1,9001,*mix 7,,,,2,dab-car-radios,2026-12-31
+dk-95r0k,909D,E1,9001,*PopFM 80'er,,,,2,dab-car-radios,2026-12-31
+dk-qav37,909E,E1,9001,*PopFM 90'er,,,,1,dab-car-radios,2026-12-31
+dk-cqhyn,909F,E1,9001,*Flow,,,,2,dab-car-radios,2026-12-31
+dk-sywva,90A0,E1,9001,_PodRadio,,,,1,dab-car-radios,2026-12-31
+dk-wr5x6,9154,E1,9110,,,,,1,dab-car-radios,2026-12-31
+dk-met6q,9173,E1,9123,Skala Horsens,,,,1,dab-car-radios,2026-12-31
+dk-jwgcp,9174,E1,9123,Skala Vejle,,,,1,dab-car-radios,2026-12-31
+dk-hczak,9175,E1,9123,Skala Kolding,,,,1,dab-car-radios,2026-12-31
+dk-e450w,9176,E1,9123,CLASSIC POP HORS,,,,2,dab-car-radios,2026-12-31
+dk-sh6hy,9177,E1,9123,CLASSIC POP VEJL,,,,2,dab-car-radios,2026-12-31
+dk-6t8be,9178,E1,9123,CLASSIC POP KOLD,,,,2,dab-car-radios,2026-12-31
+dk-fpek0,9179,E1,9123,VLR Horsens,,,,1,dab-car-radios,2026-12-31
+dk-4szr6,9180,E1,9123,VLR Vejle,,,,1,dab-car-radios,2026-12-31
+dk-asb9n,9181,E1,9123,VLR Kolding,,,,1,dab-car-radios,2026-12-31
+dk-z4575,9196,E1,9123,Guld Country,,,,1,dab-car-radios,2026-12-31
+dk-0z3hd,9204,E1,9002,RADIO4,,,,2,dab-car-radios,2026-12-31
+dk-0z3hd,9204,E1,9003,RADIO4,,,,2,dab-car-radios,2026-12-31
+dk-0z3hd,9204,E1,9004,RADIO4,,,,2,dab-car-radios,2026-12-31
+dk-8ttfy,9205,E1,9119,*NOVA.,,,,2,dab-car-radios,2026-12-31
+dk-31mn0,9206,E1,9119,*PopFM.,,,,2,dab-car-radios,2026-12-31
+dk-nv5pr,92F1,E1,9001,Skala.fm,,,,2,dab-car-radios,2026-12-31
+dk-nv5pr,92F1,E1,9123,Skala Trekanten,,,,2,dab-car-radios,2026-12-31
+dk-sk2qq,9302,E1,9002,DR P4 Nordjyll.,,,,2,dab-car-radios,2026-12-31
+dk-n58gg,9305,E1,9002,DR P5 NordJyll.,,,,2,dab-car-radios,2026-12-31
+dk-zw5wq,9312,E1,9002,DR P4 Midt&Vest,,,,2,dab-car-radios,2026-12-31
+dk-zw5wq,9312,E1,9003,DR P4 Midt&Vest,,,,2,dab-car-radios,2026-12-31
+dk-dg2cc,9315,E1,9002,DR P5 Midt Vest,,,,2,dab-car-radios,2026-12-31
+dk-dg2cc,9315,E1,9003,DR P5 Midt Vest,,,,2,dab-car-radios,2026-12-31
+dk-51kjh,9322,E1,9002,DR P4 Østjylland,,,,2,dab-car-radios,2026-12-31
+dk-51kjh,9322,E1,9003,DR P4 Østjylland,,,,2,dab-car-radios,2026-12-31
+dk-e2vzq,9325,E1,9002,DR P5 ØstJylland,,,,2,dab-car-radios,2026-12-31
+dk-e2vzq,9325,E1,9003,DR P5 ØstJylland,,,,2,dab-car-radios,2026-12-31
+dk-pctrb,9332,E1,9002,DR P4 Trekanten,,,,2,dab-car-radios,2026-12-31
+dk-pctrb,9332,E1,9003,DR P4 Trekanten,,,,2,dab-car-radios,2026-12-31
+dk-hva28,9335,E1,9002,DR P5 Trekanten,,,,2,dab-car-radios,2026-12-31
+dk-hva28,9335,E1,9003,DR P5 Trekanten,,,,2,dab-car-radios,2026-12-31
+dk-jsp8b,9342,E1,9003,DR P4 Syd,,,,2,dab-car-radios,2026-12-31
+dk-jsp8b,9342,E1,9004,DR P4 Syd,,,,2,dab-car-radios,2026-12-31
+dk-kht6s,9345,E1,9003,DR P5 Syd,,,,2,dab-car-radios,2026-12-31
+dk-kht6s,9345,E1,9004,DR P5 Syd,,,,2,dab-car-radios,2026-12-31
+dk-13psc,9352,E1,9003,DR P4 Esbjerg,,,,2,dab-car-radios,2026-12-31
+dk-13xmk,9355,E1,9003,DR P5 Esbjerg,,,,2,dab-car-radios,2026-12-31
+dk-dxn2x,9362,E1,9004,DR P4 Fyn,,,,2,dab-car-radios,2026-12-31
+dk-jxz4b,9365,E1,9004,DR P5 Fyn,,,,2,dab-car-radios,2026-12-31
+dk-xmft9,9372,E1,9004,DR P4 Sjælland,,,,2,dab-car-radios,2026-12-31
+dk-preed,9375,E1,9004,DR P5 Sjælland,,,,2,dab-car-radios,2026-12-31
+dk-gjk0q,9382,E1,9004,DR P4 København,,,,2,dab-car-radios,2026-12-31
+dk-bp8wp,9392,E1,9004,DR P4 Bornholm,,,,2,dab-car-radios,2026-12-31
+dk-c5gt9,9395,E1,9004,DR P5 Bornholm,,,,2,dab-car-radios,2026-12-31
+dk-np0s1,9619,E1,9119,,,,,2,dab-car-radios,2026-12-31
+dk-wgnna,9624,E1,9119,*myROCK.,,,,2,dab-car-radios,2026-12-31
+dk-by3sn,96A3,E1,9109,SOLO Silkeborg,,,,2,dab-car-radios,2026-12-31
+dk-wd0df,972A,E1,9119,,,,,1,dab-car-radios,2026-12-31
+dk-bs14a,973F,E1,9119,*Radio100.,,,,2,dab-car-radios,2026-12-31
+dk-g1ttd,9952,E1,9110,,,,,1,dab-car-radios,2026-12-31
+dk-0p5gh,9B30,E1,9119,,,,,1,dab-car-radios,2026-12-31
+dk-4j5aa,9BE9,E1,9109,Skala FM Østjyl,,,,2,dab-car-radios,2026-12-31
+dk-1ca8y,9C48,E1,9123,Radio Globus,,,,2,dab-car-radios,2026-12-31
+dk-6azay,9C4D,E1,9123,Radio VIVA,,,,2,dab-car-radios,2026-12-31
+dk-82fnh,9CC5,E1,9119,,,,,2,dab-car-radios,2026-12-31
+dk-82fnh,9CC5,E1,9123,Guld Trekanten,,,,2,dab-car-radios,2026-12-31
+dk-t7t4j,9D10,E1,9001,Classic Pop,,,,2,dab-car-radios,2026-12-31
+dk-t7t4j,9D10,E1,9109,CLASSIC POP ØSTJ,,,,2,dab-car-radios,2026-12-31
+dk-t7t4j,9D10,E1,9123,CLASSIC POP TREK,,,,2,dab-car-radios,2026-12-31
+dk-3mvkf,9DFA,E1,9109,VLR Østjylland,,,,2,dab-car-radios,2026-12-31
+dk-3mvkf,9DFA,E1,9119,,,,,2,dab-car-radios,2026-12-31
+dk-3mvkf,9DFA,E1,9123,VLR Trekanten,,,,2,dab-car-radios,2026-12-31
+dk-fb00h,9E11,E1,9109,Radio ABC,,,,2,dab-car-radios,2026-12-31
+dk-beaas,9E3F,E1,9109,Radio ALFA GOLD,,,,2,dab-car-radios,2026-12-31
+dk-xmb63,9E4C,E1,9109,Øst FM,,,,2,dab-car-radios,2026-12-31
+dk-d8ydw,9E66,E1,9109,Radio Rønde,,,,2,dab-car-radios,2026-12-31
+dk-nxn6j,9E6E,E1,9109,Alfa Silkeborg,,,,2,dab-car-radios,2026-12-31
+dk-0h6vn,9E6F,E1,9109,Radio Silkeborg,,,,2,dab-car-radios,2026-12-31
+dk-m9jzk,9E7F,E1,9001,Classic Rock,,,,2,dab-car-radios,2026-12-31
+dk-n5761,9EA2,E1,9109,Radio Alfa,,,,2,dab-car-radios,2026-12-31
+dk-0f5r0,9EA3,E1,9109,Radio SOLO,,,,2,dab-car-radios,2026-12-31
+dk-1dke8,9EA9,E1,9109,Radio goFM,,,,2,dab-car-radios,2026-12-31
+dk-a0gbb,9EFA,E1,9109,Always Elvis,,,,2,dab-car-radios,2026-12-31
+dk-3y92g,9F10,E1,9119,,,,,1,dab-car-radios,2026-12-31

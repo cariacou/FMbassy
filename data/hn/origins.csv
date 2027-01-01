@@ -1,5 +1,11 @@
 table,station,key,field,src,url,conf,seen
+facts,hn-csbay,2,website,own-websites,https://www.latop.hn/,2,2026-12-31
 facts,hn-fpesh,3,website,own-websites,https://radio-baluarte.com/,3,2026-12-28
 facts,hn-h60kb,3,website,own-websites,https://www.latop.hn/,3,2026-12-28
 facts,hn-n4bhz,3,website,own-websites,https://hch.tv/,3,2026-12-28
+facts,hn-sd21x,2,website,own-websites,https://inter.hn/,2,2026-12-31
 facts,hn-t0gtz,3,website,own-websites,https://hch.tv/,3,2026-12-28
+fm,hn-t0gtz,101500 La Ceiba,freq_khz,hn-own-frequencies,https://hch.tv/,3,2026-12-28
+fm,hn-t0gtz,102300 Choluteca,freq_khz,hn-own-frequencies,https://hch.tv/,3,2026-12-28
+fm,hn-t0gtz,89500 Santa Bárbara,freq_khz,hn-own-frequencies,https://hch.tv/,3,2026-12-28
+fm,hn-t0gtz,91900 Danlí,freq_khz,hn-own-frequencies,https://hch.tv/,3,2026-12-28

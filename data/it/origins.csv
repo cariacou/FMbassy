@@ -134,6 +134,7 @@ facts,it-q7vqp,3,website,own-websites,https://www.belllaemonella.it/,3,2026-12-2
 facts,it-qevq3,2,website,own-websites,https://radiobluitalia.it/,2,2026-12-28
 facts,it-qgsrr,3,website,own-websites,https://www.radiostar2000.it/,3,2026-12-29
 facts,it-qh503,2,website,own-websites,https://www.radiosperanza.it/,2,2026-12-28
+facts,it-qh904,2,website,own-websites,https://www.radiomargherita.com/,2,2026-12-31
 facts,it-qmsec,3,website,own-websites,https://www.voceneldeserto.org/,3,2026-12-29
 facts,it-r062w,3,website,own-websites,https://radionorba.it/,3,2026-12-28
 facts,it-r09tw,2,website,own-websites,https://www.teleradiomaristella.it/,2,2026-12-28
@@ -596,6 +597,10 @@ fm,it-3ywwj,"96200 44.60,10.70 Scandiano",lat,geonames,,2,2026-12-29
 fm,it-3ywwj,97000,region,it-m2o-frequenze,,3,2026-12-28
 fm,it-3ywwj,"97800 37.07,14.24 Gela",lat,geonames,,2,2026-12-29
 fm,it-3ywwj,"98300 43.16,13.72 Fermo",lat,geonames,,2,2026-12-29
+fm,it-4ftg6,104100 Amaseno,freq_khz,it-own-frequencies,https://www.radiogioventu.it/,3,2026-12-28
+fm,it-4ftg6,104700 Cassino,freq_khz,it-own-frequencies,https://www.radiogioventu.it/,3,2026-12-28
+fm,it-4ftg6,104900 Sora,freq_khz,it-own-frequencies,https://www.radiogioventu.it/,3,2026-12-28
+fm,it-4ftg6,93100 Frosinone,freq_khz,it-own-frequencies,https://www.radiogioventu.it/,3,2026-12-28
 fm,it-54qbz,"100200 45.41,11.89 Padova 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,it-54qbz,"100400 44.43,11.91 Lugo 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,it-54qbz,"101300 44.22,12.04 Forlì 5373",pi,it-piterpanit-radiodns,https://www.piterpan.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
@@ -629,10 +634,12 @@ fm,it-5spkq,"102000 37.49,15.07 Catania 509D",pi,it-radioin102it-radiodns,https:
 fm,it-5spkq,"102000 38.02,12.54 Trapani 509D",pi,it-radioin102it-radiodns,https://radioin102.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,it-5spkq,"102000 38.12,13.36 Palermo 509D",pi,it-radioin102it-radiodns,https://radioin102.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,it-5spkq,"102000 38.19,15.55 Messina 509D",pi,it-radioin102it-radiodns,https://radioin102.it/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-7h8j3,96200 La Spezia,freq_khz,it-own-frequencies,https://www.radionostalgia.fm/ecco-le-frequenze-di-radio-nostalgia-toscana,3,2026-12-31
 fm,it-7pmsp,"88100 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
 fm,it-7pmsp,"88100 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
 fm,it-8fwpe,"102700 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
 fm,it-8fwpe,"102700 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
+fm,it-95qe8,89900 Cagliari,freq_khz,it-own-frequencies,https://radiolina.it/frequenze/,3,2026-12-31
 fm,it-a0kvy,"101500 41.90,12.50 Roma 534D",lat,it-station-pages,,3,2026-12-28
 fm,it-a0kvy,"101500 41.90,12.50 Roma 534D",pi,it-station-pages,,3,2026-12-28
 fm,it-a0kvy,"101500 41.90,12.50 Roma 534D",region,it-station-pages,,3,2026-12-28
@@ -648,6 +655,13 @@ fm,it-a1d10,"95900 45.07,7.69 Torino 5299",lat,geonames,,2,2026-12-29
 fm,it-a1d10,"98000 45.61,8.85 Busto Arsizio 5299",lat,geonames,,2,2026-12-29
 fm,it-a1d10,"99400 43.88,11.10 Prato 5299",lat,geonames,,2,2026-12-29
 fm,it-a1d10,"99400 43.93,10.92 Pistoia 5299",lat,geonames,,2,2026-12-29
+fm,it-a9jte,100100 Vipiteno,freq_khz,it-own-frequencies,https://www.radioholiday.it/holiday-empfangen/,3,2026-12-31
+fm,it-a9jte,101700 Bressanone,freq_khz,it-own-frequencies,https://www.radioholiday.it/holiday-empfangen/,3,2026-12-31
+fm,it-a9jte,104300 Campo Tures,freq_khz,it-own-frequencies,https://www.radioholiday.it/holiday-empfangen/,3,2026-12-31
+fm,it-a9jte,106900 San Martino in Badia,freq_khz,it-own-frequencies,https://www.radioholiday.it/holiday-empfangen/,3,2026-12-31
+fm,it-a9jte,91800 Alta Badia,freq_khz,it-own-frequencies,https://www.radioholiday.it/holiday-empfangen/,3,2026-12-31
+fm,it-a9jte,96300 Bolzano,freq_khz,it-own-frequencies,https://www.radioholiday.it/holiday-empfangen/,3,2026-12-31
+fm,it-a9jte,99600 Valle Aurina,freq_khz,it-own-frequencies,https://www.radioholiday.it/holiday-empfangen/,3,2026-12-31
 fm,it-bngx6,"106600 41.90,12.50 Roma",lat,it-station-pages,,3,2026-12-28
 fm,it-bngx6,"106600 41.90,12.50 Roma",region,it-station-pages,,3,2026-12-28
 fm,it-bq3hd,"99000 41.90,12.50 Roma 5424",lat,it-station-pages,,3,2026-12-28
@@ -1591,3 +1605,9 @@ fm,it-zgdb6,"97500 39.85,16.09 Morano Calabro 5244",pi,it-station-pages,,3,2026-
 fm,it-zgdb6,"98400 44.41,12.20 Ravenna 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,it-zgdb6,"99300 45.46,9.19 Milano 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,it-zgdb6,"99400 43.54,10.33 Livorno 5244",pi,it-radiosportivacom-radiodns,https://epg.radiosportiva.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,it-zy8a2,104900 Catania,freq_khz,it-own-frequencies,https://radiojukebox.info/frequenze/,3,2026-12-31
+fm,it-zy8a2,93100 Cuneo,freq_khz,it-own-frequencies,https://radiojukebox.info/frequenze/,3,2026-12-31
+fm,it-zy8a2,94400 Torino,freq_khz,it-own-frequencies,https://radiojukebox.info/frequenze/,3,2026-12-31
+fm,it-zy8a2,94500 Biella,freq_khz,it-own-frequencies,https://radiojukebox.info/frequenze/,3,2026-12-31
+fm,it-zy8a2,94500 Novara,freq_khz,it-own-frequencies,https://radiojukebox.info/frequenze/,3,2026-12-31
+fm,it-zy8a2,94500 Vercelli,freq_khz,it-own-frequencies,https://radiojukebox.info/frequenze/,3,2026-12-31

@@ -1,22 +1,22 @@
 {
- "version": "2026.12.5",
- "date": "2026-12-30",
- "stations": 53305,
+ "version": "2026.12.6",
+ "date": "2026-12-31",
+ "stations": 53343,
  "countries": 150,
- "logos": 16421,
- "websites": 16990,
- "fm": 102193,
+ "logos": 16979,
+ "websites": 17210,
+ "fm": 102539,
  "am": 7373,
- "dab": 4361,
+ "dab": 4484,
  "hd": 2590,
  "open": {
   "stations": 39866,
   "countries": 25,
-  "logos": 10168,
+  "logos": 10495,
   "websites": 196,
   "fm": 56590,
   "am": 5769,
-  "dab": 2337,
+  "dab": 2349,
   "hd": 2508,
   "countries_main": 22,
   "countries_few": 3,
@@ -30,13 +30,13 @@
    "Spain",
    "France"
   ],
-  "size": "152.9MB",
-  "size_128": "63.6MB",
+  "size": "156.2MB",
+  "size_128": "64.7MB",
   "size_data": "5.7MB"
  },
- "size": "208.9MB",
- "size_128": "93.4MB",
- "size_data": "9.6MB",
+ "size": "215.1MB",
+ "size_128": "95.7MB",
+ "size_data": "9.7MB",
  "levels": {
   "complete": 35,
   "most": 10,
@@ -45,17 +45,17 @@
   "some": 60
  },
  "updates": {
-  "pack": "208.9MB",
-  "data": "33.9MB",
-  "data_gz": "9.6MB",
-  "pictures": 47,
-  "pictures_file": "0.7MB",
+  "pack": "215.1MB",
+  "data": "34.2MB",
+  "data_gz": "9.7MB",
+  "pictures": 490,
+  "pictures_file": "7.2MB",
   "picture": "11KB"
  },
  "fm_percent": {
   "AR": {
-   "percent": 97.3,
-   "have": 1989,
+   "percent": 98.3,
+   "have": 2011,
    "total": 2044,
    "unit": "transmitters",
    "whole": true,
@@ -124,8 +124,8 @@
    "source": "https://open.canada.ca/data/en/dataset/508040d7-6fa9-46e4-afbc-aa61f3ca317e"
   },
   "CI": {
-   "percent": 98.6,
-   "have": 298,
+   "percent": 100.0,
+   "have": 302,
    "total": 302,
    "unit": "transmitters",
    "whole": true,
@@ -164,8 +164,8 @@
    "source": "https://data.ctu.gov.cz/dataset/prehled-rozhlasovych-vysilacu"
   },
   "DE": {
-   "percent": 87.2,
-   "have": 2422,
+   "percent": 88.2,
+   "have": 2450,
    "total": 2777,
    "unit": "transmitters",
    "whole": false,
@@ -194,8 +194,8 @@
    "source": "https://ttja.ee/sites/default/files/documents/2025-07/FMraadio_2025.07.04.pdf"
   },
   "ES": {
-   "percent": 87.7,
-   "have": 3971,
+   "percent": 88.2,
+   "have": 3990,
    "total": 4523,
    "unit": "transmitters",
    "whole": true,
@@ -214,8 +214,8 @@
    "source": "https://opendata.traficom.fi/api/v13/Radioasematiedot"
   },
   "FR": {
-   "percent": 85.1,
-   "have": 6812,
+   "percent": 86.2,
+   "have": 6897,
    "total": 8000,
    "unit": "transmitters",
    "whole": false,
@@ -264,8 +264,8 @@
    "source": "https://data.gov.hk/en-data/dataset/hk-ofca-ofca-ofca-dataset-21"
   },
   "HR": {
-   "percent": 68.4,
-   "have": 415,
+   "percent": 69.1,
+   "have": 419,
    "total": 606,
    "unit": "transmitters",
    "whole": true,
@@ -294,8 +294,8 @@
    "source": "https://www.cnam.ie/general-public/tv-radio-on-demand/broadcasters/"
   },
   "IN": {
-   "percent": 97.0,
-   "have": 1562,
+   "percent": 97.2,
+   "have": 1565,
    "total": 1610,
    "unit": "transmitters",
    "whole": true,
@@ -304,8 +304,8 @@
    "source": "https://www.mib.gov.in/sites/default/files/2026-12/details-of-407-pvt-fm-operational-details-as-on-15-12-2026.pdf"
   },
   "IT": {
-   "percent": 53.7,
-   "have": 9298,
+   "percent": 53.8,
+   "have": 9317,
    "total": 17288,
    "unit": "transmitters",
    "whole": false,
@@ -414,8 +414,8 @@
    "source": "https://www.datos.gob.mx/dataset/infraestructura_estaciones_am_fm"
   },
   "NL": {
-   "percent": 67.0,
-   "have": 549,
+   "percent": 67.5,
+   "have": 553,
    "total": 819,
    "unit": "transmitters",
    "whole": true,
@@ -455,7 +455,7 @@
   },
   "PE": {
    "percent": 3.3,
-   "have": 181,
+   "have": 184,
    "total": 5484,
    "unit": "transmitters",
    "whole": true,
@@ -474,8 +474,8 @@
    "source": "https://ntc.gov.ph/wp-content/uploads/2026/BSD/FM_102026.pdf"
   },
   "PL": {
-   "percent": 99.8,
-   "have": 1152,
+   "percent": 100.0,
+   "have": 1154,
    "total": 1154,
    "unit": "transmitters",
    "whole": true,
@@ -594,8 +594,8 @@
    "source": "https://docs.fcc.gov/public/attachments/DA-26-652A1.pdf"
   },
   "ZA": {
-   "percent": 93.0,
-   "have": 1185,
+   "percent": 93.6,
+   "have": 1193,
    "total": 1274,
    "unit": "transmitters",
    "whole": true,

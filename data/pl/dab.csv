@@ -1,13 +1,13 @@
 station,sid,ecc,eid,label,short_label,since,until,conf,src,seen
-pl-crfkn,3211,E2,,PR Jedynka,,,,1,pl-wikipedia-dab,2026-12-29
-pl-m9vv5,3222,E2,,PR Dwójka,,,,1,pl-wikipedia-dab,2026-12-29
-pl-dt70k,3223,E2,,PR Czwórka,,,,1,pl-wikipedia-dab,2026-12-29
-pl-6vcpx,3233,E2,,PR Trójka,,,,1,pl-wikipedia-dab,2026-12-29
-pl-gn3jn,32A1,E2,,Radio Kierowców,,,,1,pl-wikipedia-dab,2026-12-29
-pl-qcy53,32A2,E2,,PR dla UKRAINY,,,,1,pl-wikipedia-dab,2026-12-29
-pl-qptqy,32A3,E2,,Chopin,,,,1,pl-wikipedia-dab,2026-12-29
-pl-ndfzz,32A4,E2,,PR Dzieciom,,,,1,pl-wikipedia-dab,2026-12-29
-pl-qk4t3,32A6,E2,,Polskie Radio 24,,,,1,pl-wikipedia-dab,2026-12-29
+pl-crfkn,3211,E2,,PR Jedynka,,,,2,pl-wikipedia-dab,2026-12-31
+pl-m9vv5,3222,E2,,PR Dwójka,,,,2,pl-wikipedia-dab,2026-12-31
+pl-qk4t3,3223,E2,,Polskie Radio 24,,,,2,dab-car-radios,2026-12-31
+pl-6vcpx,3233,E2,,PR Trójka,,,,2,pl-wikipedia-dab,2026-12-31
+pl-gn3jn,32A1,E2,,Radio Kierowców,,,,2,pl-wikipedia-dab,2026-12-31
+pl-qcy53,32A2,E2,,PR dla UKRAINY,,,,2,pl-wikipedia-dab,2026-12-31
+pl-qptqy,32A3,E2,,Chopin,,,,2,pl-wikipedia-dab,2026-12-31
+pl-ndfzz,32A4,E2,,PR Dzieciom,,,,2,pl-wikipedia-dab,2026-12-31
+pl-dt70k,32A6,E2,,PR Czwórka,,,,1,dab-car-radios,2026-12-31
 pl-81fay,3301,E2,3154,RMF24,,,,3,pl-rdnsrmf24pl-radiodns,2026-12-29
 pl-81fay,3301,E2,3164,RMF24,,,,3,pl-rdnsrmf24pl-radiodns,2026-12-29
 pl-81fay,3301,E2,31B4,RMF24,,,,3,pl-rdnsrmf24pl-radiodns,2026-12-29

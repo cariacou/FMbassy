@@ -1,6 +1,7 @@
 table,station,key,field,src,url,conf,seen
 facts,pt-01cdx,3,website,own-websites,https://www.oxigenio.fm/,3,2026-12-28
 facts,pt-0ewga,3,website,own-websites,https://radioplanicie.com/,3,2026-12-28
+facts,pt-0je4q,2,website,own-websites,https://rds.pt/ouvir-emissao-rds-92-6-aveiro-coimbra/,2,2026-12-31
 facts,pt-0m5my,3,website,own-websites,https://www.alvorfm.com/,3,2026-12-28
 facts,pt-0njmg,3,website,own-websites,https://www.popularfm.com/,3,2026-12-28
 facts,pt-0vcgw,3,website,own-websites,https://radiohertz.pt/,3,2026-12-28
@@ -40,6 +41,7 @@ facts,pt-6g89z,3,website,own-websites,https://cister.fm/,3,2026-12-28
 facts,pt-6jeae,3,website,own-websites,https://www.chavesfm.com/,3,2026-12-29
 facts,pt-6pfge,3,website,own-websites,https://www.radiom24.pt/,3,2026-12-28
 facts,pt-6pm2c,3,website,own-websites,https://www.sesimbrafm.pt/,3,2026-12-28
+facts,pt-7s6wa,2,website,own-websites,https://rfestival.pt/,2,2026-12-31
 facts,pt-8shdv,3,website,own-websites,https://radiojornalsetubal.pt/,3,2026-12-28
 facts,pt-8vskq,2,website,listed-wikidata,https://www.wikidata.org/wiki/Q3415174,2,2026-12-28
 facts,pt-8w9hw,3,website,own-websites,https://www.radioguadiana.pt/,3,2026-12-28
@@ -85,6 +87,7 @@ facts,pt-g3f1f,2,website,own-websites,https://famaradio.pt/,2,2026-12-28
 facts,pt-gvkk4,2,website,own-websites,https://radionoar.pt/,2,2026-12-28
 facts,pt-gzvfy,3,website,own-websites,https://radioazul.pt/,3,2026-12-28
 facts,pt-h0jj1,2,website,own-websites,https://www.968.fm/,2,2026-12-28
+facts,pt-h3whj,2,website,own-websites,https://rds.pt/ouvir-emissao-rds-92-2-ribatejo/,2,2026-12-31
 facts,pt-hgnah,3,website,own-websites,https://www.radionova.fm/,3,2026-12-28
 facts,pt-hxhgg,3,website,own-websites,https://www.radioleziria.pt/,3,2026-12-28
 facts,pt-hzqqn,3,website,own-websites,https://radioaltoave.sapo.pt/,3,2026-12-28
@@ -138,8 +141,10 @@ facts,pt-vtq16,3,website,own-websites,https://www.brigantia.pt/,3,2026-12-28
 facts,pt-vy9p2,3,website,own-websites,https://radiofelgueiras.pt/,3,2026-12-28
 facts,pt-w1d8x,3,website,own-websites,http://www.radiomontalegre.net/,3,2026-12-28
 facts,pt-w5n9a,3,website,own-websites,https://www.radioecosdaraia.pt/,3,2026-12-28
+facts,pt-wcw69,2,website,own-websites,https://rds.pt/ouvir-emissao-rds-94-2-oeste/,2,2026-12-31
 facts,pt-whptc,2,website,own-websites,https://www.radiovizela.pt/,2,2026-12-28
 facts,pt-wq5da,3,website,own-websites,https://barcafm.pt/,3,2026-12-28
+facts,pt-wrjw6,2,website,own-websites,https://rds.pt/ouvir-emissao-rds-87-6-lisboa/,2,2026-12-31
 facts,pt-xhcaf,3,website,own-websites,https://www.radioeste.pt/,3,2026-12-28
 facts,pt-xnxbe,3,website,own-websites,https://www.radiovaldevez.pt/,3,2026-12-28
 facts,pt-xpgjf,3,website,own-websites,https://www.rcmafra.pt/,3,2026-12-28
@@ -332,6 +337,7 @@ fm,pt-8vskq,"99500 41.81,-6.76 Bragança",lat,geonames,,2,2026-12-28
 fm,pt-8w9hw,"90500 37.20,-7.42 Vila Real de Santo António",lat,geonames,,2,2026-12-28
 fm,pt-8zdyn,"87700 41.54,-6.96 Macedo de Cavaleiros",lat,geonames,,2,2026-12-28
 fm,pt-91dj8,"92600 39.34,-8.94 Rio Maior",lat,geonames,,2,2026-12-28
+fm,pt-91dj8,99500 Rio Maior,freq_khz,pt-own-frequencies,https://observador.pt/radio/,3,2026-12-31
 fm,pt-96r1r,"94600 37.08,-8.91 Vila do Bispo",lat,geonames,,2,2026-12-28
 fm,pt-9bt72,"98400 41.35,-8.75 Vila do Conde",lat,geonames,,2,2026-12-28
 fm,pt-9eby2,"92300 41.11,-7.69 Armamar",lat,geonames,,2,2026-12-28
@@ -661,6 +667,7 @@ fm,pt-s525z,"100500 41.84,-7.01 Vinhais",lat,geonames,,2,2026-12-28
 fm,pt-s6sts,"89000 41.38,-8.76 Póvoa de Varzim",lat,geonames,,2,2026-12-28
 fm,pt-s8gdx,"93300 41.18,-8.15 Marco de Canaveses",lat,geonames,,2,2026-12-28
 fm,pt-sdmzy,"100000 32.67,-16.93 Funchal",lat,geonames,,2,2026-12-28
+fm,pt-sey3b,104600 Vila do Conde,freq_khz,pt-own-frequencies,https://radiolinear.pt/,3,2026-12-31
 fm,pt-sey3b,"88600 41.35,-8.75 Vila do Conde",lat,geonames,,2,2026-12-28
 fm,pt-sgh8n,"92000 40.93,-8.54 Santa Maria da Feira",lat,geonames,,2,2026-12-28
 fm,pt-skg3d,"104300 41.30,-7.74 Vila Real",lat,geonames,,2,2026-12-28

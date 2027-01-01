@@ -1,7 +1,11 @@
 table,station,key,field,src,url,conf,seen
+dab,cz-2j6jg,2311 E2 2024,sid,cz-ctu,,2,2026-12-31
+dab,cz-2j6jg,2311 E2 2024,sid,dab-car-radios,,2,2026-12-31
 dab,cz-2j6jg,2F11 E2,label,onair-channels,,1,2026-12-29
 dab,cz-3w4cm,2D09 E2,label,onair-channels,,1,2026-12-29
 dab,cz-5v7t5,2FA0 E2,label,onair-channels,,1,2026-12-29
+dab,cz-5v7t5,2FA0 E2 2024,sid,cz-wikipedia-dab,,1,2026-12-31
+dab,cz-5v7t5,2FA0 E2 2024,sid,dab-car-radios,,2,2026-12-31
 dab,cz-5vqwc,2996 E2,label,onair-channels,,1,2026-12-29
 dab,cz-5y6b4,24C7 E2,label,onair-channels,,1,2026-12-29
 dab,cz-63t47,2A0F E2,label,onair-channels,,1,2026-12-29
@@ -10,6 +14,8 @@ dab,cz-6x44c,2FDD E2,label,onair-channels,,1,2026-12-29
 dab,cz-7gws5,2FB9 E2,label,onair-channels,,1,2026-12-29
 dab,cz-8dksf,250D E2,label,onair-channels,,1,2026-12-29
 dab,cz-8wkh7,2FDA E2,label,onair-channels,,1,2026-12-29
+dab,cz-94b2e,2445 E2 2024,sid,cz-wikipedia-dab,,1,2026-12-31
+dab,cz-94b2e,2445 E2 2024,sid,dab-car-radios,,2,2026-12-31
 dab,cz-95yhj,2FB4 E2,label,onair-channels,,1,2026-12-29
 dab,cz-97600,2FD6 E2,label,onair-channels,,1,2026-12-29
 dab,cz-9bn98,2F1A E2,label,onair-channels,,1,2026-12-29
@@ -32,8 +38,12 @@ dab,cz-gaa5b,2F1B E2,label,onair-channels,,1,2026-12-29
 dab,cz-gb9vt,244A E2,label,onair-channels,,1,2026-12-29
 dab,cz-genwe,2FD7 E2,label,onair-channels,,1,2026-12-29
 dab,cz-hedpk,2F37 E2,label,onair-channels,,1,2026-12-29
+dab,cz-hedpk,2F37 E2 2024,sid,cz-wikipedia-dab,,1,2026-12-31
+dab,cz-hedpk,2F37 E2 2024,sid,dab-car-radios,,2,2026-12-31
 dab,cz-hh4fq,2FD3 E2,label,onair-channels,,1,2026-12-29
 dab,cz-j1644,2FB0 E2,label,onair-channels,,1,2026-12-29
+dab,cz-jeqyq,2343 E2 2024,sid,cz-ctu,,2,2026-12-31
+dab,cz-jeqyq,2343 E2 2024,sid,dab-car-radios,,2,2026-12-31
 dab,cz-jeqyq,2F43 E2,label,onair-channels,,1,2026-12-29
 dab,cz-k27cj,2F2C E2,label,onair-channels,,1,2026-12-29
 dab,cz-k2xz9,2FB5 E2,label,onair-channels,,1,2026-12-29
@@ -58,6 +68,8 @@ dab,cz-vrbay,2FD8 E2,label,onair-channels,,1,2026-12-29
 dab,cz-vwctj,2FBC E2,label,onair-channels,,1,2026-12-29
 dab,cz-w53sn,2FD0 E2,label,onair-channels,,1,2026-12-29
 dab,cz-wjtsj,2FBD E2,label,onair-channels,,1,2026-12-29
+dab,cz-wn42x,280A E2 2101,sid,cz-wikipedia-dab,,2,2026-12-31
+dab,cz-wn42x,280A E2 2101,sid,dab-car-radios,,2,2026-12-31
 dab,cz-wp10x,2E0B E2,label,onair-channels,,1,2026-12-29
 dab,cz-x4st1,2434 E2,label,onair-channels,,1,2026-12-29
 dab,cz-xawxh,2F25 E2,label,onair-channels,,1,2026-12-29
@@ -76,13 +88,20 @@ facts,cz-602bc,2,website,own-websites,https://www.evropa2.cz/,2,2026-12-28
 facts,cz-63t47,3,website,own-websites,https://brno.rozhlas.cz/,3,2026-12-28
 facts,cz-6j98e,3,website,own-websites,https://hitradiocity.cz/,3,2026-12-28
 facts,cz-6sx5e,2,website,own-websites,http://heyradio.cz/,2,2026-12-28
+facts,cz-7gws5,2,website,own-websites,https://radio7.cz/,2,2026-12-31
 facts,cz-7q8xg,3,website,own-websites,https://zlin.rozhlas.cz/,3,2026-12-28
 facts,cz-8dksf,2,website,own-websites,https://budejovice.rozhlas.cz/,2,2026-12-28
+facts,cz-8wkh7,2,website,own-websites,https://rockradiostage.cz/,2,2026-12-31
+facts,cz-94b2e,2,website,own-websites,https://www.rockzone.cz/,2,2026-12-31
 facts,cz-95yhj,3,website,own-websites,https://www.ceskyimpuls.cz/,3,2026-12-28
+facts,cz-9bn98,2,website,own-websites,https://cesky.radio.cz/,2,2026-12-31
 facts,cz-9dqv9,3,website,own-websites,https://strednicechy.rozhlas.cz/,3,2026-12-28
 facts,cz-9r299,2,website,own-websites,https://www.frekvence1.cz/,2,2026-12-28
 facts,cz-a098v,2,website,own-websites,https://rockovyradio.cz/,2,2026-12-28
+facts,cz-acd76,2,website,own-websites,https://slowdownradijo.cz/,2,2026-12-31
+facts,cz-ads5g,2,website,own-websites,https://wave.rozhlas.cz/,2,2026-12-31
 facts,cz-b4qmy,3,website,own-websites,https://liberec.rozhlas.cz/,3,2026-12-28
+facts,cz-bmhma,2,website,own-websites,https://jazz.rozhlas.cz/,2,2026-12-31
 facts,cz-bqgpc,3,website,own-websites,https://www.radioorlicko.cz/,3,2026-12-28
 facts,cz-brr4v,3,website,own-websites,https://www.impuls.cz/,3,2026-12-28
 facts,cz-cb5bq,3,website,own-websites,https://www.krokodyl.cz/,3,2026-12-28
@@ -90,18 +109,24 @@ facts,cz-cst10,2,website,own-websites,https://fajnradio.cz/,2,2026-12-28
 facts,cz-cz2r7,2,website,own-websites,https://radiozurnal.rozhlas.cz/,2,2026-12-28
 facts,cz-d5rj2,2,website,own-websites,https://hitradiofmplus.cz/,2,2026-12-28
 facts,cz-dwq1j,2,website,own-websites,https://www.radiosazava.cz/,2,2026-12-28
+facts,cz-egdva,2,website,own-websites,https://d-dur.rozhlas.cz/,2,2026-12-31
 facts,cz-fc5c6,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q9293108,1,2026-12-28
+facts,cz-fdrd7,2,website,own-websites,https://radiopresston.cz/,2,2026-12-31
+facts,cz-gaa5b,2,website,own-websites,https://pohoda.rozhlas.cz/,2,2026-12-31
 facts,cz-gb9vt,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q5128148,1,2026-12-28
 facts,cz-gqjjt,2,website,own-websites,https://www.radiometro.cz/,2,2026-12-28
 facts,cz-hedpk,3,website,own-websites,https://www.countryradio.cz/,3,2026-12-28
 facts,cz-hh4fq,2,website,own-websites,https://radioblanik.cz/,2,2026-12-28
 facts,cz-hzndw,2,website,own-websites,https://www.danceradio.cz/,2,2026-12-28
+facts,cz-j1644,2,website,own-websites,https://www.seejay.cz/,2,2026-12-31
 facts,cz-j7yxq,2,website,own-websites,https://www.radiodechovka.cz/,2,2026-12-28
 facts,cz-ja6pj,3,website,own-websites,https://hitradiocontact.cz/,3,2026-12-28
 facts,cz-jeqyq,3,website,own-websites,https://www.radiospin.cz/,3,2026-12-28
+facts,cz-k27cj,2,website,own-websites,https://sport.rozhlas.cz/,2,2026-12-31
 facts,cz-k59gy,3,website,own-websites,https://www.radio1.cz/,3,2026-12-28
 facts,cz-kyt6f,3,website,own-websites,https://pardubice.rozhlas.cz/,3,2026-12-28
 facts,cz-mmhy7,3,website,own-websites,https://ostrava.rozhlas.cz/,3,2026-12-28
+facts,cz-msvtj,2,website,own-websites,https://www.helax.cz/,2,2026-12-31
 facts,cz-mva7d,2,website,own-websites,https://hitradiovysocina.cz/,2,2026-12-28
 facts,cz-ntj6x,2,website,own-websites,https://dvojka.rozhlas.cz/,2,2026-12-28
 facts,cz-p53fg,3,website,own-websites,https://vltava.rozhlas.cz/,3,2026-12-28
@@ -119,11 +144,14 @@ facts,cz-s3bwx,2,website,own-websites,https://hitradionorthmusic.cz/,2,2026-12-2
 facts,cz-sk2t3,3,website,own-websites,https://plzen.rozhlas.cz/,3,2026-12-28
 facts,cz-tfvwx,3,website,own-websites,https://olomouc.rozhlas.cz/,3,2026-12-28
 facts,cz-vnfph,2,website,own-websites,https://hitradiocernahora.cz/,2,2026-12-28
+facts,cz-vrbay,2,website,own-websites,https://www.oldiesradio.cz/,2,2026-12-31
 facts,cz-wb671,3,website,own-websites,https://www.expresfm.cz/,3,2026-12-28
 facts,cz-wn42x,2,website,own-websites,https://hradec.rozhlas.cz/,2,2026-12-28
 facts,cz-wp10x,3,website,own-websites,https://vary.rozhlas.cz/,3,2026-12-28
 facts,cz-wt8wq,2,website,own-websites,https://naladit.radiocimbalka.cz/,2,2026-12-28
 facts,cz-x4st1,3,website,own-websites,https://radio-relax.cz/,3,2026-12-28
+facts,cz-xawxh,2,website,own-websites,https://junior.rozhlas.cz/,2,2026-12-31
+facts,cz-xdede,2,website,own-websites,https://www.eduradio.cz/,2,2026-12-31
 facts,cz-xpfm3,2,website,own-websites,https://www.proglas.cz/,2,2026-12-28
 facts,cz-z4paa,2,website,own-websites,https://hitradiofaktor.cz/,2,2026-12-28
 facts,cz-zgqch,2,website,own-websites,https://www.radioprostor.cz:443,2,2026-12-28

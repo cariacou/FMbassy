@@ -1,10 +1,12 @@
 table,station,key,field,src,url,conf,seen
 facts,tr-50936,3,website,own-websites,https://www.numberone.com.tr/,3,2026-12-28
 facts,tr-53vrw,3,website,own-websites,https://www.bloomberghtradyo.com/,3,2026-12-28
+facts,tr-68hrw,2,website,own-websites,https://www.turkuvazradyolar.com/radyoturkuvaz,2,2026-12-31
 facts,tr-a6rxq,3,website,own-websites,https://tgrtfm.com.tr/,3,2026-12-28
 facts,tr-b69mw,3,website,own-websites,https://www.ntvradyo.com.tr/,3,2026-12-28
 facts,tr-b7g5p,3,website,own-websites,https://radyoilef.ankara.edu.tr/tr/,3,2026-12-28
 facts,tr-btdba,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q6087262,1,2026-12-28
+facts,tr-cb2jg,2,website,own-websites,https://www.turkuvazradyolar.com/asporradyo,2,2026-12-31
 facts,tr-ft6at,3,website,own-websites,https://www.istanbulfm.com.tr/,3,2026-12-28
 facts,tr-hesh9,3,website,own-websites,https://superfm.com.tr/,3,2026-12-28
 facts,tr-n1768,3,website,own-websites,https://www.megasite.com.tr/,3,2026-12-28
@@ -345,6 +347,7 @@ fm,tr-23xtz,"95500 39.78,30.52 Eskişehir",lat,geonames,,2,2026-12-29
 fm,tr-23xtz,"95500 41.28,36.34 Samsun",lat,geonames,,2,2026-12-29
 fm,tr-23xtz,"95500 41.68,26.56 Edirne",lat,geonames,,2,2026-12-29
 fm,tr-23xtz,"95800 37.06,37.38 Gaziantep",lat,geonames,,2,2026-12-29
+fm,tr-23xtz,97300 Konya,freq_khz,tr-own-frequencies,https://www.cnnturk.com/radyo,3,2026-12-31
 fm,tr-23xtz,"97400 39.65,27.89 Balıkesir",lat,geonames,,2,2026-12-29
 fm,tr-23xtz,"98600 38.35,38.32 Malatya",lat,geonames,,2,2026-12-29
 fm,tr-23xtz,"99700 36.91,30.70 Antalya",lat,geonames,,2,2026-12-29
@@ -1202,6 +1205,8 @@ fm,tr-3yt8e,"99900 40.79,42.61 Göle",lat,geonames,,2,2026-12-29
 fm,tr-3yt8e,"99900 41.61,35.60 Alaçam",lat,geonames,,2,2026-12-29
 fm,tr-3zrj6,"91800 41.01,28.95 Istanbul",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-3zrj6,"91800 41.01,28.95 Istanbul",site,tr-wikipedia-list,,1,2026-12-28
+fm,tr-5g65m,107000 İzmir,freq_khz,tr-own-frequencies,https://radyo45lik.com/,3,2026-12-31
+fm,tr-5g65m,90600 Antalya,freq_khz,tr-own-frequencies,https://radyo45lik.com/,3,2026-12-31
 fm,tr-5g65m,"91200 41.01,28.95 Istanbul",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-5g65m,"91200 41.01,28.95 Istanbul",site,tr-wikipedia-list,,1,2026-12-28
 fm,tr-5x2da,"100000 41.20,32.63 Karabük",lat,geonames,,2,2026-12-29
@@ -1645,10 +1650,14 @@ fm,tr-8agxs,"90600 39.92,32.85 Ankara",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-8agxs,"90600 39.92,32.85 Ankara",site,tr-wikipedia-list,,1,2026-12-28
 fm,tr-8agxs,"90600 41.01,28.95 Istanbul",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-8agxs,"90600 41.01,28.95 Istanbul",site,tr-wikipedia-list,,1,2026-12-28
+fm,tr-95n32,101300 İzmir,freq_khz,tr-own-frequencies,https://www.radyo7.com/,3,2026-12-31
 fm,tr-95n32,"104600 41.01,28.95 Istanbul",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-95n32,"104600 41.01,28.95 Istanbul",site,tr-wikipedia-list,,1,2026-12-28
+fm,tr-95n32,104600 Bursa,freq_khz,tr-own-frequencies,https://www.radyo7.com/,3,2026-12-31
 fm,tr-95n32,"89800 39.92,32.85 Ankara",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-95n32,"89800 39.92,32.85 Ankara",site,tr-wikipedia-list,,1,2026-12-28
+fm,tr-95n32,92100 Konya,freq_khz,tr-own-frequencies,https://www.radyo7.com/,3,2026-12-31
+fm,tr-95n32,93000 Trabzon,freq_khz,tr-own-frequencies,https://www.radyo7.com/,3,2026-12-31
 fm,tr-9hxnj,"102900 36.74,27.68 Datça",lat,geonames,,2,2026-12-29
 fm,tr-9hxnj,"104700 36.74,27.68 Datça",lat,geonames,,2,2026-12-29
 fm,tr-9hxnj,"105900 40.74,30.01 Köseköy",lat,geonames,,2,2026-12-29
@@ -2265,22 +2274,40 @@ fm,tr-qeqq0,"96600 39.92,32.85 Ankara",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qeqq0,"96600 39.92,32.85 Ankara",site,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qq003,"96000 41.01,39.73 Trabzon",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qq003,"96000 41.01,39.73 Trabzon",site,tr-wikipedia-list,,1,2026-12-28
+fm,tr-qqcrc,101300 Edirne,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,102500 Gaziantep,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
 fm,tr-qqcrc,"103800 36.99,35.33 Adana",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"103800 36.99,35.33 Adana",site,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"105300 39.92,32.85 Ankara",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"105300 39.92,32.85 Ankara",site,tr-wikipedia-list,,1,2026-12-28
+fm,tr-qqcrc,88000 Samsun,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,88200 Mardin,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,88700 Kayseri,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,89000 Kahramanmaraş,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,89000 Susurluk,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,89100 Manisa,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
 fm,tr-qqcrc,"89200 41.01,28.95 Istanbul",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"89200 41.01,28.95 Istanbul",site,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"89300 36.54,32.00 Alanya",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"89300 36.54,32.00 Alanya",site,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"89300 36.91,30.70 Antalya",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"89300 36.91,30.70 Antalya",site,tr-wikipedia-list,,1,2026-12-28
+fm,tr-qqcrc,90000 Zonguldak,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,90300 Akhisar,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,90300 Mersin,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,90300 Tekirdağ,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
 fm,tr-qqcrc,"90400 38.76,30.54 Afyonkarahisar",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"90400 38.76,30.54 Afyonkarahisar",site,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"90700 39.65,27.89 Balıkesir",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"90700 39.65,27.89 Balıkesir",site,tr-wikipedia-list,,1,2026-12-28
+fm,tr-qqcrc,91300 Kütahya,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,91800 Isparta,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
 fm,tr-qqcrc,"92300 37.85,27.84 Aydın",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"92300 37.85,27.84 Aydın",site,tr-wikipedia-list,,1,2026-12-28
+fm,tr-qqcrc,94300 Bolu,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,96700 Fethiye,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,97500 Van,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
+fm,tr-qqcrc,97800 Malatya,freq_khz,tr-own-frequencies,https://www.alemfm.com/,3,2026-12-31
 fm,tr-qqcrc,"98300 39.32,26.69 Ayvalik",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qqcrc,"98300 39.32,26.69 Ayvalik",site,tr-wikipedia-list,,1,2026-12-28
 fm,tr-qrzz1,"107400 41.01,28.95 Istanbul",lat,tr-wikipedia-list,,1,2026-12-28
@@ -2375,8 +2402,16 @@ fm,tr-tfcc2,"99500 41.01,39.73 Trabzon",lat,geonames,,2,2026-12-29
 fm,tr-tfcc2,"99800 37.77,29.09 Denizli",lat,geonames,,2,2026-12-29
 fm,tr-vcn92,"103100 39.92,32.85 Ankara",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-vcn92,"103100 39.92,32.85 Ankara",site,tr-wikipedia-list,,1,2026-12-28
+fm,tr-vjjhr,90200 Ayvalık,freq_khz,tr-own-frequencies,https://www.ligradyo.com.tr/,3,2026-12-31
+fm,tr-vjjhr,92300 Balıkesir,freq_khz,tr-own-frequencies,https://www.ligradyo.com.tr/,3,2026-12-31
+fm,tr-vjjhr,92300 Bursa,freq_khz,tr-own-frequencies,https://www.ligradyo.com.tr/,3,2026-12-31
+fm,tr-vjjhr,92300 Çanakkale,freq_khz,tr-own-frequencies,https://www.ligradyo.com.tr/,3,2026-12-31
 fm,tr-vjjhr,"92400 41.01,28.95 Istanbul",lat,tr-wikipedia-list,,1,2026-12-28
 fm,tr-vjjhr,"92400 41.01,28.95 Istanbul",site,tr-wikipedia-list,,1,2026-12-28
+fm,tr-vjjhr,93000 Bandırma,freq_khz,tr-own-frequencies,https://www.ligradyo.com.tr/,3,2026-12-31
+fm,tr-vjjhr,93700 Tekirdağ,freq_khz,tr-own-frequencies,https://www.ligradyo.com.tr/,3,2026-12-31
+fm,tr-vjjhr,95000 Sakarya,freq_khz,tr-own-frequencies,https://www.ligradyo.com.tr/,3,2026-12-31
+fm,tr-vjjhr,96800 Edirne,freq_khz,tr-own-frequencies,https://www.ligradyo.com.tr/,3,2026-12-31
 fm,tr-vn376,"100400 38.35,28.52 Alaşehir",lat,geonames,,2,2026-12-29
 fm,tr-vn376,"100500 39.42,29.98 Kütahya",lat,geonames,,2,2026-12-29
 fm,tr-vn376,"100700 36.50,29.44 Arsaköy",lat,geonames,,2,2026-12-29
@@ -2496,12 +2531,15 @@ fm,tr-vn376,"99500 38.73,35.49 Kayseri",lat,geonames,,2,2026-12-29
 fm,tr-wgsnf,"100900 36.91,30.70 Antalya",lat,geonames,,2,2026-12-29
 fm,tr-wgsnf,"101000 39.78,30.52 Eskişehir",lat,geonames,,2,2026-12-29
 fm,tr-wgsnf,"102600 40.20,29.06 Bursa",lat,geonames,,2,2026-12-29
+fm,tr-wgsnf,103700 Bursa,freq_khz,tr-own-frequencies,https://www.slowturk.com.tr/,3,2026-12-31
 fm,tr-wgsnf,"87700 38.41,27.14 İzmir",lat,geonames,,2,2026-12-29
 fm,tr-wgsnf,"89600 39.65,27.89 Balıkesir",lat,geonames,,2,2026-12-29
 fm,tr-wgsnf,"90000 41.28,36.34 Samsun",lat,geonames,,2,2026-12-29
 fm,tr-wgsnf,"91000 38.73,35.49 Kayseri",lat,geonames,,2,2026-12-29
 fm,tr-wgsnf,"91100 40.80,29.43 Gebze",lat,geonames,,2,2026-12-29
+fm,tr-wgsnf,92900 Antalya,freq_khz,tr-own-frequencies,https://www.slowturk.com.tr/,3,2026-12-31
 fm,tr-wgsnf,"94000 41.01,39.73 Trabzon",lat,geonames,,2,2026-12-29
+fm,tr-wgsnf,94100 Adana,freq_khz,tr-own-frequencies,https://www.slowturk.com.tr/,3,2026-12-31
 fm,tr-wgsnf,"94200 36.99,35.33 Adana",lat,geonames,,2,2026-12-29
 fm,tr-wgsnf,"94200 40.76,29.93 İzmit",lat,geonames,,2,2026-12-29
 fm,tr-wgsnf,"95000 39.91,41.28 Erzurum",lat,geonames,,2,2026-12-29

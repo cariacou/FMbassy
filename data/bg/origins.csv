@@ -1,4 +1,5 @@
 table,station,key,field,src,url,conf,seen
+fm,bg-0vwfw,97300 Сандански,freq_khz,bg-own-frequencies,https://www.radioenergy.bg/page/radionrj-frequency,3,2026-12-31
 fm,bg-3esgn,"106200 42.93,25.88 Елена 8067",pi,bg-rdnsrezradiobg-radiodns,https://rezradio.bg/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,bg-3esgn,"93000 43.13,25.70 Горна Оряховица 8067",pi,bg-rdnsrezradiobg-radiodns,https://rezradio.bg/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,bg-3esgn,"94700 43.62,25.35 Свищов 8067",pi,bg-rdnsrezradiobg-radiodns,https://rezradio.bg/radiodns/spi/3.1/SI.xml,3,2026-12-29
@@ -63,6 +64,7 @@ fm,bg-bj4dp,"99000 43.85,25.95 Русе 838A",ps,world-fm-receivers,,2,2026-12-2
 fm,bg-bnccv,"100000 43.62,25.35 Свищов 837F",pi,world-fm-receivers,,2,2026-12-29
 fm,bg-bnccv,"100000 43.62,25.35 Свищов 837F",ps,world-fm-receivers,,2,2026-12-29
 fm,bg-bnccv,"101400 42.17,27.85 Царево 837F",pi,world-fm-receivers,,2,2026-12-29
+fm,bg-bnccv,101500 Царево,freq_khz,bg-own-frequencies,https://www.focus-radio.net/,3,2026-12-31
 fm,bg-esfn5,"100300 42.70,23.32 София 8384",pi,world-fm-receivers,,2,2026-12-29
 fm,bg-esfn5,"100300 42.70,23.32 София 8384",ps,world-fm-receivers,,2,2026-12-29
 fm,bg-gyrzk,"102700 43.24,23.13 Берковица 8380",pi,bg-rdnsradioplaymediabg-radiodns,http://rdns.radioplaymedia.bg/radiodns/spi/3.1/SI.xml,3,2026-12-29

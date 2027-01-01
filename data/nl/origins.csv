@@ -1,6 +1,18 @@
 table,station,key,field,src,url,conf,seen
+dab,nl-21dca,8806 E3 8008,sid,dab-car-radios,,2,2026-12-31
+dab,nl-21dca,8806 E3 8008,sid,nl-rdi-kavels,,2,2026-12-31
 dab,nl-cgb9w,8349 E3 807C,label,onair-channels,,1,2026-12-29
 dab,nl-cgb9w,8349 E3 812B,label,onair-channels,,1,2026-12-29
+dab,nl-f07qc,8358 E3 809C,sid,dab-car-radios,,2,2026-12-31
+dab,nl-f07qc,8358 E3 809C,sid,nl-kink-radiodns,,2,2026-12-31
+dab,nl-ffgaa,8421 E3 808B,sid,dab-car-radios,,2,2026-12-31
+dab,nl-ffgaa,8421 E3 808B,sid,nl-rdi-kavels,,2,2026-12-31
+dab,nl-ffgaa,8421 E3 812B,sid,dab-car-radios,,2,2026-12-31
+dab,nl-ffgaa,8421 E3 812B,sid,nl-rdi-kavels,,2,2026-12-31
+dab,nl-j58za,83BE E3 812B,sid,dab-car-radios,,2,2026-12-31
+dab,nl-j58za,83BE E3 812B,sid,nl-radiodns-names,,2,2026-12-31
+dab,nl-yahs2,82A5 E3 808B,sid,dab-car-radios,,2,2026-12-31
+dab,nl-yahs2,82A5 E3 808B,sid,nl-radiocorp-radiodns,,2,2026-12-31
 facts,nl-017ph,3,website,own-websites,https://www.bnr.nl/,3,2026-12-28
 facts,nl-033p7,3,website,own-websites,https://www.skyradio.nl/zenders/kerst,3,2026-12-28
 facts,nl-0wre2,1,website,listed-radio-browser,https://backups.radio-browser.info/,1,2026-12-28
@@ -542,6 +554,7 @@ fm,nl-j58za,"101700 51.58,4.80 Breda 83BE",lat,nl-rdi-antennes,,3,2026-12-29
 fm,nl-j58za,"101700 51.58,4.80 Breda 83BE",region,nl-rdi-antennes,,3,2026-12-29
 fm,nl-j58za,"101700 51.58,4.80 Breda 83BE",site,nl-rdi-antennes,,3,2026-12-29
 fm,nl-j58za,"101700 52.79,6.94 Emmen 83BE",pi,nl-radiodns-names,,2,2026-12-28
+fm,nl-j58za,104700 Emmen,freq_khz,nl-own-frequencies,https://www.simone.nl/luisteren/,3,2026-12-31
 fm,nl-j58za,"87600 52.22,6.90 Enschede 83BE",pi,nl-radiodns-names,,2,2026-12-28
 fm,nl-j58za,"89900 52.24,6.17 Deventer 83BE",pi,nl-radiodns-names,,2,2026-12-28
 fm,nl-j58za,"90000 52.03,5.65 Ede 83BE",pi,nl-radiodns-names,,2,2026-12-28
@@ -556,10 +569,13 @@ fm,nl-j58za,"93000 52.69,6.18 Meppel 83BE",region,nl-rdi-antennes,,3,2026-12-29
 fm,nl-j58za,"93000 52.69,6.18 Meppel 83BE",site,nl-rdi-antennes,,3,2026-12-29
 fm,nl-j58za,"93000 53.14,7.04 Oldambt 83BE",pi,nl-radiodns-names,,2,2026-12-28
 fm,nl-j58za,"93000 53.20,6.62 Groningen 83BE",pi,nl-radiodns-names,,2,2026-12-28
+fm,nl-j58za,93200 Groningen,freq_khz,nl-own-frequencies,https://www.simone.nl/luisteren/,3,2026-12-31
 fm,nl-j58za,"94300 51.97,6.72 Winterswijk 83BE",pi,nl-radiodns-names,,2,2026-12-28
 fm,nl-j58za,"97200 52.49,6.14 Zwolle 83BE",pi,nl-radiodns-names,,2,2026-12-28
+fm,nl-j58za,99800 Zwolle,freq_khz,nl-own-frequencies,https://www.simone.nl/luisteren/,3,2026-12-31
 fm,nl-jzceg,"105100 51.42,4.32 Woensdrecht 84BE",pi,world-fm-receivers,,2,2026-12-29
 fm,nl-jzceg,"105100 51.42,4.32 Woensdrecht 84BE",ps,world-fm-receivers,,2,2026-12-29
+fm,nl-jzceg,105700 Zundert,freq_khz,nl-own-frequencies,https://www.zuidwestupdate.nl/fm-live/,3,2026-12-31
 fm,nl-msp7d,"103900 50.88,5.85 Valkenburg aan de Geul 8203",erp_kw,nl-wikipedia-nl,,3,2026-12-29
 fm,nl-msp7d,"103900 50.88,5.85 Valkenburg aan de Geul 8203",lat,nl-wikipedia-nl,,3,2026-12-29
 fm,nl-msp7d,"103900 50.88,5.85 Valkenburg aan de Geul 8203",region,nl-wikipedia-nl,,3,2026-12-29

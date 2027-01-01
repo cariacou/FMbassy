@@ -309,8 +309,10 @@ be-ddcfm,6304,E0,StuBru,100900,,,BE-VAN,Schoten,town,51.25,4.50,50,,,,3,be-vrm-v
 be-53gwh,6315,E0,,101000,,,BE-WHT,Tournai,town,50.61,3.39,,,,,3,be-arrete-fm-2018,2026-12-29
 be-1yz4v,6482,E0,,101000,,,BE-WLX,Arlon,town,49.68,5.82,,,,,3,be-arrete-fm-2018,2026-12-29
 be-cr5jv,6508,E0,,101000,,,BE-VWV,Oostvleteren,town,50.93,2.74,,,,,2,be-vrm-landelijk,2026-12-29
+be-53gwh,,,,101100,,,,Tournai,,,,,,,,3,be-own-frequencies,2026-12-31
 be-0e0an,,,,101100,,,BE-WBR,Wavre,town,50.72,4.60,,,,,1,be-wikipedia-pure,2026-12-29
 be-wgrbz,6217,E0,,101200,,,BE-WLX,Marche-en-Famenne,town,50.23,5.34,,,,,3,be-arrete-fm-2018,2026-12-29
+be-ca7jv,,,,101300,,,,Bouillon,,,,,,,,3,be-own-frequencies,2026-12-31
 be-ddcfm,6304,E0,,101400,,,BE-VLI,Genk,town,50.97,5.50,50,,,,3,be-vrm-vrt,2026-12-29
 be-ca7jv,6370,E0,,101400,,,BE-WNA,Winenne,town,50.10,4.89,,,,,3,be-arrete-fm-2018,2026-12-29
 be-1yz4v,6482,E0,,101400,,,BE-BRU,Brussels,town,50.85,4.35,,,,,3,be-arrete-fm-2018,2026-12-29
@@ -366,6 +368,7 @@ be-cr5jv,6508,E0,,103500,,,BE-VOV,Gent,town,51.05,3.72,,,,,2,be-vrm-landelijk,20
 be-yaya3,,,,103600,,,BE-VWV,Oostende,town,51.22,2.93,,,,,3,be-vrm-netwerk,2026-12-29
 be-ca7jv,6370,E0,,103600,,,BE-WHT,Ath,town,50.63,3.78,,,,,3,be-arrete-fm-2018,2026-12-29
 be-ca7jv,6370,E0,,103600,,,BE-WLG,Liège,town,50.63,5.57,,,,,3,be-arrete-fm-2018,2026-12-29
+be-53gwh,,,,103700,,,,Bouillon,,,,,,,,3,be-own-frequencies,2026-12-31
 be-d002z,6381,E0,,103700,,,BE-BRU,Brussels,town,50.85,4.35,,,,,3,be-arrete-fm-2018,2026-12-29
 be-m5xat,63FF,E0,,103700,,,BE-VAN,Wuustwezel,town,51.39,4.60,,,,,2,be-vrm-landelijk,2026-12-29
 be-cr5jv,6508,E0,,103700,,,BE-VOV,Sint-Niklaas,town,51.17,4.14,,,,,2,be-vrm-landelijk,2026-12-29
@@ -436,6 +439,7 @@ be-d002z,6381,E0,,104900,,,BE-WLX,Durbuy,town,50.35,5.46,,,,,3,be-arrete-fm-2018
 be-d002z,6381,E0,,104900,,,BE-WHT,Havré,town,50.46,4.05,,,,,3,be-arrete-fm-2018,2026-12-29
 be-2yb8c,,,,105000,,,BE-VOV,Aalter,town,51.09,3.45,,,,,3,be-vrm-lokaal,2026-12-29
 be-ezrkz,,,,105000,,,BE-BRU,Brussel,town,50.85,4.35,,,,,3,be-vrm-netwerk,2026-12-29
+be-53gwh,,,,105000,,,,Erquelinnes,,,,,,,,3,be-own-frequencies,2026-12-31
 be-904a5,,,,105000,,,BE-VAN,Herentals,town,51.18,4.83,,,,,3,be-vrm-lokaal,2026-12-29
 be-yyks1,,,,105000,,,BE-VLI,Heusden-Zolder,town,51.04,5.30,,,,,3,be-vrm-lokaal,2026-12-29
 be-ye0vt,,,,105000,,,BE-VAN,Hoogstraten,town,51.40,4.76,,,,,3,be-vrm-lokaal,2026-12-29
@@ -466,6 +470,7 @@ be-h8asz,,,,105200,,,BE-VAN,Antigoon Brasschaat,town,51.29,4.49,,,,,3,be-vrm-lok
 be-e8ryk,,,,105200,,,BE-VOV,Eeklo,town,51.19,3.56,,,,,3,be-vrm-lokaal,2026-12-29
 be-df4rm,,,,105200,,,BE-WHT,Goutroux,town,50.41,4.36,,,,,3,be-csa-plan2019,2026-12-29
 be-g8818,,,,105200,,,BE-VBR,Halle,town,50.73,4.23,,,,,3,be-vrm-lokaal,2026-12-29
+be-jzp8c,,,,105200,,,,Jodoigne,,,,,,,,3,be-own-frequencies,2026-12-28
 be-267hn,,,,105200,,,BE-VBR,Keerbergen,town,51.00,4.63,,,,,3,be-vrm-lokaal,2026-12-29
 be-bzh56,,,,105200,,,BE-VAN,Mol,town,51.19,5.12,,,,,3,be-vrm-lokaal,2026-12-29
 be-phjsd,,,,105200,,,BE-WLG,Ombret-Rawsa,town,50.54,5.33,,,,,3,be-arrete-fm-2018,2026-12-29

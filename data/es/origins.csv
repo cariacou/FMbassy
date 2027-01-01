@@ -642,6 +642,7 @@ fm,es-5ckgr,"97000 43.61,-7.62 Viveiro E2CE",pi,es-radiodns-names,,2,2026-12-29
 fm,es-5ckgr,97600 Mallorca E2CE,pi,es-radiodns-names,,2,2026-12-29
 fm,es-5ckgr,"97900 41.69,-0.86 Zaragoza E2CE",pi,es-radiodns-names,,2,2026-12-29
 fm,es-5ckgr,"98600 42.89,-2.19 Alsasua E2CE",pi,es-radiodns-names,,2,2026-12-29
+fm,es-5ckgr,98900 Lugo,freq_khz,es-own-frequencies,https://www.cadena100.es/emisoras,3,2026-12-31
 fm,es-5ckgr,"99000 39.43,-0.57 Valencia E2CE",pi,es-radiodns-names,,2,2026-12-29
 fm,es-5ckgr,"99300 42.01,-7.76 Xinzo de Limia E2CE",pi,es-radiodns-names,,2,2026-12-29
 fm,es-5ckgr,"99300 42.15,-0.33 Huesca E2CE",pi,es-radiodns-names,,2,2026-12-29
@@ -661,6 +662,9 @@ fm,es-6as8p,"88300 41.42,2.11 Collserola E211",lat,es-wikipedia-sites,,2,2026-12
 fm,es-6as8p,"92300 28.30,-16.51 Izaña E211",lat,es-wikipedia-sites,,2,2026-12-29
 fm,es-6as8p,"94600 39.98,4.11 Monte Toro E211",lat,es-wikipedia-sites,,2,2026-12-29
 fm,es-6as8p,"96700 36.82,-3.41 Sierra Lujar E211",lat,es-wikipedia-sites,,2,2026-12-29
+fm,es-87krc,100100 Santo Domingo de la Calzada,freq_khz,es-own-frequencies,https://www.radioarnedo.com/,3,2026-12-28
+fm,es-87krc,97000 Calahorra,freq_khz,es-own-frequencies,https://www.radioarnedo.com/,3,2026-12-28
+fm,es-87krc,97700 Logroño,freq_khz,es-own-frequencies,https://www.radioarnedo.com/,3,2026-12-28
 fm,es-8e25h,"100400 40.42,-3.70 Madrid",lat,es-mtdfp-fm-licencias,,2,2026-12-29
 fm,es-8fqrz,"100500 38.45,-0.73 Elda E235",erp_kw,es-mtdfp-fm-licencias,,3,2026-12-29
 fm,es-8fqrz,"100500 38.45,-0.73 Elda E235",freq_khz,es-mtdfp-fm-licencias,,3,2026-12-29
@@ -928,6 +932,9 @@ fm,es-8fqrz,"99400 42.32,-8.69 Vigo E235",freq_khz,es-wikipedia-local,https://es
 fm,es-8fqrz,"99400 42.32,-8.69 Vigo E235",lat,es-mtdfp-fm-licencias,,3,2026-12-29
 fm,es-8fqrz,"99400 42.32,-8.69 Vigo E235",region,es-mtdfp-fm-licencias,,3,2026-12-29
 fm,es-8fqrz,"99400 42.32,-8.69 Vigo E235",site,es-mtdfp-fm-licencias,,3,2026-12-29
+fm,es-a5fra,106900 San Sebastián,freq_khz,es-own-frequencies,https://www.ondavasca.com/,3,2026-12-28
+fm,es-a5fra,96000 Pamplona,freq_khz,es-own-frequencies,https://www.ondavasca.com/,3,2026-12-28
+fm,es-a5fra,98000 Vitoria-Gasteiz,freq_khz,es-own-frequencies,https://www.ondavasca.com/,3,2026-12-28
 fm,es-az8bw,"105600 42.98,-7.56 Lugo",erp_kw,es-station-sites,,3,2026-12-28
 fm,es-az8bw,"105600 42.98,-7.56 Lugo",lat,es-station-sites,,3,2026-12-28
 fm,es-az8bw,"89300 42.36,-7.83 Ourense",erp_kw,es-station-sites,,3,2026-12-28
@@ -1111,7 +1118,10 @@ fm,es-cwvem,"90300 40.42,-3.66 Torrespaña E415",region,es-rne-frecuencias,,2,20
 fm,es-cwvem,"96300 43.27,-2.92 Archanda EC15",lat,es-wikipedia-sites,,2,2026-12-29
 fm,es-cwvem,"98100 28.30,-16.51 Izaña",lat,es-wikipedia-sites,,3,2026-12-29
 fm,es-cwvem,"99000 41.42,2.11 Collserola EF15",lat,es-wikipedia-sites,,2,2026-12-29
+fm,es-dyyae,100600 Tarragona,freq_khz,es-own-frequencies,https://www.radioestel.cat/,3,2026-12-29
+fm,es-dyyae,91500 Lleida,freq_khz,es-own-frequencies,https://www.radioestel.cat/,3,2026-12-29
 fm,es-fd3ch,"103500 40.42,-3.63 Madrid",lat,es-mtdfp-fm-licencias,,2,2026-12-29
+fm,es-ffhw1,96900 Alcúdia,freq_khz,es-own-frequencies,https://www.inselradio.com/home,3,2026-12-31
 fm,es-hh930,"101500 37.39,-6.06 Sevilla E238",erp_kw,es-mtdfp-fm-licencias,,3,2026-12-29
 fm,es-hh930,"101500 37.39,-6.06 Sevilla E238",freq_khz,es-mtdfp-fm-licencias,,3,2026-12-29
 fm,es-hh930,"101500 37.39,-6.06 Sevilla E238",freq_khz,es-radiole-emisoras,,2,2026-12-29
@@ -1981,6 +1991,7 @@ fm,es-hs4kk,"99900 36.63,-6.21 Cadiz E237",pi,es-radiodns-names,,2,2026-12-29
 fm,es-hs4kk,"99900 36.63,-6.21 Cadiz E237",site,es-mtdfp-fm-licencias,,3,2026-12-29
 fm,es-nccsn,"100900 40.01,-6.07 Plasencia E2EC",pi,world-fm-receivers,,2,2026-12-29
 fm,es-nccsn,100900 Sierra E2EC,pi,world-fm-receivers,,2,2026-12-29
+fm,es-nccsn,102400 Las Palmas de Gran Canaria,freq_khz,es-own-frequencies,https://www.kissfm.es/emisoras/,3,2026-12-31
 fm,es-nccsn,"102700 40.42,-3.66 Madrid E2EC",lat,es-mtdfp-fm-licencias,,2,2026-12-29
 fm,es-nccsn,"102700 40.42,-3.66 Madrid E2EC",pi,world-fm-receivers,,2,2026-12-29
 fm,es-nccsn,"102700 40.42,-3.66 Madrid E2EC",ps,world-fm-receivers,,2,2026-12-29
@@ -2000,6 +2011,7 @@ fm,es-nccsn,"95700 39.46,-6.36 Cáceres E2EC",pi,world-fm-receivers,,2,2026-12-2
 fm,es-nccsn,"98200 40.09,-2.12 Cuenca E2EC",pi,world-fm-receivers,,2,2026-12-29
 fm,es-nccsn,"98300 39.84,-4.05 Toledo E2EC",pi,world-fm-receivers,,2,2026-12-29
 fm,es-nccsn,"99400 41.65,-4.76 Valladolid E2EC",pi,world-fm-receivers,,2,2026-12-29
+fm,es-ng0h4,93600 Menorca,freq_khz,es-own-frequencies,https://www.mallorcasunshineradio.com/,3,2026-12-28
 fm,es-ns6rk,"100800 41.42,2.11 Collserola",lat,es-wikipedia-sites,,3,2026-12-29
 fm,es-ns6rk,"105800 39.98,4.11 Monte Toro E213",lat,es-wikipedia-sites,,2,2026-12-29
 fm,es-ns6rk,"88800 41.25,1.03 Musara, la",lat,es-wikipedia-sites,,3,2026-12-29
@@ -2013,6 +2025,8 @@ fm,es-ns6rk,"94500 41.25,1.03 Musara, la E213",lat,es-wikipedia-sites,,2,2026-12
 fm,es-ns6rk,"95400 43.37,-2.76 Sollube E213",lat,es-wikipedia-sites,,2,2026-12-29
 fm,es-ns6rk,"98600 41.42,2.11 Collserola E213",lat,es-wikipedia-sites,,2,2026-12-29
 fm,es-ns6rk,"99200 43.27,-2.92 Archanda E213",lat,es-wikipedia-sites,,2,2026-12-29
+fm,es-paj1x,105900 El Burgo de Osma,freq_khz,es-own-frequencies,https://www.esradiocastillayleon.es/soria,3,2026-12-28
+fm,es-paj1x,93200 Ólvega,freq_khz,es-own-frequencies,https://www.esradiocastillayleon.es/soria,3,2026-12-28
 fm,es-pcrtm,"103900 40.35,-3.82 Alcorcón",erp_kw,es-mtdfp-fm-licencias,,3,2026-12-29
 fm,es-pcrtm,"103900 40.35,-3.82 Alcorcón",freq_khz,es-mtdfp-fm-licencias,,3,2026-12-29
 fm,es-pcrtm,"103900 40.35,-3.82 Alcorcón",freq_khz,es-wikipedia-local,https://es.wikipedia.org/wiki/Radio_Madrid,2,2026-12-29
@@ -2035,6 +2049,11 @@ fm,es-pcrtm,"94700 43.36,-6.13 Grado",lat,es-mtdfp-fm-licencias,,3,2026-12-29
 fm,es-pcrtm,"94700 43.36,-6.13 Grado",site,es-mtdfp-fm-licencias,,3,2026-12-29
 fm,es-pcrtm,"96800 37.19,-3.61 Granada",freq_khz,es-wikipedia-local,https://es.wikipedia.org/wiki/Radio_Granada_Cadena_Ser,1,2026-12-29
 fm,es-pcrtm,"96800 37.19,-3.61 Granada",lat,geonames,,2,2026-12-29
+fm,es-pmtmz,97000 Rioja Alavesa,freq_khz,es-own-frequencies,https://www.radiogorbea.com/,3,2026-12-29
+fm,es-r0wy2,101700 Barcelona,freq_khz,es-own-frequencies,https://www.digitalhits.cat/,3,2026-12-31
+fm,es-r0wy2,91000 Alt Pirineu,freq_khz,es-own-frequencies,https://www.digitalhits.cat/,3,2026-12-31
+fm,es-r0wy2,93500 Girona,freq_khz,es-own-frequencies,https://www.digitalhits.cat/,3,2026-12-31
+fm,es-r0wy2,95700 Osona,freq_khz,es-own-frequencies,https://www.digitalhits.cat/,3,2026-12-31
 fm,es-rjtzg,"90000 43.35,-1.85 Jaizquíbel E212",lat,es-wikipedia-sites,,2,2026-12-29
 fm,es-rjtzg,"90400 36.82,-3.41 Sierra Lujar E212",lat,es-wikipedia-sites,,2,2026-12-29
 fm,es-rjtzg,"90600 43.27,-2.92 Archanda E212",lat,es-wikipedia-sites,,2,2026-12-29

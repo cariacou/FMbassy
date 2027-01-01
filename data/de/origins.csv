@@ -1,5 +1,15 @@
 table,station,key,field,src,url,conf,seen
+dab,de-6evqg,1014 E0 1162,sid,dab-car-radios,,2,2026-12-31
+dab,de-6evqg,1014 E0 1162,sid,de-medienanstalten-pv,,2,2026-12-31
+dab,de-ghfdm,D46A E0 1006,sid,dab-car-radios,,2,2026-12-31
+dab,de-ghfdm,D46A E0 1006,sid,de-medienanstalten-pv,,2,2026-12-31
+dab,de-ghfdm,D46A E0 118E,sid,dab-car-radios,,2,2026-12-31
+dab,de-ghfdm,D46A E0 118E,sid,de-medienanstalten-pv,,2,2026-12-31
+dab,de-grxfg,D71D E0 1196,sid,dab-car-radios,,2,2026-12-31
+dab,de-grxfg,D71D E0 1196,sid,de-medienanstalten-pv,,2,2026-12-31
 dab,de-kn21c,D359 E0 1108,label,onair-channels,,1,2026-12-29
+dab,de-p7709,D314 E0 1135,sid,dab-car-radios,,2,2026-12-31
+dab,de-p7709,D314 E0 1135,sid,de-medienanstalten-pv,,2,2026-12-31
 facts,de-02wxa,2,website,own-websites,https://www.bayern3.de/,2,2026-12-28
 facts,de-037er,3,website,own-websites,https://www.swr.de/swr4/,3,2026-12-28
 facts,de-05yee,3,website,own-websites,https://antenne-kl.de/,3,2026-12-28
@@ -81,6 +91,7 @@ facts,de-8qenn,3,website,own-websites,https://www.meincharivari.de/,3,2026-12-28
 facts,de-8s1h9,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q907443,1,2026-12-28
 facts,de-8v512,3,website,own-websites,https://www.power-radio.de/,3,2026-12-29
 facts,de-8w471,3,website,own-websites,https://www.rsa-sachsen.de/,3,2026-12-28
+facts,de-8w6vv,2,website,own-websites,https://www.br.de/radio/br24/index.html,2,2026-12-31
 facts,de-8xq9q,2,website,own-websites,https://www.hr1.de/index.html,2,2026-12-28
 facts,de-93ebv,3,website,own-websites,https://www.radiosalue.de/,3,2026-12-28
 facts,de-94gx8,3,website,own-websites,https://www.ndr.de/n-joy,3,2026-12-28
@@ -643,9 +654,11 @@ fm,de-17whj,"90100 47.92,12.72 Waging",site,de-wikipedia-ukw,,1,2026-12-29
 fm,de-17whj,"99400 47.86,12.61 Traunstein",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-17whj,"99400 47.86,12.61 Traunstein",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-17whj,"99400 47.86,12.61 Traunstein",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-1bakf,104800 Büren,freq_khz,de-own-frequencies,https://www.radiohochstift.de/ueber-uns/empfangswege.html,3,2026-12-31
 fm,de-1bakf,"88100 51.62,9.00 Eggegebirge/Lichtenauer Kreuz D79E",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-1bakf,"88100 51.62,9.00 Eggegebirge/Lichtenauer Kreuz D79E",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-1bakf,"88100 51.62,9.00 Eggegebirge/Lichtenauer Kreuz D79E",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-1bakf,93700 Paderborn,freq_khz,de-own-frequencies,https://www.radiohochstift.de/ueber-uns/empfangswege.html,3,2026-12-31
 fm,de-1cpp7,"104600 52.23,10.47 Braunschweig-Broitzem 1082",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-1cpp7,"104600 52.23,10.47 Braunschweig-Broitzem 1082",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-1cpp7,"104600 52.23,10.47 Braunschweig-Broitzem 1082",site,de-wikipedia-ukw,,1,2026-12-29
@@ -4295,6 +4308,7 @@ fm,de-emqj4,"98600 51.34,8.50 Olsberg D395",site,de-wikipedia-ukw,,1,2026-12-29
 fm,de-emqj4,"99700 51.79,6.11 Kleve/Bresserberg D395",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-emqj4,"99700 51.79,6.11 Kleve/Bresserberg D395",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-emqj4,"99700 51.79,6.11 Kleve/Bresserberg D395",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-ex4vt,104600 Landau,freq_khz,de-own-frequencies,https://www.rockland.de/empfang.html,3,2026-12-31
 fm,de-ex4vt,"105800 49.75,6.66 Trier/Petrisberg D3AA",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-ex4vt,"105800 49.75,6.66 Trier/Petrisberg D3AA",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-ex4vt,"105800 49.75,6.66 Trier/Petrisberg D3AA",pi,de-medienanstalten-pv,,3,2026-12-28
@@ -4572,6 +4586,7 @@ fm,de-fzskr,"89000 48.17,11.55 München/ Olympiaturm",site,de-wikipedia-ukw,,1,2
 fm,de-gb285,"105800 50.95,6.93 Köln/Colonius D49A",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-gb285,"105800 50.95,6.93 Köln/Colonius D49A",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-gb285,"105800 50.95,6.93 Köln/Colonius D49A",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-gb285,91400 Bergheim,freq_khz,de-own-frequencies,https://www.radioerft.de/ueber-uns/empfang,3,2026-12-31
 fm,de-gf0a1,100800 Schleswig D75B,pi,de-wikidata,,2,2026-12-28
 fm,de-gf0a1,100800 Schleswig D75B,site,de-mahsh-frequenzkarte,,3,2026-12-29
 fm,de-gf0a1,"101300 52.52,13.41 Berlin/Alexanderplatz D75B",erp_kw,de-wikipedia-ukw,,1,2026-12-29
@@ -6111,6 +6126,7 @@ fm,de-qtp64,"103800 49.66,9.07 Würzberg D464",site,de-wikipedia-ukw,,1,2026-12-
 fm,de-qv3bg,"89100 51.15,8.25 Schmallenberg/Beerenberg D498",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-qv3bg,"89100 51.15,8.25 Schmallenberg/Beerenberg D498",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-qv3bg,"89100 51.15,8.25 Schmallenberg/Beerenberg D498",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-r0kqs,95100 Frankfurt am Main,freq_khz,de-own-frequencies,https://radiofrankfurt.de/,3,2026-12-28
 fm,de-r0wy8,"107200 51.90,11.31 Schneidlingen D3DA",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-r0wy8,"107200 51.90,11.31 Schneidlingen D3DA",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-r0wy8,"107200 51.90,11.31 Schneidlingen D3DA",site,de-wikipedia-ukw,,1,2026-12-29
@@ -6266,6 +6282,8 @@ fm,de-rj8k5,"92400 52.37,8.03 Osnabrück/Schleptruper Egge D781",site,de-wikiped
 fm,de-rj8k5,"92800 52.53,7.35 Lingen-Damaschke D781",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-rj8k5,"92800 52.53,7.35 Lingen-Damaschke D781",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-rj8k5,"92800 52.53,7.35 Lingen-Damaschke D781",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-rpcnn,105200 Balderschwang,freq_khz,de-own-frequencies,https://www.horeb.org/empfang/,3,2026-12-31
+fm,de-rpcnn,89900 Ursberg,freq_khz,de-own-frequencies,https://www.horeb.org/empfang/,3,2026-12-31
 fm,de-rpcnn,"92400 48.17,11.55 München/ Olympiaturm",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-rpcnn,"92400 48.17,11.55 München/ Olympiaturm",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-rpcnn,"92400 48.17,11.55 München/ Olympiaturm",site,de-wikipedia-ukw,,1,2026-12-29
@@ -6819,6 +6837,7 @@ fm,de-v6fhq,"99300 48.90,8.72 Pforzheim/Wartberg D3A3",site,de-wikipedia-ukw,,1,
 fm,de-v6fhq,"99400 50.50,7.02 Altenahr D3A3",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-v6fhq,"99400 50.50,7.02 Altenahr D3A3",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-v6fhq,"99400 50.50,7.02 Altenahr D3A3",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-v6fhq,99500 Nagoldtal,freq_khz,de-own-frequencies,https://www.swr3.de/empfang/index.html,3,2026-12-31
 fm,de-v6fhq,"99600 48.76,8.28 Baden-Baden/Merkur D3A3",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-v6fhq,"99600 48.76,8.28 Baden-Baden/Merkur D3A3",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-v6fhq,"99600 48.76,8.28 Baden-Baden/Merkur D3A3",site,de-wikipedia-ukw,,1,2026-12-29
@@ -6944,6 +6963,7 @@ fm,de-w1fdd,"97300 49.12,10.30 Feuchtwangen Schopfloch D41E",site,de-wikipedia-u
 fm,de-w2gmx,"100800 54.13,12.13 Rostock-Toitenwinkel D378",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"100800 54.13,12.13 Rostock-Toitenwinkel D378",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"100800 54.13,12.13 Rostock-Toitenwinkel D378",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-w2gmx,100800 Rostock,freq_khz,de-own-frequencies,https://www.schlagerradio.de/frequenzen/,3,2026-12-31
 fm,de-w2gmx,"101100 50.95,10.69 Gotha 1735",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"101100 50.95,10.69 Gotha 1735",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"101100 50.95,10.69 Gotha 1735",pi,de-medienanstalten-pv,,3,2026-12-28
@@ -6968,6 +6988,8 @@ fm,de-w2gmx,"104900 52.82,13.83 Eberswalde 1735",site,de-wikipedia-ukw,,1,2026-1
 fm,de-w2gmx,"105100 54.32,13.34 Garz D378",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"105100 54.32,13.34 Garz D378",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"105100 54.32,13.34 Garz D378",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-w2gmx,105400 Heringsdorf,freq_khz,de-own-frequencies,https://www.schlagerradio.de/frequenzen/,3,2026-12-31
+fm,de-w2gmx,105800 Grevesmühlen,freq_khz,de-own-frequencies,https://www.schlagerradio.de/frequenzen/,3,2026-12-31
 fm,de-w2gmx,"106000 52.52,13.41 Berlin/Alexanderplatz 1735",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"106000 52.52,13.41 Berlin/Alexanderplatz 1735",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"106000 52.52,13.41 Berlin/Alexanderplatz 1735",site,de-wikipedia-ukw,,1,2026-12-29
@@ -6982,6 +7004,8 @@ fm,de-w2gmx,"107300 50.87,12.06 Gera/Stadtwald 1735",erp_kw,de-wikipedia-ukw,,1,
 fm,de-w2gmx,"107300 50.87,12.06 Gera/Stadtwald 1735",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"107300 50.87,12.06 Gera/Stadtwald 1735",pi,de-medienanstalten-pv,,3,2026-12-28
 fm,de-w2gmx,"107300 50.87,12.06 Gera/Stadtwald 1735",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-w2gmx,107700 Güstrow,freq_khz,de-own-frequencies,https://www.schlagerradio.de/frequenzen/,3,2026-12-31
+fm,de-w2gmx,88700 Wismar,freq_khz,de-own-frequencies,https://www.schlagerradio.de/frequenzen/,3,2026-12-31
 fm,de-w2gmx,"90100 53.59,11.46 Schwerin 1735",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"90100 53.59,11.46 Schwerin 1735",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"90100 53.59,11.46 Schwerin 1735",site,de-wikipedia-ukw,,1,2026-12-29
@@ -6991,6 +7015,7 @@ fm,de-w2gmx,"91600 51.70,14.27 Cottbus Klein Oßnig 1735",pi,de-medienanstalten-
 fm,de-w2gmx,"91600 51.70,14.27 Cottbus Klein Oßnig 1735",site,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,92900 Eisenach 1735,pi,de-medienanstalten-pv,,3,2026-12-28
 fm,de-w2gmx,92900 Eisenach 1735,site,de-tlm-frequenzkarte,,3,2026-12-29
+fm,de-w2gmx,93800 Röbel,freq_khz,de-own-frequencies,https://www.schlagerradio.de/frequenzen/,3,2026-12-31
 fm,de-w2gmx,"94000 52.33,12.59 Brandenburg Krahne 1735",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"94000 52.33,12.59 Brandenburg Krahne 1735",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"94000 52.33,12.59 Brandenburg Krahne 1735",pi,de-medienanstalten-pv,,3,2026-12-28
@@ -7007,6 +7032,7 @@ fm,de-w2gmx,"97000 53.89,11.54 Wismar/Rüggow 1735",erp_kw,de-wikipedia-ukw,,1,2
 fm,de-w2gmx,"97000 53.89,11.54 Wismar/Rüggow 1735",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w2gmx,"97000 53.89,11.54 Wismar/Rüggow 1735",pi,de-medienanstalten-pv,,3,2026-12-28
 fm,de-w2gmx,"97000 53.89,11.54 Wismar/Rüggow 1735",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-w2gmx,98300 Waren (Müritz),freq_khz,de-own-frequencies,https://www.schlagerradio.de/frequenzen/,3,2026-12-31
 fm,de-w3rdh,"97800 50.71,7.10 Bonn/Venusberg D47C",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w3rdh,"97800 50.71,7.10 Bonn/Venusberg D47C",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-w3rdh,"97800 50.71,7.10 Bonn/Venusberg D47C",site,de-wikipedia-ukw,,1,2026-12-29
@@ -7122,6 +7148,7 @@ fm,de-wpb4j,"99700 50.56,6.24 Monschau/St.-Michael-Gymnasium D391",site,de-wikip
 fm,de-wrnfc,"92900 49.43,11.04 Nürnberg-Schweinau D01B",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-wrnfc,"92900 49.43,11.04 Nürnberg-Schweinau D01B",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-wrnfc,"92900 49.43,11.04 Nürnberg-Schweinau D01B",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-wshat,97600 Bielefeld,freq_khz,de-own-frequencies,https://www.radiobielefeld.de/ueber-uns/empfangswege.html,3,2026-12-31
 fm,de-wshat,"98300 52.02,8.54 Bielefeld/Telekom-Hochhaus D579",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-wshat,"98300 52.02,8.54 Bielefeld/Telekom-Hochhaus D579",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-wshat,"98300 52.02,8.54 Bielefeld/Telekom-Hochhaus D579",site,de-wikipedia-ukw,,1,2026-12-29
@@ -7262,6 +7289,7 @@ fm,de-yd0wm,"107600 52.30,8.10 Osnabrück-Widukindland/Schinkelturm",site,de-wik
 fm,de-yd0wm,"107600 52.37,8.03 Osnabrück/Schleptruper Egge",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-yd0wm,"107600 52.37,8.03 Osnabrück/Schleptruper Egge",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-yd0wm,"107600 52.37,8.03 Osnabrück/Schleptruper Egge",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-yd0wm,93700 Bad Rothenfelde,freq_khz,de-own-frequencies,https://radioosnabrueck.de/empfang/,3,2026-12-31
 fm,de-yd0wm,96600 Bad Rothenfelde,site,de-nlm-frequenzen,,3,2026-12-29
 fm,de-yd0wm,"98200 52.30,8.10 Osnabrück-Widukindland/Schinkelturm",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-yd0wm,"98200 52.30,8.10 Osnabrück-Widukindland/Schinkelturm",lat,de-wikipedia-ukw,,1,2026-12-29
@@ -7300,9 +7328,17 @@ fm,de-yhbyg,"97100 48.70,10.71 Donauwörth",site,de-wikipedia-ukw,,1,2026-12-29
 fm,de-yjq85,"101900 52.52,13.41 Berlin/Alexanderplatz 102B",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-yjq85,"101900 52.52,13.41 Berlin/Alexanderplatz 102B",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-yjq85,"101900 52.52,13.41 Berlin/Alexanderplatz 102B",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-yjq85,102000 Darmstadt,freq_khz,de-own-frequencies,https://www.metropolfm.de/,3,2026-12-28
+fm,de-yjq85,107800 Koblenz,freq_khz,de-own-frequencies,https://www.metropolfm.de/,3,2026-12-28
+fm,de-yjq85,88300 Ludwigshafen,freq_khz,de-own-frequencies,https://www.metropolfm.de/,3,2026-12-28
+fm,de-yjq85,89900 Friedberg,freq_khz,de-own-frequencies,https://www.metropolfm.de/,3,2026-12-28
+fm,de-yjq85,94500 Köln,freq_khz,de-own-frequencies,https://www.metropolfm.de/,3,2026-12-28
 fm,de-yjq85,"95400 48.82,9.22 Stuttgart-Münster 102B",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-yjq85,"95400 48.82,9.22 Stuttgart-Münster 102B",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-yjq85,"95400 48.82,9.22 Stuttgart-Münster 102B",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-yjq85,96000 Mainz,freq_khz,de-own-frequencies,https://www.metropolfm.de/,3,2026-12-28
+fm,de-yjq85,97100 Frankfurt am Main,freq_khz,de-own-frequencies,https://www.metropolfm.de/,3,2026-12-28
+fm,de-yjq85,97200 Bremen,freq_khz,de-own-frequencies,https://www.metropolfm.de/,3,2026-12-28
 fm,de-yqg74,"103900 50.11,8.67 Frankfurt Maintower D367",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-yqg74,"103900 50.11,8.67 Frankfurt Maintower D367",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-yqg74,"103900 50.11,8.67 Frankfurt Maintower D367",site,de-wikipedia-ukw,,1,2026-12-29
@@ -7502,6 +7538,9 @@ fm,de-zvaag,"88800 52.51,13.22 Berlin/Scholzplatz D321",site,de-wikipedia-ukw,,1
 fm,de-zxk4y,"92200 51.43,6.78 Duisburg/FMT Saarstr. D078",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-zxk4y,"92200 51.43,6.78 Duisburg/FMT Saarstr. D078",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-zxk4y,"92200 51.43,6.78 Duisburg/FMT Saarstr. D078",site,de-wikipedia-ukw,,1,2026-12-29
+fm,de-zyd9h,92600 Ahlen,freq_khz,de-own-frequencies,https://www.radiowaf.de/ueber-uns/empfangswege.html,3,2026-12-31
+fm,de-zyd9h,94700 Warendorf,freq_khz,de-own-frequencies,https://www.radiowaf.de/ueber-uns/empfangswege.html,3,2026-12-31
+fm,de-zyd9h,95700 Beckum,freq_khz,de-own-frequencies,https://www.radiowaf.de/ueber-uns/empfangswege.html,3,2026-12-31
 fm,de-zyd9h,"96300 51.81,8.22 Oelde-Stromberg DA9A",erp_kw,de-wikipedia-ukw,,1,2026-12-29
 fm,de-zyd9h,"96300 51.81,8.22 Oelde-Stromberg DA9A",lat,de-wikipedia-ukw,,1,2026-12-29
 fm,de-zyd9h,"96300 51.81,8.22 Oelde-Stromberg DA9A",site,de-wikipedia-ukw,,1,2026-12-29

@@ -26,7 +26,7 @@ they miss: [requirements.txt](requirements.txt). `sh tools/prepush.sh [cc ...]` 
 | `find_websites.py` | Finds the stations' own websites |
 | `lost_websites.py` | Stored websites whose domain went to somebody else: gambling, parked, for sale. At each refresh |
 | `import_websites.py` | The stations' own websites and the names they use on air |
-| `webmap.py` | The map to zoom into: the page docs/map.html with its two data files, from a pack; its outlines from Natural Earth |
+| `webmap.py` | The map to zoom into: the page docs/map.html (its ☰ menu: what colours the countries and the dots, FM, AM, borders) with its two data files, from a pack; its outlines from Natural Earth |
 | `website_leads.py` | Second look at the stations find_websites.py left without a page |
 | `remove_source.py` | Takes every row of a blocked source out of data/ and retires the ids of stations only it had |
 | `blocked.py` | Writes docs/BLOCKED.md from data/_tables/blocked.csv |
@@ -59,7 +59,8 @@ One program for each regulator, broadcaster or list, all written through `statio
 | `world2_` | The countries without a program of their own |
 | `es_alternatives` | Spain's networks whose owner keeps programs off its pages: Wikipedia's lists tied to the ministry's licences, after `es_fm` |
 | `pi_codes` | RDS codes for the rows of all countries: run it after any other importer of a country |
-| `dab_` | DAB services: from the broadcasters' open files (`dab_si`), from short published lists (`dab_lists`, `dab_lists.txt`); `dab_services` is shared. Austria: `at_dab` |
+| `dab_` | DAB services: from the broadcasters' open files (`dab_si`), from short published lists (`dab_lists`, `dab_lists.txt`); `dab_services` is shared. Austria: `at_dab`; what car radios received: `heard_dab`, `heard_dab.txt` |
+| `own_frequencies` | FM frequencies that a station prints on its own page and that nothing else has, by hand in `own_frequencies.txt` |
 | `station_names` | Names, closures and doubles a person looked up (`data/_tables/name_decisions.csv`), laid over a country after its import |
 | `fm_tables` | Any country: transmitters people read out of pages (`fm_tables/<cc>.txt`), and town centres for rows that name a town and have no place |
 | `common`, `areas`, `regions`, `region_boxes`, `neighbours` | Shared by all |

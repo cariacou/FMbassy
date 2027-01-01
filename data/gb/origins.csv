@@ -1,4 +1,12 @@
 table,station,key,field,src,url,conf,seen
+dab,gb-0zbym,C9EF E1 C185,sid,dab-car-radios,,2,2026-12-31
+dab,gb-0zbym,C9EF E1 C185,sid,gb-ofcom-tx,,2,2026-12-31
+dab,gb-h1260,CDD1 E1 C185,sid,dab-car-radios,,2,2026-12-31
+dab,gb-h1260,CDD1 E1 C185,sid,gb-ofcom-tx,,2,2026-12-31
+dab,gb-m155d,C5C1 E1 C18F,sid,dab-car-radios,,2,2026-12-31
+dab,gb-m155d,C5C1 E1 C18F,sid,gb-ofcom-tx,,2,2026-12-31
+dab,gb-tfhyz,C897 E1 C1D5,sid,dab-car-radios,,2,2026-12-31
+dab,gb-tfhyz,C897 E1 C1D5,sid,gb-ofcom-tx,,2,2026-12-31
 facts,gb-02pfz,3,website,own-websites,https://www.mansfieldradio.co.uk/,3,2026-12-28
 facts,gb-03zmy,3,website,own-websites,https://www.moorlandsradio.co.uk/,3,2026-12-28
 facts,gb-07318,3,website,own-websites,https://www.urfonline.com/,3,2026-12-28
@@ -275,6 +283,7 @@ facts,gb-cwb9f,3,website,own-websites,https://www.heritagechart.co.uk/,3,2026-12
 facts,gb-d2094,2,website,own-websites,https://www.xenonradio.co.uk/,2,2026-12-28
 facts,gb-d2pzq,3,website,own-websites,https://selectradioapp.com/,3,2026-12-28
 facts,gb-d3nfg,3,website,own-websites,https://radioafricana.com/,3,2026-12-28
+facts,gb-d3w2n,2,website,own-websites,https://www.bfbs.com/radio/stations/bfbs-uk,2,2026-12-31
 facts,gb-d478v,3,website,own-websites,https://lycaradio.com/,3,2026-12-28
 facts,gb-d4he4,2,website,own-websites,https://johnstonesound.co.uk/,2,2026-12-28
 facts,gb-d6m43,3,website,own-websites,https://www.bbc.co.uk/sounds/play/live/bbc_6music,3,2026-12-28
@@ -368,6 +377,7 @@ facts,gb-gkk9d,3,website,own-websites,https://www.dorsetcoastradio.co.uk/,3,2026
 facts,gb-gkn6k,3,website,own-websites,https://unityfm.net/,3,2026-12-28
 facts,gb-gkqpn,3,website,own-websites,https://www.funkidslive.com/,3,2026-12-28
 facts,gb-gm1bb,1,website,listed-radio-browser,https://backups.radio-browser.info/,1,2026-12-28
+facts,gb-gpycb,2,website,own-websites,https://www.smoothradio.com/christmas/,2,2026-12-31
 facts,gb-gqtzc,2,website,own-websites,https://www.digitalcityradio.com/,2,2026-12-28
 facts,gb-gqzk4,3,website,own-websites,https://m4dradio.com/,3,2026-12-28
 facts,gb-gsf56,3,website,own-websites,https://www.colourful.com/,3,2026-12-28
@@ -452,6 +462,7 @@ facts,gb-m77q6,3,website,own-websites,https://londononeradio.com/,3,2026-12-28
 facts,gb-m78ne,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q4925366,1,2026-12-28
 facts,gb-m7rve,3,website,own-websites,https://www.ipswichcommunityradio.com/,3,2026-12-28
 facts,gb-m98b4,2,website,own-websites,https://radiopanj.org/,2,2026-12-28
+facts,gb-mbf9w,2,website,own-websites,https://rangoliradio.com/,2,2026-12-31
 facts,gb-mbzmq,3,website,own-websites,https://www.fantasyradio.co.uk/,3,2026-12-28
 facts,gb-mdfkx,3,website,own-websites,https://www.radiocavell1350.org.uk/,3,2026-12-28
 facts,gb-mh2mn,3,website,own-websites,https://www.radioasianfever.com/,3,2026-12-28
@@ -498,6 +509,7 @@ facts,gb-pnw6v,3,website,own-websites,https://radioredhill.uk/,3,2026-12-28
 facts,gb-pny3z,3,website,own-websites,https://www.rochvalleyradio.com/,3,2026-12-28
 facts,gb-ppdy8,3,website,own-websites,https://www.skylabradio.com/,3,2026-12-28
 facts,gb-prdv7,2,website,own-websites,https://www.bbc.co.uk/sounds/play/live/bbc_radio_merseyside,2,2026-12-28
+facts,gb-prenj,2,website,own-websites,https://danceasia.co.uk/,2,2026-12-31
 facts,gb-psdw5,3,website,own-websites,https://www.salaamradio.co.uk/,3,2026-12-28
 facts,gb-ptrvb,3,website,own-websites,https://www.actualradio.com/,3,2026-12-28
 facts,gb-pwd4s,3,website,own-websites,https://harboroughfm.co.uk/,3,2026-12-28
@@ -511,6 +523,7 @@ facts,gb-qbsy0,3,website,own-websites,https://www.bbc.co.uk/sounds/play/live/bbc
 facts,gb-qbxc3,3,website,own-websites,https://www.nationplayer.com/nation-00s/,3,2026-12-29
 facts,gb-qe2nj,1,website,listed-radio-browser,https://backups.radio-browser.info/,1,2026-12-28
 facts,gb-qh9jz,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q12496071,1,2026-12-28
+facts,gb-qhav3,2,website,own-websites,https://gbmusicradio.com/,2,2026-12-31
 facts,gb-qp705,3,website,own-websites,https://radiowestfife.scot/,3,2026-12-28
 facts,gb-qpk6s,3,website,own-websites,https://www.210go.co.uk/,3,2026-12-28
 facts,gb-qqa4t,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q4669788,1,2026-12-28
@@ -575,6 +588,7 @@ facts,gb-trj6w,2,website,listed-wikidata,https://www.wikidata.org/wiki/Q11534722
 facts,gb-tvs1a,1,website,listed-radio-browser,https://backups.radio-browser.info/,1,2026-12-28
 facts,gb-twx9b,3,website,own-websites,https://www.funkidslive.com/,3,2026-12-28
 facts,gb-tx3w4,3,website,own-websites,https://dunooncommunityradio.org/,3,2026-12-28
+facts,gb-txdd7,2,website,own-websites,https://www.soutalkhaleej.fm/,2,2026-12-31
 facts,gb-v1f14,3,website,own-websites,https://lycaradio.com/,3,2026-12-28
 facts,gb-v1kcy,3,website,own-websites,https://www.smoothradio.com/relax/,3,2026-12-28
 facts,gb-v3k0s,3,website,own-websites,https://www.bbc.co.uk/sounds/play/live/bbc_radio_derby,3,2026-12-28

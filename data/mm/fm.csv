@@ -1,11 +1,15 @@
 station,pi,ecc,ps,freq_khz,callsign,facility,region,site,site_kind,lat,lon,erp_kw,shared,since,until,conf,src,seen
 mm-wxgxh,,,,88200,,,MM-06,Yangon,town,16.81,96.16,,,,,3,mm-padamyarfm-com,2026-12-28
 mm-wxgxh,,,,88600,,,MM-11,Bhamo,town,24.25,97.23,,,,,3,mm-padamyarfm-com,2026-12-28
+mm-wxgxh,,,,88600,,,,Kantbalu,,,,,,,,3,mm-own-frequencies,2026-12-29
 mm-wxgxh,,,,88600,,,MM-01,Monywa,town,22.11,95.14,,,,,3,mm-padamyarfm-com,2026-12-28
 mm-wxgxh,,,,88900,,,MM-01,Katha,town,24.18,96.34,,,,,3,mm-padamyarfm-com,2026-12-28
 mm-wxgxh,,,,88900,,,MM-11,Myitkyina,town,25.38,97.40,,,,,3,mm-padamyarfm-com,2026-12-28
+mm-wxgxh,,,,88900,,,,Nanmar,,,,,,,,3,mm-own-frequencies,2026-12-29
 mm-wxgxh,,,,88900,,,MM-01,Sagaing,town,21.88,95.98,,,,,3,mm-padamyarfm-com,2026-12-28
 mm-wxgxh,,,,89500,,,MM-04,Pyinmana,town,19.74,96.21,,,,,3,mm-padamyarfm-com,2026-12-28
+mm-wxgxh,,,,90700,,,,Bilin,,,,,,,,3,mm-own-frequencies,2026-12-29
+mm-wxgxh,,,,90700,,,,Popa,,,,,,,,3,mm-own-frequencies,2026-12-29
 mm-wxgxh,,,,91300,,,MM-02,Bago,town,17.34,96.48,,,,,3,mm-padamyarfm-com,2026-12-28
 mm-wxgxh,,,,91300,,,MM-02,Pyay,town,18.82,95.22,,,,,3,mm-padamyarfm-com,2026-12-28
 mm-wxgxh,,,,92200,,,MM-17,Taunggyi,town,20.79,97.04,,,,,3,mm-padamyarfm-com,2026-12-28

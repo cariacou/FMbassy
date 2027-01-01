@@ -73,18 +73,19 @@ def countries(con):
 
 
 def transmitters(con):
-    """Places, and what is on the air at each: x and y as differences, how many, then station and frequency of each."""
-    names, lands, number, places = [], [], {}, {}
-    for sid, name, cc in con.execute("SELECT id, COALESCE(name_latin, name), country FROM station"):
+    """Places, and what is on the air at each: x and y as differences, how many, then station and frequency of each. "has" is a digit a station: 1 a logo, 2 a website, 3 both."""
+    names, lands, has, number, places = [], [], [], {}, {}
+    for sid, name, cc, logo, web in con.execute("SELECT id, COALESCE(name_latin, name), country, COALESCE(logo, '') != '', COALESCE(website, '') != '' FROM station"):
         number[sid] = len(names)
         names.append(name)
         lands.append(cc)
+        has.append(str(logo + 2 * web))
     for sid, khz, lat, lon, kind in con.execute("SELECT station, freq_khz, lat, lon, site_kind FROM bearer WHERE until IS NULL AND lat IS NOT NULL AND freq_khz IS NOT NULL ORDER BY freq_khz, station"):
         places.setdefault((*at(lon, lat), kind == "town"), []).append((number[sid], khz))
     order = sorted(places)
     used = sorted({i for v in places.values() for i, _ in v})
     new = {i: k for k, i in enumerate(used)}
-    return {"names": [names[i] for i in used], "cc": "".join(lands[i] for i in used), "xy": steps([p[:2] for p in order]), "town": [k for k, p in enumerate(order) if p[2]], "n": [len(places[p]) for p in order],
+    return {"names": [names[i] for i in used], "cc": "".join(lands[i] for i in used), "has": "".join(has[i] for i in used), "xy": steps([p[:2] for p in order]), "town": [k for k, p in enumerate(order) if p[2]], "n": [len(places[p]) for p in order],
             "station": [new[i] for p in order for i, _ in places[p]], "khz": [k for p in order for _, k in places[p]]}
 
 

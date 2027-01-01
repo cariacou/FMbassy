@@ -1,5 +1,6 @@
 table,station,key,field,src,url,conf,seen
 facts,ua-16vwh,3,website,own-websites,https://vilneradio.com.ua/,3,2026-12-28
+facts,ua-1rqyn,2,website,own-websites,https://shlager.fm/,2,2026-12-31
 facts,ua-24ms6,3,website,own-websites,https://bestfm.ua/,3,2026-12-28
 facts,ua-2hrh8,3,website,own-websites,https://radio.nv.ua/,3,2026-12-28
 facts,ua-2jbvx,3,website,own-websites,https://timfm.online/,3,2026-12-28
@@ -22,6 +23,7 @@ facts,ua-hc3mf,3,website,own-websites,https://www.tvoeradio.com/,3,2026-12-28
 facts,ua-hyzvm,3,website,own-websites,https://radio1.com.ua/,3,2026-12-28
 facts,ua-je481,3,website,own-websites,https://www.podilske.com/,3,2026-12-28
 facts,ua-jjef2,3,website,own-websites,https://www.100fm.cv.ua/,3,2026-12-28
+facts,ua-jw63g,2,website,own-websites,https://www.classicradio.ua/,2,2026-12-31
 facts,ua-kx1hp,2,website,own-websites,https://rai.ua/,2,2026-12-28
 facts,ua-m0hb5,2,website,own-websites,https://teren.fm/,2,2026-12-28
 facts,ua-ma3b3,2,website,own-websites,https://sfera-tv.com.ua/sfera-fm,2,2026-12-28
@@ -38,6 +40,7 @@ facts,ua-x1x4j,3,website,own-websites,https://radiopyatnica.com.ua/,3,2026-12-28
 facts,ua-x3m43,2,website,own-websites,https://www.radioroks.ua/,2,2026-12-28
 facts,ua-xv3yj,3,website,own-websites,https://www.radiojazz.ua/,3,2026-12-28
 facts,ua-xztnh,2,website,own-websites,https://www.melodiafm.ua/,2,2026-12-28
+facts,ua-z3cds,2,website,own-websites,https://perec.fm,2,2026-12-31
 facts,ua-zbm5x,3,website,own-websites,https://radiomaria.org.ua/,3,2026-12-28
 fm,ua-je481,"103900 48.68,29.24 Ладижин 60E5",pi,ua-radiodnspodilskecom-radiodns,https://www.podilske.com/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,ua-z6c87,"88300 48.95,23.97 Мала Тур'я 6307",pi,world-fm-receivers,,2,2026-12-29

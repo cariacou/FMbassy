@@ -143,6 +143,7 @@ de-q36cy,D881,E0,,88200,,,DE-NI,Hann. Münden/Tannenkamp,tx,51.41,9.66,0.05,,,,3
 de-frnf5,D884,E0,,88200,,,DE-NI,Wolfsburg-Klieversberg,tx,52.41,10.77,0.1,,,,3,de-medienanstalten-pv,2026-12-28
 de-hbg70,DA78,E0,,88200,,,DE-NW,Lüdinghausen,tx,51.75,7.41,0.5,,,,3,de-medienanstalten-pv,2026-12-28
 de-h71ad,DB9D,E0,,88200,,,DE-NW,Siegen-Giersberg,tx,50.88,8.04,0.5,,,,3,de-medienanstalten-pv,2026-12-28
+de-yjq85,,,,88300,,,DE-RP,Ludwigshafen,,,,,,,,3,de-own-frequencies,2026-12-28
 de-xtgqx,1364,E0,,88300,,,,,,,,,,,,3,de-harmony-radiodns,2026-12-28
 de-8w471,14C2,E0,,88300,,,DE-SN,Freital,tx,51.00,13.66,0.2,,,,3,de-medienanstalten-pv,2026-12-28
 de-tag4g,1CA4,E0,,88300,,,DE-RP,,,,,,,,,3,de-medienanstalten-pv,2026-12-28
@@ -196,6 +197,7 @@ de-037er,DAA4,E0,,88600,,,DE-RP,Oestrich-Winkel Hallgarten,tx,50.04,8.02,0.5,,,,
 de-3d4n1,DAFA,E0,,88600,,,DE-TH,Erfurt-Hochheim,tx,50.96,11.02,0.5,,,,3,de-tlm-frequenzkarte,2026-12-29
 de-myb7y,DB0D,E0,,88600,,,,,,,,,,,,3,de-radioton-radiodns,2026-12-28
 de-rx5y2,,,,88700,,,DE-BY,Burgwindheim,tx,49.80,10.61,0.05,,,,3,de-blm-sendersuche,2026-12-29
+de-w2gmx,,,,88700,,,DE-MV,Wismar,,,,,,,,3,de-own-frequencies,2026-12-31
 de-4kvq8,1888,E0,,88700,,,DE-NI,Oldenburg-Wahnbek,tx,53.20,8.23,0.2,,,,3,de-medienanstalten-pv,2026-12-28
 de-s1089,1B2E,E0,,88700,,,DE-TH,Weimar-Ehringsdorf,tx,50.95,11.34,0.063,,,,3,de-medienanstalten-pv,2026-12-28
 de-230q9,D210,E0,,88700,,,DE-HH DE-NI DE-SH,Hamburg-Moorfleet,tx,53.52,10.10,3.2,,,,3,de-medienanstalten-pv,2026-12-28
@@ -329,6 +331,8 @@ de-w1fdd,D41E,E0,,89800,,,DE-BY,Dinkelsbühl,tx,49.07,10.33,0.1,,,,3,de-medienan
 de-grxfg,D71D,E0,,89800,,,DE-BY,Landsberg,,,,,,,,3,de-medienanstalten-pv,2026-12-28
 de-e0gqz,DE04,E0,,89800,,,DE-BW,Heidenheim a.d Brenz/Schloß Hellenstein,tx,48.68,10.15,0.01,,,,3,de-medienanstalten-pv,2026-12-28
 de-14c3a,,,,89900,,,DE-BY,Deggendorf,,,,,,,,3,de-blm-frequenzen,2026-12-29
+de-yjq85,,,,89900,,,DE-HE,Friedberg,,,,,,,,3,de-own-frequencies,2026-12-28
+de-rpcnn,,,,89900,,,DE-BY,Ursberg,,,,,,,,3,de-own-frequencies,2026-12-31
 de-r1xky,D301,E0,,89900,,,DE-BW,Giengen an der Brenz,tx,48.62,10.24,0.02,,,,3,de-medienanstalten-pv,2026-12-28
 de-h2yn0,D383,E0,,89900,,,DE-SH,Bungsberg/NDR-Mast,tx,54.22,10.72,50,,,,2,de-wikipedia-ukw,2026-12-29
 de-h2yn0,D383,E0,,89900,,,DE-MV DE-NI DE-SH,Kiel / Lübeck,,,,,,,,3,de-medienanstalten-pv,2026-12-28
@@ -520,6 +524,7 @@ de-9w3by,D3A9,E0,,91300,,,DE-NW,Niederkrüchten-Heyen,tx,51.22,6.20,0.2,,,,2,de-
 de-c8p83,D3B2,E0,,91300,,,DE-SL,Göttelborner Höhe,tx,49.34,7.02,100,,,,3,de-medienanstalten-pv,2026-12-28
 de-300bj,D3E1,E0,,91300,,,DE-SH,Kronshagen,tx,54.33,10.07,15,,,,3,de-medienanstalten-pv,2026-12-28
 de-42j5j,D411,E0,,91300,,,DE-BY,Ismaning,tx,48.25,11.75,25,,,,3,de-medienanstalten-pv,2026-12-28
+de-gb285,,,,91400,,,DE-NW,Bergheim,,,,,,,,3,de-own-frequencies,2026-12-31
 de-8w471,14C2,E0,,91400,,,DE-SN,Nossen,tx,51.07,13.30,0.2,,,,3,de-medienanstalten-pv,2026-12-28
 de-j53q9,D30C,E0,,91400,,,DE-BW,Pforzheim/Wartberg,tx,48.90,8.72,0.5,,,,3,de-dienewelle-radiodns,2026-12-28
 de-3meba,D311,E0,,91400,,,DE-BY,Büttelberg,tx,49.41,10.38,25,,,,3,de-medienanstalten-pv,2026-12-28
@@ -657,6 +662,7 @@ de-9w3by,D3A9,E0,,92500,,,DE-NW,Dülmen,tx,51.83,7.28,1.3,,,,2,de-station-pages,
 de-k3z26,D4F1,E0,,92500,,,DE-TH,Inselsberg,tx,50.85,10.47,100,,,,3,de-medienanstalten-pv,2026-12-28
 de-frnf5,D584,E0,,92500,,,DE-SH,Helgoland,tx,54.18,7.88,0.05,,,,3,de-medienanstalten-pv,2026-12-28
 de-1fctm,D79C,E0,,92500,,,DE-NW,Iserlohn/Seilerberg,tx,51.39,7.74,1,,,,3,de-medienanstalten-pv,2026-12-28
+de-zyd9h,,,,92600,,,DE-NW,Ahlen,,,,,,,,3,de-own-frequencies,2026-12-31
 de-r1xky,D301,E0,,92600,,,DE-BW,Ulm-Kuhberg,tx,48.38,9.95,10,,,,3,de-medienanstalten-pv,2026-12-28
 de-bnkk6,D318,E0,,92600,,,DE-BY,Pfaffenhofen an der Ilm/Wolfsberg,tx,48.54,11.43,0.5,,,,3,de-antenne-radiodns,2026-12-28
 de-jbqkt,D382,E0,,92600,,,DE-NI,Bad Pyrmont/Hamberg,tx,51.97,9.21,0.05,,,,3,de-medienanstalten-pv,2026-12-28
@@ -800,7 +806,9 @@ de-gf0a1,D75B,E0,,93600,,,DE-SH,Lübeck Berkenthin,tx,53.74,10.70,1,,,,3,de-mahs
 de-frnf5,D884,E0,,93600,,,DE-NI,Braunlage/Hütteberg,tx,51.73,10.62,0.02,,,,3,de-medienanstalten-pv,2026-12-28
 de-037er,DAA4,E0,,93600,,,DE-RP,Scharteberg,tx,50.22,6.75,8,,,,3,de-medienanstalten-pv,2026-12-28
 de-szkzc,DE19,E0,,93600,,,DE-BY,Erlangen,tx,49.59,11.00,0.1,,,,3,de-medienanstalten-pv,2026-12-28
+de-yd0wm,,,,93700,,,DE-NI,Bad Rothenfelde,,,,,,,,3,de-own-frequencies,2026-12-31
 de-705sp,,,,93700,,,DE-HH,Hamburg-Bergedorf,tx,53.50,10.19,0.025,,,,3,de-mahsh-frequenzkarte,2026-12-29
+de-1bakf,,,,93700,,,DE-NW,Paderborn,,,,,,,,3,de-own-frequencies,2026-12-31
 de-r1xky,D301,E0,,93700,,,DE-BW,Zwiefalten,tx,48.22,9.46,0.1,,,,3,de-medienanstalten-pv,2026-12-28
 de-kwaxv,D332,E0,,93700,,,DE-BY,Ludwigsstadt,tx,50.49,11.37,0.02,,,,3,de-blm-sendersuche,2026-12-29
 de-76nda,D362,E0,,93700,,,DE-HE,Kassel-Wilhelmshöhe,tx,51.31,9.43,0.5,,,,3,de-medienanstalten-pv,2026-12-28
@@ -816,6 +824,7 @@ de-7x6qn,D3D5,E0,,93700,,,DE-TH DE-SN,Nordhausen,tx,51.51,10.76,0.08,,,,3,de-med
 de-aajwr,D3D8,E0,,93700,,,DE-ST,Eisleben/Hergisdorf,tx,51.50,11.51,1,,,,3,de-medienanstalten-pv,2026-12-28
 de-42j5j,D411,E0,,93700,,,DE-BY,Wendelstein,tx,47.70,12.01,100,,,,3,de-medienanstalten-pv,2026-12-28
 de-3099f,D8C1,E0,,93700,,,DE-SN,Klingenthal/Aschberg,tx,50.39,12.50,0.2,,,,3,de-medienanstalten-pv,2026-12-28
+de-w2gmx,,,,93800,,,DE-MV,Röbel,,,,,,,,3,de-own-frequencies,2026-12-31
 de-8s1h9,D341,E0,,93800,,,,Bremen,,,,,,,,3,de-mahsh-frequenzkarte,2026-12-29
 de-ks3e7,D392,E0,,93800,,,DE-NW,Schmallenberg/Beerenberg,tx,51.15,8.25,0.1,,,,3,de-medienanstalten-pv,2026-12-28
 de-9nq9z,D3A2,E0,,93800,,,DE-RP,Saarburg/Geisberg,tx,49.63,6.61,5,,,,2,de-wikipedia-ukw,2026-12-29
@@ -897,6 +906,7 @@ de-02wxa,D313,E0,,94400,,,DE-BY,Brotjacklriegel,tx,48.82,13.22,100,,,,3,de-medie
 de-h2yn0,D383,E0,,94400,,,DE-NI,Steinkimmen,tx,53.04,8.46,100,,,,3,de-medienanstalten-pv,2026-12-28
 de-94gx8,D385,E0,,94400,,,DE-MV,Malchin/Hardtberg,tx,53.79,12.69,1,,,,3,de-medienanstalten-pv,2026-12-28
 de-8hk7h,D861,E0,,94400,,,DE-HE,Großer Feldberg/hr,tx,50.23,8.46,100,,,,3,de-medienanstalten-pv,2026-12-28
+de-yjq85,,,,94500,,,DE-NW,Köln,,,,,,,,3,de-own-frequencies,2026-12-28
 de-z383q,101C,E0,,94500,,,DE-BY,Nürnberg-Schweinau,tx,49.43,11.04,0.32,,,,3,de-medienanstalten-pv,2026-12-28
 de-60xbm,1437,E0,,94500,,,DE-BB,Cottbus-Madlow,tx,51.72,14.34,0.3,,,,3,de-medienanstalten-pv,2026-12-28
 de-230q9,D210,E0,,94500,,,DE-BB,Herzberg,tx,51.69,13.26,0.32,,,,2,de-deutschlandradio-ukw,2026-12-29
@@ -916,6 +926,7 @@ de-v6fhq,D3A3,E0,,94600,,,DE-BW,Wertheim/Schloßberg,tx,49.76,9.52,0.1,,,,3,de-m
 de-6538b,D4D1,E0,,94600,,,DE-ST,BRocken,tx,51.80,10.61,60,,,,3,de-medienanstalten-pv,2026-12-28
 de-037er,DAA4,E0,,94600,,,DE-RP,Bleialf,tx,50.24,6.34,0.1,,,,3,de-medienanstalten-pv,2026-12-28
 de-mkefs,DFBA,E0,,94600,,,DE-SL,Neunkirchen/Rosenstraße,tx,49.34,7.21,0.63,,,,3,de-medienanstalten-pv,2026-12-28
+de-zyd9h,,,,94700,,,DE-NW,Warendorf,,,,,,,,3,de-own-frequencies,2026-12-31
 de-wc7hc,13A2,E0,,94700,,,DE-RP,Trierweiler,tx,49.74,6.55,0.04,,,,3,de-medienanstalten-pv,2026-12-28
 de-yazz3,1702,E0,,94700,,,DE-BW,Freiburg-Lehen,tx,48.01,7.79,0.5,,,,3,de-medienanstalten-pv,2026-12-28
 de-230q9,D210,E0,,94700,,,DE-BY,Hohenpeißenberg,tx,47.80,11.02,0.05,,,,2,de-deutschlandradio-ukw,2026-12-29
@@ -967,6 +978,7 @@ de-grxfg,D71D,E0,,95000,,,DE-BY,Freising/Thalhausener Forst,tx,48.41,11.71,0.1,,
 de-7q4af,D811,E0,,95000,,,DE-BY,Hohe Linie,tx,49.04,12.17,25,,,,3,de-medienanstalten-pv,2026-12-28
 de-frnf5,D884,E0,,95000,,,DE-NI,,,,,,,,,3,de-medienanstalten-pv,2026-12-28
 de-3d4n1,DAFA,E0,,95000,,,DE-TH,,,,,,,,,3,de-medienanstalten-pv,2026-12-28
+de-r0kqs,,,,95100,,,DE-HE,Frankfurt am Main,,,,,,,,3,de-own-frequencies,2026-12-28
 de-jn44z,,,,95100,,,DE-BY,Marktredwitz,tx,50.02,12.04,0.1,,,,3,de-blm-sendersuche,2026-12-29
 de-r1xky,D301,E0,,95100,,,DE-BW,Aalen/Braunenberg,tx,48.86,10.14,50,,,,2,de-wikipedia-ukw,2026-12-29
 de-r1xky,D301,E0,,95100,,,DE-BW,Freudenberg-Rauenberg,tx,49.74,9.39,0.01,,,,2,de-wikipedia-ukw,2026-12-29
@@ -1029,6 +1041,7 @@ de-7x6qn,D3D5,E0,,95600,,,DE-SN,Leipzig/MDR,tx,51.32,12.39,0.5,,,,2,de-wikipedia
 de-7x6qn,D3D5,E0,,95600,,,DE-SN,Löbau,tx,51.08,14.67,2,,,,3,de-medienanstalten-pv,2026-12-28
 de-2stg0,D3D9,E0,,95600,,,DE-ST,Dequede,tx,52.83,11.69,1,,,,3,de-medienanstalten-pv,2026-12-28
 de-kxkn6,D711,E0,,95600,,,DE-BY,Pfaffenberg,tx,49.93,9.24,25,,,,3,de-medienanstalten-pv,2026-12-28
+de-zyd9h,,,,95700,,,DE-NW,Beckum,,,,,,,,3,de-own-frequencies,2026-12-31
 de-4h9x8,,,,95700,,,DE-BY,Haßfurt,,,,,,,,3,de-blm-sendersuche,2026-12-29
 de-xtgqx,1364,E0,,95700,,,DE-HE,Fulda-Künzell/Dicker Turm,tx,50.53,9.73,0.3,,,,3,de-harmony-radiodns,2026-12-28
 de-cs50c,171C,E0,,95700,,,DE-BY,Bad Kötzting,tx,49.18,12.89,0.003,,,,3,de-medienanstalten-pv,2026-12-28
@@ -1068,6 +1081,7 @@ de-037er,DAA4,E0,,95900,,,DE-RP,Weinbiet,tx,49.38,8.12,25,,,,3,de-medienanstalte
 de-srwc7,,,,96000,,,DE-BB,Großräschen,tx,51.58,13.99,1.3,,,,3,de-mabb-frequenzliste,2026-12-29
 de-x8e0c,,,,96000,,,,Hamburg,,,,,,,,3,de-mahsh-frequenzkarte,2026-12-29
 de-bjzz0,,,,96000,,,DE-HH,Hamburg/Heinrich-Hertz-Turm,tx,53.56,9.98,0.05,,,,3,de-mahsh-frequenzkarte,2026-12-29
+de-yjq85,,,,96000,,,DE-RP,Mainz,,,,,,,,3,de-own-frequencies,2026-12-28
 de-230q9,D210,E0,,96000,,,DE-BW,Stuttgart-Münster,tx,48.82,9.22,0.5,,,,2,de-deutschlandradio-ukw,2026-12-29
 de-6b4w4,D220,E0,,96000,,,DE-HE,Fritzlar,tx,51.14,9.29,0.1,,,,2,de-deutschlandradio-ukw,2026-12-29
 de-axs81,D312,E0,,96000,,,DE-BY,Ochsenkopf,tx,50.03,11.81,100,,,,3,de-medienanstalten-pv,2026-12-28
@@ -1199,6 +1213,7 @@ de-37wjk,D3F8,E0,,97000,,,DE-TH,,,,,,,,,3,de-medienanstalten-pv,2026-12-28
 de-7f3yp,D804,E0,,97000,,,DE-BW,Ettlingen/Wattkopf,tx,48.94,8.43,20,,,,3,de-medienanstalten-pv,2026-12-28
 de-3d4n1,DAFA,E0,,97000,,,DE-TH,,,,,,,,,3,de-medienanstalten-pv,2026-12-28
 de-yhbyg,,,,97100,,,DE-BY,Donauwörth,tx,48.70,10.71,0.1,,,,3,de-blm-sendersuche,2026-12-29
+de-yjq85,,,,97100,,,DE-HE,Frankfurt am Main,,,,,,,,3,de-own-frequencies,2026-12-28
 de-kbb2r,14AB,E0,,97100,,,DE-RP,Bodenheim,tx,49.92,8.34,0.1,,,,3,de-medienanstalten-pv,2026-12-28
 de-1gqax,171E,E0,,97100,,,DE-BY,Nürnberg-Schweinau,tx,49.43,11.04,0.32,,,,3,de-medienanstalten-pv,2026-12-28
 de-4kvq8,1888,E0,,97100,,,DE-NI,Leer,tx,53.26,7.44,0.32,,,,3,de-medienanstalten-pv,2026-12-28
@@ -1214,6 +1229,7 @@ de-ex4vt,D3AA,E0,,97100,,,DE-RP,Kirchheimbolanden,tx,49.65,8.04,0.2,,,,2,de-stat
 de-r0wy8,D3DA,E0,,97100,,,DE-ST,Köthen,tx,51.76,11.97,1,,,,3,de-medienanstalten-pv,2026-12-28
 de-cqhz4,D764,E0,,97100,,,DE-HE,Limburg/Schafsberg,tx,50.39,8.05,0.2,,,,3,de-medienanstalten-pv,2026-12-28
 de-hqg4q,,,,97200,,,DE-BE,Berlin-Schöneberg,tx,52.50,13.36,0.16,,,,3,de-mabb-frequenzliste,2026-12-29
+de-yjq85,,,,97200,,,DE-HB,Bremen,,,,,,,,3,de-own-frequencies,2026-12-28
 de-h3frd,,,,97200,,,DE-BY,Grafenau,tx,48.84,13.40,0.1,,,,3,de-blm-sendersuche,2026-12-29
 de-h3frd,,,,97200,,,DE-BY,Viechtach/Kronberg-Hütte,tx,49.11,12.91,0.012,,,,3,de-blm-sendersuche,2026-12-29
 de-6evqg,1014,E0,,97200,,,DE-BW,,,,,,,,,3,de-medienanstalten-pv,2026-12-28
@@ -1265,6 +1281,7 @@ de-v6fhq,D3A3,E0,,97500,,,DE-RP DE-BW,Bornberg,tx,49.56,7.54,25,,,,3,de-medienan
 de-v6fhq,D3A3,E0,,97500,,,DE-BW,Murgtal,tx,48.69,8.39,0.05,,,,2,de-wikipedia-ukw,2026-12-29
 de-012ja,D3CE,E0,,97500,,,DE-SN,Chemnitz-Reichenhain,tx,50.80,12.97,3,,,,3,de-medienanstalten-pv,2026-12-28
 de-7x6qn,D3D5,E0,,97500,,,DE-TH,Suhl/Erleshügel,tx,50.61,10.74,5,,,,3,de-medienanstalten-pv,2026-12-28
+de-wshat,,,,97600,,,DE-NW,Bielefeld,,,,,,,,3,de-own-frequencies,2026-12-31
 de-jy99s,,,,97600,,,,Garding,,,,,,,,3,de-mahsh-frequenzkarte,2026-12-29
 de-v7179,1309,E0,,97600,,,DE-BW,Schorndorf-Haubersbronn,tx,48.83,9.54,0.3,,,,3,de-medienanstalten-pv,2026-12-28
 de-xtgqx,1364,E0,,97600,,,DE-HE,Frankfurt/Europaturm,tx,50.14,8.65,0.1,,,,3,de-harmony-radiodns,2026-12-28
@@ -1353,6 +1370,7 @@ de-8rtam,D7C1,E0,,98200,,,DE-SN,Löbau/Schafberg,tx,51.09,14.70,5,,,,3,de-medien
 de-frnf5,D884,E0,,98200,,,DE-NI,Stadthagen/Bückeberge,tx,52.26,9.20,1,,,,3,de-medienanstalten-pv,2026-12-28
 de-d9360,DC1B,E0,,98200,,,DE-BY,,,,,,,,,3,de-medienanstalten-pv,2026-12-28
 de-h3frd,,,,98300,,,DE-BY,Passau-Haidenhof,tx,48.57,13.43,0.2,,,,3,de-blm-sendersuche,2026-12-29
+de-w2gmx,,,,98300,,,DE-MV,Waren (Müritz),,,,,,,,3,de-own-frequencies,2026-12-31
 de-02wxa,D313,E0,,98300,,,DE-BY,Augsburg/Hotelturm,tx,48.36,10.89,0.1,,,,2,de-wikipedia-ukw,2026-12-29
 de-02wxa,D313,E0,,98300,,,DE-BY,Bad Reichenhall/Kirchholz-Steilhofweg,tx,47.73,12.89,0.3,,,,3,de-medienanstalten-pv,2026-12-28
 de-jbqkt,D382,E0,,98300,,,DE-SH,Kronshagen,tx,54.33,10.07,15,,,,3,de-medienanstalten-pv,2026-12-28
@@ -1494,6 +1512,7 @@ de-grxfg,D71D,E0,,99400,,,DE-BY,Moosinning,tx,48.28,11.85,0.5,,,,3,de-medienanst
 de-fjn5k,D731,E0,,99400,,,DE-BB,Prenzlau,tx,53.33,13.89,0.5,,,,3,de-medienanstalten-pv,2026-12-28
 de-frnf5,D884,E0,,99400,,,DE-NI,Bad Bentheim,tx,52.29,7.15,0.05,,,,3,de-medienanstalten-pv,2026-12-28
 de-d84h0,D91A,E0,,99400,,,DE-BY,Miltenberg-Wenschdorf,tx,49.68,9.27,0.05,,,,3,de-medienanstalten-pv,2026-12-28
+de-v6fhq,,,,99500,,,,Nagoldtal,,,,,,,,3,de-own-frequencies,2026-12-31
 de-vh8yg,16C1,E0,,99500,,,DE-SN,Borna,tx,51.12,12.49,0.1,,,,3,de-medienanstalten-pv,2026-12-28
 de-4kvq8,1888,E0,,99500,,,DE-NI,Aurich,tx,53.46,7.51,1,,,,3,de-medienanstalten-pv,2026-12-28
 de-s1089,1B2E,E0,,99500,,,DE-TH,Apolda,tx,51.03,11.50,0.2,,,,3,de-medienanstalten-pv,2026-12-28
@@ -1651,6 +1670,7 @@ de-42j5j,D411,E0,,100700,,,DE-BY,,,,,,,,,3,de-medienanstalten-pv,2026-12-28
 de-6qabp,DB04,E0,,100700,,,DE-BW,Weinheim/Hirschkopf,tx,49.56,8.68,0.1,,,,3,de-medienanstalten-pv,2026-12-28
 de-jb2vv,DC04,E0,,100700,,,DE-BW,Vogtsburg/Totenkopf,tx,48.08,7.67,1,,,,3,de-medienanstalten-pv,2026-12-28
 de-113m1,,,,100800,,,DE-SH,Neumünster,tx,54.08,9.97,0.5,,,,3,de-mahsh-frequenzkarte,2026-12-29
+de-w2gmx,,,,100800,,,DE-MV,Rostock,,,,,,,,3,de-own-frequencies,2026-12-31
 de-yw56q,141B,E0,,100800,,,DE-BY,Miltenberg/Fährweg,tx,49.70,9.24,0.05,,,,3,de-medienanstalten-pv,2026-12-28
 de-230q9,D210,E0,,100800,,,DE-RP,Mayen,tx,50.34,7.21,0.2,,,,2,de-deutschlandradio-ukw,2026-12-29
 de-6b4w4,D220,E0,,100800,,,DE-BW,Heidenheim a.d Brenz/Schmittenberg,tx,48.68,10.16,0.1,,,,2,de-deutschlandradio-ukw,2026-12-29
@@ -1787,6 +1807,7 @@ de-emqj4,D395,E0,,101900,,,DE-NW,Aachen/Stolberg,tx,50.78,6.24,20,,,,3,de-medien
 de-9w3by,D3A9,E0,,101900,,,DE-NW,Bottrop,tx,51.53,6.95,2,,,,2,de-station-pages,2026-12-29
 de-9w3by,D3A9,E0,,101900,,,DE-RP,Idar-Oberstein Hillschied,tx,49.68,7.33,1,,,,2,de-station-pages,2026-12-29
 de-b41hp,D3C2,E0,,101900,,,DE-TH,Jena-Oßmaritz,tx,50.88,11.57,1,,,,3,de-medienanstalten-pv,2026-12-28
+de-yjq85,,,,102000,,,DE-HE,Darmstadt,,,,,,,,3,de-own-frequencies,2026-12-28
 de-med14,,,,102000,,,DE-HH,Hamburg-Bergedorf,tx,53.50,10.19,0.1,,,,3,de-mahsh-frequenzkarte,2026-12-29
 de-xtgqx,1364,E0,,102000,,,DE-HE,Gießen/Liebigstr.,tx,50.58,8.67,0.5,,,,3,de-harmony-radiodns,2026-12-28
 de-230q9,D210,E0,,102000,,,DE-NI,Lingen-Damaschke,tx,52.53,7.35,25,,,,2,de-wikipedia-ukw,2026-12-29
@@ -2074,6 +2095,7 @@ de-300bj,D3E1,E0,,104500,,,DE-SH,Mölln Fuhlenhagen,tx,53.57,10.54,20,,,,3,de-me
 de-7q4af,D811,E0,,104500,,,DE-BY,Dillberg,tx,49.32,11.38,2,,,,3,de-medienanstalten-pv,2026-12-28
 de-4h9x8,,,,104600,,,DE-BY,Hammelburg,,,,,,,,3,de-blm-sendersuche,2026-12-29
 de-at7jq,,,,104600,,,DE-BY,Herzogstand/Fahrenbergkopf,tx,47.61,11.32,0.1,,,,3,de-blm-sendersuche,2026-12-29
+de-ex4vt,,,,104600,,,DE-RP,Landau,,,,,,,,3,de-own-frequencies,2026-12-31
 de-1cpp7,1082,E0,,104600,,,DE-NI,Braunschweig-Broitzem,tx,52.23,10.47,0.5,,,,3,de-medienanstalten-pv,2026-12-28
 de-xtgqx,1364,E0,,104600,,,DE-HE,Michelstadt,tx,49.70,9.02,0.1,,,,3,de-harmony-radiodns,2026-12-28
 de-230q9,D210,E0,,104600,,,DE-RP DE-SL,Saarburg/Geisberg,tx,49.63,6.61,20,,,,3,de-medienanstalten-pv,2026-12-28
@@ -2099,6 +2121,7 @@ de-37wjk,D3F8,E0,,104700,,,DE-TH,Kulpenberg,tx,51.41,11.08,3,,,,3,de-tlm-frequen
 de-w1fdd,D41E,E0,,104700,,,DE-BY,Rothenburg ob der Tauber,tx,49.35,10.17,0.05,,,,3,de-medienanstalten-pv,2026-12-28
 de-myb7y,D70D,E0,,104700,,,DE-BY,Wertheim Kreuzwertheim,tx,49.77,9.53,0.1,,,,3,de-radioton-radiodns,2026-12-28
 de-myb7y,DC0D,E0,,104700,,,,,,,,,,,,3,de-radioton-radiodns,2026-12-28
+de-1bakf,,,,104800,,,DE-NW,Büren,,,,,,,,3,de-own-frequencies,2026-12-31
 de-zmsfr,,,,104800,,,DE-BY,Neusorg,tx,49.89,11.95,0.05,,,,3,de-blm-sendersuche,2026-12-29
 de-wc89b,,,,104800,,,DE-SH,Westerland,tx,54.91,8.31,5,,,,3,de-mahsh-frequenzkarte,2026-12-29
 de-8w471,14C2,E0,,104800,,,DE-SN,Annaberg-Buchholz,tx,50.57,13.00,0.5,,,,3,de-medienanstalten-pv,2026-12-28
@@ -2141,6 +2164,7 @@ de-9w3by,D3A9,E0,,105100,,,DE-BW,Heubach,tx,48.79,9.95,0.32,,,,3,de-medienanstal
 de-9w3by,D3A9,E0,,105100,,,DE-NW,Rheinberg,tx,51.53,6.58,1,,,,2,de-station-pages,2026-12-29
 de-7x6qn,D3D5,E0,,105100,,,DE-TH,Schleiz,tx,50.56,11.80,0.2,,,,3,de-medienanstalten-pv,2026-12-28
 de-j15vp,D468,E0,,105100,,,DE-HE,Hoher Meißner,tx,51.21,9.85,100,,,,3,de-ffh-radiodns,2026-12-28
+de-rpcnn,,,,105200,,,DE-BY,Balderschwang,,,,,,,,3,de-own-frequencies,2026-12-31
 de-jy99s,,,,105200,,,,Heide,,,,,,,,3,de-mahsh-frequenzkarte,2026-12-29
 de-230q9,D210,E0,,105200,,,DE-BB,Casekow,tx,53.23,14.21,6.3,,,,3,de-mabb-frequenzliste,2026-12-29
 de-94gx8,D385,E0,,105200,,,DE-NI,Rinteln,tx,52.17,9.13,0.1,,,,3,de-medienanstalten-pv,2026-12-28
@@ -2159,6 +2183,7 @@ de-6b4w4,D220,E0,,105300,,,DE-RP,Saarburg/Rauschhof,tx,49.61,6.55,0.1,,,,2,de-de
 de-8w6vv,D315,E0,,105300,,,DE-BY,Kreuzberg,tx,50.37,9.98,100,,,,3,de-medienanstalten-pv,2026-12-28
 de-bnkk6,D318,E0,,105300,,,DE-BY,Högl,tx,47.81,12.90,1,,,,3,de-antenne-radiodns,2026-12-28
 de-frnf5,D384,E0,,105300,,,DE-MV,Schwerin,tx,53.59,11.46,100,,,,3,de-medienanstalten-pv,2026-12-28
+de-w2gmx,,,,105400,,,DE-MV,Heringsdorf,,,,,,,,3,de-own-frequencies,2026-12-31
 de-at7jq,,,,105400,,,DE-BY,Oberammergau/Laber,tx,47.59,11.10,0.1,,,,3,de-blm-sendersuche,2026-12-29
 de-xtgqx,1364,E0,,105400,,,DE-HE,Bad Camberg,tx,50.30,8.24,0.2,,,,3,de-harmony-radiodns,2026-12-28
 de-p99cf,140A,E0,,105400,,,DE-BW,Waldshut-Tiengen/Telekom,tx,47.63,8.26,0.1,,,,3,de-medienanstalten-pv,2026-12-28
@@ -2199,6 +2224,7 @@ de-9w3by,D3A9,E0,,105700,,,DE-NW,Düsseldorf Nord,tx,51.27,6.78,0.2,,,,2,de-stat
 de-aajwr,D3D8,E0,,105700,,,DE-ST,Magdeburg/Frohser Berg,tx,52.04,11.67,15,,,,3,de-medienanstalten-pv,2026-12-28
 de-ghfdm,D46A,E0,,105700,,,DE-HE,Fulda-Künzell/Dicker Turm,tx,50.53,9.73,0.3,,,,3,de-medienanstalten-pv,2026-12-28
 de-5ahp2,D563,E0,,105700,,,DE-HE,Rotenburg an der Fulda,tx,50.97,9.75,0.32,,,,3,de-medienanstalten-pv,2026-12-28
+de-w2gmx,,,,105800,,,DE-MV,Grevesmühlen,,,,,,,,3,de-own-frequencies,2026-12-31
 de-v2633,,,,105800,,,DE-HE,Kassel/Tannenwäldchen,tx,51.32,9.47,0.5,,,,3,de-hessen-nkl,2026-12-29
 de-yax9e,1451,E0,,105800,,,DE-SH,Ahrensburg,tx,53.64,10.26,0.5,,,,3,de-mahsh-frequenzkarte,2026-12-29
 de-t53bj,1A17,E0,,105800,,,DE-BY,Ansbach/Telekom,tx,49.29,10.57,0.1,,,,3,de-medienanstalten-pv,2026-12-28
@@ -2425,6 +2451,7 @@ de-h5077,D38A,E0,,107600,,,DE-HB DE-NI,Bremen-Walle,tx,53.10,8.79,0.2,,,,3,de-me
 de-9w3by,D3A9,E0,,107600,,,DE-RP,Bornberg,tx,49.56,7.54,25,,,,2,de-station-pages,2026-12-29
 de-37wjk,D3F8,E0,,107600,,,DE-TH,Remda,tx,50.77,11.18,60,,,,3,de-tlm-frequenzkarte,2026-12-29
 de-5exqs,D499,E0,,107600,,,DE-NW,Wesel-Büderich,tx,51.65,6.58,0.2,,,,3,de-medienanstalten-pv,2026-12-28
+de-w2gmx,,,,107700,,,DE-MV,Güstrow,,,,,,,,3,de-own-frequencies,2026-12-31
 de-wc89b,,,,107700,,,DE-HH,Hamburg-Bergedorf,tx,53.50,10.19,0.1,,,,3,de-mahsh-frequenzkarte,2026-12-29
 de-0x0jh,130A,E0,,107700,,,DE-BW,Stuttgart-Frauenkopf,tx,48.76,9.21,4,,,,3,de-medienanstalten-pv,2026-12-28
 de-8w471,14C2,E0,,107700,,,DE-SN,Fichtelberg,tx,50.43,12.95,2,,,,3,de-medienanstalten-pv,2026-12-28
@@ -2438,6 +2465,7 @@ de-wpb4j,D391,E0,,107700,,,DE-NW,Bad Oeynhausen/Wittekindsberg,tx,52.24,8.90,0.1
 de-9w3by,D3A9,E0,,107700,,,DE-RP,Betzdorf/Weißenstein,tx,50.80,7.92,0.5,,,,2,de-station-pages,2026-12-29
 de-j15vp,D468,E0,,107700,,,DE-HE,Hohes Lohr,tx,51.02,9.02,20,,,,3,de-ffh-radiodns,2026-12-28
 de-2xwvc,DC99,E0,,107700,,,DE-NW,Hagen-Eilpe,tx,51.34,7.47,0.2,,,,3,de-medienanstalten-pv,2026-12-28
+de-yjq85,,,,107800,,,DE-RP,Koblenz,,,,,,,,3,de-own-frequencies,2026-12-28
 de-hc4fm,1023,E0,,107800,,,DE-BY,Schwabach,tx,49.28,10.99,0.32,,,,3,de-blm-frequenzen,2026-12-29
 de-6b4w4,D220,E0,,107800,,,DE-SH,Neumünster,tx,54.08,9.97,0.5,,,,3,de-mahsh-frequenzkarte,2026-12-29
 de-8w6vv,D315,E0,,107800,,,DE-BY,Pfronten/Tannheim,tx,47.55,10.57,0.05,,,,3,de-medienanstalten-pv,2026-12-28

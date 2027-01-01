@@ -188,12 +188,12 @@ class WebMapTest(unittest.TestCase):
         import sqlite3
         import webmap
         con = sqlite3.connect(":memory:")
-        con.executescript("""CREATE TABLE station(id TEXT, name TEXT, name_latin TEXT, country TEXT);
+        con.executescript("""CREATE TABLE station(id TEXT, name TEXT, name_latin TEXT, country TEXT, logo TEXT, website TEXT);
             CREATE TABLE bearer(station TEXT, freq_khz INT, lat REAL, lon REAL, site_kind TEXT, until TEXT);
-            INSERT INTO station VALUES('a','Alpha',NULL,'FR'),('b','Бета','Beta','RU'),('c','Gone',NULL,'DE');
+            INSERT INTO station VALUES('a','Alpha',NULL,'FR','1f','https://a.example'),('b','Бета','Beta','RU',NULL,'https://b.example'),('c','Gone',NULL,'DE',NULL,NULL);
             INSERT INTO bearer VALUES('b',101000,55.7,37.6,'town',NULL),('a',88000,48.8,2.3,'tx',NULL),('b',90000,48.8,2.3,'tx',NULL),('c',99000,50,8,'tx','2020'),('a',91000,NULL,NULL,NULL,NULL);""")
         t = webmap.transmitters(con)
-        self.assertEqual([t["names"], t["cc"], t["n"], t["town"], t["station"], t["khz"]], [["Alpha", "Beta"], "FRRU", [2, 1], [1], [0, 1, 1], [88000, 90000, 101000]])
+        self.assertEqual([t["names"], t["cc"], t["has"], t["n"], t["town"], t["station"], t["khz"]], [["Alpha", "Beta"], "FRRU", "32", [2, 1], [1], [0, 1, 1], [88000, 90000, 101000]])
         self.assertEqual((t["xy"][0], t["xy"][1]), webmap.at(2.3, 48.8))
         self.assertEqual((t["xy"][0] + t["xy"][2], t["xy"][1] + t["xy"][3]), webmap.at(37.6, 55.7))
 

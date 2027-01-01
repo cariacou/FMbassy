@@ -1,0 +1,202 @@
+# Digital services as car radios received them: service id, ensemble id and block from the air, the name from our own row or the page named in the line. Read by heard_dab.py.
+# station|country|name|parent (a name here or an id)|website|owner|confidence|page that has the name (empty: only the label says it)|kind
+# service|country|confidence|service id|ensemble ids|station (a name here or an id)|label as received|second source|its page
+# ensemble|country|source|ensemble id|label|block|area
+# confirm|country|service id|ensemble id (empty: the row has none)|station: a row of another source with confidence 1 that the air confirms
+# name|country|station|short form|second source|kind (empty: short)
+# Confidence 2: the second source names the service, or has the same code for the station; 1: only the air says it.
+# Received without a name we can prove, so not here: Denmark 910A 9153 9155 9197 9198 9199. Julekanalen (90A1) is on the air from September to New Year only.
+
+ensemble|dk|dk-worlddab|9001|DK DAB1|12C|Denmark
+ensemble|dk|dk-worlddab|9002|DAB2 N|13B|North Jutland
+ensemble|dk|dk-worlddab|9003|DAB2 S|8B|South Jutland
+ensemble|dk|dk-worlddab|9004|DAB2 OE|11C|
+ensemble|dk|dk-worlddab|9109|Oestjyll|8A|Aarhus
+ensemble|dk|dab-car-radios|9110||5D|
+ensemble|dk|dk-worlddab|9119|Fyn lokal DAB+|12A|Fyn
+ensemble|dk|dab-car-radios|9123||8D|
+
+station|dk|DR P2||https://www.dr.dk/lyd/p2||2|worlddab
+station|dk|DR P5||https://www.dr.dk/lyd/p5||2|worlddab|network
+station|dk|DR P5 København|DR P5|https://www.dr.dk/lyd/p5kbh||2|worlddab
+station|dk|DR P5 Nordjylland|DR P5|https://www.dr.dk/lyd/p5nord||2|worlddab
+station|dk|DR P5 Midt & Vest|DR P5|https://www.dr.dk/lyd/p5vest||2|worlddab
+station|dk|DR P5 Østjylland|DR P5|https://www.dr.dk/lyd/p5aarhus||2|worlddab
+station|dk|DR P5 Trekanten|DR P5|https://www.dr.dk/lyd/p5trekanten||2|worlddab
+station|dk|DR P5 Syd|DR P5|https://www.dr.dk/lyd/p5syd||2|worlddab
+station|dk|DR P5 Esbjerg|DR P5|https://www.dr.dk/lyd/p5esbjerg||2|worlddab
+station|dk|DR P5 Fyn|DR P5|https://www.dr.dk/lyd/p5fyn||2|worlddab
+station|dk|DR P5 Sjælland|DR P5|https://www.dr.dk/lyd/p5sjaelland||2|worlddab
+station|dk|DR P5 Bornholm|DR P5|https://www.dr.dk/lyd/p5bornholm||2|worlddab
+station|dk|DR P6 Beat||https://www.dr.dk/lyd/p6beat||2|worlddab
+station|dk|DR P8 Jazz||https://www.dr.dk/lyd/p8jazz||2|worlddab
+station|dk|BBC World Service||https://www.bbc.co.uk/worldserviceradio||2|worlddab
+station|dk|Pop FM 80'er|||Bauer Media|2|https://bauermedia.dk/annoncering/landsdaekkende-spots-kampagner/
+station|dk|Pop FM 90'er|||Bauer Media|2|https://bauermedia.dk/annoncering/landsdaekkende-spots-kampagner/
+station|dk|Mix 7|||Bauer Media|2|https://bauermedia.dk/annoncering/landsdaekkende-spots-kampagner/
+station|dk|Flow|||Bauer Media|2|https://bauermedia.dk/annoncering/landsdaekkende-spots-kampagner/
+station|dk|r8Dio||https://r8dio.dk/||2|https://r8dio.dk/
+station|dk|PodRadio||https://podradio.dk/||2|https://podradio.dk/
+station|dk|Skala FM||https://skala.fm/|JFM|2|https://skala.fm/
+station|dk|Skala FM Østjylland|Skala FM|||2|https://skala.fm/
+station|dk|Skala Horsens|Skala FM|||1|
+station|dk|Skala Vejle|Skala FM|||1|
+station|dk|Skala Kolding|Skala FM|||1|
+station|dk|VLR||https://vlr.dk/|JFM|2|https://vlr.dk/
+station|dk|VLR Horsens|VLR|||1|
+station|dk|VLR Vejle|VLR|||1|
+station|dk|VLR Kolding|VLR|||1|
+station|dk|Classic Pop||https://classicpop.dk/|JFM|2|https://classicpop.dk/om-classic-pop/
+station|dk|Classic Pop Horsens|Classic Pop|||2|https://classicpop.dk/
+station|dk|Classic Pop Vejle|Classic Pop|||2|https://classicpop.dk/
+station|dk|Classic Pop Kolding|Classic Pop|||2|https://classicpop.dk/
+station|dk|Classic Pop Aarhus|Classic Pop|||1|
+station|dk|Classic Pop Sydfyn|Classic Pop|||1|
+station|dk|Classic Rock||https://classicrock.dk/|JFM|2|https://classicrock.dk/
+station|dk|Guld Country||||1|
+station|dk|Radio Globus||https://radioglobus.dk/||2|https://radioglobus.dk/om-globus/
+station|dk|Radio Viva||https://radioviva.dk/||2|https://radioviva.dk/lyt-til-viva/
+station|dk|Radio Solo Silkeborg|dk-0f5r0|||2|https://radiosolo.dk/
+station|dk|Radio Øst FM||https://oestfm.dk/||2|https://oestfm.dk/om-radio-oest-fm/
+station|dk|Radio Alfa Silkeborg|dk-n5761|||2|https://www.radioalfa.dk/frekvenser/
+station|dk|Radio Alfa Aarhus|dk-n5761|||1|
+station|dk|Alfa Gold||https://www.radioalfa.dk/alfa-gold/||2|https://www.radioalfa.dk/frekvenser/
+station|dk|Always Elvis Radio||https://www.memphismansion.dk/elvis-museum/elvis-radio/||2|https://www.radioalfa.dk/frekvenser/
+station|dk|Radio Diablo||https://radiodiablo.dk/||2|https://radiodiablo.dk/
+
+service|dk|2|9001|9002 9003 9004|dk-sh6wd|DR P1|dk-worlddab|
+service|dk|2|9002|9002 9003 9004|DR P2|DR P2|dk-worlddab|
+service|dk|2|9003|9002 9003 9004|dk-3carr|DR P3|dk-worlddab|
+service|dk|2|9005|9002 9003 9004|DR P5 København|DR P5 København|dk-worlddab|
+service|dk|2|9006|9002 9003 9004|DR P6 Beat|DR P6 Beat|dk-worlddab|
+service|dk|2|9008|9002 9003 9004|DR P8 Jazz|DR P8 Jazz|dk-worlddab|
+service|dk|2|9204|9002 9003 9004|dk-0z3hd|RADIO4|own-websites|https://radio4.dk/saadan-lytter-du
+service|dk|2|9302|9002|dk-sk2qq|DR P4 Nordjyll.|dk-worlddab|
+service|dk|2|9305|9002|DR P5 Nordjylland|DR P5 NordJyll.|dk-worlddab|
+service|dk|2|9312|9002 9003|dk-zw5wq|DR P4 Midt&Vest|dk-worlddab|
+service|dk|2|9315|9002 9003|DR P5 Midt & Vest|DR P5 Midt Vest|dk-worlddab|
+service|dk|2|9322|9002 9003|dk-51kjh|DR P4 Østjylland|dk-worlddab|
+service|dk|2|9325|9002 9003|DR P5 Østjylland|DR P5 ØstJylland|dk-worlddab|
+service|dk|2|9332|9002 9003|dk-pctrb|DR P4 Trekanten|dk-worlddab|
+service|dk|2|9335|9002 9003|DR P5 Trekanten|DR P5 Trekanten|dk-worlddab|
+service|dk|2|9342|9003 9004|dk-jsp8b|DR P4 Syd|dk-worlddab|
+service|dk|2|9345|9003 9004|DR P5 Syd|DR P5 Syd|dk-worlddab|
+service|dk|2|9352|9003|dk-13psc|DR P4 Esbjerg|dk-worlddab|
+service|dk|2|9355|9003|DR P5 Esbjerg|DR P5 Esbjerg|dk-worlddab|
+service|dk|2|9362|9004|dk-dxn2x|DR P4 Fyn|dk-worlddab|
+service|dk|2|9365|9004|DR P5 Fyn|DR P5 Fyn|dk-worlddab|
+service|dk|2|9372|9004|dk-xmft9|DR P4 Sjælland|dk-worlddab|
+service|dk|2|9375|9004|DR P5 Sjælland|DR P5 Sjælland|dk-worlddab|
+service|dk|2|9382|9004|dk-gjk0q|DR P4 København|dk-worlddab|
+service|dk|2|9392|9004|dk-bp8wp|DR P4 Bornholm|dk-worlddab|
+service|dk|2|9395|9004|DR P5 Bornholm|DR P5 Bornholm|dk-worlddab|
+
+service|dk|2|9091|9001|BBC World Service|BBC WorldService|dk-worlddab|
+service|dk|1|9092|9001|r8Dio|r8Dio||
+service|dk|2|9094|9001|dk-np0s1|*The Voice|dk-worlddab|
+service|dk|2|9095|9001|dk-wgnna|*myROCK|dk-worlddab|
+service|dk|2|9096|9001|dk-8ttfy|*NOVA|dk-worlddab|
+service|dk|2|9097|9001|dk-31mn0|*Pop FM|dk-worlddab|
+service|dk|2|9098|9001|dk-wd0df|*Radio Soft|dk-worlddab|
+service|dk|2|9099|9001|dk-bs14a|*Radio 100|dk-worlddab|
+service|dk|2|909B|9001|Mix 7|*mix 7|dk-worlddab|
+service|dk|2|909D|9001|Pop FM 80'er|*PopFM 80'er|dk-worlddab|
+service|dk|1|909E|9001|Pop FM 90'er|*PopFM 90'er||
+service|dk|2|909F|9001|Flow|*Flow|dk-worlddab|https://www.worlddab.org/newsroom/17811/flow-is-denmark-s-new-musical-alternative-on-dab+
+service|dk|1|90A0|9001|PodRadio|_PodRadio||
+service|dk|2|92F1|9001|Skala FM|Skala.fm|dk-worlddab|
+service|dk|2|9D10|9001|Classic Pop|Classic Pop|own-websites|https://classicpop.dk/om-classic-pop/
+service|dk|2|9E7F|9001|Classic Rock|Classic Rock|dk-worlddab|
+
+service|dk|2|92F1|9123|Skala FM|Skala Trekanten|own-websites|https://skala.fm/
+service|dk|1|9173|9123|Skala Horsens|Skala Horsens||
+service|dk|1|9174|9123|Skala Vejle|Skala Vejle||
+service|dk|1|9175|9123|Skala Kolding|Skala Kolding||
+service|dk|2|9D10|9123|Classic Pop|CLASSIC POP TREK|own-websites|https://classicpop.dk/om-classic-pop/
+service|dk|2|9176|9123|Classic Pop Horsens|CLASSIC POP HORS|own-websites|https://classicpop.dk/
+service|dk|2|9177|9123|Classic Pop Vejle|CLASSIC POP VEJL|own-websites|https://classicpop.dk/
+service|dk|2|9178|9123|Classic Pop Kolding|CLASSIC POP KOLD|own-websites|https://classicpop.dk/
+service|dk|2|9DFA|9123|VLR|VLR Trekanten|own-websites|https://vlr.dk/
+service|dk|1|9179|9123|VLR Horsens|VLR Horsens||
+service|dk|1|9180|9123|VLR Vejle|VLR Vejle||
+service|dk|1|9181|9123|VLR Kolding|VLR Kolding||
+service|dk|1|9196|9123|Guld Country|Guld Country||
+service|dk|2|9C48|9123|Radio Globus|Radio Globus|own-websites|https://radioglobus.dk/om-globus/
+service|dk|2|9C4D|9123|Radio Viva|Radio VIVA|own-websites|https://radioviva.dk/lyt-til-viva/
+service|dk|2|9CC5|9123|dk-82fnh|Guld Trekanten|dk-radiodns-names|
+
+service|dk|2|96A3|9109|Radio Solo Silkeborg|SOLO Silkeborg|dk-worlddab|
+service|dk|2|9BE9|9109|Skala FM Østjylland|Skala FM Østjyl|own-websites|https://skala.fm/
+service|dk|2|9D10|9109|Classic Pop|CLASSIC POP ØSTJ|own-websites|https://classicpop.dk/om-classic-pop/
+service|dk|2|9DFA|9109|VLR|VLR Østjylland|own-websites|https://vlr.dk/
+service|dk|2|9E11|9109|dk-fb00h|Radio ABC|dk-worlddab|
+service|dk|2|9E3F|9109|Alfa Gold|Radio ALFA GOLD|dk-worlddab|
+service|dk|2|9E4C|9109|Radio Øst FM|Øst FM|dk-worlddab|
+service|dk|2|9E66|9109|dk-d8ydw|Radio Rønde|dk-worlddab|
+service|dk|2|9E6E|9109|Radio Alfa Silkeborg|Alfa Silkeborg|dk-worlddab|
+service|dk|2|9E6F|9109|dk-0h6vn|Radio Silkeborg|dk-worlddab|
+service|dk|2|9EA2|9109|dk-n5761|Radio Alfa|dk-worlddab|
+service|dk|2|9EA3|9109|dk-0f5r0|Radio SOLO|dk-worlddab|
+service|dk|2|9EA9|9109|dk-1dke8|Radio goFM|dk-worlddab|
+service|dk|2|9EFA|9109|Always Elvis Radio|Always Elvis|dk-worlddab|
+
+service|dk|2|9205|9119|dk-8ttfy|*NOVA.|dk-radiodns-names|
+service|dk|2|9206|9119|dk-31mn0|*PopFM.|dk-radiodns-names|
+service|dk|2|9619|9119|dk-np0s1||dk-radiodns-names|
+service|dk|2|9624|9119|dk-wgnna|*myROCK.|dk-worlddab|
+service|dk|1|972A|9119|dk-wd0df|||
+service|dk|2|973F|9119|dk-bs14a|*Radio100.|dk-radiodns-names|
+service|dk|1|9B30|9119|Radio Diablo|||
+service|dk|2|9CC5|9119|dk-82fnh||dk-radiodns-names|
+service|dk|2|9DFA|9119|VLR||own-websites|https://vlr.dk/
+service|dk|1|9F10|9119|Classic Pop Sydfyn|||
+
+service|dk|1|9154|9110|Classic Pop Aarhus|||
+service|dk|1|9952|9110|Radio Alfa Aarhus|||
+
+service|at|2|A3E0|A303 A304|at-2f5hk||at-rtr|
+service|at|2|A959|A304|at-r7jw3||at-rtr|
+service|de|2|1014|1162|egoFM||de-medienanstalten-pv|
+service|de|2|D314|1135|de-p7709||de-medienanstalten-pv|
+service|de|2|D46A|1006 118E|de-ghfdm||de-medienanstalten-pv|
+service|de|2|D71D|1196|de-grxfg||de-medienanstalten-pv|
+service|gb|2|C5C1|C18F|gb-m155d||gb-ofcom-tx|
+service|gb|2|C897|C1D5|Gaydio||gb-ofcom-tx|
+service|gb|2|C9EF|C185|gb-0zbym||gb-ofcom-tx|
+service|gb|2|CDD1|C185|gb-h1260||gb-ofcom-tx|
+service|cz|2|2311|2024|cz-2j6jg||cz-ctu|
+service|cz|2|2343|2024|cz-jeqyq||cz-ctu|
+service|cz|2|280A|2101|Český rozhlas Hradec Králové||cz-wikipedia-dab|
+ensemble|nl|dab-car-radios|808B||8B|
+service|nl|2|82A5|808B|nl-yahs2||nl-radiocorp-radiodns|
+service|nl|2|8358|809C|KINK||nl-kink-radiodns|
+service|nl|2|83BE|812B|nl-j58za||nl-radiodns-names|
+service|nl|2|8421|808B 812B|nl-ffgaa||nl-rdi-kavels|
+service|nl|2|8806|8008|nl-21dca||nl-rdi-kavels|
+# Wikipedia's table has these two the other way round; the regulator has 3223 for Polskie Radio 24 on FM too.
+service|pl|2|3223||pl-qk4t3|Polskie Radio 24|pl-uke|
+service|pl|1|32A6||pl-dt70k|PR Czwórka||
+
+confirm|cz|2445|2024|Rock Zone
+confirm|cz|2F37|2024|Country Radio
+confirm|cz|2FA0|2024|KISS
+confirm|pl|3211||pl-crfkn
+confirm|pl|3222||pl-m9vv5
+confirm|pl|3233||pl-6vcpx
+confirm|pl|32A1||pl-gn3jn
+confirm|pl|32A2||pl-qcy53
+confirm|pl|32A3||pl-qptqy
+confirm|pl|32A4||pl-ndfzz
+
+name|pl|pl-crfkn|PR Jedynka|pl-wikipedia-dab
+name|pl|pl-m9vv5|PR Dwójka|pl-wikipedia-dab
+name|pl|pl-6vcpx|PR Trójka|pl-wikipedia-dab
+name|pl|pl-dt70k|PR Czwórka|pl-wikipedia-dab
+name|pl|pl-gn3jn|Radio Kierowców|pl-wikipedia-dab
+name|pl|pl-qcy53|PR dla UKRAINY|pl-wikipedia-dab
+name|pl|pl-qptqy|Chopin|pl-wikipedia-dab
+name|pl|pl-ndfzz|PR Dzieciom|pl-wikipedia-dab
+name|pl|pl-a7q96|Radio Wroclaw|
+name|gb|gb-6t1mb|KISS LDN|
+name|gb|gb-5s4vk|CountryLine|
+name|dk|dk-0z3hd|RADIO4||other

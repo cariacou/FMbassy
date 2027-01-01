@@ -1,4 +1,6 @@
 table,station,key,field,src,url,conf,seen
+dab,pl-6vcpx,3233 E2,sid,dab-car-radios,,2,2026-12-31
+dab,pl-6vcpx,3233 E2,sid,pl-wikipedia-dab,,1,2026-12-31
 dab,pl-81fay,3301 E2 3154,label,onair-channels,,1,2026-12-29
 dab,pl-81fay,3301 E2 3164,label,onair-channels,,1,2026-12-29
 dab,pl-81fay,3301 E2 31B4,label,onair-channels,,1,2026-12-29
@@ -6,6 +8,20 @@ dab,pl-81fay,3301 E2 31B5,label,onair-channels,,1,2026-12-29
 dab,pl-81fay,3301 E2 31E4,label,onair-channels,,1,2026-12-29
 dab,pl-81fay,3301 E2 3E72,label,onair-channels,,1,2026-12-29
 dab,pl-81fay,3301 E2 3EB5,label,onair-channels,,1,2026-12-29
+dab,pl-crfkn,3211 E2,sid,dab-car-radios,,2,2026-12-31
+dab,pl-crfkn,3211 E2,sid,pl-wikipedia-dab,,1,2026-12-31
+dab,pl-gn3jn,32A1 E2,sid,dab-car-radios,,2,2026-12-31
+dab,pl-gn3jn,32A1 E2,sid,pl-wikipedia-dab,,1,2026-12-31
+dab,pl-m9vv5,3222 E2,sid,dab-car-radios,,2,2026-12-31
+dab,pl-m9vv5,3222 E2,sid,pl-wikipedia-dab,,1,2026-12-31
+dab,pl-ndfzz,32A4 E2,sid,dab-car-radios,,2,2026-12-31
+dab,pl-ndfzz,32A4 E2,sid,pl-wikipedia-dab,,1,2026-12-31
+dab,pl-qcy53,32A2 E2,sid,dab-car-radios,,2,2026-12-31
+dab,pl-qcy53,32A2 E2,sid,pl-wikipedia-dab,,1,2026-12-31
+dab,pl-qk4t3,3223 E2,sid,dab-car-radios,,2,2026-12-31
+dab,pl-qk4t3,3223 E2,sid,pl-uke,,2,2026-12-31
+dab,pl-qptqy,32A3 E2,sid,dab-car-radios,,2,2026-12-31
+dab,pl-qptqy,32A3 E2,sid,pl-wikipedia-dab,,1,2026-12-31
 facts,pl-08e0b,3,website,own-websites,https://rdn.pl/,3,2026-12-28
 facts,pl-0gnwc,2,website,own-websites,https://www.rmfon.pl/stacja/rmf_maxxx_gda,2,2026-12-28
 facts,pl-0ytrd,3,website,own-websites,https://konin.fm:443/,3,2026-12-28
@@ -44,6 +60,7 @@ facts,pl-77tp3,3,website,own-websites,https://radiocentrum.pl/,3,2026-12-28
 facts,pl-7hpn4,3,website,own-websites,https://radiocalisia.fm/,3,2026-12-28
 facts,pl-7pczz,3,website,own-websites,https://radiokielce.pl/,3,2026-12-28
 facts,pl-80c1h,3,website,own-websites,https://www.eska.pl/,3,2026-12-28
+facts,pl-81fay,2,website,own-websites,https://www.rmf24.pl/,2,2026-12-31
 facts,pl-87san,3,website,own-websites,https://www.radiozet.pl/,3,2026-12-28
 facts,pl-8a1vk,3,website,own-websites,https://gryfice.net/,3,2026-12-28
 facts,pl-8t8xv,3,website,own-websites,https://braniewo.eska.pl/,3,2026-12-28
@@ -59,6 +76,7 @@ facts,pl-b220a,3,website,own-websites,https://krasnik.eska.pl/,3,2026-12-28
 facts,pl-b5p15,3,website,own-websites,https://silesia.fm/,3,2026-12-28
 facts,pl-baemw,3,website,own-websites,https://emkielce.pl/,3,2026-12-28
 facts,pl-bqk0z,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q9302326,1,2026-12-28
+facts,pl-btp56,2,website,own-websites,https://strefa.fm,2,2026-12-31
 facts,pl-by7qj,3,website,own-websites,https://poznan.eska.pl/,3,2026-12-28
 facts,pl-bz7p6,3,website,own-websites,https://radiogdansk.pl/,3,2026-12-28
 facts,pl-c6y0g,3,website,own-websites,https://weekendfm.pl/,3,2026-12-28
@@ -66,6 +84,7 @@ facts,pl-cb249,3,website,own-websites,http://www.radioznin.fm/,3,2026-12-28
 facts,pl-cwndg,2,website,own-websites,https://www.eskarock.pl/,2,2026-12-28
 facts,pl-cxfh8,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q9302322,1,2026-12-28
 facts,pl-d4tx2,3,website,own-websites,https://www.rmf.fm/,3,2026-12-28
+facts,pl-dt70k,2,website,own-websites,"https://www.polskieradio.pl/10,Czworka",2,2026-12-31
 facts,pl-dwd4h,3,website,own-websites,https://www.radiowloclawek.pl/,3,2026-12-28
 facts,pl-ea6v0,3,website,own-websites,https://rzeszow.eska.pl/,3,2026-12-28
 facts,pl-ed3pt,3,website,own-websites,https://radiowama.pl/,3,2026-12-28
@@ -76,6 +95,7 @@ facts,pl-ffnyp,3,website,own-websites,https://www.rdc.pl/,3,2026-12-28
 facts,pl-fvp3j,3,website,own-websites,https://vanessa.fm/,3,2026-12-28
 facts,pl-fws9w,3,website,own-websites,https://krdp.fm/,3,2026-12-28
 facts,pl-ghdfm,3,website,own-websites,https://radiozulawy.pl/,3,2026-12-28
+facts,pl-gn3jn,2,website,own-websites,https://radiokierowcow.pl/,2,2026-12-31
 facts,pl-grgp1,3,website,own-websites,https://krakow.eska.pl/,3,2026-12-28
 facts,pl-gv81s,3,website,own-websites,https://radioemaus.pl/,3,2026-12-28
 facts,pl-h1yj3,3,website,own-websites,https://radiokrakow.pl/,3,2026-12-28
@@ -103,11 +123,13 @@ facts,pl-n4esn,3,website,own-websites,https://radioq.fm/,3,2026-12-28
 facts,pl-n4rr6,3,website,own-websites,https://radio7.pl/,3,2026-12-28
 facts,pl-nc4nc,3,website,own-websites,https://uwmfm.pl/,3,2026-12-28
 facts,pl-nd48j,3,website,own-websites,https://leliwa.pl/,3,2026-12-28
+facts,pl-ndfzz,2,website,own-websites,"https://www.polskieradio.pl/18,Radio-Dzieciom",2,2026-12-31
 facts,pl-ntk9d,3,website,own-websites,https://www.rmfon.pl/stacja/rmf_maxxx_ole,3,2026-12-28
 facts,pl-p3k01,3,website,own-websites,https://norda.fm,3,2026-12-28
 facts,pl-p4mge,3,website,own-websites,https://radioradom.pl/,3,2026-12-28
 facts,pl-q141d,3,website,own-websites,https://radiofara.pl/,3,2026-12-28
 facts,pl-q1nvd,3,website,own-websites,https://plock.eska.pl/,3,2026-12-28
+facts,pl-qcy53,2,website,own-websites,https://www.polskieradio.pl/398,2,2026-12-31
 facts,pl-qfx2j,3,website,own-websites,https://akadera.bialystok.pl/,3,2026-12-28
 facts,pl-qp8zy,1,website,listed-wikidata,https://www.wikidata.org/wiki/Q11833466,1,2026-12-28
 facts,pl-qse9x,3,website,own-websites,https://radiokwidzyn.pl/,3,2026-12-28
@@ -166,6 +188,7 @@ fm,pl-at2jb,104100 1425922,pi,pl-rdnsrmfmaxxpl-radiodns,http://rdns.rmfmaxx.pl/r
 fm,pl-ayskp,92900 1554673,pi,pl-radiodns-names,,2,2026-12-29
 fm,pl-bqk0z,87800 1831166,pi,pl-radiodns-names,,2,2026-12-29
 fm,pl-bt8vr,102600 1425683,pi,pl-radiodns-names,,2,2026-12-29
+fm,pl-c6y0g,90900 Starogard Gdański,freq_khz,pl-own-frequencies,https://weekendfm.pl/,3,2026-12-31
 fm,pl-crfkn,100000 1422681,pi,world-fm-receivers,,2,2026-12-29
 fm,pl-crfkn,100000 1423230,pi,world-fm-receivers,,2,2026-12-29
 fm,pl-crfkn,101600 1423602,pi,world-fm-receivers,,2,2026-12-29
@@ -342,6 +365,7 @@ fm,pl-qwfy8,99800 1427588,pi,pl-rdnsrmfmaxxpl-radiodns,http://rdns.rmfmaxx.pl/ra
 fm,pl-r38a4,101700 1428095,pi,pl-radiosudpl-radiodns,https://radiodns.radiosud.pl/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,pl-r38a4,89700 2217978,pi,pl-radiosudpl-radiodns,https://radiodns.radiosud.pl/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,pl-sc92b,102600 1423456,pi,pl-rdnsrmfmaxxpl-radiodns,http://rdns.rmfmaxx.pl/radiodns/spi/3.1/SI.xml,3,2026-12-29
+fm,pl-te22a,92900 Tomaszów Mazowiecki,freq_khz,pl-own-frequencies,http://www.radiofama.com.pl/,3,2026-12-31
 fm,pl-v32x8,100100 1430953,pi,pl-radiozloteprzebojepl-radiodns,http://radio.zloteprzeboje.pl/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,pl-v32x8,101000 1427014,pi,pl-radiozloteprzebojepl-radiodns,http://radio.zloteprzeboje.pl/radiodns/spi/3.1/SI.xml,3,2026-12-29
 fm,pl-v32x8,101300 1431882,pi,pl-radiozloteprzebojepl-radiodns,http://radio.zloteprzeboje.pl/radiodns/spi/3.1/SI.xml,3,2026-12-29
