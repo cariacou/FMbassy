@@ -42,7 +42,7 @@ class FrontPageTest(unittest.TestCase):
                          frontpage.coverage(text))
 
     def test_table(self):
-        """Ten columns, the bars before the counts. FM coverage is a percentage only against a total somebody published: plain for an official one, with ~ for an
+        """Ten columns, the bars before the counts. FM coverage is a percentage only against a total somebody published: official or an
         estimate, and a dash without a bar where there is none. Never a number of our own."""
         r = {"code": "GB", "folder": "gb", "name": "United Kingdom", "stations": 1094, "fm": 424, "am": 38, "dab": 848, "hd": 0, "logo_pct": 33, "website_pct": 48, "rds_pct": None,
              "level": "complete", "fm_pct": 97, "fm_kind": "official"}
@@ -52,16 +52,19 @@ class FrontPageTest(unittest.TestCase):
         cells = [c.strip() for c in row.strip("|").split("|")]
         self.assertEqual(['<picture><img src="docs/images/flags/gb.png" width="20" height="15" alt=""></picture>', "[United&nbsp;Kingdom](data/gb)"], cells[:2],
                          "the flag has its own column, so no browser can put it on a line of its own; in a <picture> GitHub makes no link of it")
-        self.assertEqual(["1,094", '97%<br><picture><img src="docs/images/bar-095.svg" width="30" height="5" alt=""></picture>', '33%<br><picture><img src="docs/images/bar-035.svg" width="30" height="5" alt=""></picture>',
-                          '48%<br><picture><img src="docs/images/bar-050.svg" width="30" height="5" alt=""></picture>', "–", "424", "38", "848", ""], cells[2:])
-        self.assertEqual('~40%<br><picture><img src="docs/images/bar-040.svg" width="30" height="5" alt=""></picture>', frontpage.fm_coverage({"fm_pct": 40, "fm_kind": "estimate"}))
-        self.assertEqual(["99%", "100%", "100%", "~84%"], [frontpage.fm_coverage({"fm_pct": p, "fm_kind": k}).split("<")[0] for p, k in
+        self.assertEqual(["1,000", '97%<br><picture><img src="docs/images/bar-095.svg" width="30" height="5" alt=""></picture>', '33%<br><picture><img src="docs/images/bar-035.svg" width="30" height="5" alt=""></picture>',
+                          '48%<br><picture><img src="docs/images/bar-050.svg" width="30" height="5" alt=""></picture>', "–", "420", "38", "840", ""], cells[2:])
+        self.assertEqual('40%<br><picture><img src="docs/images/bar-040.svg" width="30" height="5" alt=""></picture>', frontpage.fm_coverage({"fm_pct": 40, "fm_kind": "estimate"}))
+        self.assertEqual(["99%", "100%", "100%", "84%"], [frontpage.fm_coverage({"fm_pct": p, "fm_kind": k}).split("<")[0] for p, k in
                                                          ((99.9, "official"), (100.0, "official"), (104, "official"), (84.6, "estimate"))], "rounded down")
         self.assertIn("bar-095.svg", frontpage.fm_coverage({"fm_pct": 99.7, "fm_kind": "official"}), "the full bar is for 100 only")
         for none in ({}, {"fm_pct": None, "fm_kind": "official"}, {"fm_pct": 50, "fm_kind": None}, {"fm_pct": 50, "fm_kind": "guess"}):
             self.assertEqual("–", frontpage.fm_coverage(none))
         long = frontpage.table([r | {"name": "Saint Vincent and the Grenadines", "folder": "vc"}])[2]
         self.assertIn("[Saint Vincent and the Grenadines](data/vc)", long, "a long name may break, so that the table stays narrow")
+
+    def test_counts_are_rounded_down_for_reading(self):
+        self.assertEqual(["3", "85", "100", "420", "1,000", "9,900", "18,100"], [frontpage.rough(n) for n in (3, 85, 109, 424, 1094, 9999, 18196)])
 
     def test_rows_of_this_repository(self):
         rows = frontpage.rows()

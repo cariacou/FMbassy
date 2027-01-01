@@ -161,26 +161,32 @@ def rows():
 NONE = "–"  # the one sign for "nothing to say here": no credible total, or the country has no RDS
 
 
-def bar(p, about=False):
+def rough(n):
+    """A count for reading, not for sums: two digits, but never coarser than a hundred, always rounded down (18,196 is 18,100; 424 is 420; 85 stays)."""
+    unit = min(100, 10 ** max(0, len(str(n)) - 2))
+    return f"{n // unit * unit:,}"
+
+
+def bar(p):
     """A share as its number over its bar; the one sign where there is nothing to say. The bar stands in a <picture>, which GitHub does not turn into a link."""
     if p is None:
         return NONE
-    return f'{"~" if about else ""}{p}%<br><picture><img src="{IMAGES}/bar-{step(p):03}.svg" width="30" height="5" alt=""></picture>'
+    return f'{p}%<br><picture><img src="{IMAGES}/bar-{step(p):03}.svg" width="30" height="5" alt=""></picture>'
 
 
 def fm_coverage(r):
-    """How many of a country's FM stations are here: against an official total "97%", against an estimate "~40%", and a dash where no credible total
+    """How many of a country's FM stations are here: against an official total or an estimate, and a dash where no credible total
     exists. Never a number of our own guessing: docs/numbers.json, fm_percent, is where the sourced totals arrive."""
     if r.get("fm_pct") is None or r.get("fm_kind") not in ("official", "estimate"):
         return NONE
-    return bar(min(100, math.floor(r["fm_pct"])), r["fm_kind"] == "estimate")  # rounded down: 100 only when nothing is missing
+    return bar(min(100, math.floor(r["fm_pct"])))  # rounded down: 100 only when nothing is missing
 
 
 def table(some):
     """Narrow columns: it fits GitHub's page without scrolling sideways, and on a phone the bars come first."""
     out = ["| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Country | Stations | FM<br><sub>coverage</sub> | Logo | Website | RDS<br><sub>code</sub> | FM | AM | DAB | HD |", "|:--|:--|--:|:--|:--|:--|:--|--:|--:|--:|--:|"]
     for r in some:
-        n = [f"{r[k]:,}" if r[k] else "" for k in ("stations", "fm", "am", "dab", "hd")]
+        n = [rough(r[k]) if r[k] else "" for k in ("stations", "fm", "am", "dab", "hd")]
         name = r["name"].replace(" ", "&nbsp;") if len(r["name"]) <= 16 else r["name"]  # a long name may break, so that the table stays narrow
         # The flag has a column of its own: beside the name a browser may break the line between the two, whatever stands there.
         # Its heading is five spaces that do not break: they keep the column as wide as the flag, which alone would shrink to nothing on a phone.
@@ -197,16 +203,17 @@ def block(n, all_rows=None):
            "<details>", "<summary>What the columns mean</summary>", "",
            "- **Stations** include a relay when its source doesn't name its main station. Every other relay is one more transmitter of its station.",
            "- **FM coverage** says how much of a country's FM is here, counted in transmitters or stations as its source counts them:"
-           " `97%` against an official total, `~40%` against an estimate. It is rounded down.",
+           " an official total where there is one, else an estimate. It is rounded down.",
            "- **Logo, Website, RDS code** are shares of the stations listed here: those with a logo, those with a website, and of the stations on FM those whose RDS code"
            " we know (in the United States and Canada the code follows from the call sign).",
            f"- **{NONE}** means nothing to say: no credible total for the country, or no RDS there.",
-           "- **FM, AM, DAB, HD** count the stations on each; HD is HD Radio. A name leads to the country's files.", "", "</details>", "",
+           "- **FM, AM, DAB, HD** count the stations on each; HD is HD Radio. A name leads to the country's files.",
+           "- Counts are rounded down for reading; [docs/COVERAGE.md](docs/COVERAGE.md) has the exact ones.", "", "</details>", "",
            "On a phone, swipe the table sideways.", "", *table(top), ""]
     for continent in CONTINENTS:
         here = sorted((r for r in rest if r["continent"] == continent), key=lambda r: r["name"])
         if here:
-            out += ["<details>", f"<summary><b>{continent}</b>: {len(here)} more, {sum(r['stations'] for r in here):,} stations</summary>", "", *table(here), "", "</details>", ""]
+            out += ["<details>", f"<summary><b>{continent}</b>: {len(here)} more, {rough(sum(r['stations'] for r in here))} stations</summary>", "", *table(here), "", "</details>", ""]
     return out + ["Every country with AM and DAB in words, and the sources we know but may not use: [docs/COVERAGE.md](docs/COVERAGE.md)."]
 
 
