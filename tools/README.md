@@ -26,7 +26,7 @@ they miss: [requirements.txt](requirements.txt). `sh tools/prepush.sh [cc ...]` 
 | `find_websites.py` | Finds the stations' own websites |
 | `lost_websites.py` | Stored websites whose domain went to somebody else: gambling, parked, for sale. At each refresh |
 | `import_websites.py` | The stations' own websites and the names they use on air |
-| `webmap.py` | The map to zoom into: the page docs/map.html (its ☰ menu: what colours the countries and the dots, FM, AM, borders) with its two data files, from a pack; its outlines from Natural Earth |
+| `webmap.py` | The map to zoom into: the page docs/map.html (its ☰ menu: what colours the countries and the dots, FM, AM, borders; its search: countries, stations, frequencies) with its data files, from a pack; its outlines from Natural Earth |
 | `website_leads.py` | Second look at the stations find_websites.py left without a page |
 | `remove_source.py` | Takes every row of a blocked source out of data/ and retires the ids of stations only it had |
 | `blocked.py` | Writes docs/BLOCKED.md from data/_tables/blocked.csv |
@@ -39,7 +39,7 @@ they miss: [requirements.txt](requirements.txt). `sh tools/prepush.sh [cc ...]` 
 | `frontpage.py` | Draws the front page: every picture under docs/images/ and the country table of README.md, from docs/numbers.json, docs/COVERAGE.md and the CSV |
 | `frontpage_world.py` | The outlines of the countries for the map of tools/frontpage.py |
 | `release.py` | Makes a build folder ready for a release, whose files lie side by side |
-| `release_notes.py` | Writes RELEASE_NOTES.md into a release folder, after tools/release.py, with the numbers of its files |
+| `release_notes.py` | Writes RELEASE_NOTES.md into a release folder, after tools/release.py, with the numbers of its files, and prints the command that uploads them with their labels |
 | `sign.py` | Signs index.json, which holds the SHA-256 of every other file of the release, and checks such a signature |
 
 `tests/` has the unit tests with their made-up stations (`fixture/`), and `vectors.json` with lookup cases for other languages. `schema/` defines every column. `logos/`: [its own list](logos/README.md).

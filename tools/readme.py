@@ -48,7 +48,11 @@ def known(path):
     con = sqlite3.connect(f"file:{os.path.join(folder, 'logos-' + index['version'] + '.sqlite')}?mode=ro", uri=True)
     each = sorted(n for n, in con.execute("SELECT LENGTH(webp) FROM picture"))
     con.close()
-    updates = {"pack": size["world"], "data": size["world-nologo"], "data_gz": size["world-data"], "pictures": len(each), "pictures_file": size["pictures"], "picture": f"{round(each[len(each) // 2] / 1000)}KB"}
+    files = [f["bytes"] for f in index["files"] if f["kind"] == "pictures"]
+    data = next(f["bytes"] for f in index["files"] if f["kind"] == "world-data")
+    mb = lambda n: f"{n / 1e6:.1f}MB"  # noqa: E731
+    updates = {"pictures_all": mb(sum(files)), "pictures_least": mb(min(files)), "pictures_most": mb(max(files)), "first": mb(data + sum(files)), "next": mb(data + files[-1]),
+               "pack": size["world"], "data": size["world-nologo"], "data_gz": size["world-data"], "pictures": len(each), "pictures_file": size["pictures"], "picture": f"{round(each[len(each) // 2] / 1000)}KB"}
     out["open"] |= {"size": size["open"], "size_128": size["open-128px"], "size_data": size["open-data"]}
     levels = {w: sum(1 for cc in per if index["countries"][cc]["fm"]["level"] == w) for w in ("complete", "most", "major", "national", "some")}
     return {"version": index["version"], "date": index["date"], **out, "size": size["world"], "size_128": size["world-128px"], "size_data": size["world-data"], "levels": levels, "updates": updates, "fm_percent": fm_percent(),

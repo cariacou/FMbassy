@@ -1,11 +1,11 @@
 # Contributing
 
-No GitHub knowledge needed: the [issue forms](../../../issues/new/choose) ask for the few things we need. If you can edit a file in the browser, these recipes do it.
+The [issue forms](../../../issues/new/choose) ask for the few things we need. They need a free GitHub account; without one, write to appsupportapp@gmail.com. If you can edit a file in the browser, these recipes do it.
 Edit in the browser or in a text editor, not in Excel: it turns the code `1E04` into a number.
 What you add yourself is CC0 (public domain). Give facts, never a copy of somebody's list; look into [BLOCKED.md](BLOCKED.md) for the lists we may not use.
 
 ## A wrong or missing frequency
-1. Open `data/<country>/fm.csv` (or `am.csv`, `dab.csv`; large countries are split by region) and find the row by station id or frequency. The id is in `stations.csv`.
+1. Open `data/<country>/fm.csv` (or `am.csv`, `dab.csv`; large countries are split by region) and find the row by station id or frequency. The id is in `stations.csv` (United States and Brazil: one file per state, `stations-ca.csv`).
 2. Correct the cell, or add a row anywhere: the order is put right later. No longer on the air: don't delete the row, put the date into `until`.
 3. In a row you changed, set `src` to `contribution`, `seen` to today and `conf` to `3`, and give the page that proves it in the pull request: the station's own, or the regulator's.
    You only heard it yourself: `conf` is `1`; when a second source agrees it becomes 2 and goes into the packs.

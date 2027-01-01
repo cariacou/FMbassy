@@ -4,16 +4,19 @@
 </p>
 <!-- /banner -->
 
-**FMbassy is an open database of the world's radio stations:** names, frequencies, RDS and DAB codes, websites and logos, for FM, AM, DAB and HD Radio.
-It works offline, from one SQLite file or from the CSV files in this repository.
-
-Your radio receives code `C202` on 89.1MHz. FMbassy tells you it's BBC Radio 2, and gives you its logo.
-It answers only when it's sure: a wrong station name is worse than none.
+**FMbassy is an open database of the world's radio stations:** their names, frequencies, logos and websites, for FM, AM, DAB and HD Radio.
+It is one file, and it works without internet.
 
 <!-- frontpage: python tools/frontpage.py -->
 <p align="center">
-<a href="https://cariacou.github.io/FMbassy/"><img src="docs/images/button-search.svg" width="248" height="52" alt="Search the stations"></a>
-<a href="../../releases/latest"><img src="docs/images/button-release.svg" width="248" height="52" alt="Download the latest release"></a>
+<a href="https://cariacou.github.io/FMbassy/"><img src="docs/images/button-search.svg" width="248" height="52" alt="Search the map"></a>
+<a href="https://github.com/cariacou/FMbassy/releases/latest/download/fmbassy-world.sqlite"><img src="docs/images/button-release.svg" width="248" height="52" alt="Download the database"></a>
+</p>
+
+<p align="center">
+One file, 215.1MB, free for personal and other non-commercial use. <a href="#which-file">Commercial use and smaller files</a>
+<br>
+Something wrong, or you want it removed? Use a <a href="../../issues/new/choose">form</a> (this needs a free GitHub account) or write to <a href="mailto:appsupportapp@gmail.com">appsupportapp@gmail.com</a>
 </p>
 
 <p align="center">
@@ -30,19 +33,38 @@ It answers only when it's sure: a wrong station name is worse than none.
 On the map, blue is every FM station on the regulator's list and yellow only a few so far; an empty outline has none yet.
 <!-- /frontpage -->
 
-<!-- Slot for the search site, once it is public: set SITE in tools/frontpage.py and its button appears above; then put a real screenshot here,
-docs/images/search-light.png and search-dark.png, 960 wide, in a <picture> like the ones above. No mock until then. -->
+## Look up a station
 
-## Use it in 30 seconds
+- **On the map:** open [the map](https://cariacou.github.io/FMbassy/) and type a station or a country. There is nothing to download.
+- **On your computer:** download [`fmbassy-world.sqlite`](https://github.com/cariacou/FMbassy/releases/latest/download/fmbassy-world.sqlite) and open it with the free program [DB Browser for SQLite](https://sqlitebrowser.org/).
+  Choose "Browse Data" and the table `fm`: it has a line for every FM transmitter, with the station's name, frequency and place. Type into the boxes under the column names to filter. `am`, `dab` and `hd` are the same for the others; `station` has the websites.
+
+## Which file?
+
+Everything is in the [latest release](../../releases/latest). Most people need only the first file.
+
+- **`fmbassy-world.sqlite`**, <!--n:size-->215.1MB<!--/n-->: one file with everything, <!--n:stations-->53,343<!--/n--> stations and relays in <!--n:countries-->150<!--/n--> countries and territories, <!--n:logos-->16,979<!--/n--> of them with a logo.
+  Free for personal and other non-commercial use: some of its sources state no licence or allow nothing else, and `source.use` has the terms of each.
+- **`fmbassy-open.sqlite`**, <!--n:open.size-->156.2MB<!--/n-->: **for commercial use**, with its credits shown. It holds only what comes from sources under open licences, and is CC BY 4.0 as a whole.<br>It has fewer stations: <!--n:open.stations-->39,866<!--/n--> in <!--n:open.countries-->25<!--/n--> countries, <!--n:open.logos-->10,495<!--/n--> of them with a logo. Most are in <!--n:open.largest-->United States, Brazil, Mexico, Canada, Argentina, United Kingdom, Spain, France<!--/n-->; those in the United States, Canada and Mexico have their call signs only.
+
+The logos belong to the stations, and no licence covers them, in either file.
+
+Smaller files:
+
+- **Small logos:** the same stations and the same logos, only the pictures are smaller, at most 128px instead of 512px.<br>`fmbassy-world-128px.sqlite`, <!--n:size_128-->95.7MB<!--/n-->. Commercial use: `fmbassy-open-128px.sqlite`, <!--n:open.size_128-->64.7MB<!--/n-->.
+- **No logos,** compressed, for apps and their updates: unpack it first.<br>`fmbassy-world-nologo.sqlite.gz`, <!--n:size_data-->9.7MB<!--/n-->. Commercial use: `fmbassy-open-nologo.sqlite.gz`, <!--n:open.size_data-->5.7MB<!--/n-->.
+
+The same data is here as CSV files, one folder per country: [`data/`](data).
+
+## Quick start for programmers
 
 No need to clone: the repository is hundreds of MB, and two files are enough. On macOS and Linux type `python3` instead of `python`.
 
-1. Download **`fmbassy-world.sqlite`** (<!--n:size-->215.1MB<!--/n-->) from the [latest release](../../releases/latest).<br>Commercial use: `fmbassy-open.sqlite`.
+1. Download [`fmbassy-world.sqlite`](https://github.com/cariacou/FMbassy/releases/latest/download/fmbassy-world.sqlite).
 2. Download [`tools/lookup.py`](tools/lookup.py): one file with no dependencies. It needs Python 3.11 or newer.
-3. Ask:
+3. Ask. A car radio hears the code `C202` (RDS) on 89.1MHz in the United Kingdom. Which station is it?
 
 ```sh
-# Who sends RDS code C202 in the UK?
 python lookup.py fmbassy-world.sqlite fm --pi C202 --khz 89100 --country GB
 ```
 
@@ -54,11 +76,23 @@ It answers on one line; here it is with one key per line:
   "name": "BBC Radio 2",
   "certainty": "exact",
   "conf": 3,
-  "logo": "86abaed1c7d8d425"
+  "logo": "…"
 }
 ```
 
-The picture is in the same file: `SELECT webp FROM logo WHERE hash='86abaed1c7d8d425'`.
+It answers only when it's sure: a wrong station name is worse than none. `logo` is the name of the station's picture, which is in the same file:
+
+```sql
+SELECT l.webp FROM station s JOIN logo l ON l.hash=s.logo WHERE s.id='gb-sxgq8'
+```
+
+To save it as a picture:
+
+```sh
+python -c "import sqlite3; open('logo.webp', 'wb').write(sqlite3.connect('fmbassy-world.sqlite').execute('SELECT l.webp FROM station s JOIN logo l ON l.hash=s.logo WHERE s.id=?', ('gb-sxgq8',)).fetchone()[0])"
+```
+
+More questions:
 
 ```sh
 # No RDS: 640kHz near Los Angeles?
@@ -72,7 +106,7 @@ python lookup.py fmbassy-world.sqlite dab --sid C222 --ecc E1
 sqlite3 fmbassy-world.sqlite "SELECT name, pi, freq_khz, erp_kw, src, licence FROM fm WHERE country='GB' AND site LIKE 'Wrotham%' ORDER BY freq_khz"
 ```
 
-For your own app, [docs/CONTRACT.md](docs/CONTRACT.md) has the tables and the rules of the lookup, and `tools/tests/vectors.json` has test cases for any language.
+For your own app, [docs/CONTRACT.md](docs/CONTRACT.md) starts with a short example in Python and has the tables and the rules of the lookup; `tools/tests/vectors.json` has test cases for any language.
 How to stay up to date: [docs/UPDATES.md](docs/UPDATES.md). To build the files yourself: `python tools/build.py`.
 
 To clone without the logos, which are most of the repository:
@@ -82,25 +116,6 @@ git clone --filter=blob:none --sparse https://github.com/cariacou/FMbassy
 cd FMbassy
 git sparse-checkout set --no-cone '/*' '!/logos/*/'
 ```
-
-## Two downloads, and who may use which
-
-Both are in the [latest release](../../releases/latest).
-
-- **`fmbassy-open.sqlite`**, <!--n:open.size-->156.2MB<!--/n--><br>**Use:** anything, also commercial. It is CC BY 4.0 as a whole: use it freely, with the credits.<br>**Holds:** sources under open licences only, <!--n:open.stations-->39,866<!--/n--> stations, <!--n:open.logos-->10,495<!--/n--> of them with a logo and <!--n:open.websites-->196<!--/n--> with a website. It covers <!--n:open.countries_main-->22<!--/n--> countries and has single stations in <!--n:open.countries_few-->3<!--/n--> more. The largest: <!--n:open.largest-->United States, Brazil, Mexico, Canada, Argentina, United Kingdom, Spain, France<!--/n-->. Its stations in the United States have their call signs only.
-- **`fmbassy-world.sqlite`**, <!--n:size-->215.1MB<!--/n--><br>**Use:** everything, for personal and other non-commercial use. Some of its sources state no licence or allow nothing else; `source.use` gives the terms of each one.<br>**Holds:** <!--n:stations-->53,343<!--/n--> stations in <!--n:countries-->150<!--/n--> countries and territories, <!--n:logos-->16,979<!--/n--> of them with a logo.
-
-Each also comes with small logos, at most 128px instead of 512px:
-
-- `fmbassy-open-128px.sqlite`, <!--n:open.size_128-->64.7MB<!--/n-->
-- `fmbassy-world-128px.sqlite`, <!--n:size_128-->95.7MB<!--/n-->
-
-And without logos, small enough for a phone app:
-
-- `fmbassy-open-nologo.sqlite.gz`, <!--n:open.size_data-->5.7MB<!--/n-->
-- `fmbassy-world-nologo.sqlite.gz`, <!--n:size_data-->9.7MB<!--/n-->
-
-The same data is here as CSV files, one folder per country: [`data/`](data).
 
 ## Countries
 
@@ -327,8 +342,8 @@ Every country with AM and DAB in words, and the sources we know but may not use:
 
 ## Your station or your logo
 
-- **Find it:** your station is a row of `data/<country>/stations.csv` (the country by its two letters: [`data/gb`](data/gb), [`data/us`](data/us)), and its logo is under `logos/<country>/`, named by the station's id.
-- **A better logo, a wrong name, a wrong frequency:** tell us with one of the [forms](../../issues/new/choose). No GitHub knowledge is needed.
+- **Find it:** your station is a row of `data/<country>/stations.csv`, the country by its two letters: [`data/gb`](data/gb). The United States and Brazil have one file per state, such as [`data/us/stations-ca.csv`](data/us/stations-ca.csv). Its logo is under `logos/<country>/`, named by the station's id.
+- **A better logo, a wrong name, a wrong frequency:** tell us with one of the [forms](../../issues/new/choose), which ask for the few things we need. They need a free GitHub account; without one, write to appsupportapp@gmail.com.
 - **You don't want it here:** write to appsupportapp@gmail.com and we remove it. Who can ask and what happens then: [docs/REMOVAL.md](docs/REMOVAL.md).
 
 ## Sources and credits
@@ -344,5 +359,5 @@ Corrections are welcome: [how to add or fix a station](docs/CONTRIBUTING.md), or
 ## Licences
 
 - **Programs:** [MIT](LICENSE). It covers the programs only.
-- **Data:** each row keeps the terms of its source. The open file is CC BY 4.0 as a whole; the world file is for non-commercial use. Details: [licences/LICENSE-DATA.md](licences/LICENSE-DATA.md).
+- **Data:** each row keeps the terms of its source. The open file is CC BY 4.0 as a whole; the world file, like the CSV files, is free for personal and other non-commercial use. Details: [licences/LICENSE-DATA.md](licences/LICENSE-DATA.md).
 - **Logos** belong to their stations. They are here only to identify them, and no licence to them is given.

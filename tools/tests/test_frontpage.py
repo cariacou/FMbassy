@@ -117,6 +117,7 @@ class FrontPageTest(unittest.TestCase):
         self.assertEqual(text, frontpage.filled(text, numbers()))
         self.assertLess(text.index("<!-- /banner -->"), text.index("FMbassy is an open database"), "the banner, then what it is")
         self.assertLess(text.index("FMbassy is an open database"), text.index("button-release.svg"))
+        self.assertIn('/releases/latest/download/fmbassy-world.sqlite"><img src="docs/images/button-release.svg"', text, "the button is the file itself")
         loose = re.sub(r"<picture>.*?</picture>|<a [^>]*>.*?</a>", "", text, flags=re.S)
         self.assertNotIn("<img", loose, "GitHub makes a link to the file of every picture that stands outside a <picture> or a link")
         for key, words in frontpage.CARDS:
@@ -192,8 +193,10 @@ class WebMapTest(unittest.TestCase):
             CREATE TABLE bearer(station TEXT, freq_khz INT, lat REAL, lon REAL, site_kind TEXT, until TEXT);
             INSERT INTO station VALUES('a','Alpha',NULL,'FR','1f','https://a.example'),('b','Бета','Beta','RU',NULL,'https://b.example'),('c','Gone',NULL,'DE',NULL,NULL);
             INSERT INTO bearer VALUES('b',101000,55.7,37.6,'town',NULL),('a',88000,48.8,2.3,'tx',NULL),('b',90000,48.8,2.3,'tx',NULL),('c',99000,50,8,'tx','2020'),('a',91000,NULL,NULL,NULL,NULL);""")
-        t = webmap.transmitters(con)
+        t, webs = webmap.transmitters(con)
         self.assertEqual([t["names"], t["cc"], t["has"], t["n"], t["town"], t["station"], t["khz"]], [["Alpha", "Beta"], "FRRU", "32", [2, 1], [1], [0, 1, 1], [88000, 90000, 101000]])
+        self.assertEqual(["https://a.example", "https://b.example"], webs, "one for every station whose digit says it has a website, in the order of the names")
+        self.assertEqual(len(webs), sum(int(d) & 2 > 0 for d in t["has"]))
         self.assertEqual((t["xy"][0], t["xy"][1]), webmap.at(2.3, 48.8))
         self.assertEqual((t["xy"][0] + t["xy"][2], t["xy"][1] + t["xy"][3]), webmap.at(37.6, 55.7))
 

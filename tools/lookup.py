@@ -13,6 +13,7 @@ tools/tests/vectors.json holds cases with their answers for other languages."""
 import argparse
 import json
 import math
+import os
 import re
 import sqlite3
 import sys
@@ -100,8 +101,19 @@ def distance_km(lat1, lon1, lat2, lon2):
     return 2 * 6371 * math.asin(min(1, math.sqrt(h)))
 
 
+OTHER_CODES = {"UK": "GB", "EL": "GR"}  # what people write for a country whose code is another
+
+
 class Pack:
     def __init__(self, path):
+        if not os.path.isfile(path):
+            raise ValueError(f"{path}: there is no such file")
+        with open(path, "rb") as f:
+            start = f.read(16)
+        if start[:2] == b"\x1f\x8b":
+            raise ValueError(f"{path} is compressed: unpack it first (gzip -d {os.path.basename(path)}, or 7-Zip on Windows)")
+        if start != b"SQLite format 3\0":
+            raise ValueError(f"{path} is no SQLite file")
         self.con = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
         self.con.row_factory = sqlite3.Row
         if self.con.execute("PRAGMA user_version").fetchone()[0] != 1:
@@ -110,6 +122,14 @@ class Pack:
 
     def close(self):
         self.con.close()
+
+    def known_country(self, country):
+        """The two letters as the pack writes them; ValueError for a country it does not have."""
+        code = country.strip().upper()
+        if self.con.execute("SELECT 1 FROM country WHERE code=?", (code,)).fetchone():
+            return code
+        meant = OTHER_CODES.get(code) or next((c for c, name in self.con.execute("SELECT code, name FROM country") if plain(name) == plain(country)), None)
+        raise ValueError(f"unknown country {country}: " + (f"did you mean {meant}?" if meant else "this file has none with that code; it takes two letters, as in GB, FR, US"))
 
     def rows(self, where, *args):
         return self.con.execute("SELECT b.*, s.network, s.kind, s.regional FROM bearer b JOIN station s ON s.id=b.station "
@@ -374,8 +394,16 @@ def main():
     a.add_argument("--lat", type=float)
     a.add_argument("--lon", type=float)
     args = {k: v for k, v in vars(a.parse_args()).items() if v is not None}
-    pack, system = Pack(args.pop("pack")), args.pop("system")
-    found = getattr(pack, system)(**args)
+    try:
+        pack, system = Pack(args.pop("pack")), args.pop("system")
+        if "country" in args:
+            args["country"] = pack.known_country(args["country"])
+        if "ecc" in args:
+            args["ecc"] = args["ecc"].upper()
+        found = getattr(pack, system)(**args)
+    except ValueError as e:
+        print(e, file=sys.stderr)
+        return 2
     print(json.dumps(found, ensure_ascii=False))
     return 0 if found else 1
 

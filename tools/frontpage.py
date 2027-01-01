@@ -22,6 +22,7 @@ import sys
 import tempfile
 import zlib
 
+import build
 import lookup
 import stationdb as db
 
@@ -423,8 +424,8 @@ def social(n):
 
 def pictures(n, all_rows):
     """name under docs/images/ -> the text of every SVG picture."""
-    out = {"mark.svg": mark(), "social.svg": social(n), "button-search.svg": button("Search the stations", "M50 24.5a7.5 7.5 0 1 1 0-.1M48.5 30.5l5.5 5.5", 66, True),
-           "button-release.svg": button("Latest release", "M62 15v15m-6-6 6 6 6-6M54 37h16", 84, not SITE)}
+    out = {"mark.svg": mark(), "social.svg": social(n), "button-search.svg": button("Search the map", "M50 24.5a7.5 7.5 0 1 1 0-.1M48.5 30.5l5.5 5.5", 66, True),
+           "button-release.svg": button("Download the database", "M30 15v15m-6-6 6 6 6-6M22 37h16", 48, not SITE)}
     for name, c in (("light", LIGHT), ("dark", DARK)):
         out[f"banner-{name}.svg"] = banner(c)
         out[f"banner-phone-{name}.svg"] = banner_phone(c)
@@ -453,11 +454,14 @@ def top(n):
 
 
 def head(n, all_rows):
-    """The lines of README.md between the two `frontpage` marks: the button, the numbers, the map and what its colours mean."""
+    """The lines of README.md between the two `frontpage` marks: the buttons, what they give, the numbers, the map and what its colours mean."""
     count = {w: sum(r["level"] == w for r in all_rows) for w in LEVELS}
-    search = [f'<a href="{SITE}"><img src="{IMAGES}/button-search.svg" width="248" height="52" alt="Search the stations"></a>'] if SITE else []
+    search = [f'<a href="{SITE}"><img src="{IMAGES}/button-search.svg" width="248" height="52" alt="Search the map"></a>'] if SITE else []
     return ['<p align="center">', *search,
-            f'<a href="../../releases/latest"><img src="{IMAGES}/button-release.svg" width="248" height="52" alt="Download the latest release"></a>', "</p>", "",
+            f'<a href="{build.RELEASES}/latest/download/fmbassy-world.sqlite"><img src="{IMAGES}/button-release.svg" width="248" height="52" alt="Download the database"></a>', "</p>", "",
+            # The two lines under the buttons: what the download is, and where to write.
+            '<p align="center">', f"One file, {n['size']}, free for personal and other non-commercial use. <a href=\"#which-file\">Commercial use and smaller files</a>", "<br>",
+            'Something wrong, or you want it removed? Use a <a href="../../issues/new/choose">form</a> (this needs a free GitHub account) or write to <a href="mailto:appsupportapp@gmail.com">appsupportapp@gmail.com</a>', "</p>", "",
             '<p align="center">', picture("stats", said(n), 960, True), "</p>", "", '<p align="center">',
             (f'<a href="{SITE}">' if SITE else "") + picture("map", f"World map of FM coverage: {sum(place(r) is not None for r in all_rows)} countries and territories coloured from yellow, a few stations, to blue, all of them", 960, both=True) + ("</a>" if SITE else ""),
             "<br>", picture("legend", "Colours of the map: from yellow, few stations, to blue, all; an empty outline: none yet", 560, True, both=True), "</p>", "",

@@ -44,14 +44,34 @@ Add the source to `data/_tables/blocked.csv` with the status `removed`, run `pyt
 rows out with `python tools/remove_source.py <id>`. A logo goes into `logos/blocked.csv`.
 
 ## A release
+**Always in the exported, public copy, never in a working tree with more in it.** Such a tree has logos that were not cleared for the public, and a pack built from it picks them up. `tools/build.py` says so there,
+and `tools/release.py` refuses: it stops in a tree with `logos/held.csv`, and when a pack has a logo that its own tree lacks.
+
 ```sh
 sh tools/prepush.sh                                                  # all checks and tests
-python tools/build.py --previous <last index.json> --earlier-pictures <folder with the logos-*.sqlite of the releases before>
+python tools/build.py --previous <last index.json> --earlier-pictures <folder of the releases before>
 python tools/readme.py && python tools/frontpage.py --png            # README, COVERAGE.md, numbers.json, UPDATES.md, credits: commit them
 python tools/release.py build <folder of originals> --previous <last index.json>
 python tools/release_notes.py build --previous <last index.json> --news <what is new, a text file>
 ```
-The files of `build/` then go into a release with the tag `v<version>`. The newest release is the one devices find ([UPDATES.md](UPDATES.md)), so a trial is never published as a normal release.
+The folder of the releases before has `logos-<version>.sqlite`, `fmbassy-world-nologo.sqlite` and `fmbassy-open-nologo.sqlite` of each, in a folder per release because the names of the packs are always the same:
+`gh release download v<version> -p 'logos-*.sqlite' -p 'fmbassy-*-nologo.sqlite' -D <folder>/v<version>`. The packs say which logos a device has deleted meanwhile, so that one that comes back is sent again. The last release's packs are a must; with all of them a picture
+that an earlier release forgot is sent too (2026.12.7 needs all: devices that followed every release lack `8e2c098c17cc5b56`, `a3c09a22cee53e40` and `cb71ec83feb863fc`, those with the open pack `0a4925d069407a9c`).
+
+The last program prints the command that makes the release with the tag `v<version>`, every file with its label. GitHub lists the files by name; the label stands there in place of the name and says which
+file is for whom. The release is a draft at first, which nobody sees:
+1. Run the printed command, which uploads the files and the notes.
+2. Push the commit with the new README and data.
+3. At once: `gh release edit v<version> --draft=false --latest --target <that commit>`. Only now is the tag made, so it is on the commit the files were built from, and the map is made with that commit's program.
+
+Not the release first and the push later: the tag would be on the old commit, whose data and map program are not the release's. The newest release is the one devices find ([UPDATES.md](UPDATES.md)), so a trial is never
+published as a normal release.
+
+**Next step, not done yet: the originals in a release of their own.** `fmbassy-logo-originals-<version>.zip` is more than half of every release, and hardly anybody needs it. It takes:
+- a release such as `originals-<version>`, published **before** the data release and with `--latest=false`, or devices would look for `index.json` in it;
+- a `url` in its entry of `index.json`, as the earlier pictures files have; [UPDATES.md](UPDATES.md) says now that only those have one;
+- `tools/release.py`, which adds the entry, and `tools/release_notes.py`, which links and labels the file.
+
 The map at https://cariacou.github.io/FMbassy/ is made anew from it by itself (`.github/workflows/map.yml`; `tools/webmap.py <pack> <folder>` makes it on a computer).
 After a change to the page itself between releases, start that workflow by hand.
 After a take-down build without `--earlier-pictures`.

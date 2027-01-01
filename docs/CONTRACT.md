@@ -3,6 +3,42 @@
 What this repository promises to those who read its data, and what binds those who change it. Where another text differs, this one is right.
 Why things are as they are: [history/DESIGN.md](history/DESIGN.md), which binds nobody. How to contribute: [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## A short example
+Which station is it, and what is its logo? Everything is in one file: `bearer` has the codes and frequencies, `station` the name, `logo` the picture.
+
+```python
+import sqlite3
+
+
+def station(pack, country, khz, pi):
+    """(id, name, logo) of the station with this RDS code on this frequency, or None when it isn't sure. logo: a WebP picture, or None."""
+    con = sqlite3.connect(f"file:{pack}?mode=ro", uri=True)
+    rows = con.execute("""
+        SELECT DISTINCT s.id, s.name, l.webp, b.key_class, b.freq_khz
+        FROM bearer b JOIN station s ON s.id = b.station LEFT JOIN logo l ON l.hash = s.logo
+        WHERE b.system = 'fm' AND b.code = :pi AND b.until IS NULL AND s.status = 'active'
+          AND (b.country = :country OR b.country IN (SELECT other FROM neighbour WHERE country = :country))""", {"country": country, "pi": pi}).fetchall()
+    con.close()
+    here = [r for r in rows if r[4] and abs(r[4] - khz) <= 50]
+    if here or country in ("US", "CA", "MX"):  # there a code says nothing without its frequency
+        rows = here
+    if len({r[0] for r in rows}) != 1 or any(r[3] == "ambiguous" for r in rows):
+        return None  # several stations: no answer is better than a wrong name
+    return rows[0][:3]
+
+
+if __name__ == "__main__":
+    print(station("fmbassy-world.sqlite", "GB", 89100, "C202")[:2])  # ('gb-sxgq8', 'BBC Radio 2')
+```
+
+This is enough for a receiver that gets an RDS code which is listed. Without a code many stations share a frequency, and then the place decides. For that, for the regional codes of a network,
+and for codes that are worked out from call signs (United States, Canada), take the full rules below ("Lookup") or `tools/lookup.py`, one file without dependencies:
+
+```python
+from lookup import Pack
+Pack("fmbassy-world.sqlite").fm(khz=89100, pi="C202", country="GB")  # {'id': 'gb-sxgq8', 'name': 'BBC Radio 2', 'certainty': 'exact', ...}
+```
+
 ## Compatibility
 Two numbers: the **pack schema** (`PRAGMA user_version`, `schema` in index.json), now 1, and the **CSV format** of `data/` with `_sources/` and `_tables/`
 (`tools/schema/version.txt`, `csv_format` in the pack's `meta`), now 1.
@@ -171,16 +207,16 @@ SQLite 3, `application_id` 0x464D4259 ("FMBY"), readable by SQLite 3.19 (Android
 
 | File | What it is |
 |---|---|
-| `fmbassy-world.sqlite` | **Full pack.** Everything, with the pictures. Some of its sources allow non-commercial use only, some state no licence, and of a few the site's terms forbid copying: `source.use` says it for each. |
-| `fmbassy-open.sqlite` | **Open pack.** Only sources under open licences. Every row may be used commercially, with the attribution. |
+| `fmbassy-world.sqlite` | **Full pack.** Everything, with the pictures. Free for personal and other non-commercial use: some of its sources state no licence, a few allow nothing else, and of a few the site's terms forbid copying. `source.use` says it for each. |
+| `fmbassy-open.sqlite` | **Open pack**, for commercial use. Only sources under open licences. Every row may be used commercially, with the attribution. The logos are in no licence, here either. |
 | `fmbassy-world-128px.sqlite`, `fmbassy-open-128px.sqlite` | The same two with pictures of at most 128px instead of 512px. `logo.hash` is the large picture's, so a logo has one name in every pack |
 | `fmbassy-world-nologo.sqlite`, `fmbassy-open-nologo.sqlite` | The same two with the pictures' hashes only (`logo.webp` is NULL) |
 | the same `.gz` | What devices download for an update ([UPDATES.md](UPDATES.md)) |
-| `logos-<version>.sqlite` | `picture(hash, webp)`: the pictures that are new in that release. Never changes afterwards |
+| `logos-<version>.sqlite` | `picture(hash, webp)`: the pictures this release names and the one before did not, whether new or back again. Never changes afterwards |
 | `json/<CC>.json`, `json/<CC>-open.json` | One country as JSON (`schema`, `version`, `date`, `country`, `licence`, `attribution`, `stations`), each station with its transmitters. A release has them only inside `fmbassy-json-<version>.zip` |
 | `fmbassy-logo-originals-<version>.zip` | What the stations' servers gave, PNG and ICO as lossless WebP: the published logos can be made from it again (`tools/logos/rebuild.py`) |
-| `ATTRIBUTION.txt`, `ATTRIBUTION-open.txt` | The credits; also in `meta.attribution`, to be shown to users |
-| `index.json` | Version, and for each file above its `kind` (`world`, `world-128px`, `world-nologo`, `world-data` for the `.gz`; the same with `open`; `pictures`, `json-archive`, `originals`), licence, size and SHA-256; the countries with their levels and numbers |
+| `ATTRIBUTION.txt`, `ATTRIBUTION-open.txt` | The credits; also in `meta.attribution`, to be shown to users. The first has every source, the open ones in a part of their own; the second only what the open pack needs |
+| `index.json` | Version, and for each file above its `kind` (`world`, `world-128px`, `world-nologo`, `world-data` for the `.gz`; the same with `open`; `pictures`, `json-archive`, `originals`), licence, size, SHA-256 and `logos`, how many different pictures it shows or holds; the countries with their levels and numbers |
 | `SHA256SUMS` | The checksum of every file of the release, for `sha256sum -c` |
 
 `tools/build.py` makes the packs, `tools/release.py` then the two archives and `SHA256SUMS`. `--country-packs` also writes `fmbassy-<CC>.sqlite`. They are for whoever needs one, and in no release.

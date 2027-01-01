@@ -1,8 +1,10 @@
 """python -m unittest discover tools/tests"""
 import base64
+import contextlib
 import datetime
 import gzip
 import hashlib
+import io
 import json
 import os
 import re
@@ -257,6 +259,9 @@ class PackTest(unittest.TestCase):
             self.assertEqual(f.read(), g.read())
         self.assertEqual({f["name"]: f["kind"] for f in self.files if f["kind"].endswith(("data", "pictures"))},
                          {"fmbassy-world-nologo.sqlite.gz": "world-data", "fmbassy-open-nologo.sqlite.gz": "open-data", "logos-2026.12.1.sqlite": "pictures"})
+        logos = {f["name"]: f["logos"] for f in self.files}
+        for pack in ("world", "open"):  # the same content, the same number
+            self.assertEqual({logos[f"fmbassy-{pack}{end}"] for end in (".sqlite", "-128px.sqlite", "-nologo.sqlite", "-nologo.sqlite.gz")}, {1})
 
     def test_pictures_are_never_sent_twice(self):
         with tempfile.TemporaryDirectory() as out:
@@ -265,6 +270,67 @@ class PackTest(unittest.TestCase):
             self.assertEqual([f.get("url") for f in files if f["kind"] == "pictures"], [build.RELEASES + "/download/v2026.12.1/logos-2026.12.1.sqlite"])
             self.assertFalse(os.path.exists(os.path.join(out, "logos-2027.1.1.sqlite")))
             self.assertFalse(os.path.exists(os.path.join(out, "fmbassy-GB.sqlite")))  # only on request
+
+    def test_a_picture_that_comes_back_is_sent_again(self):
+        """A device deletes what the data no longer names, and never reads a pictures file twice."""
+        files, named = {"2026.12.9": {"a", "b", "x"}, "2026.12.10": {"c"}}, {"2026.12.9": {"a", "b"}, "2026.12.10": {"a", "c"}}
+        self.assertEqual(build.on_devices(files, named), {"a", "c"})                                             # b was dropped, x never named
+        self.assertEqual(build.on_devices(files, named | {"2026.12.11": {"a", "b", "c"}}), {"a", "c"})            # b came back without its picture: still missing
+        self.assertEqual(build.on_devices(files | {"2026.12.11": {"b"}}, named | {"2026.12.11": {"a", "b", "c"}}), {"a", "b", "c"})
+        self.assertEqual(build.on_devices(files, {"2026.12.10": {"a", "c"}}), {"a", "c"})                          # the last pack alone is enough for a drop
+        with tempfile.TemporaryDirectory() as folder:
+            path, pictures = os.path.join(folder, "logos-2026.12.12.sqlite"), {(h, ""): {"hash": h, "webp": h.encode()} for h in "abcd"}
+            self.assertEqual(build.write_pictures(path, pictures, {"b", "e"}), 1)
+            self.assertEqual(build.picture_hashes(path), {"b"})
+
+    def test_a_build_after_a_release_without_the_logo(self):
+        with tempfile.TemporaryDirectory() as out, tempfile.TemporaryDirectory() as earlier:
+            first = os.path.join(earlier, "v2026.12.1")
+            os.makedirs(first)
+            shutil.copy(os.path.join(self.dir, "logos-2026.12.1.sqlite"), first)
+            with self.assertRaisesRegex(SystemExit, "no nologo packs"):
+                build.build(out, "2027.1.1", "2026-12-28", ["gb"], with_json=False, earlier=earlier)
+            os.makedirs(os.path.join(earlier, "v2026.12.2"))
+            for edition, sql in (("world", "SELECT 1"), ("open", "DELETE FROM logo")):  # gone from one of the two is enough: its devices have deleted it
+                second = os.path.join(earlier, "v2026.12.2", f"fmbassy-{edition}-nologo.sqlite")
+                shutil.copy(os.path.join(self.dir, f"fmbassy-{edition}-nologo.sqlite"), second)
+                con = sqlite3.connect(second)
+                con.execute("UPDATE meta SET value='2026.12.2' WHERE key='version'")
+                con.execute(sql)
+                con.commit()
+                con.close()
+            build.build(out, "2027.1.1", "2026-12-28", ["gb"], with_json=False, earlier=earlier)
+            self.assertEqual(build.picture_hashes(os.path.join(out, "logos-2027.1.1.sqlite")), build.picture_hashes(os.path.join(first, "logos-2026.12.1.sqlite")))
+
+    def test_the_example_in_the_contract(self):
+        """The first Python block of docs/CONTRACT.md, run as it stands on the fixture's pack: never another answer than the full lookup's."""
+        with open(contract.PATH, encoding="utf-8") as f:
+            example = {"__name__": "example"}
+            exec(re.search(r"```python\n(.*?)```", f.read(), re.S)[1], example)
+        pack = os.path.join(self.dir, "fmbassy-open.sqlite")
+        keys = self.pack.con.execute("SELECT DISTINCT country, COALESCE(freq_khz, 98500), code FROM bearer WHERE system='fm' AND code IS NOT NULL AND until IS NULL").fetchall()
+        answers = [(example["station"](pack, *k), self.pack.fm(k[1], k[2], country=k[0])) for k in map(tuple, keys)]
+        self.assertTrue(any(short for short, _ in answers))
+        for short, full in answers:
+            self.assertTrue(short is None or full and short[:2] == (full["id"], full["name"]), (short, full))
+        self.assertTrue(any(short and short[2] for short, _ in answers), "a logo")
+
+    def test_what_a_person_types(self):
+        def asked(*args):
+            out, err = io.StringIO(), io.StringIO()
+            with unittest.mock.patch.object(sys, "argv", ["lookup.py", *args]), contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+                code = lookup.main()
+            return code, (out.getvalue() + err.getvalue()).strip()
+        pack, question = os.path.join(self.dir, "fmbassy-open.sqlite"), ("fm", "--pi", "c201", "--khz", "98500", "--country")
+        for country in ("GB", "gb", " Gb "):
+            self.assertEqual(json.loads(asked(pack, *question, country)[1])["id"], "gb-00001")
+        self.assertEqual(asked(pack, *question, "uk"), (2, "unknown country uk: did you mean GB?"))
+        self.assertEqual(asked(pack, *question, "united kingdom"), (2, "unknown country united kingdom: did you mean GB?"))
+        self.assertIn("none with that code", asked(pack, *question, "QQ")[1])
+        code, text = asked(os.path.join(self.dir, "fmbassy-world-nologo.sqlite.gz"), *question, "GB")
+        self.assertEqual((code, "unpack it first" in text), (2, True))
+        self.assertIn("no SQLite file", asked(os.path.join(self.dir, "index.json"), *question, "GB")[1])
+        self.assertIn("no such file", asked(os.path.join(self.dir, "nothing.sqlite"), *question, "GB")[1])
 
     def test_beside_a_station_only_a_weak_list_has(self):
         """No sure answer halfway to a transmitter that is not in the pack; one of the same station, or in the same town from a weaker list, changes nothing."""

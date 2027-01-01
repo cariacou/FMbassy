@@ -370,6 +370,11 @@ def sources(root=None):
     return out
 
 
+def private(root=None):
+    """Is this the working tree with logos that were not cleared for the public? The exported copy has no such list."""
+    return os.path.exists(os.path.join(root or ROOT, "logos", "held.csv"))
+
+
 def logo_file(station, variant="", end=".webp"):
     """us-0a1b2 -> us/0/us-0a1b2.webp, a logo's path under logos/. The folders by the first character keep each below GitHub's advice of 3,000 entries."""
     return f"{station[:2]}/{station[3]}/{station}{'-dark' if variant else ''}{end}"

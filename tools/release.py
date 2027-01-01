@@ -2,7 +2,8 @@
 """Makes a build folder ready for a release, whose files lie side by side.  python tools/release.py <build folder> [<folder of originals>] --previous <index.json of the last release>
 
 The folder json/ becomes fmbassy-json-<version>.zip and the originals (tools/logos/public.py offer) fmbassy-logo-originals-<version>.zip, only those whose logo
-is in logos/logos.csv. Both are added to index.json, and SHA256SUMS lists every file. The same input gives the same bytes. Sign index.json after this."""
+is in logos/logos.csv. Both are added to index.json, and SHA256SUMS lists every file. The same input gives the same bytes. Sign index.json after this.
+Run it in the exported copy: it refuses a tree, and a build, with logos that are not for the public."""
 import argparse
 import csv
 import hashlib
@@ -50,6 +51,14 @@ def originals(folder):
     return [(n, os.path.join(folder, *n.split("/"))) for n in sorted({r["original"] for r in rows})] + [("originals.csv", out.getvalue().encode("utf-8"))]
 
 
+def strangers(folder):
+    """The logos in the packs of a build that this tree does not have: it was built from another tree."""
+    path = os.path.join(folder, "fmbassy-world-nologo.sqlite")
+    if not os.path.exists(path):
+        return set()
+    return build.column(path, "SELECT hash FROM logo") - {p["hash"] for p in build.logos("all").values()}
+
+
 def higher(version, previous):
     """2026.12.10 is higher than 2026.12.9."""
     return [int(n) for n in version.split(".")] > [int(n) for n in previous.split(".")]
@@ -64,6 +73,10 @@ def main():
     since.add_argument("--first", action="store_true", help="there was no release before")
     args = a.parse_args()
     folder = args.folder
+    if db.private():
+        raise SystemExit("this tree has logos that are not for the public: export it, and build and run this in the exported copy")
+    if strange := strangers(folder):
+        raise SystemExit(f"{len(strange)} logos of this build are not in this tree, the first {min(strange)}: build it here, from the exported copy")
     path = os.path.join(folder, "index.json")
     with open(path, encoding="utf-8") as f:
         index = json.load(f)

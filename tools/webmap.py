@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""The map to zoom into, a web page of its own: docs/map.html with its two data files.
+"""The map to zoom into, a web page of its own: docs/map.html with its data files.
 
-    python tools/webmap.py <pack.sqlite> <folder>       writes index.html, countries.json and transmitters.json; any web server shows them
+    python tools/webmap.py <pack.sqlite> <folder>       writes index.html, countries.json, transmitters.json and websites.json; any web server shows them
     python tools/webmap.py --outlines <geojson>         makes docs/map-outlines.json again from Natural Earth's 1:50m countries (public domain)
 
 The pack is a fmbassy-world*.sqlite of a release. The positions are projected here (Equal Earth, as on the front page), so the page only draws."""
@@ -73,20 +73,22 @@ def countries(con):
 
 
 def transmitters(con):
-    """Places, and what is on the air at each: x and y as differences, how many, then station and frequency of each. "has" is a digit a station: 1 a logo, 2 a website, 3 both."""
-    names, lands, has, number, places = [], [], [], {}, {}
-    for sid, name, cc, logo, web in con.execute("SELECT id, COALESCE(name_latin, name), country, COALESCE(logo, '') != '', COALESCE(website, '') != '' FROM station"):
+    """What the page reads of the transmitters, and the websites of their stations in the same order. Places, and what is on the air at each: x and y as differences, how many, then station and frequency of each. "has" is a digit a station: 1 a logo, 2 a website, 3 both."""
+    names, lands, has, webs, number, places = [], [], [], [], {}, {}
+    for sid, name, cc, logo, web in con.execute("SELECT id, COALESCE(name_latin, name), country, COALESCE(logo, '') != '', COALESCE(website, '') FROM station"):
         number[sid] = len(names)
         names.append(name)
         lands.append(cc)
-        has.append(str(logo + 2 * web))
+        has.append(str(logo + 2 * (web != "")))
+        webs.append(web)
     for sid, khz, lat, lon, kind in con.execute("SELECT station, freq_khz, lat, lon, site_kind FROM bearer WHERE until IS NULL AND lat IS NOT NULL AND freq_khz IS NOT NULL ORDER BY freq_khz, station"):
         places.setdefault((*at(lon, lat), kind == "town"), []).append((number[sid], khz))
     order = sorted(places)
     used = sorted({i for v in places.values() for i, _ in v})
     new = {i: k for k, i in enumerate(used)}
-    return {"names": [names[i] for i in used], "cc": "".join(lands[i] for i in used), "has": "".join(has[i] for i in used), "xy": steps([p[:2] for p in order]), "town": [k for k, p in enumerate(order) if p[2]], "n": [len(places[p]) for p in order],
+    data = {"names": [names[i] for i in used], "cc": "".join(lands[i] for i in used), "has": "".join(has[i] for i in used), "xy": steps([p[:2] for p in order]), "town": [k for k, p in enumerate(order) if p[2]], "n": [len(places[p]) for p in order],
             "station": [new[i] for p in order for i, _ in places[p]], "khz": [k for p in order for _, k in places[p]]}
+    return data, [webs[i] for i in used if webs[i]]  # a file of its own: only who opens a station needs it
 
 
 def site(pack, folder):
@@ -96,7 +98,8 @@ def site(pack, folder):
     with open(OUTLINES, encoding="utf-8") as f:
         lands = json.load(f)
     first = {"version": version[0] if version else "", "unit": UNIT, "size": [front.MAP_W, front.MAP_H], "ramp": [front.shade(p) for p in range(0, 101, 5)], "countries": countries(con), "lands": lands}
-    for name, data in (("countries.json", first), ("transmitters.json", transmitters(con))):
+    masts, webs = transmitters(con)
+    for name, data in (("countries.json", first), ("transmitters.json", masts), ("websites.json", webs)):
         with open(os.path.join(folder, name), "w", encoding="utf-8", newline="\n") as f:
             json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
         print(f"{name}: {os.path.getsize(os.path.join(folder, name)) / 1e6:.1f}MB")

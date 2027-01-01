@@ -5,55 +5,65 @@
 <title>FMbassy map: the world's radio stations</title>
 <meta name="description" content="Every country's FM coverage in FMbassy, and the transmitters behind it: zoom in, point at a dot, see its stations.">
 <style>
-:root{color-scheme:light dark;--ground:#fff;--ink:#13212a;--soft:#4d5f68;--line:#cfd9dc;--card:#fffffff2;--accent:#0b5563;--edge:#8b949e}
-@media (prefers-color-scheme:dark){:root{--ground:#0d1117;--ink:#e6edef;--soft:#a3b3b9;--line:#2c3a41;--card:#141d22f2;--accent:#7fcfdd;--edge:#6b757f}}
+:root{color-scheme:light dark;--ground:#fff;--ink:#13212a;--soft:#4d5f68;--line:#cfd9dc;--card:#fffffff2;--accent:#0b5563;--edge:#8b949e;--none:#b3260a;--some:#d98e00;--every:#1f6fe0;--mark:#c4006e}
+@media (prefers-color-scheme:dark){:root{--ground:#0d1117;--ink:#e6edef;--soft:#a3b3b9;--line:#2c3a41;--card:#141d22f2;--accent:#7fcfdd;--edge:#6b757f;--none:#f0592b;--some:#ffd34d;--every:#4f9bff;--mark:#ff6fb5}}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden;background:var(--ground);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:-3px}
 canvas.on{cursor:pointer}canvas.drag{cursor:grabbing}
-.card{position:fixed;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 18px #0002}
-#top{left:12px;top:12px;right:12px;max-width:380px;padding:12px 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 18px #0002}
+/* One grid holds all that lies on the map, so nothing covers anything at any size; what does not fit scrolls inside its card. */
+#ui{position:fixed;inset:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));display:grid;gap:8px;pointer-events:none;grid-template:"top . zoom" minmax(0,max-content) "info . zoom" minmax(96px,1fr) "info key key" auto/minmax(0,380px) 1fr auto}
+#ui>*{pointer-events:auto;min-width:0;min-height:0}
+#top{grid-area:top;align-self:start;max-height:100%;padding:12px 14px;display:flex;flex-direction:column}#top>*{flex:none}
 h1{font-size:17px;margin:0 0 8px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
 h1 a{font-size:14px;font-weight:400}a{color:var(--accent)}
 .row{display:flex;gap:8px}
 input,select,button{font:inherit;color:inherit;background:var(--ground);border:1px solid var(--line);border-radius:8px;height:38px;padding:0 10px}
 input[type=search]{flex:1;min-width:0}button{cursor:pointer}
 #menu{width:42px;padding:0;font-size:18px}#menu[aria-expanded=true]{background:var(--line)}
-#set{margin-top:10px;max-height:60vh;overflow:auto}#set[hidden]{display:none}
+#top>#set,#top>#hits{flex:0 1 auto;min-height:0;overflow:auto}#set{margin-top:10px}#set[hidden]{display:none}
 fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:8px 0}fieldset:last-child{padding-bottom:0}legend{float:left;width:100%;padding:0 0 2px;font-weight:600;font-size:14px}legend+*{clear:both}
-#set label{display:inline-flex;align-items:center;gap:6px;min-height:32px;margin-right:14px;cursor:pointer}#set input{width:17px;height:17px;margin:0;accent-color:var(--accent)}
+#set label{display:inline-flex;align-items:center;gap:6px;min-height:32px;margin-right:12px;font-size:14px;cursor:pointer}#set input{width:16px;height:16px;margin:0;accent-color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:1px}
-#hits{list-style:none;margin:8px 0 0;padding:0;max-height:40vh;overflow:auto}#hits:empty{display:none}
-#hits button{width:100%;text-align:left;border:0;background:none;height:auto;padding:7px 6px;display:flex;justify-content:space-between;gap:10px}
+#hits{list-style:none;margin:8px 0 0;padding:0;max-height:40vh}#hits:empty{display:none}
+#hits button{width:100%;text-align:left;border:0;background:none;height:auto;padding:7px 6px;display:flex;justify-content:space-between;gap:10px}#hits b,#said li button{font-weight:500;overflow-wrap:break-word;min-width:0}#hits span{text-align:right}
 #hits button:hover{background:var(--line)}#hits span,.soft{color:var(--soft)}
-#info{left:12px;bottom:12px;width:300px;max-width:calc(100% - 76px);max-height:55vh;overflow:auto;padding:12px 14px}
-#info[hidden]{display:none}#info h2{font-size:17px;margin:0 28px 6px 0;overflow-wrap:anywhere}
+#info{grid-area:info;align-self:end;justify-self:start;position:relative;width:300px;max-width:100%;max-height:min(55vh,100%);display:flex}
+#said{flex:1;min-width:0;overflow:auto;padding:12px 14px}#said p{margin:8px 0 0}#said p:empty{display:none}#said .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 14px;font-size:14px}
+#said li button{border:0;background:none;padding:0;height:auto;text-align:left;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}#said li button:hover{text-decoration-color:currentcolor}
+#said .many{display:flex;flex-wrap:wrap;gap:2px 14px;font-variant-numeric:tabular-nums}
+#info[hidden]{display:none}#info h2{font-size:17px;margin:0 28px 4px 0;overflow-wrap:anywhere}
 #info dl{display:grid;grid-template-columns:1fr auto;gap:3px 14px;margin:0}#info dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
-#info ul{list-style:none;margin:0;padding:0}#info li{display:flex;justify-content:space-between;gap:12px;padding:2px 0}#info li b{font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
-#info li.wanted{font-weight:600;color:var(--accent)}
+#info ul{list-style:none;margin:0;padding:0}#info li{display:flex;justify-content:space-between;gap:12px;padding:2px 0}#info li b{font-weight:400;font-variant-numeric:tabular-nums}
+#info li.wanted *{font-weight:600;color:var(--accent)}
 #close{position:absolute;right:6px;top:6px;width:32px;height:32px;padding:0;border:0;background:none}
-#zoom{position:fixed;right:12px;bottom:44px;display:grid;gap:6px}#zoom button{width:42px;height:42px;padding:0;font-size:20px}
+#zoom{grid-area:zoom;align-self:end;display:grid;gap:6px}#zoom button{width:42px;height:42px;padding:0;font-size:20px}
 #tip{position:fixed;pointer-events:none;padding:5px 9px;border-radius:8px;font-size:14px;max-width:260px}#tip[hidden]{display:none}
-#key{position:fixed;right:12px;bottom:12px;font-size:12px;color:var(--soft);display:flex;gap:4px 14px;flex-wrap:wrap;justify-content:flex-end;padding:4px 8px;border-radius:8px;background:var(--card)}
-#key:empty{display:none}#key div{display:flex;gap:6px;align-items:center}#key i{width:10px;height:10px;border-radius:50%}#key i.bar{width:90px;height:8px;border-radius:4px}
-@media (max-width:700px){#top{max-width:none}#info{right:66px;width:auto;max-height:38vh}#key{max-width:calc(100% - 24px)}}
+#key{grid-area:key;justify-self:end;font-size:12px;color:var(--soft);display:flex;gap:2px 16px;flex-wrap:wrap;padding:4px 8px;border-radius:8px;background:var(--card)}
+#key:empty{display:none}#key div{display:flex;gap:5px;align-items:center}#key i{flex:none;width:10px;height:10px;border-radius:50%}#key i.bar{width:70px;height:8px;border-radius:4px}#key i.none{border:1px solid var(--edge)}#key i+span:not(:last-child){margin-right:5px}
+@media (max-width:700px){#ui{grid-template:"top top" minmax(0,max-content) "info zoom" minmax(138px,1fr) "key key" auto/minmax(0,1fr) auto}#info{width:100%;max-height:min(45vh,100%)}#key{justify-self:stretch}}
+#ui:has(#info[hidden]){grid-template-rows:minmax(0,max-content) minmax(0,1fr) auto}@media (max-width:700px){#ui:has(#info[hidden]){grid-template-rows:minmax(0,max-content) minmax(138px,1fr) auto}}
+@media (max-width:360px){#q{font-size:14px;padding:0 6px}}
+@media (forced-colors:active){#key i{forced-color-adjust:none}}
 </style>
-<canvas id="map" tabindex="0" aria-label="World map. Arrow keys move it, plus and minus zoom. The country search says the same in words."></canvas>
+<canvas id="map" tabindex="0" aria-label="World map. Arrow keys move it, plus and minus zoom. The search finds countries, stations and frequencies and says the same in words."></canvas>
+<div id="ui">
 <div id="top" class="card">
   <h1>FMbassy map <a href="https://github.com/cariacou/FMbassy">Get the data</a></h1>
-  <div class="row"><input id="q" type="search" placeholder="Country or station" aria-label="Country or station" autocomplete="off">
+  <div class="row"><input id="q" type="search" placeholder="Country, station or frequency" aria-label="Country, station or frequency" autocomplete="off">
   <button id="menu" aria-label="Map options" aria-expanded="false" aria-controls="set">☰</button></div>
   <form id="set" hidden>
-    <fieldset><legend>Countries</legend><label><input type="radio" name="by" value="fm">FM</label><label><input type="radio" name="by" value="logo">Logos</label><label><input type="radio" name="by" value="web">Websites</label><label><input type="radio" name="by" value="off">None</label></fieldset>
-    <fieldset><legend>Dots</legend><label><input type="radio" name="dots" value="one">Plain</label><label><input type="radio" name="dots" value="logo">Logos</label><label><input type="radio" name="dots" value="web">Websites</label></fieldset>
-    <fieldset><legend>Transmitters</legend><label><input type="checkbox" name="fm">FM</label><label><input type="checkbox" name="am">AM</label></fieldset>
-    <fieldset><legend>Show</legend><label><input type="checkbox" name="edges">Borders</label></fieldset>
+    <fieldset><legend>Countries by</legend><label><input type="radio" name="by" value="fm">FM coverage</label><label><input type="radio" name="by" value="logo">Logos</label><label><input type="radio" name="by" value="web">Websites</label><label><input type="radio" name="by" value="off">None</label></fieldset>
+    <fieldset><legend>Transmitters (the dots) by</legend><label><input type="radio" name="dots" value="one">One color</label><label><input type="radio" name="dots" value="logo">Has a logo</label><label><input type="radio" name="dots" value="web">Has a website</label></fieldset>
+    <fieldset><legend>Show</legend><label><input type="checkbox" name="fm">FM</label><label><input type="checkbox" name="am">AM</label><label><input type="checkbox" name="edges">Borders</label></fieldset>
   </form>
   <ul id="hits"></ul>
 </div>
 <div id="info" class="card" hidden aria-live="polite"><button id="close" aria-label="Close">✕</button><div id="said"></div></div>
 <div id="zoom"><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button><button id="all" aria-label="Whole world">⤢</button></div>
 <div id="key"></div>
+</div>
 <div id="tip" class="card" hidden></div>
 <script>
 "use strict";
@@ -62,24 +72,28 @@ const el = (tag, text, more) => Object.assign(document.createElement(tag), text 
 const plain = (s) => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const still = matchMedia("(prefers-reduced-motion:reduce)"), dark = matchMedia("(prefers-color-scheme:dark)");
 let W = 1, H = 1, ratio = 1, k = 1, ox = 0, oy = 0, least = 1;  // screen = map * k + o
-let D = null, T = null, lands = [], small = [], over = null, chosen = null, place = -1, run = 0, asked = false;
+let D = null, T = null, lands = [], small = [], over = null, chosen = null, place = -1, marks = null, show = null, run = 0, asked = false;
 
 const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
-let ink = {}, begun = 0;
-const colours = () => { ink = {edge: css("--edge"), ground: css("--ground"), ink: css("--ink")}; };
+let ink = {}, begun = 0, TONES = [];
+const colours = () => { ink = {edge: css("--edge"), ground: css("--ground"), ink: css("--ink"), mark: css("--mark")}; TONES = ["--none", "--some", "--every"].map(css); };
 const later = () => { if (!asked) { asked = true; requestAnimationFrame(() => { asked = false; draw(); }); } };
 // What the menu says, kept for the next visit.
 const set = {by: "fm", dots: "one", fm: true, am: true, edges: true};
-try { const kept = JSON.parse(localStorage.getItem("map") || "{}"); for (const n in set) if (typeof kept[n] === typeof set[n]) set[n] = kept[n]; } catch {}
+try { const kept = JSON.parse(localStorage.getItem("map") || "{}"); for (const n in set) if (typeof set[n] === "boolean" ? typeof kept[n] === "boolean" : [...$("set").elements[n]].some((i) => i.value === kept[n])) set[n] = kept[n]; } catch {}
 const keep = () => { try { localStorage.setItem("map", JSON.stringify(set)); } catch {} };
-const TONES = ["#d6453d", "#f0a30a", "#2f7de1"], WORDS = {logo: ["no logo", "some logos", "all logos"], web: ["no website", "some websites", "all websites"]};
+const LACK = {logo: "no logo", web: "no website"};
 const band = (khz) => khz < 30000 ? "am" : "fm";
 let tone = null;  // of each dot: 0 none of its stations has it, 1 some, 2 all (or plain); 3 hidden
 function paint() {
   for (const i of $("set").elements) if (i.name) i.type === "radio" ? i.checked = set[i.name] === i.value : i.checked = set[i.name];
-  const key = [];
-  if (D && set.by !== "off") { const d = el("div"); d.append(el("span", {fm: "FM", logo: "Logos", web: "Websites"}[set.by] + ": few"), el("i", undefined, {className: "bar", style: "background:linear-gradient(90deg," + D.ramp.join() + ")"}), el("span", "all")); key.push(d); }
-  if (set.dots !== "one") WORDS[set.dots].forEach((w, n) => { const d = el("div"); d.append(el("i", undefined, {style: "background:" + TONES[n]}), el("span", w)); key.push(d); });
+  const key = [], spot = (style, text, name) => [el("i", undefined, {style: "background:" + style, className: name || ""}), el("span", text)], line = (...parts) => { const d = el("div"); d.append(...parts.flat()); key.push(d); };
+  if (D && set.by !== "off") {
+    const fm = set.by === "fm", bar = set.dots === "one" ? D.ramp : [0, 50, 100].map(grey);
+    line(el("span", {fm: "FM coverage: little", logo: "Listed stations with a logo: 0%", web: "Listed stations with a website: 0%"}[set.by]), spot("linear-gradient(90deg," + bar.join() + ")", fm ? "complete" : "100%", "bar"));
+    line(spot("none", fm ? "none yet" : "no stations yet", "none"));
+  }
+  if (set.dots === "one") line(spot("var(--ink)", "transmitters")); else line(el("span", "Transmitters:"), spot(TONES[0], LACK[set.dots]), spot(TONES[1], "some"), spot(TONES[2], "all"));
   $("key").replaceChildren(...key);
   if (T) {
     const bit = {one: 0, logo: 1, web: 2}[set.dots]; tone = new Uint8Array(T.x.length);
@@ -88,12 +102,13 @@ function paint() {
       for (let j = T.from[i]; j < T.from[i + 1]; j++) if (set[band(T.khz[j])]) { all++; if (T.has.charCodeAt(T.station[j]) & bit) had++; }
       tone[i] = !all ? 3 : !bit || had === all ? 2 : had ? 1 : 0;
     }
-    if (place >= 0) tone[place] === 3 ? shut() : mast(place);
+    if (show) show();
   }
   later();
 }
 const share = (c) => c && c[set.by];
-const fill = (c) => share(c) == null ? null : D.ramp[Math.max(0, Math.min(20, Math.round(share(c) / 5)))];
+const grey = (p) => ink.edge + Math.round(36 + p * .95).toString(16).padStart(2, "0");  // beside coloured dots the countries keep their scale, in grey
+const fill = (c) => share(c) == null ? null : set.dots !== "one" ? grey(share(c)) : D.ramp[Math.max(0, Math.min(20, Math.round(share(c) / 5)))];
 
 function size() {
   const mid = [(W / 2 - ox) / k, (H / 2 - oy) / k], first = W === 1;
@@ -115,6 +130,13 @@ function zoom(by, x = W / 2, y = H / 2) {
   const old = k; k = Math.max(least, Math.min(400, k * by));
   ox = x - (x - ox) * k / old; oy = y - (y - oy) * k / old; hold(); later();
 }
+function fit(b, most) {  // a box of the map into the part of the window that no card covers
+  const u = D.unit, phone = matchMedia("(max-width:700px)").matches, at = (id) => $(id).getBoundingClientRect(), info = at("info");
+  const x0 = phone ? 12 : info.right + 12, x1 = phone ? W - 12 : at("zoom").left - 12, y0 = phone ? at("top").bottom + 12 : 12, y1 = (phone ? info : at("key")).top - 12;
+  const to = Math.max(least, Math.min(most, .92 * Math.min(Math.max(80, x1 - x0) / ((b[2] - b[0]) / u || .01), Math.max(80, y1 - y0) / ((b[3] - b[1]) / u || .01))));
+  fly((b[0] + b[2]) / 2 / u - ((x0 + x1) / 2 - W / 2) / to, (b[1] + b[3]) / 2 / u - ((y0 + y1) / 2 - H / 2) / to, to);
+}
+const around = (all) => all.reduce((b, i) => [Math.min(b[0], T.x[i]), Math.min(b[1], T.y[i]), Math.max(b[2], T.x[i]), Math.max(b[3], T.y[i])], [1e9, 1e9, -1e9, -1e9]);
 function fly(x, y, to) {
   const turn = ++run, from = [(W / 2 - ox) / k, (H / 2 - oy) / k, k], t0 = performance.now(), ms = still.matches ? 0 : 700;
   const go = (t) => {
@@ -127,18 +149,44 @@ function fly(x, y, to) {
   requestAnimationFrame(go);
 }
 
+function coarse(l, fine) {  // an outline without the points that fall together at this zoom: half a pixel is enough
+  if (fine === 9) return l.path;
+  return l.at[fine] ||= (() => {
+    const path = new Path2D(), step = .6 * D.unit / 2 ** (fine + 1);
+    for (const r of l.rings) {
+      let x = 0, y = 0, a = 1e9, b = 1e9, n = 0;
+      for (let i = 0; i < r.length; i += 2) { x += r[i]; y += r[i + 1]; if (Math.abs(x - a) + Math.abs(y - b) >= step) { n++ ? path.lineTo(x, y) : path.moveTo(x, y); a = x; b = y; } }
+      if (n > 1) path.closePath();
+    }
+    return path;
+  })();
+}
 const radius = () => Math.min(5, .45 + Math.log2(k / least + 1) * .55);
-function draw() {
-  if (!D) return;
-  const u = D.unit;
+function ground(g, ox, oy, W, H) {  // the countries, into the window or into the picture kept for moving
+  const u = D.unit, fine = k > 8 ? 9 : Math.floor(Math.log2(k));
   g.setTransform(ratio, 0, 0, ratio, 0, 0); g.clearRect(0, 0, W, H);
   g.setTransform(ratio * k / u, 0, 0, ratio * k / u, ratio * ox, ratio * oy); g.lineJoin = "round";
   for (const l of lands) {
     if ((l.box[2] * k / u + ox < 0) || (l.box[0] * k / u + ox > W) || (l.box[3] * k / u + oy < 0) || (l.box[1] * k / u + oy > H)) continue;
-    const c = fill(D.countries[l.code]);
-    if (c) { g.globalAlpha = set.dots !== "one" ? .35 : k > least * 3 ? .55 : .9; g.fillStyle = c; g.fill(l.path, "evenodd"); }
-    if (set.edges || !c) { g.globalAlpha = 1; g.strokeStyle = ink.edge; g.lineWidth = .6 * u / k; g.stroke(l.path); }
+    const c = fill(D.countries[l.code]), path = coarse(l, fine);
+    if (c) { g.globalAlpha = set.dots !== "one" ? 1 : k > least * 3 ? .55 : .9; g.fillStyle = c; g.fill(path, "evenodd"); }
+    if (set.edges || !c) { g.globalAlpha = 1; g.strokeStyle = ink.edge; g.lineWidth = .6 * u / k; g.stroke(path); }
   }
+}
+let kept = null, last = "";  // while the map only moves, its countries are a picture that moves along
+function draw() {
+  if (!D) return;
+  const u = D.unit, now = [k, W, H, ratio, set.by, set.dots, set.edges, ink.edge].join(), edge = 200;
+  if (now !== last) { kept = null; ground(g, ox, oy, W, H); }
+  else {
+    if (!kept || Math.abs(ox - kept.ox) > edge || Math.abs(oy - kept.oy) > edge) {
+      const page = kept?.page || el("canvas", undefined, {width: (W + 2 * edge) * ratio, height: (H + 2 * edge) * ratio});
+      kept = {page, ox, oy}; ground(page.getContext("2d"), ox + edge, oy + edge, W + 2 * edge, H + 2 * edge);
+    }
+    g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.clearRect(0, 0, canvas.width, canvas.height);
+    g.drawImage(kept.page, Math.round((ox - kept.ox - edge) * ratio), Math.round((oy - kept.oy - edge) * ratio));
+  }
+  last = now; g.setTransform(ratio * k / u, 0, 0, ratio * k / u, ratio * ox, ratio * oy); g.lineJoin = "round";
   g.globalAlpha = 1;
   const lit = lands.find((l) => l.code === (over || chosen));
   if (lit) { g.strokeStyle = ink.ink; g.lineWidth = 1.8 * u / k; g.stroke(lit.path); }
@@ -148,19 +196,38 @@ function draw() {
     g.strokeStyle = code === (over || chosen) ? ink.ink : ink.edge; g.lineWidth = 1; g.stroke();
   }
   if (!T) return;
-  const r = radius(), s = k / u, x0 = -ox / s, x1 = (W - ox) / s, y0 = -oy / s, y1 = (H - oy) / s;
-  const plainDots = set.dots === "one"; g.globalAlpha = plainDots ? (k < least * 3 ? .28 : .75) : (k < least * 3 ? .6 : .9);
-  for (const n of plainDots ? [2] : [2, 1, 0]) {  // what is missing lies on top
-    g.fillStyle = plainDots ? ink.ink : TONES[n]; g.beginPath();
+  const r = radius(), s = k / u, x0 = (-r - ox) / s, x1 = (W + r - ox) / s, y0 = (-r - oy) / s, y1 = (H + r - oy) / s;
+  const far = k < least * 3, lone = set.dots === "one"; g.globalAlpha = (lone ? (far ? .28 : .75) : (far ? .7 : .9)) * (marks ? .3 : 1);
+  stamp(r, s, x0, x1, y0, y1, lone ? [[2, ink.ink]] : [[2, TONES[2]], [1, TONES[1]], [0, TONES[0]]]);  // what is missing lies on top
+  g.globalAlpha = 1;
+  if (marks) {  // all of one station or of one frequency; the other dots step back
+    const m = Math.max(r + 1, 2.6); g.beginPath();
+    for (const i of marks) { const a = T.x[i] * s + ox, b = T.y[i] * s + oy; if (tone[i] === 3 || a < -9 || b < -9 || a > W + 9 || b > H + 9) continue; g.moveTo(a + m, b); g.arc(a, b, m, 0, 7); }
+    g.strokeStyle = ink.ground; g.lineWidth = 2; g.stroke(); g.fillStyle = ink.mark; g.fill();
+  }
+  if (place >= 0) { g.beginPath(); g.arc(T.x[place] * s + ox, T.y[place] * s + oy, r + 3, 0, 7); g.strokeStyle = ink.mark; g.lineWidth = 2.5; g.stroke(); }
+}
+// The dots are set pixel by pixel into a picture of their own: tens of thousands of circles as a path take the browser ten times as long.
+let sheet = null, sheetData = null, pixels = null;
+function stamp(r, s, x0, x1, y0, y1, tones) {
+  const pad = 24, w = canvas.width + 2 * pad, h = canvas.height + 2 * pad;  // room for the dots on the rim
+  if (!sheet || sheet.width !== w || sheet.height !== h) { sheet = el("canvas", undefined, {width: w, height: h}); sheetData = sheet.getContext("2d").createImageData(w, h); pixels = new Uint32Array(sheetData.data.buffer); } else pixels.fill(0);
+  const R = r * ratio, half = Math.ceil(R), shape = [];  // one dot: where its pixels lie, and how much of each it covers
+  for (let b = -half; b <= half; b++) for (let a = -half; a <= half; a++) { const c = Math.min(1, R + .5 - Math.hypot(a, b)); if (c > .05) shape.push(b * w + a, Math.round(c * 255)); }
+  for (const [n, colour] of tones) {
+    const [red, green, blue] = [1, 3, 5].map((i) => parseInt(colour.slice(i, i + 2), 16)), rgb = blue << 16 | green << 8 | red;
     for (let i = first(x0); i < T.x.length && T.x[i] <= x1; i++) {  // sorted by x
       const y = T.y[i]; if (tone[i] !== n || y < y0 || y > y1) continue;
-      const a = T.x[i] * s + ox, b = y * s + oy;
-      if (r < 1.6) g.rect(a - r, b - r, 2 * r, 2 * r); else { g.moveTo(a + r, b); g.arc(a, b, r, 0, 7); }
+      const a = Math.round((T.x[i] * s + ox) * ratio) + pad, b = Math.round((y * s + oy) * ratio) + pad;
+      if (a < half || b < half || a >= w - half || b >= h - half) continue;
+      for (let m = 0, to = b * w + a; m < shape.length; m += 2) {
+        const at = to + shape[m], cover = shape[m + 1], was = pixels[at] >>> 24;
+        if (cover >= was) pixels[at] = (cover << 24 | rgb) >>> 0; else if (cover > 127) pixels[at] = (was << 24 | rgb) >>> 0;
+      }
     }
-    g.fill();
   }
-  g.globalAlpha = 1;
-  if (place >= 0) { g.beginPath(); g.arc(T.x[place] * s + ox, T.y[place] * s + oy, r + 3, 0, 7); g.strokeStyle = "#ff5a36"; g.lineWidth = 2.5; g.stroke(); }
+  sheet.getContext("2d").putImageData(sheetData, 0, 0);
+  g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(sheet, -pad, -pad); g.setTransform(ratio, 0, 0, ratio, 0, 0);
 }
 function first(x) { let a = 0, b = T.x.length; while (a < b) { const m = (a + b) >> 1; T.x[m] < x ? a = m + 1 : b = m; } return a; }
 
@@ -183,33 +250,82 @@ function land(px, py) {
 
 const mhz = (f) => f >= 60000 ? (f / 1000).toFixed(f % 100 ? 2 : 1) + "MHz" : N(f) + "kHz";
 const heard = (i) => { const out = []; for (let j = T.from[i]; j < T.from[i + 1]; j++) if (set[band(T.khz[j])]) out.push([T.names[T.station[j]], T.khz[j], T.station[j]]); return out; };
-function say(...nodes) { $("said").replaceChildren(...nodes); $("info").hidden = false; $("info").scrollTop = 0; }
+const link = (text, href) => el("a", text, {href, target: "_blank", rel: "noopener"});
+function say(...nodes) { $("said").replaceChildren(...nodes); $("info").hidden = false; $("said").scrollTop = 0; }
+const foot = (...more) => { const p = el("p", undefined, {className: "foot"}); p.append(...more, link("Something wrong? Tell us", "https://github.com/cariacou/FMbassy/issues/new/choose")); return p; };
+const press = (text, act) => { const b = el("button", text, {type: "button"}); b.onclick = () => { act(); $("close").focus({preventScroll: true}); }; return b; };
+const landOf = (s) => T.cc.substr(s * 2, 2), nameOf = (cc) => D.countries[cc]?.name || cc;
+let webs = null;  // the addresses come when the first panel asks for one
+const website = (s) => (webs ||= load("websites.json").then((list) => { const m = new Map(); let n = 0; for (let i = 0; i < T.names.length; i++) if (T.has.charCodeAt(i) & 2) m.set(i, list[n++]); return m; })).then((m) => m.get(s), () => { webs = null; });
+function site(s) {
+  const p = el("p"); if (!(T.has.charCodeAt(s) & 2)) return [];
+  website(s).then((url) => { try { const u = new URL(url); if (/^https?:$/.test(u.protocol)) p.append(link(u.hostname.replace(/^www\./, ""), u.href)); } catch {} });
+  return [p];
+}
 function country(code, go) {
-  const c = D.countries[code]; chosen = code; place = -1;
+  const c = D.countries[code]; chosen = code; place = -1; marks = null; show = null;
   const dl = el("dl"), add = (a, b) => dl.append(el("dt", a), el("dd", b));
   add("Stations", N(c.stations));
   if (c.fm != null) add("FM coverage", c.exact ? c.fm + "%" : {some: "a few stations", national: "national stations", major: "major stations", most: "most stations", complete: "complete"}[c.level] || "–");
   add("With a logo", c.logo + "%"); add("With a website", c.web + "%");
   ["FM transmitters", "AM transmitters", "DAB services", "HD Radio programs"].forEach((name, i) => c.n[i] && add(name, N(c.n[i])));
-  const p = el("p", undefined, {style: "margin:8px 0 0"}); p.append(el("a", "See its files", {href: "https://github.com/cariacou/FMbassy/tree/main/data/" + encodeURIComponent(c.folder)}));
-  say(el("h2", c.name), dl, p);
+  say(el("h2", c.name), dl, foot(link("See its files", "https://github.com/cariacou/FMbassy/tree/main/data/" + encodeURIComponent(c.folder))));
   if (go) {
     const l = lands.find((l) => l.code === code), u = D.unit;
-    if (l) { const b = l.main; fly((b[0] + b[2]) / 2 / u, (b[1] + b[3]) / 2 / u, Math.min(160, .75 * Math.min(W / ((b[2] - b[0]) / u), H / ((b[3] - b[1]) / u)))); }
+    if (l) fit(l.main, 160);
     else if (c.at) fly(c.at[0] / u, c.at[1] / u, least * 40);
   }
   later();
 }
 function mast(i, go, wanted) {
-  place = i; chosen = null;
-  const all = heard(i), ul = el("ul");
-  for (const [name, f, s] of all) { const li = el("li", undefined, {className: s === wanted ? "wanted" : ""}); li.append(el("span", name), el("b", mhz(f))); ul.append(li); }
+  const all = heard(i), ul = el("ul"); if (!all.length) return shut();
+  place = i; chosen = null; marks = null; show = () => mast(i, false, wanted);
+  for (const [name, f, s] of all) { const li = el("li", undefined, {className: s === wanted ? "wanted" : ""}); li.append(press(name, () => station(s, true)), el("b", mhz(f), {style: "white-space:nowrap"})); ul.append(li); }
   if (wanted !== undefined) ul.prepend(...ul.querySelectorAll(".wanted"));  // the one searched for comes first
-  say(el("h2", all.length === 1 ? "1 transmitter" : N(all.length) + " transmitters"), ul, el("p", T.town.has(i) ? "The dot marks the town, not the mast." : "", {className: "soft", style: "margin:6px 0 0"}));
-  if (go) fly(T.x[i] / D.unit, T.y[i] / D.unit, Math.max(k, least * 45));
+  const town = T.town.has(i) ? [el("p", "The dot marks the town, not the mast.", {className: "soft"})] : [];
+  say(el("h2", all.length === 1 ? "1 transmitter" : N(all.length) + " transmitters"), ul, ...(new Set(all.map((a) => a[2])).size === 1 ? site(all[0][2]) : []), ...town, foot());
+  if (go) fit(around([i]), Math.max(k, least * 45));
   later();
 }
-function shut() { $("info").hidden = true; chosen = null; place = -1; later(); }
+const once = (all) => { const by = new Map(); for (const [, i, s] of all) by.has(s) ? by.get(s)[2]++ : by.set(s, [i, s, 1]); return [...by.values()]; };  // each station at its nearest transmitter, and how many it has
+const sent = (n) => n === 1 ? "1 transmitter" : N(n) + " transmitters";
+const need = (bands) => { let more = false; for (const b of bands) if (!set[b]) more = set[b] = true; if (more) { keep(); show = null; paint(); } };  // what was asked for is shown
+function station(s, go) {
+  if (go) { const b = new Set(); T.station.forEach((x, j) => x === s && b.add(band(T.khz[j]))); need(b); }
+  const spots = new Set(), many = new Map(); let n = 0;
+  T.station.forEach((x, j) => { if (x === s && set[band(T.khz[j])]) { n++; spots.add(T.of[j]); many.set(T.khz[j], (many.get(T.khz[j]) || 0) + 1); } });
+  if (!n) return shut();
+  marks = [...spots]; place = -1; chosen = null; show = () => station(s);
+  const list = el("p", undefined, {className: "many"}), far = marks.every((i) => T.town.has(i));
+  for (const [f, m] of [...many].sort((a, b) => a[0] - b[0])) { const one = el("span", mhz(f)); if (m > 1) one.append(el("span", " ×" + m, {className: "soft"})); list.append(one); }
+  say(el("h2", T.names[s]), el("div", nameOf(landOf(s)) + " · " + sent(n), {className: "soft"}), ...site(s), list, ...(far ? [el("p", n === 1 ? "The dot marks the town, not the mast." : "The dots mark the towns, not the masts.", {className: "soft"})] : []), foot());
+  if (go) {
+    let box = around(marks); const l = lands.find((l) => l.code === landOf(s));
+    if (l) {  // islands across an ocean do not make it a map of the world
+      const [a, b, c, d] = l.main, w = c - a, h = d - b, near = marks.filter((i) => T.x[i] > a - w / 2 && T.x[i] < c + w / 2 && T.y[i] > b - h / 2 && T.y[i] < d + h / 2);
+      if ((box[2] - box[0] > 3 * w || box[3] - box[1] > 3 * h) && near.length * 2 > marks.length) box = around(near);
+    }
+    fit(box, least * 45);
+  }
+  later();
+}
+function nearest(khz) {  // what is on the air there, the closest to the middle of the window first
+  const x = (W / 2 - ox) / k * D.unit, y = (H / 2 - oy) / k * D.unit, out = [];
+  T.khz.forEach((f, j) => { if (f === khz) { const i = T.of[j]; out.push([(T.x[i] - x) ** 2 + (T.y[i] - y) ** 2, i, T.station[j]]); } });
+  return out.sort((a, b) => a[0] - b[0]);
+}
+const lots = (all) => { const n = new Set(all.map((a) => landOf(a[2]))).size; return sent(all.length) + (n > 1 ? " in " + n + " countries" : ", " + nameOf(landOf(all[0][2]))); };
+function frequency(khz, go) {
+  if (go) need([band(khz)]); else if (!set[band(khz)]) return shut();
+  const all = nearest(khz), each = once(all), ul = el("ul"); marks = [...new Set(all.map((a) => a[1]))]; place = -1; chosen = null; show = () => frequency(khz);
+  for (const [i, s, n] of each.slice(0, 50)) { const li = el("li"); li.append(press(T.names[s], () => mast(i, true, s)), el("b", nameOf(landOf(s)) + (n > 1 ? " ×" + n : ""), {className: "soft", style: "text-align:right"})); ul.append(li); }
+  say(el("h2", mhz(khz)), el("div", lots(all), {className: "soft"}), el("p", each.length > 1 ? "Nearest first:" : "", {className: "soft"}), ul, el("p", each.length > 50 ? "And " + N(each.length - 50) + " more stations, farther away." : "", {className: "soft"}), foot());
+  const [x, y] = [T.x[marks[0]] / D.unit * k + ox, T.y[marks[0]] / D.unit * k + oy];
+  if (go && (x < 0 || y < 0 || x > W || y > H)) fit(around(marks.slice(0, 5)), k);  // none in view: go to the nearest
+  later();
+}
+function shut() { if ($("info").contains(document.activeElement)) canvas.focus({preventScroll: true}); $("info").hidden = true; chosen = null; place = -1; marks = null; show = null; later(); }
+$("info").onkeydown = (e) => { if (e.key === "Escape") shut(); };
 
 const fingers = new Map(); let moved = 0, gap = 0;
 canvas.addEventListener("pointerdown", (e) => { run++; canvas.setPointerCapture(e.pointerId); fingers.set(e.pointerId, [e.clientX, e.clientY]); if (fingers.size === 1) moved = 0; gap = 0; $("tip").hidden = true; });
@@ -259,19 +375,28 @@ const menu = (open) => { $("set").hidden = !open; $("menu").setAttribute("aria-e
 $("menu").onclick = () => menu($("set").hidden);
 $("set").onsubmit = (e) => e.preventDefault(); $("set").onkeydown = (e) => { if (e.key === "Escape") { menu(false); $("menu").focus(); } };
 $("set").onchange = (e) => { const i = e.target; set[i.name] = i.type === "radio" ? i.value : i.checked; keep(); paint(); };
+function asFrequency(q) {  // 89.1, 89.1 MHz, 640, 640 kHz; a bare number under 150 is MHz
+  const m = /^(\d+(?:[.,]\d+)?)\s*(mhz|khz)?$/.exec(q); if (!m) return 0;
+  const n = +m[1].replace(",", "."); return Math.round(m[2] === "mhz" || !m[2] && n < 150 ? n * 1000 : n);
+}
 $("q").oninput = () => {
   const q = plain($("q").value.trim()), out = []; if (q) menu(false);
   if (!D || !q) return $("hits").replaceChildren();
-  const hit = (name, more, act) => { const li = el("li"), b = el("button"); b.append(el("b", name, {style: "font-weight:500"}), el("span", more)); b.onclick = () => { $("hits").replaceChildren(); act(); }; li.append(b); out.push(li); };
+  const hit = (name, more, act) => { const li = el("li"), b = el("button"); b.append(el("b", name), el("span", more)); b.onclick = () => { $("hits").replaceChildren(); act(); $("close").focus({preventScroll: true}); }; li.append(b); out.push(li); };
   for (const [code, c] of Object.entries(D.countries)) if (plain(c.name).includes(q) && out.length < 5) hit(c.name, N(c.stations) + " stations", () => country(code, true));
-  if (T && q.length > 1) {
-    T.plain ||= T.names.map(plain); const many = T.first();
-    const found = []; T.plain.forEach((n, i) => { const at = n.indexOf(q); if (at >= 0) found.push([at ? 1 : 0, n.length, i]); });
-    for (const [, , i] of found.sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, 8)) hit(T.names[i], (D.countries[T.cc.substr(i * 2, 2)]?.name || "") + ", " + mhz(T.khz[many[i]]), () => { const b = band(T.khz[many[i]]); if (!set[b]) { set[b] = true; keep(); paint(); } mast(T.of[many[i]], true, i); });
+  const khz = asFrequency(q), all = T && khz ? nearest(khz) : [];
+  if (all.length) {
+    hit(mhz(khz), lots(all), () => frequency(khz, true));
+    for (const [i, s] of once(all).slice(0, 5)) hit(T.names[s], nameOf(landOf(s)) + " · " + mhz(khz), () => { need([band(khz)]); mast(i, true, s); });
   }
-  $("hits").replaceChildren(...(out.length ? out : [el("li", "Nothing by that name", {className: "soft"})]));
+  if (T && q.length > 1) {
+    T.plain ||= T.names.map(plain);
+    const found = []; T.plain.forEach((n, i) => { const at = n.indexOf(q); if (at >= 0) found.push([at ? 1 : 0, n.length, i]); });
+    for (const [, , i] of found.sort((a, b) => a[0] - b[0] || a[1] - b[1] || T.many[b[2]] - T.many[a[2]]).slice(0, 8)) hit(T.names[i], nameOf(landOf(i)) + " · " + (T.many[i] > 1 ? sent(T.many[i]) : mhz(T.khz[T.one[i]])), () => station(i, true));
+  }
+  $("hits").replaceChildren(...(out.length ? out : [el("li", !T ? "Still loading the stations" : "Nothing found. Search a country, an FM or AM station, or a frequency such as 89.1MHz.", {className: "soft"})]));
 };
-$("q").onkeydown = (e) => { if (e.key === "Enter") $("hits").querySelector("button")?.click(); if (e.key === "Escape") { $("q").value = ""; $("hits").replaceChildren(); } };
+$("q").onkeydown = (e) => { if (e.key === "Enter") { e.preventDefault();  /* or the same press closes the panel it opens */ $("hits").querySelector("button")?.click(); } if (e.key === "Escape") { $("q").value = ""; $("hits").replaceChildren(); } };
 
 function rings(all) {
   const path = new Path2D(), box = [1e9, 1e9, -1e9, -1e9]; let main = null, most = -1;
@@ -286,14 +411,14 @@ function rings(all) {
 function sites(t) {
   const n = t.n.length, x = new Int32Array(n), y = new Int32Array(n), from = new Int32Array(n + 1), of = new Int32Array(t.station.length);
   for (let i = 0, a = 0, b = 0; i < n; i++) { x[i] = a += t.xy[2 * i]; y[i] = b += t.xy[2 * i + 1]; from[i + 1] = from[i] + t.n[i]; of.fill(i, from[i], from[i + 1]); }
-  let one = null;
-  return {names: t.names, cc: t.cc, has: t.has || "0".repeat(t.names.length), x, y, from, of, station: t.station, khz: t.khz, town: new Set(t.town), first() { if (!one) { one = []; t.station.forEach((s, j) => one[s] ??= j); } return one; }};
+  const many = new Uint16Array(t.names.length), one = new Int32Array(t.names.length); t.station.forEach((s, j) => { if (!many[s]++) one[s] = j; });
+  return {names: t.names, cc: t.cc, has: t.has || "0".repeat(t.names.length), x, y, from, of, station: t.station, khz: t.khz, town: new Set(t.town), many, one};
 }
 const load = (name) => fetch(name).then((r) => { if (!r.ok) throw Error(r.status); return r.json(); });
 const sorry = () => say(el("h2", "The map could not be loaded"), el("p", "Check the connection and load the page again."));
-colours(); dark.addEventListener("change", () => { colours(); later(); }); addEventListener("resize", size);
+colours(); dark.addEventListener("change", () => { colours(); paint(); }); addEventListener("resize", size);
 load("countries.json").then((d) => {
-  D = d; lands = Object.entries(d.lands).map(([code, r]) => ({code, ...rings(r)}));
+  D = d; lands = Object.entries(d.lands).map(([code, r]) => ({code, rings: r, at: {}, ...rings(r)}));
   const seen = (l) => Math.max(l.main[2] - l.main[0], l.main[3] - l.main[1]) >= 3.5 * d.unit, big = new Set(lands.filter(seen).map((l) => l.code));
   small = Object.entries(d.countries).filter(([code, c]) => c.at && !big.has(code));
   paint(); W = 1; size();

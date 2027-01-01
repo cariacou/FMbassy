@@ -3,14 +3,15 @@
 
     python tools/build.py [--out build] [--version 2026.12.1] [--countries us,ca] [--systems fm,dab] [--min-conf 2]
                           [--logos all|none|free-only] [--without-licence non-commercial,terms-forbid] [--country-packs] [--no-json]
-                          [--earlier-pictures <folder with the logos-*.sqlite of the releases before>]
+                          [--earlier-pictures <folder with the logos-*.sqlite and the packs fmbassy-*-nologo.sqlite of the releases before>]
 
 Every pack comes twice. The full one is a collection: each row names its source, and the table `source` that source's licence (open ones,
 CC-BY-SA, none-stated, non-commercial, terms-forbid). The other one, fmbassy-open, holds only open sources and is CC BY 4.0 as a whole.
 For commercial use of the full one: --without-licence non-commercial,terms-forbid builds it without those groups (any groups, comma separated).
 
 Files (docs/CONTRACT.md): fmbassy-world.sqlite with the pictures, fmbassy-world-nologo.sqlite (and .gz) with only their hashes, json/<CC>.json,
-fmbassy-world-128px.sqlite with small pictures, ATTRIBUTION.txt, each also for the open pack (fmbassy-open..., json/<CC>-open.json, ATTRIBUTION-open.txt); logos-<version>.sqlite with the pictures no earlier one has; index.json. A pack of
+fmbassy-world-128px.sqlite with small pictures, ATTRIBUTION.txt, each also for the open pack (fmbassy-open..., json/<CC>-open.json, ATTRIBUTION-open.txt); logos-<version>.sqlite with the pictures a device that followed
+the releases before does not have; index.json. A pack of
 one country, fmbassy-<CC>.sqlite, only with --country-packs. The same input gives the same bytes with the same SQLite version. Nothing here
 needs a key: tools/sign.py signs index.json afterwards."""
 import argparse
@@ -598,17 +599,47 @@ def write_pack(path, d, pictures, version, date, only=None):
     return len(used_logos)
 
 
-def picture_hashes(path):
+def column(path, sql):
     con = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
     try:
-        return {h for h, in con.execute("SELECT hash FROM picture")}
+        return {v for v, in con.execute(sql)}
     finally:
         con.close()
 
 
-def write_pictures(path, pictures, have):
-    """The pictures whose hash is not in [have]: picture(hash, webp). Such a file never changes again. -> how many; none: no file"""
-    new = {p["hash"]: p["webp"] for p in pictures.values() if p["hash"] not in have}
+def picture_hashes(path):
+    return column(path, "SELECT hash FROM picture")
+
+
+def below(folder, pattern):
+    return sorted(glob.glob(os.path.join(glob.escape(folder), "**", pattern), recursive=True))
+
+
+def parts(version):
+    """A version as numbers: 2026.12.10 comes after 2026.12.9."""
+    return [int(n) for n in version.split(".")]
+
+
+def earlier_packs(folder, edition):
+    """version -> the pack without pictures of that release"""
+    return {column(p, "SELECT value FROM meta WHERE key='version'").pop(): p for p in below(folder, f"fmbassy-{edition}-nologo*.sqlite")}
+
+
+def on_devices(files, named):
+    """The pictures that a device which took every release has in its store, and so does one that starts today: [files] and [named] are version -> hashes, of the
+    pictures files and of the packs of one edition. A device deletes what a release's data does not name and never reads a pictures file twice, so a picture counts only when every
+    pack since its last file names it: a logo that was dropped and comes back must be sent again."""
+    out = set()
+    for v in sorted(files.keys() | named.keys(), key=parts):
+        out |= files.get(v, set())
+        if v in named:
+            out &= named[v]
+    return out
+
+
+def write_pictures(path, pictures, wanted):
+    """The pictures whose hash is [wanted]: picture(hash, webp). Such a file never changes again. -> how many; none: no file"""
+    new = {p["hash"]: p["webp"] for p in pictures.values() if p["hash"] in wanted}
     if os.path.exists(path):
         os.remove(path)
     if new:
@@ -735,7 +766,8 @@ def pack_name(what, end):
 def build(out, version, date, ccs=None, systems=("fm", "am", "dab", "hd", "drm"), min_conf=2, which="all", per_country=False, with_json=True, logo_folder=None, without=(),
           earlier=None):
     """[without]: licence groups to leave out of everything; without any, both the full pack and the CC BY one are built.
-    [earlier]: a folder with the pictures files of the releases before; this one's holds what they lack."""
+    [earlier]: a folder with the pictures files of the releases before and the packs fmbassy-world-nologo.sqlite and fmbassy-open-nologo.sqlite
+    (in folders below it, their names being the same); the new pictures file holds what a device that has those does not."""
     from check import check_pack
     ccs = ccs or db.countries()
     full = load(ccs, systems, min_conf, date)
@@ -789,7 +821,7 @@ def build(out, version, date, ccs=None, systems=("fm", "am", "dab", "hd", "drm")
         name = pack_name("world-nologo", d["end"])
         with open(os.path.join(out, name), "rb") as f, open(os.path.join(out, name + ".gz"), "wb") as g:
             g.write(gzip.compress(f.read(), 9, mtime=0))
-        add(name + ".gz", edition + "-data")
+        add(name + ".gz", edition + "-data", files[name]["logos"])
         for code in codes:
             if per_country:
                 add_pack(code, edition + "-country", code, pictures)
@@ -798,21 +830,31 @@ def build(out, version, date, ccs=None, systems=("fm", "am", "dab", "hd", "drm")
                 write_json(os.path.join(out, *name.split("/")), d, code, version, date)
         with open(os.path.join(out, f"ATTRIBUTION{d['end']}.txt"), "w", encoding="utf-8", newline="\n") as f:
             f.write(attribution(sources_of(d), sources, d["licence"], [p["credit"] for p in logos_of(d, pictures).values() if p["credit"]]) + (HINTS if d["licence"] == FULL else ""))
-    # The pictures: the files of the releases before, oldest first, then what they lack.
-    have = set()
-    current = {p["hash"] for p in pictures.values()}
+    # The pictures: the files of the releases before, oldest first, then what devices lack.
+    sent = {}
+    for path in below(earlier, "logos-*.sqlite") if earlier else []:
+        v = os.path.basename(path)[6:-7]
+        if v != version:
+            sent[v] = path
+    held_there = {}
+    for v in sorted(sent, key=parts):
+        held_there[v] = picture_hashes(sent[v])
+        old = os.path.basename(sent[v])  # it lies in its own release only
+        files[old] = dict(picture_file(sent[v], len(held_there[v])), url=f"{RELEASES}/download/v{v}/{old}")
+    now, lacking = set(), set()
+    for d in editions:  # a device with the open pack deletes more than one with the full pack
+        names = column(os.path.join(out, pack_name("world-nologo", d["end"])), "SELECT hash FROM logo")
+        named = {v: column(path, "SELECT hash FROM logo") for v, path in earlier_packs(earlier, "open" if d["licence"] == OPEN else "world").items() if v != version} if sent else {}
+        if sent and not named:
+            raise SystemExit(f"{earlier}: no nologo packs of the last release: without them a logo that comes back is lost on every device")
+        now |= names
+        lacking |= names - on_devices(held_there, named)
     name = f"logos-{version}.sqlite"
-    for path in sorted(glob.glob(os.path.join(earlier, "logos-*.sqlite")) if earlier else [], key=lambda p: [int(n) for n in re.findall(r"\d+", os.path.basename(p))]):
-        if os.path.basename(path) != name:
-            earlier_ones = picture_hashes(path)
-            have |= earlier_ones
-            old = os.path.basename(path)  # it lies in its own release only
-            files[old] = dict(picture_file(path, len(earlier_ones)), url=f"{RELEASES}/download/v{old[6:-7]}/{old}")
-    n = write_pictures(os.path.join(out, name), pictures, have)
+    n = write_pictures(os.path.join(out, name), pictures, lacking)
     if n:
         files[name] = picture_file(os.path.join(out, name), n)
-    if have - current:
-        print(f"{len(have - current)} pictures of the earlier files are used no more. One was removed on request or is blocked: build without --earlier-pictures and delete the old files")
+    if unused := set().union(*held_there.values()) - now:
+        print(f"{len(unused)} pictures of the earlier files are used no more. One was removed on request or is blocked: build without --earlier-pictures and delete the old files")
     counts = collections.defaultdict(lambda: collections.defaultdict(set))
     for b in editions[0]["bearer"]:
         if b["until"] is None:
@@ -842,10 +884,15 @@ def main():
     a.add_argument("--logo-folder", help="default: logos/ of this repository")
     a.add_argument("--without-licence", default="", help="one edition without these licence groups, comma separated: CC-BY-SA, none-stated, non-commercial, terms-forbid")
     a.add_argument("--country-packs", action="store_true", help="also a pack per country (not in a release)")
-    a.add_argument("--earlier-pictures", metavar="FOLDER", help="the logos-*.sqlite of the releases before: the new one holds only what they lack")
+    a.add_argument("--earlier-pictures", metavar="FOLDER", help="the logos-*.sqlite and fmbassy-*-nologo.sqlite of the releases before, also in folders of their own below it")
     a.add_argument("--no-json", action="store_true")
     a.add_argument("--force", action="store_true", help="build although tools/check.py finds errors (never for a release)")
     args = a.parse_args()
+    if db.private():
+        print("Logos that are not for the public are in this tree: a trial, never a release. For a release build in the exported copy (docs/MAINTAINING.md)")
+    for edition in ("world", "open") if args.earlier_pictures and args.previous else ():
+        if version_of(args.previous) not in earlier_packs(args.earlier_pictures, edition):
+            raise SystemExit(f"{args.earlier_pictures} has no fmbassy-{edition}-nologo.sqlite of {version_of(args.previous)}, the last release")
     import check
     if check.main(["--quiet"] + ([c.strip() for c in args.countries.split(",")] if args.countries else [])) and not args.force:
         raise SystemExit("not built: correct the errors above, or --force for a trial")
